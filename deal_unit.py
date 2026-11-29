@@ -79,6 +79,26 @@ def qty_text(q, unit):
     return (f"{q:g}L" if unit == "L" else f"{int(q)}{unit}")
 
 
+PRICES = os.path.join(HERE, "stats", "deal", "prices.csv")
+
+
+def log_prices(got, src):
+    """가격 기록 쌓기 (11/29): 날짜,상품번호,가격,출처,이름 — 1~2주 뒤 '지난주보다 ○% 떨어짐' 근거. 토큰 안 씀(GitHub에서 돎)"""
+    try:
+        os.makedirs(os.path.dirname(PRICES), exist_ok=True)
+        new = not os.path.exists(PRICES)
+        day = datetime.datetime.now(KST).strftime("%Y-%m-%d")
+        with open(PRICES, "a", encoding="utf-8") as f:
+            if new:
+                f.write("날짜,상품번호,가격,출처,이름\n")
+            for it in got:
+                if it.get("productId") and it.get("productPrice"):
+                    nm = str(it.get("productName", "")).replace(",", " ")[:40]
+                    f.write(f"{day},{it['productId']},{int(it['productPrice'])},{src},{nm}\n")
+    except Exception as e:
+        print("가격 기록 실패", str(e)[:80])
+
+
 PACK = re.compile(r",\s*(\d+)\s*(개|팩|박스|세트|입)\s*$")
 
 
@@ -112,6 +132,7 @@ def pick(kw):
     unit, _, _, (lo, hi) = KW[kw]
     got = items(call("GET", f"{BASE}/products/search",
                      "keyword=" + urllib.parse.quote(kw) + "&limit=10&subId=deal"))
+    log_prices(got, kw)
     b = bundle(got, kw)
     if b:
         return b, "ok"
@@ -228,6 +249,12 @@ def used_recent():
 
 def run(n, dest_dir, hhmm=None):
     now = datetime.datetime.now(KST)
+    try:
+        if not (os.path.exists(PRICES) and f"{now:%Y-%m-%d}," in open(PRICES, encoding="utf-8").read()[-20000:] and ",골드박스," in open(PRICES, encoding="utf-8").read()[-20000:]):
+            res = call("GET", f"{BASE}/products/goldbox", "subId=ssageitem01")
+            log_prices(items(res), "골드박스")
+    except Exception as e:
+        print("골드박스 기록 실패", str(e)[:80])
     if hhmm:
         stamp0 = now.strftime("%Y%m%d") + "-" + hhmm
         if glob.glob(os.path.join(HERE, "posts", "deal", "*", stamp0 + "_*")):
@@ -242,6 +269,7 @@ def run(n, dest_dir, hhmm=None):
         try:
             if mode == "b":
                 got = items(call("GET", f"{BASE}/products/search", "keyword=" + urllib.parse.quote(kw) + "&limit=10&subId=deal"))
+                log_prices(got, kw)
                 d = bundle(got, kw); why = f"{kw}: 묶음 할인 없음" if not d else "ok"
             else:
                 d, why = pick(kw)
