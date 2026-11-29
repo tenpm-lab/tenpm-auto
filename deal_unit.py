@@ -109,24 +109,33 @@ def won(x):
 
 
 def make_image(d, out):
-    from PIL import Image, ImageDraw, ImageFont
-    fonts = sorted(glob.glob("/usr/share/fonts/**/NotoSansCJK*Bl*.tt*", recursive=True)) + \
-        sorted(glob.glob("/usr/share/fonts/**/NotoSansCJK*Bold*.tt*", recursive=True))
-    F = fonts[0]
-    req = urllib.request.Request(d["img"], headers={"User-Agent": "Mozilla/5.0"})
-    tmp = out + ".src"
-    with urllib.request.urlopen(req, timeout=30) as r, open(tmp, "wb") as f:
-        f.write(r.read())
-    im = Image.open(tmp).convert("RGB").resize((1080, 1080))
-    os.remove(tmp)
+    """쿠팡 옵션 가격표처럼 생긴 카드 (11/29 Ssuii: 보내준 '2개 사면 4,660원 절약' 글 형식)"""
+    from PIL import Image, ImageDraw
+    W, H = 1080, 1080
+    im = Image.new("RGB", (W, H), "#111111")
+    try:
+        req = urllib.request.Request(d["img"], headers={"User-Agent": "Mozilla/5.0"})
+        import io
+        ph = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())).convert("RGB")
+        side = max(ph.size); bg = Image.new("RGB", (side, side), "white"); bg.paste(ph, ((side - ph.size[0]) // 2, (side - ph.size[1]) // 2))
+        im.paste(bg.resize((560, 560)), (260, 40))
+    except Exception:
+        pass
     dr = ImageDraw.Draw(im)
-    f1 = ImageFont.truetype(F, 120, index=1 if F.endswith("ttc") else 0)
-    f2 = ImageFont.truetype(F, 50, index=1 if F.endswith("ttc") else 0)
-    dr.ellipse((30, 30, 330, 330), fill="#e53935")
-    dr.text((180, 180), f"-{d['pct']}%", font=f1 if d["pct"] < 100 else f2, fill="white", anchor="mm")
-    dr.rectangle((0, 900, 1080, 1080), fill=(20, 20, 20))
-    dr.text((540, 990), f"평균 {round(d['med']):,}원 → {d['price']:,}원",
-            font=f2, fill="#ffd54f", anchor="mm")
+    dr.rounded_rectangle((50, 630, 1030, 1040), 44, fill="white")
+    save = round(d["med"]) - d["price"]
+    q = qty_text(d["q"], d["unit"])
+    dr.ellipse((100, 690, 150, 740), outline="#c8c8c8", width=5)
+    dr.text((180, 715), "보통 이 양", font=_font(46), fill="#333", anchor="lm")
+    dr.text((520, 715), f"{round(d['med']):,}원", font=_font(56), fill="#999", anchor="lm")
+    w = dr.textlength(f"{round(d['med']):,}원", font=_font(56)); dr.line((520, 718, 520 + w, 718), fill="#999", width=5)
+    dr.line((100, 800, 980, 800), fill="#e5e5e5", width=3)
+    dr.ellipse((100, 845, 150, 895), fill="#3b6cf6"); dr.ellipse((114, 859, 136, 881), fill="white")
+    dr.text((180, 870), "지금", font=_font(52), fill="#3b6cf6", anchor="lm")
+    dr.text((520, 870), f"{d['price']:,}원", font=_font(64), fill="#111", anchor="lm")
+    dr.text((520, 960), f"{save:,}원 절약 ({q})", font=_font(46), fill="#16a34a", anchor="lm")
+    dr.rounded_rectangle((70, 40, 250, 110), 20, fill="#e53935")
+    dr.text((160, 75), f"-{d['pct']}%", font=_font(48), fill="white", anchor="mm")
     im.save(out, quality=90)
 
 
@@ -138,26 +147,23 @@ def link(pid, sub):
 
 
 def text(d, lk, photo, now, variant):
-    u, p = d["unit"], d["pct"]
-    p, nm = d["pct"], short(d["name"])
-    first = [
-        f"🔥 -{p}% {nm} 지금 {d['price']:,}원 (광고)",
-        f"🚨 평균보다 {p}% 쌈! {nm} (광고)",
-        f"⚡ {nm} 지금 -{p}% 가격 (광고)",
-    ][variant % 3]
+    """할인 글 — 급하게, 이름은 숨김 (11/29 Ssuii 형식: '쿠팡 가격 미쳤어!!!! 2개2개2개2개 지금이야!!!!!!')"""
+    save = round(d["med"]) - d["price"]
+    kw = d["kw"].split()[-1]
+    first = [f"쿠팡 {kw} 가격 미쳤음!!!!", f"{kw} 쟁일 사람 지금이야!!!!", f"헐 {kw} 이 가격 실화?!", f"{kw} 떨어진 집 당장 와!!!"][variant % 4]
     body = [
-        "주제: 특가",
+        "주제: 살림꿀팁",
         f"사진: {photo}",
         first,
         "",
-        f"평균 {round(d['med']):,}원 → 지금 {d['price']:,}원 (-{p}%)",
-        "",
-        "지금! 지금! 지금!",
+        f"같은 양 평균보다 {save:,}원 쌈",
         "가격 언제 돌아갈지 모름",
-        "어차피 사야 되는 거면 쌀 때 쟁여두기",
+        "",
+        "지금지금지금!!!!!! 👇",
         "---",
-        f"{nm} 👉 {lk}",
-        f"※ {now:%m/%d %H:%M} 기준 쿠팡 가격. 평균은 쿠팡 검색 상위 비슷한 상품 {d['n']}개 같은 양 환산",
+        f"{short(d['name'])} 👉 {lk}",
+        "",
+        f"※ {now:%m/%d %H:%M} 기준 쿠팡 가격. 평균 = 쿠팡 검색 상위 비슷한 양 {d['n']}개",
         "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
     ]
     return "\n".join(body) + "\n"
@@ -171,6 +177,10 @@ def used_recent():
 
 def run(n, dest_dir, hhmm=None):
     now = datetime.datetime.now(KST)
+    if hhmm:
+        stamp0 = now.strftime("%Y%m%d") + "-" + hhmm
+        if glob.glob(os.path.join(HERE, "posts", "deal", "*", stamp0 + "_*")):
+            print("이미 있음", stamp0); return
     start = now.timetuple().tm_yday * 2 + (1 if hhmm and hhmm >= "1700" else 0)
     recent = used_recent()
     made, notes = 0, []
@@ -663,4 +673,4 @@ if __name__ == "__main__":
         os.makedirs(os.path.join(HERE, "posts", "draft"), exist_ok=True)
         run(2, os.path.join(HERE, "posts", "draft"))
     else:
-        run(1, os.path.join(HERE, "posts", "queue"), arg)
+        run(1, os.path.join(HERE, "posts", "deal", "queue"), arg)   # 부계정 할인 글 (예: python deal_unit.py 0900)

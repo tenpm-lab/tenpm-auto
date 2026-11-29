@@ -39,8 +39,8 @@ jobs:
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
         run: |
           H=$(TZ=Asia/Seoul date +%H)
-          # 골드박스 글 중단 (11/29: 조회 0~13, 클릭 0 → 부계정 콘셉트를 TOP 5·신기한 물건·계절템으로)
-          true
+          # 골드박스 글 중단 (11/29) → 대신 09:00 할인 글 (같은 양 평균보다 싼 것, 11/29 Ssuii: "할인 이거이거는 이런식이야 지금지금!")
+          if [ "$H" -ge 8 ] && [ "$H" -le 10 ] && [ -n "$COUPANG_ACCESS_KEY" ]; then pip install -q pillow && python deal_unit.py 0900; fi
 
       - name: 시간이 된 글 올리기
         env:
