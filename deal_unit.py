@@ -74,10 +74,42 @@ def qty_text(q, unit):
     return (f"{q:g}L" if unit == "L" else f"{int(q)}{unit}")
 
 
+PACK = re.compile(r",\s*(\d+)\s*(개|팩|박스|세트|입)\s*$")
+
+
+def bundle(got, kw):
+    """같은 상품이 1개짜리·2개짜리(등)로 함께 검색될 때, 묶음이 개당 훨씬 싼 것 (11/29 Ssuii: '2개라서 훨씬 싸다던지 이런 거')"""
+    groups = {}
+    for it in got:
+        name, price = str(it.get("productName", "")), it.get("productPrice")
+        m = PACK.search(name)
+        if not m or not price:
+            continue
+        groups.setdefault(name[:m.start()].strip(), []).append((int(m.group(1)), int(price), it))
+    best = None
+    for base, rows in groups.items():
+        rows.sort()
+        for i in range(len(rows)):
+            for j in range(i + 1, len(rows)):
+                c1, p1, _ = rows[i]; c2, p2, it2 = rows[j]
+                if c2 <= c1:
+                    continue
+                ref = p1 * c2 / c1
+                pct = round((ref - p2) / ref * 100)
+                if 15 <= pct <= 70 and (not best or pct > best["pct"]):
+                    best = {"mode": "bundle", "pid": str(it2["productId"]), "name": str(it2["productName"]), "price": p2,
+                            "c1": c1, "p1": p1, "c2": c2, "pct": pct, "save": round(ref - p2), "img": it2.get("productImage"),
+                            "kw": kw, "unit": "개", "q": c2, "med": ref, "n": 1}
+    return best
+
+
 def pick(kw):
     unit, _, _, (lo, hi) = KW[kw]
     got = items(call("GET", f"{BASE}/products/search",
                      "keyword=" + urllib.parse.quote(kw) + "&limit=10&subId=deal"))
+    b = bundle(got, kw)
+    if b:
+        return b, "ok"
     rows = []
     for it in got:
         name, price = str(it.get("productName", "")), it.get("productPrice")
@@ -117,19 +149,33 @@ def make_image(d, out):
     dr = ImageDraw.Draw(im)
     save = round(d["med"]) - d["price"]
     q = qty_text(d["q"], d["unit"])
-    dr.text((W // 2, 150), f"{d['pct']}% 싸게 뜸", font=_font(110), fill="#e53935", anchor="mm")
-    dr.text((W // 2, 260), "정체는 넘겨서 →", font=_font(48), fill="#555", anchor="mm")
-    dr.rounded_rectangle((60, 360, 1020, 900), 48, fill="white")
-    dr.ellipse((120, 440, 175, 495), outline="#c8c8c8", width=5)
-    dr.text((205, 467), "보통 이 양", font=_font(50), fill="#333", anchor="lm")
-    t = f"{round(d['med']):,}원"; dr.text((560, 467), t, font=_font(60), fill="#9a9a9a", anchor="lm")
-    w = dr.textlength(t, font=_font(60)); dr.line((560, 470, 560 + w, 470), fill="#9a9a9a", width=6)
-    dr.line((120, 575, 960, 575), fill="#e5e5e5", width=3)
-    dr.ellipse((120, 640, 175, 695), fill="#3b6cf6"); dr.ellipse((135, 655, 160, 680), fill="white")
-    dr.text((205, 667), "지금", font=_font(56), fill="#3b6cf6", anchor="lm")
-    dr.text((560, 667), f"{d['price']:,}원", font=_font(72), fill="#111", anchor="lm")
-    dr.text((560, 790), f"{save:,}원 절약", font=_font(56), fill="#16a34a", anchor="lm")
-    dr.text((W // 2, 985), f"{q} 기준 · 같은 양 평균 가격과 비교", font=_font(34), fill="#888", anchor="mm")
+    if d.get("mode") == "bundle":
+        dr.text((W // 2, 150), f"{d['c2']}개 사면 {d['pct']}% 이득", font=_font(100), fill="#e53935", anchor="mm")
+        dr.text((W // 2, 260), "정체는 넘겨서 →", font=_font(48), fill="#555", anchor="mm")
+        dr.rounded_rectangle((60, 360, 1020, 900), 48, fill="white")
+        dr.ellipse((120, 440, 175, 495), outline="#c8c8c8", width=5)
+        dr.text((205, 467), f"{d['c1']}개", font=_font(56), fill="#333", anchor="lm")
+        dr.text((480, 467), f"{d['p1']:,}원", font=_font(64), fill="#333", anchor="lm")
+        dr.line((120, 575, 960, 575), fill="#e5e5e5", width=3)
+        dr.ellipse((120, 640, 175, 695), fill="#3b6cf6"); dr.ellipse((135, 655, 160, 680), fill="white")
+        dr.text((205, 667), f"{d['c2']}개", font=_font(60), fill="#3b6cf6", anchor="lm")
+        dr.text((480, 667), f"{d['price']:,}원", font=_font(72), fill="#111", anchor="lm")
+        dr.text((480, 790), f"{d['c2']}개 사면 {d['save']:,}원 절약", font=_font(52), fill="#16a34a", anchor="lm")
+        dr.text((W // 2, 985), f"같은 상품 {d['c1']}개짜리 가격 × {d['c2'] // d['c1'] if d['c2'] % d['c1'] == 0 else round(d['c2'] / d['c1'], 1)}배와 비교", font=_font(34), fill="#888", anchor="mm")
+    else:
+        dr.text((W // 2, 150), f"{d['pct']}% 싸게 뜸", font=_font(110), fill="#e53935", anchor="mm")
+        dr.text((W // 2, 260), "정체는 넘겨서 →", font=_font(48), fill="#555", anchor="mm")
+        dr.rounded_rectangle((60, 360, 1020, 900), 48, fill="white")
+        dr.ellipse((120, 440, 175, 495), outline="#c8c8c8", width=5)
+        dr.text((205, 467), "보통 이 양", font=_font(50), fill="#333", anchor="lm")
+        t = f"{round(d['med']):,}원"; dr.text((560, 467), t, font=_font(60), fill="#9a9a9a", anchor="lm")
+        w = dr.textlength(t, font=_font(60)); dr.line((560, 470, 560 + w, 470), fill="#9a9a9a", width=6)
+        dr.line((120, 575, 960, 575), fill="#e5e5e5", width=3)
+        dr.ellipse((120, 640, 175, 695), fill="#3b6cf6"); dr.ellipse((135, 655, 160, 680), fill="white")
+        dr.text((205, 667), "지금", font=_font(56), fill="#3b6cf6", anchor="lm")
+        dr.text((560, 667), f"{d['price']:,}원", font=_font(72), fill="#111", anchor="lm")
+        dr.text((560, 790), f"{save:,}원 절약", font=_font(56), fill="#16a34a", anchor="lm")
+        dr.text((W // 2, 985), f"{q} 기준 · 같은 양 평균 가격과 비교", font=_font(34), fill="#888", anchor="mm")
     im.save(out, quality=92)
     try:
         import io
@@ -150,8 +196,17 @@ def link(pid, sub):
 
 def text(d, lk, photo, now, variant):
     """할인 글 — 급하게, 이름은 숨김 (11/29 Ssuii 형식: '쿠팡 가격 미쳤어!!!! 2개2개2개2개 지금이야!!!!!!')"""
-    save = round(d["med"]) - d["price"]
+    save = d.get("save") or (round(d["med"]) - d["price"])
     kw = d["kw"].split()[-1]
+    if d.get("mode") == "bundle":
+        c = d["c2"]
+        body = ["주제: 살림꿀팁", f"사진: {photo}, {photo.rsplit('.', 1)[0]}_p.jpg",
+                ["쿠팡 가격 미쳤음!!!!", "이거 묶음이 왜 이렇게 쌈?!", "1개 사면 손해임!!!!"][variant % 3], "",
+                f"{c}개{c}개{c}개{c}개", f"{c}개 사면 {save:,}원 아낌", "", "지금이야!!!!!! 👇", "---",
+                f"{short(d['name'])} {c}개 👉 {lk}", "",
+                f"※ {now:%m/%d %H:%M} 기준 쿠팡 가격. 같은 상품 {d['c1']}개짜리 {d['p1']:,}원과 비교",
+                "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."]
+        return "\n".join(body) + "\n"
     first = [f"쿠팡에서 {d['pct']}% 싸게 뜬 거 발견!!!!", f"이게 지금 {d['pct']}% 싸다고?!", f"매달 사는 건데 지금 {d['pct']}% 쌈!!!!", "쿠팡 가격 미쳤음!!!!"][variant % 4]
     body = [
         "주제: 살림꿀팁",
