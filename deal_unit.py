@@ -99,6 +99,41 @@ def log_prices(got, src):
         print("가격 기록 실패", str(e)[:80])
 
 
+# 가격 추적 품목 (11/29 Ssuii: "범위를 넓혀서 해야하는거 아냐?") — 15분마다 2개씩 돌아가며 검색, 하루 한 바퀴 이상
+TRACK = [
+    # 생활용품
+    "화장지", "키친타월", "물티슈", "세탁세제", "섬유유연제", "주방세제", "식기세척기 세제", "섬유탈취제", "락스", "곰팡이 제거제",
+    "샴푸", "린스", "바디워시", "핸드워시", "치약", "칫솔", "가글", "면도기", "면봉", "화장솜",
+    "지퍼백", "위생장갑", "위생백", "랩", "호일", "쓰레기봉투", "음식물 쓰레기봉투", "건전지", "멀티탭", "전구",
+    "제습제", "방향제", "모기약", "수세미", "고무장갑", "청소포", "돌돌이", "생리대", "마스크", "핫팩",
+    # 식품
+    "생수", "탄산수", "커피믹스", "캡슐커피", "원두", "콜드브루", "녹차", "보리차", "두유", "우유",
+    "즉석밥", "컵라면", "라면", "짜파게티", "냉동만두", "냉동볶음밥", "닭가슴살", "참치캔", "스팸", "김",
+    "계란", "견과류", "그래놀라", "시리얼", "단백질바", "프로틴", "과자", "젤리", "초콜릿", "아이스크림",
+    "올리브유", "참기름", "간장", "고추장", "설탕", "소금", "식용유", "밀가루", "파스타", "카레",
+    # 육아·반려·건강
+    "기저귀", "분유", "아기 물티슈", "이유식", "유아 세제", "고양이 모래", "고양이 사료", "강아지 사료", "배변패드", "츄르",
+    "비타민", "유산균", "오메가3", "루테인", "마그네슘", "콜라겐", "홍삼", "밀크씨슬", "종합비타민", "비타민D",
+    # 주방·전자 소모품
+    "에어프라이어 종이", "정수기 필터", "청소기 필터", "공기청정기 필터", "프린터 잉크", "AA 건전지", "충전기", "케이블", "보조배터리", "이어폰",
+]
+
+
+def track(k=2):
+    """15분마다 TRACK 에서 k개씩 돌아가며 가격만 기록 (글은 안 만듦)"""
+    ptr_f = os.path.join(HERE, "stats", "deal", "track_ptr.txt")
+    i = int(open(ptr_f).read().strip() or 0) if os.path.exists(ptr_f) else 0
+    for j in range(k):
+        kw = TRACK[(i + j) % len(TRACK)]
+        try:
+            log_prices(items(call("GET", f"{BASE}/products/search", "keyword=" + urllib.parse.quote(kw) + "&limit=10&subId=deal")), kw)
+        except Exception as e:
+            print("추적 실패", kw, str(e)[:60])
+    os.makedirs(os.path.dirname(ptr_f), exist_ok=True)
+    open(ptr_f, "w").write(str((i + k) % len(TRACK)))
+    print("가격 추적", TRACK[i % len(TRACK)], "부터", k, "개")
+
+
 PACK = re.compile(r",\s*(\d+)\s*(개|팩|박스|세트|입)\s*$")
 
 
@@ -723,6 +758,8 @@ def top5():
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "track":
+        track(); sys.exit()
     if len(sys.argv) > 1 and sys.argv[1] == "top5":
         top5(); sys.exit()
     if len(sys.argv) > 1 and sys.argv[1] == "goldpost":
