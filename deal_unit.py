@@ -99,7 +99,7 @@ def log_prices(got, src):
         print("가격 기록 실패", str(e)[:80])
 
 
-# 가격 추적 품목 (11/29 Ssuii: "범위를 넓혀서 해야하는거 아냐?") — 15분마다 2개씩 돌아가며 검색, 하루 한 바퀴 이상
+# 가격 추적 품목 (11/29 Ssuii: "범위를 넓혀서 해야하는거 아냐?") — 15분마다 1개씩 (시간당 4회). 쿠팡 API 는 1시간 30회 넘으면 24시간 정지라 여유를 둠
 TRACK = [
     # 생활용품
     "화장지", "키친타월", "물티슈", "세탁세제", "섬유유연제", "주방세제", "식기세척기 세제", "섬유탈취제", "락스", "곰팡이 제거제",
@@ -119,7 +119,7 @@ TRACK = [
 ]
 
 
-def track(k=2):
+def track(k=1):
     """15분마다 TRACK 에서 k개씩 돌아가며 가격만 기록 (글은 안 만듦)"""
     ptr_f = os.path.join(HERE, "stats", "deal", "track_ptr.txt")
     i = int(open(ptr_f).read().strip() or 0) if os.path.exists(ptr_f) else 0
@@ -297,7 +297,7 @@ def run(n, dest_dir, hhmm=None):
     start = now.timetuple().tm_yday * 2 + (1 if hhmm and hhmm >= "1700" else 0)
     recent = used_recent()
     made, notes = 0, []
-    tries = [("b", BUNDLE_KW[(start * 3 + k) % len(BUNDLE_KW)]) for k in range(6)] + [("a", ORDER[(start + i) % len(ORDER)]) for i in range(len(ORDER))]
+    tries = [("b", BUNDLE_KW[(start * 3 + k) % len(BUNDLE_KW)]) for k in range(5)] + [("a", ORDER[(start + i) % len(ORDER)]) for i in range(3)]   # 검색 최대 8번 (API 시간당 30회 제한)
     for mode, kw in tries:
         if made >= n:
             break
