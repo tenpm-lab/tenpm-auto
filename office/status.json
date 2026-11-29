@@ -17,7 +17,12 @@
    "when": "15분마다",
    "did": "11/29 21:31 주간 정리 올림",
    "note": "다음: 11/30 15:30 목록 글",
-   "count": "오늘 2개 · 대기 9개"
+   "count": "오늘 2개 · 대기 9개",
+   "xp": 58,
+   "lv": 5,
+   "next_xp": 75,
+   "month_xp": 58,
+   "prev_xp": 0
   },
   {
    "id": "deal",
@@ -27,7 +32,12 @@
    "when": "15분마다",
    "did": "11/29 22:01 글 올림",
    "note": "다음: 11/30 12:15 글",
-   "count": "오늘 3개 · 대기 21개"
+   "count": "오늘 3개 · 대기 21개",
+   "xp": 17,
+   "lv": 3,
+   "next_xp": 27,
+   "month_xp": 17,
+   "prev_xp": 0
   },
   {
    "id": "reply",
@@ -37,7 +47,12 @@
    "when": "15분마다",
    "did": "지금까지 답장 0개",
    "note": "\"어디서 사요?\" 댓글 기다리는 중",
-   "count": ""
+   "count": "",
+   "xp": 0,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 0,
+   "prev_xp": 0
   },
   {
    "id": "gold",
@@ -47,7 +62,12 @@
    "when": "매일 08:10",
    "did": "11/29 특가 글 준비 (가격 맞히기)",
    "note": "",
-   "count": ""
+   "count": "",
+   "xp": 3,
+   "lv": 2,
+   "next_xp": 12,
+   "month_xp": 3,
+   "prev_xp": 0
   },
   {
    "id": "stats",
@@ -57,7 +77,12 @@
    "when": "매일 23:40",
    "did": "팔로워 70명 기록",
    "note": "",
-   "count": ""
+   "count": "",
+   "xp": 12,
+   "lv": 3,
+   "next_xp": 27,
+   "month_xp": 12,
+   "prev_xp": 0
   },
   {
    "id": "check",
@@ -67,7 +92,12 @@
    "when": "매일 23:40",
    "did": "11/28 점검: 글 4개 · 조회 0 · 클릭 0 → 표본 적음",
    "note": "",
-   "count": ""
+   "count": "",
+   "xp": 7,
+   "lv": 2,
+   "next_xp": 12,
+   "month_xp": 7,
+   "prev_xp": 0
   },
   {
    "id": "weekly",
@@ -77,7 +107,12 @@
    "when": "일요일 19:00",
    "did": "11/23 주간 집계",
    "note": "",
-   "count": ""
+   "count": "",
+   "xp": 1,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 1,
+   "prev_xp": 0
   },
   {
    "id": "key",
@@ -87,7 +122,12 @@
    "when": "매달 1일·15일",
    "did": "두 계정 열쇠 관리",
    "note": "",
-   "count": ""
+   "count": "",
+   "xp": 1,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 1,
+   "prev_xp": 0
   },
   {
    "id": "planner",
@@ -98,7 +138,12 @@
    "did": "11/29 · 블로그 E 쓰레드 #10 팔로워 늘리는 법 초안",
    "note": "",
    "count": "",
-   "ai": true
+   "ai": true,
+   "xp": 18,
+   "lv": 3,
+   "next_xp": 27,
+   "month_xp": 18,
+   "prev_xp": 0
   },
   {
    "id": "editor",
@@ -109,7 +154,12 @@
    "did": "11/23 주간 리포트",
    "note": "",
    "count": "",
-   "ai": true
+   "ai": true,
+   "xp": 1,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 1,
+   "prev_xp": 0
   }
  ],
  "waiting": [
@@ -117,19 +167,34 @@
    "id": "links",
    "name": "링크 담당",
    "role": "쿠팡 링크 만들기",
-   "wf": "links.yml"
+   "wf": "links.yml",
+   "xp": 0,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 0,
+   "prev_xp": 0
   },
   {
    "id": "photo",
    "name": "사진 담당",
    "role": "상품 사진 고르기",
-   "wf": "deal.yml"
+   "wf": "deal.yml",
+   "xp": 0,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 0,
+   "prev_xp": 0
   },
   {
    "id": "verify",
    "name": "확인 담당",
    "role": "링크 한 번 열어보기",
-   "wf": "check_links.yml"
+   "wf": "check_links.yml",
+   "xp": 0,
+   "lv": 1,
+   "next_xp": 3,
+   "month_xp": 0,
+   "prev_xp": 0
   }
  ],
  "plan": [
@@ -174,5 +239,68 @@
    "title": "내 쓰레드에 사람 몰리는 시간이 따로 있었음"
   }
  ],
- "updated": "2026-11-29 23:30"
+ "star": {
+  "id": "poster",
+  "name": "게시 담당",
+  "count": 58,
+  "month": 11
+ },
+ "mission": {
+  "start": "2026-12-01",
+  "end": "2026-12-30",
+  "goal": 1000,
+  "base": 69,
+  "today_gain": 5,
+  "series": [
+   [
+    "11/17",
+    5
+   ],
+   [
+    "11/18",
+    10
+   ],
+   [
+    "11/19",
+    40
+   ],
+   [
+    "11/20",
+    43
+   ],
+   [
+    "11/21",
+    41
+   ],
+   [
+    "11/22",
+    41
+   ],
+   [
+    "11/23",
+    45
+   ],
+   [
+    "11/25",
+    49
+   ],
+   [
+    "11/26",
+    62
+   ],
+   [
+    "11/27",
+    65
+   ],
+   [
+    "11/28",
+    65
+   ],
+   [
+    "11/29",
+    70
+   ]
+  ]
+ },
+ "updated": "2026-11-29 23:31"
 }

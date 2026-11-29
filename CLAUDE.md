@@ -40,7 +40,7 @@
   - 올린 글은 posts/done, 기록은 posts/posted_log.txt. 보류는 posts/hold.
 - 15분마다 도는 것(.github/workflows/post.yml): post_queue.py, autoreply.py, kit_reply.py, follower_log.py, office/status.py
 - 통계: stats/ (followers.csv, posts.csv 등)
-- AI 사무실 페이지: docs/office/
+- AI 사무실 페이지: docs/office/ (11/29 추가: 위쪽 미션 현황판·팔로워 그래프·늘면 박수, 직원 레벨·이달의 직원(office/status.py가 일한 기록 개수로 계산), 밤 10시 모드. 미리보기 주소 뒤에 ?night ?clap ?lvup)
 - AI 사무실 키트: kit/template, 공개 템플릿 저장소 tenpm-lab/ai-office-kit
 - 키트 신청 자동 답글: kit_reply.py. kit/open_post.txt(신청 글 주소), kit/beta_link.txt(1차 링크), kit/beta2_link.txt(2차 링크)를 채우면 링크를 나눠준다.
 - 노션: 허브 "tenpm.lab 가이드북" 4257e8b54dba80fe8208d10dc2c42b55, 가이드 "나만의 AI 사무실 만들기" 4257e8b54dba816a98ccc7d7399dc896
@@ -63,4 +63,4 @@
 3. kit/open_post.txt, kit/beta_link.txt 채우기
 4. 새 수익 방법 후보를 사장님과 같이 고르기 (실험 일지 맨 끝 "돈 버는 방법 후보")
 5. 12월 초 애드포스트 재검수 신청 (사장님 직접, 심사는 지난달 숫자를 봄 → 11월 숫자로 신청). 출장 다녀온 뒤 "뭐할까?" 때 알려주기
-6. 미뤄둔 것: 사무실 업그레이드(이달의 직원, 레벨업), 키트 추가 직원 팩
+6. 미뤄둔 것: 키트 추가 직원 팩

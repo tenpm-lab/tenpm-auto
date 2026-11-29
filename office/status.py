@@ -122,7 +122,60 @@ def main():
     deal_q = len(glob.glob(p("posts", "deal", "queue", "*.txt")))
     today_all = today + today2
     top.update(today=today_all, next=(plan[0]["when"][-5:] if plan else ""), deal_queue=deal_q)
-    data = dict(top=top, staff=emp, waiting=wait, plan=plan)
+    # ---------- 레벨업·이달의 직원 (11/29~): 직원별 실제 일한 기록 개수 = 경험치 ----------
+    def dates_from_log(path, col=0, sep="\t"):
+        return [l.split(sep)[col][:10] for l in lines(path) if l[:4].isdigit()]
+    def file_dates(pattern):
+        out = []
+        for f in glob.glob(p(*pattern.split("/"))):
+            b = os.path.basename(f)
+            if b[:8].isdigit():
+                out.append(f"{b[:4]}-{b[4:6]}-{b[6:8]}")
+        return out
+    keyd, d = [], datetime.date(2026, 11, 10)
+    while d <= NOW.date():
+        if d.day in (1, 15):
+            keyd.append(d.isoformat())
+        d += datetime.timedelta(days=1)
+    weekly_d = [os.path.basename(f)[:10] for f in wk]
+    work = dict(poster=dates_from_log(p("posts", "posted_log.txt")),
+                deal=dates_from_log(p("posts", "deal", "posted_log.txt")),
+                reply=["" for _ in rep],
+                gold=file_dates("posts/deal/*/*_gold_*.txt"),
+                stats=sorted(set(dates_from_log(p("stats", "followers.csv"), sep=","))),  # 하루 한 번 기록 = 1
+                check=dates_from_log(p("stats", "deal", "daily_check.csv"), sep=","),
+                weekly=weekly_d, key=keyd,
+                planner=dates_from_log(p("posts", "info_log.txt"), sep=" | "),
+                editor=weekly_d)
+    month = NOW.strftime("%Y-%m")
+    prev = (NOW.replace(day=1) - datetime.timedelta(days=1)).strftime("%Y-%m")
+    def lv(xp):
+        return 1 + int((xp / 3) ** 0.5)
+    for e in emp + wait:
+        ds = work.get(e["id"], [])
+        e["xp"] = len(ds)
+        e["lv"] = lv(e["xp"])
+        e["next_xp"] = 3 * e["lv"] ** 2
+        e["month_xp"] = sum(1 for x in ds if x.startswith(month))
+        e["prev_xp"] = sum(1 for x in ds if x.startswith(prev))
+    key_m = "month_xp" if max(e["month_xp"] for e in emp) > 0 else "prev_xp"
+    best = max(emp, key=lambda e: (e[key_m], e["xp"]))
+    star = dict(id=best["id"], name=best["name"], count=best[key_m],
+                month=int((month if key_m == "month_xp" else prev)[5:]))
+    # ---------- 미션 현황판: 날짜별 마지막 팔로워 수 ----------
+    series = {}
+    for l in fol[1:]:
+        c = l.split(",")
+        if c[0][:4].isdigit() and len(c) > 1 and c[1].strip().isdigit():
+            series[c[0][:10]] = int(c[1])
+    days = sorted(series)
+    base = series.get("2026-11-30") or (series[days[-1]] if days else 0)
+    today_gain = 0
+    if days and days[-1] == TODAY and len(days) > 1:
+        today_gain = series[days[-1]] - series[days[-2]]
+    mission = dict(start="2026-12-01", end="2026-12-30", goal=1000, base=base if TODAY >= "2026-12-01" else 69,
+                   today_gain=today_gain, series=[[k[5:].replace("-", "/"), series[k]] for k in days])
+    data = dict(top=top, staff=emp, waiting=wait, plan=plan, star=star, mission=mission)
     old = {}
     if os.path.exists(OUT):
         old = json.load(open(OUT, encoding="utf-8"))

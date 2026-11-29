@@ -78,6 +78,50 @@ svg{display:block;width:100%;height:auto}
 .panel .x{position:absolute;right:10px;top:4px;color:var(--dim);cursor:pointer;font-size:16px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;color:var(--sub);font-size:12px}
 .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:var(--c)}
+/* 미션 현황판 (11/29~) */
+.mission{display:grid;grid-template-columns:1.25fr 1fr .8fr;gap:14px;margin-bottom:14px;background:linear-gradient(135deg,#1b1a24,#221d18);border:1px solid #3a3122;border-radius:18px;padding:16px 18px;position:relative;overflow:hidden}
+.mission::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 12% 0%,rgba(245,185,64,.14),transparent 55%);pointer-events:none}
+.m-tag{display:inline-block;font-size:11px;font-weight:800;color:#12131a;background:var(--y);border-radius:99px;padding:2px 9px}
+.m-day{font-size:12.5px;color:var(--sub);margin-left:8px;font-weight:700}
+.m-big{display:flex;align-items:baseline;gap:8px;margin:8px 0 2px}
+.m-big strong{font-size:44px;font-weight:900;line-height:1;font-variant-numeric:tabular-nums;color:#fff}
+.m-big span{font-size:18px;color:var(--sub);font-weight:800}
+.m-big em{font-style:normal;font-size:14px;font-weight:800;color:var(--g);margin-left:4px}
+.m-bar{position:relative;height:14px;border-radius:99px;background:#0f0e14;border:1px solid #2c2a36;margin:26px 0 22px}
+.m-fill{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:linear-gradient(90deg,#f59e0b,#fcd34d);box-shadow:0 0 14px rgba(245,185,64,.55);transition:width 1.6s cubic-bezier(.2,.8,.2,1);width:0}
+.m-pace{position:absolute;top:-5px;bottom:-5px;width:3px;border-radius:2px;background:#7dd3fc}
+.m-pace::after{content:"목표 페이스";position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:9.5px;color:#7dd3fc;font-weight:800;white-space:nowrap}
+.m-tick{position:absolute;top:18px;transform:translateX(-50%);font-size:10px;color:var(--dim);font-weight:800}
+.m-tick::before{content:"";position:absolute;left:50%;top:-20px;width:1px;height:14px;background:#3a3846}
+.m-tick.done{color:var(--y)}
+.m-chips{display:flex;gap:8px;flex-wrap:wrap}
+.m-chips div{background:#14131b;border:1px solid #2c2a36;border-radius:10px;padding:6px 10px;font-size:11px;color:var(--sub)}
+.m-chips b{display:block;font-size:16px;color:var(--ink);font-variant-numeric:tabular-nums}
+.m-chart{display:flex;flex-direction:column}
+.m-chart h3,.m-star h3{font-size:12px;color:var(--sub);font-weight:800;margin-bottom:6px}
+.m-chart svg{flex:1;min-height:120px}
+.m-star{text-align:center;background:#16151d;border:1px solid #3a3122;border-radius:14px;padding:10px 8px;cursor:pointer}
+.m-star svg{width:86px;height:92px;margin:0 auto}
+.m-star b{display:block;font-size:15px}
+.m-star p{font-size:11.5px;color:var(--sub);margin-top:2px}
+.m-star .lvl{display:inline-block;margin-top:6px;font-size:11px;font-weight:800;color:#12131a;background:var(--y);border-radius:99px;padding:1px 8px}
+.pulse{animation:pulse .9s 2}
+@keyframes pulse{50%{transform:scale(1.12);color:var(--y)}}
+.confetti{position:absolute;top:-12px;font-size:18px;pointer-events:none;animation:fall linear forwards;z-index:5}
+@keyframes fall{to{transform:translateY(var(--fy)) rotate(var(--fr));opacity:.2}}
+.toast{position:absolute;left:50%;top:18px;transform:translateX(-50%);background:rgba(18,19,26,.92);border:2px solid var(--y);color:#fff;font-weight:900;font-size:22px;padding:10px 22px;border-radius:99px;z-index:6;animation:toast 3.2s ease-out forwards;white-space:nowrap}
+@keyframes toast{0%{opacity:0;transform:translate(-50%,-14px) scale(.8)}12%{opacity:1;transform:translate(-50%,0) scale(1.06)}20%{transform:translate(-50%,0) scale(1)}85%{opacity:1}100%{opacity:0}}
+.lvtag{font:900 9.5px Pretendard,sans-serif;fill:#12131a}
+.lvup{font:900 12px Pretendard,sans-serif;fill:#f5b940;paint-order:stroke;stroke:#12131a;stroke-width:3px;animation:lvup 2.6s ease-out forwards}
+@keyframes lvup{0%{opacity:0;transform:translateY(6px)}15%{opacity:1}100%{opacity:0;transform:translateY(-40px)}}
+.xpbar{height:7px;background:#2a2e40;border-radius:99px;margin-top:6px;overflow:hidden}
+.xpbar i{display:block;height:100%;background:var(--y);border-radius:99px}
+#nightfx{pointer-events:none;transition:opacity 2s}
+.glow{mix-blend-mode:screen}
+.flicker{animation:flicker 4s infinite}
+@keyframes flicker{0%,100%{opacity:.9}50%{opacity:.75}}
+.night .kpi,.night .mission{border-color:#2b3566}
+@media(max-width:860px){.mission{grid-template-columns:1fr}.m-star{display:flex;align-items:center;gap:12px;text-align:left}.m-star svg{margin:0}}
 footer{color:var(--dim);font-size:12px;margin-top:10px;line-height:1.7}
 footer a{color:var(--sub)}
 </style>
@@ -94,6 +138,19 @@ footer a{color:var(--sub)}
       <div class="kpi"><span>쿠팡 수익</span><strong class="y" id="k-earn">-</strong></div>
     </div>
   </header>
+
+  <!-- 미션 현황판 -->
+  <section class="mission" id="mission">
+    <div>
+      <span class="m-tag">🎯 MISSION</span><span class="m-day" id="m-day">-</span>
+      <div style="font-size:15px;font-weight:800;margin-top:6px">AI한테 30일 안에 팔로워 1,000명 만들어오라고 시킴</div>
+      <div class="m-big"><strong id="m-fol">-</strong><span>/ 1,000명</span><em id="m-gain"></em></div>
+      <div class="m-bar"><div class="m-fill" id="m-fill"></div><div class="m-pace" id="m-pace"></div><div id="m-ticks"></div></div>
+      <div class="m-chips"><div>남은 인원<b id="m-left">-</b></div><div>하루에 필요<b id="m-need">-</b></div><div>미션 시작<b id="m-base">-</b></div></div>
+    </div>
+    <div class="m-chart"><h3>📈 팔로워 기록 <small style="color:var(--dim)">(실제 숫자)</small></h3><svg id="m-svg" viewBox="0 0 320 130" preserveAspectRatio="none"></svg></div>
+    <div class="m-star" id="m-star"><h3>🏆 <span id="m-star-m">이달</span>의 직원</h3><svg id="m-star-svg" viewBox="-48 -92 96 104"></svg><b id="m-star-name">-</b><p id="m-star-txt">-</p><span class="lvl" id="m-star-lv">Lv.1</span></div>
+  </section>
 
   <div class="stage">
     <svg id="scene" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg">
@@ -215,8 +272,24 @@ footer a{color:var(--sub)}
       <g transform="translate(314,430)"><rect width="69" height="24" rx="12" fill="#2b2420" fill-opacity=".9"/><circle cx="13" cy="12" r="4" fill="#9aa1b5"/><text x="23" y="16.5" font-size="12.5" font-weight="800" fill="#fff8ec" font-family="Pretendard,sans-serif">대기실</text></g><text x="391" y="446" font-size="11" font-weight="700" fill="#6b5443" font-family="Pretendard,sans-serif">부르면 출근</text>
       <g transform="translate(634,594)"><rect width="69" height="24" rx="12" fill="#2b2420" fill-opacity=".9"/><circle cx="13" cy="12" r="4" fill="#4ade80"/><text x="23" y="16.5" font-size="12.5" font-weight="800" fill="#fff8ec" font-family="Pretendard,sans-serif">탕비실</text></g>
 
+      <!-- 이달의 직원 액자 -->
+      <g class="prop" data-prop="star" transform="translate(52,460)">
+        <rect width="118" height="72" rx="6" fill="#6b4f37" filter="url(#sh)"/><rect x="5" y="5" width="108" height="62" rx="4" fill="#f7efe0"/>
+        <text x="59" y="20" text-anchor="middle" font-size="10" font-weight="900" fill="#8a6a4f" font-family="Pretendard,sans-serif">🏆 이달의 직원</text>
+        <g id="plaque-face" transform="translate(30,60) scale(.36)"></g>
+        <text id="plaque-name" x="70" y="44" text-anchor="middle" font-size="11" font-weight="900" fill="#3b2a1e" font-family="Pretendard,sans-serif">-</text>
+        <text id="plaque-sub" x="70" y="58" text-anchor="middle" font-size="9" font-weight="700" fill="#8a6a4f" font-family="Pretendard,sans-serif">-</text>
+      </g>
       <g id="desks"></g>
       <g id="people"></g>
+      <!-- 밤 10시 모드: 불 끄고 스탠드·모니터만 -->
+      <g id="nightfx" opacity="0">
+        <defs><radialGradient id="lampg"><stop offset="0" stop-color="#ffd27a" stop-opacity=".85"/><stop offset=".45" stop-color="#ffb347" stop-opacity=".35"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
+        <radialGradient id="scrg"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".7"/><stop offset="1" stop-color="#7dd3fc" stop-opacity="0"/></radialGradient></defs>
+        <rect width="1200" height="760" fill="#070b24" id="nightdark" opacity=".55"/>
+        <g id="nightglow"></g>
+        <g id="nightsign" transform="translate(600,385)" opacity="0"><rect x="-120" y="-24" width="240" height="44" rx="22" fill="#12131a" fill-opacity=".85" stroke="#f5b940" stroke-width="2"/><text y="6" text-anchor="middle" font-size="17" font-weight="900" fill="#f5b940" font-family="Pretendard,sans-serif">🌙 텐피엠, 두 번째 출근</text></g>
+      </g>
     </svg>
     <div class="panel" id="panel"><span class="x" id="px">✕</span><div id="pbody"></div></div>
   </div>
@@ -251,7 +324,7 @@ const SPOTS = { coffee:[690,716], water:[783,716], snack:[1095,712], plant:[600,
 // 쉬는 사람이 갈 수 있는 곳 (한 곳에 한 명만 → 겹치지 않게)
 const FREE = [[690,716],[783,716],[860,712],[1095,712],[960,712],[600,420],[360,710],[500,710],[605,570],[300,408],
   [900,318],[1060,520],[445,540],[250,200],[500,330],[250,330],[160,410],[740,250],[920,250],[1100,250],[700,330],
-  [1150,560],[560,560],[180,690],[90,470],[640,470]];
+  [1150,560],[560,560],[180,690],[230,600],[640,470]];
 const claims = {};                      // 사람 id → [x,y] 가려는 곳
 function freeSpot(id, list){
   const opts = list.filter(p => !Object.entries(claims).some(([k,c]) => k !== id && Math.hypot(c[0]-p[0], c[1]-p[1]) < 42));
@@ -287,6 +360,9 @@ function drawDesks(){
     el("rect", {x:80, y:46, width:8, height:11, rx:4, fill:"#f3ece0"}, d);            // 마우스
     el("circle", {cx:16, cy:40, r:6, fill:"#fff"}, d); el("circle", {cx:16, cy:40, r:3.5, fill:"#8b5e3c"}, d);   // 커피잔
     el("rect", {x:88, y:26, width:14, height:12, rx:2, fill:"#e9c9a5"}, d);           // 메모
+    const lamp = el("g", {transform:"translate(92,12)"}, d);                            // 스탠드 (밤에 켜짐)
+    el("rect", {x:-1.5, y:0, width:3, height:16, fill:"#3f3f46"}, lamp);
+    el("path", {d:"M-9,0 L9,0 L5,-9 L-5,-9Z", fill:"#9ca3af", class:"lampshade"}, lamp);
   }
 }
 
@@ -308,9 +384,26 @@ class Person {
     this.face = ""; this.setFace("normal");
     this.dot = el("circle", {cx:22, cy:-70, r:4.5, fill:"#7d8399", stroke:"#12131a", "stroke-width":1.5}, g);
     el("text", {class:"label", x:0, y:18, "text-anchor":"middle"}, g).textContent = this.info.name;
+    this.lvg = el("g", {transform:"translate(-30,-66)"}, g);                         // 레벨 배지
+    this.lvbg = el("rect", {x:-14, y:-8, width:28, height:13, rx:6.5, fill:"#f5b940", stroke:"#12131a", "stroke-width":1.5}, this.lvg);
+    this.lvt = el("text", {class:"lvtag", x:0, y:2, "text-anchor":"middle"}, this.lvg);
+    this.trophy = el("text", {x:-8, y:-92, "font-size":16, style:"display:none"}, g); this.trophy.textContent = "👑";
     this.bub = el("g", {class:"bubble", transform:"translate(0,-86)"}, g);
     this.zz = el("text", {class:"zz", x:18, y:-74}, g); this.zz.textContent = "z"; this.zz.style.display = "none";
     this.place();
+  }
+  setLevel(lv){
+    this.lvt.textContent = "Lv." + lv;
+    const w = String(lv).length > 1 ? 34 : 28; this.lvbg.setAttribute("width", w); this.lvbg.setAttribute("x", -w/2);
+    if (this.lv && lv > this.lv) this.levelUp(lv);
+    this.lv = lv;
+  }
+  levelUp(lv){
+    const t = el("text", {class:"lvup", x:0, y:-96, "text-anchor":"middle"}, this.g); t.textContent = "LEVEL UP! Lv." + lv;
+    setTimeout(() => t.remove(), 2700);
+    this.g.classList.remove("jump"); void this.g.getBBox(); this.g.classList.add("jump"); setTimeout(() => this.g.classList.remove("jump"), 1000);
+    this.faceTmp = "excited"; this.faceUntil = Date.now() + 3000;
+    for (let i = 0; i < 5; i++){ const h = el("text", {class:"heart", x:-14 + i*7, y:-70, style:`--hx:${(i-2)*12}px;animation-delay:${i*.1}s`}, this.g); h.textContent = "⭐"; setTimeout(() => h.remove(), 1700); }
   }
   setFace(k){ if (k !== this.face && window.CHAR && CHAR.TEAM[this.id]){ this.face = k; this.art.innerHTML = CHAR.drawChar(this.id, k); } }
   pickFace(){
@@ -444,6 +537,8 @@ function showPanel(p){
   document.getElementById("pbody").innerHTML =
     `<b>${esc(i.name)}</b> <small style="color:#f5b940;font-weight:800">${esc((CHAR.TEAM[p.id]||{}).animal||"")} ${esc((CHAR.TEAM[p.id]||{}).rank||"")}</small><span class="st" style="background:${lab[1]}22;color:${lab[1]}">${lab[0]}</span>
      <p>${esc(i.role)} · 🕘 ${esc(i.when || "")}</p>
+     <p style="margin-top:8px"><b style="font-size:12px;color:#f5b940">Lv.${i.lv || 1}</b> · 지금까지 한 일 ${i.xp || 0}건 · 다음 레벨까지 ${Math.max(0, (i.next_xp || 3) - (i.xp || 0))}건${DATA && DATA.star && DATA.star.id === p.id ? " · 👑 이달의 직원" : ""}</p>
+     <div class="xpbar"><i style="width:${Math.min(100, 100 * ((i.xp||0) - 3*((i.lv||1)-1)**2) / Math.max(1, (i.next_xp||3) - 3*((i.lv||1)-1)**2))}%"></i></div>
      ${i.did ? `<div class="did">${esc(i.did)}</div>` : ""}
      ${i.note ? `<p>${esc(i.note)}</p>` : ""}${i.count ? `<p>${esc(i.count)}</p>` : ""}
      <p>${esc(p.when || "")}</p>`;
@@ -466,6 +561,13 @@ async function load(){
     if (p.state !== st) p.setState(st, when); else p.when = when;
   });
   DATA = data;
+  // 레벨 (지난번 본 레벨보다 오르면 LEVEL UP)
+  let seen = {}; try { seen = JSON.parse(localStorage.getItem("tenpm_lv") || "{}"); } catch(e){}
+  all.forEach(info => { const p = people[info.id]; if (!p.lv && seen[info.id]) p.lv = seen[info.id]; p.setLevel(info.lv || 1); seen[info.id] = p.lv;
+    p.trophy.style.display = data.star && data.star.id === info.id ? "" : "none"; });
+  try { localStorage.setItem("tenpm_lv", JSON.stringify(seen)); } catch(e){}
+  if (Q.has("lvup") && !load.demo){ load.demo = 1; Object.values(people).slice(0, 4).forEach((p, i) => setTimeout(() => p.levelUp(p.lv + 1), 800 + i*600)); }
+  drawStar(data); drawMission(data);
   const t = data.top; setWall(t);
   try { if (t.earn > 0 && !localStorage.getItem("tenpm_first_earn")){ localStorage.setItem("tenpm_first_earn", "1"); setTimeout(() => document.getElementById("clock").dispatchEvent(new Event("click")), 1500); } } catch(e){}
   document.getElementById("k-posts").textContent = t.posts_total+"개";
@@ -513,6 +615,125 @@ function moveTicker(dt){
   tk.setAttribute("x", tickX.toFixed(1));
 }
 
+// ---------- 미션 현황판 ----------
+const Q = new URLSearchParams(location.search);
+const KDAY = s => new Date(s + "T00:00:00+09:00");
+function countUp(node, to){
+  const from = +node.dataset.v || 0; node.dataset.v = to; const t0 = performance.now();
+  const f = now => { const k = Math.min(1, (now - t0) / 1400), e = 1 - Math.pow(1 - k, 3);
+    node.textContent = Math.round(from + (to - from) * e).toLocaleString(); if (k < 1) requestAnimationFrame(f); };
+  requestAnimationFrame(f);
+}
+function drawMission(data){
+  const m = data.mission; if (!m) return;
+  const fol = +data.top.followers || 0, goal = m.goal;
+  const dayN = Math.floor((Date.now() - KDAY(m.start)) / 864e5) + 1;
+  const mdays = Math.round((KDAY(m.end) - KDAY(m.start)) / 864e5) + 1;
+  document.getElementById("m-day").textContent = dayN < 1 ? `12/1 시작 · D-${1 - dayN}` : dayN > mdays ? "미션 끝 · 결과 발표" : `${dayN}일째 / ${mdays}일`;
+  countUp(document.getElementById("m-fol"), fol);
+  document.getElementById("m-gain").textContent = m.today_gain > 0 ? `오늘 +${m.today_gain}` : "";
+  document.getElementById("m-fill").style.width = Math.max(1.5, Math.min(100, fol / goal * 100)) + "%";
+  const paceN = dayN < 1 ? m.base : m.base + (goal - m.base) * Math.min(1, dayN / mdays);
+  document.getElementById("m-pace").style.left = Math.min(99.5, paceN / goal * 100) + "%";
+  document.getElementById("m-ticks").innerHTML = [100, 300, 500, 1000].map(v => `<span class="m-tick ${fol >= v ? "done" : ""}" style="left:${Math.min(97, v / goal * 100)}%">${v >= 1000 ? "1,000" : v}${fol >= v ? " ✓" : ""}</span>`).join("");
+  const left = Math.max(0, goal - fol), remainDays = Math.max(1, mdays - Math.max(0, dayN - 1));
+  document.getElementById("m-left").textContent = left.toLocaleString() + "명";
+  document.getElementById("m-need").textContent = left ? Math.ceil(left / remainDays) + "명" : "달성!";
+  document.getElementById("m-base").textContent = m.base + "명";
+  // 그래프
+  const S = m.series.slice(-30), svg = document.getElementById("m-svg");
+  if (S.length > 1){
+    const vals = S.map(x => x[1]), lo = Math.min(...vals), hi = Math.max(...vals, lo + 10);
+    const X = i => 8 + i * (304 / (S.length - 1)), Y = v => 112 - (v - lo) / (hi - lo) * 96;
+    const pts = S.map((x, i) => `${X(i).toFixed(1)},${Y(x[1]).toFixed(1)}`);
+    const si = S.findIndex(x => x[0] === "12/01");
+    svg.innerHTML = `<defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5b940" stop-opacity=".45"/><stop offset="1" stop-color="#f5b940" stop-opacity="0"/></linearGradient></defs>
+      ${[0, .5, 1].map(k => `<line x1="8" x2="312" y1="${16 + k*96}" y2="${16 + k*96}" stroke="#2c2a36" stroke-dasharray="3 4"/>`).join("")}
+      ${si >= 0 ? `<line x1="${X(si)}" x2="${X(si)}" y1="10" y2="114" stroke="#7dd3fc" stroke-dasharray="4 3"/><text x="${X(si) + 4}" y="20" font-size="9" fill="#7dd3fc" font-weight="800">미션 시작</text>` : ""}
+      <path d="M${pts[0]} L${pts.join(" L")} L${X(S.length - 1)},112 L8,112Z" fill="url(#mg)"/>
+      <polyline points="${pts.join(" ")}" fill="none" stroke="#f5b940" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+      <circle cx="${X(S.length - 1)}" cy="${Y(vals[vals.length - 1])}" r="4" fill="#fff" stroke="#f5b940" stroke-width="2"/>
+      <text x="8" y="127" font-size="9" fill="#5d6378">${S[0][0]}</text><text x="312" y="127" font-size="9" fill="#5d6378" text-anchor="end">${S[S.length - 1][0]}</text>
+      <text x="312" y="${Math.max(10, Y(vals[vals.length - 1]) - 8)}" font-size="10" fill="#fff" font-weight="800" text-anchor="end">${vals[vals.length - 1]}명</text>`;
+  }
+  // 팔로워가 늘었으면 박수 (지난번 본 숫자 기준)
+  let prev = null; try { prev = +localStorage.getItem("tenpm_fol") || null; localStorage.setItem("tenpm_fol", fol); } catch(e){}
+  if (drawMission.last != null) prev = drawMission.last;
+  drawMission.last = fol;
+  if (Q.has("clap") && !drawMission.demo){ drawMission.demo = 1; setTimeout(() => clap(m.today_gain || 1), 1200); }
+  else if (prev && fol > prev) setTimeout(() => clap(fol - prev), 1200);
+  const hit = [100, 300, 500, 1000].find(v => prev && prev < v && fol >= v);
+  if (hit) setTimeout(() => document.getElementById("clock").dispatchEvent(new Event("click")), 4500);
+}
+function confetti(box, n){
+  const r = box.getBoundingClientRect();
+  for (let i = 0; i < n; i++){
+    const c = document.createElement("span"); c.className = "confetti"; c.textContent = pick(["🎉","✨","💛","👏","🎊"]);
+    c.style.left = Math.random() * r.width + "px"; c.style.setProperty("--fy", (r.height * (.5 + Math.random() * .6)) + "px");
+    c.style.setProperty("--fr", (Math.random() * 540 - 270) + "deg"); c.style.animationDuration = (1.8 + Math.random() * 1.6) + "s"; c.style.animationDelay = Math.random() * .6 + "s";
+    box.appendChild(c); setTimeout(() => c.remove(), 4200);
+  }
+}
+function clap(gain){
+  const stage = document.querySelector(".stage"), t = document.createElement("div");
+  t.className = "toast"; t.textContent = `👏 팔로워 +${gain}명!`; stage.appendChild(t); setTimeout(() => t.remove(), 3300);
+  confetti(stage, 26); confetti(document.getElementById("mission"), 12);
+  const big = document.getElementById("m-fol"); big.classList.remove("pulse"); void big.offsetWidth; big.classList.add("pulse");
+  Object.values(people).forEach((p, i) => setTimeout(() => {
+    p.g.classList.remove("jump"); void p.g.getBBox(); p.g.classList.add("jump"); setTimeout(() => p.g.classList.remove("jump"), 1000);
+    p.faceTmp = "excited"; p.faceUntil = Date.now() + 3500; p.say(pick(["👏👏👏", `+${gain}명!`, "와아아!", "사장님 축하해요!", "1,000명 가즈아"]));
+    puff(p.x - 6, p.y - 80, "👏");
+  }, i * 90));
+}
+function drawStar(data){
+  const s = data.star; if (!s || !window.CHAR) return;
+  const info = data.staff.find(x => x.id === s.id) || {}, c = CHAR.TEAM[s.id] || {};
+  document.getElementById("m-star-m").textContent = s.month + "월";
+  document.getElementById("m-star-svg").innerHTML = CHAR.drawChar(s.id, "happy");
+  document.getElementById("m-star-name").textContent = `${c.animal || ""} ${c.rank || ""} · ${s.name}`;
+  document.getElementById("m-star-txt").textContent = `${s.month}월에 일한 기록 ${s.count}건`;
+  document.getElementById("m-star-lv").textContent = "Lv." + (info.lv || 1);
+  document.getElementById("plaque-face").innerHTML = CHAR.drawChar(s.id, "happy");
+  document.getElementById("plaque-name").textContent = `${c.animal || ""} ${c.rank || ""}`;
+  document.getElementById("plaque-sub").textContent = `${s.month}월 ${s.count}건 · Lv.${info.lv || 1}`;
+}
+document.getElementById("m-star").onclick = () => { if (DATA) PROP.star(); };
+
+// ---------- 밤 10시 모드 ----------
+function nightLevel(){
+  if (Q.has("night")) return 1;
+  if (Q.has("day")) return 0;
+  const t = kstNow(), h = t.getHours() + t.getMinutes() / 60;
+  if (h >= 22 || h < 5) return 1;            // 텐피엠
+  if (h >= 19.5) return (h - 19.5) / 2.5 * .55;   // 저녁: 서서히 어두워짐
+  if (h < 6) return 1 - (h - 5);             // 새벽: 서서히 밝아짐
+  return 0;
+}
+function drawNightGlow(){
+  const g = document.getElementById("nightglow"); let h = "";
+  for (const id in DESKS){ const [x, y] = DESKS[id];
+    h += `<circle class="glow flicker" cx="${x + 92}" cy="${y + 30}" r="70" fill="url(#lampg)"/><ellipse class="glow" cx="${x + 55}" cy="${y + 22}" rx="40" ry="28" fill="url(#scrg)"/>`;
+  }
+  [[895, 455, 140], [565, 452, 90], [690, 640, 80], [445, 630, 110], [1095, 650, 70]].forEach(([x, y, r]) => h += `<circle class="glow" cx="${x}" cy="${y}" r="${r}" fill="url(#lampg)"/>`);
+  [[140, 28, 90], [985, 28, 70], [1115, 28, 70]].forEach(([x, y, r]) => h += `<ellipse class="glow" cx="${x}" cy="${y + 30}" rx="${r}" ry="40" fill="url(#scrg)" opacity=".5"/>`);
+  g.innerHTML = h;
+}
+function paintNight(){
+  const k = nightLevel(), fx = document.getElementById("nightfx");
+  fx.setAttribute("opacity", k > 0 ? 1 : 0);
+  document.getElementById("nightdark").setAttribute("opacity", (.66 * k).toFixed(2));
+  document.getElementById("nightglow").setAttribute("opacity", Math.min(1, k * 1.3).toFixed(2));
+  document.body.classList.toggle("night", k >= 1);
+  document.querySelectorAll(".lampshade").forEach(n => n.setAttribute("fill", k > .2 ? "#fbbf24" : "#9ca3af"));
+  const was = paintNight.on, on = k >= 1; paintNight.on = on;
+  if (on && was === false || on && was === undefined && Q.has("night")){        // 22:00 되는 순간 (또는 ?night 미리보기)
+    const sign = document.getElementById("nightsign"); sign.setAttribute("opacity", 1); setTimeout(() => sign.setAttribute("opacity", 0), 5000);
+    setTimeout(() => Object.values(people).forEach((p, i) => setTimeout(() => p.say(pick(["텐피엠이다!","두 번째 출근 🌙","야근 아니고 부업이요","불 켜!"])), i * 150)), 2500);
+  } else if (on && was === undefined){
+    const sign = document.getElementById("nightsign"); sign.setAttribute("opacity", 1); setTimeout(() => sign.setAttribute("opacity", 0), 3500);
+  }
+}
+
 // ---------- 소품 누르면 반응 ----------
 function info(title, html){
   document.getElementById("pbody").innerHTML = `<b>${title}</b>${html}`;
@@ -555,6 +776,10 @@ const PROP = {
     const p = nearestIdle(783, 716)[0]; if (p) errand(p, SPOTS.water, "꼴깍꼴깍"); },
   snack(){ const st = document.getElementById("snacktext"); st.textContent = "🍩🍪🍰🍫"; setTimeout(() => st.textContent = "🍩🍪", 7000);
     nearestIdle(1095, 712, 3).forEach((p, i) => errand(p, [1060 + i*30, 712], pick(["간식이다!","사장님 최고!","냠냠"]), "excited")); },
+  star(){ const s = DATA.star; if (!s) return; const c = CHAR.TEAM[s.id] || {};
+    const top = DATA.staff.slice().sort((a, b) => (b.xp || 0) - (a.xp || 0)).slice(0, 5);
+    info(`🏆 ${s.month}월 이달의 직원`, `<p><b style="font-size:14px">${esc(c.animal || "")} ${esc(c.rank || "")} · ${esc(s.name)}</b> — ${s.month}월에 일한 기록 ${s.count}건</p><ul>${top.map((x, i) => `<li><span>${i + 1}위</span><i>Lv.${x.lv}</i>${esc(x.name)} · ${x.xp}건</li>`).join("")}</ul><p>일한 기록(올린 글·점검·집계 등)이 쌓이면 레벨이 올라요.</p>`);
+    const p = people[s.id]; if (p){ p.say("제가 이달의 직원! 👑"); p.faceTmp = "excited"; p.faceUntil = Date.now() + 2500; } },
   plant(e){ const t = e.currentTarget; t.classList.remove("grow"); void t.getBBox(); t.classList.add("grow"); setTimeout(() => t.classList.remove("grow"), 700);
     const b = t.getBBox(); puff(b.x + 8, b.y, "💦 쑥쑥"); },
 };
@@ -566,7 +791,8 @@ document.getElementById("clock").addEventListener("click", () => {
 });
 document.getElementById("scene").addEventListener("click", () => document.getElementById("panel").classList.remove("show"));
 paintSky(); setInterval(paintSky, 60000);
-drawDesks(); tick(); setInterval(tick, 10000);
+drawDesks(); drawNightGlow(); paintNight(); setInterval(paintNight, 30000);
+tick(); setInterval(tick, 10000);
 load(); setInterval(load, 120000);
 let last = performance.now(), lastOrder = "";
 function loop(now){
