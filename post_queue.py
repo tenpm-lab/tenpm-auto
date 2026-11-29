@@ -252,11 +252,12 @@ def parse_file(path):
         add = "\n\n써본 거 전부 모아둔 곳 👉 " + HUB_URL
         if "coupang.com" in last["text"] and len(last["text"]) + len(add) <= 500:
             last["text"] += add
-    # 광고 표시는 본문 첫 줄 (광고) 하나 + 이어쓰기 맨 끝 수수료 문장 하나만 (11/29 Ssuii: "그냥 본문에 (광고) 넣었으면 됐지 뭘… 중복으로 너무 많아")
+    # 광고 표시는 링크 댓글 맨 앞 [광고] + 맨 끝 수수료 문장 하나 (11/29 Ssuii: "본문에 광고 넣는 사람이 없어" — 다른 쿠파스 계정들처럼)
     DISC = "이 포스팅은 쿠팡 파트너스 활동의 일환으로"
-    if "(광고)" in parts[0]["text"] and len(parts) > 1:
-        parts[0]["text"] = "\n".join(l for l in parts[0]["text"].split("\n") if DISC not in l)
-        parts[0]["text"] = re.sub(r"\n{3,}", "\n\n", parts[0]["text"]).strip()
+    if len(parts) > 1 and any("link.coupang.com" in p["text"] for p in parts[1:]):
+        t0 = "\n".join(l for l in parts[0]["text"].split("\n") if DISC not in l)
+        t0 = re.sub(r"\s*[\(\[]광고[\)\]]", "", t0)
+        parts[0]["text"] = re.sub(r"\n{3,}", "\n\n", t0).strip()
         seen_disc = False
         for p in reversed(parts[1:]):
             keep = []
@@ -267,6 +268,10 @@ def parse_file(path):
                     seen_disc = True
                 keep.append(l)
             p["text"] = re.sub(r"\n{3,}", "\n\n", "\n".join(reversed(keep))).strip()
+        first_link = next(p for p in parts[1:] if "link.coupang.com" in p["text"])
+        if not first_link["text"].startswith("[광고]"):
+            first_link["text"] = "[광고] " + first_link["text"]
+        return parts
     # 쿠팡 링크 글: 본문 끝에 '링크는 이어쓰기에' 안내 (11/21 클릭 0 → 링크가 있는 줄 모르는 문제)
     if len(parts) > 1 and "(광고)" in parts[0]["text"] and "👇" not in parts[0]["text"] \
             and any("link.coupang.com" in p["text"] for p in parts[1:]):
