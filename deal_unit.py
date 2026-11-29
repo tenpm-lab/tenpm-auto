@@ -7,7 +7,7 @@
 '보통(중간값)보다 몇 % 싼지'를 첫 줄에 넣는다. 숫자는 전부 API 가격 그대로.
 원본 응답·긴 링크(AF 코드)는 저장하지 않는다.
 """
-import datetime, glob, json, os, re, statistics, sys, urllib.parse, urllib.request, zlib
+import datetime, glob, json, os, random, re, statistics, sys, urllib.parse, urllib.request, zlib
 LAST_NAME = ""
 MORE = []  # save_image 가 고른 2·3번 사진 (다른 상품)
 SHEET = None  # imgtest 때만 후보 사진 모음
@@ -370,7 +370,11 @@ def links():
     # 글 쓰는 Claude(주간 점검)가 보는 안내. 프롬프트를 안 고쳐도 여기서 읽힘
     out["_글쓰기_안내"] = ("images 가 있으면 '사진:' 줄에 images 를 그대로 (넘겨보기). 본문은 '넘겨서 골라봐' 식으로 비교, "
                        "이어 쓰기에 '1번 👉 item_link', '2번 👉 more[0].item_link', '3번 👉 more[1].item_link' 순서대로. "
-                       "사진 순서 = 번호 순서. 각 상품 이름은 item_name 으로 확인해서 사실만 쓸 것. images 없으면 image 1장 + item_link.")
+                       "사진 순서 = 번호 순서. 각 상품 이름은 item_name 으로 확인해서 사실만 쓸 것. images 없으면 image 1장 + item_link. "
+                       "광고 표시는 첫 줄 끝 '(광고)' 하나와 이어쓰기 맨 끝 수수료 문장 하나만 — 본문에 수수료 문장 넣지 말 것 (11/29 Ssuii: 중복으로 너무 많아). "
+                       "재미있게 (11/29 Ssuii: '글도 너무 재미없게써'): 친구한테 톡하듯 반말, 첫 줄은 감탄·반전·공감 한 방 "
+                       "('이거 보고 웃음 터짐 ㅋㅋ', '이게 아직도 1위라고?', '겨울마다 이거 없으면 못 삼'), 설명은 2~3줄로 짧게, 드립 한 줄 환영. "
+                       "단 써봤다는 말·지어낸 사실·확인 안 된 숫자는 금지.")
     json.dump(out, open(os.path.join(HERE, "curate", "links.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
@@ -599,13 +603,14 @@ def top5_one(stamp, kw, label, topic):
     cover.save(os.path.join(HERE, "images", "deal", f"{tag}_0.jpg"), quality=90)
     photos.insert(0, f"deal/{tag}_0.jpg")
     now = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
-    body = [f"주제: {topic}", "사진: " + ", ".join(photos),
-            f"쿠팡 {label} TOP 5 (광고)",
-            "(이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.)", ""]
+    hooks = [f"쿠팡에서 {label} 제일 잘 나가는 5개 (광고)", f"요즘 쿠팡 {label} 순위 이렇게 됨 ㅋㅋ (광고)",
+             f"쿠팡 {label} 1위 보고 고개 끄덕임 (광고)", f"{label} 뭐 살지 고민이면 이거 봐 (광고)"]
+    ends = ["너 최애는 몇 위임?", "여기 없는 진짜 맛집 있으면 댓글로 ㄱㄱ", "몇 개나 먹어봄? 솔직하게 ㅋㅋ"] if topic in ("간식추천", "먹거리") \
+        else ["너는 몇 번 씀?", "여기 없는 꿀템 있으면 댓글로 ㄱㄱ"]
+    body = [f"주제: {topic}", "사진: " + ", ".join(photos), random.choice(hooks), ""]
     body += lines
-    body += ["", "넘겨서 하나씩 봐봐", "몇 개나 먹어봄?" if topic in ("간식추천", "먹거리") else "몇 개나 써봄?",
-             "---"] + links_ + ["", f"쿠팡에서 '{kw}' 검색했을 때 맨 위 5개 ({now:%m/%d} 기준, 같은 상품 맛·용량 다른 건 하나만)",
-             "가격·후기는 링크에서 확인!", "", "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."]
+    body += ["", random.choice(ends), "---"] + links_ + ["", f"(쿠팡 '{kw}' 검색 상위 5개 · {now:%m/%d} 기준)", "",
+             "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."]
     open(fn, "w", encoding="utf-8").write("\n".join(body) + "\n")
     with open(LOG, "a", encoding="utf-8") as w:
         w.write(f"{now:%Y-%m-%d} | top5 | {kw} | ssageitem01 | {os.path.basename(fn)}\n")
