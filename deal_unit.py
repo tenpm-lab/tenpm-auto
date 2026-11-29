@@ -381,6 +381,9 @@ def text_words(im):
     return n
 
 
+SUB_NOW = "ssagesave01"  # links() 가 줄마다 바꿈
+
+
 def save_image(key, tag):
     """'싸게 사는 법' 글용 사진 + 그 상품 링크: 쿠팡 검색(품목 대용량) 상위 중 가정용 상품 하나.
     사진은 글자·가격 없이 정사각형으로 images/deal/<tag>.jpg. 반환 (사진경로, 상품 짧은 링크)"""
@@ -456,9 +459,9 @@ def save_image(key, tag):
             bg = Image.new("RGB", (side, side), "white")
             bg.paste(xim, ((side - w) // 2, (side - h) // 2))
             bg.resize((1080, 1080)).save(os.path.join(HERE, "images", "deal", f"{tag}_{j}.jpg"), quality=90)
-            MORE.append({"image": f"deal/{tag}_{j}.jpg", "item_link": link(str(x["productId"]), "ssagesave01"),
+            MORE.append({"image": f"deal/{tag}_{j}.jpg", "item_link": link(str(x["productId"]), SUB_NOW),
                          "item_name": str(x.get("productName", ""))[:60]})
-        return f"deal/{tag}.jpg", link(str(it["productId"]), "ssagesave01")
+        return f"deal/{tag}.jpg", link(str(it["productId"]), SUB_NOW)
     except Exception as e:
         print("사진 실패", key, str(e)[:80])
         return None, None
@@ -471,11 +474,16 @@ def links():
     for n, line in enumerate(open(os.path.join(HERE, "deal", "links.txt"), encoding="utf-8").read().splitlines()):
         if "|" not in line:
             continue
-        key, url = [x.strip() for x in line.split("|", 1)]
+        parts = [x.strip() for x in line.split("|")]
+        key, url = parts[0], parts[1]
+        # 셋째 칸에 채널 아이디 (등록된 것만: 신기한 물건 ssageitem01 / 계절템 ssagesave01). 없거나 다른 값이면 ssagesave01
+        sub = parts[2] if len(parts) > 2 and parts[2] in ("ssagesave01", "ssageitem01") else "ssagesave01"
+        global SUB_NOW
+        SUB_NOW = sub
         try:
-            res = call("POST", f"{BASE}/deeplink", body={"coupangUrls": [url], "subId": "ssagesave01"})
+            res = call("POST", f"{BASE}/deeplink", body={"coupangUrls": [url], "subId": sub})
             d = items(res)
-            out[key] = {"link": d[0].get("shortenUrl") if d else None, "subId": "ssagesave01"}
+            out[key] = {"link": d[0].get("shortenUrl") if d else None, "subId": sub}
             img, item = save_image(key, f"sv{now:%m%d}_{zlib.crc32(key.encode()) % 100000:05d}")
             if img:
                 out[key]["image"] = img
