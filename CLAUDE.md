@@ -40,7 +40,7 @@
   - 올린 글은 posts/done, 기록은 posts/posted_log.txt. 보류는 posts/hold.
 - 15분마다 도는 것(.github/workflows/post.yml): post_queue.py, autoreply.py, kit_reply.py, follower_log.py, office/status.py
 - 통계: stats/ (followers.csv, posts.csv 등)
-- AI 사무실 페이지: docs/office/ (11/29 추가: 위쪽 미션 현황판·팔로워 그래프·늘면 박수, 직원 레벨·이달의 직원(office/status.py가 일한 기록 개수로 계산), 밤 10시 모드. 미리보기 주소 뒤에 ?night ?clap ?lvup)
+- AI 사무실 페이지: docs/office/ (11/29 아이소메트릭으로 새로 그림: 평면 좌표는 그대로, iso()로 기울여 그림. buildWorld()가 방·가구, drawDesks()가 책상. 방별 색·캐릭터 외곽선·알약 이름표. 같은 날 추가: 위쪽 미션 현황판·팔로워 그래프·늘면 박수, 직원 레벨·이달의 직원(office/status.py가 일한 기록 개수로 계산), 밤 10시 모드. 미리보기 주소 뒤에 ?night ?clap ?lvup)
 - AI 사무실 키트: kit/template, 공개 템플릿 저장소 tenpm-lab/ai-office-kit
 - 키트 신청 자동 답글: kit_reply.py. kit/open_post.txt(신청 글 주소), kit/beta_link.txt(1차 링크), kit/beta2_link.txt(2차 링크)를 채우면 링크를 나눠준다.
 - 노션: 허브 "tenpm.lab 가이드북" 4257e8b54dba80fe8208d10dc2c42b55, 가이드 "나만의 AI 사무실 만들기" 4257e8b54dba816a98ccc7d7399dc896
