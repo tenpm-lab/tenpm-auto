@@ -141,42 +141,30 @@ def won(x):
 
 
 def make_image(d, out):
-    """가격표만 크게 — 상품은 숨겨서 '뭐가 이렇게 싼데?' 하고 들어오게 (11/29 Ssuii: '뭐가 50프로나 싼건데? 하면서 들어가본다고')
-    쿠팡 로고·배지·화면을 흉내 내지 않는 우리 가격 비교표. 상품 사진은 out 이름 + '_p.jpg' 로 따로 저장(두 번째 장)."""
+    """옵션 가격표 모양 카드 하나만, 설명 글씨 없이 (11/29 Ssuii: '사진에 설명 막 넣지말고 … 저것처럼')
+    쿠팡 로고·배지는 넣지 않음. 상품 사진은 out 이름 + '_p.jpg' 로 따로 저장(두 번째 장)."""
     from PIL import Image, ImageDraw
-    W = 1080
-    im = Image.new("RGB", (W, W), "#f4f4f5")
+    W, H = 1170, 340
+    im = Image.new("RGB", (W, H), "white")
     dr = ImageDraw.Draw(im)
-    save = round(d["med"]) - d["price"]
-    q = qty_text(d["q"], d["unit"])
     if d.get("mode") == "bundle":
-        dr.text((W // 2, 150), f"{d['c2']}개 사면 {d['pct']}% 이득", font=_font(100), fill="#e53935", anchor="mm")
-        dr.text((W // 2, 260), "정체는 넘겨서 →", font=_font(48), fill="#555", anchor="mm")
-        dr.rounded_rectangle((60, 360, 1020, 900), 48, fill="white")
-        dr.ellipse((120, 440, 175, 495), outline="#c8c8c8", width=5)
-        dr.text((205, 467), f"{d['c1']}개", font=_font(56), fill="#333", anchor="lm")
-        dr.text((480, 467), f"{d['p1']:,}원", font=_font(64), fill="#333", anchor="lm")
-        dr.line((120, 575, 960, 575), fill="#e5e5e5", width=3)
-        dr.ellipse((120, 640, 175, 695), fill="#3b6cf6"); dr.ellipse((135, 655, 160, 680), fill="white")
-        dr.text((205, 667), f"{d['c2']}개", font=_font(60), fill="#3b6cf6", anchor="lm")
-        dr.text((480, 667), f"{d['price']:,}원", font=_font(72), fill="#111", anchor="lm")
-        dr.text((480, 790), f"{d['c2']}개 사면 {d['save']:,}원 절약", font=_font(52), fill="#16a34a", anchor="lm")
-        dr.text((W // 2, 985), f"같은 상품 {d['c1']}개짜리 가격 × {d['c2'] // d['c1'] if d['c2'] % d['c1'] == 0 else round(d['c2'] / d['c1'], 1)}배와 비교", font=_font(34), fill="#888", anchor="mm")
+        r1, p1, r2, p2 = f"{d['c1']}개", f"{d['p1']:,}원", f"{d['c2']}개", f"{d['price']:,}원"
+        g = f"{d['c2']}개 사면 {d['save']:,}원 절약"
     else:
-        dr.text((W // 2, 150), f"{d['pct']}% 싸게 뜸", font=_font(110), fill="#e53935", anchor="mm")
-        dr.text((W // 2, 260), "정체는 넘겨서 →", font=_font(48), fill="#555", anchor="mm")
-        dr.rounded_rectangle((60, 360, 1020, 900), 48, fill="white")
-        dr.ellipse((120, 440, 175, 495), outline="#c8c8c8", width=5)
-        dr.text((205, 467), "보통 이 양", font=_font(50), fill="#333", anchor="lm")
-        t = f"{round(d['med']):,}원"; dr.text((560, 467), t, font=_font(60), fill="#9a9a9a", anchor="lm")
-        w = dr.textlength(t, font=_font(60)); dr.line((560, 470, 560 + w, 470), fill="#9a9a9a", width=6)
-        dr.line((120, 575, 960, 575), fill="#e5e5e5", width=3)
-        dr.ellipse((120, 640, 175, 695), fill="#3b6cf6"); dr.ellipse((135, 655, 160, 680), fill="white")
-        dr.text((205, 667), "지금", font=_font(56), fill="#3b6cf6", anchor="lm")
-        dr.text((560, 667), f"{d['price']:,}원", font=_font(72), fill="#111", anchor="lm")
-        dr.text((560, 790), f"{save:,}원 절약", font=_font(56), fill="#16a34a", anchor="lm")
-        dr.text((W // 2, 985), f"{q} 기준 · 같은 양 평균 가격과 비교", font=_font(34), fill="#888", anchor="mm")
-    im.save(out, quality=92)
+        q = qty_text(d["q"], d["unit"])
+        r1, p1, r2, p2 = "평균", f"{round(d['med']):,}원", q, f"{d['price']:,}원"
+        g = f"{round(d['med']) - d['price']:,}원 절약"
+    dr.ellipse((60, 58, 112, 110), outline="#cfcfcf", width=4); dr.ellipse((76, 74, 96, 94), fill="#e5e5e5")
+    dr.text((160, 84), r1, font=_font(46), fill="#222", anchor="lm")
+    dr.text((380, 84), p1, font=_font(50), fill="#222", anchor="lm")
+    dr.line((60, 150, 1110, 150), fill="#e5e5e5", width=3)
+    dr.ellipse((60, 205, 112, 257), fill="#3b6cf6"); dr.ellipse((75, 220, 97, 242), fill="white")
+    dr.text((160, 231), r2, font=_font(50), fill="#3b6cf6", anchor="lm")
+    dr.text((380, 200), p2, font=_font(52), fill="#222", anchor="lm")
+    dr.text((380, 276), g, font=_font(42), fill="#16a34a", anchor="lm")
+    mask = Image.new("L", (W, H), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, W, H), 56, fill=255)
+    out_im = Image.new("RGB", (W, H), "#101010"); out_im.paste(im, (0, 0), mask)
+    out_im.save(out, quality=92)
     try:
         import io
         req = urllib.request.Request(d["img"], headers={"User-Agent": "Mozilla/5.0"})
