@@ -307,6 +307,23 @@ def queue_files():
     return sorted(f for f in os.listdir(QUEUE) if f.endswith(".txt"))
 
 
+MISSION_START = (2026, 12, 1)
+
+
+def live_numbers():
+    out = {}
+    try:
+        f = os.path.join(HERE, "stats", "followers.csv")
+        last = [l for l in open(f, encoding="utf-8").read().splitlines() if l.strip()][-1]
+        out["팔로워"] = last.split(",")[-1].strip()
+    except Exception:
+        pass
+    import datetime as _d
+    today = (_d.datetime.utcnow() + _d.timedelta(hours=9)).date()
+    out["미션일차"] = str((today - _d.date(*MISSION_START)).days + 1)
+    return out
+
+
 def post_link(token, key):
     """올린 기록에서 파일 이름에 _key 가 들어간 글을 찾아 쓰레드 주소를 돌려줌"""
     if not os.path.exists(LOG):
@@ -378,6 +395,11 @@ def run():
             continue
         parts = parse_file(path)
         problems = check_parts(name, parts)
+        # {팔로워} → 지금 팔로워 수, {미션일차} → 팔로워 1,000명 미션 며칠째 (12/1 = 1일째) (11/29~)
+        live = live_numbers()
+        for p in parts:
+            for k, v in live.items():
+                p["text"] = p["text"].replace("{" + k + "}", v)
         # {링크:이름} → 이미 올린 글(파일 이름에 _이름 포함)의 주소로 바꿔 넣음 (목차 글용, 11/27~)
         for p in parts:
             for key in re.findall(r"\{링크:([^}]+)\}", p["text"]):

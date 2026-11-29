@@ -152,7 +152,7 @@ footer a{color:var(--sub)}
       <!-- 목표 배너 -->
       <g class="prop" data-prop="goal" transform="translate(650,8)">
         <rect width="262" height="40" rx="7" fill="#2e2620" stroke="#f5b940" stroke-opacity=".6" stroke-width="2"/>
-        <text x="10" y="17" font-size="11" font-weight="800" fill="#f5d38a" font-family="Pretendard,sans-serif">🎯 팔로워 100명</text>
+        <text x="10" y="17" font-size="11" font-weight="800" fill="#f5d38a" font-family="Pretendard,sans-serif">🎯 미션 1,000명</text>
         <rect x="104" y="8" width="110" height="10" rx="5" fill="#15110e"/><rect id="gfol" x="104" y="8" width="0" height="10" rx="5" fill="#f5b940"/>
         <text id="gfolt" x="220" y="17" font-size="10.5" font-weight="800" fill="#f4f1ea" font-family="Pretendard,sans-serif">-</text>
         <text x="10" y="34" font-size="11" font-weight="800" fill="#f5d38a" font-family="Pretendard,sans-serif">💰 첫 수익</text>
@@ -499,9 +499,9 @@ function paintSky(){
 function setWall(t){
   const msg = `📢 오늘 올린 글 ${t.today ?? 0}개   ·   팔로워 ${t.followers}명   ·   쿠팡 클릭 ${t.clicks}번   ·   수익 ${(t.earn||0).toLocaleString()}원   ·   다음 게시 ${t.next || "-"}   ·   부계정 예약 ${t.deal_queue ?? 0}개   ·   `;
   const tk = document.getElementById("ticker"); tk.textContent = msg + msg;
-  const fol = Math.min(1, (+t.followers || 0) / 100);
+  const fol = Math.min(1, (+t.followers || 0) / 1000);
   document.getElementById("gfol").setAttribute("width", 110 * fol);
-  document.getElementById("gfolt").textContent = `${t.followers}/100`;
+  document.getElementById("gfolt").textContent = `${t.followers}/1000`;
   document.getElementById("gearn").setAttribute("width", t.earn > 0 ? 110 : 0);
   document.getElementById("gearnt").textContent = `${(t.earn||0).toLocaleString()}원`;
 }
@@ -539,7 +539,7 @@ const PROP = {
   ticker(){ const t = DATA.top;
     info("📢 오늘의 현황", `<ul><li><span>${t.today}개</span>오늘 올린 글 (두 계정)</li><li><span>${t.posts_total}개</span>지금까지 올린 글</li><li><span>${t.followers}명</span>본계정 팔로워</li><li><span>${t.clicks}번</span>쿠팡 클릭 (누적)</li><li><span>${(t.earn||0).toLocaleString()}원</span>쿠팡 수익 (누적)</li></ul>`); },
   goal(){ const t = DATA.top;
-    info("🎯 목표", `<ul><li><span>${t.followers}/100</span>본계정 팔로워 100명</li><li><span>${(t.earn||0).toLocaleString()}원</span>첫 수익 1원</li></ul><p>${t.earn > 0 ? "첫 수익 달성! 🎉" : "첫 수익이 생기면 사무실에서 축하 파티가 열려요 🎉"}</p>`); },
+    info("🎯 목표", `<ul><li><span>${t.followers}/1,000</span>미션: 12/1부터 30일 안에 팔로워 1,000명 (${Math.max(1, Math.floor((Date.now() - new Date("2026-12-01T00:00:00+09:00")) / 864e5) + 1)}일째)</li><li><span>${(t.earn||0).toLocaleString()}원</span>첫 수익 1원</li></ul><p>${t.earn > 0 ? "첫 수익 달성! 🎉" : "첫 수익이 생기면 사무실에서 축하 파티가 열려요 🎉"}</p>`); },
   window(){ const h = kstNow().getHours();
     info("🪟 창밖", `<p>지금 한국 시간 ${String(h).padStart(2,"0")}시 · ${h >= 22 || h < 5 ? "텐피엠 시간! 두 번째 출근 🌙" : h >= 17 ? "퇴근길 노을" : "낮 근무 중"}</p><p>밤 10시엔 달이 떠요.</p>`);
     nearestIdle(300, 80, 2).forEach(p => p.say(pick(["바람 좋다~","하늘 예쁘다","창밖 구경 중"]))); },
