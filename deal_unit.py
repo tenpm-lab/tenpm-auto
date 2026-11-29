@@ -109,34 +109,36 @@ def won(x):
 
 
 def make_image(d, out):
-    """쿠팡 옵션 가격표처럼 생긴 카드 (11/29 Ssuii: 보내준 '2개 사면 4,660원 절약' 글 형식)"""
+    """가격표만 크게 — 상품은 숨겨서 '뭐가 이렇게 싼데?' 하고 들어오게 (11/29 Ssuii: '뭐가 50프로나 싼건데? 하면서 들어가본다고')
+    쿠팡 로고·배지·화면을 흉내 내지 않는 우리 가격 비교표. 상품 사진은 out 이름 + '_p.jpg' 로 따로 저장(두 번째 장)."""
     from PIL import Image, ImageDraw
-    W, H = 1080, 1080
-    im = Image.new("RGB", (W, H), "#111111")
-    try:
-        req = urllib.request.Request(d["img"], headers={"User-Agent": "Mozilla/5.0"})
-        import io
-        ph = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())).convert("RGB")
-        side = max(ph.size); bg = Image.new("RGB", (side, side), "white"); bg.paste(ph, ((side - ph.size[0]) // 2, (side - ph.size[1]) // 2))
-        im.paste(bg.resize((560, 560)), (260, 40))
-    except Exception:
-        pass
+    W = 1080
+    im = Image.new("RGB", (W, W), "#f4f4f5")
     dr = ImageDraw.Draw(im)
-    dr.rounded_rectangle((50, 630, 1030, 1040), 44, fill="white")
     save = round(d["med"]) - d["price"]
     q = qty_text(d["q"], d["unit"])
-    dr.ellipse((100, 690, 150, 740), outline="#c8c8c8", width=5)
-    dr.text((180, 715), "보통 이 양", font=_font(46), fill="#333", anchor="lm")
-    dr.text((520, 715), f"{round(d['med']):,}원", font=_font(56), fill="#999", anchor="lm")
-    w = dr.textlength(f"{round(d['med']):,}원", font=_font(56)); dr.line((520, 718, 520 + w, 718), fill="#999", width=5)
-    dr.line((100, 800, 980, 800), fill="#e5e5e5", width=3)
-    dr.ellipse((100, 845, 150, 895), fill="#3b6cf6"); dr.ellipse((114, 859, 136, 881), fill="white")
-    dr.text((180, 870), "지금", font=_font(52), fill="#3b6cf6", anchor="lm")
-    dr.text((520, 870), f"{d['price']:,}원", font=_font(64), fill="#111", anchor="lm")
-    dr.text((520, 960), f"{save:,}원 절약 ({q})", font=_font(46), fill="#16a34a", anchor="lm")
-    dr.rounded_rectangle((70, 40, 250, 110), 20, fill="#e53935")
-    dr.text((160, 75), f"-{d['pct']}%", font=_font(48), fill="white", anchor="mm")
-    im.save(out, quality=90)
+    dr.text((W // 2, 150), f"{d['pct']}% 싸게 뜸", font=_font(110), fill="#e53935", anchor="mm")
+    dr.text((W // 2, 260), "정체는 넘겨서 →", font=_font(48), fill="#555", anchor="mm")
+    dr.rounded_rectangle((60, 360, 1020, 900), 48, fill="white")
+    dr.ellipse((120, 440, 175, 495), outline="#c8c8c8", width=5)
+    dr.text((205, 467), "보통 이 양", font=_font(50), fill="#333", anchor="lm")
+    t = f"{round(d['med']):,}원"; dr.text((560, 467), t, font=_font(60), fill="#9a9a9a", anchor="lm")
+    w = dr.textlength(t, font=_font(60)); dr.line((560, 470, 560 + w, 470), fill="#9a9a9a", width=6)
+    dr.line((120, 575, 960, 575), fill="#e5e5e5", width=3)
+    dr.ellipse((120, 640, 175, 695), fill="#3b6cf6"); dr.ellipse((135, 655, 160, 680), fill="white")
+    dr.text((205, 667), "지금", font=_font(56), fill="#3b6cf6", anchor="lm")
+    dr.text((560, 667), f"{d['price']:,}원", font=_font(72), fill="#111", anchor="lm")
+    dr.text((560, 790), f"{save:,}원 절약", font=_font(56), fill="#16a34a", anchor="lm")
+    dr.text((W // 2, 985), f"{q} 기준 · 같은 양 평균 가격과 비교", font=_font(34), fill="#888", anchor="mm")
+    im.save(out, quality=92)
+    try:
+        import io
+        req = urllib.request.Request(d["img"], headers={"User-Agent": "Mozilla/5.0"})
+        ph = Image.open(io.BytesIO(urllib.request.urlopen(req, timeout=30).read())).convert("RGB")
+        side = max(ph.size); bg = Image.new("RGB", (side, side), "white"); bg.paste(ph, ((side - ph.size[0]) // 2, (side - ph.size[1]) // 2))
+        bg.resize((1080, 1080)).save(out.rsplit(".", 1)[0] + "_p.jpg", quality=90)
+    except Exception:
+        pass
 
 
 def link(pid, sub):
@@ -150,13 +152,14 @@ def text(d, lk, photo, now, variant):
     """할인 글 — 급하게, 이름은 숨김 (11/29 Ssuii 형식: '쿠팡 가격 미쳤어!!!! 2개2개2개2개 지금이야!!!!!!')"""
     save = round(d["med"]) - d["price"]
     kw = d["kw"].split()[-1]
-    first = [f"쿠팡 {kw} 가격 미쳤음!!!!", f"{kw} 쟁일 사람 지금이야!!!!", f"헐 {kw} 이 가격 실화?!", f"{kw} 떨어진 집 당장 와!!!"][variant % 4]
+    first = [f"쿠팡에서 {d['pct']}% 싸게 뜬 거 발견!!!!", f"이게 지금 {d['pct']}% 싸다고?!", f"매달 사는 건데 지금 {d['pct']}% 쌈!!!!", "쿠팡 가격 미쳤음!!!!"][variant % 4]
     body = [
         "주제: 살림꿀팁",
-        f"사진: {photo}",
+        f"사진: {photo}, {photo.rsplit('.', 1)[0]}_p.jpg",
         first,
         "",
         f"같은 양 평균보다 {save:,}원 쌈",
+        "뭔지는 넘겨보면 앎 ㅋㅋ",
         "가격 언제 돌아갈지 모름",
         "",
         "지금지금지금!!!!!! 👇",
