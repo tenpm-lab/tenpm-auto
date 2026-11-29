@@ -32,6 +32,11 @@ KW = {
     "건전지":     ("개", r"(\d+)\s*(?:개|입)", 1, (100, 3000)),
 }
 ORDER = list(KW)
+# 묶음 할인 찾기용 (1개·2개짜리가 같이 검색되기 쉬운 생필품) — 하루 최대 6번만 검색
+BUNDLE_KW = ["섬유탈취제", "샴푸 대용량", "바디워시", "치약", "칫솔", "주방세제", "세탁세제", "섬유유연제", "핸드워시",
+             "물티슈", "키친타월", "롤휴지", "생수 2L", "탄산수", "커피믹스", "캡슐커피", "즉석밥", "컵라면",
+             "참치캔", "스팸", "김", "견과류", "단백질바", "비타민", "고양이 모래", "강아지 배변패드",
+             "지퍼백", "위생장갑", "쓰레기봉투", "건전지", "핫팩", "마스크", "면봉", "화장솜"]
 
 
 def items(res):
@@ -230,12 +235,16 @@ def run(n, dest_dir, hhmm=None):
     start = now.timetuple().tm_yday * 2 + (1 if hhmm and hhmm >= "1700" else 0)
     recent = used_recent()
     made, notes = 0, []
-    for i in range(len(ORDER)):
+    tries = [("b", BUNDLE_KW[(start * 3 + k) % len(BUNDLE_KW)]) for k in range(6)] + [("a", ORDER[(start + i) % len(ORDER)]) for i in range(len(ORDER))]
+    for mode, kw in tries:
         if made >= n:
             break
-        kw = ORDER[(start + i) % len(ORDER)]
         try:
-            d, why = pick(kw)
+            if mode == "b":
+                got = items(call("GET", f"{BASE}/products/search", "keyword=" + urllib.parse.quote(kw) + "&limit=10&subId=deal"))
+                d = bundle(got, kw); why = f"{kw}: 묶음 할인 없음" if not d else "ok"
+            else:
+                d, why = pick(kw)
         except Exception as e:
             d, why = None, f"{kw}: {str(e)[:60]}"
         if not d or d["pid"] in recent:
