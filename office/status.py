@@ -68,7 +68,7 @@ def main():
                     did=lp or "아직 기록 없음", note=(nq[0] if nq else "예약 글 없음"), count=f"오늘 {today}개 · 대기 {nq[1] if nq else 0}개"))
     lp2, today2 = last_post(p("posts", "deal", "posted_log.txt"))
     nq2 = next_in_queue("posts/deal/queue")
-    emp.append(dict(id="deal", name="부계정 점장", role="쿠팡 전용 계정 운영", wf="post.yml", when="15분마다",
+    emp.append(dict(id="deal", name="쿠팡 점장", role="쿠팡 글 운영", wf="post.yml", when="15분마다",
                     did=lp2 or "아직 기록 없음", note=(nq2[0] if nq2 else "예약 글 없음"), count=f"오늘 {today2}개 · 대기 {nq2[1] if nq2 else 0}개"))
     rep = lines(p("stats", "deal", "replied.txt"))
     emp.append(dict(id="reply", name="댓글 담당", role="링크 묻는 댓글에 답장", wf="post.yml", when="15분마다",
@@ -92,7 +92,7 @@ def main():
     wk = sorted(glob.glob(p("stats", "weekly", "*.md")))
     emp.append(dict(id="weekly", name="집계 담당", role="주간 숫자 정리", wf="weekly.yml", when="일요일 19:00",
                     did=(f"{os.path.basename(wk[-1])[5:10].replace('-', '/')} 주간 집계" if wk else "아직 기록 없음"), note="", count=""))
-    emp.append(dict(id="key", name="열쇠 담당", role="토큰 연장 (본계정·부계정)", wf="token.yml", when="매달 1일·15일",
+    emp.append(dict(id="key", name="열쇠 담당", role="토큰 연장", wf="token.yml", when="매달 1일·15일",
                     did="두 계정 열쇠 관리", note="", count=""))
     info = lines(p("posts", "info_log.txt"))
     last_plan = info[-1] if info else ""

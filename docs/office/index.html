@@ -645,7 +645,7 @@ function paintSky(){
   });
 }
 function setWall(t){
-  const msg = `📢 오늘 올린 글 ${t.today ?? 0}개   ·   팔로워 ${t.followers}명   ·   쿠팡 클릭 ${t.clicks}번   ·   수익 ${(t.earn||0).toLocaleString()}원   ·   다음 게시 ${t.next || "-"}   ·   부계정 예약 ${t.deal_queue ?? 0}개   ·   `;
+  const msg = `📢 오늘 올린 글 ${t.today ?? 0}개   ·   팔로워 ${t.followers}명   ·   쿠팡 클릭 ${t.clicks}번   ·   수익 ${(t.earn||0).toLocaleString()}원   ·   다음 게시 ${t.next || "-"}   ·   쿠팡 글 예약 ${t.deal_queue ?? 0}개   ·   `;
   const tk = document.getElementById("ticker"); tk.textContent = msg + msg;
   const fol = Math.min(1, (+t.followers || 0) / 1000);
   document.getElementById("gfol").setAttribute("width", 110 * fol);
@@ -803,7 +803,7 @@ const PROP = {
   board(){
     const pl = (DATA && DATA.plan) || [];
     info("📋 다음 계획 <small style='color:#9aa1b5'>본계정 예약 글</small>",
-      pl.length ? `<ul>${pl.map(x => `<li><span>${esc(x.when)}</span><i>${esc(x.kind)}</i>${esc(x.title)}</li>`).join("")}</ul><p>부계정 예약 글 ${DATA.top.deal_queue}개는 곰 과장이 따로 관리해요.</p>` : "<p>예약 글이 비었어요. 일요일에 판다 부장이 채워요.</p>");
+      pl.length ? `<ul>${pl.map(x => `<li><span>${esc(x.when)}</span><i>${esc(x.kind)}</i>${esc(x.title)}</li>`).join("")}</ul><p>쿠팡 글 예약 ${DATA.top.deal_queue}개는 곰 점장이 따로 관리해요.</p>` : "<p>예약 글이 비었어요. 일요일에 판다 부장이 채워요.</p>");
     const pd = people.editor || people.planner; if (pd) pd.say("다음 주도 빡세게!");
   },
   ticker(){ const t = DATA.top;
