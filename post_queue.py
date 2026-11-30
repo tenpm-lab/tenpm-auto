@@ -223,7 +223,55 @@ def due_time(filename):
 REPLY_TO = {}  # "답글: 글ID" 가 있으면 이미 올라간 그 글 아래 이어 쓰기로 올림 (11/27~)
 
 
+VOTE_DIR = os.path.join(PBASE, "vote")
+
+
+def vote_target(path):
+    """첫 줄이 '투표: 이름' 인 파일 → 이긴 쪽 글(posts/vote/이름_A.txt 또는 _B.txt)을 대신 올림 (11/30~)"""
+    try:
+        first = open(path, encoding="utf-8").readline().strip()
+    except OSError:
+        return path
+    if not first.startswith("투표:"):
+        return path
+    key = first.split(":", 1)[1].strip()
+    win = VOTES.get(key, ("A", 0, 0))[0]
+    return os.path.join(VOTE_DIR, f"{key}_{win}.txt")
+
+
+VOTES = {}   # 이름 -> (이긴 쪽, A 표, B 표)
+
+
+def count_votes(token, me_name, key):
+    """_이름 글에 달린 댓글에서 A/B 를 셈 (한 사람 한 표, 내 댓글 제외). 같으면 A."""
+    if key in VOTES:
+        return VOTES[key]
+    ids = []
+    if os.path.exists(LOG):
+        for l in open(LOG, encoding="utf-8"):
+            c = l.rstrip("\n").split("\t")
+            if len(c) >= 3 and f"_{key}" in c[1]:
+                ids = c[2].split(",")
+    votes = {}
+    for pid in ids[:1]:
+        try:
+            conv = call("GET", f"/{pid}/conversation", {"fields": "text,username", "limit": 100, "access_token": token}).get("data", [])
+        except RuntimeError:
+            conv = []
+        for c in conv:
+            who, t = c.get("username"), (c.get("text") or "").upper()
+            if not who or who == me_name or who in votes:
+                continue
+            a, b = bool(re.search(r"(^|[^A-Z])A([^A-Z]|$)", t)), bool(re.search(r"(^|[^A-Z])B([^A-Z]|$)", t))
+            if a != b:
+                votes[who] = "A" if a else "B"
+    na, nb = list(votes.values()).count("A"), list(votes.values()).count("B")
+    VOTES[key] = ("A" if na >= nb else "B", na, nb)
+    return VOTES[key]
+
+
 def parse_file(path):
+    path = vote_target(path)
     with open(path, encoding="utf-8") as f:
         raw = f.read().replace("\r\n", "\n")
     parts = []
@@ -393,8 +441,15 @@ def run():
             print(f"↷ {name} 이미 올라감 → 건너뜀")
             shutil.move(path, os.path.join(DONE, name))
             continue
+        # 투표 글: 첫 줄 '투표: 이름' 이거나 본문에 {투표:이름}·{승자:이름} 이 있으면 댓글 A/B 를 먼저 셈 (11/30~)
+        rawtext = open(path, encoding="utf-8").read()
+        for key in set(re.findall(r"\{(?:투표|승자):([^}]+)\}", rawtext) + re.findall(r"^투표:\s*(\S+)", rawtext)):
+            count_votes(token, me.get("username"), key)
         parts = parse_file(path)
         problems = check_parts(name, parts)
+        for p in parts:
+            for key, (w, na, nb) in VOTES.items():
+                p["text"] = p["text"].replace("{투표:" + key + "}", f"A {na}표 vs B {nb}표").replace("{승자:" + key + "}", w)
         # {팔로워} → 지금 팔로워 수, {미션일차} → 팔로워 1,000명 미션 며칠째 (12/1 = 1일째) (11/29~)
         live = live_numbers()
         for p in parts:
