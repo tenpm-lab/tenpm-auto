@@ -38,6 +38,7 @@ KST = timezone(timedelta(hours=9))
 HERE = os.path.dirname(os.path.abspath(__file__))
 # ACCOUNT=deal 이면 쿠팡 전용 계정(posts/deal/...)으로 동작
 ACC = os.environ.get("ACCOUNT", "").strip()
+WHO = "쿠팡 계정" if ACC else "tenpm.lab"
 PBASE = os.path.join(HERE, "posts", ACC) if ACC else os.path.join(HERE, "posts")
 QUEUE = os.path.join(PBASE, "queue")
 DONE = os.path.join(PBASE, "done")
@@ -411,6 +412,24 @@ def preview():
         print()
 
 
+def notify_once(key, title, message, hours=3):
+    """같은 문제 알림은 몇 시간에 한 번만 (15분마다 도니까 폭탄 방지, 11/30~)"""
+    path = os.path.join(PBASE, "alert_state.json")
+    try:
+        state = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        state = {}
+    now = datetime.now(KST)
+    last = state.get(key)
+    if last and now - datetime.fromisoformat(last) < timedelta(hours=hours):
+        print(f"   (같은 알림 {hours}시간 안에 이미 보냄: {key})")
+        return
+    notify(title, message)
+    state[key] = now.isoformat(timespec="minutes")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=0)
+
+
 def run():
     now = datetime.now(KST)
     due = [f for f in queue_files() if (due_time(f) or now + timedelta(days=999)) <= now]
@@ -418,15 +437,23 @@ def run():
         # 3시간 넘게 밀린 글은 한꺼번에 올리지 않는다 (토큰 고장·계정 연결 전 쌓인 글 방지, 날짜는 다시 잡음)
         stale = [f for f in due if now - due_time(f) > timedelta(hours=3)]
         if stale:
-            print("밀린 글은 건너뜀:", ", ".join(os.path.basename(f) for f in stale))
+            names = ", ".join(os.path.basename(f) for f in stale)
+            print("밀린 글은 건너뜀:", names)
+            notify_once("stale", f"⚠️ {WHO} 못 올라간 글 있음", f"{names}\n3시간 넘게 밀려서 멈춰둠\nAI 대화창에 '글 안 올라갔어'라고 보내줘", hours=12)
         due = [f for f in due if f not in stale]
     if not due:
         print(f"{now:%m/%d %H:%M} 올릴 시간이 된 글이 없어요.")
         return
 
-    token = read_token()
+    try:
+        token = read_token()
+        me = call("GET", "/me", {"fields": "id,username", "access_token": token})
+    except Exception as e:
+        print(f"✗ 쓰레드 연결 실패: {e}")
+        why = "비밀번호를 바꿔서 열쇠(토큰)가 무효가 됨" if "password" in str(e) or "190" in str(e) else "열쇠(토큰)가 고장났거나 쓰레드 연결 오류"
+        notify_once("token", f"🚨 {WHO} 글이 안 올라가요", f"{why}\n못 올린 글: {', '.join(due)}\nAI 대화창에 '글 안 올라가'라고 보내줘")
+        sys.exit(1)
     base = image_base_url()
-    me = call("GET", "/me", {"fields": "id,username", "access_token": token})
     os.makedirs(DONE, exist_ok=True)
     failed = False
 
@@ -510,4 +537,10 @@ if __name__ == "__main__":
         notify("🔔 텐피엠 알림 테스트", "이게 보이면 알림 설정 완료!\n앞으로 글이 올라갈 때마다 이렇게 와요", "https://www.threads.com/@tenpm.lab")
         print("알림 보냄" if os.environ.get("NTFY_TOPIC") else "NTFY_TOPIC 없음")
     else:
-        run()
+        try:
+            run()
+        except SystemExit:
+            raise
+        except Exception as e:  # 예상 못 한 고장도 폰으로 알림 (11/30~)
+            notify_once("crash", f"🚨 {WHO} 자동 게시 고장", f"{type(e).__name__}: {str(e)[:120]}\nAI 대화창에 '글 안 올라가'라고 보내줘")
+            raise
