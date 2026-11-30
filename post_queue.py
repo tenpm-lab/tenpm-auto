@@ -216,7 +216,11 @@ def due_time(filename):
     """20261111-2200_장패드.txt -> 2026-11-11 22:00 (한국 시간)"""
     try:
         stamp = filename.split("_", 1)[0]
-        return datetime.strptime(stamp, "%Y%m%d-%H%M").replace(tzinfo=KST)
+        t = datetime.strptime(stamp, "%Y%m%d-%H%M").replace(tzinfo=KST)
+        if ACC:  # 부계정: 매번 같은 분에 올라가면 봇 같아서 글마다 0~40분 늦게 (파일 이름으로 정해져서 매번 같음, 11/30~)
+            import zlib
+            t += timedelta(minutes=zlib.crc32(os.path.basename(filename).encode()) % 41)
+        return t
     except ValueError:
         return None
 
