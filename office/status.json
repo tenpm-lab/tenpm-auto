@@ -1,12 +1,12 @@
 {
  "top": {
   "followers": "69",
-  "posts_total": 81,
+  "posts_total": 82,
   "clicks": 4,
   "earn": 0,
-  "today": 1,
+  "today": 2,
   "next": "20:30",
-  "deal_queue": 13
+  "deal_queue": 12
  },
  "staff": [
   {
@@ -30,13 +30,13 @@
    "role": "쿠팡 글 운영",
    "wf": "post.yml",
    "when": "15분마다",
-   "did": "11/30 22:01 신기한 물건 올림",
-   "note": "다음: 12/01 12:15 대화 글",
-   "count": "오늘 0개 · 대기 13개",
-   "xp": 20,
+   "did": "12/01 13:01 대화 글 올림",
+   "note": "다음: 12/01 18:30 글",
+   "count": "오늘 1개 · 대기 12개",
+   "xp": 21,
    "lv": 3,
    "next_xp": 27,
-   "month_xp": 0,
+   "month_xp": 1,
    "prev_xp": 20
   },
   {
@@ -306,5 +306,5 @@
    ]
   ]
  },
- "updated": "2026-12-01 12:15"
+ "updated": "2026-12-01 13:01"
 }
