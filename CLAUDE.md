@@ -62,6 +62,7 @@
 - 글 예약: posts/queue/YYYYMMDD-HHMM_종류_이름.txt
   - 첫 줄 `사진:` `주제:` 는 설정. `---` 아래는 이어 쓰기.
   - `{링크:이름}` 을 쓰면 이미 올린 글(파일 이름에 _이름)의 주소로 바뀐다.
+  - 사진·영상 여러 장(캐러셀)이면 쓰레드가 가로 긴 이미지 옆을 잘라버림(12/1 사무실 글). 가로 사진은 tools/pad45.py 로 4:5 판에 얹어서 쓰고, 영상도 세로·정사각으로.
   - 올린 글은 posts/done, 기록은 posts/posted_log.txt. 보류는 posts/hold.
 - 15분마다 도는 것(.github/workflows/post.yml): post_queue.py, autoreply.py, kit_reply.py, follower_log.py, office/status.py
 - 통계: stats/ (followers.csv, posts.csv 등)
