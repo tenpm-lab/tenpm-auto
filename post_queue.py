@@ -369,6 +369,8 @@ def live_numbers():
         f = os.path.join(HERE, "stats", "followers.csv")
         last = [l for l in open(f, encoding="utf-8").read().splitlines() if l.strip()][-1]
         out["팔로워"] = last.split(",")[-1].strip()
+        # {남은} → 1,000명까지 남은 수 (12/6~ 미션 글 첫 줄용)
+        out["남은"] = f"{max(0, 1000 - int(out['팔로워'])):,}"
     except Exception:
         pass
     import datetime as _d
