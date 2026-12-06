@@ -1,12 +1,12 @@
 {
  "top": {
   "followers": "74",
-  "posts_total": 97,
+  "posts_total": 98,
   "clicks": 4,
   "earn": 0,
-  "today": 0,
+  "today": 1,
   "next": "",
-  "deal_queue": 3
+  "deal_queue": 2
  },
  "staff": [
   {
@@ -30,13 +30,13 @@
    "role": "쿠팡 글 운영",
    "wf": "post.yml",
    "when": "15분마다",
-   "did": "12/05 18:46 글 올림",
-   "note": "다음: 12/06 12:15 대화 글",
-   "count": "오늘 0개 · 대기 3개",
-   "xp": 30,
+   "did": "12/06 12:30 대화 글 올림",
+   "note": "다음: 12/06 18:30 글",
+   "count": "오늘 1개 · 대기 2개",
+   "xp": 31,
    "lv": 4,
    "next_xp": 48,
-   "month_xp": 10,
+   "month_xp": 11,
    "prev_xp": 20
   },
   {
@@ -201,7 +201,7 @@
  "star": {
   "id": "deal",
   "name": "쿠팡 점장",
-  "count": 10,
+  "count": 11,
   "month": 12
  },
  "mission": {
@@ -281,5 +281,5 @@
    ]
   ]
  },
- "updated": "2026-12-06 07:00"
+ "updated": "2026-12-06 12:30"
 }
