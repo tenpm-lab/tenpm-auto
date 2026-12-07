@@ -16,7 +16,9 @@ def esc(s):
 
 
 def md(text):
-    return markdown.markdown(text, extensions=["tables", "sane_lists"])
+    h = markdown.markdown(text, extensions=["tables", "sane_lists"])
+    # 그림 사이로 끊긴 번호 목록이 3. 4. 로 이어지게 (CSS 카운터 시작값)
+    return re.sub(r'<ol start="(\d+)">', lambda m: '<ol style="counter-reset:step %d">' % (int(m.group(1)) - 1), h)
 
 
 def front_matter(src):
