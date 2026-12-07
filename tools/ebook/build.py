@@ -130,6 +130,9 @@ def render(src):
     )
     tocs = '<section class="toc"><h2 class="toc-h">차례</h2><ol>' + "".join(toc) + "</ol></section>"
     css = (HERE / "ebook.css").read_text()
+    foot = meta.get("footer", meta.get("author", "")).replace('"', "'")
+    if foot:  # 쪽마다 아래 왼쪽에 누구 책인지
+        css += '@page{ @bottom-left{ content:"%s"; font-size:8.5pt; color:#6b7280; } } @page cover{ @bottom-left{ content:none; } }' % foot
     return f'<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><style>{css}</style></head><body>{cover}{tocs}{"".join(body)}</body></html>'
 
 
