@@ -69,8 +69,9 @@ jobs:
           ACCOUNT: deal
         run: python autoreply.py
 
+      # 12/8 조회 회복 시험 동안 끔 (댓글 키워드 자동 답글 = 봇 신호로 보일 수 있음). 다시 켤 땐 아래 줄을 always() 로
       - name: 본계정 키트 신청 댓글 자동 답장
-        if: always()
+        if: false
         continue-on-error: true
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
