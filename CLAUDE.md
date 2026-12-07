@@ -77,6 +77,7 @@
 - 노션: 허브 "tenpm.lab 가이드북" 4257e8b54dba80fe8208d10dc2c42b55, 가이드 "나만의 AI 사무실 만들기" 4257e8b54dba816a98ccc7d7399dc896
 - 가이드 이미지: guide-img/office/v2/ (노션은 raw.githubusercontent.com 주소로 불러옴)
 - 캡처 꾸미기·영상 녹화 스크립트: tools/
+- 전자책·가이드 PDF 서식: tools/ebook (12/7 사장님 "포맷을 하나 따놓으면"). 원고는 마크다운, 쓰는 법은 tools/ebook/README.md. 유료 원고는 저장소 밖(크몽 키트 가이드 원고는 작업 폴더 kitpdf/guide.md).
 - 예약 작업: 평일 16:47 작업, 일요일 작업이 따로 돈다 (지시문은 예약 작업 설정에 있음)
 
 ## 현재 상태 (2026-12-06 일요일 리포트 갱신)
