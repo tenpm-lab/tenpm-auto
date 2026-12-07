@@ -122,7 +122,7 @@ def render(src):
         )
     br = lambda s: esc(s).replace(" / ", "<br>")
     cover = (
-        f'<section class="cover"><span class="tag">{esc(meta.get("tag",""))}</span>'
+        f'<section class="cover {meta.get("cover","")}"><span class="tag">{esc(meta.get("tag",""))}</span>'
         f'<div class="title">{br(meta.get("title",""))}</div>'
         f'<div class="subtitle">{br(meta.get("subtitle",""))}</div>'
         f'<div class="deco">{esc(meta.get("deco",""))}</div>'
