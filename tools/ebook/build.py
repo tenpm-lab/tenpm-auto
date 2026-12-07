@@ -113,7 +113,14 @@ def render(src):
             lead, rest = m.group(1), rest[m.end():]
         inner = md(blocks(rest, store))
         inner = re.sub(r"<p>@@B(\d+)@@</p>", lambda m: store[int(m.group(1))], inner)
-        num = f"{i:02d}"
+        title = title.strip()
+        m = re.match(r"(\d+) · (.+)", title)  # "# 03 · 제목" 이면 그 번호를 씀
+        if m:
+            num, title = m.group(1), m.group(2)
+        elif meta.get("numbering") == "title":  # 번호를 제목에서만 쓰는 책: 나머지 장은 번호 없음
+            num = "·"
+        else:
+            num = f"{i:02d}"
         toc.append(f'<li><span class="n">{num}</span><span>{esc(title.strip())}</span></li>')
         body.append(
             f'<section class="chapter"><div class="opener"><div class="num">{num}</div>'
@@ -130,6 +137,10 @@ def render(src):
     )
     tocs = '<section class="toc"><h2 class="toc-h">차례</h2><ol>' + "".join(toc) + "</ol></section>"
     css = (HERE / "ebook.css").read_text()
+    if len(toc) > 14:  # 장이 많으면 차례를 촘촘하게 (한 쪽에 들어가게)
+        css += ".toc li{ padding:1.4mm 0; font-size:10.5pt; } .toc h2.toc-h{ margin-bottom:6mm; }"
+    if meta.get("img_h"):  # 그림 최대 높이 (기본 120mm)
+        css += "figure img{ max-height:%s; }" % meta["img_h"]
     foot = meta.get("footer", meta.get("author", "")).replace('"', "'")
     if foot:  # 쪽마다 아래 왼쪽에 누구 책인지
         css += '@page{ @bottom-left{ content:"%s"; font-size:8.5pt; color:#6b7280; } } @page cover{ @bottom-left{ content:none; } }' % foot
