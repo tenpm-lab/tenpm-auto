@@ -207,6 +207,19 @@ def main():
                 day = old.get("day", [])
         except Exception:
             pass
+    # 최근 12시간 검색어 모음 (날짜가 바뀌어도 이어짐) — 10개 채우기용
+    recent = []
+    if OUT.exists():
+        try:
+            recent = json.loads(OUT.read_text(encoding="utf-8")).get("recent", [])
+        except Exception:
+            pass
+    cut = (now - timedelta(hours=12)).strftime("%Y-%m-%d %H:%M")
+    stamp = now.strftime("%Y-%m-%d %H:%M")
+    rk = {r["kw"]: r for r in recent if r["at"] >= cut}
+    for x in items:
+        rk[x["kw"]] = {"kw": x["kw"], "news": x["news"], "at": stamp}
+    recent = list(rk.values())
     day = [d for d in day if HAN.search(d["kw"]) and any(HAN.search(n.get("t", "")) for n in d.get("news", []))]
     seen = {d["kw"]: d for d in day}
     for i, x in enumerate(items):
@@ -227,11 +240,11 @@ def main():
         for d in rest[: 10 - len(items)]:
             items.append({"kw": d["kw"], "traffic": "", "news": d.get("news", []), "mark": "down"})
             have.add(d["kw"])
-        for x in prev_items:  # 자정 직후처럼 오늘 목록이 짧으면 직전 순위에서
+        for x in sorted(recent, key=lambda r: r["at"], reverse=True):  # 자정 직후엔 최근 12시간 목록에서
             if len(items) >= 10:
                 break
-            if x["kw"] not in have and HAN.search(x["kw"]) and x.get("news"):
-                items.append({"kw": x["kw"], "traffic": x.get("traffic", ""), "news": x["news"], "mark": "down"})
+            if x["kw"] not in have:
+                items.append({"kw": x["kw"], "traffic": "", "news": x["news"], "mark": "down"})
                 have.add(x["kw"])
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
         if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
@@ -240,6 +253,7 @@ def main():
         "date": today,
         "day": day,
         "why": why,
+        "recent": recent,
         "hits": hits_for([d["kw"] for d in day]),
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "source": {"t": "구글 트렌드 한국 급상승 검색어", "u": "https://trends.google.co.kr/trending?geo=KR"},
