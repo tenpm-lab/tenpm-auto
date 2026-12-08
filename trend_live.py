@@ -84,6 +84,8 @@ def explain(kw, news):
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             raw = r.read().decode("utf-8", "replace")
+            if not raw.startswith("{"):
+                print("상태:", r.status, r.geturl(), dict(r.headers))
         try:
             txt = json.loads(raw)["choices"][0]["message"]["content"]
         except Exception:
