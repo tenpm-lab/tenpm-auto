@@ -163,10 +163,11 @@ def hits_for(words):
 
 
 def main():
-    prev = {}
+    prev, prev_items = {}, []
     if OUT.exists():
         try:
-            for i, x in enumerate(json.loads(OUT.read_text(encoding="utf-8")).get("items", [])):
+            prev_items = json.loads(OUT.read_text(encoding="utf-8")).get("items", [])
+            for i, x in enumerate(prev_items):
                 prev[x["kw"]] = i + 1
         except Exception:
             pass
@@ -225,6 +226,13 @@ def main():
         rest = sorted([d for d in day if d["kw"] not in have], key=lambda d: (d["last"], -d["best"]), reverse=True)
         for d in rest[: 10 - len(items)]:
             items.append({"kw": d["kw"], "traffic": "", "news": d.get("news", []), "mark": "down"})
+            have.add(d["kw"])
+        for x in prev_items:  # 자정 직후처럼 오늘 목록이 짧으면 직전 순위에서
+            if len(items) >= 10:
+                break
+            if x["kw"] not in have and HAN.search(x["kw"]) and x.get("news"):
+                items.append({"kw": x["kw"], "traffic": x.get("traffic", ""), "news": x["news"], "mark": "down"})
+                have.add(x["kw"])
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
         if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
             why[d["kw"]] = headline(d["kw"], d.get("news", []))
