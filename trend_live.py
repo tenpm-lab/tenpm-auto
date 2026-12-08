@@ -7,6 +7,7 @@
 import json
 import os
 import re
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -80,7 +81,12 @@ def explain(kw, news):
         "Authorization": "Bearer " + tok, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
-            txt = json.loads(r.read())["choices"][0]["message"]["content"]
+            raw = r.read().decode("utf-8", "replace")
+        try:
+            txt = json.loads(raw)["choices"][0]["message"]["content"]
+        except Exception:
+            print("응답 이상:", raw[:200])
+            raise
         m = re.search(r"\{.*\}", txt, re.S)
         j = json.loads(m.group(0)) if m else {}
         why = re.sub(r"\s+", " ", str(j.get("why", ""))).strip().strip('"\'')
@@ -88,6 +94,9 @@ def explain(kw, news):
         if not (5 <= len(why) <= 60):
             return {"why": "", "tag": tag}
         return {"why": why, "tag": tag}
+    except urllib.error.HTTPError as e:
+        print("설명 실패:", kw, e.code, e.read()[:200])
+        return None
     except Exception as e:
         print("설명 실패:", kw, type(e).__name__, str(e)[:120])
         return None
