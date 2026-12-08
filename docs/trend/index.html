@@ -215,12 +215,13 @@ function drawBoard(){
 }
 function openLive(i,dx){
   const x=dx||LIVE.items[i];
-  const mine=D.find(d=>d.live===x.kw)||D.find(d=>d.name.includes(x.kw)||x.kw.includes(d.name.split(" ")[0]));
+  const mine=D.find(d=>d.live===x.kw);
+  const ko=t=>/[가-힣]/.test(t||"");const kn=(x.news||[]).filter(n=>ko(n.t));
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
   <div class="meta">${dx?`오늘 ${esc(dx.first)}에 처음 등장 · 최고 ${dx.best}위`:`검색 급상승 ${i+1}위`}${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
   <h3>${esc(x.kw)}</h3>
   ${mine?`<p class="lede">사전에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
-  ${x.news&&x.news.length?`<ul class="news">${x.news.map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><small>${esc(n.s)}</small></li>`).join("")}</ul>`:`<p class="txt">왜 뜨는지 관련 기사를 아직 못 찾았어요.</p>`}
+  ${kn.length?`<ul class="news">${kn.map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><small>${esc(n.s)}</small></li>`).join("")}</ul>`:`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요. 네이버에서 확인해 보세요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`}
   <div class="acts"><a class="b1" href="https://search.naver.com/search.naver?query=${encodeURIComponent(x.kw)}" target="_blank" rel="noopener">네이버에서 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
 }
 

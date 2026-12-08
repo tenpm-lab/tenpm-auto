@@ -36,7 +36,10 @@ def parse(raw):
         if not kw:
             continue
         news = []
-        for n in it.findall("ht:news_item", NS)[:2]:
+        items = it.findall("ht:news_item", NS)
+        ko = lambda n: bool(re.search(r"[가-힣]", text(n, "ht:news_item_title") or ""))
+        items = sorted(items, key=lambda n: not ko(n))  # 한국어 기사 먼저
+        for n in items[:2]:
             t, u, s = text(n, "ht:news_item_title"), text(n, "ht:news_item_url"), text(n, "ht:news_item_source")
             if t and u.startswith("http"):
                 news.append({"t": t, "u": u, "s": s})
@@ -68,7 +71,9 @@ def hits_for(words):
             nw = norm(w)
             if len(nw) < 2:
                 continue
-            if any((k in nw or nw in k) and min(len(k), len(nw)) / max(len(k), len(nw)) >= 0.5 for k in parts):
+            toks = [norm(t) for t in w.split()]
+            # 이름이 실검어와 똑같거나, 실검어의 한 낱말과 똑같을 때만 (로키 ≠ 헬로키티)
+            if any(k == nw or k in toks for k in parts):
                 out[it["id"]] = w
                 break
     return out
