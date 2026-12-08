@@ -11,6 +11,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # 실검판 갱신 깨우기
 
 concurrency:
   group: post-queue
@@ -96,3 +97,12 @@ jobs:
           git add -A posts images/deal curate stats office
           git diff --cached --quiet || git commit -m "자동 게시 기록"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 5; done
+
+      - name: 실검판 갱신 깨우기 (매시 정각·30분 무렵, 깃허브 예약이 잘 안 돌아서 여기서 부름)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          m=$(TZ=Asia/Seoul date +%-M)
+          if [ $((m % 30)) -lt 15 ]; then gh workflow run trend_live.yml -R "$GITHUB_REPOSITORY" && echo "실검판 갱신 요청"; fi
