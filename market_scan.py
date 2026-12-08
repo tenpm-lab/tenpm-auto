@@ -37,6 +37,9 @@ def main():
     if not token:
         print("토큰 없음"); return
     me = get("/me", {"fields": "username", "access_token": token}).get("username", "")
+    dbg = get("/debug_token", {"input_token": token, "access_token": token})
+    scopes = (dbg.get("data") or {}).get("scopes") or dbg.get("error", "")
+    print("토큰 권한:", scopes)
     seen = set()
     if os.path.exists(OUT):
         seen = {r[2] for r in csv.reader(open(OUT, encoding="utf-8-sig"))}
@@ -68,7 +71,7 @@ def main():
             w.writerow(["수집", "검색어", "글ID", "글쓴이", "올린시각", "좋아요", "댓글", "리포스트", "공유", "미디어", "줄수", "첫줄",
                         "번호목록", "질문", "링크", "주소"])
         w.writerows(rows)
-    status = f"{now} 새 글 {len(rows)}개, 남의 글 {others}개 (0이면 검색 권한 없음 → 내 글만 검색됨)\n" + "\n".join(notes)
+    status = f"{now} 새 글 {len(rows)}개, 남의 글 {others}개 (0이면 검색 권한 없음 → 내 글만 검색됨)\n토큰 계정: {me} / 권한: {scopes}\n" + "\n".join(notes)
     open(STATUS, "w", encoding="utf-8").write(status + "\n")
     print(status)
 
