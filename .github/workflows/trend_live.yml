@@ -1,0 +1,32 @@
+name: 실검판 갱신
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # 매시간 23분 (UTC 기준이지만 매시간이라 상관없음)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trend-live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 급상승 검색어 받기
+        run: python trend_live.py
+      - name: 저장
+        run: |
+          git config user.name "tenpm-bot"
+          git config user.email "tenpm-bot@users.noreply.github.com"
+          git add docs/trend/live.json
+          git diff --cached --quiet && exit 0
+          git commit -m "실검판 갱신"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
