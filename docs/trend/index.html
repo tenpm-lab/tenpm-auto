@@ -118,6 +118,9 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
 .opt{display:block;width:100%;text-align:left;border:2px solid var(--line);background:#fff;border-radius:14px;padding:14px;font-size:16px;font-weight:700;margin-bottom:8px;cursor:pointer;color:var(--ink)}
 .opt.ok{border-color:#19A35B;background:#EAF8F0}.opt.no{border-color:var(--ddeum);background:#FFF0F3}
 .res{text-align:center;padding:6px 0}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0 14px}.qbar i{display:block;height:100%;background:var(--ddeum);animation:qb 15s linear forwards}@keyframes qb{from{width:100%}to{width:0}}
+.qq{font-size:24px!important;line-height:1.35!important}
+.bars{margin:14px auto 6px;max-width:360px;text-align:left}.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px;font-weight:800}.bar span{width:48px}.bar b{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}.bar em{font-style:normal;color:var(--mute);width:34px;text-align:right}
 .score{font-family:var(--display);font-size:72px;color:var(--ddeum);line-height:1;margin:8px 0}
 .lv{font-family:var(--display);font-size:26px;margin-bottom:6px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
@@ -143,7 +146,7 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
   </section>
 
   <div class="quiz">
-    <div><strong>나의 요즘력은?</strong><span>5문제 풀고 친구한테 자랑하기</span></div>
+    <div><strong>나의 요즘력은?</strong><span>10문제 · 문제마다 15초 · 내 유형이 나와요</span></div>
     <button id="quizBtn">풀어보기</button>
   </div>
 
@@ -252,7 +255,7 @@ function rows(){
   $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{OPEN[b.dataset.st]=1;rows()});
 }
 function openS(h){$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus()}
-function closeS(){$("#bg").classList.remove("on");if(location.hash)history.replaceState(null,"",location.pathname)}
+function closeS(){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");if(location.hash)history.replaceState(null,"",location.pathname)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 function openItem(id){
@@ -274,30 +277,104 @@ async function share(text,url){
 }
 function shareItem(id){const it=D.find(i=>i.id===id);share(`'${it.name}' 무슨 뜻인지 알아? ${it.one}`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html")}
 
-let QZ=[],qi=0,sc=0;
+// ===== 요즘력 테스트 v2: 10문제·15초·유형 결과·그림 저장 =====
+const kn=n=>n.split(/\s[\(（]/)[0];
+const AREA={"말":"밈","온라인":"밈","먹거리":"핫플","장소":"핫플","볼거리":"콘텐츠","물건":"콘텐츠","키워드":"분석"};
+const TYPES={
+ perfect:{n:"걸어 다니는 실검",d:"모르는 게 없어요. 단톡방에서 다들 당신한테 물어봐요.",c:"#FF3D6E"},
+ 밈:{n:"밈 장인",d:"새로 나온 말과 챌린지는 제일 먼저 알아요. 단톡방 번역기 역할 담당.",c:"#7B61FF"},
+ 핫플:{n:"오픈런 요정",d:"줄 서는 디저트와 팝업은 다 꿰고 있어요. 주말 코스는 당신한테 맡기면 끝.",c:"#FF8A3D"},
+ 콘텐츠:{n:"알고리즘의 자식",d:"뜨는 노래·드라마·쇼핑템을 알고리즘보다 먼저 알아봐요.",c:"#19A3A3"},
+ 분석:{n:"회의실 트렌드 분석가",d:"유행을 '왜 뜨는지'로 봐요. 회의 때 키워드 한 마디로 분위기 잡는 사람.",c:"#1B1A33"},
+ low:{n:"동굴에서 막 나온 사람",d:"괜찮아요. 아래 '지금 뜨는 것'부터 하나씩 보면 금방 따라잡아요.",c:"#8A8AA3"},
+ mid:{n:"눈치껏 끼는 사람",d:"대화엔 낄 수 있어요. 한 분야만 더 파면 '장인' 소리 들어요.",c:"#FFB800"}
+};
 const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-function quiz(){QZ=mix(D.slice()).slice(0,5).map(it=>({it,o:mix([it,...mix(D.filter(x=>x.id!==it.id)).slice(0,3)])}));qi=0;sc=0;qn()}
+let QZ=[],qi=0,sc=0,AR={},QT=null,T0=0,TT=0,QOFF=true;
+function pick(pool,n,not){return mix(pool.filter(x=>!not.includes(x.id))).slice(0,n)}
+function distract(it,n){const same=D.filter(x=>x.cat===it.cat&&x.id!==it.id);const other=D.filter(x=>x.cat!==it.cat&&x.id!==it.id);return mix(same).concat(mix(other)).slice(0,n)}
+function buildQuiz(){
+  const act=D.filter(i=>["hot","rising"].includes(eff(i))),all=D.filter(i=>eff(i)!=="steady"),used=[];const Q=[];
+  const take=(pool)=>{const it=pick(pool,1,used)[0];if(it)used.push(it.id);return it};
+  for(let k=0;k<3;k++){const it=take(k<2?act:all);if(it)Q.push({t:"def",it,q:`"${it.one}"`,s:"이건 뭘까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:kn(x.name)})),a:it.id})}
+  for(let k=0;k<2;k++){const it=take(act);if(it)Q.push({t:"name",it,q:`'${kn(it.name)}'`,s:"무슨 뜻일까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:x.one})),a:it.id})}
+  for(let k=0;k<2;k++){const it=take(all);if(it)Q.push({t:"boss",it,q:`"${it.boss}"`,s:"부장님께 이렇게 설명했어요. 뭘 설명한 걸까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:kn(x.name)})),a:it.id})}
+  for(let k=0;k<2;k++){ // 가장 최근에 뜬 것
+    for(let tr=0;tr<30;tr++){const c=pick(D.filter(i=>i.status!=="steady"),3,used);const s=c.map(x=>x.seen).sort();if(c.length<3||ago(s[1])-ago(s[2])<25)continue;
+      const it=c.find(x=>x.seen===s[2]);used.push(...c.map(x=>x.id));Q.push({t:"new",it,q:"이 중 가장 최근에 뜬 건?",s:"날짜 감각 테스트",o:mix(c).map(x=>({id:x.id,l:kn(x.name)})),a:it.id});break}}
+  { const f=pick(D.filter(i=>eff(i)==="fading"),1,used)[0],h=pick(act,3,used);if(f&&h.length===3){used.push(f.id,...h.map(x=>x.id));Q.push({t:"fade",it:f,q:"이 중 이미 지나간 유행은?",s:"아직 이걸 쓰면 '옛날 사람' 소리 들어요",o:mix([f,...h]).map(x=>({id:x.id,l:kn(x.name)})),a:f.id})} }
+  return mix(Q).slice(0,10);
+}
+function quiz(){QOFF=false;QZ=buildQuiz();qi=0;sc=0;AR={};TT=0;qn()}
 function qn(){
+  clearTimeout(QT);if(QOFF)return;
   if(qi>=QZ.length)return res();
-  const {it,o}=QZ[qi];
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">${qi+1} / ${QZ.length}</div>
-  <h3>"${esc(it.one)}"</h3><p class="txt" style="margin:0 0 14px">이건 뭘까요?</p>
-  ${o.map(x=>`<button class="opt" data-id="${esc(x.id)}">${esc(x.name)}</button>`).join("")}`);
-  $("#sheet").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
-    const ok=b.dataset.id===it.id;if(ok)sc++;
-    $("#sheet").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.id===it.id)x.classList.add("ok")});
-    if(!ok)b.classList.add("no");
-    setTimeout(()=>{qi++;qn()},ok?650:1200);
-  });
+  const Q=QZ[qi];
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">${qi+1} / ${QZ.length} · 15초</div>
+  <div class="qbar"><i></i></div>
+  <h3 class="qq">${esc(Q.q)}</h3><p class="txt" style="margin:0 0 14px">${esc(Q.s)}</p>
+  ${Q.o.map(x=>`<button class="opt" data-id="${esc(x.id)}">${esc(x.l)}</button>`).join("")}`);
+  T0=Date.now();
+  const done=(b)=>{clearTimeout(QT);if(QOFF)return;const ok=b&&b.dataset.id===Q.a;const ar=AREA[Q.it.cat]||"분석";AR[ar]=AR[ar]||[0,0];AR[ar][1]++;if(ok){sc++;AR[ar][0]++}
+    TT+=Math.min(15,(Date.now()-T0)/1000);
+    $("#sheet").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.id===Q.a)x.classList.add("ok")});
+    if(b&&!ok)b.classList.add("no");if(!b)toast("시간 끝!");
+    setTimeout(()=>{qi++;qn()},ok?650:1300)};
+  $("#sheet").querySelectorAll(".opt").forEach(b=>b.onclick=()=>done(b));
+  QT=setTimeout(()=>done(null),15000);
 }
-const LV=[[0,"동굴에서 막 나옴","괜찮아요. 아래 목록부터 하나씩 보면 돼요."],[2,"눈치껏 따라가는 중","대화엔 낄 수 있어요."],[4,"단톡방 통역사","모르는 사람한테 설명해 줄 수 있어요."],[5,"트렌드 그 자체","이 사이트 운영해도 되겠어요."]];
+function typeOf(){
+  if(sc===QZ.length)return "perfect";
+  if(sc<=3)return "low";
+  let best=null,bv=-1;for(const k of ["밈","핫플","콘텐츠","분석"]){const v=AR[k];if(!v)continue;const r=v[0]/v[1]+v[0]*.01;if(r>bv){bv=r;best=k}}
+  return sc>=7&&best?best:(best&&AR[best][0]/AR[best][1]===1?best:"mid");
+}
 function res(){
-  const p=sc*20,l=LV.filter(v=>sc>=v[0]).pop();
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">나의 요즘력</div><div class="score">${p}점</div><div class="lv">${l[1]}</div><p class="txt">${l[2]}</p>
-  <div class="acts" style="justify-content:center"><button class="b1" id="sh">결과 보내기</button><button class="b2" id="ag">다시 풀기</button></div></div>`);
-  $("#sh").onclick=()=>share(`내 요즘력 ${p}점, '${l[1]}' 나옴 ㅋㅋ 너도 해봐`,location.origin+location.pathname);
+  clearTimeout(QT);QOFF=true;
+  const p=Math.round(sc/QZ.length*100),k=typeOf(),T=TYPES[k],avg=(TT/QZ.length).toFixed(1);
+  const bars=["밈","핫플","콘텐츠","분석"].map(a=>{const v=AR[a]||[0,0];const r=v[1]?Math.round(v[0]/v[1]*100):0;return `<div class="bar"><span>${a}</span><b><i style="width:${r}%;background:${T.c}"></i></b><em>${v[1]?v[0]+"/"+v[1]:"-"}</em></div>`}).join("");
+  window.__R={p,k,avg};
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">나의 요즘력 유형</div>
+  <div class="lv" style="color:${T.c};font-size:32px">${T.n}</div><div class="score">${p}점</div>
+  <p class="txt">${T.d}</p><div class="bars">${bars}</div><p class="meta">평균 ${avg}초 만에 답했어요</p>
+  <div class="acts" style="justify-content:center"><button class="b1" id="sv">그림으로 저장</button><button class="b2" id="sh">결과 보내기</button><button class="b2" id="ag">다시 풀기</button></div></div>`);
+  $("#sh").onclick=()=>share(`내 요즘력 ${p}점, '${T.n}' 나옴 ㅋㅋ 너는 무슨 유형?`,location.origin+location.pathname.replace(/index\.html$/,""));
   $("#ag").onclick=quiz;
+  $("#sv").onclick=saveCard;
 }
+async function saveCard(){
+  const {p,k,avg}=window.__R,T=TYPES[k];
+  try{await document.fonts.load('80px "Black Han Sans"');await document.fonts.load('800 40px SUIT')}catch(e){}
+  const c=document.createElement("canvas");c.width=1080;c.height=1920;const g=c.getContext("2d");
+  g.fillStyle="#F5F4FA";g.fillRect(0,0,1080,1920);
+  g.fillStyle=T.c;g.fillRect(0,0,1080,22);g.fillRect(0,1898,1080,22);
+  // 로고
+  g.save();g.translate(150,190);g.rotate(-4*Math.PI/180);g.fillStyle="#FF3D6E";g.beginPath();g.roundRect(-70,-70,140,140,40);g.fill();
+  g.fillStyle="#fff";g.font='80px "Black Han Sans"';g.textAlign="center";g.textBaseline="middle";g.fillText("뜸",0,6);g.restore();
+  g.textAlign="left";g.textBaseline="alphabetic";g.fillStyle="#1B1A33";g.font='60px "Black Han Sans"';g.fillText("나의 요즘력",250,180);
+  g.fillStyle="#8A8AA3";g.font='800 34px SUIT, sans-serif';g.fillText("뜻까지 알려주는 실검 · 뜸",252,232);
+  // 유형
+  g.textAlign="center";g.fillStyle="#8A8AA3";g.font='800 44px SUIT, sans-serif';g.fillText("내 유형은",540,520);
+  let fs=130;g.font=`${fs}px "Black Han Sans"`;while(g.measureText(T.n).width>940&&fs>70){fs-=8;g.font=`${fs}px "Black Han Sans"`}
+  const w=g.measureText(T.n).width;g.fillStyle="#FFE45C";g.fillRect(540-w/2-14,660-fs*0.42,w+28,fs*0.46);
+  g.fillStyle=T.c;g.fillText(T.n,540,660);
+  g.fillStyle="#FF3D6E";g.font='260px "Black Han Sans"';g.fillText(p+"점",540,1000);
+  // 설명 줄바꿈
+  g.fillStyle="#33324a";g.font='800 44px SUIT, sans-serif';let line="",y=1130;
+  for(const ch of T.d){if(g.measureText(line+ch).width>900){g.fillText(line,540,y);line="";y+=64}line+=ch}g.fillText(line,540,y);
+  // 분야 막대
+  y=1340;g.textAlign="left";for(const a of ["밈","핫플","콘텐츠","분석"]){const v=AR[a]||[0,0],r=v[1]?v[0]/v[1]:0;
+    g.fillStyle="#1B1A33";g.font='800 42px SUIT, sans-serif';g.fillText(a,120,y+34);
+    g.fillStyle="#E4E2EE";g.beginPath();g.roundRect(300,y,620,44,22);g.fill();
+    if(r>0){g.fillStyle=T.c;g.beginPath();g.roundRect(300,y,Math.max(44,620*r),44,22);g.fill()}
+    y+=86}
+  g.textAlign="center";g.fillStyle="#8A8AA3";g.font='800 38px SUIT, sans-serif';g.fillText(`평균 ${avg}초 · 너는 무슨 유형?`,540,1760);
+  g.fillStyle="#1B1A33";g.font='800 40px SUIT, sans-serif';g.fillText("요즘력 테스트 해보기 → 뜸",540,1830);
+  const blob=await new Promise(r=>c.toBlob(r,"image/png"));const f=new File([blob],"yozmryeok.png",{type:"image/png"});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]});return}catch(e){if(e.name==="AbortError")return}}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="나의_요즘력.png";a.click();toast("그림을 저장했어요");
+}
+
 $("#quizBtn").onclick=quiz;
 $("#tipBtn").onclick=()=>toast("제보 게시판은 곧 열려요");
 $("#q").addEventListener("input",e=>{kw=e.target.value.trim();rows()});
