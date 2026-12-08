@@ -1,0 +1,208 @@
+"""트렌드 사이트 정적 페이지 만들기.
+
+docs/trend/data.json 을 읽어서
+  - docs/trend/w/<id>.html   : 항목마다 한 페이지 (검색에 '○○ 뜻'으로 걸리게)
+  - docs/trend/og/<id>.jpg   : 링크 미리보기 그림 (카톡·쓰레드에 붙일 때 보이는 그림)
+  - docs/trend/og/site.jpg   : 사이트 대표 그림
+  - docs/trend/sitemap.xml   : 검색엔진에 알려줄 주소 목록
+  - docs/trend/index.html    : <!--ALL-->…<!--/ALL--> 사이에 전체 목록 링크
+를 만든다. 사이트 이름·주소는 맨 위 두 줄만 바꾸면 된다.
+"""
+import html, json, os, re, sys
+from datetime import date
+
+SITE = "뜸"
+BASE = "https://tenpm-lab.github.io/tenpm-auto/trend/"
+TAG = "실검이 돌아왔다. 뜻까지 알려주는 실검"
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
+FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
+FONT_R = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
+ST = {"hot": "지금 뜸", "rising": "뜨는 중", "steady": "꾸준히 씀", "fading": "한때 유행"}
+e = lambda s: html.escape(str(s or ""), quote=True)
+
+
+def key(name):
+    """'캥 (유료캥·블루투스캥)' -> '캥'. 검색어로 쓸 핵심 이름."""
+    return re.split(r"\s[\(（]", name)[0].strip()
+
+
+def og_image(path, title, sub, chip):
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return False
+    if not os.path.exists(FONT):
+        return False
+    W, H = 1200, 630
+    im = Image.new("RGB", (W, H), "#F5F4FA")
+    d = ImageDraw.Draw(im)
+    big = lambda s: ImageFont.truetype(FONT, s, index=1)
+    reg = lambda s: ImageFont.truetype(FONT_R, s, index=1)
+    # 로고 타일
+    tile = Image.new("RGBA", (120, 120), (0, 0, 0, 0))
+    td = ImageDraw.Draw(tile)
+    td.rounded_rectangle((0, 0, 119, 119), 34, fill="#FF3D6E")
+    td.text((60, 56), SITE[:1], font=big(68), fill="white", anchor="mm")
+    tile = tile.rotate(4, resample=Image.BICUBIC, expand=True)
+    im.paste(tile, (64, 58), tile)
+    d.text((210, 92), SITE, font=big(44), fill="#1B1A33", anchor="lm")
+    d.text((210, 140), "뜻까지 알려주는 실검", font=reg(28), fill="#8A8AA3", anchor="lm")
+    # 분류 칩
+    if chip:
+        f = big(26)
+        w = d.textlength(chip, font=f)
+        d.rounded_rectangle((W - 64 - w - 36, 72, W - 64, 124), 14, outline="#1B1A33", width=4, fill="white")
+        d.text((W - 64 - w / 2 - 18, 98), chip, font=f, fill="#1B1A33", anchor="mm")
+    # 제목: 길면 줄이기
+    size = 108
+    while size > 56 and d.textlength(title, font=big(size)) > W - 140:
+        size -= 6
+    f = big(size)
+    tw = d.textlength(title, font=f)
+    y = 330
+    d.rectangle((64, y + size * 0.18, 64 + min(tw, W - 128) + 12, y + size * 0.62), fill="#FFE45C")
+    d.text((70, y), title, font=f, fill="#1B1A33", anchor="lm")
+    # 한 줄 설명 (두 줄까지)
+    f = reg(34)
+    words, lines, cur = list(sub), [], ""
+    for ch in words:
+        if d.textlength(cur + ch, font=f) > W - 140:
+            lines.append(cur); cur = ""
+            if len(lines) == 2:
+                break
+        cur += ch
+    if len(lines) < 2 and cur:
+        lines.append(cur)
+    elif len(lines) == 2 and cur:
+        lines[1] = lines[1][:-1] + "…"
+    for i, ln in enumerate(lines[:2]):
+        d.text((70, 448 + i * 50), ln, font=f, fill="#3C3B52", anchor="lm")
+    d.rectangle((0, H - 18, W, H), fill="#FF3D6E")
+    im.save(path, "JPEG", quality=82, optimize=True)
+    return True
+
+
+CSS = """:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
+.wrap{max-width:720px;margin:0 auto;padding:18px 18px 72px}
+.top{display:flex;align-items:center;gap:12px;margin:6px 0 26px;text-decoration:none}
+.logo{width:42px;height:42px;border-radius:13px;background:var(--ddeum);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:25px;transform:rotate(-4deg);flex:none}
+.brand{font-family:var(--display);font-size:22px}.tag{font-size:12px;color:var(--mute)}
+.meta{font-size:13px;color:var(--mute);margin-bottom:6px}
+h1{font-family:var(--display);font-weight:400;font-size:40px;line-height:1.15;margin:4px 0 12px}
+h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
+.lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
+.ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
+.txt{font-size:16px;line-height:1.8;color:#33324a}
+.boss{border-left:4px solid var(--hl);background:#FFFBEA;border-radius:0 12px 12px 0;padding:12px 14px;margin:18px 0;font-size:16px;line-height:1.6}
+.boss b{display:block;font-size:13px;margin-bottom:2px}
+.srcs{font-size:13px;color:var(--mute);line-height:2}.srcs a{color:var(--ink);margin-right:12px;text-underline-offset:3px}
+.acts{display:flex;gap:8px;margin:22px 0 0;flex-wrap:wrap}
+.b1,.b2{border:2px solid var(--ink);border-radius:12px;padding:11px 16px;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
+.b1{background:var(--ddeum);color:#fff;border-color:var(--ddeum)}.b2{background:#fff;color:var(--ink)}
+h2{font-family:var(--display);font-weight:400;font-size:22px;margin:40px 0 8px}
+.rel{list-style:none;margin:0;padding:0}.rel li{border-bottom:1px solid var(--line)}
+.rel a{display:block;padding:12px 2px;text-decoration:none}.rel b{font-size:16px}.rel small{display:block;color:#55546b;font-size:14px;margin-top:2px}
+footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}"""
+
+HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+              '<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">'
+              '<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">')
+ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF3D6E'/%3E"
+        "%3Ctext x='31' y='45' font-size='34' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3E%EB%9C%B8%3C/text%3E%3C/svg%3E")
+
+
+def page(it, related, has_og):
+    k = key(it["name"])
+    url = f"{BASE}w/{it['id']}.html"
+    title = f"{k} 뜻 — {it['one']}"
+    desc = (it["one"] + ". " + it["body"])[:150]
+    og = f"{BASE}og/{it['id']}.jpg" if has_og else f"{BASE}og/site.jpg"
+    ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": k, "description": it["one"],
+          "inDefinedTermSet": {"@type": "DefinedTermSet", "name": f"{SITE} 트렌드 사전", "url": BASE}, "url": url}
+    srcs = " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["t"])}</a>' for s in it.get("src", []))
+    rel = "".join(f'<li><a href="{e(r["id"])}.html"><b>{e(r["name"])}</b><small>{e(r["one"])}</small></a></li>' for r in related)
+    ex = f'<p class="ex">{e(it["example"])}</p>' if it.get("example") else ""
+    return f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{e(title)} | {SITE}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{e(k)} 뜻, 3초 정리">
+<meta property="og:description" content="{e(it['one'])}">
+<meta property="og:type" content="article"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}">
+{HEAD_FONTS}
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<style>{CSS}</style></head><body><div class="wrap">
+<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE[:1]}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+<article>
+<div class="meta">{e(it['cat'])} · {ST.get(it['status'], '')} · {e(it.get('since'))}</div>
+<h1><span>{e(it['name'])}</span></h1>
+<p class="lede">{e(it['one'])}</p>
+{ex}<p class="txt">{e(it['body'])}</p>
+<div class="boss"><b>부장님께 설명하면</b>{e(it['boss'])}</div>
+<div class="srcs">출처 {srcs}</div>
+<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">요즘 뜨는 거 더 보기</a></div>
+</article>
+<h2>같이 보면 좋은 것</h2><ul class="rel">{rel}</ul>
+<footer>마지막 확인 {e(it.get('seen'))} · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+</div><div class="toast" id="t" role="status"></div>
+<script>
+document.getElementById("sh").onclick=async()=>{{const u=location.href,t="'{e(k)}' 무슨 뜻인지 알아? {e(it['one'])}";
+if(navigator.share){{try{{await navigator.share({{text:t,url:u}});return}}catch(x){{if(x.name==="AbortError")return}}}}
+try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)}};
+</script></body></html>
+"""
+
+
+def main():
+    d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
+    items = d["items"]
+    os.makedirs(os.path.join(ROOT, "w"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "og"), exist_ok=True)
+    only_new = "--fast" in sys.argv
+    og_image(os.path.join(ROOT, "og", "site.jpg"), "실검이 돌아왔다", "요즘 뜨는 말·장소·먹거리, 뜻까지 3초 정리", "")
+    ids = set()
+    for it in items:
+        ids.add(it["id"])
+        jp = os.path.join(ROOT, "og", f"{it['id']}.jpg")
+        has = os.path.exists(jp)
+        if not (only_new and has):
+            has = og_image(jp, key(it["name"]), it["one"], it["cat"]) or has
+        same = sorted([x for x in items if x["cat"] == it["cat"] and x["id"] != it["id"]], key=lambda x: x.get("seen", ""), reverse=True)[:4]
+        rest = sorted([x for x in items if x["cat"] != it["cat"]], key=lambda x: x.get("seen", ""), reverse=True)[:2]
+        with open(os.path.join(ROOT, "w", f"{it['id']}.html"), "w", encoding="utf-8") as f:
+            f.write(page(it, same + rest, has))
+    # 지워진 항목 페이지 정리
+    for fn in os.listdir(os.path.join(ROOT, "w")):
+        if fn.endswith(".html") and fn[:-5] not in ids:
+            os.remove(os.path.join(ROOT, "w", fn))
+    # sitemap
+    today = date.today().isoformat()
+    urls = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod></url>"]
+    urls += [f"<url><loc>{BASE}w/{it['id']}.html</loc><lastmod>{it.get('seen', today)}</lastmod></url>" for it in items]
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
+    # index.html 전체 목록 (가나다순, 검색엔진도 링크를 따라갈 수 있게)
+    ip = os.path.join(ROOT, "index.html")
+    s = open(ip, encoding="utf-8").read()
+    byname = sorted(items, key=lambda x: x["name"])
+    links = " ".join(f'<a href="w/{e(x["id"])}.html">{e(key(x["name"]))}</a>' for x in byname)
+    block = f'<!--ALL--><details class="all"><summary>가나다순 전체 목록 ({len(items)}개)</summary><p>{links}</p></details><!--/ALL-->'
+    if "<!--ALL-->" in s:
+        s = re.sub(r"<!--ALL-->.*?<!--/ALL-->", lambda m: block, s, flags=re.S)
+    else:
+        s = s.replace("  <footer>", "  " + block + "\n\n  <footer>", 1)
+    open(ip, "w", encoding="utf-8").write(s)
+    print("pages", len(items))
+
+
+if __name__ == "__main__":
+    main()
