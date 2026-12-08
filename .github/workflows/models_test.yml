@@ -1,0 +1,18 @@
+name: 모델 연결 시험
+on: workflow_dispatch
+permissions:
+  models: read
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://models.github.ai/inference/chat/completions https://models.inference.ai.azure.com/chat/completions; do
+            echo "== $u"
+            curl -sS -i "$u" -H "Content-Type: application/json" -H "Authorization: Bearer $GITHUB_TOKEN" \
+              -d '{"model":"openai/gpt-4.1-mini","messages":[{"role":"user","content":"say hi"}]}' | head -c 600; echo
+          done
+          curl -sS -i https://api.github.com/zen | head -5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
