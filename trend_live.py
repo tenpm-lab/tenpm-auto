@@ -64,10 +64,40 @@ PROMPT = """너는 실시간 검색어 사이트 편집자야. 검색어와 그 
 JSON 한 줄로만 답해: {"why":"...","tag":"..."}"""
 
 
+SPORT = re.compile(r"SPOTV|스포츠|OSEN|STN|풋볼|베스트일레븐|인터풋볼|마이데일리|엑스포츠")
+ENT = re.compile(r"연예|텐아시아|스타뉴스|enews|TV리포트|iMBC|디스패치|뉴스엔|조이뉴스|일간스포츠")
+
+
+def headline(kw, news):
+    """AI 없이: 검색어가 들어간 한국어 기사 제목을 짧게 다듬어 '왜 떴는지' 한 줄로."""
+    ts = [n for n in news if norm(kw) in norm(n["t"])] or news
+    best = None
+    for n in ts:
+        t = n["t"]
+        t = re.sub(r"\[[^\]]*\]|【[^】]*】|<[^>]*>|\([^)]*\)", " ", t)       # [단독] (종합) 같은 것
+        t = re.sub(r"\s[-|ㅣ]\s.*$", "", t)                                      # ' - 언론사' 꼬리
+        t = re.sub(r"[\"“”‘’]", "", t).replace("'", "")
+        parts = [p.strip(" ,.?!") for p in re.split(r"…|\.\.\.|·{2,}|⋯|\s/\s|>|→", t) if p.strip(" ,.?!")]
+        if not parts:
+            continue
+        p = next((x for x in parts if norm(kw) in norm(x)), parts[0])
+        p = re.sub(r"\s+", " ", p).strip(" ,")
+        if len(p) > 42:
+            p = p[:42].rsplit(" ", 1)[0] + "…"
+        if len(p) >= 8 and (best is None or (norm(kw) in norm(p)) > (norm(kw) in norm(best))):
+            best = p
+    src = " ".join(n.get("s", "") for n in news)
+    tag = "스포츠" if SPORT.search(src) else ("연예" if ENT.search(src) else "")
+    return {"why": best or "", "tag": tag, "by": "기사"}
+
+
+AI_OK = [True]
+
+
 def explain(kw, news):
     """GitHub Models(무료, 액션 기본 토큰)로 '왜 떴는지' 한 줄. 실패하면 None."""
     tok = os.environ.get("GITHUB_TOKEN")
-    if not tok:
+    if not tok or not AI_OK[0]:
         return None
     body = {
         "model": "openai/gpt-4.1-mini",
@@ -84,13 +114,10 @@ def explain(kw, news):
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             raw = r.read().decode("utf-8", "replace")
-            if not raw.startswith("{"):
-                print("상태:", r.status, r.geturl(), dict(r.headers))
-        try:
-            txt = json.loads(raw)["choices"][0]["message"]["content"]
-        except Exception:
-            print("응답 이상:", raw[:200])
-            raise
+        if not raw.startswith("{"):
+            AI_OK[0] = False  # 무료 AI가 막혀 있음(12/8: 'OK'만 옴) → 이번엔 기사 제목으로
+            return None
+        txt = json.loads(raw)["choices"][0]["message"]["content"]
         m = re.search(r"\{.*\}", txt, re.S)
         j = json.loads(m.group(0)) if m else {}
         why = re.sub(r"\s+", " ", str(j.get("why", ""))).strip().strip('"\'')
@@ -154,8 +181,8 @@ def main():
     for x in items:
         w = why.get(x["kw"])
         # 처음 보거나, 지난번에 설명을 못 만든 건 기사가 바뀌었을 수 있으니 다시 (한 번에 최대 12개)
-        if (w is None or (not w.get("why") and w.get("n", 0) < 3)) and asked < 12:
-            r = explain(x["kw"], x["news"])
+        if (w is None or w.get("by") == "기사" or (not w.get("why") and w.get("n", 0) < 3)) and asked < 20:
+            r = explain(x["kw"], x["news"]) or headline(x["kw"], x["news"])
             asked += 1
             if r is not None:
                 r["n"] = (w or {}).get("n", 0) + 1
@@ -179,6 +206,7 @@ def main():
                 day = old.get("day", [])
         except Exception:
             pass
+    day = [d for d in day if HAN.search(d["kw"]) and any(HAN.search(n.get("t", "")) for n in d.get("news", []))]
     seen = {d["kw"]: d for d in day}
     for i, x in enumerate(items):
         d = seen.get(x["kw"])
@@ -191,6 +219,9 @@ def main():
             d = {"kw": x["kw"], "first": hm, "last": hm, "best": i + 1, "news": x["news"]}
             day.append(d)
             seen[x["kw"]] = d
+    for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
+        if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
+            why[d["kw"]] = headline(d["kw"], d.get("news", []))
     data = {
         "date": today,
         "day": day,
