@@ -34,8 +34,8 @@ jobs:
           GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python token_refresh.py
-      - name: 쿠파스 부계정 연장 (토큰 있을 때만)
-        if: always()
+      - name: 쿠파스 부계정 연장 (12/8 계정 잃어서 꺼둠)
+        if: false
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_DEAL }}
           SECRET_NAME: THREADS_TOKEN_DEAL
