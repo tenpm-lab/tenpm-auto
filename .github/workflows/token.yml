@@ -42,6 +42,14 @@ jobs:
           GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python token_refresh.py
+      - name: 검색 토큰 연장 (있을 때만)
+        if: always()
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_SEARCH }}
+          SECRET_NAME: THREADS_TOKEN_SEARCH
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python token_refresh.py
       - name: 기록 저장
         if: always()
         run: |

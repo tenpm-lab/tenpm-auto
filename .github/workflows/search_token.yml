@@ -1,0 +1,27 @@
+name: 검색 토큰 만들기
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "권한 코드 받기 화면에서 복사한 코드 붙여넣기"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pynacl
+      - name: 코드 → 60일 토큰 → 비밀값
+        env:
+          CODE: ${{ inputs.code }}
+          APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+        run: python search_token.py

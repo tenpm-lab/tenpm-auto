@@ -1,0 +1,19 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>권한 코드 받기</title>
+<style>body{font-family:sans-serif;background:#111;color:#eee;max-width:560px;margin:40px auto;padding:0 16px;line-height:1.6}
+button{font-size:18px;padding:12px 20px;border-radius:10px;border:0;background:#2ea043;color:#fff;cursor:pointer}
+a{color:#58a6ff}.box{background:#222;border-radius:10px;padding:14px;margin:14px 0}</style></head><body>
+<h2>권한 코드 받기</h2>
+<div id="ok" style="display:none">
+<p>1. 아래 버튼을 눌러 코드를 복사해요. (코드는 1시간 안에, 한 번만 쓸 수 있어요)</p>
+<button id="cp">코드 복사</button> <span id="done"></span>
+<div class="box">2. <a href="https://github.com/tenpm-lab/tenpm-auto/actions/workflows/search_token.yml" target="_blank">검색 토큰 만들기</a> 화면 → 오른쪽 <b>Run workflow</b> → 칸에 붙여넣기 → 초록 <b>Run workflow</b></div>
+</div>
+<p id="no" style="display:none">코드가 없어요. 허용 화면부터 다시 해주세요.</p>
+<script>
+var c=new URLSearchParams(location.search).get("code");
+if(c){c=c.replace(/#_$/,"");document.getElementById("ok").style.display="block";
+document.getElementById("cp").onclick=function(){navigator.clipboard.writeText(c).then(function(){document.getElementById("done").textContent="복사됨 ✅"})};
+history.replaceState(null,"",location.pathname);}
+else document.getElementById("no").style.display="block";
+</script></body></html>

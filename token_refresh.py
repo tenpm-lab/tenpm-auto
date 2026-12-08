@@ -51,7 +51,7 @@ def main():
     old = os.environ.get("THREADS_TOKEN", "").strip()
     if not old:
         if SECRET != "THREADS_TOKEN":
-            print("부계정 토큰 없음 - 건너뜀"); return
+            print(SECRET + " 없음 - 건너뜀"); return
         fail("THREADS_TOKEN 없음")
     if not os.environ.get("GH_SECRETS_PAT", "").strip():
         fail("GH_SECRETS_PAT 없음 (GitHub 비밀값에 넣어야 함)")
