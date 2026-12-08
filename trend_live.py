@@ -219,6 +219,12 @@ def main():
             d = {"kw": x["kw"], "first": hm, "last": hm, "best": i + 1, "news": x["news"]}
             day.append(d)
             seen[x["kw"]] = d
+    # 걸러내서 10개가 안 되면, 오늘 먼저 올라왔던 검색어 중 최근 것으로 10개 채움 (12/9 사장님)
+    if len(items) < 10:
+        have = {x["kw"] for x in items}
+        rest = sorted([d for d in day if d["kw"] not in have], key=lambda d: (d["last"], -d["best"]), reverse=True)
+        for d in rest[: 10 - len(items)]:
+            items.append({"kw": d["kw"], "traffic": "", "news": d.get("news", []), "mark": "down"})
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
         if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
             why[d["kw"]] = headline(d["kw"], d.get("news", []))
