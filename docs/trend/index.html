@@ -171,11 +171,17 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
 
 <script>
 const CATS=["전체","말","온라인","먹거리","장소","볼거리","물건","키워드"];
-const ST={hot:"지금 뜸",rising:"뜨는 중",steady:"꾸준히 씀",fading:"한때 유행"};
+const ST={hot:"지금 뜸",rising:"뜨는 중",steady:"꾸준히 씀",fading:"지난 유행"};
 const ORD={hot:0,rising:1,steady:2,fading:3};
 const GDESC={hot:"요즘 제일 많이 보이는 것",rising:"막 올라오는 중",steady:"유행 지나도 계속 쓰는 말",fading:"지나갔지만 알아두면 좋은 것"};
 const LIM={hot:10,rising:8,steady:6,fading:5};let OPEN={},MODE="new";
 const WEEK=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
+const TODAY=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
+const ago=x=>Math.round((Date.parse(TODAY)-Date.parse(x||TODAY))/864e5);
+// 저절로 식는 규칙: 끝난 행사·두 달 조용 → 지난 유행, 3주 조용한 '지금 뜸' → 뜨는 중
+function eff(it){const s=it.status;if(s==="steady"||s==="fading")return s;
+ if(it.until&&it.until<TODAY)return "fading";const a=ago(it.seen);
+ if(a>60)return "fading";if(s==="hot"&&a>21)return "rising";return s}
 const mon=x=>{const[y,m]=x.split("-");return y==="2026"?`${+m}월`:`${y}년 ${+m}월`};
 let D=[],LIVE=null,cat="전체",kw="";
 const $=s=>document.querySelector(s);
@@ -212,22 +218,29 @@ function hit(it){
   if(!kw)return true;
   return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
 }
-function rowHTML(it){return `<li class="${esc(it.status)}" tabindex="0" data-id="${esc(it.id)}"><span class="dot ${esc(it.status)}" title="${ST[it.status]}"></span><span class="nm"><span>${esc(it.name)}</span>${(it.seen||"")>=WEEK?'<i class="nw">NEW</i>':""}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
+function rowHTML(it){return `<li class="${esc(eff(it))}" tabindex="0" data-id="${esc(it.id)}"><span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span><span class="nm"><span>${esc(it.name)}</span>${(it.seen||"")>=WEEK?'<i class="nw">NEW</i>':""}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
 function rows(){
-  const L=D.filter(hit).sort((a,b)=>ORD[a.status]-ORD[b.status]);
+  const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
   if(!L.length){$("#rows").innerHTML=`<li class="empty" style="display:block;cursor:default">'${esc(kw)}'은 아직 없어요. 제보해 주시면 찾아서 정리할게요.</li>`;return}
   let h="";
   if(kw){h=L.map(rowHTML).join("")}
   else if(MODE==="new"){
-    const N=[...L].sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));
-    let cur="",shown=0;const lim=OPEN.new?N.length:30;
-    for(const it of N.slice(0,lim)){const m=mon(it.seen||"2026-01");if(m!==cur){cur=m;h+=`<li class="grp"><b>${m}</b><em>${m===mon(new Date().toISOString().slice(0,10))?"이번 달 새로 뜬 것":""}</em></li>`}h+=rowHTML(it)}
+    const N=L.filter(i=>["hot","rising"].includes(eff(i))).sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));
+    let cur="";const lim=OPEN.new?N.length:30;
+    for(const it of N.slice(0,lim)){const m=mon(it.seen||"2026-01");if(m!==cur){cur=m;h+=`<li class="grp"><b>${m}</b><em>${m===mon(TODAY)?"이번 달 새로 뜬 것":""}</em></li>`}h+=rowHTML(it)}
     if(N.length>lim)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-st="new">${N.length-lim}개 더 보기</button></li>`;
+    for(const st of ["steady","fading"]){
+      const G=L.filter(i=>eff(i)===st).sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));if(!G.length)continue;
+      const lm=OPEN[st]?G.length:LIM[st];
+      h+=`<li class="grp"><span class="dot ${st}" style="margin:0"></span><b>${st==="fading"?"지난 유행":"꾸준히 쓰는 말"}</b><small>${G.length}</small><em>${GDESC[st]}</em></li>`;
+      h+=G.slice(0,lm).map(rowHTML).join("");
+      if(G.length>lm)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-st="${st}">${G.length-lm}개 더 보기</button></li>`;
+    }
   }
   else{
     for(const st of ["hot","rising","steady","fading"]){
-      const G=L.filter(i=>i.status===st);if(!G.length)continue;
+      const G=L.filter(i=>eff(i)===st);if(!G.length)continue;
       const lim=OPEN[st]?G.length:LIM[st];
       h+=`<li class="grp" aria-hidden="false"><span class="dot ${st}" style="margin:0"></span><b>${ST[st]}</b><small>${G.length}</small><em>${GDESC[st]}</em></li>`;
       h+=G.slice(0,lim).map(rowHTML).join("");
@@ -246,7 +259,7 @@ function openItem(id){
   const it=D.find(i=>i.id===id);if(!it)return;
   history.replaceState(null,"","#"+id);
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
-  <div class="meta">${esc(it.cat)} · ${ST[it.status]} · ${esc(it.since)}</div>
+  <div class="meta">${esc(it.cat)} · ${ST[eff(it)]} · ${esc(it.since)}</div>
   <h3>${esc(it.name)}</h3><p class="lede">${esc(it.one)}</p>
   ${it.example?`<div class="ex">"${esc(it.example)}"</div>`:""}
   <div class="txt">${esc(it.body)}</div>

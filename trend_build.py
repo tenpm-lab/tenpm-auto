@@ -18,8 +18,27 @@ TAG = "실검이 돌아왔다. 뜻까지 알려주는 실검"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 FONT_R = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
-ST = {"hot": "지금 뜸", "rising": "뜨는 중", "steady": "꾸준히 씀", "fading": "한때 유행"}
+ST = {"hot": "지금 뜸", "rising": "뜨는 중", "steady": "꾸준히 씀", "fading": "지난 유행"}
 e = lambda s: html.escape(str(s or ""), quote=True)
+
+
+def eff(it, today=None):
+    """화면과 같은 '저절로 식는' 규칙: 끝난 행사·두 달 조용 → 지난 유행, 3주 조용한 지금 뜸 → 뜨는 중."""
+    s = it.get("status")
+    if s in ("steady", "fading"):
+        return s
+    today = today or date.today().isoformat()
+    if it.get("until") and it["until"] < today:
+        return "fading"
+    try:
+        a = (date.fromisoformat(today) - date.fromisoformat(it.get("seen", today))).days
+    except ValueError:
+        a = 0
+    if a > 60:
+        return "fading"
+    if s == "hot" and a > 21:
+        return "rising"
+    return s
 
 
 def key(name):
@@ -143,7 +162,7 @@ def page(it, related, has_og):
 <style>{CSS}</style></head><body><div class="wrap">
 <a class="top" href="../"><div class="logo" aria-hidden="true">{SITE[:1]}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
 <article>
-<div class="meta">{e(it['cat'])} · {ST.get(it['status'], '')} · {e(it.get('since'))}</div>
+<div class="meta">{e(it['cat'])} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
 <p class="lede">{e(it['one'])}</p>
 {ex}<p class="txt">{e(it['body'])}</p>
