@@ -5,6 +5,7 @@
 이전 순위와 비교해서 NEW / 상승 표시를 붙인다.
 """
 import json
+import os
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -35,19 +36,61 @@ def parse(raw):
         kw = text(it, "title")
         if not kw:
             continue
+        if not HAN.search(kw):
+            continue  # 한글 없는 검색어(외국어)는 뺌
         news = []
-        items = it.findall("ht:news_item", NS)
-        ko = lambda n: bool(re.search(r"[가-힣]", text(n, "ht:news_item_title") or ""))
-        items = sorted(items, key=lambda n: not ko(n))  # 한국어 기사 먼저
-        for n in items[:2]:
+        items = [n for n in it.findall("ht:news_item", NS) if HAN.search(text(n, "ht:news_item_title"))]
+        for n in items[:3]:
             t, u, s = text(n, "ht:news_item_title"), text(n, "ht:news_item_url"), text(n, "ht:news_item_source")
             if t and u.startswith("http"):
                 news.append({"t": t, "u": u, "s": s})
+        if not news:
+            continue  # 한국 기사 없는 건 왜 떴는지 몰라서 뺌
         out.append({"kw": kw, "traffic": text(it, "ht:approx_traffic"), "news": news})
     return out
 
 
 DATA = Path("docs/trend/data.json")
+HAN = re.compile(r"[가-힣]")
+MODEL_URL = "https://models.github.ai/inference/chat/completions"
+TAGS = ["스포츠", "연예", "방송", "정치", "사회", "경제", "IT", "생활", "날씨", "사건사고", "기타"]
+PROMPT = """너는 실시간 검색어 사이트 편집자야. 검색어와 그 시각 기사 제목들을 보고, 사람들이 왜 이걸 검색하는지 한 줄로 알려줘.
+규칙:
+- 기사 제목에 나온 사실만. 추측·과장 금지. 기사로 알 수 없으면 why 는 빈 문자열.
+- why 는 15~38자, 부드러운 말투로 끝냄(~했대요 / ~래요 / ~예요). 따옴표·말줄임표·이모지 없이.
+- 사람이면 누군지(직업·팀)를 짧게 넣기. 예: "축구 김민재, 뮌헨과 재계약 새해에 다시 논의한대요"
+- tag 는 다음 중 하나: """ + "·".join(TAGS) + """
+JSON 한 줄로만 답해: {"why":"...","tag":"..."}"""
+
+
+def explain(kw, news):
+    """GitHub Models(무료, 액션 기본 토큰)로 '왜 떴는지' 한 줄. 실패하면 None."""
+    tok = os.environ.get("GITHUB_TOKEN")
+    if not tok:
+        return None
+    body = {
+        "model": "openai/gpt-4.1-mini",
+        "temperature": 0.2,
+        "messages": [
+            {"role": "system", "content": PROMPT},
+            {"role": "user", "content": "검색어: " + kw + "\n기사 제목:\n" + "\n".join("- " + n["t"] for n in news)},
+        ],
+    }
+    req = urllib.request.Request(MODEL_URL, data=json.dumps(body).encode(), method="POST", headers={
+        "Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            txt = json.loads(r.read())["choices"][0]["message"]["content"]
+        m = re.search(r"\{.*\}", txt, re.S)
+        j = json.loads(m.group(0)) if m else {}
+        why = re.sub(r"\s+", " ", str(j.get("why", ""))).strip().strip('"\'')
+        tag = j.get("tag") if j.get("tag") in TAGS else "기타"
+        if not (5 <= len(why) <= 60):
+            return {"why": "", "tag": tag}
+        return {"why": why, "tag": tag}
+    except Exception as e:
+        print("설명 실패:", kw, type(e).__name__, str(e)[:120])
+        return None
 
 
 def norm(s):
@@ -88,6 +131,24 @@ def main():
         except Exception:
             pass
     items = parse(fetch())[:20]
+    why = {}
+    if OUT.exists():
+        try:
+            why = json.loads(OUT.read_text(encoding="utf-8")).get("why", {})
+        except Exception:
+            pass
+    asked = 0
+    for x in items:
+        w = why.get(x["kw"])
+        # 처음 보거나, 지난번에 설명을 못 만든 건 기사가 바뀌었을 수 있으니 다시 (한 번에 최대 12개)
+        if (w is None or (not w.get("why") and w.get("n", 0) < 3)) and asked < 12:
+            r = explain(x["kw"], x["news"])
+            asked += 1
+            if r is not None:
+                r["n"] = (w or {}).get("n", 0) + 1
+                why[x["kw"]] = r
+    keep = {x["kw"] for x in items}
+    why = dict([(k, v) for k, v in why.items() if k not in keep][-300:] + [(k, why[k]) for k in keep if k in why])
     if not items:
         print("받은 급상승어 없음 — 그대로 둠")
         return
@@ -120,6 +181,7 @@ def main():
     data = {
         "date": today,
         "day": day,
+        "why": why,
         "hits": hits_for([d["kw"] for d in day]),
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "source": {"t": "구글 트렌드 한국 급상승 검색어", "u": "https://trends.google.co.kr/trending?geo=KR"},
