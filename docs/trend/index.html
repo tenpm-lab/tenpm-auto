@@ -68,7 +68,13 @@ button{font-family:inherit}
 .rows{list-style:none;margin:0;padding:0}
 .rows li{display:grid;grid-template-columns:14px 1fr auto;gap:4px 12px;align-items:start;padding:16px 2px;border-bottom:1px solid var(--line);cursor:pointer}
 .dot{width:10px;height:10px;border-radius:50%;margin-top:7px}
-.dot.hot{background:var(--ddeum)}.dot.rising{background:#FFA51F}.dot.fading{background:#C9C8D6}
+.dot.hot{background:var(--ddeum)}.dot.rising{background:#FFA51F}.dot.steady{background:#7A79A0}.dot.fading{background:#C9C8D6}
+.rows li.grp{display:flex;align-items:center;gap:8px;padding:22px 2px 6px;border-bottom:2px solid var(--ink);cursor:default}
+.grp b{font-family:var(--display);font-weight:400;font-size:19px}
+.grp small{font-size:13px;color:var(--mute);font-weight:700}
+.grp em{margin-left:auto;font-style:normal;font-size:12px;color:var(--mute)}
+.more{display:block;width:100%;margin:6px 0 0;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:14px;font-weight:800;color:var(--ink);cursor:pointer}
+.tab small{font-size:11px;font-weight:700;margin-left:3px;opacity:.7}
 .nm{font-size:18px;font-weight:800;letter-spacing:-.3px}
 .rows li.hot .nm span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .one{grid-column:2/4;font-size:15px;line-height:1.5;color:#3c3b52}
@@ -152,9 +158,11 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
 <div class="toast" id="toast" role="status"></div>
 
 <script>
-const CATS=["전체","말","장소","먹거리","온라인","키워드","물건"];
-const ST={hot:"지금 뜸",rising:"뜨는 중",fading:"한때 유행"};
-const ORD={hot:0,rising:1,fading:2};
+const CATS=["전체","말","온라인","먹거리","장소","볼거리","물건","키워드"];
+const ST={hot:"지금 뜸",rising:"뜨는 중",steady:"꾸준히 씀",fading:"한때 유행"};
+const ORD={hot:0,rising:1,steady:2,fading:3};
+const GDESC={hot:"요즘 제일 많이 보이는 것",rising:"막 올라오는 중",steady:"유행 지나도 계속 쓰는 말",fading:"지나갔지만 알아두면 좋은 것"};
+const LIM={hot:10,rising:8,steady:6,fading:5};let OPEN={};
 let D=[],LIVE=null,cat="전체",kw="";
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -180,20 +188,34 @@ function openLive(i){
 }
 
 function tabs(){
-  $("#tabs").innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("");
-  $("#tabs").querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.c;tabs();rows()});
+  const n=c=>c==="전체"?D.length:D.filter(i=>i.cat===c).length;
+  $("#tabs").innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}<small>${n(c)}</small></button>`).join("");
+  $("#tabs").querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.c;OPEN={};tabs();rows()});
 }
 function hit(it){
   if(cat!=="전체"&&it.cat!==cat)return false;
   if(!kw)return true;
   return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
 }
+function rowHTML(it){return `<li class="${esc(it.status)}" tabindex="0" data-id="${esc(it.id)}"><span class="dot ${esc(it.status)}" title="${ST[it.status]}"></span><span class="nm"><span>${esc(it.name)}</span></span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[a.status]-ORD[b.status]);
   $("#cnt").textContent=`${L.length}개`;
   if(!L.length){$("#rows").innerHTML=`<li class="empty" style="display:block;cursor:default">'${esc(kw)}'은 아직 없어요. 제보해 주시면 찾아서 정리할게요.</li>`;return}
-  $("#rows").innerHTML=L.map(it=>`<li class="${esc(it.status)}" tabindex="0" data-id="${esc(it.id)}"><span class="dot ${esc(it.status)}" title="${ST[it.status]}"></span><span class="nm"><span>${esc(it.name)}</span></span><span class="ct">${esc(it.cat)} · ${ST[it.status]}</span><span class="one">${esc(it.one)}</span></li>`).join("");
+  let h="";
+  if(kw){h=L.map(rowHTML).join("")}
+  else{
+    for(const st of ["hot","rising","steady","fading"]){
+      const G=L.filter(i=>i.status===st);if(!G.length)continue;
+      const lim=OPEN[st]?G.length:LIM[st];
+      h+=`<li class="grp" aria-hidden="false"><span class="dot ${st}" style="margin:0"></span><b>${ST[st]}</b><small>${G.length}</small><em>${GDESC[st]}</em></li>`;
+      h+=G.slice(0,lim).map(rowHTML).join("");
+      if(G.length>lim)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-st="${st}">${ST[st]} ${G.length-lim}개 더 보기</button></li>`;
+    }
+  }
+  $("#rows").innerHTML=h;
   $("#rows").querySelectorAll("li[data-id]").forEach(li=>{const go=()=>openItem(li.dataset.id);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
+  $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{OPEN[b.dataset.st]=1;rows()});
 }
 function openS(h){$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus()}
 function closeS(){$("#bg").classList.remove("on");if(location.hash)history.replaceState(null,"",location.pathname)}
