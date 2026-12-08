@@ -19,9 +19,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pynacl
+      - name: 코드 가리기 (공개 저장소라 기록에 안 남게)
+        run: |
+          CODE=$(jq -r '.inputs.code' "$GITHUB_EVENT_PATH")
+          echo "::add-mask::$CODE"
+          echo "CODE=$CODE" >> "$GITHUB_ENV"
       - name: 코드 → 60일 토큰 → 비밀값
         env:
-          CODE: ${{ inputs.code }}
           APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
           GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
         run: python search_token.py
