@@ -7,6 +7,8 @@ on:
     paths:
       - "docs/trend/data.json"
       - "trend_build.py"
+  schedule:
+    - cron: "7 15 * * *"   # 매일 00:07 (한국) — 날짜 지나 식은 항목 표시 갱신
   workflow_dispatch:
 
 permissions:
