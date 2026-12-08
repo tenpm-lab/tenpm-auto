@@ -78,7 +78,9 @@ def explain(kw, news):
         ],
     }
     req = urllib.request.Request(MODEL_URL, data=json.dumps(body).encode(), method="POST", headers={
-        "Authorization": "Bearer " + tok, "Content-Type": "application/json"})
+        "Authorization": "Bearer " + tok, "Content-Type": "application/json",
+        "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "tenpm-trend"})
     try:
         with urllib.request.urlopen(req, timeout=40) as r:
             raw = r.read().decode("utf-8", "replace")
