@@ -13,7 +13,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from token_refresh import gh  # noqa: E402
 
-APP_ID = "1484751633565047"
+APP_ID = "1150912584366875"  # Threads 앱 ID (메타 앱 번호와 다름)
 REDIRECT = "https://tenpm-lab.github.io/tenpm-auto/token/"
 REPO = os.environ.get("GITHUB_REPOSITORY", "tenpm-lab/tenpm-auto")
 
