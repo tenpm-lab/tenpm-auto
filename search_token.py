@@ -49,7 +49,6 @@ def main():
         print("❌ 넣을 곳 이름이 이상함"); sys.exit(1)
     me = call("https://graph.threads.net/v1.0/me?" + urllib.parse.urlencode({"fields": "username", "access_token": long_}))
     who = me.get("username", "")
-    print("토큰 주인:", who)
     if target == "THREADS_TOKEN_DEAL" and who != "ssage.zip":
         print("❌ 부계정이 아닌 계정으로 허용했어요. 시크릿 창에서 ssage.zip 으로 로그인한 뒤 다시 해주세요."); sys.exit(1)
     import base64
