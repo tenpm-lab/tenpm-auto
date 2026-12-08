@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>요즘 뭐 뜸? — 지금 뜨는 말·장소·먹거리 한눈에</title>
+<meta name="description" content="요즘 MZ가 쓰는 말, 성수 팝업, 줄 서는 디저트, 온라인에서 뜨는 것까지. 출처 달아 매주 정리하고, 부장님도 이해하게 풀어드려요.">
+<meta property="og:title" content="요즘 뭐 뜸?">
+<meta property="og:description" content="지금 뜨는 말·장소·먹거리·온라인 유행을 한눈에. 나의 요즘력 테스트도 있어요.">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1d1d1f;--sub:#6b6b70;--line:#ecebe6;--hot:#ff4d3d;--rise:#ff9f1a;--fade:#9aa0a6;--acc:#5b4bff;--accbg:#efedff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 80px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:8px 0 14px}
+h1{font-size:30px;line-height:1.1;margin:0;letter-spacing:-.5px}
+h1 span{color:var(--hot)}
+.upd{font-size:12px;color:var(--sub);white-space:nowrap}
+.lead{color:var(--sub);font-size:14px;margin:0 0 16px;line-height:1.5}
+.search{position:relative;margin-bottom:12px}
+.search input{width:100%;font-size:16px;padding:13px 14px 13px 40px;border:1px solid var(--line);border-radius:14px;background:#fff;outline:none}
+.search input:focus{border-color:var(--acc)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.45}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.banner{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--accbg);border-radius:16px;padding:14px 16px;margin-bottom:18px}
+.banner b{display:block;font-size:15px}
+.banner small{color:var(--sub);font-size:13px}
+.btn{border:0;border-radius:12px;padding:10px 14px;font-size:14px;font-weight:700;cursor:pointer;background:var(--acc);color:#fff;white-space:nowrap}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.sec{font-size:13px;color:var(--sub);margin:18px 2px 8px;font-weight:700}
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 15px;cursor:pointer;transition:transform .08s}
+.card:active{transform:scale(.99)}
+.row{display:flex;align-items:center;gap:6px;margin-bottom:6px;flex-wrap:wrap}
+.badge{font-size:11px;font-weight:800;border-radius:6px;padding:3px 7px;color:#fff}
+.b-hot{background:var(--hot)}.b-rising{background:var(--rise)}.b-fading{background:var(--fade)}
+.cat{font-size:11px;color:var(--sub);border:1px solid var(--line);border-radius:6px;padding:2px 6px}
+.card h3{margin:0 0 4px;font-size:17px;letter-spacing:-.2px}
+.card p{margin:0;font-size:14px;color:#3a3a3f;line-height:1.45}
+.since{font-size:12px;color:var(--sub);margin-top:8px}
+.empty{color:var(--sub);text-align:center;padding:40px 0}
+.sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:flex-end;justify-content:center;z-index:10}
+.sheet-bg.on{display:flex}
+.sheet{background:#fff;width:100%;max-width:760px;max-height:88vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px 18px calc(28px + env(safe-area-inset-bottom))}
+@media(min-width:760px){.sheet-bg{align-items:center}.sheet{border-radius:22px}}
+.sheet h2{margin:6px 0 8px;font-size:24px}
+.sheet .one{font-size:16px;font-weight:600;line-height:1.45;margin:0 0 12px}
+.sheet .body{font-size:15px;line-height:1.65;color:#333}
+.boss{background:#fff8e6;border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14px;line-height:1.55}
+.boss b{display:block;font-size:12px;color:#a06a00;margin-bottom:3px}
+.ex{background:#f3f3f1;border-radius:12px;padding:10px 14px;font-size:14px;margin:10px 0}
+.src{font-size:13px;color:var(--sub);margin-top:14px;line-height:1.8}
+.src a{margin-right:10px}
+.x{float:right;border:0;background:#f1f1ef;border-radius:50%;width:34px;height:34px;font-size:18px;cursor:pointer}
+.actions{display:flex;gap:8px;margin-top:16px}
+.q h3{font-size:19px;line-height:1.45;margin:4px 44px 14px 0}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:13px 14px;font-size:15px;margin-bottom:8px;cursor:pointer}
+.opt.ok{border-color:#1db954;background:#eafaf0}.opt.no{border-color:var(--hot);background:#fff0ee}
+.prog{font-size:12px;color:var(--sub)}
+.result{text-align:center;padding:8px 0}
+.result .big{font-size:54px;font-weight:900;margin:6px 0;color:var(--acc)}
+.result .title{font-size:20px;font-weight:800;margin-bottom:6px}
+footer{margin-top:34px;font-size:12px;color:var(--sub);line-height:1.7;text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d1d1f;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>요즘 뭐 뜸<span>?</span></h1>
+    <div class="upd" id="upd"></div>
+  </header>
+  <p class="lead">요즘 쓰는 말, 성수 팝업, 줄 서는 디저트, 온라인에서 뜨는 것까지.<br>출처 달아 정리하고, 부장님도 이해하게 풀어드려요.</p>
+
+  <div class="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="모르는 말 검색해 보세요 (예: 밤티, 두쫀쿠)" autocomplete="off">
+  </div>
+  <div class="chips" id="chips"></div>
+
+  <div class="banner">
+    <div><b>나의 요즘력은 몇 점?</b><small>5문제 · 30초 · 결과 공유하기</small></div>
+    <button class="btn" id="quizBtn">테스트하기</button>
+  </div>
+
+  <div id="list"></div>
+
+  <div class="banner" style="margin-top:22px;background:#f1f1ef">
+    <div><b>이거 요즘 뜨는데 없네?</b><small>제보 게시판을 준비하고 있어요</small></div>
+    <button class="btn ghost" id="tipBtn">제보하기</button>
+  </div>
+
+  <footer>
+    AI가 뉴스·뉴스레터·SNS를 찾아 매주 정리해요. 모든 내용에 출처 링크가 있어요.<br>
+    틀린 내용이 있으면 제보해 주세요.<br>
+    만든 사람 · <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a>
+  </footer>
+</div>
+
+<div class="sheet-bg" id="sheetBg"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const CATS=["전체","말","장소","먹거리","온라인","키워드","물건"];
+const ST={hot:["지금 뜸","b-hot"],rising:["뜨는 중","b-rising"],fading:["지나가는 중","b-fading"]};
+const ORDER={hot:0,rising:1,fading:2};
+let DATA=[],cat="전체",kw="";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1800)}
+
+function chips(){
+  $("#chips").innerHTML=CATS.map(c=>`<button class="chip${c===cat?" on":""}" data-c="${c}">${c}</button>`).join("");
+  $("#chips").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{cat=b.dataset.c;chips();render()});
+}
+function match(it){
+  if(cat!=="전체"&&it.cat!==cat)return false;
+  if(!kw)return true;
+  const h=(it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase();
+  return h.includes(kw.toLowerCase());
+}
+function card(it){
+  const s=ST[it.status]||ST.rising;
+  return `<div class="card" data-id="${esc(it.id)}"><div class="row"><span class="badge ${s[1]}">${s[0]}</span><span class="cat">${esc(it.cat)}</span></div><h3>${esc(it.name)}</h3><p>${esc(it.one)}</p><div class="since">${esc(it.since)}</div></div>`;
+}
+function render(){
+  const items=DATA.filter(match).sort((a,b)=>ORDER[a.status]-ORDER[b.status]);
+  if(!items.length){$("#list").innerHTML=`<div class="empty">아직 없는 말이에요.<br>제보해 주시면 찾아서 정리할게요.</div>`;return}
+  const groups=[["hot","🔥 지금 뜨는 것"],["rising","📈 뜨는 중"],["fading","🧊 한때 유행"]];
+  $("#list").innerHTML=groups.map(([k,t])=>{const g=items.filter(i=>i.status===k);return g.length?`<div class="sec">${t}</div><div class="grid">${g.map(card).join("")}</div>`:""}).join("");
+  $("#list").querySelectorAll(".card").forEach(c=>c.onclick=()=>openItem(c.dataset.id));
+}
+function openSheet(html){$("#sheet").innerHTML=html;$("#sheetBg").classList.add("on");$("#sheet").scrollTop=0}
+function closeSheet(){$("#sheetBg").classList.remove("on");if(location.hash)history.replaceState(null,"",location.pathname)}
+$("#sheetBg").onclick=e=>{if(e.target.id==="sheetBg")closeSheet()};
+function openItem(id){
+  const it=DATA.find(i=>i.id===id);if(!it)return;
+  const s=ST[it.status]||ST.rising;
+  history.replaceState(null,"","#"+id);
+  openSheet(`<button class="x" onclick="closeSheet()">×</button>
+  <div class="row"><span class="badge ${s[1]}">${s[0]}</span><span class="cat">${esc(it.cat)}</span><span class="cat">${esc(it.since)}</span></div>
+  <h2>${esc(it.name)}</h2><p class="one">${esc(it.one)}</p>
+  ${it.example?`<div class="ex">예) ${esc(it.example)}</div>`:""}
+  <div class="body">${esc(it.body)}</div>
+  <div class="boss"><b>👔 부장님께 설명하면</b>${esc(it.boss)}</div>
+  <div class="src">출처 ${it.src.map(x=>`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`).join("")}</div>
+  <div class="actions"><button class="btn" onclick="shareItem('${esc(it.id)}')">링크 공유</button><button class="btn ghost" onclick="closeSheet()">닫기</button></div>`);
+}
+async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
+async function share(text,url){
+  if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
+  if(await copy(text+"\n"+url))toast("복사했어요. 붙여넣기 하세요");
+}
+function shareItem(id){const it=DATA.find(i=>i.id===id);share(`'${it.name}' 이게 뭔지 알아? ${it.one}`,location.origin+location.pathname+"#"+id)}
+
+/* 요즘력 테스트 */
+let QZ=[],qi=0,score=0;
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function startQuiz(){
+  const pool=shuffle(DATA.slice());
+  QZ=pool.slice(0,5).map(it=>{const wrong=shuffle(DATA.filter(x=>x.id!==it.id)).slice(0,3);return{it,opts:shuffle([it,...wrong])}});
+  qi=0;score=0;showQ();
+}
+function showQ(){
+  if(qi>=QZ.length)return showResult();
+  const {it,opts}=QZ[qi];
+  openSheet(`<button class="x" onclick="closeSheet()">×</button><div class="q"><div class="prog">${qi+1} / ${QZ.length}</div>
+  <h3>"${esc(it.one)}"<br>이건 뭘까요?</h3>
+  ${opts.map(o=>`<button class="opt" data-id="${esc(o.id)}">${esc(o.name)}</button>`).join("")}</div>`);
+  $("#sheet").querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    const ok=b.dataset.id===it.id;if(ok)score++;
+    $("#sheet").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.id===it.id)x.classList.add("ok")});
+    if(!ok)b.classList.add("no");
+    setTimeout(()=>{qi++;showQ()},ok?650:1200);
+  });
+}
+const LV=[[0,"동굴에서 막 나온 사람","괜찮아요, 지금부터 하나씩 보면 돼요"],[2,"눈치껏 따라가는 사람","대화엔 낄 수 있는 수준이에요"],[4,"단톡방 통역사","모르는 사람한테 설명해 줄 수 있어요"],[5,"트렌드 그 자체","이 사이트 운영자 해도 되겠어요"]];
+function showResult(){
+  const pct=score*20;const lv=LV.filter(l=>score>=l[0]).pop();
+  openSheet(`<button class="x" onclick="closeSheet()">×</button><div class="result">
+  <div class="prog">나의 요즘력</div><div class="big">${pct}점</div>
+  <div class="title">${lv[1]}</div><div style="color:var(--sub)">${lv[2]}</div>
+  <div class="actions" style="justify-content:center"><button class="btn" id="shr">결과 공유</button><button class="btn ghost" id="again">다시 하기</button></div></div>`);
+  $("#shr").onclick=()=>share(`내 요즘력 ${pct}점 — '${lv[1]}' 나옴 ㅋㅋ 너도 해봐`,location.origin+location.pathname);
+  $("#again").onclick=startQuiz;
+}
+$("#quizBtn").onclick=startQuiz;
+$("#tipBtn").onclick=()=>toast("제보 게시판은 곧 열려요!");
+$("#q").addEventListener("input",e=>{kw=e.target.value.trim();render()});
+
+fetch("data.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+  DATA=d.items;$("#upd").textContent=d.updated.replace(/-/g,".")+" 업데이트";
+  chips();render();
+  const h=decodeURIComponent(location.hash.slice(1));if(h)openItem(h);
+}).catch(()=>{$("#list").innerHTML='<div class="empty">불러오지 못했어요. 새로고침해 주세요.</div>'});
+</script>
+</body>
+</html>
