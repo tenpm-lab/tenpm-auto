@@ -1,10 +1,10 @@
-2026-12-08 12:29 새 글 0개, 남의 글 0개 (0이면 검색 권한 없음 → 내 글만 검색됨)
-토큰 계정: tenpm.lab / 권한: ['threads_basic', 'threads_content_publish', 'threads_manage_replies', 'threads_manage_insights', 'threads_read_replies']
-살림꿀팁: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AlOomLaqazVz2AB4mNzVlVi"}}
-다이소 꿀템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"A7nV2L5-oYJUvoxbKTFiMw4"}}
-쿠팡 꿀템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AXTZbOTtuGU7Ty_IWLcFs_l"}}
-살림템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AAEms2zlYb1f5ixzN0zygYO"}}
-자취템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"Axxjy7DzD6BtUBxIyJjIjKX"}}
-겨울 필수템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"Ah_9_RFeKy4M205GOhUty3K"}}
-생활꿀팁: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"Aud1VwToJK8HCIh_ywlYTvL"}}
-쿠팡 추천템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AoLlyULc5SWw5qb7S8yKuFS"}}
+2026-12-08 12:31 새 글 0개, 남의 글 0개 (0이면 검색 권한 없음 → 내 글만 검색됨)
+토큰 권한: ['threads_basic', 'threads_content_publish', 'threads_manage_replies', 'threads_manage_insights', 'threads_read_replies']
+살림꿀팁: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"A2y2HsK4_1ic2Q6aZXx71Mi"}}
+다이소 꿀템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AvjGTqrEtDICAiiB6Xkw6Oj"}}
+쿠팡 꿀템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"A8YHU7ag5Z9cmwcROtHcO4R"}}
+살림템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AgLBb0od4PNGWz1b1nOoEyk"}}
+자취템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"A5ge1RB_Gi4C96rnLLt8b8e"}}
+겨울 필수템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"Ai4aBzzcJPlXoA-8NXsPj9s"}}
+생활꿀팁: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AWOamKx28JxvPECkMFZnHmd"}}
+쿠팡 추천템: 오류 {"error":{"message":"Application does not have permission for this action","code":10,"type":"THApiException","fbtrace_id":"AtPEfAe71BouOMhKxsQ1Ncr"}}
