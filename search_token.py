@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """키워드 검색 권한이 들어간 장기 토큰 만들기 (12/8)
-사장님이 허용 화면에서 받은 코드 → 짧은 토큰 → 60일 토큰 → GitHub 비밀값 THREADS_TOKEN_SEARCH 에 넣음.
+사장님이 허용 화면에서 받은 코드 → 짧은 토큰 → 60일 토큰 → GitHub 비밀값(TARGET, 기본 THREADS_TOKEN_SEARCH)에 넣음.
+12/8 추가: TARGET=THREADS_TOKEN_DEAL 로 부계정(@ssage.zip) 토큰도 만든다.
 토큰·시크릿 값은 어디에도 출력하지 않는다. 권한 이름만 출력.
 """
 import json
@@ -43,13 +44,21 @@ def main():
         print("❌ 60일 토큰 못 받음"); sys.exit(1)
     dbg = call("https://graph.threads.net/v1.0/debug_token?" + urllib.parse.urlencode({"input_token": long_, "access_token": long_}))
     print("토큰 권한:", (dbg.get("data") or {}).get("scopes"))
+    target = os.environ.get("TARGET", "THREADS_TOKEN_SEARCH").strip() or "THREADS_TOKEN_SEARCH"
+    if target not in ("THREADS_TOKEN_SEARCH", "THREADS_TOKEN_DEAL"):
+        print("❌ 넣을 곳 이름이 이상함"); sys.exit(1)
+    me = call("https://graph.threads.net/v1.0/me?" + urllib.parse.urlencode({"fields": "username", "access_token": long_}))
+    who = me.get("username", "")
+    print("토큰 주인:", who)
+    if target == "THREADS_TOKEN_DEAL" and who != "ssage.zip":
+        print("❌ 부계정이 아닌 계정으로 허용했어요. 시크릿 창에서 ssage.zip 으로 로그인한 뒤 다시 해주세요."); sys.exit(1)
     import base64
     from nacl import encoding, public
     key = gh("GET", f"/repos/{REPO}/actions/secrets/public-key")
     box = public.SealedBox(public.PublicKey(key["key"].encode(), encoding.Base64Encoder()))
-    gh("PUT", f"/repos/{REPO}/actions/secrets/THREADS_TOKEN_SEARCH",
+    gh("PUT", f"/repos/{REPO}/actions/secrets/{target}",
        {"encrypted_value": base64.b64encode(box.encrypt(long_.encode())).decode(), "key_id": key["key_id"]})
-    print("✅ THREADS_TOKEN_SEARCH 교체 완료")
+    print(f"✅ {target} 교체 완료")
 
 
 if __name__ == "__main__":

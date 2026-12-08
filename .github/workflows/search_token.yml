@@ -1,4 +1,4 @@
-name: 검색 토큰 만들기
+name: 토큰 만들기 (검색용·부계정)
 
 on:
   workflow_dispatch:
@@ -6,6 +6,11 @@ on:
       code:
         description: "권한 코드 받기 화면에서 복사한 코드 붙여넣기"
         required: true
+      target:
+        description: "어디에 넣을지 (부계정이면 THREADS_TOKEN_DEAL)"
+        type: choice
+        options: [THREADS_TOKEN_SEARCH, THREADS_TOKEN_DEAL]
+        default: THREADS_TOKEN_SEARCH
 
 permissions:
   contents: read
@@ -28,4 +33,5 @@ jobs:
         env:
           APP_SECRET: ${{ secrets.THREADS_APP_SECRET }}
           GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          TARGET: ${{ inputs.target }}
         run: python search_token.py
