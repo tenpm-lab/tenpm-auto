@@ -84,6 +84,8 @@ button{font-family:inherit}
 .nw{display:inline-block;font-size:10px;font-weight:800;color:#fff;background:var(--ddeum);border-radius:5px;padding:1px 5px;margin-left:6px;vertical-align:3px;letter-spacing:.3px}
 .all{margin-top:30px;font-size:14px;color:var(--mute)}.all summary{cursor:pointer;font-weight:800;color:var(--ink)}
 .all p{line-height:2.1;margin:10px 0 0}.all a{color:#55546b;margin-right:10px;text-decoration:none;white-space:nowrap}.all a:hover{color:var(--ink);text-decoration:underline}
+.nw.lv{background:var(--ink)}
+.day{margin-top:10px;font-size:14px}.day summary{cursor:pointer;font-weight:800;color:var(--ink);padding:6px 2px}.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}.day button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;color:var(--ink);font-family:inherit}.day button small{color:var(--mute);font-weight:600;margin-left:4px}
 .tab small{font-size:11px;font-weight:700;margin-left:3px;opacity:.7}
 .nm{font-size:18px;font-weight:800;letter-spacing:-.3px}
 .rows li.hot .nm span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
@@ -124,7 +126,7 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
 .fl{display:block;font-size:13px;font-weight:800;margin:10px 0 0}.fl input,.fl textarea{display:block;width:100%;margin-top:6px;border:2px solid var(--line);border-radius:12px;padding:10px 12px;font-size:15px;font-family:inherit;resize:vertical}.fl input:focus,.fl textarea:focus{border-color:var(--ink);outline:none}
 .rk{margin:6px 0 10px;display:inline-flex}
 .rank{list-style:none;margin:0;padding:0}.rank li{display:flex;align-items:center;gap:10px;padding:11px 2px;border-bottom:1px solid var(--line)}.rank .rn{font-family:var(--display);font-size:20px;width:26px;text-align:center}.rank li:nth-child(-n+3) .rn{color:var(--ddeum)}.rank b{font-size:16px}.rank small{color:var(--mute);font-size:12px}.rank em{margin-left:auto;font-style:normal;font-weight:800;font-size:14px}.rank .empty{color:var(--mute);display:block}
-.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0 14px}.qbar i{display:block;height:100%;background:var(--ddeum);animation:qb 15s linear forwards}@keyframes qb{from{width:100%}to{width:0}}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0 14px}.qbar i{display:block;height:100%;background:var(--ddeum);animation:qb 20s linear forwards}@keyframes qb{from{width:100%}to{width:0}}
 .qq{font-size:24px!important;line-height:1.35!important}
 .bars{margin:14px auto 6px;max-width:360px;text-align:left}.bar{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:14px;font-weight:800}.bar span{width:48px}.bar b{flex:1;height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}.bar em{font-style:normal;color:var(--mute);width:34px;text-align:right}
 .score{font-family:var(--display);font-size:72px;color:var(--ddeum);line-height:1;margin:8px 0}
@@ -149,10 +151,11 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
   <section class="board" aria-labelledby="bh">
     <div class="board-h"><h2 id="bh">지금 검색 급상승</h2><span class="live"><i></i>매시간</span><span class="board-src" id="bsrc"></span></div>
     <ol class="ranks" id="ranks"></ol>
+    <details class="day" id="day" hidden></details>
   </section>
 
   <div class="quiz">
-    <div><strong>나의 요즘력은?</strong><span>10문제 · 문제마다 15초 · 내 유형이 나와요</span></div>
+    <div><strong>나의 요즘력은?</strong><span>10문제 · 문제마다 20초 · 내 유형이 나와요</span></div>
     <div class="qbtns"><button id="quizBtn">풀어보기</button><button id="rankBtn" class="rbtn">랭킹</button></div>
   </div>
 
@@ -204,12 +207,17 @@ function drawBoard(){
   const M={new:"NEW",up:"▲",down:"▼",same:"–"};
   r.innerHTML=LIVE.items.slice(0,10).map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span><span class="kw">${esc(x.kw)}</span><span class="mk ${esc(x.mark)}">${M[x.mark]||""}</span></li>`).join("");
   r.querySelectorAll("li").forEach(li=>{const go=()=>openLive(+li.dataset.i);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
+  const day=(LIVE.date===TODAY&&LIVE.day)||[];
+  if(day.length){const el=$("#day");el.hidden=false;
+    const L=[...day].sort((a,b)=>a.best-b.best||b.first.localeCompare(a.first));
+    el.innerHTML=`<summary>오늘 실검에 올랐던 검색어 ${L.length}개</summary><div class="chips">${L.map((d,i)=>`<button data-k="${i}">${esc(d.kw)}<small>${esc(d.first)} · 최고 ${d.best}위</small></button>`).join("")}</div>`;
+    el.querySelectorAll("button").forEach(b=>b.onclick=()=>{const d=L[+b.dataset.k];openLive(-1,{kw:d.kw,news:d.news||[],traffic:"",best:d.best,first:d.first})});}
 }
-function openLive(i){
-  const x=LIVE.items[i];
-  const mine=D.find(d=>d.name.includes(x.kw)||x.kw.includes(d.name.split(" ")[0]));
+function openLive(i,dx){
+  const x=dx||LIVE.items[i];
+  const mine=D.find(d=>d.live===x.kw)||D.find(d=>d.name.includes(x.kw)||x.kw.includes(d.name.split(" ")[0]));
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
-  <div class="meta">검색 급상승 ${i+1}위${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
+  <div class="meta">${dx?`오늘 ${esc(dx.first)}에 처음 등장 · 최고 ${dx.best}위`:`검색 급상승 ${i+1}위`}${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
   <h3>${esc(x.kw)}</h3>
   ${mine?`<p class="lede">사전에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
   ${x.news&&x.news.length?`<ul class="news">${x.news.map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><small>${esc(n.s)}</small></li>`).join("")}</ul>`:`<p class="txt">왜 뜨는지 관련 기사를 아직 못 찾았어요.</p>`}
@@ -227,7 +235,7 @@ function hit(it){
   if(!kw)return true;
   return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
 }
-function rowHTML(it){return `<li class="${esc(eff(it))}" tabindex="0" data-id="${esc(it.id)}"><span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span><span class="nm"><span>${esc(it.name)}</span>${(it.seen||"")>=WEEK?'<i class="nw">NEW</i>':""}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
+function rowHTML(it){return `<li class="${esc(eff(it))}" tabindex="0" data-id="${esc(it.id)}"><span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span><span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lv">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
@@ -298,17 +306,15 @@ const TYPES={
 const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 let QZ=[],qi=0,sc=0,AR={},QT=null,T0=0,TT=0,QOFF=true;
 function pick(pool,n,not){return mix(pool.filter(x=>!not.includes(x.id))).slice(0,n)}
-function distract(it,n){const same=D.filter(x=>x.cat===it.cat&&x.id!==it.id);const other=D.filter(x=>x.cat!==it.cat&&x.id!==it.id);return mix(same).concat(mix(other)).slice(0,n)}
+function distract(it,n){const same=mix(D.filter(x=>x.cat===it.cat&&x.id!==it.id)).slice(0,1);const other=mix(D.filter(x=>x.cat!==it.cat&&x.id!==it.id&&x.status!=="steady"));const o=[];const cats=new Set([it.cat]);for(const x of other){if(o.length>=n-same.length)break;if(!cats.has(x.cat)){o.push(x);cats.add(x.cat)}}return same.concat(o).slice(0,n)}
 function buildQuiz(){
-  const act=D.filter(i=>["hot","rising"].includes(eff(i))),all=D.filter(i=>eff(i)!=="steady"),used=[];const Q=[];
-  const take=(pool)=>{const it=pick(pool,1,used)[0];if(it)used.push(it.id);return it};
-  for(let k=0;k<3;k++){const it=take(k<2?act:all);if(it)Q.push({t:"def",it,q:`"${it.one}"`,s:"이건 뭘까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:kn(x.name)})),a:it.id})}
-  for(let k=0;k<2;k++){const it=take(act);if(it)Q.push({t:"name",it,q:`'${kn(it.name)}'`,s:"무슨 뜻일까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:x.one})),a:it.id})}
-  for(let k=0;k<2;k++){const it=take(all);if(it)Q.push({t:"boss",it,q:`"${it.boss}"`,s:"부장님께 이렇게 설명했어요. 뭘 설명한 걸까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:kn(x.name)})),a:it.id})}
-  for(let k=0;k<2;k++){ // 가장 최근에 뜬 것
-    for(let tr=0;tr<30;tr++){const c=pick(D.filter(i=>i.status!=="steady"),3,used);const s=c.map(x=>x.seen).sort();if(c.length<3||ago(s[1])-ago(s[2])<25)continue;
-      const it=c.find(x=>x.seen===s[2]);used.push(...c.map(x=>x.id));Q.push({t:"new",it,q:"이 중 가장 최근에 뜬 건?",s:"날짜 감각 테스트",o:mix(c).map(x=>({id:x.id,l:kn(x.name)})),a:it.id});break}}
-  { const f=pick(D.filter(i=>eff(i)==="fading"),1,used)[0],h=pick(act,3,used);if(f&&h.length===3){used.push(f.id,...h.map(x=>x.id));Q.push({t:"fade",it:f,q:"이 중 이미 지나간 유행은?",s:"아직 이걸 쓰면 '옛날 사람' 소리 들어요",o:mix([f,...h]).map(x=>({id:x.id,l:kn(x.name)})),a:f.id})} }
+  const live=D.filter(i=>i.live),hot=D.filter(i=>eff(i)==="hot"),act=D.filter(i=>["hot","rising"].includes(eff(i))),used=[];const Q=[];
+  const take=()=>{for(const pool of [live,hot,hot,act]){const it=pick(pool,1,used)[0];if(it&&Math.random()<.8){used.push(it.id);return it}}const it=pick(act,1,used)[0];if(it)used.push(it.id);return it};
+  const tag=it=>`[${it.cat}] `;
+  for(let k=0;k<4;k++){const it=take();if(it)Q.push({t:"def",it,q:`"${it.one}"`,s:tag(it)+"이건 뭘까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:kn(x.name)})),a:it.id})}
+  for(let k=0;k<3;k++){const it=take();if(it)Q.push({t:"name",it,q:`'${kn(it.name)}'`,s:tag(it)+"무슨 뜻일까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:x.one})),a:it.id})}
+  for(let k=0;k<2;k++){const it=take();if(it)Q.push({t:"boss",it,q:`"${it.boss}"`,s:tag(it)+"부장님께 이렇게 설명했어요. 뭘 설명한 걸까요?",o:mix([it,...distract(it,3)]).map(x=>({id:x.id,l:kn(x.name)})),a:it.id})}
+  { const f=pick(D.filter(i=>eff(i)==="fading"&&["먹거리","온라인"].includes(i.cat)),1,used)[0],h=pick(hot,3,used);if(f&&h.length===3){used.push(f.id,...h.map(x=>x.id));Q.push({t:"fade",it:f,q:"이 중 이미 지나간 유행은?",s:"하나만 몇 달 전 거예요",o:mix([f,...h]).map(x=>({id:x.id,l:kn(x.name)})),a:f.id})} }
   return mix(Q).slice(0,10);
 }
 function quiz(){QOFF=false;QZ=buildQuiz();qi=0;sc=0;AR={};TT=0;qn()}
@@ -316,18 +322,18 @@ function qn(){
   clearTimeout(QT);if(QOFF)return;
   if(qi>=QZ.length)return res();
   const Q=QZ[qi];
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">${qi+1} / ${QZ.length} · 15초</div>
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">${qi+1} / ${QZ.length} · 20초</div>
   <div class="qbar"><i></i></div>
   <h3 class="qq">${esc(Q.q)}</h3><p class="txt" style="margin:0 0 14px">${esc(Q.s)}</p>
   ${Q.o.map(x=>`<button class="opt" data-id="${esc(x.id)}">${esc(x.l)}</button>`).join("")}`);
   T0=Date.now();
   const done=(b)=>{clearTimeout(QT);if(QOFF)return;const ok=b&&b.dataset.id===Q.a;const ar=AREA[Q.it.cat]||"분석";AR[ar]=AR[ar]||[0,0];AR[ar][1]++;if(ok){sc++;AR[ar][0]++}
-    TT+=Math.min(15,(Date.now()-T0)/1000);
+    TT+=Math.min(20,(Date.now()-T0)/1000);
     $("#sheet").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.id===Q.a)x.classList.add("ok")});
     if(b&&!ok)b.classList.add("no");if(!b)toast("시간 끝!");
     setTimeout(()=>{qi++;qn()},ok?650:1300)};
   $("#sheet").querySelectorAll(".opt").forEach(b=>b.onclick=()=>done(b));
-  QT=setTimeout(()=>done(null),15000);
+  QT=setTimeout(()=>done(null),20000);
 }
 function typeOf(){
   if(sc===QZ.length)return "perfect";
@@ -405,7 +411,7 @@ async function submitScore(){
   const nm=$("#nick").value.trim(),err=$("#nerr");
   if(!nm){err.textContent="닉네임을 적어 주세요";return}
   const {p,k,avg}=window.__R;$("#up").disabled=true;$("#up").textContent="올리는 중…";
-  try{const r=await api({kind:"score",name:nm,score:p,type:TYPES[k].n,avg:+avg});
+  try{const r=await api({kind:"score",name:nm,score:p,type:TYPES[k].n,avg:Math.min(15,+avg)});
     if(!r.ok){err.textContent=r.m||"올리지 못했어요";$("#up").disabled=false;$("#up").textContent="랭킹에 올리기";return}
     try{localStorage.setItem("nick",nm)}catch(e){}
     showRank(`<p class="lede">${esc(nm)}님은 ${r.total}명 중 <b style="color:var(--ddeum)">${r.rank}등</b>이에요. 상위 ${r.pct}%!</p>`);
@@ -438,6 +444,8 @@ Promise.all([
   fetch("live.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,l])=>{
   D=d.items;LIVE=l;
+  const H=(l&&l.date===TODAY&&l.hits)||{};
+  D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
   drawBoard();tabs();rows();
   const h=decodeURIComponent(location.hash.slice(1));if(h)openItem(h);

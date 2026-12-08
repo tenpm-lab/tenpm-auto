@@ -2,7 +2,7 @@ name: 실검판 갱신
 
 on:
   schedule:
-    - cron: "23 * * * *"   # 매시간 23분 (UTC 기준이지만 매시간이라 상관없음)
+    - cron: "3,33 * * * *"   # 30분마다 (매시 3분·33분, 정각은 깃허브가 밀려서 3분 늦춤)
   workflow_dispatch:
 
 permissions:
