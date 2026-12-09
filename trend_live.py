@@ -342,7 +342,7 @@ GEM_PROMPT = """너는 한국 '실시간 검색어' 편집자야. 검색어마�
 3) sec: 이 일이 속한 분야 하나. 연예·스포츠·정치·경제·사회·IT·생활 중에서만.
    운동선수·경기는 스포츠, 배우·가수·방송은 연예, 국회·정당·정부 정책은 정치, 기업·주식·부동산·환율은 경제,
    AI·반도체·앱·통신·로봇은 IT, 날씨·음식·여행·쇼핑·건강·축제는 생활, 사건·사고·재판·교육·노동은 사회.
-4) sec2: 같이 어울리는 분야가 있으면 0~2개 배열(없으면 []).
+4) sec2: 그 기사가 정말 다른 분야 뉴스로도 읽힐 때만 0~2개 배열. 애매하면 []. (야구 선수 이적은 스포츠만, 정치 아님)
 JSON 배열로만 답해: [{"kw":"검색어","name":"...","why":"...","sec":"...","sec2":[]}]"""
 
 
@@ -502,6 +502,8 @@ def main():
             asked += 1
             if r is not None:
                 r["n"] = (w or {}).get("n", 0) + 1
+                if (w or {}).get("ai"):
+                    r["ai"] = w["ai"]   # AI 검사에서 떨어진 횟수는 이어감 (다시 세면 빠졌던 게 또 나옴 — 광주fc)
                 why[x["kw"]] = r
     keep = {x["kw"] for x in items}
     why = dict([(k, v) for k, v in why.items() if k not in keep][-600:] + [(k, why[k]) for k in keep if k in why])
@@ -613,7 +615,7 @@ def main():
         # 12/9 사장님 "신뢰도가 없는 자료는 그냥 제외해버리고, 다음 걸로 채우는게 맞지 않아?"
         # → AI 가 못 쓰거나 검사(기사에 없는 숫자·영문)에서 떨어진 검색어는 실검판에서 빼고, AI 글이 있는 다음 검색어로 10개 채움
         bad = lambda k: (why.get(k) or {}).get("by") != "AI" and (why.get(k) or {}).get("ai", 0) >= 1
-        if got:
+        if True:   # AI 를 이번에 안 불렀어도 늘 거름
             drop = [x["kw"] for x in items if bad(x["kw"])]
             seen_n, keep = set(), []
             for x in items:   # '래미안 원베일리'·'래미안원베일리' 처럼 띄어쓰기만 다른 건 하나만

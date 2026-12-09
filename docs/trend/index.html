@@ -309,7 +309,7 @@ function drawBoard(){
   $("#bsrc").innerHTML=`<a href="${esc(LIVE.source.u)}" target="_blank" rel="noopener">구글 기준 ${esc(LIVE.updated.slice(11))}</a>`;
   const BAD=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1;  /* AI 검사에서 떨어진 건 안 보임 */
   const day=((LIVE.date===TODAY&&LIVE.day)||[]).filter(d=>!BAD(d.kw));
-  const cur=LIVE.items.slice(0,10).map((x,i)=>({...x,rank:i+1}));
+  const cur=LIVE.items.filter(x=>!BAD(x.kw)).slice(0,10).map((x,i)=>({...x,rank:i+1}));
   // 분야 탭: 지금 순위 + 오늘 올랐던 검색어에서 분야별로
   // 분야 탭도 10개 채움: 지금 순위 → 오늘 올랐던 것(최고 순위순) → 최근 3일
   const rec=(LIVE.recent||[]).filter(d=>!BAD(d.kw)).slice().sort((a,b)=>b.at.localeCompare(a.at));
@@ -321,7 +321,7 @@ function drawBoard(){
     cur.filter(x=>x.sec===s).forEach(x=>add(x,0));
     const all=[...day].sort((a,b)=>a.best-b.best).concat(rec);
     for(const d of all){if(out.length>=10)break;if(d.sec===s)add(d,1)}
-    for(const d of all){if(out.length>=10)break;if((d.sec2||[]).includes(s))add(d,1)}  /* 그래도 모자라면 두 번째로 어울리는 분야인 것까지 */
+    for(const d of all){if(out.length>=10)break;if(W(d.kw).by==="AI"&&(d.sec2||[]).includes(s))add(d,1)}  /* 그래도 모자라면 두 번째로 어울리는 분야인 것까지 */
     return out.slice(0,10)};
   const cnt={};SECS.slice(1).forEach(s=>cnt[s]=pool(s).length);
   $("#secs").innerHTML=SECS.filter(s=>s==="전체"||cnt[s]).map(s=>`<button role="tab" aria-selected="${s===SEC}" data-s="${s}">${s}${s!=="전체"?`<small>${cnt[s]}</small>`:""}</button>`).join("");
