@@ -33,7 +33,7 @@ LCSS = """.days{display:flex;justify-content:space-between;gap:8px;margin:0 0 18
 
 def numb(t):
     """숫자(73배·5000만원·20년 만·2.5배)는 굵게 — 눈에 먼저 걸리게."""
-    return re.sub(r"(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분)?)", r"<b>\1</b>", t)
+    return re.sub(r"(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분|세|척|대|건|곳)|\d[\d,.]*\d)", r"<b>\1</b>", t)
 
 
 def kday(d):

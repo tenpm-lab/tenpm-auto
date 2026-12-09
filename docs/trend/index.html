@@ -259,7 +259,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1800)}
 
-const numb=t=>t.replace(/(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분)?)/g,"<em>$1</em>");
+const numb=t=>t.replace(/(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분|세|척|대|건|곳)|\d[\d,.]*\d)/g,"<em>$1</em>");
 const W=k=>(LIVE&&LIVE.why&&LIVE.why[k])||{};
 let SEC="전체";
 const SECS=["전체","연예","스포츠","정치","경제","사회","IT","생활"];
