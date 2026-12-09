@@ -8,6 +8,7 @@ import json
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -94,32 +95,73 @@ def sector(kw, news):
     return best if sc[best] > 0 else "사회"
 
 
-def headline(kw, news):
-    """AI 없이: 검색어가 들어간 한국어 기사 제목을 짧게 다듬어 '왜 떴는지' 한 줄로."""
-    # 검색어(또는 그 안의 낱말)가 실제로 들어간 기사만 씀. 하나도 없으면 엉뚱한 설명 대신 비워 둠 (12/9 한화 이글스→강민호 같은 것)
+GNEWS = "https://news.google.com/rss/search?q={q}+when:1d&hl=ko&gl=KR&ceid=KR:ko"
+PR = re.compile(r"참가|참여|개최|협약|MOU|업무협약|기부|봉사|캠페인|이벤트|세미나|간담회|위촉|선정|기념|출범식|설명회|박람회|페스타|포토|화보")
+
+
+def more_news(kw):
+    """구글 뉴스에서 그 검색어 최근 하루 기사 제목을 더 받아옴 (키 필요 없음). 실패하면 빈 목록."""
+    try:
+        q = urllib.parse.quote(f'"{kw}"')
+        req = urllib.request.Request(GNEWS.format(q=q), headers={"User-Agent": "Mozilla/5.0 (trend-site)"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            root = ET.fromstring(r.read())
+        out = []
+        for it in root.iter("item"):
+            t = (it.findtext("title") or "").strip()
+            src = (it.findtext("source") or "").strip()
+            if HAN.search(t):
+                out.append({"t": t, "s": src})
+            if len(out) >= 20:
+                break
+        return out
+    except Exception as ex:
+        print("구글 뉴스 실패", kw, type(ex).__name__)
+        return []
+
+
+def clean(t):
+    t = re.sub(r"\[[^\]]*\]|【[^】]*】|<[^>]*>|\([^)]*\)", " ", t)      # [단독] (종합) 같은 것
+    t = re.sub(r"\s[-|ㅣ]\s[^-|ㅣ]*$", "", t)                              # ' - 언론사' 꼬리
+    t = re.sub(r"[\"“”‘’]", "", t).replace("'", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def words(t):
+    return {w for w in re.findall(r"[가-힣A-Za-z0-9]{2,}", t)}
+
+
+def headline(kw, news, extra=()):
+    """AI 없이 '왜 떴는지' 한 줄.
+    12/9 개선: 검색어가 든 기사만 후보 → 기사 여러 개가 같이 말하는 내용(겹치는 낱말이 많은 제목)을 고름.
+    행사·홍보성 제목은 깎고, 말줄임(…) 대신 쉼표에서 끊음. 맞는 기사가 없으면 빈칸."""
     toks = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2]
     has = lambda t: norm(kw) in norm(t) or any(k in norm(t) for k in toks)
-    ts = [n for n in news if has(n["t"])]
-    if not ts:
+    pool = [clean(n["t"]) for n in list(news) + list(extra)]
+    pool = [t for t in pool if t and has(t)]
+    if not pool:
         return {"why": "", "tag": "", "by": "기사"}
-    best = None
-    for n in ts:
-        t = n["t"]
-        t = re.sub(r"\[[^\]]*\]|【[^】]*】|<[^>]*>|\([^)]*\)", " ", t)       # [단독] (종합) 같은 것
-        t = re.sub(r"\s[-|ㅣ]\s.*$", "", t)                                      # ' - 언론사' 꼬리
-        t = re.sub(r"[\"“”‘’]", "", t).replace("'", "")
+    kwset = words(kw)
+    ws = [words(t) - kwset for t in pool]
+    best, bs = "", -99
+    for i, t in enumerate(pool):
         parts = [p.strip(" ,.?!") for p in re.split(r"…|\.\.\.|·{2,}|⋯|\s/\s|>|→", t) if p.strip(" ,.?!")]
         if not parts:
             continue
         p = next((x for x in parts if norm(kw) in norm(x)), None) or next((x for x in parts if has(x)), parts[0])
-        p = re.sub(r"\s+", " ", p).strip(" ,")
-        if len(p) > 42:
-            p = p[:42].rsplit(" ", 1)[0] + "…"
-        if len(p) >= 8 and (best is None or (norm(kw) in norm(p)) > (norm(kw) in norm(best))):
-            best = p
+        if len(p) > 42:  # 길면 쉼표에서 끊기, 안 되면 낱말에서
+            c = [m.start() for m in re.finditer(r",", p) if 12 <= m.start() <= 42]
+            p = p[:c[-1]] if c else p[:40].rsplit(" ", 1)[0]
+        p = p.strip(" ,")
+        if len(p) < 8:
+            continue
+        agree = sum(len(ws[i] & ws[k]) > 0 for k in range(len(pool)) if k != i)   # 이 제목과 같은 얘기 하는 기사 수
+        sc = agree * 2 + (3 if norm(kw) in norm(p) else 0) - (4 if PR.search(p) else 0) - (2 if len(p) > 38 else 0) + (1 if i < len(news) else 0)
+        if sc > bs:
+            best, bs = p, sc
     src = " ".join(n.get("s", "") for n in news)
     tag = "스포츠" if SPORT.search(src) else ("연예" if ENT.search(src) else "")
-    return {"why": best or "", "tag": tag, "by": "기사"}
+    return {"why": best, "tag": tag, "by": "기사", "g": 1 if extra else 0}
 
 
 AI_OK = [True]
@@ -214,7 +256,7 @@ def main():
         w = why.get(x["kw"])
         # 처음 보거나, 지난번에 설명을 못 만든 건 기사가 바뀌었을 수 있으니 다시 (한 번에 최대 12개)
         if (w is None or w.get("by") == "기사" or (not w.get("why") and w.get("n", 0) < 3)) and asked < 20:
-            r = explain(x["kw"], x["news"]) or headline(x["kw"], x["news"])
+            r = explain(x["kw"], x["news"]) or headline(x["kw"], x["news"], more_news(x["kw"]))
             asked += 1
             if r is not None:
                 r["n"] = (w or {}).get("n", 0) + 1
@@ -291,9 +333,14 @@ def main():
         d["sec"] = sector(d["kw"], d.get("news", []))
     for r_ in recent:
         r_["sec"] = sector(r_["kw"], r_.get("news", []))
-    for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
-        if d["kw"] not in why or why[d["kw"]].get("by") == "기사":
-            why[d["kw"]] = headline(d["kw"], d.get("news", []))
+    g = 0
+    for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명 (구글 뉴스 더 받기는 한 번에 30개까지, 한 번 받은 건 다시 안 받음)
+        w = why.get(d["kw"])
+        if w is None or (w.get("by") == "기사" and not w.get("g")):
+            ex = more_news(d["kw"]) if g < 30 else []
+            g += 1
+            why[d["kw"]] = headline(d["kw"], d.get("news", []), ex)
+    print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {
         "date": today,
         "day": day,
