@@ -84,7 +84,8 @@ SEC_ORDER = ["스포츠", "연예", "정치", "경제", "IT", "생활", "사회"
 def sector(kw, news):
     titles = " ".join([kw] + [n.get("t", "") for n in news])
     src = " ".join(n.get("s", "") for n in news)
-    sc = {k: len(re.findall(v, titles)) for k, v in SEC_KW.items()}
+    # 검색어 자체에 든 말은 3배 (부총리 → 정치)
+    sc = {k: len(re.findall(v, titles)) + 2 * len(re.findall(v, kw)) for k, v in SEC_KW.items()}
     if re.search(r"SPOTV|STN|풋볼|베스트일레븐|인터풋볼|점프볼|MHN", src):
         sc["스포츠"] += 1
     if re.search(r"텐아시아|스타뉴스|enews|TV리포트|iMBC|디스패치|뉴스엔|조이뉴스|엑스포츠|마이데일리|OSEN|스포츠조선|스포츠서울|일간스포츠|스포츠경향", src):
