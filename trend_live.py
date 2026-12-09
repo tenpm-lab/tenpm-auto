@@ -120,6 +120,23 @@ def more_news(kw):
         return []
 
 
+HANJA = {"韓": "한국", "中": "중국", "美": "미국", "日": "일본", "北": "북한", "與": "여당", "野": "야당", "英": "영국", "佛": "프랑스", "獨": "독일", "露": "러시아", "尹": "윤", "李": "이", "故": "고"}
+BAIT = re.compile(r"^(?:경악|충격|대반전|반전|헉|깜짝|속보|단독|무려|결국|드디어|역대급|화제|난리|발칵|기어이|논란|ㄷㄷ+|ㅋㅋ+)\s*[!,.]*\s*|\s*(?:ㄷㄷ+|ㅋㅋ+|ㅠ+|ㅎㅎ+)")
+CUT_END = re.compile(r"(?:지만|는데|더니|면서|으나|인데|라며|이라며|하며|고|에|의|를|을|와|과|로|으로|에서|도|만|는|은|이|가|며)$")
+
+
+def tidy(p):
+    """기사 제목 조각을 읽기 편하게: 한자 약칭 풀기, 낚시 말 빼기, 남은 기호 정리."""
+    for k, v in HANJA.items():
+        p = p.replace(k, v)
+    for _ in range(2):
+        p = BAIT.sub("", p).strip()
+    p = re.sub(r"[!?~]+$", "", p)
+    p = re.sub(r"\s*[,·]\s*$", "", p)
+    p = re.sub(r"\s{2,}", " ", p)
+    return p.strip(" ,·-")
+
+
 def clean(t):
     t = re.sub(r"\[[^\]]*\]|【[^】]*】|<[^>]*>|\([^)]*\)", " ", t)      # [단독] (종합) 같은 것
     t = re.sub(r"\s[-|ㅣ]\s[^-|ㅣ]*$", "", t)                              # ' - 언론사' 꼬리
@@ -136,6 +153,8 @@ def headline(kw, news, extra=()):
     12/9 개선: 검색어가 든 기사만 후보 → 기사 여러 개가 같이 말하는 내용(겹치는 낱말이 많은 제목)을 고름.
     행사·홍보성 제목은 깎고, 말줄임(…) 대신 쉼표에서 끊음. 맞는 기사가 없으면 빈칸."""
     toks = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2]
+    if len(norm(kw)) >= 5 and HAN.search(norm(kw)[-3:]):
+        toks.append(norm(kw)[-3:])  # 아성다이소 → 다이소, 서울시교육청 → 교육청
     has = lambda t: norm(kw) in norm(t) or any(k in norm(t) for k in toks)
     pool = [clean(n["t"]) for n in list(news) + list(extra)]
     pool = [t for t in pool if t and has(t)]
@@ -145,20 +164,33 @@ def headline(kw, news, extra=()):
     ws = [words(t) - kwset for t in pool]
     best, bs = "", -99
     for i, t in enumerate(pool):
-        parts = [p.strip(" ,.?!") for p in re.split(r"…|\.\.\.|·{2,}|⋯|\s/\s|>|→", t) if p.strip(" ,.?!")]
+        q = "?" in t
+        parts = [p.strip(" ,.?!") for p in re.split(r"…|\.\.\.|·{2,}|⋯|\s/\s|>|→|\.\.", t) if p.strip(" ,.?!")]
         if not parts:
             continue
         p = next((x for x in parts if norm(kw) in norm(x)), None) or next((x for x in parts if has(x)), parts[0])
-        if len(p) > 42:  # 길면 쉼표에서 끊기, 안 되면 낱말에서
-            c = [m.start() for m in re.finditer(r",", p) if 12 <= m.start() <= 42]
-            p = p[:c[-1]] if c else p[:40].rsplit(" ", 1)[0]
-        p = p.strip(" ,")
-        if len(p) < 8:
-            continue
+        cands = [p]
+        cl = [c.strip() for c in p.split(",") if c.strip()]
+        if len(cl) > 1:  # 쉼표로 나눈 절: 검색어 든 절 / 그 절 + 다음 절
+            for j, c in enumerate(cl):
+                if has(c):
+                    cands.append(c)
+                    if j + 1 < len(cl):
+                        cands.append(c + ", " + cl[j + 1])
         agree = sum(len(ws[i] & ws[k]) > 0 for k in range(len(pool)) if k != i)   # 이 제목과 같은 얘기 하는 기사 수
-        sc = agree * 2 + (3 if norm(kw) in norm(p) else 0) - (4 if PR.search(p) else 0) - (2 if len(p) > 38 else 0) + (1 if i < len(news) else 0)
-        if sc > bs:
-            best, bs = p, sc
+        for c in cands:
+            c = tidy(c)
+            if len(c) < 8:
+                continue
+            cut = False
+            if len(c) > 40:  # 그래도 길면 낱말에서 끊되, 어색한 끝은 감점
+                c = c[:38].rsplit(" ", 1)[0]
+                cut = True
+            sc = agree * 2 + (3 if norm(kw) in norm(c) else 0) - (4 if PR.search(c) else 0) + (1 if i < len(news) else 0)
+            sc -= (3 if CUT_END.search(c) else 0) + (3 if cut else 0) + (1 if q else 0)
+            sc -= max(0, len(c) - 30) * 0.1 + (2 if len(c) < 12 else 0)
+            if sc > bs:
+                best, bs = c, sc
     src = " ".join(n.get("s", "") for n in news)
     tag = "스포츠" if SPORT.search(src) else ("연예" if ENT.search(src) else "")
     return {"why": best, "tag": tag, "by": "기사", "g": 1 if extra else 0}
