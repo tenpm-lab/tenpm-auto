@@ -77,7 +77,7 @@ def day_page(d, rows, prev_d, next_d):
     # 12/9 사장님 "한줄 요약 내용 넣고. 눌러보면 좀 상세 내용 나오는식" — 누르면 펼쳐지는 칸
     li = []
     for i, r in enumerate(rows):
-        ev = f'<i class="ev">{e(r["ev"])}</i>' if r.get("ev") else ""
+        ev = ""  # 12/9 사장님 "큰돈 표기 이런것도 다 없애줘"
         w = f'<span class="w">{ev}{numb(e(r["why"]))}</span>' if r.get("why") else ""
         tm = r["first"] if r["first"] == r["last"] else f'{r["first"]}~{r["last"]}'
         news = "".join(f'<li><a href="{e(n["u"])}" target="_blank" rel="noopener nofollow">{e(n.get("t", ""))}</a><small>{e(n.get("s", ""))}</small></li>'

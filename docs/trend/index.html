@@ -319,7 +319,7 @@ function drawBoard(){
   const mk=x=>x.mark==="new"?`<span class="mk new">NEW</span>`:
     x.mark==="up"?`<span class="mk up">▲${x.d||""}</span>`:
     x.mark==="down"?`<span class="mk down">▼${x.d?-x.d:""}</span>`:`<span class="mk same">–</span>`;
-  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span><span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${W(x.kw).ev?`<i class="ev">${esc(W(x.kw).ev)}</i>`:""}${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
+  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span><span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
   r.querySelectorAll("li[data-i]").forEach(li=>{const x=L[+li.dataset.i];
     const go=()=>x.past?openLive(-1,{kw:x.kw,news:x.news||[],traffic:"",best:x.best||"-",first:x.first||(x.at||"").slice(11),sec:x.sec}):openLive(x.rank-1);
     li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
@@ -337,7 +337,7 @@ function openLive(i,dx){
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
   <div class="meta">${x.sec?`${esc(x.sec)} · `:""}${dx?`오늘 ${esc(dx.first)}에 처음 등장 · 최고 ${dx.best}위`:`검색 급상승 ${i+1}위${x.d>0?` · ${x.d}계단 올라옴`:x.d<0?` · ${-x.d}계단 내려감`:""}`}${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
   <h3>${esc(W(x.kw).topic||x.kw)}</h3>
-  ${W(x.kw).why?`<p class="why">${W(x.kw).ev?`<b>${esc(W(x.kw).ev)}</b>`:W(x.kw).tag?`<b>${esc(W(x.kw).tag)}</b>`:""}${numb(esc(W(x.kw).why))}</p>`:""}
+  ${W(x.kw).why?`<p class="why">${numb(esc(W(x.kw).why))}</p>`:""}
   ${mine?`<p class="lede">사전에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
   ${kn.length?`<div class="nh">관련 기사</div><ul class="news">${kn.map(n=>`<li><a href="${esc(n.u)}" target="_blank" rel="noopener">${esc(n.t)}</a><small>${esc(n.s)}</small></li>`).join("")}</ul>`:`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요. 네이버에서 확인해 보세요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`}
   <div class="acts"><a class="b1" href="https://search.naver.com/search.naver?query=${encodeURIComponent(x.kw)}" target="_blank" rel="noopener">네이버에서 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
