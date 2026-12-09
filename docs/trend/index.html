@@ -72,7 +72,8 @@ button{font-family:inherit}
 .qgrid{font-size:17px;letter-spacing:1px;margin:2px 0 8px}.qgrid.big{font-size:24px;margin:6px 0 10px}
 .qbar.stop i{animation-play-state:paused}
 .qk{font-size:13px;font-weight:800;color:var(--mute)}
-.why2{background:var(--paper);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.55;margin:10px 0 0}.why2 b{display:block;margin-bottom:2px}
+.why2{background:var(--paper);border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.6;margin:10px 0 0;word-break:keep-all}.why2 b{display:block;margin-bottom:4px}
+.why2 .org{display:block;color:#4a4960}
 .dq .qk{font-size:13px;font-weight:800;color:var(--mute)}
 .dq .why2{background:var(--paper);border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.55;margin:10px 0 0}
 .dq .why2 b{display:block;margin-bottom:2px}
@@ -387,7 +388,7 @@ function qn(){
     $("#sheet").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.id===Q.a)x.classList.add("ok")});
     if(b&&!ok)b.classList.add("no");
     const trap=b&&b.dataset.id.startsWith("trap");
-    $("#qwhy").innerHTML=`<div class="why2"><b>${ok?"정답!":!b?"시간 끝!":trap?"함정에 걸렸어요 😏":"아쉬워요"} '${esc(kn(Q.it.name))}'</b>${esc(Q.it.one)}</div>
+    $("#qwhy").innerHTML=`<div class="why2"><b>${ok?"정답!":!b?"시간 끝!":trap?"함정에 걸렸어요 😏":"아쉬워요"} '${esc(kn(Q.it.name))}' = ${esc(nb(Q.it.one))}</b>${Q.it.org?`<span class="org">${esc(Q.it.org)}</span>`:""}</div>
     <div class="acts"><button class="b1" id="qnext">${qi+1>=QZ.length?"결과 보기":"다음 문제"}</button></div>`;
     $("#qnext").onclick=()=>{qi++;qn()};$("#qnext").focus()};
   $("#sheet").querySelectorAll(".opt").forEach(b=>b.onclick=()=>done(b));
