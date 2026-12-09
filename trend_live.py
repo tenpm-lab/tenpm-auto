@@ -576,7 +576,8 @@ def main():
             w["topic"] = name(d["kw"], w.get("why", ""), [clean(n["t"]) for n in d.get("news", [])], d.get("sec", ""))
     # 12/9 AI 이름·한 줄 (제미나이 키가 있을 때만). 아직 AI 글이 없는 오늘 검색어, 높이 오른 순으로 한 번에 20개까지
     if GEM_KEYS:
-        todo = [d for d in sorted(day, key=lambda d: d.get("best", 99))
+        now_rank = {x["kw"]: i for i, x in enumerate(items)}   # 지금 실검판에 떠 있는 것부터
+        todo = [d for d in sorted(day, key=lambda d: (now_rank.get(d["kw"], 99), d.get("best", 99)))
                 if (why.get(d["kw"]) or {}).get("by") != "AI" and (why.get(d["kw"]) or {}).get("ai", 0) < 3
                 and any(re.search(r"[가-힣]", n.get("t", "")) for n in d.get("news", []))][:20]
         got = gemini_batch([(d["kw"], [clean(n["t"]) for n in d.get("news", [])]) for d in todo])
