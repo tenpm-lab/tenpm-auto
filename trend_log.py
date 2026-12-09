@@ -71,7 +71,7 @@ def head(title, desc, url):
 
 def day_page(d, rows, prev_d, next_d):
     url = f"{BASE}log/{d}.html"
-    top = [r["kw"] for r in rows[:5]]
+    top = [r.get("topic") or r["kw"] for r in rows[:5]]
     title = f"{kday(d)} 실검 순위 — 그날 뜬 검색어 {len(rows)}개"
     desc = f"{kday(d)} 실시간 검색어 기록. " + ", ".join(top) + " 등 왜 떴는지 한 줄씩."
     secs = {}
@@ -156,7 +156,7 @@ def main():
         if i >= len(dates) - 2 or not os.path.exists(os.path.join(LOG, f"{dd}.html")):
             with open(os.path.join(LOG, f"{dd}.html"), "w", encoding="utf-8") as f:
                 f.write(day_page(dd, rows, dates[i - 1] if i else None, dates[i + 1] if i + 1 < len(dates) else None))
-        days.append((dd, len(rows), [r["kw"] for r in rows[:5]]))
+        days.append((dd, len(rows), [r.get("topic") or r["kw"] for r in rows[:3]]))
     with open(os.path.join(LOG, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_page(days[::-1]))
     # sitemap 에 기록장 주소 (trend_build.py 가 다시 만들 때도 넣음)
