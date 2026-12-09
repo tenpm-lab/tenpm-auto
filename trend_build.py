@@ -110,7 +110,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px
 .logo{width:42px;height:42px;border-radius:13px;background:var(--ddeum);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:25px;transform:rotate(-4deg);flex:none}
 .brand{font-family:var(--display);font-size:22px}.tag{font-size:12px;color:var(--mute)}
 .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
-h1{font-family:var(--display);font-weight:400;font-size:40px;line-height:1.15;margin:4px 0 12px}
+h1{font-family:var(--body);font-weight:800;font-size:36px;letter-spacing:-.8px;line-height:1.25;margin:4px 0 12px;word-break:keep-all}
 h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
 .ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
