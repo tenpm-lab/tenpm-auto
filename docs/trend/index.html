@@ -389,7 +389,7 @@ function rows(){
   
   if(!L.length){$("#rows").innerHTML=`<li class="empty" style="display:block;cursor:default">'${esc(kw)}'은 아직 없어요. 제보해 주시면 찾아서 정리할게요.</li>`;return}
   let h="";
-  if(kw){h=L.map(rowHTML).join("")}
+  if(kw){h=L.map(it=>rowHTML(it)).join("")}
   else if(MODE==="new"){
     // 12/9 사장님 "신뢰도 높은 제일 뜨는것들이 쭉 나오고, 월별은 그 아래에 별도 정리나 클릭해서 열어볼수 있게"
     // TOP 10 = 실검에 오른 것 → 지금 뜸 → 출처 많은 것 → 최근 확인 순
@@ -412,7 +412,7 @@ function rows(){
       const G=L.filter(i=>eff(i)===st);if(!G.length)continue;
       const lim=OPEN[st]?G.length:LIM[st];
       h+=`<li class="grp" aria-hidden="false"><span class="dot ${st}" style="margin:0"></span><b>${ST[st]}</b><small>${G.length}</small><em>${GDESC[st]}</em></li>`;
-      h+=G.slice(0,lim).map(rowHTML).join("");
+      h+=G.slice(0,lim).map(it=>rowHTML(it)).join("");
       if(G.length>lim)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-st="${st}">${ST[st]} ${G.length-lim}개 더 보기</button></li>`;
     }
   }
