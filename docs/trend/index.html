@@ -358,6 +358,7 @@ function pick(pool,n,not){return mix(pool.filter(x=>!not.includes(x.id))).slice(
 function distract(it,n){const same=mix(D.filter(x=>x.cat===it.cat&&x.id!==it.id)).slice(0,1);const other=mix(D.filter(x=>x.cat!==it.cat&&x.id!==it.id&&x.status!=="steady"));const o=[];const cats=new Set([it.cat]);for(const x of other){if(o.length>=n-same.length)break;if(!cats.has(x.cat)){o.push(x);cats.add(x.cat)}}return same.concat(o).slice(0,n)}
 let WD=[],QR=[];
 const TERM=["말","온라인","키워드"];
+const nb=t=>String(t||"").replace(/^[\(（][^\)）]*[\)）]\s*/,"").replace(/\s+[\(（][^\)）]*[\)）]/g,"").trim(); // 보기에선 괄호 설명 뺌
 // 함정 보기: 단어장(words.json)의 trap = 그럴듯한 오답. 뒤로 갈수록 함정·같은 분류 보기가 늘어남
 function buildQuiz(){
   const dT=mix(D.filter(i=>i.one&&TERM.includes(i.cat)&&eff(i)!=="fading")),wT=mix(WD.slice());
@@ -365,17 +366,17 @@ function buildQuiz(){
   // 10문제: 요즘 뜨는 용어 4개 + 단어장 6개
   const ans=mix(recent.slice(0,4).concat(dT.filter(i=>!recent.slice(0,4).includes(i)).slice(0,Math.max(0,4-recent.length)))).concat(wT.slice(0,6));
   const P=mix(ans.slice(0,10));
-  const all=dT.concat(wT).filter(x=>!P.includes(x)),meanOf=x=>x.one;
+  const all=dT.concat(wT).filter(x=>!P.includes(x)),meanOf=x=>nb(x.one);
   const other=(it,n,same)=>mix(all.filter(x=>x!==it&&(same?x.cat===it.cat:true))).slice(0,n);
   return P.map((it,k)=>{
     const lvl=k<3?0:k<7?1:2;const nm=kn(it.name);
     if(it.boss&&lvl>=1&&Math.random()<.35){const o=mix([it,...other(it,lvl===2?3:1,true),...other(it,lvl===2?0:2)]).slice(0,4);if(!o.includes(it))o[0]=it;
       return {t:"boss",it,q:`"${it.boss}"`,s:"부장님께 이렇게 설명했어요. 뭘까요?",o:mix(o).map(x=>({id:x.id,l:kn(x.name)})),a:it.id}}
     if(lvl===1&&Math.random()<.4){const o=[it,...other(it,1,true),...other(it,2)];
-      return {t:"def",it,q:`"${it.one}"`,s:"이걸 뭐라고 할까요?",o:mix(o).map(x=>({id:x.id,l:kn(x.name)})),a:it.id}}
+      return {t:"def",it,q:`"${nb(it.one)}"`,s:"이걸 뭐라고 할까요?",o:mix(o).map(x=>({id:x.id,l:kn(x.name)})),a:it.id}}
     const tr=(it.trap||[]).slice(0,lvl===0?0:lvl===1?1:2);
     const rest=other(it,3-tr.length,lvl===2);
-    const o=[{id:it.id,l:it.one},...tr.map((t,j)=>({id:"trap"+j,l:t})),...rest.map(x=>({id:x.id,l:meanOf(x)}))];
+    const o=[{id:it.id,l:nb(it.one)},...tr.map((t,j)=>({id:"trap"+j,l:nb(t)})),...rest.map(x=>({id:x.id,l:meanOf(x)}))];
     return {t:"name",it,q:`'${nm}'`,s:"무슨 뜻일까요?",o:mix(o),a:it.id};
   });
 }
