@@ -56,6 +56,20 @@ button{font-family:inherit}
 .ranks li:nth-child(-n+3) .rn{color:var(--ddeum)}
 .kw{flex:1;min-width:0;font-size:16px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .kw small{display:block;font-size:12.5px;font-weight:500;color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:2px}
+.voice{margin:28px 0 8px;padding:22px 20px;border-radius:18px;background:var(--hl)}
+.voice h2{margin:0 0 6px;font-size:20px}
+.voice p{margin:0 0 14px;font-size:14.5px;line-height:1.6}
+.vbtns{display:flex;gap:8px;flex-wrap:wrap}
+.vbtns button{font:inherit;font-weight:800;font-size:15px;padding:11px 18px;border-radius:12px;border:2px solid var(--ink);cursor:pointer}
+.vbtns .b1{background:var(--ink);color:#fff}.vbtns .b2{background:#fff;color:var(--ink)}
+.done{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.done li{background:#fff;border-radius:12px;padding:11px 13px;font-size:14px;line-height:1.5}
+.done li em{font-style:normal;font-size:11.5px;font-weight:800;padding:2px 7px;border-radius:6px;margin-right:6px;background:var(--ink);color:#fff}
+.done li em.go{background:var(--ddeum)}
+.done li small{display:block;color:var(--mute);font-size:12.5px;margin-top:3px}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.seg button{font:inherit;font-size:14px;font-weight:700;padding:8px 12px;border-radius:10px;border:2px solid var(--ink);background:#fff;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
 .why{font-size:18px;font-weight:700;line-height:1.5;margin:6px 0 14px}
 .why b{display:inline-block;font-size:12px;font-weight:800;background:var(--hl);border-radius:6px;padding:2px 7px;margin-right:8px;vertical-align:3px}
 .nh{font-size:12px;font-weight:800;color:var(--mute);margin:16px 0 4px}
@@ -169,16 +183,18 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
     <ul class="rows" id="rows"></ul>
   </section>
 
-  <div class="tip">
-    <div><b>이거 뜨는데 여기 없네?</b><small>알려주시면 확인해서 올려요</small></div>
-    <button id="tipBtn">제보하기</button>
-  </div>
+  <section class="voice" aria-labelledby="vh">
+    <h2 id="vh">뜸은 같이 만들어요</h2>
+    <p>있었으면 하는 기능, 불편한 점, 빠진 트렌드. 보내주시면 하나씩 고쳐서 아래에 남겨요.</p>
+    <div class="vbtns"><button id="ideaBtn" class="b1">의견 보내기</button><button id="tipBtn" class="b2">트렌드 제보</button></div>
+    <ul class="done" id="done" hidden></ul>
+  </section>
 
   <!--ALL--><details class="all"><summary>가나다순 전체 목록 (117개)</summary><p><a href="w/ytrecap.html">2026 유튜브 리캡</a> <a href="w/2016.html">2026은 새로운 2016</a> <a href="w/ggez.html">GG EZ</a> <a href="w/pdoom.html">P(둠)</a> <a href="w/seed-vault.html">SEED VAULT 26 연말결산 팝업</a> <a href="w/ugg.html">UGG 성수 팝업</a> <a href="w/gajok2.html">가족계획 시즌2</a> <a href="w/gamtwi.html">감튀모임</a> <a href="w/godsaeng.html">갓생</a> <a href="w/gyeongdo.html">경도</a> <a href="w/gotgam-challenge.html">곶감 챌린지</a> <a href="w/fruitmochi.html">과일 찹쌀떡</a> <a href="w/museum-goods.html">국중박 굿즈 오픈런</a> <a href="w/gwontae.html">권태사회</a> <a href="w/nanrizabeth.html">난리자베스</a> <a href="w/mennail.html">남자 네일</a> <a href="w/nyanya.html">냐냐냥!!!</a> <a href="w/nordic-knit.html">노르딕 스키 스웨터</a> <a href="w/nonchalant.html">논샬랑트</a> <a href="w/niga-joa.html">니가 좋아 챌린지</a> <a href="w/dootalchul.html">대탈출: 도시괴담</a> <a href="w/hyundai-xmas.html">더현대 서울 크리스마스 빌리지</a> <a href="w/signal2.html">두번째 시그널</a> <a href="w/dujjonku.html">두쫀쿠</a> <a href="w/dupe.html">듀프 소비</a> <a href="w/ttalkkak.html">딸깍</a> <a href="w/ddeokji.html">떡지순례</a> <a href="w/liferoi.html">라이프 ROI</a> <a href="w/ready-consumer.html">레디컨슈머</a> <a href="w/lotte-xmas.html">롯데타운 크리스마스 마켓</a> <a href="w/longtake.html">롱테이크 × 올리브영 뷰티 맨션</a> <a href="w/retention.html">리:텐션 전략</a> <a href="w/rescene.html">리센느 &#x27;LOVE ATTACK&#x27; 역주행</a> <a href="w/resell-tech.html">리셀테크</a> <a href="w/recovery.html">리커버리 웰니스</a> <a href="w/maximalism.html">맥시멀리즘 귀환</a> <a href="w/maxxing.html">맥싱 · 낫싱맥싱</a> <a href="w/meringue-roll.html">머랭롤 · 파블로바</a> <a href="w/mogging.html">모깅</a> <a href="w/balaclava.html">바라클라바</a> <a href="w/vibeworking.html">바이브 워킹</a> <a href="w/bamti.html">밤티</a> <a href="w/virtual-ip.html">버추얼 아이돌 콜라보 굿즈</a> <a href="w/bomdong.html">봄동 비빔밥</a> <a href="w/bbaenan.html">빼난지원금</a> <a href="w/sansa.html">산사</a> <a href="w/butter-tteok.html">상하이 버터떡</a> <a href="w/saddler.html">새들러하우스 머랭롤 팝업</a> <a href="w/satinmini.html">새틴 미니스커트</a> <a href="w/chanel-holiday.html">샤넬 홀리데이 팝업</a> <a href="w/fiber.html">섬유질</a> <a href="w/ip-popup.html">세계관 팝업</a> <a href="w/setlog.html">셋로그</a> <a href="w/swieosseum.html">쉬었음 청년 → ○○했음 청년</a> <a href="w/skims-popup.html">스킴스 성수 첫 팝업</a> <a href="w/speech-hip.html">스피치힙</a> <a href="w/slopaganda.html">슬로파간다</a> <a href="w/siseongbi.html">시성비</a> <a href="w/ice-blue.html">아이스 블루</a> <a href="w/ajas.html">아자스</a> <a href="w/anmok.html">안목자본</a> <a href="w/aljal.html">알잘딱깔센</a> <a href="w/alphasheep.html">알파쉽</a> <a href="w/angbutter-jeolpyeon.html">앙버터절편</a> <a href="w/yangzhi.html">양즈깐루</a> <a href="w/eokten.html">억텐</a> <a href="w/eoljuka.html">얼죽아</a> <a href="w/nmixhada.html">엔믹스하다</a> <a href="w/ouraring.html">오우라 링</a> <a href="w/oliveyoung-awards.html">올리브영 어워즈 팝업</a> <a href="w/ube.html">우베</a> <a href="w/wonee.html">원이 채널</a> <a href="w/web-metaverse.html">웹 메타버스 붐</a> <a href="w/yoonjunga.html">윤정아 왜요쌤 챌린지</a> <a href="w/yanguiji.html">자려고 누웠는데 양의지</a> <a href="w/jeojang.html">저장인류</a> <a href="w/jeonupjanyeo.html">전업자녀</a> <a href="w/zeroclick.html">제로클릭</a> <a href="w/jecheolcore.html">제철코어</a> <a href="w/jellyfreeze.html">젤리 얼먹</a> <a href="w/jungkkeokma.html">중꺾마</a> <a href="w/chaekeopkwae.html">책없쾌</a> <a href="w/slowly.html">천천히 강렬하게</a> <a href="w/short-dessert.html">초단기 디저트 유행</a> <a href="w/capri.html">카프리 팬츠</a> <a href="w/kaeng.html">캥</a> <a href="w/coloroute.html">컬러 아우터</a> <a href="w/cup-bingsu.html">컵빙수 대전</a> <a href="w/cortis.html">코르티스 &#x27;REDRED&#x27;</a> <a href="w/cloud-dancer.html">클라우드 댄서</a> <a href="w/kingbatda.html">킹받다</a> <a href="w/timesquare-xmas.html">타임스퀘어 크리스마스 마켓</a> <a href="w/taeyeon.html">태연 &#x27;NU : SPECIAL&#x27; 팝업</a> <a href="w/text-hip.html">텍스트힙 · 클래식힙</a> <a href="w/parapara.html">파라파라 챌린지</a> <a href="w/tcg.html">팝콘D스퀘어 TCG 팝업</a> <a href="w/funnelneck.html">퍼넬넥 아우터</a> <a href="w/gs25meringue.html">편의점 머랭롤·머랭 디저트</a> <a href="w/poetcore.html">포엣코어</a> <a href="w/fauxzempic.html">포젬픽</a> <a href="w/formfactor.html">폼팩터 시프트</a> <a href="w/pizzaseolgi.html">피자설기</a> <a href="w/pixel-life.html">픽셀라이프</a> <a href="w/feelconomy.html">필코노미</a> <a href="w/ashley-house.html">하우스 오브 애슐리 팝업</a> <a href="w/rude.html">하츠투하츠 &#x27;RUDE!&#x27;</a> <a href="w/halfsignal.html">하프시그널</a> <a href="w/hogwarts.html">해리포터 호그와트 특별전</a> <a href="w/haebom.html">해봄경제</a> <a href="w/hellokitty-collab.html">헬로키티 협업</a> <a href="w/hyeonta.html">현타</a> <a href="w/hobakinjeolmi.html">호박인절미</a> <a href="w/bomultree.html">화이트 보물트리</a> <a href="w/hwahae.html">화해 &#x27;피부랑 화해하자&#x27; 팝업</a> <a href="w/hitl.html">휴먼 인 더 루프</a> <a href="w/humanedge.html">휴먼엣지</a> <a href="w/hipsasadon.html">힙사사돈 챌린지</a></p></details><!--/ALL-->
 
   <footer>
     검색 급상승은 구글 트렌드 기준으로 30분마다 바뀌고, 왜 떴는지는 AI가 기사 제목을 보고 한 줄로 적어요, 요즘 뜨는 것은 AI가 뉴스와 SNS를 찾아 정리해요. 모든 설명에 출처가 있어요.<br>
-    틀린 내용은 제보해 주세요. 만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a>
+    틀린 내용이나 바라는 점은 <a href="#" onclick="ideaForm();return false">의견 보내기</a>로 알려주세요. 만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a>
   </footer>
 </div>
 
@@ -444,6 +460,33 @@ function tipForm(){
 $("#quizBtn").onclick=quiz;
 $("#rankBtn").onclick=()=>showRank("");
 $("#tipBtn").onclick=tipForm;
+$("#ideaBtn").onclick=()=>ideaForm();
+
+// ===== 의견 보내기 =====
+const IK={"기능":"이런 기능 있으면","고쳐":"이거 고쳐주세요","한마디":"그냥 한마디"};
+const IPH={"기능":"예: 실검 뜨면 알림 받고 싶어요","고쳐":"예: 폰에서 테스트 버튼이 잘 안 눌려요","한마디":"예: 출근길에 매일 봐요"};
+function ideaForm(k){
+  k=k||"기능";
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">의견 보내기</div><h3>뜸에 바라는 거 있어요?</h3>
+  <p class="txt" style="margin:0 0 12px">만든 사람이 바로 읽어요. 고치면 아래 '반영된 의견'에 남겨요.</p>
+  <div class="seg" role="group" aria-label="종류">${Object.keys(IK).map(x=>`<button data-k="${x}" aria-pressed="${x===k}">${IK[x]}</button>`).join("")}</div>
+  <label class="fl">내용<textarea id="ix" maxlength="500" rows="4" placeholder="${IPH[k]}"></textarea></label>
+  <label class="fl">답장 받을 곳 (선택)<input id="ic" maxlength="100" placeholder="쓰레드 아이디나 이메일"></label>
+  <p class="ferr" id="ierr"></p>
+  <div class="acts"><button class="b1" id="isend">보내기</button><button class="b2" onclick="closeS()">닫기</button></div>`);
+  let cur=k;
+  document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{cur=b.dataset.k;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#ix").placeholder=IPH[cur]});
+  $("#ix").oninput=()=>$("#ierr").textContent="";
+  $("#isend").onclick=async()=>{const x=$("#ix").value.trim();if(x.length<2){$("#ierr").textContent="내용을 적어 주세요";return}
+    $("#isend").disabled=true;$("#isend").textContent="보내는 중…";
+    const ua=(/iPhone|iPad/.test(navigator.userAgent)?"아이폰":/Android/.test(navigator.userAgent)?"안드로이드":"PC")+" · "+innerWidth+"px";
+    try{const r=await api({kind:"idea",type:cur,text:x,contact:$("#ic").value.trim(),ua});
+      if(!r.ok){$("#ierr").textContent=r.m||"보내지 못했어요";$("#isend").disabled=false;$("#isend").textContent="보내기";return}
+      closeS();toast("고마워요! 바로 읽어볼게요")}
+    catch(e){$("#ierr").textContent="연결이 안 돼요. 잠시 뒤 다시 보내 주세요";$("#isend").disabled=false;$("#isend").textContent="보내기"}};
+}
+fetch(API+"?a=ideas").then(r=>r.json()).then(d=>{const L=(d&&d.ideas)||[];if(!L.length)return;
+  $("#done").innerHTML=L.slice(0,6).map(i=>`<li><em class="${i.st==="하는 중"?"go":""}">${esc(i.st)}</em>${esc(i.x)}${i.re?`<small>→ ${esc(i.re)}</small>`:""}</li>`).join("");$("#done").hidden=false}).catch(()=>{});
 $("#q").addEventListener("input",e=>{kw=e.target.value.trim();rows()});
 
 Promise.all([

@@ -4,7 +4,13 @@
  * GET  ?a=top        → 오늘·이번 주·전체 상위 10, 전체 참여 수
  * GET  ?a=tips       → 최근 제보 50개(닉네임 없이)
  * POST {kind:'score', name, score, type, avg}  → 내 순위·상위 몇 %
- * POST {kind:'tip', word, desc, link}         → 제보 저장
+ * GET  ?a=ideas      → '하는 중'·'반영함' 의견 30개 (연락처 없이) — 사이트 '반영된 의견' 목록
+ * POST {kind:'tip', word, desc, link}         → 제보 저장 + 디스코드 알림
+ * POST {kind:'idea', type, text, contact, ua} → 의견 저장 + 디스코드 알림
+ *
+ * 디스코드 알림: 프로젝트 설정 → 스크립트 속성에 DISCORD_WEBHOOK = 웹후크 주소
+ *   (주소는 여기 코드·저장소에 절대 적지 않음)
+ * 의견 처리: '의견' 탭 '상태' 칸을 받음 → 하는 중 → 반영함 (또는 숨김), '답변' 칸에 한 줄
  */
 const SS = SpreadsheetApp.getActiveSpreadsheet();
 
@@ -15,6 +21,25 @@ function sheet_(name, head) {
 }
 const scores_ = () => sheet_('점수', ['시각', '닉네임', '점수', '유형', '평균초']);
 const tips_ = () => sheet_('제보', ['시각', '단어', '설명', '링크', '상태']);
+const ideas_ = () => sheet_('의견', ['시각', '종류', '내용', '연락처', '상태', '답변', '기기']);
+const KINDS = ['기능', '고쳐', '한마디'];
+const KNAME = { '기능': '💡 이런 기능 있으면', '고쳐': '🔧 고쳐주세요', '한마디': '💬 한마디' };
+
+function notify_(text) {
+  const hook = PropertiesService.getScriptProperties().getProperty('DISCORD_WEBHOOK');
+  if (!hook) return;
+  try {
+    UrlFetchApp.fetch(hook, { method: 'post', contentType: 'application/json', muteHttpExceptions: true,
+      payload: JSON.stringify({ content: String(text).slice(0, 1900), allowed_mentions: { parse: [] } }) });
+  } catch (x) { /* 알림 실패해도 저장은 됨 */ }
+}
+function flood_(key, max) { // 한 시간에 max 개 넘게 들어오면 막음 (도배 방지)
+  const c = CacheService.getScriptCache(), k = 'f_' + key + '_' + Math.floor(Date.now() / 3600e3);
+  const n = Number(c.get(k) || 0);
+  if (n >= max) return true;
+  c.put(k, String(n + 1), 3700);
+  return false;
+}
 
 function out_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
@@ -32,6 +57,11 @@ function top_(list) {
 
 function doGet(e) {
   const a = (e && e.parameter && e.parameter.a) || 'top';
+  if (a === 'ideas') {
+    const v = ideas_().getDataRange().getValues().slice(1).filter(r => r[4] === '하는 중' || r[4] === '반영함');
+    return out_({ ok: true, ideas: v.slice(-30).reverse().map(r => ({
+      d: Utilities.formatDate(new Date(r[0]), 'Asia/Seoul', 'MM.dd'), k: r[1], x: r[2], st: r[4], re: r[5] })) });
+  }
   if (a === 'tips') {
     const v = tips_().getDataRange().getValues().slice(1).slice(-50).reverse();
     return out_({ ok: true, tips: v.map(r => ({ w: r[1], d: r[2], l: r[3], st: r[4] })) });
@@ -68,7 +98,18 @@ function doPost(e) {
       const w = clean_(b.word, 30), d = clean_(b.desc, 300), l = clean_(b.link, 300);
       if (!w || BAD.test(w + d)) return out_({ ok: false, m: '내용을 확인해 주세요' });
       if (l && !/^https?:\/\//.test(l)) return out_({ ok: false, m: '링크는 http로 시작해야 해요' });
+      if (flood_('tip', 60)) return out_({ ok: false, m: '잠시 뒤에 다시 보내 주세요' });
       tips_().appendRow([new Date(), w, d, l, '검토 전']);
+      notify_('📮 **뜸 제보** — ' + w + (d ? '\n' + d : '') + (l ? '\n<' + l + '>' : ''));
+      return out_({ ok: true });
+    }
+    if (b.kind === 'idea') {
+      const k = KINDS.indexOf(b.type) >= 0 ? b.type : '한마디';
+      const x = clean_(b.text, 500), c = clean_(b.contact, 100), ua = clean_(b.ua, 120);
+      if (x.length < 2 || BAD.test(x)) return out_({ ok: false, m: '내용을 확인해 주세요' });
+      if (flood_('idea', 60)) return out_({ ok: false, m: '잠시 뒤에 다시 보내 주세요' });
+      ideas_().appendRow([new Date(), k, x, c, '받음', '', ua]);
+      notify_('📬 **뜸 의견** ' + KNAME[k] + '\n' + x + (c ? '\n답장: ' + c : '') + (ua ? '\n(' + ua + ')' : ''));
       return out_({ ok: true });
     }
     return out_({ ok: false, m: '알 수 없는 요청' });
@@ -76,4 +117,7 @@ function doPost(e) {
 }
 
 /** 처음 한 번 실행해서 탭을 만들고 권한을 허락받는 용도 */
-function setup() { scores_(); tips_(); }
+function setup() { scores_(); tips_(); ideas_(); }
+
+/** 디스코드 알림 시험 — 웹후크 넣은 뒤 한 번 실행 (외부 연결 권한도 이때 허락) */
+function testNotify() { notify_('✅ 뜸 알림 연결됐어요. 앞으로 의견·제보가 오면 여기로 와요.'); }
