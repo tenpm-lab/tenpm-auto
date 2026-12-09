@@ -594,12 +594,18 @@ def main():
         bad = lambda k: (why.get(k) or {}).get("by") != "AI" and (why.get(k) or {}).get("ai", 0) >= 1
         if got:
             drop = [x["kw"] for x in items if bad(x["kw"])]
-            items[:] = [x for x in items if not bad(x["kw"])]
+            seen_n, keep = set(), []
+            for x in items:   # '래미안 원베일리'·'래미안원베일리' 처럼 띄어쓰기만 다른 건 하나만
+                if not bad(x["kw"]) and norm(x["kw"]) not in seen_n:
+                    keep.append(x)
+                    seen_n.add(norm(x["kw"]))
+            items[:] = keep
             have = {x["kw"] for x in items}
             for d in sorted(day, key=lambda d: (d["last"], -d.get("best", 99)), reverse=True):
                 if len(items) >= 10:
                     break
-                if d["kw"] not in have and (why.get(d["kw"]) or {}).get("by") == "AI":
+                if d["kw"] not in have and norm(d["kw"]) not in seen_n and (why.get(d["kw"]) or {}).get("by") == "AI":
+                    seen_n.add(norm(d["kw"]))
                     items.append({"kw": d["kw"], "traffic": "", "news": d.get("news", []), "mark": "down", "d": 0, "sec": d.get("sec", "")})
                     have.add(d["kw"])
             if drop:
