@@ -20,12 +20,18 @@ LCSS = """.days{display:flex;justify-content:space-between;gap:8px;margin:0 0 18
 .sum{font-size:16px;line-height:1.7;margin:0 0 18px;color:#33324a}
 .sec{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.sec span{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}
 .lg{list-style:none;margin:0;padding:0;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);overflow:hidden}
-.lg li{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;padding:14px 16px;border-bottom:1px solid var(--line)}.lg li:last-child{border:0}
+.lg li{padding:0;border-bottom:1px solid var(--line)}
+.lg summary{display:grid;grid-template-columns:44px 1fr 18px;gap:4px 10px;padding:14px 16px;cursor:pointer;list-style:none}.lg summary::-webkit-details-marker{display:none}
+.lg summary:after{content:"";grid-column:3;grid-row:1;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg);margin-top:8px}
+.lg details[open] summary:after{transform:rotate(-135deg);margin-top:12px}
+.lg .dt{padding:0 16px 16px 70px;font-size:14px;color:#55546b;line-height:1.6}.lg .dt p{margin:0 0 8px}.lg .dt b{display:block;font-size:13px;color:var(--ink);margin:4px 0}
+.lg .dt ul{list-style:none;margin:0 0 10px;padding:0}.lg .dt ul li{border:0;padding:6px 0}.lg .dt ul a{font-weight:700;color:var(--ink);text-decoration:none}.lg .dt ul small{display:block;color:var(--mute)}
+.lg .nv{display:inline-block;border:2px solid var(--ink);border-radius:10px;padding:6px 12px;font-weight:800;color:var(--ink);text-decoration:none;font-size:13px}.lg li:last-child{border:0}
 .lg .rn{font-family:var(--display);font-size:22px;text-align:center;line-height:1.2}.lg li.t .rn{color:var(--ddeum)}
 .lg .kw{font-size:18px;font-weight:800;word-break:keep-all}
 .ev{font-style:normal;display:inline-block;font-size:12px;font-weight:800;background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:1px}
-.lg .w b{font-weight:800;background:linear-gradient(transparent 60%,var(--hl) 60%)}
-.lg .w{grid-column:2;font-size:15px;line-height:1.55;color:#33324a;word-break:keep-all}
+.lg .w b{font-weight:800}
+.lg .w{grid-column:2;grid-row:2;font-size:15px;line-height:1.55;color:#33324a;word-break:keep-all}
 .lg .m{grid-column:2;font-size:12.5px;color:var(--mute)}.lg .m a{color:var(--ink);text-underline-offset:3px}
 .cal{list-style:none;margin:0;padding:0}.cal li{border-bottom:1px solid var(--line)}
 .cal a{display:block;padding:14px 2px;text-decoration:none}.cal b{font-size:17px}.cal small{display:block;color:#55546b;font-size:14px;margin-top:3px;word-break:keep-all}"""
@@ -68,15 +74,18 @@ def day_page(d, rows, prev_d, next_d):
     for r in rows:
         secs[r.get("sec") or "사회"] = secs.get(r.get("sec") or "사회", 0) + 1
     sec = "".join(f"<span>{e(k)} {v}</span>" for k, v in sorted(secs.items(), key=lambda x: -x[1]))
+    # 12/9 사장님 "한줄 요약 내용 넣고. 눌러보면 좀 상세 내용 나오는식" — 누르면 펼쳐지는 칸
     li = []
     for i, r in enumerate(rows):
-        n = (r.get("news") or [{}])[0]
-        link = f' · <a href="{e(n["u"])}" target="_blank" rel="noopener nofollow">기사</a>' if n.get("u") else ""
         ev = f'<i class="ev">{e(r["ev"])}</i>' if r.get("ev") else ""
         w = f'<span class="w">{ev}{numb(e(r["why"]))}</span>' if r.get("why") else ""
         tm = r["first"] if r["first"] == r["last"] else f'{r["first"]}~{r["last"]}'
-        li.append(f'<li class="{"t" if i < 3 else ""}"><span class="rn">{i + 1}</span><span class="kw">{e(r["kw"])}</span>{w}'
-                  f'<span class="m">{e(r.get("sec") or "사회")} · 최고 {r["best"]}위 · {tm}{link}</span></li>')
+        news = "".join(f'<li><a href="{e(n["u"])}" target="_blank" rel="noopener nofollow">{e(n.get("t", ""))}</a><small>{e(n.get("s", ""))}</small></li>'
+                       for n in r.get("news") or [] if n.get("u"))
+        more = (f'<div class="dt"><p>{e(r.get("sec") or "사회")} · 그날 최고 {r["best"]}위 · {tm}에 떠 있었어요</p>'
+                + (f'<b>관련 기사</b><ul>{news}</ul>' if news else "")
+                + f'<a class="nv" href="https://search.naver.com/search.naver?query={e(r["kw"])}" target="_blank" rel="noopener">네이버에서 더 보기</a></div>')
+        li.append(f'<li class="{"t" if i < 3 else ""}"><details><summary><span class="rn">{i + 1}</span><span class="kw">{e(r["kw"])}</span>{w}</summary>{more}</details></li>')
     nav = (f'<a href="{prev_d}.html">← {kday(prev_d)}</a>' if prev_d else "<span></span>") + \
           (f'<a href="{next_d}.html">{kday(next_d)} →</a>' if next_d else '<a href="../">오늘 실검 →</a>')
     return head(title, desc, url) + f"""<article>
@@ -113,7 +122,7 @@ def main():
     if d and live.get("day"):
         why = live.get("why", {})
         rows = [{"kw": x["kw"], "best": x.get("best", 99), "first": x.get("first", ""), "last": x.get("last", x.get("first", "")),
-                 "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""), "news": (x.get("news") or [])[:1]}
+                 "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""), "news": (x.get("news") or [])[:3]}
                 for x in live["day"]]
         rows.sort(key=lambda r: (r["best"], r["first"]))
         json.dump({"date": d, "rows": rows}, open(os.path.join(LOG, f"{d}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)

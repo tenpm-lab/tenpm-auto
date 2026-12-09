@@ -122,6 +122,7 @@ def more_news(kw):
 
 HANJA = {"韓": "한국", "中": "중국", "美": "미국", "日": "일본", "北": "북한", "與": "여당", "野": "야당", "英": "영국", "佛": "프랑스", "獨": "독일", "露": "러시아", "尹": "윤", "李": "이", "故": "고"}
 BAIT = re.compile(r"^(?:경악|충격|대반전|반전|헉|깜짝|속보|단독|무려|결국|드디어|역대급|화제|난리|발칵|기어이|논란|ㄷㄷ+|ㅋㅋ+)\s*[!,.]*\s*|\s*(?:ㄷㄷ+|ㅋㅋ+|ㅠ+|ㅎㅎ+)")
+IMPER = re.compile(r"(?:어라|아라|해라|하라|거라|지마|말라|봐라|세요|합시다)$")  # '몰래 적어라' 같은 명령·인용 제목은 설명으로 어색 (12/9 기내식)
 CUT_END = re.compile(r"(?:지만|는데|더니|면서|으나|인데|라며|이라며|하며|고|에|의|를|을|와|과|로|으로|에서|도|만|는|은|이|가|며)$")
 
 
@@ -203,7 +204,7 @@ def headline(kw, news, extra=()):
                 c = c[:38].rsplit(" ", 1)[0]
                 cut = True
             sc = agree * 2 + (3 if norm(kw) in norm(c) else 0) - (4 if PR.search(c) else 0) + (1 if i < len(news) else 0)
-            sc -= (3 if CUT_END.search(c) else 0) + (3 if cut else 0) + (1 if q else 0)
+            sc -= (3 if CUT_END.search(c) else 0) + (3 if cut else 0) + (1 if q else 0) + (4 if IMPER.search(c) else 0)
             sc -= max(0, len(c) - 30) * 0.1 + (2 if len(c) < 12 else 0)
             if sc > bs:
                 best, bs = c, sc
