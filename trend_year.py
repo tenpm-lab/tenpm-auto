@@ -29,6 +29,7 @@ YCSS = """.sum p{margin:0 0 4px;font-size:16px;line-height:1.7;color:#33324a}
 .pend{list-style:none;margin:0;padding:0}.pend li{padding:10px 2px;font-size:14.5px;border-bottom:1px dashed var(--line)}.pend small{display:block;color:var(--mute)}
 .yrs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.yrs a{border:2px solid var(--ink);border-radius:10px;padding:5px 12px;font-weight:800;font-size:14px;text-decoration:none;background:#fff}.yrs a.on{background:var(--ink);color:#fff}
 .tl b.k{text-decoration:none}
+.srcd{margin-top:36px;font-size:13px;color:var(--mute)}.srcd summary{cursor:pointer}
 .srcl{font-size:13px;color:var(--mute);line-height:1.9}.srcl a{color:#55546b}"""
 
 
@@ -83,11 +84,8 @@ def build(path, items, log_counts, years=()):
     rank = sorted([w for w in sc if w in byid], key=lambda w: (-sc[w]["p"], -len(sc[w]["b"]), -len(byid[w].get("src", [])), byid[w]["name"]))
     top, rest = rank[:10], rank[10:]
 
-    def badges(w):
-        out = []
-        for nm, k in sc[w]["b"]:
-            cls = "me" if k == "me" else ("pr" if k == "예측" else "")
-            out.append(f'<i class="{cls}">{e(nm)}</i>')
+    def badges(w):  # 12/9 사장님 "구글 올해의 검색어 2025 이런거는 다 빼줘" — 남의 결산 이름은 안 보이고 뚜둥 자체 기록만
+        out = [f'<i class="me">{e(nm)}</i>' for nm, k in sc[w]["b"] if k == "me" and nm.startswith("뚜둥 실검")]
         return "".join(out) + f'<em>뚜둥 지수 {sc[w]["i"]}</em>'
 
     lk = lambda w, c="k": (f'<a class="{c}" href="../w/{e(w)}.html"><span>{e(byid[w]["name"])}</span></a>' if w in inw else f'<b class="{c}"><span>{e(byid[w]["name"])}</span></b>')
@@ -123,13 +121,12 @@ def build(path, items, log_counts, years=()):
 <article>
 <div class="meta">올해의 키워드</div>
 <h1><span>{yr} 올해의 키워드</span></h1>
-<div class="sum"><p>결산 {len(Y['sources'])}곳에서 겹쳐 꼽힌 순서예요.</p></div>
 <p class="yrs">{yrs}</p>
 <h2>TOP 10</h2>
 <ol class="tl">{li}</ol>
 {grp}
 {f'<h2>아직 발표 전</h2><ul class="pend">{pend}</ul>' if pend else ''}
-<h2>모은 곳</h2><p class="srcl">{srcl}</p>
+<details class="srcd"><summary>참고한 자료</summary><p class="srcl">{srcl}</p></details>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">지금 실검 보기</a></div>
 </article>
 <footer>내 말로 다시 정리했어요. 빠진 말은 '제보·의견'으로 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
