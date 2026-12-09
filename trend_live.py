@@ -323,6 +323,79 @@ def topic(kw, why):
 
 AI_OK = [True]
 
+# ── 12/9 제미나이(사장님 무료 키 여러 개, Secrets GEMINI_KEYS 에 쉼표·줄바꿈으로) ──
+# 30분마다 '아직 AI 이름이 없는 검색어'만 한 번에 묶어서 1번 부름 → 하루 50번 안팎.
+# 키가 없거나 한도·고장이면 지금 방식(기사 제목 다듬기)이 그대로 남음.
+GEM_KEYS = [k.strip() for k in re.split(r"[,\s]+", os.environ.get("GEMINI_KEYS", "")) if k.strip()]
+GEM_PROMPT = """너는 한국 '실시간 검색어' 편집자야. 검색어마다 기사 제목을 보고 두 가지를 써.
+1) name: 예전 네이버 실검처럼 무슨 일인지 바로 보이는 이름. 4~14자. 명사로 끝냄.
+   예) 둠 → 어벤져스 둠스데이 예매 / 체포 → 민주당 폭파 협박범 체포 / 기내식 → 대한항공 기내식 대란 / 방화 → 부산 지하철 방화 시도
+   사람 이름이면 이름을 꼭 넣고 짧은 설명만(예: 신구 건강 근황, 김정근 배우 데뷔). 기사에 없는 죄·사건을 사람 이름에 붙이지 마.
+2) why: 왜 떴는지 한 문장. 15~40자. '~했대요/~래요/~예요'로 끝냄. 기사 제목에 있는 사실만. 숫자·이름은 기사에 있는 것만.
+기사들이 서로 다른 얘기면 검색어가 들어간 첫 번째 기사 기준. 모르겠으면 name 과 why 를 빈 문자열로.
+JSON 배열로만 답해: [{"kw":"검색어","name":"...","why":"..."}]"""
+
+
+def gem_model(key):
+    """쓸 수 있는 모델 중 flash-lite(가볍고 무료 한도 큼) → flash 순으로 고름."""
+    try:
+        with urllib.request.urlopen("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key=" + key, timeout=20) as r:
+            ms = [m["name"].split("/")[-1] for m in json.loads(r.read()).get("models", [])
+                  if "generateContent" in m.get("supportedGenerationMethods", [])]
+    except Exception as e:
+        print("제미나이 모델 목록 실패:", type(e).__name__)
+        return None
+    ok = [m for m in ms if m.startswith("gemini") and not re.search(r"image|tts|live|audio|embedding|exp|thinking|computer", m)]
+    def rank(m):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", m)
+        return (("flash-lite" in m) * 2 + ("flash" in m), "preview" not in m, float(v.group(1)) if v else 0)
+    ok.sort(key=rank, reverse=True)
+    return ok[0] if ok else None
+
+
+def gemini_batch(rows):
+    """rows: [(kw, [기사 제목])] → {kw: (name, why)}. 키를 돌아가며 씀."""
+    if not GEM_KEYS or not rows:
+        return {}
+    body_txt = "\n\n".join(f"검색어: {kw}\n" + "\n".join("- " + t for t in ts[:4]) for kw, ts in rows)
+    start = int(datetime.now().timestamp() // 1800) % len(GEM_KEYS)
+    for n in range(len(GEM_KEYS)):
+        key = GEM_KEYS[(start + n) % len(GEM_KEYS)]
+        model = gem_model(key)
+        if not model:
+            continue
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+            data=json.dumps({"contents": [{"parts": [{"text": GEM_PROMPT + "\n\n" + body_txt}]}],
+                             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode(),
+            headers={"Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                j = json.loads(r.read())
+            txt = j["candidates"][0]["content"]["parts"][0]["text"]
+            arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
+            print(f"제미나이 {model} 키{(start + n) % len(GEM_KEYS) + 1}: {len(arr)}개")
+            return {str(a.get("kw", "")).strip(): (str(a.get("name", "")).strip(), str(a.get("why", "")).strip()) for a in arr if isinstance(a, dict)}
+        except urllib.error.HTTPError as e:
+            print("제미나이 실패", e.code, "→ 다음 키")   # 429 = 한도
+        except Exception as e:
+            print("제미나이 실패", type(e).__name__, "→ 다음 키")
+    return {}
+
+
+def ai_ok(kw, name, why, titles):
+    """AI 가 지어낸 건 버림: 길이, 숫자·영문 이름이 기사에 있는지."""
+    src = norm(" ".join(titles))
+    if not (2 <= len(name) <= 18 and 8 <= len(why) <= 60):
+        return False
+    for tok in re.findall(r"\d[\d.,]*", name + " " + why):
+        if norm(tok.rstrip(".,")) not in src:
+            return False
+    for tok in re.findall(r"[A-Za-z]{2,}", name + " " + why):
+        if norm(tok) not in src:
+            return False
+    return True
+
 
 def explain(kw, news):
     """GitHub Models(무료, 액션 기본 토큰)로 '왜 떴는지' 한 줄. 실패하면 None."""
@@ -501,6 +574,21 @@ def main():
         w = why.get(d["kw"])
         if w and w.get("by") == "기사":
             w["topic"] = name(d["kw"], w.get("why", ""), [clean(n["t"]) for n in d.get("news", [])], d.get("sec", ""))
+    # 12/9 AI 이름·한 줄 (제미나이 키가 있을 때만). 아직 AI 글이 없는 오늘 검색어, 높이 오른 순으로 한 번에 20개까지
+    if GEM_KEYS:
+        todo = [d for d in sorted(day, key=lambda d: d.get("best", 99))
+                if (why.get(d["kw"]) or {}).get("by") != "AI" and (why.get(d["kw"]) or {}).get("ai", 0) < 3
+                and any(re.search(r"[가-힣]", n.get("t", "")) for n in d.get("news", []))][:20]
+        got = gemini_batch([(d["kw"], [clean(n["t"]) for n in d.get("news", [])]) for d in todo])
+        for d in todo:
+            w = why.setdefault(d["kw"], {"why": "", "tag": "", "by": "기사"})
+            nm, wy = got.get(d["kw"], ("", ""))
+            titles = [clean(n["t"]) for n in d.get("news", [])]
+            if got and nm and wy and ai_ok(d["kw"], nm, wy, titles):
+                why[d["kw"]] = {"why": wy, "topic": nm, "tag": w.get("tag", ""), "by": "AI", "ev": event(wy)}
+            elif got:
+                w["ai"] = w.get("ai", 0) + 1   # AI 가 못 쓰거나 검사에서 떨어짐 → 3번까지만 다시
+        print("AI 이름 예:", " / ".join(f'{d["kw"]}→{why[d["kw"]].get("topic")}' for d in todo[:8] if why.get(d["kw"], {}).get("by") == "AI"))
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {
         "date": today,

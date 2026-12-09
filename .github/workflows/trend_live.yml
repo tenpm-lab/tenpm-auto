@@ -25,6 +25,7 @@ jobs:
         run: python trend_live.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
       - name: 실검 기록장
         run: python trend_log.py && python trend_year.py
       - name: 저장
