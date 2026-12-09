@@ -284,6 +284,8 @@ def main():
         x["sec"] = sector(x["kw"], x.get("news", []))
     for d in day:
         d["sec"] = sector(d["kw"], d.get("news", []))
+    for r_ in recent:
+        r_["sec"] = sector(r_["kw"], r_.get("news", []))
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
         if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
             why[d["kw"]] = headline(d["kw"], d.get("news", []))
