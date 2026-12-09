@@ -1,0 +1,141 @@
+"""올해의 키워드 페이지 만들기 (12/9 사장님 "나만의 올해의 키워드를 선정해야할것 같은데").
+
+docs/trend/year/<연도>.json 의 결산 출처 목록 + 뚜둥 사전(data.json) + 실검 기록장(log/*.json)으로
+'뚜둥 지수'를 계산해서 docs/trend/year/<연도>.html, year/index.html 을 만든다.
+  결산·집계에 꼽힘 2점 / 연초 예측 1점 / 뚜둥 사전에 있음 1점 / 그해 실검 기록장에 오른 날 1점(최대 3) / bonus
+Claude 사용량 0.
+"""
+import glob, json, os, re
+from trend_build import SITE, BASE, TAG, CSS, HEAD_FONTS, ICON, e, key
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
+YD = os.path.join(ROOT, "year")
+norm = lambda s: re.sub(r"[\s·\-'()]", "", (s or "").lower())
+
+YCSS = """.sum p{margin:0 0 4px;font-size:16px;line-height:1.7;color:#33324a}
+.how{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;margin:18px 0 26px}
+.how b{display:block;font-size:13px;color:var(--mute);margin-bottom:6px}.how p{margin:0 0 3px;font-size:14.5px;line-height:1.6}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:48px 1fr;gap:2px 12px;padding:16px 4px;border-bottom:1px solid var(--line)}
+.tl .n{font-family:var(--display);font-size:30px;line-height:1.1;text-align:center}.tl li:nth-child(-n+3) .n{color:var(--ddeum)}
+.tl .k{font-size:20px;font-weight:800;text-decoration:none}.tl .k span{background:linear-gradient(transparent 60%,var(--hl) 60%)}
+.tl .o{grid-column:2;font-size:15px;line-height:1.55;color:#33324a;margin:2px 0 6px}
+.bd{grid-column:2;display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.bd i{font-style:normal;font-size:12px;font-weight:700;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:2px 9px}
+.bd i.pr{border-style:dashed}.bd i.me{background:var(--ink);color:#fff;border-color:var(--ink)}
+.bd em{font-style:normal;font-size:12px;font-weight:800;color:var(--ddeum);margin-left:auto}
+.grp2{list-style:none;margin:0;padding:0}.grp2 li{padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px}
+.grp2 a{font-weight:800;text-decoration:none}.grp2 small{color:var(--mute);margin-left:6px}
+.pend{list-style:none;margin:0;padding:0}.pend li{padding:10px 2px;font-size:14.5px;border-bottom:1px dashed var(--line)}.pend small{display:block;color:var(--mute)}
+.srcl{font-size:13px;color:var(--mute);line-height:1.9}.srcl a{color:#55546b}"""
+
+
+def build(path, items, log_counts):
+    Y = json.load(open(path, encoding="utf-8"))
+    yr = Y["year"]
+    byid = {i["id"]: i for i in items}
+    sc = {}
+    for s in Y["sources"]:
+        for w in s["words"]:
+            w, _, wt = w.partition(":")  # "pdoom:1" = 후보에만 오름 → 1점
+            d = sc.setdefault(w, {"p": 0, "b": []})
+            d["p"] += int(wt) if wt else (2 if s["kind"] == "결산" else 1)
+            d["b"].append((s["name"] + (" 후보" if wt == "1" and s["kind"] == "결산" else ""), "예측" if wt == "1" else s["kind"]))
+    for w, d in sc.items():
+        if w in byid:
+            d["p"] += 1
+            d["b"].append(("뚜둥 사전", "me"))
+            n = log_counts.get(norm(key(byid[w]["name"])), 0)
+            if n:
+                d["p"] += min(n, 3)
+                d["b"].append((f"뚜둥 실검 {n}일", "me"))
+        bo = Y.get("bonus", {}).get(w)
+        if bo:
+            d["p"] += bo["p"]
+            d["b"].append((bo["why"], "결산"))
+    rank = sorted([w for w in sc if w in byid], key=lambda w: (-sc[w]["p"], -len(sc[w]["b"]), -len(byid[w].get("src", [])), byid[w]["name"]))
+    top, rest = rank[:10], rank[10:]
+
+    def badges(w):
+        out = []
+        for nm, k in sc[w]["b"]:
+            cls = "me" if k == "me" else ("pr" if k == "예측" else "")
+            out.append(f'<i class="{cls}">{e(nm)}</i>')
+        return "".join(out) + f'<em>뚜둥 지수 {sc[w]["p"]}</em>'
+
+    li = "".join(f'<li><span class="n">{i + 1}</span><a class="k" href="../w/{e(w)}.html"><span>{e(byid[w]["name"])}</span></a>'
+                 f'<p class="o">{e(byid[w]["one"])}</p><div class="bd">{badges(w)}</div></li>' for i, w in enumerate(top))
+    grp = ""
+    for g in Y["groups"]:
+        L = [w for w in rest if byid[w]["cat"] in g["cats"]]
+        if L:
+            grp += f'<h2>{e(g["t"])}</h2><ul class="grp2">' + "".join(
+                f'<li><a href="../w/{e(w)}.html">{e(byid[w]["name"])}</a><small>{e(byid[w]["one"])}</small></li>' for w in L) + "</ul>"
+    pend = "".join(f'<li><a href="{e(p["u"])}" target="_blank" rel="noopener nofollow">{e(p["name"])}</a><small>{e(p["when"])} · 나오면 점수에 넣어요</small></li>' for p in Y.get("pending", []))
+    srcl = " · ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["name"])}</a>' for s in Y["sources"])
+    url = f"{BASE}year/{yr}.html"
+    title = f"{yr} 올해의 키워드 TOP 10"
+    desc = f"{yr}년을 정리한 결산 {len(Y['sources'])}곳을 모아 뽑은 올해의 키워드. " + ", ".join(key(byid[w]["name"]) for w in top[:5]) + " 등."
+    return f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{e(title)} | {SITE}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="article"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{BASE}og/site.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}">
+{HEAD_FONTS}
+<style>{CSS}
+{YCSS}</style></head><body><div class="wrap">
+<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+<article>
+<div class="meta">올해의 키워드</div>
+<h1><span>{yr} 올해의 키워드</span></h1>
+<div class="sum"><p>올해를 정리한 결산 {len(Y['sources'])}곳을 모았어요.</p><p>여러 곳에서 겹쳐 꼽힌 말일수록 위에 있어요.</p></div>
+<div class="how"><b>뚜둥 지수 계산법</b><p>결산·집계에 꼽히면 2점</p><p>후보에만 오르거나 연초 예측에 있으면 1점</p><p>뚜둥 사전에 있으면 1점, 실검에 오른 날마다 1점(최대 3점)</p></div>
+<h2>TOP 10</h2>
+<ol class="tl">{li}</ol>
+{grp}
+<h2>아직 발표 전</h2><ul class="pend">{pend}</ul>
+<h2>모은 곳</h2><p class="srcl">{srcl}</p>
+<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">지금 실검 보기</a></div>
+</article>
+<footer>내 말로 다시 정리했어요. 빠진 말은 '제보·의견'으로 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+</div><div class="toast" id="t" role="status"></div>
+<script>
+document.getElementById("sh").onclick=async()=>{{const u=location.href,t="{yr} 올해의 키워드 1위는 '{e(key(byid[top[0]]['name']))}'. 몇 개나 알아?";
+if(navigator.share){{try{{await navigator.share({{text:t,url:u}});return}}catch(x){{if(x.name==="AbortError")return}}}}
+try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)}};
+</script></body></html>
+""", (yr, [key(byid[w]["name"]) for w in top[:3]])
+
+
+def year_urls():
+    return [(f"{BASE}year/{os.path.basename(p)[:-5]}.html", f"{os.path.basename(p)[:-5]}-12-31") for p in sorted(glob.glob(os.path.join(YD, "[0-9][0-9][0-9][0-9].json")))]
+
+
+def main():
+    items = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))["items"]
+    made = []
+    for p in sorted(glob.glob(os.path.join(YD, "[0-9][0-9][0-9][0-9].json"))):
+        yr = os.path.basename(p)[:-5]
+        cnt = {}
+        for lp in glob.glob(os.path.join(ROOT, "log", f"{yr}-*.json")):
+            for r in json.load(open(lp, encoding="utf-8"))["rows"]:
+                cnt[norm(r["kw"])] = cnt.get(norm(r["kw"]), 0) + 1
+        h, info = build(p, items, cnt)
+        open(os.path.join(YD, f"{yr}.html"), "w", encoding="utf-8").write(h)
+        made.append(info)
+    sp = os.path.join(ROOT, "sitemap.xml")
+    if os.path.exists(sp):
+        x = open(sp, encoding="utf-8").read()
+        x = re.sub(r"<url><loc>[^<]*/year/[^<]*</loc>.*?</url>\n?", "", x)
+        x = x.replace("</urlset>", "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in year_urls()) + "</urlset>")
+        open(sp, "w", encoding="utf-8").write(x)
+    print("올해의 키워드", made)
+
+
+if __name__ == "__main__":
+    main()

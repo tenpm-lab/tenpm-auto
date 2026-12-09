@@ -1,0 +1,27 @@
+{
+ "year": 2026,
+ "note": "구글·네이버 2026 결산이 나오면 sources 에 넣고 다시 계산",
+ "sources": [
+  {"id":"ox","name":"옥스퍼드 사전","kind":"결산","u":"https://www.huffingtonpost.kr/article/262561","words":["slopaganda"]},
+  {"id":"col","name":"콜린스 사전","kind":"결산","u":"https://www.harpersbazaar.co.kr/article/1913205","words":["mogging","pdoom:1"]},
+  {"id":"dic","name":"딕셔너리닷컴","kind":"결산","u":"https://www.harpersbazaar.co.kr/article/1913205","words":["maxxing"]},
+  {"id":"jp","name":"일본 신어·유행어 대상","kind":"결산","u":"https://www.harpersbazaar.co.kr/article/1913205","words":["setlog:1"]},
+  {"id":"huff","name":"허프포스트 '2026 유행어'","kind":"결산","u":"https://www.huffingtonpost.kr/article/262394","words":["siseongbi","hitl","zeroclick"]},
+  {"id":"careet","name":"캐릿 '2026 밈 총정리'","kind":"결산","u":"https://www.careet.net/2017","words":["ttalkkak","swieosseum","jeonupjanyeo","kaeng"]},
+  {"id":"careet2","name":"캐릿 '트렌드 매수·매도 타이밍'","kind":"결산","u":"https://www.careet.net/1896","words":["dujjonku","butter-tteok"]},
+  {"id":"dt","name":"디지털타임스 디저트 기사","kind":"결산","u":"https://www.dt.co.kr/article/12051579","words":["dujjonku","butter-tteok"]},
+  {"id":"tword","name":"트렌드어워드 2026 신조어 테스트","kind":"결산","u":"https://maily.so/trendaword/posts/1gz2w6q4z3q","words":["nmixhada"]},
+  {"id":"tk","name":"트렌드 코리아 2026 (연초 예측)","kind":"예측","u":"https://www.harpersbazaar.co.kr/article/1890097","words":["hitl","feelconomy","zeroclick"]}
+ ],
+ "bonus": {"ttalkkak":{"p":1,"why":"캐릿 집계 언급량 1위 (33만 건 이상)"}},
+ "pending": [
+  {"name":"구글 올해의 검색어 2026","when":"보통 12월 초 발표 (2025년판 12월 4일)","u":"https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2025-kr/"},
+  {"name":"네이버 검색어 연말 결산 2026","when":"보통 12월 중순 발표 (2025년판 12월 19일)","u":"https://www.newsis.com/view/NISX20251219_0003447459"}
+ ],
+ "groups": [
+  {"t":"올해의 말","cats":["말"]},
+  {"t":"올해의 먹거리","cats":["먹거리"]},
+  {"t":"AI·소비 키워드","cats":["키워드"]},
+  {"t":"온라인·서비스","cats":["온라인","볼거리","장소","물건"]}
+ ]
+}
