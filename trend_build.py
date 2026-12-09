@@ -213,6 +213,8 @@ def main():
     today = date.today().isoformat()
     urls = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod></url>"]
     urls += [f"<url><loc>{BASE}w/{it['id']}.html</loc><lastmod>{it.get('seen', today)}</lastmod></url>" for it in items]
+    from trend_log import log_urls  # 실검 기록장 주소도
+    urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in log_urls()]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
     # index.html 전체 목록 (가나다순, 검색엔진도 링크를 따라갈 수 있게)

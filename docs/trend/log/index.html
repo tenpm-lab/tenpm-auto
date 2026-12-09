@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>실검 기록장 — 날짜별 실시간 검색어 | 뜸</title>
+<meta name="description" content="그날그날 뜬 실시간 검색어를 날짜별로 모아 둔 기록장.">
+<link rel="canonical" href="https://tenpm-lab.github.io/tenpm-auto/trend/log/">
+<meta property="og:title" content="실검 기록장 — 날짜별 실시간 검색어"><meta property="og:description" content="그날그날 뜬 실시간 검색어를 날짜별로 모아 둔 기록장.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://tenpm-lab.github.io/tenpm-auto/trend/log/">
+<meta property="og:image" content="https://tenpm-lab.github.io/tenpm-auto/trend/og/site.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF3D6E'/%3E%3Ctext x='31' y='45' font-size='34' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3E%EB%9C%B8%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet"><link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">
+<style>:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
+.wrap{max-width:720px;margin:0 auto;padding:18px 18px 72px}
+.top{display:flex;align-items:center;gap:12px;margin:6px 0 26px;text-decoration:none}
+.logo{width:42px;height:42px;border-radius:13px;background:var(--ddeum);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:25px;transform:rotate(-4deg);flex:none}
+.brand{font-family:var(--display);font-size:22px}.tag{font-size:12px;color:var(--mute)}
+.meta{font-size:13px;color:var(--mute);margin-bottom:6px}
+h1{font-family:var(--body);font-weight:800;font-size:36px;letter-spacing:-.8px;line-height:1.25;margin:4px 0 12px;word-break:keep-all}
+h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
+.lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
+.ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
+.txt{font-size:16px;line-height:1.8;color:#33324a}
+.why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:16px 18px;margin:8px 0 18px}
+.why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:8px}
+.why3 p{margin:0 0 10px;font-size:17px;line-height:1.75;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
+.boss{border-left:4px solid var(--hl);background:#FFFBEA;border-radius:0 12px 12px 0;padding:12px 14px;margin:18px 0;font-size:16px;line-height:1.6}
+.boss b{display:block;font-size:13px;margin-bottom:2px}
+.srcs{font-size:13px;color:var(--mute);line-height:2}.srcs a{color:var(--ink);margin-right:12px;text-underline-offset:3px}
+.acts{display:flex;gap:8px;margin:22px 0 0;flex-wrap:wrap}
+.b1,.b2{border:2px solid var(--ink);border-radius:12px;padding:11px 16px;font-size:15px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block;font-family:inherit}
+.b1{background:var(--ddeum);color:#fff;border-color:var(--ddeum)}.b2{background:#fff;color:var(--ink)}
+h2{font-family:var(--display);font-weight:400;font-size:22px;margin:40px 0 8px}
+.rel{list-style:none;margin:0;padding:0}.rel li{border-bottom:1px solid var(--line)}
+.rel a{display:block;padding:12px 2px;text-decoration:none}.rel b{font-size:16px}.rel small{display:block;color:#55546b;font-size:14px;margin-top:2px}
+footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
+.days{display:flex;justify-content:space-between;gap:8px;margin:0 0 18px;font-size:14px;font-weight:700}
+.days a{text-decoration:none;border:2px solid var(--ink);border-radius:10px;padding:6px 10px;background:#fff}
+.sum{font-size:16px;line-height:1.7;margin:0 0 18px;color:#33324a}
+.sec{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}.sec span{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;font-weight:700}
+.lg{list-style:none;margin:0;padding:0;background:#fff;border:3px solid var(--ink);border-radius:18px;box-shadow:5px 5px 0 var(--ink);overflow:hidden}
+.lg li{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;padding:14px 16px;border-bottom:1px solid var(--line)}.lg li:last-child{border:0}
+.lg .rn{font-family:var(--display);font-size:22px;text-align:center;line-height:1.2}.lg li.t .rn{color:var(--ddeum)}
+.lg .kw{font-size:18px;font-weight:800;word-break:keep-all}
+.lg .w{grid-column:2;font-size:15px;line-height:1.55;color:#33324a;word-break:keep-all}
+.lg .m{grid-column:2;font-size:12.5px;color:var(--mute)}.lg .m a{color:var(--ink);text-underline-offset:3px}
+.cal{list-style:none;margin:0;padding:0}.cal li{border-bottom:1px solid var(--line)}
+.cal a{display:block;padding:14px 2px;text-decoration:none}.cal b{font-size:17px}.cal small{display:block;color:#55546b;font-size:14px;margin-top:3px;word-break:keep-all}</style></head><body><div class="wrap">
+<a class="top" href="../"><div class="logo" aria-hidden="true">뜸</div><div><div class="brand">뜸</div><div class="tag">실검이 돌아왔다. 뜻까지 알려주는 실검</div></div></a>
+<article>
+<div class="meta">실검 기록장</div>
+<h1><span>그날 뭐가 떴더라?</span></h1>
+<p class="sum">날마다 검색 급상승에 오른 검색어를 남겨 둬요. 날짜를 누르면 그날 순위와 왜 떴는지 볼 수 있어요.</p>
+<ul class="cal"><li><a href="2026-12-09.html"><b>12월 9일 (수) 실검 79개</b><small>기내식, 노화, 남대문시장, 아성다이소, 국시원</small></a></li></ul>
+</article>
+<footer><a href="../">지금 실검 보기</a><br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+</div></body></html>
