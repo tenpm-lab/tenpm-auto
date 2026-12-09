@@ -55,7 +55,7 @@ def head(title, desc, url):
 {HEAD_FONTS}
 <style>{CSS}
 {LCSS}</style></head><body><div class="wrap">
-<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE[:1]}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
 """
 
 

@@ -100,7 +100,7 @@ function doPost(e) {
       if (l && !/^https?:\/\//.test(l)) return out_({ ok: false, m: '링크는 http로 시작해야 해요' });
       if (flood_('tip', 60)) return out_({ ok: false, m: '잠시 뒤에 다시 보내 주세요' });
       tips_().appendRow([new Date(), w, d, l, '검토 전']);
-      notify_('📮 **뜸 제보** — ' + w + (d ? '\n' + d : '') + (l ? '\n<' + l + '>' : ''));
+      notify_('📮 **뚜둥 제보** — ' + w + (d ? '\n' + d : '') + (l ? '\n<' + l + '>' : ''));
       return out_({ ok: true });
     }
     if (b.kind === 'idea') {
@@ -109,7 +109,7 @@ function doPost(e) {
       if (x.length < 2 || BAD.test(x)) return out_({ ok: false, m: '내용을 확인해 주세요' });
       if (flood_('idea', 60)) return out_({ ok: false, m: '잠시 뒤에 다시 보내 주세요' });
       ideas_().appendRow([new Date(), k, x, c, '받음', '', ua]);
-      notify_('📬 **뜸 의견** ' + KNAME[k] + '\n' + x + (c ? '\n답장: ' + c : '') + (ua ? '\n(' + ua + ')' : ''));
+      notify_('📬 **뚜둥 의견** ' + KNAME[k] + '\n' + x + (c ? '\n답장: ' + c : '') + (ua ? '\n(' + ua + ')' : ''));
       return out_({ ok: true });
     }
     return out_({ ok: false, m: '알 수 없는 요청' });
@@ -120,4 +120,4 @@ function doPost(e) {
 function setup() { scores_(); tips_(); ideas_(); }
 
 /** 디스코드 알림 시험 — 웹후크 넣은 뒤 한 번 실행 (외부 연결 권한도 이때 허락) */
-function testNotify() { notify_('✅ 뜸 알림 연결됐어요. 앞으로 의견·제보가 오면 여기로 와요.'); }
+function testNotify() { notify_('✅ 뚜둥 알림 연결됐어요. 앞으로 의견·제보가 오면 여기로 와요.'); }

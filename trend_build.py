@@ -11,7 +11,7 @@ docs/trend/data.json 을 읽어서
 import html, json, os, re, sys
 from datetime import date
 
-SITE = "뜸"
+SITE = "뚜둥"
 BASE = "https://tenpm-lab.github.io/tenpm-auto/trend/"
 TAG = "실검이 돌아왔다. 뜻까지 알려주는 실검"
 
@@ -62,7 +62,7 @@ def og_image(path, title, sub, chip):
     tile = Image.new("RGBA", (120, 120), (0, 0, 0, 0))
     td = ImageDraw.Draw(tile)
     td.rounded_rectangle((0, 0, 119, 119), 34, fill="#FF3D6E")
-    td.text((60, 56), SITE[:1], font=big(68), fill="white", anchor="mm")
+    td.text((60, 58), SITE, font=big(40), fill="white", anchor="mm")
     tile = tile.rotate(4, resample=Image.BICUBIC, expand=True)
     im.paste(tile, (64, 58), tile)
     d.text((210, 92), SITE, font=big(44), fill="#1B1A33", anchor="lm")
@@ -111,7 +111,7 @@ CSS = """:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute
 a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
 .wrap{max-width:720px;margin:0 auto;padding:18px 18px 72px}
 .top{display:flex;align-items:center;gap:12px;margin:6px 0 26px;text-decoration:none}
-.logo{width:42px;height:42px;border-radius:13px;background:var(--ddeum);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:25px;transform:rotate(-4deg);flex:none}
+.logo{width:42px;height:42px;border-radius:13px;background:var(--ddeum);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:15px;letter-spacing:-.5px;transform:rotate(-4deg);flex:none}
 .brand{font-family:var(--display);font-size:22px}.tag{font-size:12px;color:var(--mute)}
 .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
 h1{font-family:var(--body);font-weight:800;font-size:36px;letter-spacing:-.8px;line-height:1.25;margin:4px 0 12px;word-break:keep-all}
@@ -138,7 +138,7 @@ HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link 
               '<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">'
               '<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">')
 ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF3D6E'/%3E"
-        "%3Ctext x='31' y='45' font-size='34' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3E%EB%9C%B8%3C/text%3E%3C/svg%3E")
+        "%3Ctext x='31' y='45' font-size='23' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3E%EB%9A%9C%EB%91%A5%3C/text%3E%3C/svg%3E")
 
 
 def page(it, related, has_og):
@@ -167,7 +167,7 @@ def page(it, related, has_og):
 {HEAD_FONTS}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><div class="wrap">
-<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE[:1]}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
 <article>
 <div class="meta">{e(it['cat'])} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
