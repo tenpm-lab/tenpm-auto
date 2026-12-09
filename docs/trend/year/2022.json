@@ -1,0 +1,190 @@
+{
+ "year": 2022,
+ "sources": [
+  {
+   "id": "g22",
+   "name": "구글 올해의 검색어 2022 종합",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://blog.google/intl/ko-kr/products/explore-get-answers/top-search-trends-2022/",
+   "words": [
+    "climate@1",
+    "woo@2",
+    "nowcast@3",
+    "qatar@4",
+    "surinam@7",
+    "lostark22@9"
+   ],
+   "main": true,
+   "plat": "google"
+  },
+  {
+   "id": "g22b",
+   "name": "구글 2022 분야별 순위",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://blog.google/intl/ko-kr/products/explore-get-answers/top-search-trends-2022/",
+   "words": [
+    "woo@1",
+    "surinam@2",
+    "youthsave@7",
+    "luna@9",
+    "pokebread@10",
+    "newjeans@1",
+    "crimecity2@1",
+    "lostark22@1"
+   ],
+   "plat": "google"
+  },
+  {
+   "id": "ox22",
+   "name": "옥스퍼드 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "goblin"
+   ]
+  },
+  {
+   "id": "mw22",
+   "name": "메리엄웹스터",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "gaslighting"
+   ]
+  },
+  {
+   "id": "col22",
+   "name": "콜린스 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "permacrisis"
+   ]
+  },
+  {
+   "id": "cam22",
+   "name": "케임브리지 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "homer"
+   ]
+  }
+ ],
+ "items": {
+  "climate": {
+   "name": "기후변화",
+   "one": "폭우·폭염으로 관심이 커진 기후 문제",
+   "cat": "키워드"
+  },
+  "woo": {
+   "name": "이상한 변호사 우영우",
+   "one": "자폐 스펙트럼 변호사 이야기 ENA 드라마",
+   "cat": "볼거리"
+  },
+  "nowcast": {
+   "name": "초단기 강수 예측",
+   "one": "몇 시간 앞 비를 알려주는 예보",
+   "cat": "키워드"
+  },
+  "qatar": {
+   "name": "카타르 월드컵",
+   "one": "한국이 16강에 오른 월드컵",
+   "cat": "키워드"
+  },
+  "surinam": {
+   "name": "수리남",
+   "one": "마약왕을 쫓는 넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "lostark22": {
+   "name": "로스트아크",
+   "one": "스마일게이트의 온라인 게임",
+   "cat": "온라인"
+  },
+  "youthsave": {
+   "name": "청년희망적금",
+   "one": "청년 저축에 이자를 더 얹어 준 적금",
+   "cat": "키워드"
+  },
+  "luna": {
+   "name": "루나 코인",
+   "one": "하루아침에 폭락한 가상화폐",
+   "cat": "키워드"
+  },
+  "pokebread": {
+   "name": "포켓몬 빵",
+   "one": "띠부씰 모으기 대란을 부른 빵",
+   "cat": "먹거리"
+  },
+  "newjeans": {
+   "name": "뉴진스",
+   "one": "데뷔하자마자 뜬 걸그룹",
+   "cat": "볼거리"
+  },
+  "crimecity2": {
+   "name": "범죄도시2",
+   "one": "마석도 형사 액션 영화",
+   "cat": "볼거리"
+  },
+  "goblin": {
+   "name": "고블린 모드",
+   "one": "남 눈치 안 보고 게으르게 사는 것",
+   "cat": "말"
+  },
+  "gaslighting": {
+   "name": "가스라이팅",
+   "one": "상대가 자기 판단을 의심하게 만드는 조종",
+   "cat": "말"
+  },
+  "permacrisis": {
+   "name": "퍼머크라이시스",
+   "one": "위기가 끝없이 이어지는 상태",
+   "cat": "말"
+  },
+  "homer": {
+   "name": "홈런(homer)",
+   "one": "야구의 홈런을 줄여 부르는 말",
+   "cat": "말"
+  }
+ },
+ "pending": [],
+ "groups": [
+  {
+   "t": "올해의 말",
+   "cats": [
+    "말"
+   ]
+  },
+  {
+   "t": "볼거리",
+   "cats": [
+    "볼거리"
+   ]
+  },
+  {
+   "t": "먹거리",
+   "cats": [
+    "먹거리"
+   ]
+  },
+  {
+   "t": "사회·경제",
+   "cats": [
+    "키워드"
+   ]
+  },
+  {
+   "t": "게임·온라인",
+   "cats": [
+    "온라인"
+   ]
+  }
+ ]
+}

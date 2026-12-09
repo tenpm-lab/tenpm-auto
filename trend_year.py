@@ -5,7 +5,7 @@ docs/trend/year/<연도>.json 의 결산 출처 목록 + 뚜둥 사전(data.json
   결산·집계에 꼽힘 2점 / 연초 예측 1점 / 뚜둥 사전에 있음 1점 / 그해 실검 기록장에 오른 날 1점(최대 3) / bonus
 Claude 사용량 0.
 """
-import glob, json, os, re
+import glob, json, math, os, re
 from trend_build import SITE, BASE, TAG, CSS, HEAD_FONTS, ICON, NAV, e, key
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
@@ -32,6 +32,10 @@ YCSS = """.sum p{margin:0 0 4px;font-size:16px;line-height:1.7;color:#33324a}
 .srcl{font-size:13px;color:var(--mute);line-height:1.9}.srcl a{color:#55546b}"""
 
 
+TYPE_W = {"search": 3.0, "media": 2.0, "dict": 1.5, "pred": 1.0}  # 국내 검색 결산 > 국내 매체·집계 > 해외 사전 > 연초 예측
+RANK_B = lambda r: 1.5 if r == 1 else 1.0 if r == 2 else 0.7 if r == 3 else 0.4 if r <= 5 else 0.2 if r <= 10 else 0
+
+
 def build(path, items, log_counts, years=()):
     Y = json.load(open(path, encoding="utf-8"))
     yr = Y["year"]
@@ -39,26 +43,43 @@ def build(path, items, log_counts, years=()):
     inw = set(byid)  # 뚜둥 사전에 있는 것 (항목 페이지로 링크)
     for k, v in Y.get("items", {}).items():  # 사전에 없는 지난 해 키워드는 연도 파일에 직접
         byid.setdefault(k, {"id": k, **v})
+    # 뚜둥 지수 (12/9 사장님 "디테일하게 정교하게… 비슷한 점수가 많이 나올거 같아")
+    # 출처 종류별 무게 × (후보면 절반) + 그 출처 안 순위 + 여러 종류에서 겹치면 + 뚜둥 데이터 → 그해 1등을 100으로
     sc = {}
     for s in Y["sources"]:
-        for w in s["words"]:
-            w, _, wt = w.partition(":")  # "pdoom:1" = 후보에만 오름 → 1점
-            d = sc.setdefault(w, {"p": 0, "b": []})
-            d["p"] += int(wt) if wt else (2 if s["kind"] == "결산" else 1)
-            d["b"].append((s["name"] + (" 후보" if wt == "1" and s["kind"] == "결산" else ""), "예측" if wt == "1" else s["kind"]))
+        base = TYPE_W.get(s.get("type") or ("pred" if s["kind"] == "예측" else "media"), 2.0)
+        for tok in s["words"]:
+            m = re.match(r"([^:@]+)(?::([\d.]+))?(?:@(\d+))?$", tok)
+            w, wt, rk = m.group(1), m.group(2), m.group(3)
+            d = sc.setdefault(w, {"p": 0.0, "b": [], "t": set(), "n": 0})
+            cand = wt == "1"
+            pts = float(wt) if wt and not cand else (base * 0.5 if cand else base)
+            if rk:  # 종합 순위(main)는 분야별 순위보다 두 배
+                pts += RANK_B(int(rk)) * (2 if s.get("main") else 1)
+                d["rs"] = d.get("rs", 0) + 1 / int(rk)
+            d.setdefault("pl", {}).setdefault(s.get("plat", s["id"]), []).append(pts)  # 같은 곳(구글 종합+분야별)은 겹쳐 세지 않음
+            d["n"] += 1
+            d["t"].add(s.get("type") or s["kind"])
+            d["b"].append((s["name"] + (f" {rk}위" if rk else "") + (" 후보" if cand and s["kind"] == "결산" else ""), "예측" if cand or s["kind"] == "예측" else s["kind"]))
     for w, d in sc.items():
+        pl = d.get("pl", {})
+        d["p"] += sum(max(v) + 0.3 * (len(v) - 1) for v in pl.values())
+        d["p"] += 0.8 * (len(d["t"]) - 1) + 0.4 * max(0, len(pl) - 1) + 0.05 * d.get("rs", 0)
         if w in inw:
-            d["p"] += 1
+            d["p"] += 0.5 + 0.2 * min(len(byid[w].get("src", [])), 3)
             d["b"].append(("뚜둥 사전", "me"))
         if w in byid:
             n = log_counts.get(norm(key(byid[w]["name"])), 0)
             if n:
-                d["p"] += min(n, 3)
+                d["p"] += min(2.0, 0.6 * math.log2(1 + n))
                 d["b"].append((f"뚜둥 실검 {n}일", "me"))
         bo = Y.get("bonus", {}).get(w)
         if bo:
             d["p"] += bo["p"]
             d["b"].append((bo["why"], "결산"))
+    mx = max([d["p"] for d in sc.values()] or [1])
+    for d in sc.values():
+        d["i"] = max(1, round(100 * d["p"] / mx))
     rank = sorted([w for w in sc if w in byid], key=lambda w: (-sc[w]["p"], -len(sc[w]["b"]), -len(byid[w].get("src", [])), byid[w]["name"]))
     top, rest = rank[:10], rank[10:]
 
@@ -67,11 +88,12 @@ def build(path, items, log_counts, years=()):
         for nm, k in sc[w]["b"]:
             cls = "me" if k == "me" else ("pr" if k == "예측" else "")
             out.append(f'<i class="{cls}">{e(nm)}</i>')
-        return "".join(out) + f'<em>뚜둥 지수 {sc[w]["p"]}</em>'
+        return "".join(out) + f'<em>뚜둥 지수 {sc[w]["i"]}</em>'
 
     lk = lambda w, c="k": (f'<a class="{c}" href="../w/{e(w)}.html"><span>{e(byid[w]["name"])}</span></a>' if w in inw else f'<b class="{c}"><span>{e(byid[w]["name"])}</span></b>')
-    li = "".join(f'<li><span class="n">{i + 1}</span>{lk(w)}'
-                 f'<p class="o">{e(byid[w]["one"])}</p><div class="bd">{badges(w)}</div></li>' for i, w in enumerate(top))
+    rk_of = lambda w: 1 + sum(1 for x in top if sc[x]["i"] > sc[w]["i"])  # 지수가 같으면 공동 순위
+    li = "".join(f'<li><span class="n">{rk_of(w)}</span>{lk(w)}'
+                 f'<p class="o">{e(byid[w]["one"])}</p><div class="bd">{badges(w)}</div></li>' for w in top)
     grp = ""
     for g in Y["groups"]:
         L = [w for w in rest if byid[w]["cat"] in g["cats"]]
@@ -101,9 +123,8 @@ def build(path, items, log_counts, years=()):
 <article>
 <div class="meta">올해의 키워드</div>
 <h1><span>{yr} 올해의 키워드</span></h1>
-<div class="sum"><p>올해를 정리한 결산 {len(Y['sources'])}곳을 모았어요.</p><p>여러 곳에서 겹쳐 꼽힌 말일수록 위에 있어요.</p></div>
+<div class="sum"><p>결산 {len(Y['sources'])}곳에서 겹쳐 꼽힌 순서예요.</p></div>
 <p class="yrs">{yrs}</p>
-<div class="how"><b>뚜둥 지수 계산법</b><p>결산·집계에 꼽히면 2점</p><p>후보에만 오르거나 연초 예측에 있으면 1점</p><p>뚜둥 사전에 있으면 1점, 실검에 오른 날마다 1점(최대 3점)</p></div>
 <h2>TOP 10</h2>
 <ol class="tl">{li}</ol>
 {grp}

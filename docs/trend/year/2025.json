@@ -1,45 +1,256 @@
 {
  "year": 2025,
  "sources": [
-  {"id":"google","name":"구글 올해의 검색어 2025","kind":"결산","u":"https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2025-kr/","words":["sangsaeng","minsaeng","election25","kpopdh","pokssak","eojjeol","golden","chillguy","brainrot","dubai-choco","kbo-bread","gemini","nanobanana"]},
-  {"id":"daum","name":"구글 결산 기사 제목(다음)","kind":"결산","u":"https://v.daum.net/v/20251204182124566","words":["election25","minsaeng","kpopdh","youngforty"]},
-  {"id":"naver","name":"네이버 검색어 연말 결산 2025","kind":"결산","u":"https://www.newsis.com/view/NISX20251219_0003447459","words":["pokssak","minsaeng","eojjeol","election25","sangsaeng:1","mrtrot3","firefly","hanwha25","jeyuk"]},
-  {"id":"ox25","name":"옥스퍼드 사전","kind":"결산","u":"https://www.segye.com/newsView/20251219514277","words":["ragebait"]},
-  {"id":"mw25","name":"메리엄웹스터·이코노미스트","kind":"결산","u":"https://www.segye.com/newsView/20251219514277","words":["slop:4"]},
-  {"id":"col25","name":"콜린스 사전","kind":"결산","u":"https://www.segye.com/newsView/20251219514277","words":["vibecoding"]},
-  {"id":"cam25","name":"케임브리지 사전","kind":"결산","u":"https://www.segye.com/newsView/20251219514277","words":["parasocial"]},
-  {"id":"dic25","name":"딕셔너리닷컴","kind":"결산","u":"https://www.segye.com/newsView/20251219514277","words":["sixseven"]}
+  {
+   "id": "google",
+   "name": "구글 올해의 검색어 2025",
+   "kind": "결산",
+   "u": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2025-kr/",
+   "words": [
+    "sangsaeng",
+    "minsaeng",
+    "election25",
+    "kpopdh",
+    "pokssak",
+    "eojjeol",
+    "golden",
+    "chillguy",
+    "brainrot",
+    "dubai-choco",
+    "kbo-bread",
+    "gemini",
+    "nanobanana"
+   ],
+   "type": "search",
+   "plat": "google"
+  },
+  {
+   "id": "daum",
+   "name": "구글 결산 기사 제목(다음)",
+   "kind": "결산",
+   "u": "https://v.daum.net/v/20251204182124566",
+   "words": [
+    "election25",
+    "minsaeng",
+    "kpopdh",
+    "youngforty"
+   ],
+   "type": "media",
+   "plat": "google"
+  },
+  {
+   "id": "naver",
+   "name": "네이버 검색어 연말 결산 2025",
+   "kind": "결산",
+   "u": "https://www.newsis.com/view/NISX20251219_0003447459",
+   "words": [
+    "pokssak@1",
+    "minsaeng@1",
+    "eojjeol@1",
+    "election25",
+    "sangsaeng:1",
+    "mrtrot3@1",
+    "firefly@1",
+    "hanwha25",
+    "jeyuk@1"
+   ],
+   "type": "search",
+   "plat": "naver"
+  },
+  {
+   "id": "ox25",
+   "name": "옥스퍼드 사전",
+   "kind": "결산",
+   "u": "https://www.segye.com/newsView/20251219514277",
+   "words": [
+    "ragebait"
+   ],
+   "type": "dict"
+  },
+  {
+   "id": "mw25",
+   "name": "메리엄웹스터·이코노미스트",
+   "kind": "결산",
+   "u": "https://www.segye.com/newsView/20251219514277",
+   "words": [
+    "slop:3"
+   ],
+   "type": "dict"
+  },
+  {
+   "id": "col25",
+   "name": "콜린스 사전",
+   "kind": "결산",
+   "u": "https://www.segye.com/newsView/20251219514277",
+   "words": [
+    "vibecoding"
+   ],
+   "type": "dict"
+  },
+  {
+   "id": "cam25",
+   "name": "케임브리지 사전",
+   "kind": "결산",
+   "u": "https://www.segye.com/newsView/20251219514277",
+   "words": [
+    "parasocial"
+   ],
+   "type": "dict"
+  },
+  {
+   "id": "dic25",
+   "name": "딕셔너리닷컴",
+   "kind": "결산",
+   "u": "https://www.segye.com/newsView/20251219514277",
+   "words": [
+    "sixseven"
+   ],
+   "type": "dict"
+  }
  ],
  "items": {
-  "sangsaeng":{"name":"상생페이백","one":"카드를 더 쓰면 늘어난 만큼 일부를 돌려준 정부 제도","cat":"키워드"},
-  "minsaeng":{"name":"민생회복 소비쿠폰","one":"전 국민에게 나눠 준 소비 지원금","cat":"키워드"},
-  "election25":{"name":"대통령 선거","one":"6월 3일 치러진 제21대 대선","cat":"키워드"},
-  "youngforty":{"name":"영포티","one":"젊게 사는 40대를 비꼬거나 부르는 말","cat":"말"},
-  "kpopdh":{"name":"케이팝 데몬 헌터스","one":"K팝 걸그룹이 악마를 물리치는 넷플릭스 애니메이션","cat":"볼거리"},
-  "golden":{"name":"골든 (헌트릭스)","one":"케데헌 속 걸그룹 헌트릭스의 노래","cat":"볼거리"},
-  "pokssak":{"name":"폭싹 속았수다","one":"제주를 배경으로 한 넷플릭스 드라마","cat":"볼거리"},
-  "eojjeol":{"name":"어쩔수가없다","one":"박찬욱 감독의 영화","cat":"볼거리"},
-  "mrtrot3":{"name":"미스터트롯3","one":"트로트 경연 예능","cat":"볼거리"},
-  "firefly":{"name":"나는 반딧불","one":"황가람이 다시 불러 크게 뜬 노래","cat":"볼거리"},
-  "chillguy":{"name":"칠 가이","one":"태평한 강아지 캐릭터 밈","cat":"말"},
-  "brainrot":{"name":"이탈리안 브레인롯","one":"AI로 만든 엉뚱한 캐릭터와 가짜 이탈리아어 밈","cat":"말"},
-  "dubai-choco":{"name":"두바이 초콜릿","one":"카다이프와 피스타치오를 넣은 초콜릿","cat":"먹거리"},
-  "kbo-bread":{"name":"크보빵","one":"프로야구 구단 띠부씰을 넣은 빵","cat":"먹거리"},
-  "jeyuk":{"name":"제육볶음 레시피","one":"네이버 푸드 검색 1위","cat":"먹거리"},
-  "hanwha25":{"name":"한화이글스","one":"프로야구 구단, 스포츠 검색 상위","cat":"키워드"},
-  "gemini":{"name":"제미나이","one":"구글의 AI 챗봇","cat":"온라인"},
-  "nanobanana":{"name":"나노바나나","one":"구글의 AI 이미지 만들기 기능","cat":"온라인"},
-  "ragebait":{"name":"레이지 베이트","one":"일부러 화나게 해서 반응을 끄는 글·영상","cat":"말"},
-  "slop":{"name":"슬롭","one":"AI로 대충 찍어낸 질 낮은 콘텐츠","cat":"말"},
-  "vibecoding":{"name":"바이브 코딩","one":"코드를 직접 안 짜고 AI에 말로 시켜 만드는 것","cat":"말"},
-  "parasocial":{"name":"파라소셜","one":"연예인·AI에게 혼자 느끼는 일방적인 친밀감","cat":"말"},
-  "sixseven":{"name":"식스세븐 (67)","one":"뜻 없이 손짓과 함께 외치는 10대 밈","cat":"말"}
+  "sangsaeng": {
+   "name": "상생페이백",
+   "one": "카드를 더 쓰면 늘어난 만큼 일부를 돌려준 정부 제도",
+   "cat": "키워드"
+  },
+  "minsaeng": {
+   "name": "민생회복 소비쿠폰",
+   "one": "전 국민에게 나눠 준 소비 지원금",
+   "cat": "키워드"
+  },
+  "election25": {
+   "name": "대통령 선거",
+   "one": "6월 3일 치러진 제21대 대선",
+   "cat": "키워드"
+  },
+  "youngforty": {
+   "name": "영포티",
+   "one": "젊게 사는 40대를 비꼬거나 부르는 말",
+   "cat": "말"
+  },
+  "kpopdh": {
+   "name": "케이팝 데몬 헌터스",
+   "one": "K팝 걸그룹이 악마를 물리치는 넷플릭스 애니메이션",
+   "cat": "볼거리"
+  },
+  "golden": {
+   "name": "골든 (헌트릭스)",
+   "one": "케데헌 속 걸그룹 헌트릭스의 노래",
+   "cat": "볼거리"
+  },
+  "pokssak": {
+   "name": "폭싹 속았수다",
+   "one": "제주를 배경으로 한 넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "eojjeol": {
+   "name": "어쩔수가없다",
+   "one": "박찬욱 감독의 영화",
+   "cat": "볼거리"
+  },
+  "mrtrot3": {
+   "name": "미스터트롯3",
+   "one": "트로트 경연 예능",
+   "cat": "볼거리"
+  },
+  "firefly": {
+   "name": "나는 반딧불",
+   "one": "황가람이 다시 불러 크게 뜬 노래",
+   "cat": "볼거리"
+  },
+  "chillguy": {
+   "name": "칠 가이",
+   "one": "태평한 강아지 캐릭터 밈",
+   "cat": "말"
+  },
+  "brainrot": {
+   "name": "이탈리안 브레인롯",
+   "one": "AI로 만든 엉뚱한 캐릭터와 가짜 이탈리아어 밈",
+   "cat": "말"
+  },
+  "dubai-choco": {
+   "name": "두바이 초콜릿",
+   "one": "카다이프와 피스타치오를 넣은 초콜릿",
+   "cat": "먹거리"
+  },
+  "kbo-bread": {
+   "name": "크보빵",
+   "one": "프로야구 구단 띠부씰을 넣은 빵",
+   "cat": "먹거리"
+  },
+  "jeyuk": {
+   "name": "제육볶음 레시피",
+   "one": "네이버 푸드 검색 1위",
+   "cat": "먹거리"
+  },
+  "hanwha25": {
+   "name": "한화이글스",
+   "one": "프로야구 구단, 스포츠 검색 상위",
+   "cat": "키워드"
+  },
+  "gemini": {
+   "name": "제미나이",
+   "one": "구글의 AI 챗봇",
+   "cat": "온라인"
+  },
+  "nanobanana": {
+   "name": "나노바나나",
+   "one": "구글의 AI 이미지 만들기 기능",
+   "cat": "온라인"
+  },
+  "ragebait": {
+   "name": "레이지 베이트",
+   "one": "일부러 화나게 해서 반응을 끄는 글·영상",
+   "cat": "말"
+  },
+  "slop": {
+   "name": "슬롭",
+   "one": "AI로 대충 찍어낸 질 낮은 콘텐츠",
+   "cat": "말"
+  },
+  "vibecoding": {
+   "name": "바이브 코딩",
+   "one": "코드를 직접 안 짜고 AI에 말로 시켜 만드는 것",
+   "cat": "말"
+  },
+  "parasocial": {
+   "name": "파라소셜",
+   "one": "연예인·AI에게 혼자 느끼는 일방적인 친밀감",
+   "cat": "말"
+  },
+  "sixseven": {
+   "name": "식스세븐 (67)",
+   "one": "뜻 없이 손짓과 함께 외치는 10대 밈",
+   "cat": "말"
+  }
  },
  "pending": [],
  "groups": [
-  {"t":"올해의 말","cats":["말"]},
-  {"t":"볼거리","cats":["볼거리"]},
-  {"t":"먹거리","cats":["먹거리"]},
-  {"t":"사회·AI","cats":["키워드","온라인"]}
+  {
+   "t": "올해의 말",
+   "cats": [
+    "말"
+   ]
+  },
+  {
+   "t": "볼거리",
+   "cats": [
+    "볼거리"
+   ]
+  },
+  {
+   "t": "먹거리",
+   "cats": [
+    "먹거리"
+   ]
+  },
+  {
+   "t": "사회·AI",
+   "cats": [
+    "키워드",
+    "온라인"
+   ]
+  }
  ]
 }

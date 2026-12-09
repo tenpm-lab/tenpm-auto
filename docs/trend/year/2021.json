@@ -1,0 +1,241 @@
+{
+ "year": 2021,
+ "sources": [
+  {
+   "id": "g21",
+   "name": "구글 올해의 검색어 2021 종합",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://www.tech42.co.kr/?p=35422",
+   "words": [
+    "roblox@1",
+    "vaccine@2",
+    "squidgame@3",
+    "tesla21@4",
+    "bitcoin@5",
+    "popcat@9",
+    "lostark21@10"
+   ],
+   "main": true,
+   "plat": "google"
+  },
+  {
+   "id": "g21b",
+   "name": "구글 2021 분야별 순위",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://www.tech42.co.kr/?p=35422",
+   "words": [
+    "urea@1",
+    "tokyo@2",
+    "luda@5",
+    "seolgeoji@6",
+    "nuri@10",
+    "squidgame@1",
+    "uncanny@2",
+    "dp@6",
+    "exchange@8",
+    "disaster21@3"
+   ],
+   "plat": "google"
+  },
+  {
+   "id": "wk21",
+   "name": "위클리 리포트 2021 키워드",
+   "kind": "결산",
+   "type": "media",
+   "u": "https://www.wikitree.co.kr/articles/719823",
+   "words": [
+    "metaverse",
+    "nft",
+    "esg",
+    "naverrt"
+   ]
+  },
+  {
+   "id": "ox21",
+   "name": "옥스퍼드·메리엄웹스터",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "vaccine:3"
+   ]
+  },
+  {
+   "id": "col21",
+   "name": "콜린스 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "nft"
+   ]
+  },
+  {
+   "id": "cam21",
+   "name": "케임브리지 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "perseverance"
+   ]
+  },
+  {
+   "id": "dic21",
+   "name": "딕셔너리닷컴",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "allyship"
+   ]
+  }
+ ],
+ "items": {
+  "roblox": {
+   "name": "로블록스",
+   "one": "메타버스 열풍을 탄 게임 플랫폼",
+   "cat": "온라인"
+  },
+  "vaccine": {
+   "name": "백신",
+   "one": "코로나19 백신 예약·접종",
+   "cat": "키워드"
+  },
+  "squidgame": {
+   "name": "오징어 게임",
+   "one": "전 세계를 휩쓴 넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "tesla21": {
+   "name": "테슬라 주가",
+   "one": "개인 투자자들이 몰린 주식",
+   "cat": "키워드"
+  },
+  "bitcoin": {
+   "name": "비트코인",
+   "one": "가격이 크게 오른 가상화폐",
+   "cat": "키워드"
+  },
+  "popcat": {
+   "name": "팝캣",
+   "one": "고양이를 눌러 나라별 점수를 겨루는 웹 게임",
+   "cat": "온라인"
+  },
+  "lostark21": {
+   "name": "로스트아크",
+   "one": "업데이트 뒤 사용자가 크게 는 게임",
+   "cat": "온라인"
+  },
+  "urea": {
+   "name": "요소수",
+   "one": "디젤차에 넣는 물, 품귀 대란",
+   "cat": "키워드"
+  },
+  "tokyo": {
+   "name": "도쿄 올림픽",
+   "one": "1년 미뤄 열린 올림픽",
+   "cat": "키워드"
+  },
+  "luda": {
+   "name": "이루다",
+   "one": "논란 끝에 멈춘 AI 챗봇",
+   "cat": "온라인"
+  },
+  "seolgeoji": {
+   "name": "설거지론",
+   "one": "온라인에서 퍼진 결혼 비하 논쟁",
+   "cat": "말"
+  },
+  "nuri": {
+   "name": "누리호",
+   "one": "한국형 발사체",
+   "cat": "키워드"
+  },
+  "uncanny": {
+   "name": "경이로운 소문",
+   "one": "OCN 히어로 드라마",
+   "cat": "볼거리"
+  },
+  "dp": {
+   "name": "D.P.",
+   "one": "탈영병 잡는 군대 이야기 넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "exchange": {
+   "name": "환승연애",
+   "one": "헤어진 연인들이 함께 지내는 연애 예능",
+   "cat": "볼거리"
+  },
+  "disaster21": {
+   "name": "재난지원금",
+   "one": "코로나19로 나눠 준 지원금",
+   "cat": "키워드"
+  },
+  "metaverse": {
+   "name": "메타버스",
+   "one": "현실처럼 활동하는 가상 세계",
+   "cat": "말"
+  },
+  "nft": {
+   "name": "NFT",
+   "one": "디지털 자산에 고유 소유권을 붙이는 토큰",
+   "cat": "말"
+  },
+  "esg": {
+   "name": "ESG 경영",
+   "one": "환경·사회·지배구조를 챙기는 경영",
+   "cat": "말"
+  },
+  "naverrt": {
+   "name": "네이버 실검 폐지",
+   "one": "네이버 실시간 검색어 서비스 종료",
+   "cat": "키워드"
+  },
+  "perseverance": {
+   "name": "퍼서비어런스",
+   "one": "인내. 화성 탐사 로버 이름",
+   "cat": "말"
+  },
+  "allyship": {
+   "name": "앨라이십",
+   "one": "소수자 편에 서서 함께하는 것",
+   "cat": "말"
+  }
+ },
+ "pending": [],
+ "groups": [
+  {
+   "t": "올해의 말",
+   "cats": [
+    "말"
+   ]
+  },
+  {
+   "t": "볼거리",
+   "cats": [
+    "볼거리"
+   ]
+  },
+  {
+   "t": "먹거리",
+   "cats": [
+    "먹거리"
+   ]
+  },
+  {
+   "t": "사회·경제",
+   "cats": [
+    "키워드"
+   ]
+  },
+  {
+   "t": "게임·온라인",
+   "cats": [
+    "온라인"
+   ]
+  }
+ ]
+}

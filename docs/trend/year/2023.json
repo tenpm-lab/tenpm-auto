@@ -1,0 +1,235 @@
+{
+ "year": 2023,
+ "sources": [
+  {
+   "id": "g23",
+   "name": "구글 올해의 검색어 2023",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2023-kr/",
+   "words": [
+    "jamboree@1",
+    "eta@2",
+    "ditto@3",
+    "glory@1",
+    "moving@2",
+    "maskgirl@3",
+    "queencard@1",
+    "khanun@1",
+    "oppen@1",
+    "seoulspring@3",
+    "crimecity3@4",
+    "diablo4@1",
+    "suika@2"
+   ],
+   "plat": "google"
+  },
+  {
+   "id": "n23",
+   "name": "네이버 검색어 결산 2023",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://www.munhwa.com/article/11403702",
+   "words": [
+    "glory@1",
+    "lovers@2",
+    "ilta@3",
+    "moving@4",
+    "crimecity3@1"
+   ],
+   "plat": "naver"
+  },
+  {
+   "id": "n23b",
+   "name": "네이버 2023 스포츠",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://economist.co.kr/article/view/ecn202312260038",
+   "words": [
+    "kbo23@1",
+    "hangzhou@2"
+   ],
+   "plat": "naver"
+  },
+  {
+   "id": "ox23",
+   "name": "옥스퍼드 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "rizz"
+   ]
+  },
+  {
+   "id": "mw23",
+   "name": "메리엄웹스터",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "authentic"
+   ]
+  },
+  {
+   "id": "col23",
+   "name": "콜린스 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "ai23"
+   ]
+  },
+  {
+   "id": "cam23",
+   "name": "케임브리지·딕셔너리닷컴",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "hallucinate:3"
+   ]
+  }
+ ],
+ "items": {
+  "jamboree": {
+   "name": "잼버리",
+   "one": "새만금에서 열린 세계스카우트잼버리",
+   "cat": "키워드"
+  },
+  "eta": {
+   "name": "ETA",
+   "one": "뉴진스 노래 제목, 뜻 검색 2위",
+   "cat": "말"
+  },
+  "ditto": {
+   "name": "Ditto",
+   "one": "뉴진스 노래 제목, 뜻 검색 3위",
+   "cat": "말"
+  },
+  "glory": {
+   "name": "더 글로리",
+   "one": "학교폭력 복수극 넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "moving": {
+   "name": "무빙",
+   "one": "초능력 가족 이야기 디즈니+ 드라마",
+   "cat": "볼거리"
+  },
+  "maskgirl": {
+   "name": "마스크걸",
+   "one": "넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "queencard": {
+   "name": "퀸카",
+   "one": "(여자)아이들의 노래",
+   "cat": "볼거리"
+  },
+  "khanun": {
+   "name": "태풍 카눈",
+   "one": "한반도를 세로로 지나간 태풍",
+   "cat": "키워드"
+  },
+  "oppen": {
+   "name": "오펜하이머",
+   "one": "원자폭탄 개발자 이야기 영화",
+   "cat": "볼거리"
+  },
+  "seoulspring": {
+   "name": "서울의 봄",
+   "one": "12·12 사태를 다룬 영화",
+   "cat": "볼거리"
+  },
+  "crimecity3": {
+   "name": "범죄도시3",
+   "one": "천만 관객 액션 영화",
+   "cat": "볼거리"
+  },
+  "diablo4": {
+   "name": "디아블로 IV",
+   "one": "블리자드 게임",
+   "cat": "온라인"
+  },
+  "suika": {
+   "name": "수박게임",
+   "one": "과일을 합쳐 수박을 만드는 게임",
+   "cat": "온라인"
+  },
+  "lovers": {
+   "name": "연인",
+   "one": "병자호란 배경 MBC 드라마",
+   "cat": "볼거리"
+  },
+  "ilta": {
+   "name": "일타 스캔들",
+   "one": "일타 강사 로맨스 tvN 드라마",
+   "cat": "볼거리"
+  },
+  "kbo23": {
+   "name": "프로야구",
+   "one": "네이버 스포츠 검색 1위",
+   "cat": "키워드"
+  },
+  "hangzhou": {
+   "name": "항저우 아시안게임",
+   "one": "1년 미뤄 열린 아시안게임",
+   "cat": "키워드"
+  },
+  "rizz": {
+   "name": "리즈",
+   "one": "이성을 끄는 매력",
+   "cat": "말"
+  },
+  "authentic": {
+   "name": "진정성",
+   "one": "가짜가 많을수록 찾게 되는 진짜",
+   "cat": "말"
+  },
+  "ai23": {
+   "name": "AI",
+   "one": "인공지능",
+   "cat": "말"
+  },
+  "hallucinate": {
+   "name": "할루시네이션",
+   "one": "AI가 그럴듯한 거짓을 지어내는 것",
+   "cat": "말"
+  }
+ },
+ "pending": [],
+ "groups": [
+  {
+   "t": "올해의 말",
+   "cats": [
+    "말"
+   ]
+  },
+  {
+   "t": "볼거리",
+   "cats": [
+    "볼거리"
+   ]
+  },
+  {
+   "t": "먹거리",
+   "cats": [
+    "먹거리"
+   ]
+  },
+  {
+   "t": "사회·경제",
+   "cats": [
+    "키워드"
+   ]
+  },
+  {
+   "t": "게임·온라인",
+   "cats": [
+    "온라인"
+   ]
+  }
+ ]
+}

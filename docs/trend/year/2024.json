@@ -1,0 +1,267 @@
+{
+ "year": 2024,
+ "sources": [
+  {
+   "id": "g24",
+   "name": "구글 올해의 검색어 2024 종합",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2024-kr/",
+   "words": [
+    "olympic@1",
+    "martial@2",
+    "cheongyak@3"
+   ],
+   "main": true,
+   "plat": "google"
+  },
+  {
+   "id": "g24b",
+   "name": "구글 2024 분야별 순위",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://blog.google/intl/ko-kr/products/explore-get-answers/year-in-search-2024-kr/",
+   "words": [
+    "queentears@1",
+    "culinary@2",
+    "nangam@3",
+    "apt@1",
+    "bamyang@2",
+    "exhuma@1",
+    "insideout2@2",
+    "crimecity4@3",
+    "veteran2@4",
+    "pencil@1",
+    "wrtn@2",
+    "chatgpt@3",
+    "vegetarian@1",
+    "hankang@4",
+    "teenieping@9"
+   ],
+   "plat": "google"
+  },
+  {
+   "id": "n24",
+   "name": "네이버 검색어 결산 2024",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://www.vogue.co.kr/?p=570948",
+   "words": [
+    "exhuma@1",
+    "crimecity4@2",
+    "veteran2@3",
+    "insideout2@4",
+    "queentears@1",
+    "kbo24@1",
+    "olympic@2",
+    "vegetarian@1"
+   ],
+   "plat": "naver"
+  },
+  {
+   "id": "ox24",
+   "name": "옥스퍼드 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "brainrot24"
+   ]
+  },
+  {
+   "id": "mw24",
+   "name": "메리엄웹스터",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "polarization"
+   ]
+  },
+  {
+   "id": "col24",
+   "name": "콜린스 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "brat"
+   ]
+  },
+  {
+   "id": "cam24",
+   "name": "케임브리지 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "manifest"
+   ]
+  },
+  {
+   "id": "dic24",
+   "name": "딕셔너리닷컴",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "demure"
+   ]
+  }
+ ],
+ "items": {
+  "olympic": {
+   "name": "파리 올림픽",
+   "one": "2024년 여름 올림픽",
+   "cat": "키워드"
+  },
+  "martial": {
+   "name": "계엄령",
+   "one": "12월 3일 비상계엄 선포",
+   "cat": "키워드"
+  },
+  "cheongyak": {
+   "name": "주택 청약",
+   "one": "새 아파트 분양 신청",
+   "cat": "키워드"
+  },
+  "queentears": {
+   "name": "눈물의 여왕",
+   "one": "재벌가 부부 로맨스 tvN 드라마",
+   "cat": "볼거리"
+  },
+  "culinary": {
+   "name": "흑백요리사",
+   "one": "요리사 100명이 겨룬 넷플릭스 예능",
+   "cat": "볼거리"
+  },
+  "nangam": {
+   "name": "살인자ㅇ난감",
+   "one": "넷플릭스 드라마",
+   "cat": "볼거리"
+  },
+  "apt": {
+   "name": "APT.",
+   "one": "로제와 브루노 마스의 노래",
+   "cat": "볼거리"
+  },
+  "bamyang": {
+   "name": "밤양갱",
+   "one": "비비의 노래",
+   "cat": "볼거리"
+  },
+  "exhuma": {
+   "name": "파묘",
+   "one": "천만 관객 오컬트 영화",
+   "cat": "볼거리"
+  },
+  "insideout2": {
+   "name": "인사이드 아웃 2",
+   "one": "픽사 애니메이션",
+   "cat": "볼거리"
+  },
+  "crimecity4": {
+   "name": "범죄도시4",
+   "one": "마석도 시리즈 네 번째 영화",
+   "cat": "볼거리"
+  },
+  "veteran2": {
+   "name": "베테랑2",
+   "one": "류승완 감독 형사 영화",
+   "cat": "볼거리"
+  },
+  "pencil": {
+   "name": "펜슬라이징",
+   "one": "사진을 연필 그림처럼 바꾸는 AI 도구",
+   "cat": "온라인"
+  },
+  "wrtn": {
+   "name": "뤼튼",
+   "one": "한국 AI 서비스",
+   "cat": "온라인"
+  },
+  "chatgpt": {
+   "name": "챗GPT",
+   "one": "오픈AI의 AI 챗봇",
+   "cat": "온라인"
+  },
+  "vegetarian": {
+   "name": "채식주의자",
+   "one": "노벨문학상 한강의 소설",
+   "cat": "볼거리"
+  },
+  "hankang": {
+   "name": "한강",
+   "one": "노벨문학상을 받은 소설가",
+   "cat": "키워드"
+  },
+  "teenieping": {
+   "name": "티니핑",
+   "one": "어린이 애니메이션 캐릭터",
+   "cat": "볼거리"
+  },
+  "kbo24": {
+   "name": "프로야구",
+   "one": "천만 관중 시대를 연 KBO 리그",
+   "cat": "키워드"
+  },
+  "brainrot24": {
+   "name": "브레인 롯",
+   "one": "저질 콘텐츠를 계속 봐서 머리가 썩는 느낌",
+   "cat": "말"
+  },
+  "polarization": {
+   "name": "양극화",
+   "one": "생각이 양 끝으로 갈라지는 것",
+   "cat": "말"
+  },
+  "brat": {
+   "name": "브랫",
+   "one": "제멋대로 당당한 태도. 찰리 XCX 앨범에서",
+   "cat": "말"
+  },
+  "manifest": {
+   "name": "매니페스트",
+   "one": "원하는 걸 상상하면 이뤄진다는 믿음",
+   "cat": "말"
+  },
+  "demure": {
+   "name": "디뮤어",
+   "one": "얌전하고 차분하게. 틱톡 유행어",
+   "cat": "말"
+  }
+ },
+ "pending": [],
+ "groups": [
+  {
+   "t": "올해의 말",
+   "cats": [
+    "말"
+   ]
+  },
+  {
+   "t": "볼거리",
+   "cats": [
+    "볼거리"
+   ]
+  },
+  {
+   "t": "먹거리",
+   "cats": [
+    "먹거리"
+   ]
+  },
+  {
+   "t": "사회·경제",
+   "cats": [
+    "키워드"
+   ]
+  },
+  {
+   "t": "게임·온라인",
+   "cats": [
+    "온라인"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "year": 2020,
+ "sources": [
+  {
+   "id": "g20",
+   "name": "구글 올해의 검색어 2020 종합",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://www.newswire.co.kr/newsRead.php?no=915628",
+   "words": [
+    "covid@1",
+    "usvote@2",
+    "tesla20@3",
+    "itaewon@4",
+    "election21@7"
+   ],
+   "main": true,
+   "plat": "google"
+  },
+  {
+   "id": "g20b",
+   "name": "구글 2020 분야별 1위",
+   "kind": "결산",
+   "type": "search",
+   "u": "https://www.tech42.co.kr/?p=1597",
+   "words": [
+    "itaewon@1",
+    "cloy@2",
+    "couple@3",
+    "parasite@1",
+    "dalgona@1",
+    "valorant@1",
+    "amongus@2"
+   ],
+   "plat": "google"
+  },
+  {
+   "id": "mw20",
+   "name": "메리엄웹스터·딕셔너리닷컴",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "pandemic:3"
+   ]
+  },
+  {
+   "id": "col20",
+   "name": "콜린스 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "lockdown"
+   ]
+  },
+  {
+   "id": "cam20",
+   "name": "케임브리지 사전",
+   "kind": "결산",
+   "type": "dict",
+   "u": "https://en.wikipedia.org/wiki/Word_of_the_year",
+   "words": [
+    "quarantine"
+   ]
+  }
+ ],
+ "items": {
+  "covid": {
+   "name": "코로나19",
+   "one": "전 세계를 멈춰 세운 감염병",
+   "cat": "키워드"
+  },
+  "usvote": {
+   "name": "미국 대선",
+   "one": "트럼프와 바이든이 맞붙은 선거",
+   "cat": "키워드"
+  },
+  "tesla20": {
+   "name": "테슬라 주가",
+   "one": "가파르게 오른 전기차 회사 주식",
+   "cat": "키워드"
+  },
+  "itaewon": {
+   "name": "이태원 클라쓰",
+   "one": "웹툰 원작 JTBC 드라마",
+   "cat": "볼거리"
+  },
+  "election21": {
+   "name": "21대 총선",
+   "one": "역대 최고 사전투표율을 기록한 국회의원 선거",
+   "cat": "키워드"
+  },
+  "cloy": {
+   "name": "사랑의 불시착",
+   "one": "남북 로맨스 tvN 드라마",
+   "cat": "볼거리"
+  },
+  "couple": {
+   "name": "부부의 세계",
+   "one": "영국 드라마를 다시 만든 JTBC 드라마",
+   "cat": "볼거리"
+  },
+  "parasite": {
+   "name": "기생충",
+   "one": "아카데미 작품상을 받은 봉준호 감독 영화",
+   "cat": "볼거리"
+  },
+  "dalgona": {
+   "name": "달고나 커피",
+   "one": "커피·설탕·물을 400번 저어 만든 집콕 음료",
+   "cat": "먹거리"
+  },
+  "valorant": {
+   "name": "발로란트",
+   "one": "라이엇 게임즈의 슈팅 게임",
+   "cat": "온라인"
+  },
+  "amongus": {
+   "name": "어몽 어스",
+   "one": "우주선 속 배신자를 찾는 게임",
+   "cat": "온라인"
+  },
+  "pandemic": {
+   "name": "팬데믹",
+   "one": "감염병의 세계적 대유행",
+   "cat": "말"
+  },
+  "lockdown": {
+   "name": "락다운",
+   "one": "외출·영업을 막는 봉쇄 조치",
+   "cat": "말"
+  },
+  "quarantine": {
+   "name": "격리",
+   "one": "감염을 막으려 따로 떨어져 지내는 것",
+   "cat": "말"
+  }
+ },
+ "pending": [],
+ "groups": [
+  {
+   "t": "올해의 말",
+   "cats": [
+    "말"
+   ]
+  },
+  {
+   "t": "볼거리",
+   "cats": [
+    "볼거리"
+   ]
+  },
+  {
+   "t": "먹거리",
+   "cats": [
+    "먹거리"
+   ]
+  },
+  {
+   "t": "사회·경제",
+   "cats": [
+    "키워드"
+   ]
+  },
+  {
+   "t": "게임·온라인",
+   "cats": [
+    "온라인"
+   ]
+  }
+ ]
+}
