@@ -554,6 +554,8 @@ function ideaForm(k){
       closeS();toast("고마워요! 바로 읽어볼게요")}
     catch(e){$("#ierr").textContent="연결이 안 돼요. 잠시 뒤 다시 보내 주세요";$("#isend").disabled=false;$("#isend").textContent="보내기"}};
 }
+$("#tipBtn").onclick=tipForm;
+$("#ideaBtn").onclick=()=>ideaForm();
 fetch(API+"?a=ideas").then(r=>r.json()).then(d=>{const L=(d&&d.ideas)||[];if(!L.length)return;
   $("#done").innerHTML=L.slice(0,6).map(i=>`<li><em class="${i.st==="하는 중"?"go":""}">${esc(i.st)}</em>${esc(i.x)}${i.re?`<small>→ ${esc(i.re)}</small>`:""}</li>`).join("");$("#done").hidden=false}).catch(()=>{});
 $("#q").addEventListener("input",e=>{kw=e.target.value.trim();rows()});
