@@ -339,7 +339,11 @@ GEM_PROMPT = """너는 한국 '실시간 검색어' 편집자야. 검색어마�
    사람 이름이면 이름을 꼭 넣고 짧은 설명만(예: 신구 건강 근황, 김정근 배우 데뷔). 기사에 없는 죄·사건을 사람 이름에 붙이지 마.
 2) why: 왜 떴는지 한 문장. 15~40자. '~했대요/~래요/~예요'로 끝냄. 기사 제목에 있는 사실만. 숫자·이름은 기사에 있는 것만.
 기사들이 서로 다른 얘기면 검색어가 들어간 첫 번째 기사 기준. 모르겠으면 name 과 why 를 빈 문자열로.
-JSON 배열로만 답해: [{"kw":"검색어","name":"...","why":"..."}]"""
+3) sec: 이 일이 속한 분야 하나. 연예·스포츠·정치·경제·사회·IT·생활 중에서만.
+   운동선수·경기는 스포츠, 배우·가수·방송은 연예, 국회·정당·정부 정책은 정치, 기업·주식·부동산·환율은 경제,
+   AI·반도체·앱·통신·로봇은 IT, 날씨·음식·여행·쇼핑·건강·축제는 생활, 사건·사고·재판·교육·노동은 사회.
+4) sec2: 같이 어울리는 분야가 있으면 0~2개 배열(없으면 []).
+JSON 배열로만 답해: [{"kw":"검색어","name":"...","why":"...","sec":"...","sec2":[]}]"""
 
 
 def gem_model(key):
@@ -381,7 +385,9 @@ def gemini_batch(rows):
             txt = j["candidates"][0]["content"]["parts"][0]["text"]
             arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
             print(f"제미나이 {model} 키{(start + n) % len(GEM_KEYS) + 1}: {len(arr)}개")
-            return {str(a.get("kw", "")).strip(): (str(a.get("name", "")).strip(), str(a.get("why", "")).strip()) for a in arr if isinstance(a, dict)}
+            return {str(a.get("kw", "")).strip(): (str(a.get("name", "")).strip(), str(a.get("why", "")).strip(),
+                    str(a.get("sec", "")).strip(), [x for x in (a.get("sec2") or []) if isinstance(x, str)])
+                    for a in arr if isinstance(a, dict)}
         except urllib.error.HTTPError as e:
             print("제미나이 실패", e.code, "→ 다음 키")   # 429 = 한도
         except Exception as e:
@@ -586,17 +592,24 @@ def main():
     if GEM_KEYS:
         now_rank = {x["kw"]: i for i, x in enumerate(items)}   # 지금 실검판에 떠 있는 것부터
         todo = [d for d in sorted(day, key=lambda d: (now_rank.get(d["kw"], 99), d.get("best", 99)))
-                if (why.get(d["kw"]) or {}).get("by") != "AI" and (why.get(d["kw"]) or {}).get("ai", 0) < 3
+                if ((why.get(d["kw"]) or {}).get("by") != "AI" or not (why.get(d["kw"]) or {}).get("sec")) and (why.get(d["kw"]) or {}).get("ai", 0) < 3
                 and any(re.search(r"[가-힣]", n.get("t", "")) for n in d.get("news", []))][:20]
         got = gemini_batch([(d["kw"], [clean(n["t"]) for n in d.get("news", [])]) for d in todo])
         for d in todo:
             w = why.setdefault(d["kw"], {"why": "", "tag": "", "by": "기사"})
-            nm, wy = got.get(d["kw"], ("", ""))
+            nm, wy, sc, sc2 = (list(got.get(d["kw"], ())) + ["", "", "", []])[:4]
             titles = [clean(n["t"]) for n in d.get("news", [])]
             if got and nm and wy and ai_ok(d["kw"], nm, wy, titles):
-                why[d["kw"]] = {"why": wy, "topic": nm, "tag": w.get("tag", ""), "by": "AI", "ev": event(wy)}
+                why[d["kw"]] = {"why": wy, "topic": nm, "tag": w.get("tag", ""), "by": "AI", "ev": event(wy),
+                                "sec": sc if sc in SEC_ORDER else "", "sec2": [x for x in sc2 if x in SEC_ORDER and x != sc][:2]}
             elif got:
                 w["ai"] = w.get("ai", 0) + 1   # AI 가 못 쓰거나 검사에서 떨어짐 → 3번까지만 다시
+        # 12/9 사장님 "그래 그렇게 하자" → 분야도 AI 가 정한 걸로 (낱말로 나누면 정치 탭에 야구 선수가 섞였음)
+        for d in list(day) + list(recent) + list(items):
+            w = why.get(d["kw"]) or {}
+            if w.get("by") == "AI" and w.get("sec") in SEC_ORDER:
+                d["sec"] = w["sec"]
+                d["sec2"] = w.get("sec2", [])
         # 12/9 사장님 "신뢰도가 없는 자료는 그냥 제외해버리고, 다음 걸로 채우는게 맞지 않아?"
         # → AI 가 못 쓰거나 검사(기사에 없는 숫자·영문)에서 떨어진 검색어는 실검판에서 빼고, AI 글이 있는 다음 검색어로 10개 채움
         bad = lambda k: (why.get(k) or {}).get("by") != "AI" and (why.get(k) or {}).get("ai", 0) >= 1
