@@ -96,7 +96,12 @@ def sector(kw, news):
 
 def headline(kw, news):
     """AI 없이: 검색어가 들어간 한국어 기사 제목을 짧게 다듬어 '왜 떴는지' 한 줄로."""
-    ts = [n for n in news if norm(kw) in norm(n["t"])] or news
+    # 검색어(또는 그 안의 낱말)가 실제로 들어간 기사만 씀. 하나도 없으면 엉뚱한 설명 대신 비워 둠 (12/9 한화 이글스→강민호 같은 것)
+    toks = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2]
+    has = lambda t: norm(kw) in norm(t) or any(k in norm(t) for k in toks)
+    ts = [n for n in news if has(n["t"])]
+    if not ts:
+        return {"why": "", "tag": "", "by": "기사"}
     best = None
     for n in ts:
         t = n["t"]
@@ -106,7 +111,7 @@ def headline(kw, news):
         parts = [p.strip(" ,.?!") for p in re.split(r"…|\.\.\.|·{2,}|⋯|\s/\s|>|→", t) if p.strip(" ,.?!")]
         if not parts:
             continue
-        p = next((x for x in parts if norm(kw) in norm(x)), parts[0])
+        p = next((x for x in parts if norm(kw) in norm(x)), None) or next((x for x in parts if has(x)), parts[0])
         p = re.sub(r"\s+", " ", p).strip(" ,")
         if len(p) > 42:
             p = p[:42].rsplit(" ", 1)[0] + "…"
@@ -287,7 +292,7 @@ def main():
     for r_ in recent:
         r_["sec"] = sector(r_["kw"], r_.get("news", []))
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
-        if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
+        if d["kw"] not in why or why[d["kw"]].get("by") == "기사":
             why[d["kw"]] = headline(d["kw"], d.get("news", []))
     data = {
         "date": today,
