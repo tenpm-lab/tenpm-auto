@@ -23,10 +23,17 @@ LCSS = """.days{display:flex;justify-content:space-between;gap:8px;margin:0 0 18
 .lg li{display:grid;grid-template-columns:44px 1fr;gap:4px 10px;padding:14px 16px;border-bottom:1px solid var(--line)}.lg li:last-child{border:0}
 .lg .rn{font-family:var(--display);font-size:22px;text-align:center;line-height:1.2}.lg li.t .rn{color:var(--ddeum)}
 .lg .kw{font-size:18px;font-weight:800;word-break:keep-all}
+.ev{font-style:normal;display:inline-block;font-size:12px;font-weight:800;background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px;margin-right:6px;vertical-align:1px}
+.lg .w b{font-weight:800;background:linear-gradient(transparent 60%,var(--hl) 60%)}
 .lg .w{grid-column:2;font-size:15px;line-height:1.55;color:#33324a;word-break:keep-all}
 .lg .m{grid-column:2;font-size:12.5px;color:var(--mute)}.lg .m a{color:var(--ink);text-underline-offset:3px}
 .cal{list-style:none;margin:0;padding:0}.cal li{border-bottom:1px solid var(--line)}
 .cal a{display:block;padding:14px 2px;text-decoration:none}.cal b{font-size:17px}.cal small{display:block;color:#55546b;font-size:14px;margin-top:3px;word-break:keep-all}"""
+
+
+def numb(t):
+    """숫자(73배·5000만원·20년 만·2.5배)는 굵게 — 눈에 먼저 걸리게."""
+    return re.sub(r"(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분)?)", r"<b>\1</b>", t)
 
 
 def kday(d):
@@ -65,7 +72,8 @@ def day_page(d, rows, prev_d, next_d):
     for i, r in enumerate(rows):
         n = (r.get("news") or [{}])[0]
         link = f' · <a href="{e(n["u"])}" target="_blank" rel="noopener nofollow">기사</a>' if n.get("u") else ""
-        w = f'<span class="w">{e(r["why"])}</span>' if r.get("why") else ""
+        ev = f'<i class="ev">{e(r["ev"])}</i>' if r.get("ev") else ""
+        w = f'<span class="w">{ev}{numb(e(r["why"]))}</span>' if r.get("why") else ""
         tm = r["first"] if r["first"] == r["last"] else f'{r["first"]}~{r["last"]}'
         li.append(f'<li class="{"t" if i < 3 else ""}"><span class="rn">{i + 1}</span><span class="kw">{e(r["kw"])}</span>{w}'
                   f'<span class="m">{e(r.get("sec") or "사회")} · 최고 {r["best"]}위 · {tm}{link}</span></li>')
@@ -105,7 +113,7 @@ def main():
     if d and live.get("day"):
         why = live.get("why", {})
         rows = [{"kw": x["kw"], "best": x.get("best", 99), "first": x.get("first", ""), "last": x.get("last", x.get("first", "")),
-                 "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "news": (x.get("news") or [])[:1]}
+                 "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""), "news": (x.get("news") or [])[:1]}
                 for x in live["day"]]
         rows.sort(key=lambda r: (r["best"], r["first"]))
         json.dump({"date": d, "rows": rows}, open(os.path.join(LOG, f"{d}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
