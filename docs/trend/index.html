@@ -399,9 +399,9 @@ function rows(){
     h+=`<li class="grp"><b>지금 제일 뜨는 것</b><small>TOP ${T.length}</small><em>실검·출처 많은 순</em></li>`;
     h+=T.map((it,i)=>rowHTML(it,i+1)).join("");
     const box=(k,title,cnt,desc,inner)=>`<li class="fold"><button class="fh" data-k="${k}" aria-expanded="${!!OPEN[k]}"><b>${title}</b><small>${cnt}</small><em>${desc}</em><i>${OPEN[k]?"접기":"펼치기"}</i></button></li>`+(OPEN[k]?inner:"");
-    const M=[...N].sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));let mh="",cur="";
+    const M=L.filter(i=>eff(i)!=="steady").sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));let mh="",cur="";
     for(const it of M){const m=mon(it.seen||"2026-01");if(m!==cur){cur=m;mh+=`<li class="grp sub"><b>${m}</b></li>`}mh+=rowHTML(it)}
-    h+=box("mon","월별로 보기",M.length,"언제 떴는지 순서대로",mh);
+    h+=box("mon","월별로 보기",M.length,"올해 1월부터 달마다",mh);
     for(const st of ["steady","fading"]){
       const G=L.filter(i=>eff(i)===st).sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));if(!G.length)continue;
       h+=box(st,st==="fading"?"지난 유행":"꾸준히 쓰는 말",G.length,GDESC[st],G.map(it=>rowHTML(it)).join(""));
