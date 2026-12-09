@@ -220,11 +220,82 @@ def headline(kw, news, extra=()):
                 best, bs = c, sc
     src = " ".join(n.get("s", "") for n in news)
     tag = "스포츠" if SPORT.search(src) else ("연예" if ENT.search(src) else "")
-    return {"why": best, "tag": tag, "by": "기사", "g": 1 if extra else 0, "ev": event(best), "topic": topic(kw, best)}
+    return {"why": best, "tag": tag, "by": "기사", "g": 1 if extra else 0, "ev": event(best), "topic": name(kw, best, [clean(n["t"]) for n in news], sector_hint(news))}
 
 
-TOPIC_NO = {"출신", "발표", "앞둔", "바뀐", "위한", "관련", "결혼", "신인", "우승", "최초", "단독", "속보", "종합", "포토", "영상", "이게", "그", "또", "확", "결국"}
+TOPIC_NO = {"출신", "발표", "앞둔", "바뀐", "위한", "관련", "결혼", "신인", "우승", "최초", "단독", "속보", "종합", "포토", "영상", "이게", "그", "또", "확", "결국", "갑자기", "벌써", "다시", "모두", "이번", "올해", "내년", "오늘", "내일"}
 STOP_END = re.compile(r"(은|는|이|가|을|를|에|의|로|와|과|한|된|던|운|인|게|고|서|며|면|만|까지|부터|에서|했다|하는|할|던|냐|요|어|해|!|\?|,|”|\"|')$")
+
+
+def sector_hint(news):
+    src = " ".join(n.get("s", "") for n in news)
+    return "스포츠" if SPORT.search(src) else ("연예" if ENT.search(src) else "")
+
+
+PARTICLE = re.compile(r"(으로|에서|에게|까지|부터|이다|의|에|을|를|은|는|와|과)$")
+TAIL = re.compile(r"^(와|과|의|에|에서|서|씨|아|야|이|가|은|는|을|를|도|로|으로|위한|들|님|까지|만|처럼|보다|이랑|랑|에게|한테)$")
+SURNAME = set("김이박최정강조윤장임한오서신권황안송류전홍고문양손배백허유남심노하곽성차주우구민진나지엄채원천방공현함변염여추도소석선설마길연위표명기반왕금옥육인맹제모탁국어은편용예경봉사부가복태목형피두감음빈동온호범좌팽승간상갈단견당화창")
+
+
+VERBISH = re.compile(r"(다|른|린|진|아|었|았|쳤|겠|며|던|는|ㄴ|ㄹ|↑|↓)$")
+
+
+def name(kw, why, titles, hint=""):
+    out = _name(kw, why, titles, hint)
+    m = re.search(re.escape(kw), why or "", re.I)
+    return out.replace(kw, m.group(0)) if out and m else out  # lng선 → LNG선
+
+
+def _name(kw, why, titles, hint=""):
+    """12/9 사장님 "둠스데이인데 둠이라고 키워드 잡고 있고, 체포 이런 식이면 이상하잖아. 예전 실시간 검색 같은 느낌으로"
+    → 실검판에 보일 이름. ① 검색어가 더 긴 낱말의 일부면 그 낱말로(둠 → 어벤져스 둠스데이)
+    ② 체포·방화 같은 일반 낱말이면 기사들이 같이 쓰는 낱말을 붙여 '민주당 폭파 협박 체포' 처럼
+    ③ 사람 이름(연예·스포츠)은 앞 낱말 하나(치어리더 안지현). 못 만들면 빈칸 = 검색어 그대로."""
+    if not why:
+        return ""
+    k = norm(kw)
+    # ① 더 긴 낱말 속 검색어
+    for raw in re.split(r"[\s,·…\"'“”‘’\[\]()]+", why):
+        if k and k in norm(raw) and norm(raw) != k:
+            parts = [p for p in re.split(r"[:：]", raw) if p]
+            word = next((p for p in parts if k in norm(p)), raw)
+            rest = norm(word).replace(k, "", 1)
+            if TAIL.match(rest) or len(rest) < 2 or len(word) > 10:  # 김민재'와', 조창조'씨' 같은 조사·호칭은 늘린 게 아님
+                continue
+            word = re.sub(r"(위한|관련|하는)$", "", PARTICLE.sub("", word))
+            full = " ".join(parts) if len(parts) > 1 and len(" ".join(parts)) <= 12 else word
+            return full
+    if " " in kw or len(kw) > 5:
+        return ""
+    if hint in ("연예", "스포츠") or (2 <= len(kw) <= 3 and kw[0] in SURNAME and re.fullmatch(r"[가-힣]+", kw)):
+        return topic(kw, why)  # 사람 이름일 수 있으면 낱말 이어 붙이지 않음(황정민 + 구속 처럼 잘못 읽힐 수 있음)
+    # ② 일반 낱말: 기사들이 같이 쓰는 낱말(또는 사건 낱말)을 검색어 가까운 순으로 3개까지
+    toks = [t for t in re.split(r"[\s,·…\"'“”‘’\[\]()]+", why) if t]
+    others = [norm(t) for t in titles if norm(t) != norm(why)]
+    idx = next((i for i, t in enumerate(toks) if k in norm(t)), None)
+    if idx is None:
+        return topic(kw, why)
+    cand = []
+    for i, t in enumerate(toks):
+        if i == idx:
+            continue
+        w = PARTICLE.sub("", t) if len(t) > 2 else t
+        if not 2 <= len(w) <= 6 or re.search(r"\d", w) or w in TOPIC_NO or STOP_END.search(t) or VERBISH.search(w) or (w.endswith("도") and len(w) < 4) or k in norm(w) or norm(w) in k:
+            continue
+        shared = sum(norm(w) in o for o in others)
+        if shared:
+            cand.append((abs(i - idx) - shared * 0.5 + (0 if i < idx else 0.6), i, w))
+    if not cand:
+        return topic(kw, why)
+    pick = sorted(sorted(cand)[:3], key=lambda x: x[1])
+    words = [w for _, i, w in pick if i < idx] + [kw] + [w for _, i, w in pick if i > idx]
+    out = " ".join(words)
+    while len(out) > 14 and len(words) > 2:
+        far = max((x for x in pick), key=lambda x: abs(x[1] - idx))
+        pick.remove(far)
+        words = [w for _, i, w in pick if i < idx] + [kw] + [w for _, i, w in pick if i > idx]
+        out = " ".join(words)
+    return out
 
 
 def topic(kw, why):
@@ -426,6 +497,10 @@ def main():
             ex = more_news(d["kw"]) if g < 30 else []
             g += 1
             why[d["kw"]] = headline(d["kw"], d.get("news", []), ex)
+    for d in day:  # 실검판 이름은 매번 다시(분야까지 보고: 연예·스포츠 = 사람 이름일 수 있어 앞 낱말만)
+        w = why.get(d["kw"])
+        if w and w.get("by") == "기사":
+            w["topic"] = name(d["kw"], w.get("why", ""), [clean(n["t"]) for n in d.get("news", [])], d.get("sec", ""))
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {
         "date": today,
