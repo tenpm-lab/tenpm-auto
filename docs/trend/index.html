@@ -311,11 +311,16 @@ function drawBoard(){
   const day=((LIVE.date===TODAY&&LIVE.day)||[]).filter(d=>!BAD(d.kw));
   const cur=LIVE.items.slice(0,10).map((x,i)=>({...x,rank:i+1}));
   // 분야 탭: 지금 순위 + 오늘 올랐던 검색어에서 분야별로
-  // 분야 탭도 10개 채움: 지금 순위 → 오늘 올랐던 것(최고 순위순) → 최근 12시간
+  // 분야 탭도 10개 채움: 지금 순위 → 오늘 올랐던 것(최고 순위순) → 최근 3일
   const rec=(LIVE.recent||[]).filter(d=>!BAD(d.kw)).slice().sort((a,b)=>b.at.localeCompare(a.at));
-  const pool=s=>{const out=cur.filter(x=>x.sec===s),seen=new Set(out.map(x=>x.kw));
-    for(const d of [...day].sort((a,b)=>a.best-b.best).concat(rec)){if(out.length>=10)break;if(d.sec===s&&!seen.has(d.kw)){seen.add(d.kw);out.push({...d,past:1,mark:"same"})}}
-    return out};
+  /* 12/9 사장님 "10개를 무조건 채워줘야지" → 띄어쓰기·(주)만 다른 같은 검색어, 같은 이름은 하나로 세고, 최근 3일 검색어까지 써서 10개 채움 */
+  const key=k=>k.replace(/\(주\)|㈜/g,"").toLowerCase().replace(/[\s·]/g,"");
+  const pool=s=>{const out=[],seen=new Set();
+    const add=(d,past)=>{const a=key(d.kw),b=W(d.kw).topic||"";if(seen.has(a)||(b&&seen.has("t:"+b)))return;if(past&&!W(d.kw).why)return;
+      seen.add(a);if(b)seen.add("t:"+b);out.push(past?{...d,past:1,mark:"same"}:d)};
+    cur.filter(x=>x.sec===s).forEach(x=>add(x,0));
+    for(const d of [...day].sort((a,b)=>a.best-b.best).concat(rec)){if(out.length>=10)break;if(d.sec===s)add(d,1)}
+    return out.slice(0,10)};
   const cnt={};SECS.slice(1).forEach(s=>cnt[s]=pool(s).length);
   $("#secs").innerHTML=SECS.filter(s=>s==="전체"||cnt[s]).map(s=>`<button role="tab" aria-selected="${s===SEC}" data-s="${s}">${s}${s!=="전체"?`<small>${cnt[s]}</small>`:""}</button>`).join("");
   $("#secs").querySelectorAll("button").forEach(b=>b.onclick=()=>{SEC=b.dataset.s;drawBoard()});

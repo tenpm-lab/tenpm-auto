@@ -492,7 +492,7 @@ def main():
                 r["n"] = (w or {}).get("n", 0) + 1
                 why[x["kw"]] = r
     keep = {x["kw"] for x in items}
-    why = dict([(k, v) for k, v in why.items() if k not in keep][-300:] + [(k, why[k]) for k in keep if k in why])
+    why = dict([(k, v) for k, v in why.items() if k not in keep][-600:] + [(k, why[k]) for k in keep if k in why])
     if not items:
         print("받은 급상승어 없음 — 그대로 둠")
         return
@@ -517,7 +517,7 @@ def main():
             recent = json.loads(OUT.read_text(encoding="utf-8")).get("recent", [])
         except Exception:
             pass
-    cut = (now - timedelta(hours=12)).strftime("%Y-%m-%d %H:%M")
+    cut = (now - timedelta(hours=72)).strftime("%Y-%m-%d %H:%M")  # 12/9 사장님 "10개를 무조건 채워줘야지" → 분야 탭 채우기용으로 3일치
     stamp = now.strftime("%Y-%m-%d %H:%M")
     rk = {r["kw"]: r for r in recent if r["at"] >= cut}
     for x in items:
