@@ -122,6 +122,7 @@ def more_news(kw):
 
 HANJA = {"韓": "한국", "中": "중국", "美": "미국", "日": "일본", "北": "북한", "與": "여당", "野": "야당", "英": "영국", "佛": "프랑스", "獨": "독일", "露": "러시아", "尹": "윤", "李": "이", "故": "고"}
 BAIT = re.compile(r"^(?:경악|충격|대반전|반전|헉|깜짝|속보|단독|무려|결국|드디어|역대급|화제|난리|발칵|기어이|논란|ㄷㄷ+|ㅋㅋ+)\s*[!,.]*\s*|\s*(?:ㄷㄷ+|ㅋㅋ+|ㅠ+|ㅎㅎ+)")
+HAPPEN = re.compile(r"대란|지연|결항|마비|중단|먹통|품절|매진|폭등|폭락|급등|급락|오픈런|대박|역대|첫|최초|우승|발표|출시|공개|확정")
 IMPER = re.compile(r"(?:라|해|지마|세요|합시다)$")  # '몰래 적어라' 같은 명령·인용 제목은 설명으로 어색 (12/9 기내식)
 CUT_END = re.compile(r"(?:지만|는데|더니|면서|으나|인데|라며|이라며|하며|고|에|의|를|을|와|과|로|으로|에서|도|만|는|은|이|가|며)$")
 
@@ -187,6 +188,9 @@ def headline(kw, news, extra=()):
             continue
         p = next((x for x in parts if norm(kw) in norm(x)), None) or next((x for x in parts if has(x)), parts[0])
         cands = [p]
+        k = parts.index(p)
+        if k + 1 < len(parts):  # 말줄임(…) 앞뒤가 한 얘기: '기내식 대란…지연율 60%' → 이어 붙인 것도 후보
+            cands.append(p + ", " + parts[k + 1])
         cl = [c.strip() for c in p.split(",") if c.strip()]
         if len(cl) > 1:  # 쉼표로 나눈 절: 검색어 든 절 / 그 절 + 다음 절
             for j, c in enumerate(cl):
@@ -194,7 +198,8 @@ def headline(kw, news, extra=()):
                     cands.append(c)
                     if j + 1 < len(cl):
                         cands.append(c + ", " + cl[j + 1])
-        agree = sum(len(ws[i] & ws[k]) > 0 for k in range(len(pool)) if k != i)   # 이 제목과 같은 얘기 하는 기사 수
+        agree = min(3, sum(len(ws[i] & ws[k]) > 0 for k in range(len(pool)) if k != i))   # 같은 얘기 하는 기사 수(최대 3)
+        first = 4 if t == pool[0] and pool[0] == clean(news[0]["t"]) else 0   # 구글 트렌드가 첫 번째로 붙인 기사 = 왜 떴는지 제일 가까움
         for c in cands:
             c = tidy(c)
             if len(c) < 8:
@@ -203,7 +208,7 @@ def headline(kw, news, extra=()):
             if len(c) > 40:  # 그래도 길면 낱말에서 끊되, 어색한 끝은 감점
                 c = c[:38].rsplit(" ", 1)[0]
                 cut = True
-            sc = agree * 2 + (3 if norm(kw) in norm(c) else 0) - (4 if PR.search(c) else 0) + (1 if i < len(news) else 0)
+            sc = agree * 2 + (3 if norm(kw) in norm(c) else 0) - (4 if PR.search(c) else 0) + (2 if i < len(news) else 0) + first + (2 if HAPPEN.search(c) else 0) + (1 if re.search(r"\d", c) else 0)
             sc -= (3 if CUT_END.search(c) else 0) + (3 if cut else 0) + (1 if q else 0) + (4 if IMPER.search(c) else 0)
             sc -= max(0, len(c) - 30) * 0.1 + (2 if len(c) < 12 else 0)
             if sc > bs:
