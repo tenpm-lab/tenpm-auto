@@ -85,7 +85,7 @@ def day_page(d, rows, prev_d, next_d):
         more = (f'<div class="dt"><p>{e(r.get("sec") or "사회")} · 그날 최고 {r["best"]}위 · {tm}에 떠 있었어요</p>'
                 + (f'<b>관련 기사</b><ul>{news}</ul>' if news else "")
                 + f'<a class="nv" href="https://search.naver.com/search.naver?query={e(r["kw"])}" target="_blank" rel="noopener">네이버에서 더 보기</a></div>')
-        li.append(f'<li class="{"t" if i < 3 else ""}"><details><summary><span class="rn">{i + 1}</span><span class="kw">{e(r["kw"])}</span>{w}</summary>{more}</details></li>')
+        li.append(f'<li class="{"t" if i < 3 else ""}"><details><summary><span class="rn">{i + 1}</span><span class="kw">{e(r.get("topic") or r["kw"])}</span>{w}</summary>{more}</details></li>')
     nav = (f'<a href="{prev_d}.html">← {kday(prev_d)}</a>' if prev_d else "<span></span>") + \
           (f'<a href="{next_d}.html">{kday(next_d)} →</a>' if next_d else '<a href="../">오늘 실검 →</a>')
     return head(title, desc, url) + f"""<article>
@@ -115,6 +115,14 @@ def index_page(days):
 """
 
 
+def match_news(kw, news):
+    """12/9 검색어가 들어간 기사만(신구 → 故이호재 기사 섞임). 하나도 없으면 그대로."""
+    nz = lambda t: re.sub(r"\s", "", (t or "").lower())
+    tk = [nz(t) for t in re.split(r"[\s·]+", kw) if len(nz(t)) >= 2]
+    hit = [n for n in news if nz(kw) in nz(n.get("t")) or any(k in nz(n.get("t")) for k in tk)]
+    return hit or news
+
+
 def main():
     live = json.load(open(os.path.join(ROOT, "live.json"), encoding="utf-8"))
     os.makedirs(LOG, exist_ok=True)
@@ -122,7 +130,8 @@ def main():
     if d and live.get("day"):
         why = live.get("why", {})
         rows = [{"kw": x["kw"], "best": x.get("best", 99), "first": x.get("first", ""), "last": x.get("last", x.get("first", "")),
-                 "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""), "news": (x.get("news") or [])[:3]}
+                 "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""),
+                 "topic": (why.get(x["kw"]) or {}).get("topic", ""), "news": match_news(x["kw"], x.get("news") or [])[:3]}
                 for x in live["day"]]
         rows.sort(key=lambda r: (r["best"], r["first"]))
         json.dump({"date": d, "rows": rows}, open(os.path.join(LOG, f"{d}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)

@@ -174,12 +174,17 @@ def headline(kw, news, extra=()):
     행사·홍보성 제목은 깎고, 말줄임(…) 대신 쉼표에서 끊음. 맞는 기사가 없으면 빈칸."""
     toks = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2]
     has = lambda t: norm(kw) in norm(t) or any(k in norm(t) for k in toks)
-    pool = [clean(n["t"]) for n in list(news) + list(extra)]
-    pool = [t for t in pool if t and has(t)]
+    allp = [clean(n["t"]) for n in list(news) + list(extra)]
+    allp = [t for t in allp if t and has(t)]
+    own = [t for t in (clean(n["t"]) for n in news) if t and has(t)]
+    # 12/9: 구글 트렌드가 붙여준 기사에 검색어가 있으면 그 기사에서만 고름(더 받은 기사는 '같은 얘기인지' 세는 데만 씀)
+    #       — 수면제(신약 출시가 화제인데 다른 사건 기사가 뽑힘) 같은 엉뚱한 설명 막기
+    pool = own or allp
     if not pool:
         return {"why": "", "tag": "", "by": "기사"}
     kwset = words(kw)
     ws = [words(t) - kwset for t in pool]
+    wa = [words(t) - kwset for t in allp]
     best, bs = "", -99
     for i, t in enumerate(pool):
         q = "?" in t
@@ -198,8 +203,8 @@ def headline(kw, news, extra=()):
                     cands.append(c)
                     if j + 1 < len(cl):
                         cands.append(c + ", " + cl[j + 1])
-        agree = min(3, sum(len(ws[i] & ws[k]) > 0 for k in range(len(pool)) if k != i))   # 같은 얘기 하는 기사 수(최대 3)
-        first = 4 if t == pool[0] and pool[0] == clean(news[0]["t"]) else 0   # 구글 트렌드가 첫 번째로 붙인 기사 = 왜 떴는지 제일 가까움
+        agree = min(3, sum(len(ws[i] & w) > 0 for w in wa if w is not wa[allp.index(t)]))   # 같은 얘기 하는 기사 수(최대 3)
+        first = 4 if own and t == own[0] else 0   # 구글 트렌드가 첫 번째로 붙인 기사 = 왜 떴는지 제일 가까움
         for c in cands:
             c = tidy(c)
             if len(c) < 8:
@@ -208,14 +213,41 @@ def headline(kw, news, extra=()):
             if len(c) > 40:  # 그래도 길면 낱말에서 끊되, 어색한 끝은 감점
                 c = c[:38].rsplit(" ", 1)[0]
                 cut = True
-            sc = agree * 2 + (3 if norm(kw) in norm(c) else 0) - (4 if PR.search(c) else 0) + (2 if i < len(news) else 0) + first + (2 if HAPPEN.search(c) else 0) + (1 if re.search(r"\d", c) else 0)
+            sc = agree * 2 + (3 if norm(kw) in norm(c) else 0) - (4 if PR.search(c) else 0) + (2 if own else 0) + first + (2 if HAPPEN.search(c) else 0) + (1 if re.search(r"\d", c) else 0)
             sc -= (3 if CUT_END.search(c) else 0) + (3 if cut else 0) + (1 if q else 0) + (4 if IMPER.search(c) else 0)
             sc -= max(0, len(c) - 30) * 0.1 + (2 if len(c) < 12 else 0)
             if sc > bs:
                 best, bs = c, sc
     src = " ".join(n.get("s", "") for n in news)
     tag = "스포츠" if SPORT.search(src) else ("연예" if ENT.search(src) else "")
-    return {"why": best, "tag": tag, "by": "기사", "g": 1 if extra else 0, "ev": event(best)}
+    return {"why": best, "tag": tag, "by": "기사", "g": 1 if extra else 0, "ev": event(best), "topic": topic(kw, best)}
+
+
+TOPIC_NO = {"출신", "발표", "앞둔", "바뀐", "위한", "관련", "결혼", "신인", "우승", "최초", "단독", "속보", "종합", "포토", "영상", "이게", "그", "또", "확", "결국"}
+STOP_END = re.compile(r"(은|는|이|가|을|를|에|의|로|와|과|한|된|던|운|인|게|고|서|며|면|만|까지|부터|에서|했다|하는|할|던|냐|요|어|해|!|\?|,|”|\"|')$")
+
+
+def topic(kw, why):
+    """12/9 사장님 "방화 수면제 이렇게만 있으면 내용을 잘 모르잖아" → 한 줄 설명에서 검색어 바로 앞 낱말 1~2개를 붙여
+    '부산 도시철도 방화', '에스파 닝닝' 처럼 무슨 얘기인지 보이는 이름을 만듦. 못 만들면 빈칸(검색어 그대로)."""
+    if not why or " " in kw or len(kw) > 6:
+        return ""
+    i = why.find(kw)
+    if i <= 0:
+        return ""
+    pre = why[:i]
+    if pre and not pre.endswith(" "):
+        return ""
+    toks = pre.split()
+    got = []
+    for t in reversed(toks[-2:]):
+        if STOP_END.search(t) or t in TOPIC_NO or re.search(r"\d", t) or not re.search(r"[가-힣A-Za-z]", t) or not 2 <= len(t) <= 9:
+            break
+        got.insert(0, t)
+    if not got:
+        return ""
+    name = " ".join(got + [kw])
+    return name if len(name) <= 13 else ""
 
 
 AI_OK = [True]
