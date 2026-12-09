@@ -295,7 +295,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1800)}
 
-const numb=t=>t.replace(/(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분|세|척|대|건|곳)|\d[\d,.]*\d)/g,"<em>$1</em>");
+const numb=t=>t;  /* 12/9 사장님: 숫자·금액 강조 없앰 */
 const W=k=>(LIVE&&LIVE.why&&LIVE.why[k])||{};
 let SEC="전체";
 const SECS=["전체","연예","스포츠","정치","경제","사회","IT","생활"];
@@ -303,11 +303,12 @@ function drawBoard(){
   const r=$("#ranks");
   if(!LIVE||!LIVE.items||!LIVE.items.length){r.outerHTML='<div class="board-empty" id="ranks">검색 급상승을 불러오는 중이에요. 잠시 뒤 새로고침해 보세요.</div>';return}
   $("#bsrc").innerHTML=`<a href="${esc(LIVE.source.u)}" target="_blank" rel="noopener">구글 기준 ${esc(LIVE.updated.slice(11))}</a>`;
-  const day=(LIVE.date===TODAY&&LIVE.day)||[];
+  const BAD=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1;  /* AI 검사에서 떨어진 건 안 보임 */
+  const day=((LIVE.date===TODAY&&LIVE.day)||[]).filter(d=>!BAD(d.kw));
   const cur=LIVE.items.slice(0,10).map((x,i)=>({...x,rank:i+1}));
   // 분야 탭: 지금 순위 + 오늘 올랐던 검색어에서 분야별로
   // 분야 탭도 10개 채움: 지금 순위 → 오늘 올랐던 것(최고 순위순) → 최근 12시간
-  const rec=(LIVE.recent||[]).slice().sort((a,b)=>b.at.localeCompare(a.at));
+  const rec=(LIVE.recent||[]).filter(d=>!BAD(d.kw)).slice().sort((a,b)=>b.at.localeCompare(a.at));
   const pool=s=>{const out=cur.filter(x=>x.sec===s),seen=new Set(out.map(x=>x.kw));
     for(const d of [...day].sort((a,b)=>a.best-b.best).concat(rec)){if(out.length>=10)break;if(d.sec===s&&!seen.has(d.kw)){seen.add(d.kw);out.push({...d,past:1,mark:"same"})}}
     return out};

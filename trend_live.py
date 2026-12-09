@@ -589,6 +589,21 @@ def main():
                 why[d["kw"]] = {"why": wy, "topic": nm, "tag": w.get("tag", ""), "by": "AI", "ev": event(wy)}
             elif got:
                 w["ai"] = w.get("ai", 0) + 1   # AI 가 못 쓰거나 검사에서 떨어짐 → 3번까지만 다시
+        # 12/9 사장님 "신뢰도가 없는 자료는 그냥 제외해버리고, 다음 걸로 채우는게 맞지 않아?"
+        # → AI 가 못 쓰거나 검사(기사에 없는 숫자·영문)에서 떨어진 검색어는 실검판에서 빼고, AI 글이 있는 다음 검색어로 10개 채움
+        bad = lambda k: (why.get(k) or {}).get("by") != "AI" and (why.get(k) or {}).get("ai", 0) >= 1
+        if got:
+            drop = [x["kw"] for x in items if bad(x["kw"])]
+            items[:] = [x for x in items if not bad(x["kw"])]
+            have = {x["kw"] for x in items}
+            for d in sorted(day, key=lambda d: (d["last"], -d.get("best", 99)), reverse=True):
+                if len(items) >= 10:
+                    break
+                if d["kw"] not in have and (why.get(d["kw"]) or {}).get("by") == "AI":
+                    items.append({"kw": d["kw"], "traffic": "", "news": d.get("news", []), "mark": "down", "d": 0, "sec": d.get("sec", "")})
+                    have.add(d["kw"])
+            if drop:
+                print("믿기 어려워 뺀 검색어:", ", ".join(drop))
         print("AI 이름 예:", " / ".join(f'{d["kw"]}→{why[d["kw"]].get("topic")}' for d in todo[:8] if why.get(d["kw"], {}).get("by") == "AI"))
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {

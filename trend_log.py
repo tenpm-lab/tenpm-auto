@@ -39,7 +39,7 @@ LCSS = """.days{display:flex;justify-content:space-between;gap:8px;margin:0 0 18
 
 def numb(t):
     """숫자(73배·5000만원·20년 만·2.5배)는 굵게 — 눈에 먼저 걸리게."""
-    return re.sub(r"(?<![#\w])(\d[\d,.]*\s?(?:%|배|만원|억원|조원|억|조|만|원|년 만|년|개|명|위|골|점|km|㎞|초|분|세|척|대|건|곳)|\d[\d,.]*\d)", r"<b>\1</b>", t)
+    return t  # 12/9 사장님: 숫자·금액 강조 전부 없앰
 
 
 def kday(d):
@@ -132,7 +132,8 @@ def main():
         rows = [{"kw": x["kw"], "best": x.get("best", 99), "first": x.get("first", ""), "last": x.get("last", x.get("first", "")),
                  "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""),
                  "topic": (why.get(x["kw"]) or {}).get("topic", ""), "news": match_news(x["kw"], x.get("news") or [])[:3]}
-                for x in live["day"]]
+                for x in live["day"]
+                if not ((why.get(x["kw"]) or {}).get("by") != "AI" and (why.get(x["kw"]) or {}).get("ai", 0) >= 1)]  # AI 검사에서 떨어진 건 기록장에서도 뺌
         rows.sort(key=lambda r: (r["best"], r["first"]))
         json.dump({"date": d, "rows": rows}, open(os.path.join(LOG, f"{d}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     dates = sorted(f[:-5] for f in os.listdir(LOG) if re.match(r"\d{4}-\d\d-\d\d\.json$", f))
