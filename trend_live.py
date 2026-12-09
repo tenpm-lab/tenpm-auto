@@ -68,6 +68,31 @@ SPORT = re.compile(r"SPOTV|스포츠|OSEN|STN|풋볼|베스트일레븐|인터�
 ENT = re.compile(r"연예|텐아시아|스타뉴스|enews|TV리포트|iMBC|디스패치|뉴스엔|조이뉴스|일간스포츠")
 
 
+# 분야 나누기 (AI 없이, 기사 제목·언론사 이름으로 점수) — 12/9 사장님 "섹터별로도 볼수있게"
+SEC_KW = {
+    "스포츠": r"선수|감독|경기|리그|우승|득점|골든|야구|축구|배구|농구|골프|올림픽|월드컵|국가대표|이적|KBO|PBA|LPBA|당구|LCK|홈런|투수|타자|구단|챔피언|분데스|프리미어|K리그|뮌헨|토트넘",
+    "연예": r"배우|가수|아이돌|드라마|예능|컴백|앨범|열애|결혼|이혼|유튜버|방송|영화|뮤비|콘서트|시청률|출연|MC|OST|넷플릭스|티빙|웹툰|먹방|며느리|데뷔|♥|멤버|걸그룹|보이그룹|팬미팅",
+    "정치": r"대통령|국회|의원|장관|총리|여당|야당|민주당|국민의힘|정부|선거|대선|총선|탄핵|검찰|특검|수사청|외교|정상회담|북한|국방|청와대|대통령실|후보",
+    "경제": r"주가|증시|코스피|코스닥|환율|금리|인수|매출|영업이익|실적|상장|부동산|아파트|분양|청약|투자|억 원|조 원|억원|조원|기업|회장|주식|비트코인|코인|연봉|세금|관세|수출|공장|그룹",
+    "IT": r"AI|인공지능|챗GPT|아이폰|갤럭시|애플|구글|오픈AI|업데이트|로봇|반도체|우주|스마트폰|게임|앱 |카카오톡|유튜브",
+    "생활": r"날씨|한파|폭설|대설|미세먼지|맛집|레시피|여행|축제|할인|쿠폰|건강|다이어트|음식|카페|지하철|버스|기내식|김장|크리스마스|연말|메뉴",
+    "사회": r"사건|사고|경찰|체포|구속|화재|사망|숨져|재판|판결|교육청|학교|수능|병원|의사|환자|노조|파업|시위|교사|학생",
+}
+SEC_ORDER = ["스포츠", "연예", "정치", "경제", "IT", "생활", "사회"]
+
+
+def sector(kw, news):
+    titles = " ".join([kw] + [n.get("t", "") for n in news])
+    src = " ".join(n.get("s", "") for n in news)
+    sc = {k: len(re.findall(v, titles)) for k, v in SEC_KW.items()}
+    if re.search(r"SPOTV|STN|풋볼|베스트일레븐|인터풋볼|점프볼|MHN", src):
+        sc["스포츠"] += 1
+    if re.search(r"텐아시아|스타뉴스|enews|TV리포트|iMBC|디스패치|뉴스엔|조이뉴스|엑스포츠|마이데일리|OSEN|스포츠조선|스포츠서울|일간스포츠|스포츠경향", src):
+        sc["연예"] += 1
+    best = max(SEC_ORDER, key=lambda k: (sc[k], -SEC_ORDER.index(k)))
+    return best if sc[best] > 0 else "사회"
+
+
 def headline(kw, news):
     """AI 없이: 검색어가 들어간 한국어 기사 제목을 짧게 다듬어 '왜 떴는지' 한 줄로."""
     ts = [n for n in news if norm(kw) in norm(n["t"])] or news
@@ -246,6 +271,18 @@ def main():
             if x["kw"] not in have:
                 items.append({"kw": x["kw"], "traffic": "", "news": x["news"], "mark": "down"})
                 have.add(x["kw"])
+    # 순위 변동 몇 계단(d: +는 올라감) + 분야 (12/9 사장님 "몇계단 올라갔는지 내려갔는지")
+    for i, x in enumerate(items):
+        rank = i + 1
+        before = prev.get(x["kw"])
+        if before is None and x.get("mark") == "down":
+            x["d"] = 0
+        else:
+            x["mark"] = "new" if before is None else ("up" if before > rank else ("down" if before < rank else "same"))
+            x["d"] = (before - rank) if before else 0
+        x["sec"] = sector(x["kw"], x.get("news", []))
+    for d in day:
+        d["sec"] = sector(d["kw"], d.get("news", []))
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명
         if d["kw"] not in why or why[d["kw"]].get("by") == "기사" and not why[d["kw"]].get("why"):
             why[d["kw"]] = headline(d["kw"], d.get("news", []))

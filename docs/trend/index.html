@@ -48,6 +48,11 @@ button{font-family:inherit}
 @keyframes blink{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.live i{animation:none}}
 .board-src{margin-left:auto;font-size:12px;color:var(--mute)}
+.secs{display:flex;gap:6px;overflow-x:auto;margin:0 0 6px;padding:2px 0 8px;scrollbar-width:none}.secs::-webkit-scrollbar{display:none}
+.secs button{flex:none;font:inherit;font-size:14px;font-weight:800;padding:7px 13px;border-radius:999px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.secs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.secs button small{font-weight:700;opacity:.6;margin-left:3px}
+.ranks li.past .rn{color:var(--mute)!important}.mk.past{color:var(--mute);font-weight:700}
 .ranks{list-style:none;margin:0;padding:0;columns:1;column-gap:28px}
 @media(min-width:640px){.ranks{columns:2}}
 .ranks li{break-inside:avoid;display:flex;align-items:center;gap:12px;padding:10px 2px;border-bottom:1px solid var(--line);cursor:pointer}
@@ -199,6 +204,7 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
 
   <section class="board" aria-labelledby="bh">
     <div class="board-h"><h2 id="bh">지금 검색 급상승</h2><span class="live"><i></i>30분마다</span><span class="board-src" id="bsrc"></span></div>
+    <div class="secs" id="secs" role="tablist" aria-label="분야"></div>
     <ol class="ranks" id="ranks"></ol>
     <details class="day" id="day" hidden></details>
   </section>
@@ -251,25 +257,40 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1800)}
 
 const W=k=>(LIVE&&LIVE.why&&LIVE.why[k])||{};
+let SEC="전체";
+const SECS=["전체","연예","스포츠","정치","경제","사회","IT","생활"];
 function drawBoard(){
   const r=$("#ranks");
   if(!LIVE||!LIVE.items||!LIVE.items.length){r.outerHTML='<div class="board-empty" id="ranks">검색 급상승을 불러오는 중이에요. 잠시 뒤 새로고침해 보세요.</div>';return}
   $("#bsrc").innerHTML=`<a href="${esc(LIVE.source.u)}" target="_blank" rel="noopener">구글 기준 ${esc(LIVE.updated.slice(11))}</a>`;
-  const M={new:"NEW",up:"▲",down:"▼",same:"–"};
-  r.innerHTML=LIVE.items.slice(0,10).map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span><span class="kw">${esc(x.kw)}${W(x.kw).why?`<small>${esc(W(x.kw).why)}</small>`:""}</span><span class="mk ${esc(x.mark)}">${M[x.mark]||""}</span></li>`).join("");
-  r.querySelectorAll("li").forEach(li=>{const go=()=>openLive(+li.dataset.i);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
   const day=(LIVE.date===TODAY&&LIVE.day)||[];
+  const cur=LIVE.items.slice(0,10).map((x,i)=>({...x,rank:i+1}));
+  // 분야 탭: 지금 순위 + 오늘 올랐던 검색어에서 분야별로
+  const pool=s=>{const now=cur.filter(x=>x.sec===s);const seen=new Set(now.map(x=>x.kw));
+    const past=day.filter(d=>d.sec===s&&!seen.has(d.kw)).sort((a,b)=>a.best-b.best).map(d=>({...d,past:1}));return now.concat(past).slice(0,10)};
+  const cnt={};SECS.slice(1).forEach(s=>cnt[s]=pool(s).length);
+  $("#secs").innerHTML=SECS.filter(s=>s==="전체"||cnt[s]).map(s=>`<button role="tab" aria-selected="${s===SEC}" data-s="${s}">${s}${s!=="전체"?`<small>${cnt[s]}</small>`:""}</button>`).join("");
+  $("#secs").querySelectorAll("button").forEach(b=>b.onclick=()=>{SEC=b.dataset.s;drawBoard()});
+  const L=SEC==="전체"?cur:pool(SEC);
+  const mk=x=>x.past?`<span class="mk past">최고 ${x.best}위</span>`:
+    x.mark==="new"?`<span class="mk new">NEW</span>`:
+    x.mark==="up"?`<span class="mk up">▲${x.d||""}</span>`:
+    x.mark==="down"?`<span class="mk down">▼${x.d?-x.d:""}</span>`:`<span class="mk same">–</span>`;
+  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}" class="${x.past?"past":""}"><span class="rn">${i+1}</span><span class="kw">${esc(x.kw)}${W(x.kw).why?`<small>${esc(W(x.kw).why)}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
+  r.querySelectorAll("li[data-i]").forEach(li=>{const x=L[+li.dataset.i];
+    const go=()=>x.past?openLive(-1,{kw:x.kw,news:x.news||[],traffic:"",best:x.best,first:x.first}):openLive(x.rank-1);
+    li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
   if(day.length){const el=$("#day");el.hidden=false;
-    const L=[...day].sort((a,b)=>a.best-b.best||b.first.localeCompare(a.first));
-    el.innerHTML=`<summary>오늘 실검에 올랐던 검색어 ${L.length}개</summary><div class="chips">${L.map((d,i)=>`<button data-k="${i}">${esc(d.kw)}<small>${esc(d.first)} · 최고 ${d.best}위</small></button>`).join("")}</div>`;
-    el.querySelectorAll("button").forEach(b=>b.onclick=()=>{const d=L[+b.dataset.k];openLive(-1,{kw:d.kw,news:d.news||[],traffic:"",best:d.best,first:d.first})});}
+    const D2=[...day].sort((a,b)=>a.best-b.best||b.first.localeCompare(a.first));
+    el.innerHTML=`<summary>오늘 실검에 올랐던 검색어 ${D2.length}개</summary><div class="chips">${D2.map((d,i)=>`<button data-k="${i}">${esc(d.kw)}<small>${esc(d.first)} · 최고 ${d.best}위</small></button>`).join("")}</div>`;
+    el.querySelectorAll("button").forEach(b=>b.onclick=()=>{const d=D2[+b.dataset.k];openLive(-1,{kw:d.kw,news:d.news||[],traffic:"",best:d.best,first:d.first})});}
 }
 function openLive(i,dx){
   const x=dx||LIVE.items[i];
   const mine=D.find(d=>d.live===x.kw);
   const ko=t=>/[가-힣]/.test(t||"");const kn=(x.news||[]).filter(n=>ko(n.t));
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
-  <div class="meta">${dx?`오늘 ${esc(dx.first)}에 처음 등장 · 최고 ${dx.best}위`:`검색 급상승 ${i+1}위`}${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
+  <div class="meta">${x.sec?`${esc(x.sec)} · `:""}${dx?`오늘 ${esc(dx.first)}에 처음 등장 · 최고 ${dx.best}위`:`검색 급상승 ${i+1}위${x.d>0?` · ${x.d}계단 올라옴`:x.d<0?` · ${-x.d}계단 내려감`:""}`}${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
   <h3>${esc(x.kw)}</h3>
   ${W(x.kw).why?`<p class="why">${W(x.kw).tag?`<b>${esc(W(x.kw).tag)}</b>`:""}${esc(W(x.kw).why)}</p>`:""}
   ${mine?`<p class="lede">사전에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
