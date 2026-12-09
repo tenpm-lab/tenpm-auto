@@ -153,8 +153,6 @@ def headline(kw, news, extra=()):
     12/9 개선: 검색어가 든 기사만 후보 → 기사 여러 개가 같이 말하는 내용(겹치는 낱말이 많은 제목)을 고름.
     행사·홍보성 제목은 깎고, 말줄임(…) 대신 쉼표에서 끊음. 맞는 기사가 없으면 빈칸."""
     toks = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2]
-    if len(norm(kw)) >= 5 and HAN.search(norm(kw)[-3:]):
-        toks.append(norm(kw)[-3:])  # 아성다이소 → 다이소, 서울시교육청 → 교육청
     has = lambda t: norm(kw) in norm(t) or any(k in norm(t) for k in toks)
     pool = [clean(n["t"]) for n in list(news) + list(extra)]
     pool = [t for t in pool if t and has(t)]
