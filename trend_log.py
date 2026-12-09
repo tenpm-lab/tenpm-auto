@@ -9,7 +9,7 @@ trend_live.py 다음에 돌면서 docs/trend/live.json 을 읽어
 """
 import json, os, re
 from datetime import date
-from trend_build import SITE, BASE, TAG, CSS, HEAD_FONTS, ICON, e
+from trend_build import SITE, BASE, TAG, CSS, HEAD_FONTS, ICON, NAV, e
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
 LOG = os.path.join(ROOT, "log")
@@ -55,7 +55,7 @@ def head(title, desc, url):
 {HEAD_FONTS}
 <style>{CSS}
 {LCSS}</style></head><body><div class="wrap">
-<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+{NAV}
 """
 
 

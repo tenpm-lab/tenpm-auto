@@ -6,7 +6,7 @@ docs/trend/year/<연도>.json 의 결산 출처 목록 + 뚜둥 사전(data.json
 Claude 사용량 0.
 """
 import glob, json, os, re
-from trend_build import SITE, BASE, TAG, CSS, HEAD_FONTS, ICON, e, key
+from trend_build import SITE, BASE, TAG, CSS, HEAD_FONTS, ICON, NAV, e, key
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
 YD = os.path.join(ROOT, "year")
@@ -27,13 +27,18 @@ YCSS = """.sum p{margin:0 0 4px;font-size:16px;line-height:1.7;color:#33324a}
 .grp2{list-style:none;margin:0;padding:0}.grp2 li{padding:10px 2px;border-bottom:1px solid var(--line);font-size:15px}
 .grp2 a{font-weight:800;text-decoration:none}.grp2 small{color:var(--mute);margin-left:6px}
 .pend{list-style:none;margin:0;padding:0}.pend li{padding:10px 2px;font-size:14.5px;border-bottom:1px dashed var(--line)}.pend small{display:block;color:var(--mute)}
+.yrs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.yrs a{border:2px solid var(--ink);border-radius:10px;padding:5px 12px;font-weight:800;font-size:14px;text-decoration:none;background:#fff}.yrs a.on{background:var(--ink);color:#fff}
+.tl b.k{text-decoration:none}
 .srcl{font-size:13px;color:var(--mute);line-height:1.9}.srcl a{color:#55546b}"""
 
 
-def build(path, items, log_counts):
+def build(path, items, log_counts, years=()):
     Y = json.load(open(path, encoding="utf-8"))
     yr = Y["year"]
     byid = {i["id"]: i for i in items}
+    inw = set(byid)  # 뚜둥 사전에 있는 것 (항목 페이지로 링크)
+    for k, v in Y.get("items", {}).items():  # 사전에 없는 지난 해 키워드는 연도 파일에 직접
+        byid.setdefault(k, {"id": k, **v})
     sc = {}
     for s in Y["sources"]:
         for w in s["words"]:
@@ -42,9 +47,10 @@ def build(path, items, log_counts):
             d["p"] += int(wt) if wt else (2 if s["kind"] == "결산" else 1)
             d["b"].append((s["name"] + (" 후보" if wt == "1" and s["kind"] == "결산" else ""), "예측" if wt == "1" else s["kind"]))
     for w, d in sc.items():
-        if w in byid:
+        if w in inw:
             d["p"] += 1
             d["b"].append(("뚜둥 사전", "me"))
+        if w in byid:
             n = log_counts.get(norm(key(byid[w]["name"])), 0)
             if n:
                 d["p"] += min(n, 3)
@@ -63,16 +69,18 @@ def build(path, items, log_counts):
             out.append(f'<i class="{cls}">{e(nm)}</i>')
         return "".join(out) + f'<em>뚜둥 지수 {sc[w]["p"]}</em>'
 
-    li = "".join(f'<li><span class="n">{i + 1}</span><a class="k" href="../w/{e(w)}.html"><span>{e(byid[w]["name"])}</span></a>'
+    lk = lambda w, c="k": (f'<a class="{c}" href="../w/{e(w)}.html"><span>{e(byid[w]["name"])}</span></a>' if w in inw else f'<b class="{c}"><span>{e(byid[w]["name"])}</span></b>')
+    li = "".join(f'<li><span class="n">{i + 1}</span>{lk(w)}'
                  f'<p class="o">{e(byid[w]["one"])}</p><div class="bd">{badges(w)}</div></li>' for i, w in enumerate(top))
     grp = ""
     for g in Y["groups"]:
         L = [w for w in rest if byid[w]["cat"] in g["cats"]]
         if L:
             grp += f'<h2>{e(g["t"])}</h2><ul class="grp2">' + "".join(
-                f'<li><a href="../w/{e(w)}.html">{e(byid[w]["name"])}</a><small>{e(byid[w]["one"])}</small></li>' for w in L) + "</ul>"
+                f'<li>{lk(w, "")}<small>{e(byid[w]["one"])}</small></li>' for w in L) + "</ul>"
     pend = "".join(f'<li><a href="{e(p["u"])}" target="_blank" rel="noopener nofollow">{e(p["name"])}</a><small>{e(p["when"])} · 나오면 점수에 넣어요</small></li>' for p in Y.get("pending", []))
     srcl = " · ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["name"])}</a>' for s in Y["sources"])
+    yrs = " ".join(f'<a href="{y}.html" class="{"on" if int(y) == yr else ""}">{y}</a>' for y in years) + ' <a href="./">전체 연도</a>'
     url = f"{BASE}year/{yr}.html"
     title = f"{yr} 올해의 키워드 TOP 10"
     desc = f"{yr}년을 정리한 결산 {len(Y['sources'])}곳을 모아 뽑은 올해의 키워드. " + ", ".join(key(byid[w]["name"]) for w in top[:5]) + " 등."
@@ -89,16 +97,17 @@ def build(path, items, log_counts):
 {HEAD_FONTS}
 <style>{CSS}
 {YCSS}</style></head><body><div class="wrap">
-<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+{NAV}
 <article>
 <div class="meta">올해의 키워드</div>
 <h1><span>{yr} 올해의 키워드</span></h1>
 <div class="sum"><p>올해를 정리한 결산 {len(Y['sources'])}곳을 모았어요.</p><p>여러 곳에서 겹쳐 꼽힌 말일수록 위에 있어요.</p></div>
+<p class="yrs">{yrs}</p>
 <div class="how"><b>뚜둥 지수 계산법</b><p>결산·집계에 꼽히면 2점</p><p>후보에만 오르거나 연초 예측에 있으면 1점</p><p>뚜둥 사전에 있으면 1점, 실검에 오른 날마다 1점(최대 3점)</p></div>
 <h2>TOP 10</h2>
 <ol class="tl">{li}</ol>
 {grp}
-<h2>아직 발표 전</h2><ul class="pend">{pend}</ul>
+{f'<h2>아직 발표 전</h2><ul class="pend">{pend}</ul>' if pend else ''}
 <h2>모은 곳</h2><p class="srcl">{srcl}</p>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">지금 실검 보기</a></div>
 </article>
@@ -112,22 +121,48 @@ try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.
 """, (yr, [key(byid[w]["name"]) for w in top[:3]])
 
 
+INDEX = """<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>올해의 키워드 — 연도별 모음 | {SITE}</title>
+<meta name="description" content="해마다 여러 결산을 모아 뽑은 올해의 키워드를 연도별로 모았어요.">
+<link rel="canonical" href="{BASE}year/">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}">
+{HEAD_FONTS}
+<style>{CSS}
+.cal{{list-style:none;margin:0;padding:0}}.cal li{{border-bottom:1px solid var(--line)}}.cal a{{display:block;padding:16px 2px;text-decoration:none}}.cal b{{font-size:19px}}.cal small{{display:block;color:#55546b;font-size:14px;margin-top:4px}}</style></head><body><div class="wrap">
+{NAV}
+<article>
+<div class="meta">결산</div>
+<h1><span>올해의 키워드</span></h1>
+<p class="lede">해마다 여러 결산을 모아 뚜둥이 다시 뽑았어요.</p>
+<ul class="cal">{LI}</ul>
+</article>
+<footer>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+</div></body></html>
+"""
+
+
 def year_urls():
-    return [(f"{BASE}year/{os.path.basename(p)[:-5]}.html", f"{os.path.basename(p)[:-5]}-12-31") for p in sorted(glob.glob(os.path.join(YD, "[0-9][0-9][0-9][0-9].json")))]
+    return [(f"{BASE}year/", "2026-12-09")] + [(f"{BASE}year/{os.path.basename(p)[:-5]}.html", f"{os.path.basename(p)[:-5]}-12-31") for p in sorted(glob.glob(os.path.join(YD, "[0-9][0-9][0-9][0-9].json")))]
 
 
 def main():
     items = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))["items"]
     made = []
-    for p in sorted(glob.glob(os.path.join(YD, "[0-9][0-9][0-9][0-9].json"))):
+    paths = sorted(glob.glob(os.path.join(YD, "[0-9][0-9][0-9][0-9].json")), reverse=True)
+    years = [os.path.basename(p)[:-5] for p in paths]
+    for p in paths:
         yr = os.path.basename(p)[:-5]
         cnt = {}
         for lp in glob.glob(os.path.join(ROOT, "log", f"{yr}-*.json")):
             for r in json.load(open(lp, encoding="utf-8"))["rows"]:
                 cnt[norm(r["kw"])] = cnt.get(norm(r["kw"]), 0) + 1
-        h, info = build(p, items, cnt)
+        h, info = build(p, items, cnt, years)
         open(os.path.join(YD, f"{yr}.html"), "w", encoding="utf-8").write(h)
         made.append(info)
+    li = "".join(f'<li><a href="{y}.html"><b>{y} 올해의 키워드</b><small>{e(" · ".join(t))} …</small></a></li>' for y, t in made)
+    open(os.path.join(YD, "index.html"), "w", encoding="utf-8").write(INDEX.format(SITE=SITE, BASE=BASE, TAG=e(TAG), CSS=CSS, HEAD_FONTS=HEAD_FONTS, ICON=ICON, NAV=NAV, LI=li))
     sp = os.path.join(ROOT, "sitemap.xml")
     if os.path.exists(sp):
         x = open(sp, encoding="utf-8").read()

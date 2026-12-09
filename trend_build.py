@@ -109,7 +109,10 @@ def lines(t):
 CSS = """:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
-.wrap{max-width:720px;margin:0 auto;padding:18px 18px 72px}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px 72px}
+.sub{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:8px;margin:0 -18px 22px;padding:10px 18px;background:var(--paper);border-bottom:1px solid var(--line)}
+.sub .bk,.sub .hm{border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:12px;padding:8px 14px;font:800 14px/1 var(--body);cursor:pointer;text-decoration:none}
+.sub .sl{margin:0 auto;text-decoration:none}.sub .logo{width:auto;height:34px;padding:0 10px;font-size:15px;border-radius:11px}
 .top{display:flex;align-items:center;gap:12px;margin:6px 0 26px;text-decoration:none}
 .logo{width:42px;height:42px;border-radius:13px;background:var(--ddeum);color:#fff;display:grid;place-items:center;font-family:var(--display);font-size:15px;letter-spacing:-.5px;transform:rotate(-4deg);flex:none}
 .brand{font-family:var(--display);font-size:22px}.tag{font-size:12px;color:var(--mute)}
@@ -133,6 +136,10 @@ h2{font-family:var(--display);font-weight:400;font-size:22px;margin:40px 0 8px}
 .rel a{display:block;padding:12px 2px;text-decoration:none}.rel b{font-size:16px}.rel small{display:block;color:#55546b;font-size:14px;margin-top:2px}
 footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}"""
+
+# 12/9 사장님 "창 들어가면 홈이랑 뒤로가기가 있어야할거 같은데" — 하위 페이지 위쪽 고정 막대
+NAV = ('<nav class="sub"><button class="bk" type="button" onclick="(document.referrer.indexOf(location.host)>-1&&history.length>1)?history.back():location.href=\'../\'">← 뒤로</button>'
+       f'<a class="sl" href="../" aria-label="{SITE} 홈"><span class="logo">{SITE}</span></a><a class="hm" href="../">홈</a></nav>')
 
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
               '<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">'
@@ -167,7 +174,7 @@ def page(it, related, has_og):
 {HEAD_FONTS}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><div class="wrap">
-<a class="top" href="../"><div class="logo" aria-hidden="true">{SITE}</div><div><div class="brand">{SITE}</div><div class="tag">{e(TAG)}</div></div></a>
+{NAV}
 <article>
 <div class="meta">{e(it['cat'])} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
