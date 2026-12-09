@@ -683,6 +683,130 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "천위페이",
+   "first": "07:30",
+   "last": "07:30",
+   "best": 1,
+   "news": [
+    {
+     "t": "‘중국의 자존심 지켰다!’ 천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패",
+     "u": "https://www.chosun.com/sports/sports_general/2026/12/09/GA3TOMDDMU4TCN3CMM4TEODGGU/",
+     "s": "조선일보"
+    },
+    {
+     "t": "안세영이 직접 상대에게 물었다 \"어떻게 더 발전할 수 있을까\"... 웃음 터진 세계 5위 \"더 발전할 필요 없어\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/10/2026121004493512806",
+     "s": "머니투데이"
+    },
+    {
+     "t": "12번째 우승 향해…",
+     "u": "https://www.donga.com/news/Sports/article/all/20261210/135172907/2",
+     "s": "동아일보"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "실업급여",
+   "first": "07:30",
+   "last": "07:30",
+   "best": 2,
+   "news": [
+    {
+     "t": "실업급여, 총액은 그대로인데 매달 받는 돈은 줄어든다",
+     "u": "https://www.youthassembly.kr/news/1066678",
+     "s": "유스연합"
+    },
+    {
+     "t": "실업급여 2027 하한액 하루 6만8480원, 상한액 6만8100원 또 넘었다…월 최소 205만원",
+     "u": "https://www.economicsignal.co.kr/news/articleView.html?idxno=2215",
+     "s": "경제시그널"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이민정",
+   "first": "07:30",
+   "last": "07:30",
+   "best": 3,
+   "news": [
+    {
+     "t": "이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성 [핫피플]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/MI2DSNDFMRSGMNBUMZRTONTDMQ/",
+     "s": "Chosunbiz"
+    },
+    {
+     "t": "‘300억 부동산’ 이민정 트리도 몸집만 하게, 크리스마스 설렘 “안 하려 했는데”",
+     "u": "https://m.newsen.com/news_view.php?uid=202612081717332110",
+     "s": "뉴스엔"
+    },
+    {
+     "t": "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했는데\" [★해시태그]",
+     "u": "https://www.xportsnews.com/article/2227087",
+     "s": "www.xportsnews.com"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "강진광주고속도로",
+   "first": "07:30",
+   "last": "07:30",
+   "best": 4,
+   "news": [
+    {
+     "t": "강진군 92개 기관·단체, 고속도 개통·기본소득 논의",
+     "u": "https://www.newsis.com/view/NISX20261209_0003901608",
+     "s": "뉴시스"
+    },
+    {
+     "t": "강진군, 고속도로 '빨대효과' 선제 대응",
+     "u": "https://www.newspim.com/news/view/20261209000290",
+     "s": "뉴스핌"
+    },
+    {
+     "t": "강진군, 기관·사회단체 업무공유회…'강진 재도약' 공동 대응 - 보도자료 | 기사",
+     "u": "https://news.tf.co.kr/read/releasecopy/2398778.htm",
+     "s": "더팩트"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "챔피언스리그 경기",
+   "first": "07:30",
+   "last": "07:30",
+   "best": 5,
+   "news": [
+    {
+     "t": "[챔피언스리그] 싸우는 아테네-갈라타사라이 선수들",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3776734",
+     "s": "국제뉴스"
+    },
+    {
+     "t": "영상: 챔피언스 리그 경기에서 다이빙과 난투극 선동 혐의로 기소된 감독.",
+     "u": "https://www.vietnam.vn/ko/video-hlv-bi-to-an-va-cham-ngoi-au-da-tai-champions-league",
+     "s": "Vietnam.vn"
+    },
+    {
+     "t": "챔피언스 리그 경기에서 선수가 코치를 밀쳐 난투극이 벌어졌다.",
+     "u": "https://www.vietnam.vn/ko/cau-thu-xo-nga-huan-luyen-vien-man-au-da-xuat-hien-o-champions-league",
+     "s": "Vietnam.vn"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
@@ -2156,6 +2280,55 @@
    "ev": "",
    "sec": "스포츠",
    "sec2": []
+  },
+  "강진광주고속도로": {
+   "why": "강진군 기관·단체들이 고속도 개통 및 빨대효과 선제 대응을 논의했대요.",
+   "topic": "강진광주고속도로 개통 대응 논의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": []
+  },
+  "천위페이": {
+   "why": "월드투어 파이널에서 신두를 제압해 중국의 자존심을 지켰대요.",
+   "topic": "천위페이 월드투어 파이널 승리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  "챔피언스리그 경기": {
+   "why": "챔피언스 리그 경기에서 선수가 코치를 밀치고 난투극이 벌어졌대요.",
+   "topic": "챔피언스리그 경기 난투극",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
+  },
+  "이민정": {
+   "why": "집 안에 백화점 크리스마스 트리 크기만한 대형 트리를 완성했대요.",
+   "topic": "이민정 집 대형 크리스마스 트리",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": []
+  },
+  "실업급여": {
+   "why": "실업급여 총액은 그대로인데 매달 받는 돈은 줄어든대요.",
+   "topic": "실업급여 월 최소 금액 변경",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  },
  "recent": [
@@ -5309,93 +5482,256 @@
    "at": "2026-12-10 07:01",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "천위페이",
+   "news": [
+    {
+     "t": "‘중국의 자존심 지켰다!’ 천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패",
+     "u": "https://www.chosun.com/sports/sports_general/2026/12/09/GA3TOMDDMU4TCN3CMM4TEODGGU/",
+     "s": "조선일보"
+    },
+    {
+     "t": "안세영이 직접 상대에게 물었다 \"어떻게 더 발전할 수 있을까\"... 웃음 터진 세계 5위 \"더 발전할 필요 없어\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/10/2026121004493512806",
+     "s": "머니투데이"
+    },
+    {
+     "t": "12번째 우승 향해…",
+     "u": "https://www.donga.com/news/Sports/article/all/20261210/135172907/2",
+     "s": "동아일보"
+    }
+   ],
+   "at": "2026-12-10 07:30",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "실업급여",
+   "news": [
+    {
+     "t": "실업급여, 총액은 그대로인데 매달 받는 돈은 줄어든다",
+     "u": "https://www.youthassembly.kr/news/1066678",
+     "s": "유스연합"
+    },
+    {
+     "t": "실업급여 2027 하한액 하루 6만8480원, 상한액 6만8100원 또 넘었다…월 최소 205만원",
+     "u": "https://www.economicsignal.co.kr/news/articleView.html?idxno=2215",
+     "s": "경제시그널"
+    }
+   ],
+   "at": "2026-12-10 07:30",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이민정",
+   "news": [
+    {
+     "t": "이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성 [핫피플]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/MI2DSNDFMRSGMNBUMZRTONTDMQ/",
+     "s": "Chosunbiz"
+    },
+    {
+     "t": "‘300억 부동산’ 이민정 트리도 몸집만 하게, 크리스마스 설렘 “안 하려 했는데”",
+     "u": "https://m.newsen.com/news_view.php?uid=202612081717332110",
+     "s": "뉴스엔"
+    },
+    {
+     "t": "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했는데\" [★해시태그]",
+     "u": "https://www.xportsnews.com/article/2227087",
+     "s": "www.xportsnews.com"
+    }
+   ],
+   "at": "2026-12-10 07:30",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "강진광주고속도로",
+   "news": [
+    {
+     "t": "강진군 92개 기관·단체, 고속도 개통·기본소득 논의",
+     "u": "https://www.newsis.com/view/NISX20261209_0003901608",
+     "s": "뉴시스"
+    },
+    {
+     "t": "강진군, 고속도로 '빨대효과' 선제 대응",
+     "u": "https://www.newspim.com/news/view/20261209000290",
+     "s": "뉴스핌"
+    },
+    {
+     "t": "강진군, 기관·사회단체 업무공유회…'강진 재도약' 공동 대응 - 보도자료 | 기사",
+     "u": "https://news.tf.co.kr/read/releasecopy/2398778.htm",
+     "s": "더팩트"
+    }
+   ],
+   "at": "2026-12-10 07:30",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "챔피언스리그 경기",
+   "news": [
+    {
+     "t": "[챔피언스리그] 싸우는 아테네-갈라타사라이 선수들",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3776734",
+     "s": "국제뉴스"
+    },
+    {
+     "t": "영상: 챔피언스 리그 경기에서 다이빙과 난투극 선동 혐의로 기소된 감독.",
+     "u": "https://www.vietnam.vn/ko/video-hlv-bi-to-an-va-cham-ngoi-au-da-tai-champions-league",
+     "s": "Vietnam.vn"
+    },
+    {
+     "t": "챔피언스 리그 경기에서 선수가 코치를 밀쳐 난투극이 벌어졌다.",
+     "u": "https://www.vietnam.vn/ko/cau-thu-xo-nga-huan-luyen-vien-man-au-da-xuat-hien-o-champions-league",
+     "s": "Vietnam.vn"
+    }
+   ],
+   "at": "2026-12-10 07:30",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-10 07:01",
+ "updated": "2026-12-10 07:30",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "챔스",
-   "traffic": "500+",
+   "kw": "천위페이",
+   "traffic": "5000+",
    "news": [
     {
-     "t": "바르샤의 티키타카, 라이프치히를 녹이다",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8734654",
-     "s": "KBS 뉴스"
-    },
-    {
-     "t": "‘홀란 잊게 한 결승골’…요즘 유럽축구는 ‘하피냐 시대’",
-     "u": "https://www.khan.co.kr/article/202612092019025",
-     "s": "경향신문"
-    },
-    {
-     "t": "분투한 시티, 캄 노우에서 바르셀로나에 석패",
-     "u": "https://kr.mancity.com/news/mens/barcelona-away-champions-league-match-report-december-2026-63932368",
-     "s": "Manchester City FC"
-    }
-   ],
-   "mark": "up",
-   "d": 1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "아스날",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "'과르디올라-클롭의 시대는 끝났다' 승점 69점이면 PL 우승 가능하다고? BBC가 조명한 아스날과 달라진 프리미어리그",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/07/GRTDGMJRMZTDAYTCMJRTQOJUGE/",
+     "t": "‘중국의 자존심 지켰다!’ 천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패",
+     "u": "https://www.chosun.com/sports/sports_general/2026/12/09/GA3TOMDDMU4TCN3CMM4TEODGGU/",
      "s": "조선일보"
     },
     {
-     "t": "‘프리미어리그 챔피언 심상치 않은 분위기’ 무무무무, “정말 힘든 시기, 롤러코스터”-“축구화 신고 나와봐”",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%91%E1%85%B3%E1%84%85%E1%85%B5%E1%84%86%E1%85%B5%E1%84%8B%E1%85%A5%E1%84%85%E1%85%B5%E1%84%80%E1%85%B3-%E1%84%8E%E1%85%A2%E1%86%B7%E1%84%91%E1%85%B5%E1%84%8B%E1%85%A5%E1%86%AB-%E1%84%89%E1%85%B5%E1%86%B7%E1%84%89%E1%85%A1%E1%86%BC%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%A1%E1%86%AD%E1%84%8B%E1%85%B3%E1%86%AB-%E1%84%87%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%E1%84%80%E1%85%B5-4%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%87%E1%85%AE--%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%86%E1%85%A1%E1%86%AF-%E1%84%92%E1%85%B5%E1%86%B7%E1%84%83%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%80%E1%85%B5-%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%A5%E1%84%8F%E1%85%A9%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5--%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE%E1%84%92%E1%85%AA-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9-%E1%84%82%E1%85%A1%E1%84%8B%E1%85%AA%E1%84%87%E1%85%AA/blt049f88b57f297e12",
-     "s": "Goal.com"
-    },
-    {
-     "t": "아스날의 5경기 무승부에 대해 너무 걱정하지 마세요",
-     "u": "https://ko.laodong.vn/bong-da-quoc-te/dung-qua-lo-cho-chuoi-5-tran-hoa-cua-arsenal-1812887.ldo",
-     "s": "Laodong.vn"
-    }
-   ],
-   "mark": "up",
-   "d": 1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "에인트호번 대 아틀레티코",
-   "traffic": "10000+",
-   "news": [
-    {
-     "t": "이강인, 챔피언스리그 PSV전 벤치 출발…시메오네 선발진 변화에 교체 출전 기대",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=851048",
-     "s": "제민일보"
-    },
-    {
-     "t": "'25세에 UCL 우승 2번' 이강인은 아직도 배고프다...1000일 넘게 무득점? PSV 상대로 득점 침묵 깰까",
-     "u": "https://www.mt.co.kr/sports/2026/12/09/202612081525775060O",
+     "t": "안세영이 직접 상대에게 물었다 \"어떻게 더 발전할 수 있을까\"... 웃음 터진 세계 5위 \"더 발전할 필요 없어\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/10/2026121004493512806",
      "s": "머니투데이"
     },
     {
-     "t": "‘1000일 이상 0골’ 韓 국가대표 이강인, 이젠 ‘무득점 탈출’ 절실···박지성 친정, PSV 상대로 마침표...",
-     "u": "https://sports.khan.co.kr/article/202612091730003",
-     "s": "스포츠경향"
+     "t": "12번째 우승 향해…",
+     "u": "https://www.donga.com/news/Sports/article/all/20261210/135172907/2",
+     "s": "동아일보"
     }
    ],
-   "mark": "up",
-   "d": 2,
+   "mark": "new",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
+   "kw": "실업급여",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "실업급여, 총액은 그대로인데 매달 받는 돈은 줄어든다",
+     "u": "https://www.youthassembly.kr/news/1066678",
+     "s": "유스연합"
+    },
+    {
+     "t": "실업급여 2027 하한액 하루 6만8480원, 상한액 6만8100원 또 넘었다…월 최소 205만원",
+     "u": "https://www.economicsignal.co.kr/news/articleView.html?idxno=2215",
+     "s": "경제시그널"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이민정",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성 [핫피플]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/MI2DSNDFMRSGMNBUMZRTONTDMQ/",
+     "s": "Chosunbiz"
+    },
+    {
+     "t": "‘300억 부동산’ 이민정 트리도 몸집만 하게, 크리스마스 설렘 “안 하려 했는데”",
+     "u": "https://m.newsen.com/news_view.php?uid=202612081717332110",
+     "s": "뉴스엔"
+    },
+    {
+     "t": "'이병헌♥' 이민정, 집이 얼마나 넓으면…대형 트리 들였다 \"안 하려고 했는데\" [★해시태그]",
+     "u": "https://www.xportsnews.com/article/2227087",
+     "s": "www.xportsnews.com"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "강진광주고속도로",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "강진군 92개 기관·단체, 고속도 개통·기본소득 논의",
+     "u": "https://www.newsis.com/view/NISX20261209_0003901608",
+     "s": "뉴시스"
+    },
+    {
+     "t": "강진군, 고속도로 '빨대효과' 선제 대응",
+     "u": "https://www.newspim.com/news/view/20261209000290",
+     "s": "뉴스핌"
+    },
+    {
+     "t": "강진군, 기관·사회단체 업무공유회…'강진 재도약' 공동 대응 - 보도자료 | 기사",
+     "u": "https://news.tf.co.kr/read/releasecopy/2398778.htm",
+     "s": "더팩트"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "챔피언스리그 경기",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[챔피언스리그] 싸우는 아테네-갈라타사라이 선수들",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3776734",
+     "s": "국제뉴스"
+    },
+    {
+     "t": "영상: 챔피언스 리그 경기에서 다이빙과 난투극 선동 혐의로 기소된 감독.",
+     "u": "https://www.vietnam.vn/ko/video-hlv-bi-to-an-va-cham-ngoi-au-da-tai-champions-league",
+     "s": "Vietnam.vn"
+    },
+    {
+     "t": "챔피언스 리그 경기에서 선수가 코치를 밀쳐 난투극이 벌어졌다.",
+     "u": "https://www.vietnam.vn/ko/cau-thu-xo-nga-huan-luyen-vien-man-au-da-xuat-hien-o-champions-league",
+     "s": "Vietnam.vn"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
    "kw": "아스널 대 레알 마드리드",
-   "traffic": "10000+",
+   "traffic": "",
    "news": [
     {
      "t": "“부정적 신호 없으면 뛴다”…아스널 원정 앞두고 음바페 출전 청신호",
@@ -5413,8 +5749,83 @@
      "s": "MHN스포츠"
     }
    ],
-   "mark": "up",
-   "d": 2,
+   "mark": "down",
+   "d": -2,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "챔스",
+   "traffic": "",
+   "news": [
+    {
+     "t": "바르샤의 티키타카, 라이프치히를 녹이다",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8734654",
+     "s": "KBS 뉴스"
+    },
+    {
+     "t": "‘홀란 잊게 한 결승골’…요즘 유럽축구는 ‘하피냐 시대’",
+     "u": "https://www.khan.co.kr/article/202612092019025",
+     "s": "경향신문"
+    },
+    {
+     "t": "분투한 시티, 캄 노우에서 바르셀로나에 석패",
+     "u": "https://kr.mancity.com/news/mens/barcelona-away-champions-league-match-report-december-2026-63932368",
+     "s": "Manchester City FC"
+    }
+   ],
+   "mark": "down",
+   "d": -6,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "에인트호번 대 아틀레티코",
+   "traffic": "",
+   "news": [
+    {
+     "t": "이강인, 챔피언스리그 PSV전 벤치 출발…시메오네 선발진 변화에 교체 출전 기대",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=851048",
+     "s": "제민일보"
+    },
+    {
+     "t": "'25세에 UCL 우승 2번' 이강인은 아직도 배고프다...1000일 넘게 무득점? PSV 상대로 득점 침묵 깰까",
+     "u": "https://www.mt.co.kr/sports/2026/12/09/202612081525775060O",
+     "s": "머니투데이"
+    },
+    {
+     "t": "‘1000일 이상 0골’ 韓 국가대표 이강인, 이젠 ‘무득점 탈출’ 절실···박지성 친정, PSV 상대로 마침표...",
+     "u": "https://sports.khan.co.kr/article/202612091730003",
+     "s": "스포츠경향"
+    }
+   ],
+   "mark": "down",
+   "d": -5,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "아스날",
+   "traffic": "",
+   "news": [
+    {
+     "t": "'과르디올라-클롭의 시대는 끝났다' 승점 69점이면 PL 우승 가능하다고? BBC가 조명한 아스날과 달라진 프리미어리그",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/07/GRTDGMJRMZTDAYTCMJRTQOJUGE/",
+     "s": "조선일보"
+    },
+    {
+     "t": "‘프리미어리그 챔피언 심상치 않은 분위기’ 무무무무, “정말 힘든 시기, 롤러코스터”-“축구화 신고 나와봐”",
+     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%91%E1%85%B3%E1%84%85%E1%85%B5%E1%84%86%E1%85%B5%E1%84%8B%E1%85%A5%E1%84%85%E1%85%B5%E1%84%80%E1%85%B3-%E1%84%8E%E1%85%A2%E1%86%B7%E1%84%91%E1%85%B5%E1%84%8B%E1%85%A5%E1%86%AB-%E1%84%89%E1%85%B5%E1%86%B7%E1%84%89%E1%85%A1%E1%86%BC%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%A1%E1%86%AD%E1%84%8B%E1%85%B3%E1%86%AB-%E1%84%87%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B1%E1%84%80%E1%85%B5-4%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A9%E1%86%A8-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%87%E1%85%AE--%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%86%E1%85%A1%E1%86%AF-%E1%84%92%E1%85%B5%E1%86%B7%E1%84%83%E1%85%B3%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%80%E1%85%B5-%E1%84%85%E1%85%A9%E1%86%AF%E1%84%85%E1%85%A5%E1%84%8F%E1%85%A9%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5--%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE%E1%84%92%E1%85%AA-%E1%84%89%E1%85%B5%E1%86%AB%E1%84%80%E1%85%A9-%E1%84%82%E1%85%A1%E1%84%8B%E1%85%AA%E1%84%87%E1%85%AA/blt049f88b57f297e12",
+     "s": "Goal.com"
+    },
+    {
+     "t": "아스날의 5경기 무승부에 대해 너무 걱정하지 마세요",
+     "u": "https://ko.laodong.vn/bong-da-quoc-te/dung-qua-lo-cho-chuoi-5-tran-hoa-cua-arsenal-1812887.ldo",
+     "s": "Laodong.vn"
+    }
+   ],
+   "mark": "down",
+   "d": -7,
    "sec": "스포츠",
    "sec2": []
   },
@@ -5439,134 +5850,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "챔피언스리그",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[챔피언스리그] 싸우는 아테네-갈라타사라이 선수들",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3776734",
-     "s": "국제뉴스"
-    },
-    {
-     "t": "영상: 챔피언스 리그 경기에서 다이빙과 난투극 선동 혐의로 기소된 감독.",
-     "u": "https://www.vietnam.vn/ko/video-hlv-bi-to-an-va-cham-ngoi-au-da-tai-champions-league",
-     "s": "Vietnam.vn"
-    },
-    {
-     "t": "챔피언스 리그 경기에서 선수가 코치를 밀쳐 난투극이 벌어졌다.",
-     "u": "https://www.vietnam.vn/ko/cau-thu-xo-nga-huan-luyen-vien-man-au-da-xuat-hien-o-champions-league",
-     "s": "Vietnam.vn"
-    }
-   ],
-   "mark": "down",
    "d": -5,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "리버풀 대 포르투",
-   "traffic": "",
-   "news": [
-    {
-     "t": "리버풀 vs FC 포르투 예측: 안필드에서 다시금 기쁨을 찾을 수 있을까?",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-liverpool-vs-fc-porto-tim-lai-niem-vui-o-anfield",
-     "s": "Vietnam.vn"
-    },
-    {
-     "t": "'첼시에 3골 얻어맞았는데 이번에는 황인범의 포르투다!'…리버풀 이라올라 감독도 경계 \"우리에게 큰 압박을 가할 것\"",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102021",
-     "s": "포포투"
-    },
-    {
-     "t": "경기 프리뷰: 리버풀 vs 포르투, 12월 10일 새벽 3시: \"콥\" 팬들이 선호하는 상대",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-liverpool-vs-porto-3h00-ngay-10-12-doi-thu-yeu-thich-cua-the-kop",
-     "s": "Vietnam.vn"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "강정안",
-   "traffic": "",
-   "news": [
-    {
-     "t": "강경준 성 안 따랐다...장신영 아들, 중앙대·동국대 합격증 '화제'",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/09/2026120920573255792",
-     "s": "머니투데이"
-    },
-    {
-     "t": "장신영 첫째 아들, 강경준 아닌 친부 성 따랐다…중앙대·동국대 동시 합격",
-     "u": "https://www.newsis.com/view/NISX20261209_0003902738",
-     "s": "뉴시스"
-    },
-    {
-     "t": "장신영 첫째 아들 정안 군, 중앙대·동국대 동시 합격 경사",
-     "u": "https://biz.heraldcorp.com/article/10964715",
-     "s": "헤럴드경제"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "금리",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[속보]美연준, 만장일치로 금리 0.25%p 인상…4.00~4.25%",
-     "u": "https://www.donga.com/news/Inter/article/all/20261210/135173664/1",
-     "s": "동아일보"
-    },
-    {
-     "t": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락",
-     "u": "https://www.ytn.co.kr/_cs/_ln_0104_202612100500425347_005.html",
-     "s": "YTN"
-    },
-    {
-     "t": "[속보]美연준의장 \"트럼프 메일 안받아…대통령과 좋은 관계\"",
-     "u": "https://www.mt.co.kr/world/2026/12/10/2026121004583620610",
-     "s": "머니투데이"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "테니스",
-   "traffic": "",
-   "news": [
-    {
-     "t": "2027 호주오픈 엔트리 발표. 男 톱100 중 99명, 女 톱100 중 97명 출전 명단에",
-     "u": "https://www.tennis.co.kr/news/articleView.html?idxno=54464",
-     "s": "테니스코리아"
-    },
-    {
-     "t": "2027년 호주 오픈은 수많은 세계적인 테니스 스타들을 한자리에 모을 것입니다.",
-     "u": "https://www.vietnam.vn/ko/australian-open-2027-quy-tu-dan-sao-quan-vot-the-gioi",
-     "s": "Vietnam.vn"
-    },
-    {
-     "t": "라두카누, 보호 랭킹으로 호주오픈 본선 명단 올라",
-     "u": "https://news.jkn.co.kr/post/1154608",
-     "s": "재경일보"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
