@@ -319,7 +319,9 @@ function drawBoard(){
     const add=(d,past)=>{const a=key(d.kw),b=W(d.kw).topic||"";if(seen.has(a)||(b&&seen.has("t:"+b)))return;if(past&&!W(d.kw).why)return;
       seen.add(a);if(b)seen.add("t:"+b);out.push(past?{...d,past:1,mark:"same"}:d)};
     cur.filter(x=>x.sec===s).forEach(x=>add(x,0));
-    for(const d of [...day].sort((a,b)=>a.best-b.best).concat(rec)){if(out.length>=10)break;if(d.sec===s)add(d,1)}
+    const all=[...day].sort((a,b)=>a.best-b.best).concat(rec);
+    for(const d of all){if(out.length>=10)break;if(d.sec===s)add(d,1)}
+    for(const d of all){if(out.length>=10)break;if((d.sec2||[]).includes(s))add(d,1)}  /* 그래도 모자라면 두 번째로 어울리는 분야인 것까지 */
     return out.slice(0,10)};
   const cnt={};SECS.slice(1).forEach(s=>cnt[s]=pool(s).length);
   $("#secs").innerHTML=SECS.filter(s=>s==="전체"||cnt[s]).map(s=>`<button role="tab" aria-selected="${s===SEC}" data-s="${s}">${s}${s!=="전체"?`<small>${cnt[s]}</small>`:""}</button>`).join("");

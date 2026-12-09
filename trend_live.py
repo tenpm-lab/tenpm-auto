@@ -95,6 +95,12 @@ def sector(kw, news):
     return best if sc[best] > 0 else "사회"
 
 
+def sector_more(kw, news, main):
+    """두 번째로 어울리는 분야들 (분야 탭 10개 채울 때 씀). 예: 공무원 시험 AI 부정행위 → 사회 + IT"""
+    titles = " ".join([kw] + [n.get("t", "") for n in news])
+    return [k for k, v in SEC_KW.items() if k != main and re.search(v, titles)]
+
+
 GNEWS = "https://news.google.com/rss/search?q={q}+when:1d&hl=ko&gl=KR&ceid=KR:ko"
 PR = re.compile(r"참가|참여|개최|협약|MOU|업무협약|기부|봉사|캠페인|이벤트|세미나|간담회|위촉|선정|기념|출범식|설명회|박람회|페스타|포토|화보")
 
@@ -561,8 +567,10 @@ def main():
         x["sec"] = sector(x["kw"], x.get("news", []))
     for d in day:
         d["sec"] = sector(d["kw"], d.get("news", []))
+        d["sec2"] = sector_more(d["kw"], d.get("news", []), d["sec"])
     for r_ in recent:
         r_["sec"] = sector(r_["kw"], r_.get("news", []))
+        r_["sec2"] = sector_more(r_["kw"], r_.get("news", []), r_["sec"])
     g = 0
     for d in day:  # 순위에서 빠진 오늘 검색어도 한 줄 설명 (구글 뉴스 더 받기는 한 번에 30개까지, 한 번 받은 건 다시 안 받음)
         w = why.get(d["kw"])
