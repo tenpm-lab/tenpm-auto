@@ -466,10 +466,22 @@ const TERM=["말","온라인","키워드"];
 const nb=t=>String(t||"").replace(/^[\(（][^\)）]*[\)）]\s*/,"").replace(/\s+[\(（][^\)）]*[\)）]/g,"").trim(); // 보기에선 괄호 설명 뺌
 // 보기 4개 = 정답 + 같은 글자로 시작하는 함정 3개 (words.json). 뜻은 짧게, 부연 설명 없이
 function buildQuiz(){
-  const nw=mix(WD.filter(x=>x.new)),old=mix(WD.filter(x=>!x.new));
-  const P=mix(nw.slice(0,4).concat(old.slice(0,10-Math.min(4,nw.length)))).slice(0,10);
-  return P.map(it=>({t:"name",it,q:`'${kn(it.name)}'`,s:"무슨 뜻일까요?",
-    o:mix([{id:it.id,l:nb(it.one)},...(it.trap||[]).slice(0,3).map((t,j)=>({id:"trap"+j,l:nb(t)}))]),a:it.id}));
+  // v3 (12/10): 분야마다 고르게(밈3·핫플2·콘텐츠2·분석2·+1), 요즘 것 4개 안팎, 문제 모양 2가지(단어→뜻 / 뜻→단어)
+  const ar=w=>AREA[w.cat]||"분석",used=new Set(),P=[];
+  const take=(a,n)=>{const pool=mix(WD.filter(w=>ar(w)===a&&!used.has(w.id)));const nw=pool.filter(w=>w.new),od=pool.filter(w=>!w.new);
+    const k=Math.min(nw.length,Math.ceil(n/2));for(const w of nw.slice(0,k).concat(od).slice(0,n)){used.add(w.id);P.push(w)}};
+  take("밈",3);take("핫플",2);take("콘텐츠",2);take("분석",2);
+  take(mix(["밈","핫플","콘텐츠","분석"])[0],1);
+  const Q=mix(P).slice(0,10);
+  return Q.map((it,i)=>{
+    const nm=kn(it.name);
+    const others=mix(WD.filter(w=>w.id!==it.id&&w.cat===it.cat&&!nb(it.one).includes(kn(w.name))));
+    const canB=others.length>=3&&!nb(it.one).includes(nm);
+    if(canB&&i%5>=3) // 10문제 중 4문제는 뜻→단어
+      return {t:"def",it,q:`'${nb(it.one)}'`,s:"이 뜻인 말은?",o:mix([{id:it.id,l:nm},...others.slice(0,3).map(w=>({id:"x"+w.id,l:kn(w.name)}))]),a:it.id};
+    return {t:"name",it,q:`'${nm}'`,s:"무슨 뜻일까요?",
+      o:mix([{id:it.id,l:nb(it.one)},...(it.trap||[]).slice(0,3).map((t,j)=>({id:"trap"+j,l:nb(t)}))]),a:it.id};
+  });
 }
 function quiz(){QOFF=false;QZ=buildQuiz();QR=[];qi=0;sc=0;AR={};TT=0;qn()}
 function qn(){
@@ -488,7 +500,7 @@ function qn(){
     $("#sheet").querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.id===Q.a)x.classList.add("ok")});
     if(b&&!ok)b.classList.add("no");
     const trap=b&&b.dataset.id.startsWith("trap");
-    $("#qwhy").innerHTML=`<div class="why2"><b>${ok?"정답!":!b?"시간 끝!":trap?"함정에 걸렸어요 😏":"아쉬워요"} '${esc(kn(Q.it.name))}' = ${esc(nb(Q.it.one))}</b>${Q.it.org?`<span class="org">${esc(Q.it.org)}</span>`:""}</div>
+    $("#qwhy").innerHTML=`<div class="why2"><b>${ok?"정답!":!b?"시간 끝!":trap?"함정에 걸렸어요 😏":"아쉬워요"} '${esc(kn(Q.it.name))}' = ${esc(nb(Q.it.one))}</b>${Q.it.org?`<span class="org">${esc(Q.it.org)}</span>`:""}${b&&!ok&&b.dataset.id.startsWith("x")?(w=>w?`<span class="org">고른 '${esc(kn(w.name))}'는 ${esc(nb(w.one))}</span>`:"")(WD.find(w=>"x"+w.id===b.dataset.id)):""}</div>
     <div class="acts"><button class="b1" id="qnext">${qi+1>=QZ.length?"결과 보기":"다음 문제"}</button></div>`;
     $("#qnext").onclick=()=>{qi++;qn()};$("#qnext").focus()};
   $("#sheet").querySelectorAll(".opt").forEach(b=>b.onclick=()=>done(b));
@@ -497,8 +509,8 @@ function qn(){
 function typeOf(){
   if(sc===QZ.length)return "perfect";
   if(sc<=3)return "low";
-  let best=null,bv=-1;for(const k of ["밈","핫플","콘텐츠","분석"]){const v=AR[k];if(!v)continue;const r=v[0]/v[1]+v[0]*.01;if(r>bv){bv=r;best=k}}
-  return sc>=7&&best?best:(best&&AR[best][0]/AR[best][1]===1?best:"mid");
+  let best=null,bv=-1;for(const k of ["밈","핫플","콘텐츠","분석"]){const v=AR[k];if(!v||v[1]<2)continue;const r=v[0]/v[1];if(r>bv||(r===bv&&v[1]>AR[best][1])){bv=r;best=k}}
+  return best&&bv>=.75?best:"mid";
 }
 function res(){
   clearTimeout(QT);QOFF=true;
