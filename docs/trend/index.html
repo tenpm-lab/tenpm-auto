@@ -443,7 +443,7 @@ async function share(text,url){
   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
   if(await copy(text+"\n"+url))toast("복사했어요. 붙여넣기 하세요");
 }
-function shareItem(id){const it=D.find(i=>i.id===id);share(`'${it.name}' 무슨 뜻인지 알아? ${it.one}`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html")}
+function shareItem(id){const it=D.find(i=>i.id===id);share(`이거 알아? 👀`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html")}
 
 // ===== 요즘력 테스트 v2: 10문제·15초·유형 결과·그림 저장 =====
 const kn=n=>n.split(/\s[\(（]/)[0];

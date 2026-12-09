@@ -16,6 +16,11 @@ BASE = "https://tenpm-lab.github.io/tenpm-auto/trend/"
 TAG = "실검이 돌아왔다. 뜻까지 알려주는 실검"
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
+# 12/9 사장님 "멘트가 좀 별로… 후킹되서 눌러보면 좋을듯" → 미리보기는 답을 숨기고 궁금하게
+OG_VER = "2"
+HOOK_IMG = "이게 무슨 뜻인지 알아? 눌러서 3초 만에 확인"
+HOOK_D = "아는 사람만 아는 요즘 그거. 눌러서 3초 만에 확인 👀"
+SHARE_T = "이거 알아? 👀"
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 FONT_R = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 ST = {"hot": "지금 뜸", "rising": "뜨는 중", "steady": "꾸준히 씀", "fading": "지난 유행"}
@@ -165,8 +170,8 @@ def page(it, related, has_og):
 <title>{e(title)} | {SITE}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
-<meta property="og:title" content="{e(k)} 뜻, 3초 정리">
-<meta property="og:description" content="{e(it['one'])}">
+<meta property="og:title" content="{e(k)}, 이거 뭔지 알아?">
+<meta property="og:description" content="{HOOK_D}">
 <meta property="og:type" content="article"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -187,7 +192,7 @@ def page(it, related, has_og):
 <footer>마지막 확인 {e(it.get('seen'))} · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
 <script>
-document.getElementById("sh").onclick=async()=>{{const u=location.href,t="'{e(k)}' 무슨 뜻인지 알아? {e(it['one'])}";
+document.getElementById("sh").onclick=async()=>{{const u=location.href,t="{SHARE_T}";
 if(navigator.share){{try{{await navigator.share({{text:t,url:u}});return}}catch(x){{if(x.name==="AbortError")return}}}}
 try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)}};
 </script></body></html>
@@ -200,6 +205,10 @@ def main():
     os.makedirs(os.path.join(ROOT, "w"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "og"), exist_ok=True)
     only_new = "--fast" in sys.argv
+    vf = os.path.join(ROOT, "og", ".ver")
+    if not os.path.exists(vf) or open(vf).read().strip() != OG_VER:
+        only_new = False  # 그림 모양이 바뀌면 전부 다시
+        open(vf, "w").write(OG_VER)
     og_image(os.path.join(ROOT, "og", "site.jpg"), "실검이 돌아왔다", "요즘 뜨는 말·장소·먹거리, 뜻까지 3초 정리", "")
     ids = set()
     for it in items:
@@ -207,7 +216,7 @@ def main():
         jp = os.path.join(ROOT, "og", f"{it['id']}.jpg")
         has = os.path.exists(jp)
         if not (only_new and has):
-            has = og_image(jp, key(it["name"]), it["one"], it["cat"]) or has
+            has = og_image(jp, key(it["name"]), HOOK_IMG, it["cat"]) or has
         same = sorted([x for x in items if x["cat"] == it["cat"] and x["id"] != it["id"]], key=lambda x: x.get("seen", ""), reverse=True)[:4]
         rest = sorted([x for x in items if x["cat"] != it["cat"]], key=lambda x: x.get("seen", ""), reverse=True)[:2]
         with open(os.path.join(ROOT, "w", f"{it['id']}.html"), "w", encoding="utf-8") as f:
