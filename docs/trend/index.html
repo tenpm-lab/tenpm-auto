@@ -295,9 +295,9 @@ body:has(.bg.on) .fab{display:none}
 
 <script>
 const CATS=["전체","말","온라인","먹거리","장소","볼거리","물건","키워드"];
-const ST={hot:"지금 뜸",rising:"뜨는 중",steady:"꾸준히 씀",fading:"지난 유행"};
+const ST={hot:"요즘 대세",rising:"떠오르는 중",steady:"꾸준히 씀",fading:"지난 유행"};
 const ORD={hot:0,rising:1,steady:2,fading:3};
-const GDESC={hot:"요즘 제일 많이 보이는 것",rising:"막 올라오는 중",steady:"유행 지나도 계속 쓰는 말",fading:"지나갔지만 알아두면 좋은 것"};
+const GDESC={hot:"요즘 제일 많이 보이는 것",rising:"이제 막 보이기 시작한 것",steady:"유행 지나도 계속 쓰는 말",fading:"지나갔지만 알아두면 좋은 것"};
 const LIM={hot:10,rising:8,steady:6,fading:5};let OPEN={},MODE="new";
 const WEEK=new Date(Date.now()-7*864e5).toISOString().slice(0,10);
 const TODAY=new Date(Date.now()+9*36e5).toISOString().slice(0,10);
@@ -396,7 +396,7 @@ function rows(){
     const sc=i=>(i.live?1000:0)+(eff(i)==="hot"?300:eff(i)==="rising"?100:0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
     const N=L.filter(i=>["hot","rising"].includes(eff(i)));
     const T=[...N].sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||"")).slice(0,10);
-    h+=`<li class="grp"><b>지금 제일 뜨는 것</b><small>TOP ${T.length}</small><em>실검·출처 많은 순</em></li>`;
+    h+=`<li class="grp"><b>요즘 대세</b><small>TOP ${T.length}</small><em>실검·출처 많은 순</em></li>`;
     h+=T.map((it,i)=>rowHTML(it,i+1)).join("");
     const box=(k,title,cnt,desc,inner)=>`<li class="fold"><button class="fh" data-k="${k}" aria-expanded="${!!OPEN[k]}"><b>${title}</b><small>${cnt}</small><em>${desc}</em><i>${OPEN[k]?"접기":"펼치기"}</i></button></li>`+(OPEN[k]?inner:"");
     const M=L.filter(i=>eff(i)!=="steady").sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));let mh="",cur="";

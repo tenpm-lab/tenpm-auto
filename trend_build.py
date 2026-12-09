@@ -23,7 +23,7 @@ HOOK_D = "아는 사람만 아는 요즘 그거. 눌러서 3초 만에 확인 �
 SHARE_T = "이거 알아? 👀"
 FONT = "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
 FONT_R = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
-ST = {"hot": "지금 뜸", "rising": "뜨는 중", "steady": "꾸준히 씀", "fading": "지난 유행"}
+ST = {"hot": "요즘 대세", "rising": "떠오르는 중", "steady": "꾸준히 씀", "fading": "지난 유행"}
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 
