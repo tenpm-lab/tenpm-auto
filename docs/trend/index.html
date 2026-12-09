@@ -199,7 +199,7 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
     <details class="day" id="day" hidden></details>
   </section>
 
-  <section class="daily" id="daily" aria-labelledby="dyh"></section>
+  <section id="daily" aria-labelledby="dyh"></section>
 
 
 
@@ -508,11 +508,8 @@ function tipForm(){
 
 // ===== 요즘력 퀴즈 카드 (매번 새 10문제) =====
 function drawCTA(){
-  const pool=WD.concat(D.filter(i=>i.one&&TERM.includes(i.cat)&&eff(i)!=="fading"));if(!pool.length){$("#daily").hidden=true;return}
-  const t=pool[Math.floor(Math.random()*pool.length)];let best=0;try{best=+localStorage.getItem("ddeum_best")||0}catch(e){}
-  $("#daily").innerHTML=`<div class="dh"><h2 id="dyh">나의 요즘력은?</h2><span class="no">10문제 · 매번 새 문제 · 함정 있음</span></div>
-  <p class="tw"><mark>${esc(kn(t.name))}</mark> 무슨 뜻인지 알아요?</p>
-  <div class="row"><button class="go" id="quizBtn">풀어보기</button><button class="sec" id="rankBtn">랭킹</button>${best?`<span class="meta2" style="margin:0">내 최고 ${best}점</span>`:""}</div>`;
+  $("#daily").innerHTML=`<div class="quiz"><strong id="dyh">나의 요즘력은?</strong>
+  <div class="qbtns"><button id="quizBtn">풀어보기</button><button id="rankBtn" class="rbtn">랭킹</button></div></div>`;
   $("#quizBtn").onclick=quiz;$("#rankBtn").onclick=()=>showRank("");
 }
 // ===== 의견 보내기 =====
