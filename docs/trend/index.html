@@ -148,9 +148,12 @@ footer{margin-top:34px;font-size:12px;color:var(--mute);line-height:1.8}
 .x{float:right;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:18px;cursor:pointer;line-height:1;color:var(--ink)}
 .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
 .sheet h3{font-family:var(--body);font-weight:800;font-size:28px;letter-spacing:-.6px;margin:4px 48px 10px 0;line-height:1.25;word-break:keep-all}
-.lede{font-size:17px;font-weight:700;line-height:1.5;margin:0 0 14px}
+.lede{font-size:18px;font-weight:800;line-height:1.55;margin:0 0 16px;word-break:keep-all}
+.why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:14px 16px;margin:6px 0 16px}
+.why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:6px}
+.why3 p{margin:0 0 8px;font-size:16px;line-height:1.7;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
 .ex{background:var(--paper);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:15px}
-.txt{font-size:15px;line-height:1.75;color:#33324a}
+.txt{font-size:16px;line-height:1.75;color:#33324a;word-break:keep-all}
 .boss{border-left:4px solid var(--hl);background:#FFFBEA;border-radius:0 12px 12px 0;padding:12px 14px;margin:16px 0;font-size:15px;line-height:1.6}
 .boss b{display:block;font-size:13px;margin-bottom:2px}
 .srcs{font-size:13px;color:var(--mute);line-height:2}
@@ -321,6 +324,8 @@ function openS(h){$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet
 function closeS(){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");if(location.hash)history.replaceState(null,"",location.pathname)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
+// 문장마다 한 줄씩 (가독성)
+const lines=t=>String(t||"").split(/(?<=[.!?])\s+/).filter(Boolean).map(x=>`<p>${esc(x)}</p>`).join("");
 function openItem(id){
   const it=D.find(i=>i.id===id);if(!it)return;
   history.replaceState(null,"","#"+id);
@@ -328,8 +333,7 @@ function openItem(id){
   <div class="meta">${esc(it.cat)} · ${ST[eff(it)]} · ${esc(it.since)}</div>
   <h3>${esc(it.name)}</h3><p class="lede">${esc(it.one)}</p>
   ${it.example?`<div class="ex">"${esc(it.example)}"</div>`:""}
-  <div class="txt">${esc(it.body)}</div>
-  <div class="boss"><b>부장님께 설명하면</b>${esc(it.boss)}</div>
+  <div class="why3"><b>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</b>${lines(it.body)}</div>
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
   <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
 }

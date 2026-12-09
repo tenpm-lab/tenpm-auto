@@ -102,6 +102,10 @@ def og_image(path, title, sub, chip):
     return True
 
 
+def lines(t):
+    import re as _re
+    return "".join(f"<p>{e(x)}</p>" for x in _re.split(r"(?<=[.!?])\s+", t or "") if x.strip())
+
 CSS = """:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
@@ -115,6 +119,9 @@ h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
 .ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
 .txt{font-size:16px;line-height:1.8;color:#33324a}
+.why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:16px 18px;margin:8px 0 18px}
+.why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:8px}
+.why3 p{margin:0 0 10px;font-size:17px;line-height:1.75;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
 .boss{border-left:4px solid var(--hl);background:#FFFBEA;border-radius:0 12px 12px 0;padding:12px 14px;margin:18px 0;font-size:16px;line-height:1.6}
 .boss b{display:block;font-size:13px;margin-bottom:2px}
 .srcs{font-size:13px;color:var(--mute);line-height:2}.srcs a{color:var(--ink);margin-right:12px;text-underline-offset:3px}
@@ -165,8 +172,7 @@ def page(it, related, has_og):
 <div class="meta">{e(it['cat'])} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
 <p class="lede">{e(it['one'])}</p>
-{ex}<p class="txt">{e(it['body'])}</p>
-<div class="boss"><b>부장님께 설명하면</b>{e(it['boss'])}</div>
+{ex}<div class="why3"><b>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</b>{lines(it['body'])}</div>
 <div class="srcs">출처 {srcs}</div>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">요즘 뜨는 거 더 보기</a></div>
 </article>
