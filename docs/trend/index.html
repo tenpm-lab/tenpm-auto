@@ -194,6 +194,7 @@ body:has(.bg.on) .fab{display:none}
 .ex{background:var(--paper);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:15px}
 .th{flex:none;width:56px;height:56px;border-radius:12px;overflow:hidden;background:var(--line)}.th img{width:100%;height:100%;object-fit:cover;display:block}
 .hero{display:block;margin:-4px 44px 6px 0;border-radius:16px;overflow:hidden;background:var(--line);height:min(52vw,280px)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cap{font-size:11.5px;color:var(--mute);margin:0 0 10px}
+.mini{margin:10px 0 0;padding:12px 15px;border-radius:12px;background:#F5F4FA;border:1.5px solid var(--line)}.mini b{display:block;font-size:12.5px;font-weight:800;color:var(--mute);margin-bottom:4px}.mini p{margin:0;font-size:15px;line-height:1.7;color:var(--ink);word-break:keep-all}.ex2 p{font-weight:700}
 .story{background:#FFF9DB;border-radius:14px;padding:14px 16px;margin:14px 0 10px}.story b{display:block;font-size:13px;color:#8a6d00;margin-bottom:6px}.story p{margin:0;font-size:15.5px;line-height:1.8;color:var(--ink);word-break:keep-all}
 .rxq{font-size:14px;font-weight:800;color:var(--ink);margin:16px 0 8px}.rx{display:flex;gap:6px}.rx button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 2px;font:700 13.5px/1.25 var(--body);color:var(--ink);cursor:pointer}.rx button small{display:block;color:var(--mute);font-size:12px}.rx button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}.rx button[aria-pressed=true] small{color:#fff}
 .more{font-size:13px;color:var(--mute);margin:14px 0 0}.more a{color:var(--ink);font-weight:700;text-decoration:underline;margin-left:10px}
@@ -463,8 +464,9 @@ function openItem(id){
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
   <div class="meta">${esc(it.cat)} · ${ST[eff(it)]} · ${esc(it.since)}</div>
   <h3>${esc(it.name)}</h3><p class="lede">${esc(it.one)}</p>
-  ${it.example?`<div class="ex">"${esc(it.example)}"</div>`:""}
   <div class="why3"><b>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</b>${lines(it.body)}</div>
+  ${it.org?`<div class="mini"><b>어디서 나온 말이냐면</b><p>${esc(it.org)}</p></div>`:""}
+  ${it.example?`<div class="mini ex2"><b>이렇게 써요</b><p>"${esc(it.example)}"</p></div>`:""}
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
   <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
 }

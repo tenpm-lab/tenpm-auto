@@ -126,6 +126,7 @@ h1{font-family:var(--body);font-weight:800;font-size:36px;letter-spacing:-.8px;l
 h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
 .ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
+.mini{margin:12px 0 0;padding:12px 15px;border-radius:12px;background:#fff;border:2px solid var(--line)}.mini b{display:block;font-size:12.5px;font-weight:800;color:var(--mute);margin-bottom:4px}.mini p{margin:0;font-size:15.5px;line-height:1.7;word-break:keep-all}.ex2 p{font-weight:700}
 .txt{font-size:16px;line-height:1.8;color:#33324a}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:16px 18px;margin:8px 0 18px}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:8px}
@@ -164,7 +165,9 @@ def page(it, related, has_og):
           "inDefinedTermSet": {"@type": "DefinedTermSet", "name": f"{SITE} 트렌드 사전", "url": BASE}, "url": url}
     srcs = " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["t"])}</a>' for s in it.get("src", []))
     rel = "".join(f'<li><a href="{e(r["id"])}.html"><b>{e(r["name"])}</b><small>{e(r["one"])}</small></a></li>' for r in related)
-    ex = f'<p class="ex">{e(it["example"])}</p>' if it.get("example") else ""
+    # 12/10 사장님 "유래가 뭔지도… 실 사례 예시도 하나정도씩"
+    ex = (f'<div class="mini"><b>어디서 나온 말이냐면</b><p>{e(it["org"])}</p></div>' if it.get("org") else "") + \
+         (f'<div class="mini ex2"><b>이렇게 써요</b><p>"{e(it["example"])}"</p></div>' if it.get("example") else "")
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -185,7 +188,8 @@ def page(it, related, has_og):
 <div class="meta">{e(it['cat'])} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
 <p class="lede">{e(it['one'])}</p>
-{ex}<div class="why3"><b>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</b>{lines(it['body'])}</div>
+<div class="why3"><b>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</b>{lines(it['body'])}</div>
+{ex}
 <div class="srcs">출처 {srcs}</div>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">요즘 뜨는 거 더 보기</a></div>
 </article>
