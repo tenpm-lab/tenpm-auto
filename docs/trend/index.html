@@ -185,7 +185,7 @@ body:has(.bg.on) .fab{display:none}
 .ft-sm{margin:0;font-size:12px;line-height:1.8;color:#8f8da6;word-break:keep-all}.ft-sm a{color:#cfcde0}
 .bg{position:fixed;inset:0;background:rgba(27,26,51,.45);display:none;align-items:flex-end;justify-content:center;z-index:50}
 .bg.on{display:flex}
-.sheet{background:#fff;width:100%;max-width:820px;max-height:88vh;overflow:auto;border-radius:24px 24px 0 0;padding:22px 20px calc(26px + env(safe-area-inset-bottom));border-top:2px solid var(--ink)}
+.sheet{background:#fff;width:100%;max-width:820px;max-height:88vh;max-height:calc(100dvh - 32px);overflow:auto;border-radius:24px 24px 0 0;padding:22px 20px calc(26px + env(safe-area-inset-bottom));border-top:2px solid var(--ink)}
 @media(min-width:820px){.bg{align-items:center}.sheet{border:2px solid var(--ink);border-radius:24px;box-shadow:8px 8px 0 var(--ink)}}
 .x{float:right;width:36px;height:36px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:18px;cursor:pointer;line-height:1;color:var(--ink)}
 .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
@@ -486,8 +486,11 @@ function rows(){
 // 12/10 사장님 "화면 뜬 상태에서 스크롤 하면 뒤에 화면이 움직이는데" → 창 열린 동안 뒤 화면 고정(아이폰은 body 를 제자리에 못 박음)
 let LOCKY=null;function lockBg(){if(LOCKY!==null)return;LOCKY=scrollY;const b=document.body.style;b.position="fixed";b.top=-LOCKY+"px";b.left="0";b.right="0";b.width="100%"}
 function unlockBg(){if(LOCKY===null)return;const b=document.body.style;b.position=b.top=b.left=b.right=b.width="";scrollTo(0,LOCKY);LOCKY=null}
-function openS(h){lockBg();$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus()}
-function closeS(){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(location.hash)history.replaceState(null,"",location.pathname)}
+/* 12/10 사장님 "뒤로가기 눌러도 안먹히네" → 창 열 때 기록 하나 쌓고, 뒤로가기는 창 닫기로 */
+let SHP=false;
+function openS(h){lockBg();if(!$("#bg").classList.contains("on")&&!SHP){try{history.pushState({ddsh:1},"");SHP=true}catch(e){}}$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus({preventScroll:true})}
+addEventListener("popstate",()=>{if(SHP){SHP=false;if($("#bg").classList.contains("on"))closeS(true)}});
+function closeS(pop){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 // 문장마다 한 줄씩 (가독성)
