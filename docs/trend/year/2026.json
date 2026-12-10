@@ -113,6 +113,17 @@
     "zeroclick"
    ],
    "type": "pred"
+  },
+  {
+   "id": "bknews",
+   "name": "부캉이 보도 (경향신문·한국경제·벤처스퀘어)",
+   "kind": "화제",
+   "u": "https://www.venturesquare.net/1118676/",
+   "words": [
+    "bukangi"
+   ],
+   "type": "media",
+   "plat": "bknews"
   }
  ],
  "pending": [
@@ -155,5 +166,11 @@
     "물건"
    ]
   }
- ]
+ ],
+ "bonus": {
+  "bukangi": {
+   "p": 2.0,
+   "why": "3주 만에 100만 명이 보러 감"
+  }
+ }
 }
