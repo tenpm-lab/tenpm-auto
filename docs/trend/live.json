@@ -308,7 +308,7 @@
   {
    "kw": "실버팰리스",
    "first": "02:30",
-   "last": "05:01",
+   "last": "05:02",
    "best": 1,
    "news": [
     {
@@ -336,7 +336,7 @@
   {
    "kw": "하포엘 베르셰바 대 유벤투스",
    "first": "04:31",
-   "last": "05:01",
+   "last": "05:02",
    "best": 1,
    "news": [
     {
@@ -364,7 +364,7 @@
   {
    "kw": "유로파리그",
    "first": "05:01",
-   "last": "05:01",
+   "last": "05:02",
    "best": 1,
    "news": [
     {
@@ -392,7 +392,7 @@
   {
    "kw": "오모니아 대 셀틱",
    "first": "05:01",
-   "last": "05:01",
+   "last": "05:02",
    "best": 2,
    "news": [
     {
@@ -420,7 +420,7 @@
   {
    "kw": "여객기",
    "first": "05:01",
-   "last": "05:01",
+   "last": "05:02",
    "best": 4,
    "news": [
     {
@@ -4139,6 +4139,38 @@
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIejaHJ56C7iKt1260cn4JPW4rAkwEzYrXAQhFmHuYdCVQJ16RnX46-IPQeOQ"
   },
+  "유로파리그": {
+   "why": "유로파 최다 우승 명장이 빌라와 2031년까지 파격 재계약을 맺었대요.",
+   "topic": "유로파 최다 우승 감독 재계약",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "우승",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://www.sportschosun.com/article/html/2026/12/10/2026121001000664700050721_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
+   "story": "유로파 최다 우승 명장인 우나이 에메리 감독이 애스턴 빌라와 2031년까지 파격 재계약을 맺었어요. 한때 이강인 영입을 원했던 감독이에요. AC 밀란과 선덜랜드의 유로파리그 맞대결도 앞두고 있어요.",
+   "sd": "2026-12-11",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0l66pn-yG4-QBQLa57FZuU8zBYr9R-pTtgfymSO1UpTJ4aim9kzoFjhPL8Cc"
+  },
+  "여객기": {
+   "why": "187명을 태운 진에어 여객기 상공에서 부장과 부기장이 물리적 충돌을 일으켰대요.",
+   "topic": "진에어 여객기 조종사 충돌",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/10/.cache/512/20261210580217.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261210580216",
+   "story": "승객 187명을 태운 진에어 여객기에서 착륙을 앞두고 기장과 부기장이 물리적 충돌을 일으켰어요. 타이완 타이베이를 출발해 김해국제공항으로 향하던 중 벌어진 일이에요. 항공사는 이들을 비행 배제 조치하고 조사에 착수했어요.",
+   "sd": "2026-12-11",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS56nYXnG3H8TjhpozO_Q537Shsp41_88QDrt_L03_TsC0fviFHUceBSj0t32g"
+  },
   "하포엘 베르셰바 대 유벤투스": {
    "why": "유벤투스가 원정 명단을 발표하고 유로파리그 중계가 예정되어 있어요.",
    "topic": "하포엘 베르셰바 유벤투스 경기",
@@ -4170,38 +4202,6 @@
    "sd": "2026-12-11",
    "st": 0,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfBF7PskKuCx2kgcTKw2eaaFJvC_C7JvLsbhkD6Sd7EL9vatsAizN8Vzw1Glw"
-  },
-  "여객기": {
-   "why": "187명을 태운 진에어 여객기 상공에서 부장과 부기장이 물리적 충돌을 일으켰대요.",
-   "topic": "진에어 여객기 조종사 충돌",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/10/.cache/512/20261210580217.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261210580216",
-   "story": "승객 187명을 태운 진에어 여객기에서 착륙을 앞두고 기장과 부기장이 물리적 충돌을 일으켰어요. 타이완 타이베이를 출발해 김해국제공항으로 향하던 중 벌어진 일이에요. 항공사는 이들을 비행 배제 조치하고 조사에 착수했어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS56nYXnG3H8TjhpozO_Q537Shsp41_88QDrt_L03_TsC0fviFHUceBSj0t32g"
-  },
-  "유로파리그": {
-   "why": "유로파 최다 우승 명장이 빌라와 2031년까지 파격 재계약을 맺었대요.",
-   "topic": "유로파 최다 우승 감독 재계약",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "우승",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://www.sportschosun.com/article/html/2026/12/10/2026121001000664700050721_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
-   "story": "유로파 최다 우승 명장인 우나이 에메리 감독이 애스턴 빌라와 2031년까지 파격 재계약을 맺었어요. 한때 이강인 영입을 원했던 감독이에요. AC 밀란과 선덜랜드의 유로파리그 맞대결도 앞두고 있어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0l66pn-yG4-QBQLa57FZuU8zBYr9R-pTtgfymSO1UpTJ4aim9kzoFjhPL8Cc"
   },
   "오모니아 대 셀틱": {
    "why": "오모니아 니코시아와 셀틱의 경기 전망 및 홈 이점이 분석되었대요.",
@@ -10169,7 +10169,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9JjVKN4ltfnrVv59ov7DfA7zpnQqABeY3KHQaZkUuNgVVlrtV1wueze1fWF0"
     }
    ],
-   "at": "2026-12-11 05:01",
+   "at": "2026-12-11 05:02",
    "sec": "IT",
    "sec2": []
   },
@@ -10195,7 +10195,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTznBQW1Vl_bAAMUcOyOiYCn5oQX1cVhDaYDnTb65JHen4wuEatoPiGU75wmQA"
     }
    ],
-   "at": "2026-12-11 05:01",
+   "at": "2026-12-11 05:02",
    "sec": "스포츠",
    "sec2": []
   },
@@ -10221,7 +10221,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
     }
    ],
-   "at": "2026-12-11 05:01",
+   "at": "2026-12-11 05:02",
    "sec": "스포츠",
    "sec2": []
   },
@@ -10247,7 +10247,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1vUSw8rb7xH90rTFH3O7jyxtATWIy4aVYwD_4UJHEdDSXXVqMG3Lc7pe6VeA"
     }
    ],
-   "at": "2026-12-11 05:01",
+   "at": "2026-12-11 05:02",
    "sec": "스포츠",
    "sec2": []
   },
@@ -10273,13 +10273,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDTavSr23xvQdaha8VkqMr-IwNSET5ndz-nvWqKgrKkwP4-1o6eGSUUfAeRQ"
     }
    ],
-   "at": "2026-12-11 05:01",
+   "at": "2026-12-11 05:02",
    "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-11 05:01",
+ "updated": "2026-12-11 05:02",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -10308,7 +10308,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -10336,7 +10336,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1vUSw8rb7xH90rTFH3O7jyxtATWIy4aVYwD_4UJHEdDSXXVqMG3Lc7pe6VeA"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -10364,8 +10364,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTznBQW1Vl_bAAMUcOyOiYCn5oQX1cVhDaYDnTb65JHen4wuEatoPiGU75wmQA"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -10392,7 +10392,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDTavSr23xvQdaha8VkqMr-IwNSET5ndz-nvWqKgrKkwP4-1o6eGSUUfAeRQ"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -10420,8 +10420,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9JjVKN4ltfnrVv59ov7DfA7zpnQqABeY3KHQaZkUuNgVVlrtV1wueze1fWF0"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": []
   },
@@ -10448,8 +10448,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzUU3fZchGBuPh83LTToGgOpH6GiKCO4_w8gK5U78AL5OwPv6nfGBWcQvzvwc"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -10478,8 +10478,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkcWLj3CELA2hceZ8thxjCDl6Btaz8dEkr5SCS-YA-Ri-sQrgg672wL58tyWM"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -10506,8 +10506,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRZU-MRNLtBowBLw2Don3Fe_QJF4Mt0yGk3xnn5G7FW3LU__pA3EeFQOS8abE"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": [
     "사회"
@@ -10536,8 +10536,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXojiq43lPz4w5CC7Dpi6JY-PptaUmXmW97peJXwahkIFPNvAj1yDeqYvKKZA"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "경제"
@@ -10566,8 +10566,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgfspDh2QAUAy-EvB5hDaE2wxubyMTmtC2iUZd3yqnfA0KpyEIheKlftJboV0"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
