@@ -395,6 +395,60 @@ def gemini_batch(rows):
     return {}
 
 
+STORY_PROMPT = """너는 한국 실검 사이트 '뚜둥'의 뉴스 정리 담당이야. 검색어마다 여러 언론사 기사 제목이 있어.
+이걸 읽고 30초 안에 읽히는 '무슨 일인지' 정리를 써. 사람들이 다른 사이트로 안 가도 알 수 있게.
+- 3~5문장, 전체 120~300자. 한 문장은 짧게(40자 안팎). 순서: 무슨 일 → 왜 화제 → 앞으로 볼 것(기사에 있을 때만).
+- 말투는 '~했어요 / ~래요 / ~예요'.
+- 기사 제목에 나온 사실만 써. 숫자·이름·날짜는 제목에 있는 것만. 짐작·평가·감정·비난은 쓰지 마.
+- 사람 이름이 나오면 기사에 나온 사실만, 기사에 없는 죄·사건·소문을 붙이지 마.
+- 기사들이 서로 다른 얘기면 '한 줄 설명'과 같은 얘기만 골라 써. 그래도 부족하면 빈 문자열.
+JSON 배열로만 답해: [{"kw":"검색어","story":"..."}]"""
+
+
+def gemini_story(rows):
+    """rows: [(kw, 한줄설명, [기사 제목 여러 개])] → {kw: story}. 12/10 사장님 "30초 정도로 기사를 재구성… 다른데로 유입을 뺏기는게 별로" """
+    if not GEM_KEYS or not rows:
+        return {}
+    body_txt = "\n\n".join(f"검색어: {kw}\n한 줄 설명: {wy}\n" + "\n".join("- " + t for t in ts[:20]) for kw, wy, ts in rows)
+    start = int(datetime.now().timestamp() // 1800 + 1) % len(GEM_KEYS)
+    for n in range(len(GEM_KEYS)):
+        key = GEM_KEYS[(start + n) % len(GEM_KEYS)]
+        model = gem_model(key)
+        if not model:
+            continue
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+            data=json.dumps({"contents": [{"parts": [{"text": STORY_PROMPT + "\n\n" + body_txt}]}],
+                             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode(),
+            headers={"Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                j = json.loads(r.read())
+            txt = j["candidates"][0]["content"]["parts"][0]["text"]
+            arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
+            print(f"30초 정리 {model}: {len(arr)}개")
+            return {str(a.get("kw", "")).strip(): re.sub(r"\s+", " ", str(a.get("story", ""))).strip() for a in arr if isinstance(a, dict)}
+        except urllib.error.HTTPError as e:
+            print("30초 정리 실패", e.code, "→ 다음 키")
+        except Exception as e:
+            print("30초 정리 실패", type(e).__name__, "→ 다음 키")
+    return {}
+
+
+def story_ok(story, titles):
+    """지어낸 숫자·영문이 없고 길이가 맞는지."""
+    src = norm(" ".join(titles))
+    if not (80 <= len(story) <= 360) or len(re.findall(r"[.!?]", story)) < 2:
+        return False
+    for tok in re.findall(r"\d[\d.,]*", story):
+        if norm(tok.rstrip(".,")) not in src:
+            return False
+    for tok in re.findall(r"[A-Za-z]{2,}", story):
+        if norm(tok) not in src:
+            return False
+    return True
+
+
 def ai_ok(kw, name, why, titles):
     """AI 가 지어낸 건 버림: 길이, 숫자·영문 이름이 기사에 있는지."""
     src = norm(" ".join(titles))
@@ -633,6 +687,30 @@ def main():
                     have.add(d["kw"])
             if drop:
                 print("믿기 어려워 뺀 검색어:", ", ".join(drop))
+        # 12/10 30초 정리: 지금 실검판에 떠 있고 AI 한 줄이 있는데 정리가 없는 것, 한 번에 10개까지 (두 번 실패하면 그만)
+        st_todo = [x for x in items if (why.get(x["kw"]) or {}).get("by") == "AI" and (not why[x["kw"]].get("story") or why[x["kw"]].get("sd") != today)
+                   and (why[x["kw"]].get("st", 0) < 2 or why[x["kw"]].get("sd") != today)][:10]
+        if st_todo:
+            rows = []
+            for x in st_todo:
+                ts = [clean(n["t"]) for n in x.get("news", [])]
+                ts += [clean(n["t"]) for n in more_news(x["kw"]) if clean(n["t"]) not in ts]
+                x["_ts"] = ts
+                rows.append((x["kw"], why[x["kw"]].get("why", ""), ts))
+            sts = gemini_story(rows)
+            for x in st_todo:
+                w = why[x["kw"]]
+                stv = sts.get(x["kw"], "")
+                if stv and story_ok(stv, x["_ts"]):
+                    w["story"], w["sd"], w["st"] = stv, today, 0
+                elif sts:
+                    if w.get("sd") != today:
+                        w.pop("story", None)
+                        w["st"] = 0
+                    w["st"] = w.get("st", 0) + 1
+                    w["sd"] = today
+                x.pop("_ts", None)
+            print("30초 정리:", sum(1 for x in st_todo if why[x["kw"]].get("story")), "/", len(st_todo))
         print("AI 이름 예:", " / ".join(f'{d["kw"]}→{why[d["kw"]].get("topic")}' for d in todo[:8] if why.get(d["kw"], {}).get("by") == "AI"))
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {

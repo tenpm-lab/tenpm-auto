@@ -7,6 +7,8 @@
  * GET  ?a=ideas      → '하는 중'·'반영함' 의견 30개 (연락처 없이) — 사이트 '반영된 의견' 목록
  * POST {kind:'tip', word, desc, link}         → 제보 저장 + 디스코드 알림
  * POST {kind:'idea', type, text, contact, ua} → 의견 저장 + 디스코드 알림
+ * GET  ?a=react&kw=검색어   → 오늘 그 실검 반응 수 [놀람, 웃김, 화남, 글쎄]
+ * POST {kind:'react', kw, r} → 반응 하나 더함 (12/10, '반응' 탭: 날짜·검색어·놀람·웃김·화남·글쎄)
  *
  * 디스코드 알림: 프로젝트 설정 → 스크립트 속성에 DISCORD_WEBHOOK = 웹후크 주소
  *   (주소는 여기 코드·저장소에 절대 적지 않음)
@@ -22,6 +24,19 @@ function sheet_(name, head) {
 const scores_ = () => sheet_('점수', ['시각', '닉네임', '점수', '유형', '평균초']);
 const tips_ = () => sheet_('제보', ['시각', '단어', '설명', '링크', '상태']);
 const ideas_ = () => sheet_('의견', ['시각', '종류', '내용', '연락처', '상태', '답변', '기기']);
+const reacts_ = () => sheet_('반응', ['날짜', '검색어', '놀람', '웃김', '화남', '글쎄']);
+const kday_ = () => Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM-dd');
+function rxRow_(kw, make) {
+  const s = reacts_(), d = kday_(), v = s.getDataRange().getValues();
+  for (let i = v.length - 1; i >= 1; i--) {
+    const dd = v[i][0] instanceof Date ? Utilities.formatDate(v[i][0], 'Asia/Seoul', 'yyyy-MM-dd') : String(v[i][0]);
+    if (dd !== d) break;   // 오늘 줄은 맨 아래에 모여 있음
+    if (v[i][1] === kw) return { s, row: i + 1, c: v[i].slice(2, 6).map(Number) };
+  }
+  if (!make) return { s, row: 0, c: [0, 0, 0, 0] };
+  s.appendRow(["'" + d, kw, 0, 0, 0, 0]);
+  return { s, row: s.getLastRow(), c: [0, 0, 0, 0] };
+}
 const KINDS = ['기능', '고쳐', '한마디'];
 const KNAME = { '기능': '💡 이런 기능 있으면', '고쳐': '🔧 고쳐주세요', '한마디': '💬 한마디' };
 
@@ -61,6 +76,10 @@ function doGet(e) {
     const v = ideas_().getDataRange().getValues().slice(1).filter(r => r[4] === '하는 중' || r[4] === '반영함');
     return out_({ ok: true, ideas: v.slice(-30).reverse().map(r => ({
       d: Utilities.formatDate(new Date(r[0]), 'Asia/Seoul', 'MM.dd'), k: r[1], x: r[2], st: r[4], re: r[5] })) });
+  }
+  if (a === 'react') {
+    const kw = clean_(e.parameter.kw, 40);
+    return out_({ ok: true, c: kw ? rxRow_(kw, false).c : [0, 0, 0, 0] });
   }
   if (a === 'tips') {
     const v = tips_().getDataRange().getValues().slice(1).slice(-50).reverse();
@@ -103,6 +122,15 @@ function doPost(e) {
       notify_('📮 **뚜둥 제보** — ' + w + (d ? '\n' + d : '') + (l ? '\n<' + l + '>' : ''));
       return out_({ ok: true });
     }
+    if (b.kind === 'react') {
+      const kw = clean_(b.kw, 40), r = Math.floor(Number(b.r));
+      if (!kw || !(r >= 0 && r <= 3)) return out_({ ok: false, m: '잘못된 반응' });
+      if (flood_('react', 3000)) return out_({ ok: false, m: '잠시 뒤에' });
+      const x = rxRow_(kw, true);
+      x.c[r] += 1;
+      x.s.getRange(x.row, 3 + r).setValue(x.c[r]);
+      return out_({ ok: true, c: x.c });
+    }
     if (b.kind === 'idea') {
       const k = KINDS.indexOf(b.type) >= 0 ? b.type : '한마디';
       const x = clean_(b.text, 500), c = clean_(b.contact, 100), ua = clean_(b.ua, 120);
@@ -117,7 +145,7 @@ function doPost(e) {
 }
 
 /** 처음 한 번 실행해서 탭을 만들고 권한을 허락받는 용도 */
-function setup() { scores_(); tips_(); ideas_(); }
+function setup() { scores_(); tips_(); ideas_(); reacts_(); }
 
 /** 디스코드 알림 시험 — 웹후크 넣은 뒤 한 번 실행 (외부 연결 권한도 이때 허락) */
 function testNotify() { notify_('✅ 뚜둥 알림 연결됐어요. 앞으로 의견·제보가 오면 여기로 와요.'); }

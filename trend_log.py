@@ -96,8 +96,9 @@ def day_page(d, rows, prev_d, next_d):
         ns = ns[:1]  # 12/10 동기들 피드백 "뉴스 기사는 1개면 충분"
         news = "".join(f'<a href="{e(n["u"])}" target="_blank" rel="noopener nofollow"><span>{e(re.sub(r"^\[[^]]{1,6}\]\s*", "", n.get("t", "")))}</span><small>{e(n.get("s", ""))}</small></a>' for n in ns)
         more = (f'<div class="dt"><div class="chips"><span>{e(r.get("sec") or "사회")}</span><span>그날 최고 {r["best"]}위</span><span>{tm}</span></div>'
+                + (f'<p class="st" style="margin:10px 0;padding:12px 14px;background:#FFF9DB;border-radius:12px;font-size:15px;line-height:1.75">{e(r["story"])}</p>' if r.get("story") else "")
                 + (f'<div class="src">{news}</div>' if news else "")
-                + f'<a class="nv" href="https://search.naver.com/search.naver?query={e(r["kw"])}" target="_blank" rel="noopener">네이버에서 더 찾아보기 ›</a></div>')
+                + '</div>')  # 12/10 사장님 "괜히 네이버로 유도하고 이런게.." → 네이버 링크 뺌
         li.append(f'<li class="{"t" if i < 3 else ""}"><details><summary><span class="rn">{i + 1}</span><span class="kw">{e(r.get("topic") or r["kw"])}</span>{w}</summary>{more}</details></li>')
     nav = (f'<a href="{prev_d}.html">← {kday(prev_d)}</a>' if prev_d else "<span></span>") + \
           (f'<a href="{next_d}.html">{kday(next_d)} →</a>' if next_d else '<a href="../">오늘 실검 →</a>')
@@ -144,7 +145,8 @@ def main():
         why = live.get("why", {})
         rows = [{"kw": x["kw"], "best": x.get("best", 99), "first": x.get("first", ""), "last": x.get("last", x.get("first", "")),
                  "sec": x.get("sec", ""), "why": (why.get(x["kw"]) or {}).get("why", ""), "ev": (why.get(x["kw"]) or {}).get("ev", ""),
-                 "topic": (why.get(x["kw"]) or {}).get("topic", ""), "news": match_news(x["kw"], x.get("news") or [])[:3]}
+                 "topic": (why.get(x["kw"]) or {}).get("topic", ""),
+                 "story": (why.get(x["kw"]) or {}).get("story", "") if (why.get(x["kw"]) or {}).get("sd") == d else "", "news": match_news(x["kw"], x.get("news") or [])[:3]}
                 for x in live["day"]
                 if not ((why.get(x["kw"]) or {}).get("by") != "AI" and (why.get(x["kw"]) or {}).get("ai", 0) >= 1)]  # AI 검사에서 떨어진 건 기록장에서도 뺌
         rows.sort(key=lambda r: (r["best"], r["first"]))
