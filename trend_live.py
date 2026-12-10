@@ -4,6 +4,7 @@
 출처: 구글 트렌드 한국 급상승 검색어 RSS (공개, 키 필요 없음).
 이전 순위와 비교해서 NEW / 상승 표시를 붙인다.
 """
+from html import unescape
 import json
 import os
 import re
@@ -45,7 +46,11 @@ def parse(raw):
         for n in items[:3]:
             t, u, s = text(n, "ht:news_item_title"), text(n, "ht:news_item_url"), text(n, "ht:news_item_source")
             if t and u.startswith("http"):
-                news.append({"t": t, "u": u, "s": s})
+                nw = {"t": t, "u": u, "s": s}
+                pic = text(n, "ht:news_item_picture")   # 12/10 사장님 "사진이 있으면 좋을것 같다는데" — 구글 트렌드가 붙인 기사 사진
+                if pic.startswith("http"):
+                    nw["p"] = pic
+                news.append(nw)
         if not news:
             continue  # 한국 기사 없는 건 왜 떴는지 몰라서 뺌
         out.append({"kw": kw, "traffic": text(it, "ht:approx_traffic"), "news": news})
@@ -395,9 +400,33 @@ def gemini_batch(rows):
     return {}
 
 
+def page_meta(url):
+    """기사 페이지에서 요약(og:description)과 대표 사진(og:image)만 읽음. 실패하면 빈 값."""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; ttudung-bot)"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            raw = r.read(300000)
+        html = raw.decode("utf-8", "ignore")
+        if "charset=euc-kr" in html[:3000].lower():
+            html = raw.decode("euc-kr", "ignore")
+        def meta(*names):
+            for nm in names:
+                m = re.search(r'<meta[^>]+(?:property|name)=["\']' + re.escape(nm) + r'["\'][^>]*content=["\']([^"\']+)', html, re.I) \
+                    or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]*(?:property|name)=["\']' + re.escape(nm) + r'["\']', html, re.I)
+                if m:
+                    return unescape(m.group(1)).strip()
+            return ""
+        img = meta("og:image", "twitter:image")
+        if img.startswith("//"):
+            img = "https:" + img
+        return {"d": re.sub(r"\s+", " ", meta("og:description", "description"))[:400], "img": img if img.startswith("https://") else ""}
+    except Exception:
+        return {"d": "", "img": ""}
+
+
 STORY_PROMPT = """너는 한국 실검 사이트 '뚜둥'의 뉴스 정리 담당이야. 검색어마다 여러 언론사 기사 제목이 있어.
-이걸 읽고 30초 안에 읽히는 '무슨 일인지' 정리를 써. 사람들이 다른 사이트로 안 가도 알 수 있게.
-- 3~5문장, 전체 120~300자. 한 문장은 짧게(40자 안팎). 순서: 무슨 일 → 왜 화제 → 앞으로 볼 것(기사에 있을 때만).
+(기사 요약문이 같이 있으면 그것도 써.) 이걸 읽고 30초 안에 읽히는 '무슨 일인지' 정리를 써. 사람들이 다른 사이트로 안 가도 알 수 있게.
+- 3~5문장, 전체 150~300자(재료가 적으면 최소 3문장). 한 문장은 짧게(40자 안팎). 순서: 무슨 일 → 왜 화제 → 앞으로 볼 것(기사에 있을 때만).
 - 말투는 '~했어요 / ~래요 / ~예요'.
 - 기사 제목에 나온 사실만 써. 숫자·이름·날짜는 제목에 있는 것만. 짐작·평가·감정·비난은 쓰지 마.
 - 사람 이름이 나오면 기사에 나온 사실만, 기사에 없는 죄·사건·소문을 붙이지 마.
@@ -439,7 +468,7 @@ def gemini_story(rows):
 def story_ok(story, titles):
     """지어낸 숫자·영문이 없고 길이가 맞는지."""
     src = norm(" ".join(titles))
-    if not (80 <= len(story) <= 360) or len(re.findall(r"[.!?]", story)) < 2:
+    if not (45 <= len(story) <= 380) or len(re.findall(r"[.!?]", story)) < 2:
         return False
     for tok in re.findall(r"\d[\d.,]*", story):
         if norm(tok.rstrip(".,")) not in src:
@@ -695,6 +724,14 @@ def main():
             rows = []
             for x in st_todo:
                 ts = [clean(n["t"]) for n in x.get("news", [])]
+                # 12/10 사장님 "30초 분량의 기사 재구성이 안되어 있네" → 제목만으론 짧아서 기사 요약문(og:description)도 재료로, 대표 사진도 같이
+                w0 = why[x["kw"]]
+                for n in x.get("news", [])[:3]:
+                    m = page_meta(n["u"])
+                    if m["d"]:
+                        ts.append(clean(m["d"]))
+                    if m["img"] and not w0.get("img"):
+                        w0["img"], w0["imgs"], w0["imgu"] = m["img"], n.get("s", ""), n["u"]
                 ts += [clean(n["t"]) for n in more_news(x["kw"]) if clean(n["t"]) not in ts]
                 x["_ts"] = ts
                 rows.append((x["kw"], why[x["kw"]].get("why", ""), ts))
@@ -714,6 +751,14 @@ def main():
                     w["sd"] = today
                 x.pop("_ts", None)
             print("30초 정리:", sum(1 for x in st_todo if why[x["kw"]].get("story")), "/", len(st_todo))
+        for x in items[:10]:   # 30초 정리를 안 거친 검색어도 대표 사진은 한 번 찾아봄
+            w = why.get(x["kw"])
+            if w and not w.get("img") and not w.get("imgt") and x.get("news"):
+                n = x["news"][0]
+                m = page_meta(n["u"])
+                w["imgt"] = 1
+                if m["img"]:
+                    w["img"], w["imgs"], w["imgu"] = m["img"], n.get("s", ""), n["u"]
         print("AI 이름 예:", " / ".join(f'{d["kw"]}→{why[d["kw"]].get("topic")}' for d in todo[:8] if why.get(d["kw"], {}).get("by") == "AI"))
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {

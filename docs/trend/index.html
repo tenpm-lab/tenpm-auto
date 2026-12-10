@@ -192,6 +192,8 @@ body:has(.bg.on) .fab{display:none}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:6px}
 .why3 p{margin:0 0 8px;font-size:16px;line-height:1.7;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
 .ex{background:var(--paper);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:15px}
+.th{flex:none;width:56px;height:56px;border-radius:12px;overflow:hidden;background:var(--line)}.th img{width:100%;height:100%;object-fit:cover;display:block}
+.hero{display:block;margin:-4px 44px 6px 0;border-radius:16px;overflow:hidden;background:var(--line);aspect-ratio:16/9;max-height:260px}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cap{font-size:11.5px;color:var(--mute);margin:0 0 10px}
 .story{background:#FFF9DB;border-radius:14px;padding:14px 16px;margin:14px 0 10px}.story b{display:block;font-size:13px;color:#8a6d00;margin-bottom:6px}.story p{margin:0;font-size:15.5px;line-height:1.8;color:var(--ink);word-break:keep-all}
 .rxq{font-size:14px;font-weight:800;color:var(--ink);margin:16px 0 8px}.rx{display:flex;gap:6px}.rx button{flex:1;border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 2px;font:700 13.5px/1.25 var(--body);color:var(--ink);cursor:pointer}.rx button small{display:block;color:var(--mute);font-size:12px;margin-top:3px;min-height:15px}.rx button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}.rx button[aria-pressed=true] small{color:#fff}
 .more{font-size:13px;color:var(--mute);margin:14px 0 0}.more a{color:var(--ink);font-weight:700;text-decoration:underline;margin-left:10px}
@@ -317,6 +319,9 @@ function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clea
 
 const numb=t=>t;  /* 12/9 사장님: 숫자·금액 강조 없앰 */
 const W=k=>(LIVE&&LIVE.why&&LIVE.why[k])||{};
+/* 12/10 사장님(동기들) "사진이 안보여서 낚시성이 부족" → 구글 트렌드 기사 사진(작은 것) 먼저, 없으면 기사 대표 사진 */
+const PIC=(x,big)=>{const n=(x.news||[]).find(n=>n.p);return big?(W(x.kw).img||(n&&n.p)||""):((n&&n.p)||W(x.kw).img||"")};
+const IMG=(u,c)=>u?`<span class="${c}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`:"";
 let SEC="전체";
 const SECS=["전체","연예","스포츠","정치","경제","사회","IT","생활"];
 function drawBoard(){
@@ -346,7 +351,7 @@ function drawBoard(){
   const mk=x=>x.mark==="new"?`<span class="mk new">NEW</span>`:
     x.mark==="up"?`<span class="mk up">▲${x.d||""}</span>`:
     x.mark==="down"?`<span class="mk down">▼${x.d?-x.d:""}</span>`:`<span class="mk same">–</span>`;
-  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span><span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
+  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span>${IMG(PIC(x),"th")}<span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
   r.querySelectorAll("li[data-i]").forEach(li=>{const x=L[+li.dataset.i];
     const go=()=>x.past?openLive(-1,{kw:x.kw,news:x.news||[],traffic:"",best:x.best||"-",first:x.first||(x.at||"").slice(11),sec:x.sec}):openLive(x.rank-1);
     li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
@@ -368,18 +373,17 @@ function openLive(i,dx){
   const clip=t=>t.replace(/^\[[^\]]{1,6}\]\s*/,"");
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
   <div class="meta">${x.sec?`${esc(x.sec)} · `:""}${dx?`오늘 ${esc(dx.first)}에 처음 등장 · 최고 ${dx.best}위`:`검색 급상승 ${i+1}위${x.d>0?` · ${x.d}계단 올라옴`:x.d<0?` · ${-x.d}계단 내려감`:""}`}${x.traffic?` · 검색 ${esc(x.traffic)}`:""}</div>
+  ${IMG(PIC(x,1),"hero")}${PIC(x,1)?`<div class="cap">사진 ${esc(W(x.kw).img?W(x.kw).imgs||"":(((x.news||[]).find(n=>n.p)||{}).s)||"")}</div>`:""}
   <h3>${esc(W(x.kw).topic||x.kw)}</h3>
   ${W(x.kw).why?`<p class="why">${numb(esc(W(x.kw).why))}</p>`:""}
   ${mine?`<p class="lede">요즘 탭에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
   ${W(x.kw).story?`<div class="story"><b>30초 정리</b><p>${esc(W(x.kw).story)}</p></div>`:""}
   ${kn2.length?`<div class="src">${kn2.map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener"><span>${esc(clip(n.t))}</span><small>${esc(n.s)}</small></a>`).join("")}</div>`:(W(x.kw).story?"":`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`)}
   <div class="rxw" id="rxw" hidden><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
-  <p class="more">다른 곳 반응 ${COMM.map(c=>`<a href="${c[1](x.kw)}" target="_blank" rel="noopener nofollow">${c[0]}</a>`).join("")}</p>
   <div class="acts"><button class="b2" onclick="closeS()">닫기</button></div>`);
   loadRx(x.kw);
 }
-/* 12/10 사장님 동기들 피드백 → 커뮤니티 글을 긁어 요약하진 않고(약관·명예훼손 위험) 바로가기만, 대신 뚜둥 안 반응 투표 */
-const COMM=[["디시",k=>"https://search.dcinside.com/combine/q/"+encodeURIComponent(k).replace(/%/g,".")],["에펨",k=>"https://www.fmkorea.com/search.php?act=IS&is_keyword="+encodeURIComponent(k)],["X",k=>"https://x.com/search?q="+encodeURIComponent(k)],["유튜브",k=>"https://www.youtube.com/results?search_query="+encodeURIComponent(k)]];
+/* 12/10 커뮤니티 글은 긁지 않고(약관·명예훼손 위험), 바로가기도 뺌(사장님 "유입을 뺏기잖아") → 뚜둥 안 반응 투표 */
 const RX=[["😮","놀람"],["🤣","웃김"],["😡","화남"],["🤔","글쎄"]];
 function rxKey(kw){return "ddeum_rx_"+(LIVE.date||"")+"_"+kw}
 function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=localStorage.getItem(rxKey(kw))}catch(e){}
