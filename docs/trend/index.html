@@ -194,8 +194,10 @@ body:has(.bg.on) .fab{display:none}
 .ex{background:var(--paper);border-radius:12px;padding:10px 14px;margin:0 0 14px;font-size:15px}
 .th{flex:none;width:56px;height:56px;border-radius:12px;overflow:hidden;background:var(--line)}.th img{width:100%;height:100%;object-fit:cover;display:block}
 .hero{display:block;margin:-4px 44px 6px 0;border-radius:16px;overflow:hidden;background:var(--line);height:min(52vw,280px)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cap{font-size:11.5px;color:var(--mute);margin:0 0 10px}
-.mini{margin:16px 0 0;display:flex;gap:12px;align-items:flex-start}.mini b{flex:none;font-size:12px;font-weight:800;color:var(--ddeum);border:1.5px solid var(--ddeum);border-radius:999px;padding:3px 9px;margin-top:2px;white-space:nowrap}.mini p{margin:0;font-size:15px;line-height:1.7;color:#33324a;word-break:keep-all}
-.ex2{display:block}.ex2 b{display:inline-block;margin:0 0 8px;color:var(--ink);border-color:var(--ink)}.ex2 p{display:inline-block;max-width:92%;background:var(--ink);color:#fff;font-weight:700;border-radius:18px 18px 18px 4px;padding:11px 16px;line-height:1.55;margin-bottom:12px}
+.why3+.why3{margin-top:-6px}
+.why3.og{background:#FFF1F5;border-left-color:var(--ddeum)}.why3.og b{color:#C2185B}
+.why3.us{background:#F1F0F8;border-left-color:var(--ink)}.why3.us b{color:var(--ink)}
+.why3 .say{display:inline-block;background:#fff;border:1.5px solid #D9D7E8;border-radius:16px 16px 16px 4px;padding:9px 14px;font-weight:700;line-height:1.55}
 .story{background:#FFF9DB;border-radius:14px;padding:14px 16px;margin:14px 0 10px}.story b{display:block;font-size:13px;color:#8a6d00;margin-bottom:6px}.story p{margin:0;font-size:15.5px;line-height:1.8;color:var(--ink);word-break:keep-all}
 .rxq{font-size:14px;font-weight:800;color:var(--ink);margin:16px 0 8px}.rx{display:flex;gap:6px}.rx button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 2px;font:700 13.5px/1.25 var(--body);color:var(--ink);cursor:pointer}.rx button small{display:block;color:var(--mute);font-size:12px}.rx button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}.rx button[aria-pressed=true] small{color:#fff}
 .more{font-size:13px;color:var(--mute);margin:14px 0 0}.more a{color:var(--ink);font-weight:700;text-decoration:underline;margin-left:10px}
@@ -395,10 +397,10 @@ function openLive(i,dx){
 const RX=[["😮","놀람"],["🤣","웃김"],["😡","화남"],["🤔","글쎄"]];
 function rxKey(kw){return "ddeum_rx_"+(LIVE.date||"")+"_"+kw}
 function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=localStorage.getItem(rxKey(kw))}catch(e){}
-  c=c||[0,0,0,0];const tot=c.reduce((a,b)=>a+b,0);
+  const fresh=!!c;c=c||[0,0,0,0];const tot=c.reduce((a,b)=>a+b,0);
   /* 12/10 사장님 "다시 취소가 안되네, 다른거 누르는거도 안되고" → 같은 걸 다시 누르면 취소, 다른 걸 누르면 바꿈 */
   box.innerHTML=RX.map((r,i)=>`<button data-i="${i}" aria-pressed="${mine==i}"><span>${r[0]} ${r[1]}</span>${mine!==null&&tot?`<small>${Math.round(c[i]/tot*100)}%</small>`:""}</button>`).join("");
-  $("#rxw").hidden=false;RXC[kw]=c;try{localStorage.setItem(rxKey(kw)+"_c",JSON.stringify(c))}catch(e){}
+  $("#rxw").hidden=false;if(fresh)RXC[kw]=c;if(fresh)try{localStorage.setItem(rxKey(kw)+"_c",JSON.stringify(c))}catch(e){}
   box.querySelectorAll("button").forEach(b=>b.onclick=async()=>{const i=+b.dataset.i,prev=mine===null?-1:+mine,next=prev===i?-1:i;
     try{next<0?localStorage.removeItem(rxKey(kw)):localStorage.setItem(rxKey(kw),next)}catch(e){}
     const c2=c.slice();if(prev>=0&&c2[prev]>0)c2[prev]--;if(next>=0)c2[next]++;drawRx(kw,c2);
@@ -408,9 +410,8 @@ function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=l
       if(r.ok&&r.c&&RXS[kw]===my&&$("#rx"))drawRx(kw,r.c)}catch(e){}});});
 }
 const RXC={},RXS={},RXQ={};
-async function loadRx(kw){/* 12/10 사장님 "처음 새로고침하고 들어가면 100%가 안뜨네" → 마지막으로 본 숫자를 폰에 기억해 두고 바로 보여줌 */
+async function loadRx(kw){/* 12/10 사장님 "처음 새로고침하고 들어가면 100%가 안뜨네" → 마지막으로 본 숫자를 먼저 보여주고 최신 숫자가 오면 바꿈. 처음 보는 실검은 내가 누른 것만 표시(가짜 100% 없음) */
   let c0=RXC[kw];if(!c0){try{c0=JSON.parse(localStorage.getItem(rxKey(kw)+"_c")||"null")}catch(e){}}
-  if(!c0){let m=null;try{m=localStorage.getItem(rxKey(kw))}catch(e){}c0=[0,0,0,0];if(m!==null)c0[+m]=1}
   drawRx(kw,c0);const s0=RXS[kw]||0;try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c)&&(RXS[kw]||0)===s0&&!RXQ[kw+"_busy"])drawRx(kw,r.c)}catch(e){}}
 
 document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{MODE=b.dataset.m;OPEN={};document.querySelectorAll(".sort button").forEach(x=>x.setAttribute("aria-pressed",x===b));rows()});
@@ -426,6 +427,7 @@ function hit(it){
   return true;
 }
 function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(LBL(it))}</span><span class="one">${esc(it.one)}</span></li>`}
+const MORE={};
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
@@ -433,21 +435,17 @@ function rows(){
   let h="";
   if(kw){h=L.map(it=>rowHTML(it)).join("")}
   else if(MODE==="new"){
-    // 12/9 사장님 "신뢰도 높은 제일 뜨는것들이 쭉 나오고, 월별은 그 아래에 별도 정리나 클릭해서 열어볼수 있게"
-    // TOP 10 = 실검에 오른 것 → 지금 뜸 → 출처 많은 것 → 최근 확인 순
-    const sc=i=>(i.live?1000:0)+(eff(i)==="hot"?300:eff(i)==="rising"?100:0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
-    const N=L.filter(i=>["hot","rising"].includes(eff(i)));
-    const T=[...N].sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||"")).slice(0,10);
-    h+=`<li class="grp"><b>요즘 대세</b><small>TOP ${T.length}</small><em>실검·출처 많은 순</em></li>`;
-    h+=T.map((it,i)=>rowHTML(it,i+1)).join("");
+    // 12/10 사장님 "TOP 10 아래에서 더보기로 10개씩" — 대세 순서 그대로 쭉, 지난 유행은 맨 뒤로
+    const sc=i=>(i.live?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
+    const A=[...L].sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||""));
+    const mk=SET+"|"+cat,n=Math.min(MORE[mk]||10,A.length);
+    h+=`<li class="grp"><b>요즘 대세</b><small>${n<A.length?"TOP "+n:"전체 "+n}</small><em>실검·출처 많은 순</em></li>`;
+    h+=A.slice(0,n).map((it,i)=>rowHTML(it,i+1)).join("");
+    if(n<A.length)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-mk="${esc(mk)}">${Math.min(10,A.length-n)}개 더 보기 <small>(${n}/${A.length})</small></button></li>`;
     const box=(k,title,cnt,desc,inner)=>`<li class="fold"><button class="fh" data-k="${k}" aria-expanded="${!!OPEN[k]}"><b>${title}</b><small>${cnt}</small><em>${desc}</em><i>${OPEN[k]?"접기":"펼치기"}</i></button></li>`+(OPEN[k]?inner:"");
     const M=L.filter(i=>eff(i)!=="steady").sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));let mh="",cur="";
     for(const it of M){const m=mon(it.seen||"2026-01");if(m!==cur){cur=m;mh+=`<li class="grp sub"><b>${m}</b></li>`}mh+=rowHTML(it)}
-    h+=box("mon","월별로 보기",M.length,"올해 1월부터 달마다",mh);
-    for(const st of ["steady","fading"]){
-      const G=L.filter(i=>eff(i)===st).sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));if(!G.length)continue;
-      h+=box(st,st==="fading"?"지난 유행":"꾸준히 쓰는 말",G.length,GDESC[st],G.map(it=>rowHTML(it)).join(""));
-    }
+    h+=box("mon","월별로 보기",M.length,"달마다 뜬 순서",mh);
   }
   else{
     for(const st of ["hot","rising","steady","fading"]){
@@ -460,7 +458,7 @@ function rows(){
   }
   $("#rows").innerHTML=h;
   $("#rows").querySelectorAll("li[data-id]").forEach(li=>{const go=()=>openItem(li.dataset.id);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
-  $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{OPEN[b.dataset.st]=1;rows()});
+  $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{if(b.dataset.mk){MORE[b.dataset.mk]=(MORE[b.dataset.mk]||10)+10}else OPEN[b.dataset.st]=1;rows()});
   $("#rows").querySelectorAll(".fh").forEach(b=>b.onclick=()=>{OPEN[b.dataset.k]=!OPEN[b.dataset.k];rows()});
 }
 function openS(h){$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus()}
@@ -476,8 +474,8 @@ function openItem(id){
   <div class="meta">${esc(LBL(it))} · ${ST[eff(it)]} · ${esc(it.since)}</div>
   <h3>${esc(it.name)}</h3><p class="lede">${esc(it.one)}</p>
   <div class="why3"><b>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</b>${lines(it.body)}</div>
-  ${it.org?`<div class="mini"><b>유래</b><p>${esc(it.org)}</p></div>`:""}
-  ${it.example?`<div class="mini ex2"><b>이렇게 써요</b><br><p>${esc(it.example)}</p></div>`:""}
+  ${it.org?`<div class="why3 og"><b>유래</b><p>${esc(it.org)}</p></div>`:""}
+  ${it.example?`<div class="why3 us"><b>이렇게 써요</b><p class="say">${esc(it.example)}</p></div>`:""}
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
   <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
 }

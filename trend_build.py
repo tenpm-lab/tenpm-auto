@@ -126,7 +126,7 @@ h1{font-family:var(--body);font-weight:800;font-size:36px;letter-spacing:-.8px;l
 h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
 .ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
-.mini{margin:16px 0 0;display:flex;gap:12px;align-items:flex-start}.mini b{flex:none;font-size:12px;font-weight:800;color:var(--ddeum);border:1.5px solid var(--ddeum);border-radius:999px;padding:3px 9px;margin-top:2px;white-space:nowrap}.mini p{margin:0;font-size:15px;line-height:1.7;color:#33324a;word-break:keep-all}.ex2{display:block}.ex2 b{display:inline-block;margin:0 0 8px;color:var(--ink);border-color:var(--ink)}.ex2 p{display:inline-block;max-width:92%;background:var(--ink);color:#fff;font-weight:700;border-radius:18px 18px 18px 4px;padding:11px 16px;line-height:1.55;margin-bottom:12px}
+.why3+.why3{margin-top:-6px}.why3.og{background:#FFF1F5;border-left-color:var(--ddeum)}.why3.og b{color:#C2185B}.why3.us{background:#F1F0F8;border-left-color:var(--ink)}.why3.us b{color:var(--ink)}.why3 .say{display:inline-block;background:#fff;border:1.5px solid #D9D7E8;border-radius:16px 16px 16px 4px;padding:9px 14px;font-weight:700;line-height:1.55}
 .txt{font-size:16px;line-height:1.8;color:#33324a}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:16px 18px;margin:8px 0 18px}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:8px}
@@ -173,8 +173,8 @@ def page(it, related, has_og):
     srcs = " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["t"])}</a>' for s in it.get("src", []))
     rel = "".join(f'<li><a href="{e(r["id"])}.html"><b>{e(r["name"])}</b><small>{e(r["one"])}</small></a></li>' for r in related)
     # 12/10 사장님 "유래가 뭔지도… 실 사례 예시도 하나정도씩"
-    ex = (f'<div class="mini"><b>유래</b><p>{e(it["org"])}</p></div>' if it.get("org") else "") + \
-         (f'<div class="mini ex2"><b>이렇게 써요</b><br><p>{e(it["example"])}</p></div>' if it.get("example") else "")
+    ex = (f'<div class="why3 og"><b>유래</b><p>{e(it["org"])}</p></div>' if it.get("org") else "") + \
+         (f'<div class="why3 us"><b>이렇게 써요</b><p class="say">{e(it["example"])}</p></div>' if it.get("example") else "")
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
