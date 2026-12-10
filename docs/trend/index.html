@@ -240,6 +240,7 @@ body:has(.bg.on) .fab{display:none}
 #rxtop{margin:14px 0 4px}.rxth{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 8px}.rxtl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}@media(max-width:560px){.rxtl{grid-template-columns:repeat(2,1fr)}}.rxtl button{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:10px 8px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:0;font:inherit;color:var(--ink)}.rxtl .e{font-size:22px}.rxtl small{font-size:11.5px;font-weight:700;color:var(--mute)}.rxtl b{font-size:14px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rxtl em{font-style:normal;font-size:12px;font-weight:800;color:var(--ddeum)}
 .bg{overscroll-behavior:contain}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .predc{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin:14px 0 4px}.ph{display:flex;justify-content:space-between;align-items:baseline}.ph b{font-size:16px;font-weight:800}.prec{font-size:12.5px;font-weight:800;color:var(--ddeum)}.pt{margin:8px 0 10px;font-size:15px;line-height:1.6;word-break:keep-all}.pbt{display:grid;gap:8px}.pbt button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}.pbt em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--ink);border-radius:6px;padding:2px 6px;flex:none}.pres{border-radius:12px;padding:10px 12px;margin:8px 0 0;font-size:14.5px;word-break:keep-all}.pres.ok{background:#E7F8EC}.pres.no{background:#F4F2F8}.pres b{font-weight:800}
+.pgr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pgr button{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:10px 4px;font:inherit;font-size:14.5px;font-weight:800;color:var(--ink);cursor:pointer}.pgr span{font-size:22px}
 </style>
 </head>
 <body>
@@ -740,19 +741,20 @@ async function loadRxTop(){try{const r=await (await fetch(API+"?a=rxtop")).json(
 // 12/10 실검 예측: "30분 뒤 더 올라갈 실검은?" → 다음 갱신 때 결과 (다시 들어올 이유)
 // 12/10 사장님 "정확히 0분, 30분 단위로 표기되면 신뢰도가" → 갱신 시각을 그 30분 칸으로 (16:01 → 16:00, 15:58 → 16:00)
 function SLOT(u){const m=(u||"").match(/(\d\d):(\d\d)$/);if(!m)return u||"";let t=+m[1]*60+ +m[2];t=Math.round(t/30)*30%1440;return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")}
-function drawPred(){const el=$("#pred");if(!el||!LIVE||!LIVE.items)return;
-  const it=LIVE.items.filter(x=>!(W(x.kw).by!=="AI"&&(W(x.kw).ai||0)>=1)).slice(0,10).map((x,i)=>({...x,rank:i+1}));
-  let P=lsGet("ddeum_pred",null),S=lsGet("ddeum_pst",{w:0,l:0,s:0}),msg="";
-  if(P&&P.u!==LIVE.updated){const now=it.find(x=>x.kw===P.kw),nr=now?now.rank:99,win=nr<P.r;
-    if(win){S.w++;S.s++}else{S.l++;S.s=0}lsSet("ddeum_pst",S);
-    msg=`<div class="pres ${win?"ok":"no"}"><b>${win?"적중! 🎯":"아쉬워요 😅"}</b> ${esc(P.t)} ${P.r}위 → ${nr<99?nr+"위":"순위 밖"}${win&&S.s>1?` · ${S.s}연속`:""}</div>`;P=null;lsSet("ddeum_pred",null)}
-  const nx=(()=>{const m=SLOT(LIVE.updated).match(/(\d\d):(\d\d)$/);if(!m)return "";let h=+m[1],mi=+m[2]+30;if(mi>=60){mi-=60;h=(h+1)%24}return `${String(h).padStart(2,"0")}:${String(mi).padStart(2,"0")}`})();
+// 12/10 실검 예측 v2 (사장님 "실검이 올라가는 경우가 거의 없어. 새로운게 채워지기만 하지") → "다음에 새로 1위 될 실검은 어느 분야?"
+// 1위가 바뀔 때까지 기다렸다가 새 1위의 분야로 판정. 폰에 저장(ddeum_pred2·ddeum_pst)
+const PG=[["연예","🎤"],["스포츠","⚽"],["정치","🏛️"],["경제·IT","💰"],["사회","📰"],["생활","🏠"]];
+const PGOF=s=>s==="경제"||s==="IT"?"경제·IT":(s||"사회");
+function drawPred(){const el=$("#pred");if(!el||!LIVE||!LIVE.items||!LIVE.items.length)return;
+  const top=LIVE.items[0],tsec=PGOF(W(top.kw).sec||top.sec);
+  let P=lsGet("ddeum_pred2",null),S=lsGet("ddeum_pst",{w:0,l:0,s:0}),msg="";
+  if(P&&P.top!==top.kw){const win=P.pick===tsec;if(win){S.w++;S.s++}else{S.l++;S.s=0}lsSet("ddeum_pst",S);
+    msg=`<div class="pres ${win?"ok":"no"}"><b>${win?"적중! 🎯":"아쉬워요 😅"}</b> 새 1위 '${esc(W(top.kw).topic||top.kw)}' = ${tsec}${win&&S.s>1?` · ${S.s}연속`:""}${win?"":` (내 선택 ${P.pick})`}</div>`;P=null;lsSet("ddeum_pred2",null)}
   const rec=S.w+S.l?`<small class="prec">내 적중 ${S.w}/${S.w+S.l}</small>`:"";
-  if(P){el.innerHTML=`<div class="predc"><div class="ph"><b>🔮 실검 예측</b>${rec}</div>${msg}<p class="pt">내 선택: <b>${esc(P.t)}</b> (고를 때 ${P.r}위)<br>${nx||"다음 갱신"}에 결과 나와요. 그때 다시 와서 확인!</p></div>`;return}
-  const r=seedRng("pred-"+LIVE.updated),C=smix(it.filter(x=>x.rank>=3),r).slice(0,3).sort((a,b)=>a.rank-b.rank);
-  if(C.length<2){el.innerHTML=msg?`<div class="predc">${msg}</div>`:"";return}
-  el.innerHTML=`<div class="predc"><div class="ph"><b>🔮 실검 예측</b>${rec}</div>${msg}<p class="pt">${nx?nx+"에 ":"다음 갱신 때 "}지금보다 <b>더 올라갈</b> 실검은?</p><div class="pbt">${C.map((x,i)=>`<button data-i="${i}"><em>${x.rank}위</em>${esc(W(x.kw).topic||x.kw)}</button>`).join("")}</div></div>`;
-  el.querySelectorAll(".pbt button").forEach(b=>b.onclick=()=>{const x=C[+b.dataset.i];lsSet("ddeum_pred",{u:LIVE.updated,kw:x.kw,t:W(x.kw).topic||x.kw,r:x.rank});toast("골랐어요! "+(nx||"다음 갱신")+"에 결과 확인");drawPred()});
+  const head=`<div class="ph"><b>🔮 다음 1위 맞히기</b>${rec}</div>`;
+  if(P){el.innerHTML=`<div class="predc">${head}${msg}<p class="pt">내 선택: <b>${PG.find(g=>g[0]===P.pick)[1]} ${P.pick}</b><br>지금 1위 '${esc(W(top.kw).topic||top.kw)}'가 내려오고 <b>새 1위</b>가 뜨면 결과가 나와요. 30분마다 확인!</p></div>`;return}
+  el.innerHTML=`<div class="predc">${head}${msg}<p class="pt">다음에 <b>새로 1위</b>로 뜰 실검은 어느 분야일까요?</p><div class="pgr">${PG.map(g=>`<button data-g="${g[0]}"><span>${g[1]}</span>${g[0]}</button>`).join("")}</div></div>`;
+  el.querySelectorAll(".pgr button").forEach(b=>b.onclick=()=>{lsSet("ddeum_pred2",{top:top.kw,pick:b.dataset.g,u:LIVE.updated});toast("골랐어요! 새 1위가 뜨면 결과가 나와요");drawPred()});
 }
 function drawCTA(){
   const dd=lsGet("ddeum_daily",{}),today=dd.d===KST(),st=lsGet("ddeum_streak",{n:0});
