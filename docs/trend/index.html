@@ -242,7 +242,7 @@ body:has(.bg.on) .fab{display:none}
     <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
-  <nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true">실검</button><button role="tab" data-t="dict" aria-selected="false">요즘</button><button role="tab" data-t="year" aria-selected="false">결산</button></nav>
+  <nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true">실검</button><button role="tab" data-t="word" aria-selected="false">신조어</button><button role="tab" data-t="dict" aria-selected="false">요즘</button><button role="tab" data-t="year" aria-selected="false">결산</button></nav>
 
   <div class="pane" data-p="live">
   <section class="board" aria-labelledby="bh">
@@ -289,6 +289,7 @@ body:has(.bg.on) .fab{display:none}
       <a href="#t=live" onclick="goTab('live');scrollTo(0,0);return false">지금 실검</a>
       <a href="log/">실검 기록장</a>
       <a href="year/">올해의 키워드</a>
+      <a href="#t=word" onclick="goTab('word');scrollTo(0,0);return false">신조어</a>
       <a href="#t=dict" onclick="goTab('dict');scrollTo(0,0);return false">요즘 뜨는 것</a>
       <a href="#" onclick="document.getElementById('fab').click();return false">제보·의견</a>
     </nav>
@@ -301,7 +302,12 @@ body:has(.bg.on) .fab{display:none}
 <div class="toast" id="toast" role="status"></div>
 
 <script>
-const CATS=["전체","말","온라인","먹거리","장소","볼거리","물건","키워드"];
+/* 12/10 사장님 "요즘 용어는 별도로 관리되야하지 않을까?" → 탭 4개(실검·신조어·요즘·결산). 신조어 = 말·키워드·말로 쓰는 밈(word=1), 요즘 = 먹거리·장소·볼거리·물건·SNS 유행 */
+let SET="dict";
+const ISW=i=>i.cat==="말"||(i.cat==="키워드"&&!i.hot)||!!i.word;
+const LBL=i=>ISW(i)?(i.cat==="말"?"유행어":i.cat==="키워드"?"트렌드 용어":"밈"):(i.cat==="온라인"?"SNS":i.cat==="키워드"?"트렌드":i.cat);
+const CATSET={word:["전체","유행어","밈","트렌드 용어"],dict:["전체","먹거리","장소","볼거리","물건","SNS","트렌드"]};
+const inSet=i=>SET==="word"?ISW(i):!ISW(i);
 const ST={hot:"요즘 대세",rising:"떠오르는 중",steady:"꾸준히 씀",fading:"지난 유행"};
 const ORD={hot:0,rising:1,steady:2,fading:3};
 const GDESC={hot:"요즘 제일 많이 보이는 것",rising:"이제 막 보이기 시작한 것",steady:"유행 지나도 계속 쓰는 말",fading:"지나갔지만 알아두면 좋은 것"};
@@ -409,16 +415,17 @@ async function loadRx(kw){/* 12/10 사장님 "처음 새로고침하고 들어�
 
 document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{MODE=b.dataset.m;OPEN={};document.querySelectorAll(".sort button").forEach(x=>x.setAttribute("aria-pressed",x===b));rows()});
 function tabs(){
-  const n=c=>c==="전체"?D.length:D.filter(i=>i.cat===c).length;
-  $("#tabs").innerHTML=CATS.map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}<small>${n(c)}</small></button>`).join("");
+  const S=D.filter(inSet);const n=c=>c==="전체"?S.length:S.filter(i=>LBL(i)===c).length;
+  $("#tabs").innerHTML=CATSET[SET].map(c=>`<button class="tab" aria-pressed="${c===cat}" data-c="${c}">${c}<small>${n(c)}</small></button>`).join("");
   $("#tabs").querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.c;OPEN={};tabs();rows()});
 }
 function hit(it){
-  if(cat!=="전체"&&it.cat!==cat)return false;
-  if(!kw)return true;
-  return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
+  if(kw)return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
+  if(!inSet(it))return false;
+  if(cat!=="전체"&&LBL(it)!==cat)return false;
+  return true;
 }
-function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
+function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(LBL(it))}</span><span class="one">${esc(it.one)}</span></li>`}
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
@@ -466,7 +473,7 @@ function openItem(id){
   const it=D.find(i=>i.id===id);if(!it)return;
   history.replaceState(null,"","#"+id);
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
-  <div class="meta">${esc(it.cat)} · ${ST[eff(it)]} · ${esc(it.since)}</div>
+  <div class="meta">${esc(LBL(it))} · ${ST[eff(it)]} · ${esc(it.since)}</div>
   <h3>${esc(it.name)}</h3><p class="lede">${esc(it.one)}</p>
   <div class="why3"><b>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</b>${lines(it.body)}</div>
   ${it.org?`<div class="mini"><b>유래</b><p>${esc(it.org)}</p></div>`:""}
@@ -726,11 +733,12 @@ fetch(API+"?a=ideas").then(r=>r.json()).then(d=>{const L=(d&&d.ideas)||[];if(!L.
   $("#done").innerHTML=L.slice(0,6).map(i=>`<li><em class="${i.st==="하는 중"?"go":""}">${esc(i.st)}</em>${esc(i.x)}${i.re?`<small>→ ${esc(i.re)}</small>`:""}</li>`).join("");$("#done").hidden=false}).catch(()=>{});
 // 12/9 사장님 "A안 가자" — 위쪽 탭: 실검 / 사전 / 결산
 function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
-  document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==t);
+  document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(t==="word"?"dict":t));
+  if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
   if(!keep)history.replaceState(null,"",t==="live"?location.pathname+location.search:"#t="+t);
   if(!keep&&scrollY>$("#mtab").offsetTop)scrollTo(0,$("#mtab").offsetTop)}
 document.querySelectorAll("#mtab button").forEach(b=>b.onclick=()=>goTab(b.dataset.t));
-$("#q").addEventListener("input",e=>{kw=e.target.value.trim();if(kw)goTab("dict",1);rows()});
+$("#q").addEventListener("input",e=>{kw=e.target.value.trim();if(kw)goTab(SET,1);rows()});
 
 Promise.all([
   fetch("data.json?v="+Date.now()).then(r=>r.json()),

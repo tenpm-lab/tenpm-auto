@@ -148,6 +148,13 @@ NAV = ('<nav class="sub"><button class="bk" type="button" onclick="(document.ref
        f'<a class="sl" href="../" aria-label="{SITE} 홈"><span class="logo">{SITE}</span></a><a class="hm" href="../">홈</a></nav>'
        + '<script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\\]\'"’”][.?!])\\s+(?=\\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>')
 
+# 12/10 탭 4개: 신조어(말·키워드·말로 쓰는 밈 word=1) / 요즘(나머지)
+def isw(it): return it.get("cat") == "말" or (it.get("cat") == "키워드" and not it.get("hot")) or bool(it.get("word"))
+def lbl(it):
+    if isw(it): return {"말": "유행어", "키워드": "트렌드 용어"}.get(it["cat"], "밈")
+    return {"온라인": "SNS", "키워드": "트렌드"}.get(it.get("cat"), it.get("cat", ""))
+
+
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
               '<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">'
               '<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">')
@@ -185,13 +192,13 @@ def page(it, related, has_og):
 <style>{CSS}</style></head><body><div class="wrap">
 {NAV}
 <article>
-<div class="meta">{e(it['cat'])} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
+<div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
 <p class="lede">{e(it['one'])}</p>
 <div class="why3"><b>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</b>{lines(it['body'])}</div>
 {ex}
 <div class="srcs">출처 {srcs}</div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">요즘 뜨는 거 더 보기</a></div>
+<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'요즘 말 더 보기' if isw(it) else '요즘 뜨는 거 더 보기'}</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel">{rel}</ul>
 <footer>마지막 확인 {e(it.get('seen'))} · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
