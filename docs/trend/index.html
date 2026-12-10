@@ -237,6 +237,7 @@ body:has(.bg.on) .fab{display:none}
 .fire{flex:none;display:flex;align-items:baseline;gap:2px;background:var(--ink);color:#fff;border-radius:14px;padding:8px 11px;font-size:18px}.fire b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--hl)}.fire small{font-size:12px;font-weight:700;margin-left:2px}.dsub{display:block;font-size:12.5px;font-weight:700;color:#6b5a00;margin-top:2px}
 .homeb{display:block;width:100%;margin-top:12px}
 @media(max-width:560px){#daily .quiz{flex-wrap:wrap;row-gap:12px}#daily .qbtns{margin-left:0;width:100%}#daily .qbtns button{flex:1}}.dsub{white-space:nowrap}
+#brief{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px 12px;margin:0 0 14px}#brief .bh{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}#brief h2{font-family:SUIT,sans-serif;font-weight:900;font-size:18px;margin:0}#brief .bt{font-size:12px;font-weight:700;color:var(--mute)}#brief ol{list-style:none;margin:10px 0 8px;padding:0;display:grid;gap:2px}#brief li button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px minmax(0,1fr);gap:6px;padding:7px 4px;border-radius:10px;width:calc(100% - 8px)}#brief li button:hover,#brief li button:focus-visible{background:var(--paper)}#brief li button:focus-visible{outline:2px solid var(--ddeum)}#brief .n{font-weight:900;color:var(--ddeum);font-size:15px}#brief .k{font-weight:800;font-size:15px;line-height:1.35;word-break:keep-all}#brief .w{display:block;font-size:13.5px;line-height:1.45;color:#4a4860;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#brief .bs{all:unset;cursor:pointer;font-size:13px;font-weight:800;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:6px 12px}
 #rxtop{margin:14px 0 4px}.rxth{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 8px}.rxtl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}@media(max-width:560px){.rxtl{grid-template-columns:repeat(2,1fr)}}.rxtl button{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:10px 8px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:0;font:inherit;color:var(--ink)}.rxtl .e{font-size:22px}.rxtl small{font-size:11.5px;font-weight:700;color:var(--mute)}.rxtl b{font-size:14px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rxtl em{font-style:normal;font-size:12px;font-weight:800;color:var(--ddeum)}
 .bg{overscroll-behavior:contain}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .predc{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin:14px 0 4px}.ph{display:flex;justify-content:space-between;align-items:baseline}.ph b{font-size:16px;font-weight:800}.prec{font-size:12.5px;font-weight:800;color:var(--ddeum)}.pt{margin:8px 0 10px;font-size:15px;line-height:1.6;word-break:keep-all}.pbt{display:grid;gap:8px}.pbt button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}.pbt em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--ink);border-radius:6px;padding:2px 6px;flex:none}.pres{border-radius:12px;padding:10px 12px;margin:8px 0 0;font-size:14.5px;word-break:keep-all}.pres.ok{background:#E7F8EC}.pres.no{background:#F4F2F8}.pres b{font-weight:800}
@@ -260,6 +261,7 @@ body:has(.bg.on) .fab{display:none}
   <nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true">실검</button><button role="tab" data-t="word" aria-selected="false">신조어</button><button role="tab" data-t="dict" aria-selected="false">요즘</button><button role="tab" data-t="year" aria-selected="false">결산</button></nav>
 
   <div class="pane" data-p="live">
+  <section class="brief" id="brief" hidden aria-labelledby="brh"></section>
   <section class="board" aria-labelledby="bh">
     <div class="board-h"><h2 id="bh">지금 검색 급상승</h2><span class="live"><i></i>30분마다</span><span class="board-src" id="bsrc"></span></div>
     <div class="secs" id="secs" role="tablist" aria-label="분야"></div>
@@ -736,6 +738,27 @@ async function addHome(){if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){
   if(/iPhone|iPad/.test(navigator.userAgent))return openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가</div><h3>앱처럼 바로 열기</h3><p class="txt">1. 사파리 아래쪽 <b>공유 버튼(□↑)</b>을 눌러요<br>2. 목록을 내려 <b>'홈 화면에 추가'</b>를 눌러요<br>3. 오른쪽 위 <b>추가</b>를 누르면 끝</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
   toast("브라우저 메뉴(⋮)에서 '홈 화면에 추가'를 눌러주세요")}
 // 12/10 오늘 반응 순위: 반응 버튼이 쌓이면 '오늘 제일 놀란·웃긴·화난 실검'
+/* 12/10 사장님 "아침 실검 요약 카드… 출근길에 보는 습관" → 최근 12시간 실검 중 높이 오른 5개를 한 줄씩 */
+let BRIEF=[];
+async function drawBrief(){const el=$("#brief");if(!el||!LIVE||!LIVE.date)return;
+  const up=(LIVE.updated||"").replace(" ","T");const now=new Date(up+"+09:00");if(isNaN(now))return;
+  const from=new Date(now-12*3600e3);const ymd=d=>new Date(d.getTime()+9*3600e3).toISOString().slice(0,10);
+  const at=(day,hm)=>new Date(day+"T"+(hm||"00:00")+":00+09:00");
+  let c=(LIVE.day||[]).map(x=>({kw:x.kw,best:x.best||99,first:x.first,last:x.last||x.first,day:LIVE.date,news:x.news||[],sec:x.sec,why:W(x.kw).why,topic:W(x.kw).topic}));
+  const yd=ymd(from);if(yd!==LIVE.date){try{const r=await (await fetch("log/"+yd+".json",{cache:"no-store"})).json();(r.rows||[]).forEach(x=>c.push({kw:x.kw,best:x.best||99,first:x.first,last:x.last||x.first,day:yd,news:x.news||[],sec:x.sec,why:W(x.kw).why||x.why,topic:W(x.kw).topic||x.topic}))}catch(e){}}
+  const nz=t=>(t||"").replace(/\s/g,"").toLowerCase(),seen=new Set();
+  BRIEF=c.filter(x=>x.why&&!(W(x.kw).by!=="AI"&&W(x.kw).ai>=1)&&at(x.day,x.last)>=from).sort((a,b)=>a.best-b.best||(a.day+a.first).localeCompare(b.day+b.first))
+    .filter(x=>{const k=nz(x.topic||x.kw),k2=nz(x.kw);if(seen.has(k)||seen.has(k2))return false;seen.add(k);seen.add(k2);return true}).slice(0,5);
+  if(BRIEF.length<3){el.hidden=true;return}
+  const h=now.getUTCHours()+9,hh=h%24;
+  const T=hh>=5&&hh<12?"☀️ 어젯밤~오늘 아침 무슨 일?":hh>=12&&hh<18?"🌤️ 오늘 오전~지금 무슨 일?":"🌙 오늘 하루 무슨 일?";
+  el.innerHTML=`<div class="bh"><h2 id="brh">${T}</h2><span class="bt">${SLOT(LIVE.updated)} 기준 · ${BRIEF.length}줄 요약</span></div>
+  <ol>${BRIEF.map((x,i)=>`<li><button type="button" data-i="${i}"><span class="n">${i+1}</span><span><span class="k">${esc(x.topic||x.kw)}</span><span class="w">${esc(x.why)}</span></span></button></li>`).join("")}</ol>
+  <button type="button" class="bs" id="bshare">📮 ${BRIEF.length}줄 요약 보내기</button>`;
+  el.hidden=false;el.dataset.t=T;
+  el.querySelectorAll("li button").forEach(b=>b.onclick=()=>{const x=BRIEF[+b.dataset.i];openLive(-1,{kw:x.kw,news:x.news,traffic:"",best:x.best,first:x.first,sec:x.sec})});
+  $("#bshare").onclick=()=>share(T.replace(/^\S+\s/,"")+"\n"+BRIEF.map((x,i)=>`${i+1}. ${x.topic||x.kw}`).join("\n")+"\n\n뚜둥에서 한 줄씩 보기 👀",location.origin+location.pathname.replace(/[^/]*$/,"")+"?b");
+}
 async function loadRxTop(){try{const r=await (await fetch(API+"?a=rxtop")).json();if(!r.ok||!r.rows||!r.rows.length)return;
   const seen=new Set([...(LIVE.items||[]),...(LIVE.day||[])].map(x=>x.kw)),bad=k=>!seen.has(k)||(W(k).by!=="AI"&&(W(k).ai||0)>=1),pickBy=k=>r.rows.filter(x=>x.c[k]>0&&!bad(x.kw)).sort((a,b)=>b.c[k]-a.c[k]||b.c.reduce((p,q)=>p+q,0)-a.c.reduce((p,q)=>p+q,0))[0];
   const L=[[0,"😮","제일 놀란"],[1,"🤣","제일 웃긴"],[2,"😡","제일 화난"],[3,"🤔","제일 갸웃한"]].map(([k,e,t])=>{const x=pickBy(k);return x?{x,e,t,n:x.c[k]}:null}).filter(Boolean);
@@ -819,7 +842,7 @@ Promise.all([
   const H=(l&&l.date===TODAY&&l.hits)||{};
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();if(LIVE){loadRxTop()}
+  drawBoard();drawCTA();tabs();rows();if(LIVE){loadRxTop();drawBrief()}
   const sp=new URLSearchParams(location.search);const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
   if(cm)setTimeout(()=>{const ch={s:Math.min(10,+cm[2]),n:(sp.get("n")||"").slice(0,10)};
     openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">⚔️ 요즘 말 퀴즈 도전장</div>

@@ -765,6 +765,20 @@ def main():
         pic = next((n.get("p") for n in (x.get("news") or []) if n.get("p")), "")
         if pic and why.get(x["kw"]) is not None and not why[x["kw"]].get("p"):
             why[x["kw"]]["p"] = pic
+    # 12/10 사장님 "기사 하나에는 사진이 있지않겠어..?" → 실검판에서 내려간 검색어도 기사 대표 사진(og:image)을 찾아 둠. 한 번에 25개, 검색어마다 한 번만
+    tried = 0
+    for x in list(day) + list(recent):
+        w = why.get(x["kw"])
+        if tried >= 25 or not w or w.get("img") or w.get("p") or w.get("imgt") or not x.get("news"):
+            continue
+        w["imgt"] = 1
+        for n in x["news"][:2]:
+            tried += 1
+            m = page_meta(n["u"])
+            if m["img"]:
+                w["img"], w["imgs"], w["imgu"] = m["img"], n.get("s", ""), n["u"]
+                break
+    print("지난 검색어 사진 찾기:", tried, "개 기사 확인")
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {
         "date": today,
