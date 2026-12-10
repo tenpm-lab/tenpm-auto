@@ -238,6 +238,7 @@ body:has(.bg.on) .fab{display:none}
 .homeb{display:block;width:100%;margin-top:12px}
 @media(max-width:560px){#daily .quiz{flex-wrap:wrap;row-gap:12px}#daily .qbtns{margin-left:0;width:100%}#daily .qbtns button{flex:1}}.dsub{white-space:nowrap}
 #rxtop{margin:14px 0 4px}.rxth{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 8px}.rxtl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.rxtl button{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:10px 8px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:0;font:inherit;color:var(--ink)}.rxtl .e{font-size:22px}.rxtl small{font-size:11.5px;font-weight:700;color:var(--mute)}.rxtl b{font-size:14px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rxtl em{font-style:normal;font-size:12px;font-weight:800;color:var(--ddeum)}
+.bg{overscroll-behavior:contain}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 </style>
 </head>
 <body>
@@ -471,8 +472,11 @@ function rows(){
   $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{if(b.dataset.mk){MORE[b.dataset.mk]=(MORE[b.dataset.mk]||10)+10}else OPEN[b.dataset.st]=1;rows()});
   $("#rows").querySelectorAll(".fh").forEach(b=>b.onclick=()=>{OPEN[b.dataset.k]=!OPEN[b.dataset.k];rows()});
 }
-function openS(h){$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus()}
-function closeS(){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");if(location.hash)history.replaceState(null,"",location.pathname)}
+// 12/10 사장님 "화면 뜬 상태에서 스크롤 하면 뒤에 화면이 움직이는데" → 창 열린 동안 뒤 화면 고정(아이폰은 body 를 제자리에 못 박음)
+let LOCKY=null;function lockBg(){if(LOCKY!==null)return;LOCKY=scrollY;const b=document.body.style;b.position="fixed";b.top=-LOCKY+"px";b.left="0";b.right="0";b.width="100%"}
+function unlockBg(){if(LOCKY===null)return;const b=document.body.style;b.position=b.top=b.left=b.right=b.width="";scrollTo(0,LOCKY);LOCKY=null}
+function openS(h){lockBg();$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus()}
+function closeS(){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(location.hash)history.replaceState(null,"",location.pathname)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 // 문장마다 한 줄씩 (가독성)
