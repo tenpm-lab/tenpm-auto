@@ -1910,7 +1910,7 @@
   {
    "kw": "이상민",
    "first": "13:01",
-   "last": "13:29",
+   "last": "13:30",
    "best": 1,
    "news": [
     {
@@ -1967,7 +1967,7 @@
   {
    "kw": "모기",
    "first": "13:03",
-   "last": "13:29",
+   "last": "13:30",
    "best": 1,
    "news": [
     {
@@ -1996,7 +1996,7 @@
   {
    "kw": "상급종합병원",
    "first": "13:03",
-   "last": "13:29",
+   "last": "13:30",
    "best": 2,
    "news": [
     {
@@ -2026,7 +2026,7 @@
   {
    "kw": "코오롱티슈진",
    "first": "13:03",
-   "last": "13:29",
+   "last": "13:30",
    "best": 3,
    "news": [
     {
@@ -2056,7 +2056,7 @@
   {
    "kw": "리벤지 드레스",
    "first": "13:26",
-   "last": "13:29",
+   "last": "13:30",
    "best": 1,
    "news": [
     {
@@ -2084,7 +2084,7 @@
   {
    "kw": "구제역",
    "first": "13:26",
-   "last": "13:29",
+   "last": "13:30",
    "best": 2,
    "news": [
     {
@@ -2112,7 +2112,7 @@
   {
    "kw": "과천시의회",
    "first": "13:26",
-   "last": "13:29",
+   "last": "13:30",
    "best": 3,
    "news": [
     {
@@ -2139,7 +2139,7 @@
   {
    "kw": "케빈 워시",
    "first": "13:26",
-   "last": "13:29",
+   "last": "13:30",
    "best": 7,
    "news": [
     {
@@ -4137,6 +4137,24 @@
    "imgu": "https://www.chosun.com/politics/assembly/2026/12/10/UYAMBGQLTBFZRAEULQUKDKQ2VM/",
    "story": "한준호 행정안전부 장관 후보자가 국회 인사청문회에 출석해 학력 및 경력 과장 의혹에 대해 사과했어요. 하지만 국민의힘 주호영 의원의 경찰 계급 순서 질의에는 순경 다음을 경위라고 답하며 제대로 답변하지 못했어요."
   },
+  "이상민": {
+   "why": "대법원이 이상민의 내란 중요임무 혐의를 14일에 선고한대요.",
+   "topic": "이상민 내란 혐의 대법 선고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "st": 0,
+   "sd": "2026-12-10",
+   "imgt": 1,
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/10/jse_20261210_12.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/6872347_36918.html",
+   "story": "12·3 비상계엄 당시 언론사 단전·단수를 지시한 혐의로 기소된 이상민 전 행정안전부 장관의 대법원 선고가 14일 오전 11시에 열려요. 구속 만료를 나흘 앞두고 내려지는 상고심 판결이에요."
+  },
   "모기": {
    "why": "10살 때 모기에 물린 뒤 기생충 감염으로 7년째 다리가 부풀어 오르는 고통을 겪고 있대요.",
    "topic": "모기 물려 코끼리 다리",
@@ -4162,41 +4180,38 @@
    "g": 1,
    "ev": "",
    "topic": "",
-   "n": 3,
+   "n": 4,
    "ai": 3
   },
-  "리벤지 드레스": {
-   "why": "다이애나비의 복수 드레스가 경매에서 95억 원에 낙찰되었대요.",
-   "topic": "다이애나비 리벤지 드레스 낙찰",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "st": 0,
-   "sd": "2026-12-10",
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135174358.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261210/135174059/2",
-   "story": "고 다이애나 영국 왕세자비의 리벤지 드레스가 95억 원에 낙찰됐대요. 남편의 불륜이 공개된 날 입었던 의상이에요. 이번 경매로 다이애나비 소장품 중 최고가 기록을 경신했대요."
-  },
-  "이상민": {
-   "why": "대법원이 이상민의 내란 중요임무 혐의를 14일에 선고한대요.",
-   "topic": "이상민 내란 혐의 대법 선고",
+  "상급종합병원": {
+   "why": "제주대와 의정부성모 등은 진입이 유력한 반면 화순전남대와 일산백 등은 탈락했대요.",
+   "topic": "상급종합병원 진입과 탈락",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
    "sec2": [
-    "정치"
+    "경제"
    ],
+   "story": "제주대와 의정부성모병원의 상급종합병원 진입이 유력해졌어요. 반면 화순전남대병원과 일산백병원 등은 탈락했어요. 보건복지부는 13년 만에 의료질평가를 개편했어요.",
+   "sd": "2026-12-10",
+   "st": 0,
+   "imgt": 1
+  },
+  "과천시의회": {
+   "why": "과천시의회가 제4회 추경안 등 18개 안건을 의결했대요.",
+   "topic": "과천시의회 추경안 등 의결",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
    "st": 0,
    "sd": "2026-12-10",
-   "imgt": 1,
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/10/jse_20261210_12.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/6872347_36918.html",
-   "story": "12·3 비상계엄 당시 언론사 단전·단수를 지시한 혐의로 기소된 이상민 전 행정안전부 장관의 대법원 선고가 14일 오전 11시에 열려요. 구속 만료를 나흘 앞두고 내려지는 상고심 판결이에요."
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/09/.cache/512/20261209580141.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261209580140",
+   "story": "과천시의회가 제4회 추경안 등 18개 안건을 의결했대요. 제304회 제2차 정례회 제2차 본회의에서 처리되었어요. 이제 내년도 예산안 심사에 돌입한대요."
   },
   "코오롱티슈진": {
    "why": "임상 실패와 상장 좌절을 겪으며 K-바이오의 우울한 연말을 보여주고 있대요.",
@@ -4231,35 +4246,20 @@
    "imgu": "https://www.pigpeople.net/news/article.html?no=20472",
    "story": "경기 안성의 양돈장 2곳에서 구제역이 추가로 확진됐대요. 양성 개체 90마리가 확인되었어요. 당국이 방역 조치를 강화하고 있대요."
   },
-  "상급종합병원": {
-   "why": "제주대와 의정부성모 등은 진입이 유력한 반면 화순전남대와 일산백 등은 탈락했대요.",
-   "topic": "상급종합병원 진입과 탈락",
+  "리벤지 드레스": {
+   "why": "다이애나비의 복수 드레스가 경매에서 95억 원에 낙찰되었대요.",
+   "topic": "다이애나비 리벤지 드레스 낙찰",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "story": "제주대와 의정부성모병원의 상급종합병원 진입이 유력해졌어요. 반면 화순전남대병원과 일산백병원 등은 탈락했어요. 보건복지부는 13년 만에 의료질평가를 개편했어요.",
-   "sd": "2026-12-10",
-   "st": 0,
-   "imgt": 1
-  },
-  "과천시의회": {
-   "why": "과천시의회가 제4회 추경안 등 18개 안건을 의결했대요.",
-   "topic": "과천시의회 추경안 등 의결",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
+   "sec": "생활",
    "sec2": [],
    "st": 0,
    "sd": "2026-12-10",
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/09/.cache/512/20261209580141.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261209580140",
-   "story": "과천시의회가 제4회 추경안 등 18개 안건을 의결했대요. 제304회 제2차 정례회 제2차 본회의에서 처리되었어요. 이제 내년도 예산안 심사에 돌입한대요."
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/10/135174358.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261210/135174059/2",
+   "story": "고 다이애나 영국 왕세자비의 리벤지 드레스가 95억 원에 낙찰됐대요. 남편의 불륜이 공개된 날 입었던 의상이에요. 이번 경매로 다이애나비 소장품 중 최고가 기록을 경신했대요."
   }
  },
  "recent": [
@@ -8563,7 +8563,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdfVZYR6dhQa3C3GRlX-s1M5SeuWlZZ2rHA3T9ZSRrPePkv1hEohXfXnu_nYQ"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -8615,7 +8615,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPcCuVs1WTk5TBh7gTsaEQdus9zlP4MXFOxP4SinHlZ7Y7nwWInVSK8wDZIP8"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -8643,7 +8643,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR6e9vpYeh27B6yMn19fdBiEprRSAbPisSQIzPoFQYZ9w8yhKS51r_52VE9nY"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -8671,7 +8671,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2CRB-JpStT1aWWGFX23bO2SD7HPy5Mnxu7bVmz0uzwBGyzgzXxT2jaLxoWSw"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -8699,7 +8699,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-8nV90epe1UAAqClosJqLUK8rbkJUUJS470zFrg1K_n99rziZOSVPl45UBx0"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "생활",
    "sec2": []
   },
@@ -8725,7 +8725,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQo-3w2av27OkG2oXIaQcoqcNn7N8AZjF8MPEOSvomjynZPqtxu02iB1-sCJQw"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "사회",
    "sec2": []
   },
@@ -8750,7 +8750,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWU9EwM-d55PhuNybPh-pjcaN0vpPMPYkhYRZHjUGZh3h9AW4YWMmHGFvDm0s"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "정치",
    "sec2": []
   },
@@ -8776,7 +8776,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk77Oarn5dkUbUlK_pNwvus5Q_DLURcbP9koij2sYyX4YQZh5IEPn5aNuhIsw"
     }
    ],
-   "at": "2026-12-10 13:29",
+   "at": "2026-12-10 13:30",
    "sec": "연예",
    "sec2": [
     "경제"
@@ -8786,7 +8786,7 @@
  "hits": {
   "mrtrot": "미스터트롯"
  },
- "updated": "2026-12-10 13:29",
+ "updated": "2026-12-10 13:30",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
