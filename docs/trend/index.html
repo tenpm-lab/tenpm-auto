@@ -231,6 +231,8 @@ body:has(.bg.on) .fab{display:none}
 .lv{font-family:var(--display);font-size:26px;margin-bottom:6px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:60}
 .toast.on{opacity:1}
+.vsb{background:var(--ink);color:#fff;border-radius:18px;padding:16px 14px 14px;margin:44px 0 16px;text-align:center}.vsb b{font-size:22px;font-weight:800}.vsr{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px}.vsr span{display:flex;flex-direction:column;align-items:center;font-size:13px;font-weight:700;opacity:.85;max-width:110px;word-break:keep-all}.vsr em{font-style:normal;font-family:var(--display);font-size:40px;line-height:1.1;opacity:1}.vsr i{font-style:normal;font-family:var(--display);color:var(--hl);font-size:20px}
+.chb{display:block;width:100%;margin:16px 0 0;font-size:17px;padding:15px}
 </style>
 </head>
 <body>
@@ -503,7 +505,7 @@ const TYPES={
  low:{n:"동굴에서 막 나온 사람",d:"괜찮아요. 아래 '지금 뜨는 것'부터 하나씩 보면 금방 따라잡아요.",c:"#8A8AA3"},
  mid:{n:"눈치껏 끼는 사람",d:"대화엔 낄 수 있어요. 한 분야만 더 파면 '장인' 소리 들어요.",c:"#FFB800"}
 };
-const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let RND=Math.random;const mix=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(RND()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 let QZ=[],qi=0,sc=0,AR={},QT=null,T0=0,TT=0,QOFF=true;
 function pick(pool,n,not){return mix(pool.filter(x=>!not.includes(x.id))).slice(0,n)}
 function distract(it,n){const same=mix(D.filter(x=>x.cat===it.cat&&x.id!==it.id)).slice(0,1);const other=mix(D.filter(x=>x.cat!==it.cat&&x.id!==it.id&&x.status!=="steady"));const o=[];const cats=new Set([it.cat]);for(const x of other){if(o.length>=n-same.length)break;if(!cats.has(x.cat)){o.push(x);cats.add(x.cat)}}return same.concat(o).slice(0,n)}
@@ -511,7 +513,9 @@ let WD=[],QR=[];
 const TERM=["말","온라인","키워드"];
 const nb=t=>String(t||"").replace(/^[\(（][^\)）]*[\)）]\s*/,"").replace(/\s+[\(（][^\)）]*[\)）]/g,"").trim(); // 보기에선 괄호 설명 뺌
 // 보기 4개 = 정답 + 같은 글자로 시작하는 함정 3개 (words.json). 뜻은 짧게, 부연 설명 없이
-function buildQuiz(){
+function buildQuiz(seed){
+  // 12/10 친구 도전장: 같은 씨앗이면 같은 10문제·같은 보기 순서
+  if(seed)RND=seedRng("q-"+seed);try{
   // v3 (12/10): 분야마다 고르게(밈3·핫플2·콘텐츠2·분석2·+1), 요즘 것 4개 안팎, 문제 모양 2가지(단어→뜻 / 뜻→단어)
   const ar=w=>AREA[w.cat]||"분석",used=new Set(),P=[];
   const take=(a,n)=>{const pool=mix(WD.filter(w=>ar(w)===a&&!used.has(w.id)));const nw=pool.filter(w=>w.new),od=pool.filter(w=>!w.new);
@@ -528,6 +532,7 @@ function buildQuiz(){
     return {t:"name",it,q:`'${nm}'`,s:"무슨 뜻일까요?",
       o:mix([{id:it.id,l:nb(it.one)},...(it.trap||[]).slice(0,3).map((t,j)=>({id:"trap"+j,l:nb(t)}))]),a:it.id};
   });
+  }finally{RND=Math.random}
 }
 let DAILY=false;
 // ===== 오늘의 5문제 (12/10): 날짜로 정해진 같은 문제, 하루 한 번, 연속 기록 =====
@@ -569,7 +574,8 @@ function dailyRes(){
     if(await copy(t))toast("결과를 복사했어요. 단톡방에 붙여넣기!")};
   drawCTA();
 }
-function quiz(){DAILY=false;QOFF=false;QZ=buildQuiz();QR=[];qi=0;sc=0;AR={};TT=0;qn()}
+let QSEED="",CH=null;
+function quiz(seed,ch){DAILY=false;QOFF=false;QSEED=typeof seed==="string"&&seed?seed:Math.random().toString(36).slice(2,8);CH=ch||null;QZ=buildQuiz(QSEED);QR=[];qi=0;sc=0;AR={};TT=0;qn()}
 function qn(){
   clearTimeout(QT);if(QOFF)return;
   if(qi>=QZ.length)return DAILY?dailyRes():res();
@@ -604,16 +610,23 @@ function res(){
   const bars=["밈","핫플","콘텐츠","분석"].map(a=>{const v=AR[a]||[0,0];const r=v[1]?Math.round(v[0]/v[1]*100):0;return `<div class="bar"><span>${a}</span><b><i style="width:${r}%;background:${T.c}"></i></b><em>${v[1]?v[0]+"/"+v[1]:"-"}</em></div>`}).join("");
   window.__R={p,k,avg};try{if(p>(+localStorage.getItem("ddeum_best")||0))localStorage.setItem("ddeum_best",p)}catch(e){}
   const miss=QZ.filter((q,i)=>!QR[i]).map(q=>q.it),hook=kn((miss[0]||QZ[QZ.length-1].it).name),grid=QR.map(x=>x?"🟩":"🟥").join("");
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">나의 요즘력 유형</div>
+  const vs=CH?`<div class="vsb"><b>${sc>CH.s?"이겼어요! 🎉":sc<CH.s?"졌어요 😭":"비겼어요 🤝"}</b><div class="vsr"><span>나<em>${sc}</em></span><i>VS</i><span>${esc(CH.n||"친구")}<em>${CH.s}</em></span></div></div>`:"";
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res">${vs}<div class="meta">나의 요즘력 유형</div>
   <div class="lv" style="color:${T.c};font-size:32px">${T.n}</div><div class="score">${p}점</div><div class="qgrid big">${grid}</div>
   <p class="txt">${T.d}</p><div class="bars">${bars}</div><p class="meta">평균 ${avg}초 만에 답했어요</p>
   <div class="up"><input id="nick" maxlength="10" placeholder="닉네임 (10자까지)" aria-label="닉네임"><button class="b1" id="up">랭킹에 올리기</button></div><p class="ferr" id="nerr"></p>
-  <div class="acts" style="justify-content:center"><button class="b1" id="sv">그림으로 저장</button><button class="b2" id="sh">결과 보내기</button><button class="b2" id="ag">다시 풀기</button></div></div>`);
+  <button class="b1 chb" id="ch">⚔️ 친구한테 도전장 보내기</button><p class="meta" style="text-align:center;margin:6px 0 0">친구가 똑같은 10문제를 풀고 나랑 점수를 비교해요</p>
+  <div class="acts" style="justify-content:center"><button class="b2" id="sv">그림으로 저장</button><button class="b2" id="sh">결과 보내기</button><button class="b2" id="ag">다시 풀기</button></div></div>`);
   $("#sh").onclick=async()=>{const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?q";
     const t=`뚜둥 요즘력 ${sc}/${QZ.length} · ${T.n}\n${grid}\n\n'${hook}' 무슨 뜻인지 알아?\n${u}`;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
     if(await copy(t))toast("결과를 복사했어요. 카톡·쓰레드에 붙여넣기!")};
-  $("#ag").onclick=quiz;
+  $("#ag").onclick=()=>quiz();
+  $("#ch").onclick=async()=>{const nk=(($("#nick").value||"").trim()||(()=>{try{return localStorage.getItem("nick")||""}catch(e){return ""}})()).slice(0,10);
+    const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?c="+QSEED+"-"+sc+(nk?"&n="+encodeURIComponent(nk):"");
+    const t=`⚔️ 요즘 말 퀴즈 도전장\n${nk?nk+"는":"나는"} 10문제 중 ${sc}개 맞혔어. 똑같은 문제로 붙어볼래?\n${u}`;
+    if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
+    if(await copy(t))toast("도전장을 복사했어요. 단톡방에 붙여넣기!")};
   $("#sv").onclick=saveCard;
   try{const n=localStorage.getItem("nick");if(n)$("#nick").value=n}catch(e){}
   $("#nick").oninput=()=>$("#nerr").textContent="";
@@ -753,7 +766,14 @@ Promise.all([
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
   drawBoard();drawCTA();tabs();rows();
-  const sp=new URLSearchParams(location.search);if(sp.has("d"))setTimeout(dailyQuiz,300);else if(sp.has("q"))setTimeout(quiz,300);
+  const sp=new URLSearchParams(location.search);const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
+  if(cm)setTimeout(()=>{const ch={s:Math.min(10,+cm[2]),n:(sp.get("n")||"").slice(0,10)};
+    openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">⚔️ 요즘 말 퀴즈 도전장</div>
+    <h3 style="margin:10px 0 6px">${esc(ch.n||"친구")}님이 10문제 중<br><span style="color:var(--ddeum)">${ch.s}개</span> 맞혔어요</h3>
+    <p class="txt">똑같은 10문제예요. 문제마다 20초, 이겨볼래요?</p>
+    <div class="acts" style="justify-content:center"><button class="b1" id="go">도전하기</button><button class="b2" onclick="closeS()">구경만 할게요</button></div></div>`);
+    $("#go").onclick=()=>quiz(cm[1],ch)},300);
+  else if(sp.has("d"))setTimeout(dailyQuiz,300);else if(sp.has("q"))setTimeout(quiz,300);
   const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith("t="))goTab(h.slice(2),1);else if(h)openItem(h);
 }).catch(()=>{$("#rows").innerHTML='<li class="empty" style="display:block">불러오지 못했어요. 새로고침해 주세요.</li>'});
 </script>
