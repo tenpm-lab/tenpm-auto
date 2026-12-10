@@ -56,7 +56,7 @@ button{font-family:inherit}
 .secs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
 .secs button small{font-weight:700;opacity:.6;margin-left:3px}
 .ranks{list-style:none;margin:0;padding:0;columns:1;column-gap:28px}
-@media(min-width:640px){.ranks{columns:2}}
+@media(min-width:640px){.ranks{columns:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(5,auto);grid-auto-flow:column;column-gap:28px}}
 .ranks li{break-inside:avoid;display:flex;align-items:center;gap:12px;padding:10px 2px;border-bottom:1px solid var(--line);cursor:pointer}
 .ranks li:hover .kw{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
 .rn{font-family:var(--display);font-size:22px;width:26px;text-align:center;flex:none}
@@ -241,6 +241,7 @@ body:has(.bg.on) .fab{display:none}
 .bg{overscroll-behavior:contain}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .predc{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin:14px 0 4px}.ph{display:flex;justify-content:space-between;align-items:baseline}.ph b{font-size:16px;font-weight:800}.prec{font-size:12.5px;font-weight:800;color:var(--ddeum)}.pt{margin:8px 0 10px;font-size:15px;line-height:1.6;word-break:keep-all}.pbt{display:grid;gap:8px}.pbt button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}.pbt em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--ink);border-radius:6px;padding:2px 6px;flex:none}.pres{border-radius:12px;padding:10px 12px;margin:8px 0 0;font-size:14.5px;word-break:keep-all}.pres.ok{background:#E7F8EC}.pres.no{background:#F4F2F8}.pres b{font-weight:800}
 .pgr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pgr button{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:10px 4px;font:inherit;font-size:14.5px;font-weight:800;color:var(--ink);cursor:pointer}.pgr span{font-size:22px}
+.thx{display:flex;align-items:center;justify-content:center;font-size:24px;background:var(--paper);position:relative}.thx img{position:absolute;inset:0}.s24{font-size:11.5px;color:var(--mute);font-weight:700;align-self:center;margin-left:4px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -264,7 +265,6 @@ body:has(.bg.on) .fab{display:none}
     <div class="secs" id="secs" role="tablist" aria-label="분야"></div>
     <ol class="ranks" id="ranks"></ol>
     <details class="day" id="day" hidden></details>
-    <div id="pred"></div>
     <div id="rxtop" hidden></div>
     <a class="loglink" href="log/">지난 날 실검 기록장 →</a>
   </section>
@@ -344,7 +344,8 @@ function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clea
 const numb=t=>t;  /* 12/9 사장님: 숫자·금액 강조 없앰 */
 const W=k=>(LIVE&&LIVE.why&&LIVE.why[k])||{};
 /* 12/10 사장님(동기들) "사진이 안보여서 낚시성이 부족" → 구글 트렌드 기사 사진(작은 것) 먼저, 없으면 기사 대표 사진 */
-const PIC=(x,big)=>{const n=(x.news||[]).find(n=>n.p);return big?(W(x.kw).img||(n&&n.p)||""):((n&&n.p)||W(x.kw).img||"")};
+const SECI={"연예":"🎤","스포츠":"⚽","정치":"🏛️","경제":"💰","사회":"📰","IT":"💻","생활":"🏠"};
+const PIC=(x,big)=>{const n=(x.news||[]).find(n=>n.p);return big?(W(x.kw).img||(n&&n.p)||W(x.kw).p||""):((n&&n.p)||W(x.kw).p||W(x.kw).img||"")};
 const IMG=(u,c)=>u?`<span class="${c}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`:"";
 let SEC="전체";
 const SECS=["전체","연예","스포츠","정치","경제","사회","IT","생활"];
@@ -368,14 +369,19 @@ function drawBoard(){
     for(const d of all){if(out.length>=10)break;if(d.sec===s)add(d,1)}
     for(const d of all){if(out.length>=10)break;if(W(d.kw).by==="AI"&&(d.sec2||[]).includes(s))add(d,1)}  /* 그래도 모자라면 두 번째로 어울리는 분야인 것까지 */
     return out.slice(0,10)};
+  /* 12/10 사장님 "개수는 24시간 기준으로" → 탭 숫자 = 최근 24시간 동안 실검에 오른 검색어 수(같은 검색어는 하나로) */
+  const since=new Date(Date.now()+9*36e5-864e5).toISOString().slice(0,16).replace("T"," ");
+  const c24={},s24=new Set();
+  const cnt24=(d)=>{const a=key(d.kw);if(s24.has(a))return;s24.add(a);c24[d.sec||"사회"]=(c24[d.sec||"사회"]||0)+1;c24.전체=(c24.전체||0)+1};
+  cur.forEach(cnt24);day.forEach(cnt24);rec.filter(d=>(d.at||"")>=since).forEach(cnt24);
   const cnt={};SECS.slice(1).forEach(s=>cnt[s]=pool(s).length);
-  $("#secs").innerHTML=SECS.filter(s=>s==="전체"||cnt[s]).map(s=>`<button role="tab" aria-selected="${s===SEC}" data-s="${s}">${s}${s!=="전체"?`<small>${cnt[s]}</small>`:""}</button>`).join("");
+  $("#secs").innerHTML=SECS.filter(s=>s==="전체"||cnt[s]).map(s=>`<button role="tab" aria-selected="${s===SEC}" data-s="${s}">${s}${c24[s]?`<small>${c24[s]}</small>`:""}</button>`).join("")+`<span class="s24">24시간</span>`;
   $("#secs").querySelectorAll("button").forEach(b=>b.onclick=()=>{SEC=b.dataset.s;drawBoard()});
   const L=SEC==="전체"?cur:pool(SEC);
   const mk=x=>x.mark==="new"?`<span class="mk new">NEW</span>`:
     x.mark==="up"?`<span class="mk up">▲${x.d||""}</span>`:
     x.mark==="down"&&x.d?`<span class="mk down">▼${-x.d}</span>`:`<span class="mk same">–</span>`;
-  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span>${IMG(PIC(x),"th")}<span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
+  r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span><span class="th thx">${SECI[x.sec]||"🔥"}${PIC(x)?`<img src="${esc(PIC(x))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</span><span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
   r.querySelectorAll("li[data-i]").forEach(li=>{const x=L[+li.dataset.i];
     const go=()=>x.past?openLive(-1,{kw:x.kw,news:x.news||[],traffic:"",best:x.best||"-",first:x.first||(x.at||"").slice(11),sec:x.sec}):openLive(x.rank-1);
     li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
@@ -813,7 +819,7 @@ Promise.all([
   const H=(l&&l.date===TODAY&&l.hits)||{};
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();if(LIVE){loadRxTop();drawPred()}
+  drawBoard();drawCTA();tabs();rows();if(LIVE){loadRxTop()}
   const sp=new URLSearchParams(location.search);const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
   if(cm)setTimeout(()=>{const ch={s:Math.min(10,+cm[2]),n:(sp.get("n")||"").slice(0,10)};
     openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">⚔️ 요즘 말 퀴즈 도전장</div>

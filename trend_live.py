@@ -760,6 +760,11 @@ def main():
                 if m["img"]:
                     w["img"], w["imgs"], w["imgu"] = m["img"], n.get("s", ""), n["u"]
         print("AI 이름 예:", " / ".join(f'{d["kw"]}→{why[d["kw"]].get("topic")}' for d in todo[:8] if why.get(d["kw"], {}).get("by") == "AI"))
+    # 12/10 분야 탭의 지난 검색어도 사진이 나오게: 실검판에 있을 때 구글 기사 작은 사진을 why 에 남겨 둠
+    for x in items:
+        pic = next((n.get("p") for n in (x.get("news") or []) if n.get("p")), "")
+        if pic and why.get(x["kw"]) is not None and not why[x["kw"]].get("p"):
+            why[x["kw"]]["p"] = pic
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
     data = {
         "date": today,
