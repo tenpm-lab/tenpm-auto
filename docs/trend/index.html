@@ -724,7 +724,7 @@ async function addHome(){if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){
   toast("브라우저 메뉴(⋮)에서 '홈 화면에 추가'를 눌러주세요")}
 // 12/10 오늘 반응 순위: 반응 버튼이 쌓이면 '오늘 제일 놀란·웃긴·화난 실검'
 async function loadRxTop(){try{const r=await (await fetch(API+"?a=rxtop")).json();if(!r.ok||!r.rows||!r.rows.length)return;
-  const bad=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1,pickBy=k=>r.rows.filter(x=>x.c[k]>0&&!bad(x.kw)).sort((a,b)=>b.c[k]-a.c[k]||b.c.reduce((p,q)=>p+q,0)-a.c.reduce((p,q)=>p+q,0))[0];
+  const seen=new Set([...(LIVE.items||[]),...(LIVE.day||[])].map(x=>x.kw)),bad=k=>!seen.has(k)||(W(k).by!=="AI"&&(W(k).ai||0)>=1),pickBy=k=>r.rows.filter(x=>x.c[k]>0&&!bad(x.kw)).sort((a,b)=>b.c[k]-a.c[k]||b.c.reduce((p,q)=>p+q,0)-a.c.reduce((p,q)=>p+q,0))[0];
   const L=[[0,"😮","제일 놀란"],[1,"🤣","제일 웃긴"],[2,"😡","제일 화난"]].map(([k,e,t])=>{const x=pickBy(k);return x?{x,e,t,n:x.c[k]}:null}).filter(Boolean);
   if(!L.length)return;const el=$("#rxtop");
   el.innerHTML=`<p class="rxth">오늘 뚜둥 반응 순위</p><div class="rxtl">${L.map((o,i)=>`<button data-i="${i}"><span class="e">${o.e}</span><small>${o.t} 실검</small><b>${esc(W(o.x.kw).topic||o.x.kw)}</b><em>${o.n}명</em></button>`).join("")}</div>`;
