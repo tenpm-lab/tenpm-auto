@@ -2,6 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<meta name="naver-site-verification" content="3788feff9dc9ec8d2d5a23372a2e85d31afb5428" />
 <script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\/tenpm-auto\/trend/,"")+location.search+location.hash)</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>뚜둥 — 실검이 돌아왔다</title>
@@ -372,7 +373,7 @@ function drawBoard(){
     el.querySelectorAll("button").forEach(b=>b.onclick=()=>{const d=D2[+b.dataset.k];openLive(-1,{kw:d.kw,news:d.news||[],traffic:"",best:d.best,first:d.first})});}
 }
 function openLive(i,dx){
-  const x=dx||LIVE.items[i];
+  const x=dx||LIVE.items[i];LK=x.kw;
   const mine=D.find(d=>d.live===x.kw);
   const ko=t=>/[가-힣]/.test(t||"");const nz=t=>(t||"").toLowerCase().replace(/\s/g,"");
   const tk=x.kw.split(/[\s·]+/).map(nz).filter(t=>t.length>=2);const hit=t=>nz(t).includes(nz(x.kw))||tk.some(k=>nz(t).includes(k));
@@ -391,7 +392,7 @@ function openLive(i,dx){
   ${W(x.kw).story?`<div class="story"><b>30초 정리</b><p>${esc(W(x.kw).story)}</p></div>`:""}
   ${kn2.length?`<div class="src">${kn2.map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener"><span>${esc(clip(n.t))}</span><small>${esc(n.s)}</small></a>`).join("")}</div>`:(W(x.kw).story?"":`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`)}
   <div class="rxw" id="rxw"><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
-  <div class="acts"><button class="b2" onclick="closeS()">닫기</button></div>`);
+  <div class="acts">${SURL(x.kw)?`<button class="b1" onclick="shareLive()">친구한테 보내기</button><a class="b2" href="${SURL(x.kw)}">페이지로 보기</a>`:""}<button class="b2" onclick="closeS()">닫기</button></div>`);
   loadRx(x.kw);
 }
 /* 12/10 커뮤니티 글은 긁지 않고(약관·명예훼손 위험), 바로가기도 뺌(사장님 "유입을 뺏기잖아") → 뚜둥 안 반응 투표 */
@@ -485,6 +486,9 @@ async function share(text,url){
   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
   if(await copy(text+"\n"+url))toast("복사했어요. 붙여넣기 하세요");
 }
+// 12/10 실검마다 '○○ 왜 실검?' 페이지 (trend_log.py slug 와 같은 규칙)
+function SURL(kw){if(!LIVE||!LIVE.date||!W(kw).why||!(LIVE.day||[]).some(d=>d.kw===kw))return "";return location.origin+location.pathname.replace(/index\.html$/,"")+"s/"+encodeURIComponent(LIVE.date+"-"+kw.replace(/[^0-9A-Za-z가-힣]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40))+".html"}
+let LK="";function shareLive(){share((W(LK).topic||LK)+", 왜 실검? 👀",SURL(LK))}
 function shareItem(id){const it=D.find(i=>i.id===id);share(`이거 알아? 👀`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html")}
 
 // ===== 요즘력 테스트 v2: 10문제·15초·유형 결과·그림 저장 =====
