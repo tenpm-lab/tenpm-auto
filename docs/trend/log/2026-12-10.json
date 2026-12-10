@@ -753,7 +753,7 @@
 "kw": "잠수함",
 "best": 1,
 "first": "17:30",
-"last": "19:01",
+"last": "19:30",
 "sec": "경제",
 "why": "내주 한국과 페루가 방산협약을 맺고 최대 2조 원 규모의 잠수함 수출을 추진한대요.",
 "ev": "",
@@ -784,7 +784,7 @@
 "kw": "거제경찰서",
 "best": 1,
 "first": "18:30",
-"last": "19:01",
+"last": "19:30",
 "sec": "사회",
 "why": "경찰이 부하 성추행과 인사 개입 의혹을 받는 전직 간부의 비위를 수사하기 위해 근무지를 압수수색했대요.",
 "ev": "",
@@ -803,7 +803,7 @@
 "kw": "지수",
 "best": 1,
 "first": "19:01",
-"last": "19:01",
+"last": "19:30",
 "sec": "경제",
 "why": "미래에셋운용에서 TIGER 미국3개지수액티브 ETF 상장 기념 이벤트를 연대요.",
 "ev": "",
@@ -811,16 +811,53 @@
 "story": "미래에셋자산운용이 TIGER 미국3개지수액티브 상장지수펀드 신규 상장을 기념해 21일까지 투자자 대상 이벤트 2종을 진행해요. 미국 3대 지수 ETF는 상장 첫 주 430억원을 순매수했어요. 앞으로 투자자들의 관심이 계속 이어질지 지켜봐야 해요.",
 "news": [
 {
-"t": "미래에셋운용, 'TIGER 미국3개지수액티브 ETF' 상장 기념 이벤트",
-"u": "https://www.etnews.com/20261210000118",
-"s": "전자신문",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCahzUP0zPSpm_MgMo7NtVGtzcVqHp6Pslf9vJeJo9WyhKUi-oEpbAwmtyijQ"
+"t": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
+"u": "https://www.hankyung.com/article/202612090255i",
+"s": "한국경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4-gfJwE-IxC7_yyFhdXj7wAR4j8wrWnxvQZtKaPpwVuCy7V-e--BHAocDjxk"
 },
 {
-"t": "미래에셋자산운용, ‘TIGER 미국3개지수액티브 ETF’ 상장 기념 이벤트",
-"u": "https://biz.heraldcorp.com/article/10965061",
-"s": "헤럴드경제",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh7t2AY9JQZe0jFTZOvfG6iEkMZ5f-hRqGNXGLFLriu1i4X1QAm5NdE9Oo45A"
+"t": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호",
+"u": "https://www.newspim.com/news/view/20261209000122",
+"s": "뉴스핌",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpqgMwAhrIrcQrr9M3Y6_Gd84wuO4tGwwwpDxPpAIZ0gl2fJhCrdZEp3TUuUs"
+},
+{
+"t": "웰스파고 \"내년까지 S&P500 상승세 이어질 것…기업 실적이 중요\"",
+"u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448499",
+"s": "연합인포맥스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_5i80ctpXVmNgC_YAD-_22CjMMcErBEeYfslWdOYD_c8OMiLmaSwNgBQ0Iz4"
+}
+]
+},
+{
+"kw": "가결",
+"best": 1,
+"first": "19:30",
+"last": "19:30",
+"sec": "정치",
+"why": "사상 초유의 대법원장 탄핵소추안이 국회를 통과해 직무가 정지됐대요.",
+"ev": "",
+"topic": "조희대 대법원장 탄핵안 가결",
+"story": "국회에서 10일 사상 초유의 조희대 대법원장 탄핵소추안이 찬성 169표로 가결됐어요. 이에 따라 조 대법원장은 탄핵소추의결서가 송달되며 직무가 정지됐어요. 앞으로 헌법재판소의 탄핵심판 결과가 나올 때까지 직무 정지 상태가 이어져요.",
+"news": [
+{
+"t": "[속보] 조희대 대법원장 \"탄핵 사유 부당\" 반박",
+"u": "https://imnews.imbc.com/news/2026/society/article/6872478_36918.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-yiDDJWxNztz2DCNppN0b-iwdTagirgVhnb_aFQKVDqJz_QSvk2OgnQEPShA"
+},
+{
+"t": "[속보] 조희대 대법원장에 탄핵소추의결서 송달…직무 정지",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887642&plink=TOPHEAD&cooper=SBSNEWSMAIN",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqVmJZfIq9JGrktE9feT8L4EcYr_7Zj_XmXp-M-G1sqSjTyvKJMYlNd_DqpsQ"
+},
+{
+"t": "[속보] 사상 초유의 ‘대법원장 탄핵소추안’ 국회 통과…조희대 대법원장 직무정지",
+"u": "https://www.khan.co.kr/article/202612101804011",
+"s": "경향신문",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFiOYOL9XZUSfuSkUENy4VdTpFzxBrjydfYhbBXPh1tWsKQFG5Ka5tdqHbbiE"
 }
 ]
 },
@@ -1415,7 +1452,7 @@
 "kw": "10억",
 "best": 2,
 "first": "18:01",
-"last": "19:01",
+"last": "19:30",
 "sec": "경제",
 "why": "현금 10억이 있으면 이자로 먹고산다는 말에 대한 냉혹한 조언을 전했대요.",
 "ev": "",
@@ -1434,7 +1471,7 @@
 "kw": "개인정보",
 "best": 2,
 "first": "19:01",
-"last": "19:01",
+"last": "19:30",
 "sec": "사회",
 "why": "롯데온에서 해킹으로 인해 회원 714만 명의 개인정보가 유출되는 사고가 발생했대요.",
 "ev": "",
