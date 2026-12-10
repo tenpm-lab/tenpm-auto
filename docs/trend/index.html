@@ -569,13 +569,13 @@ function dailyRes(){
   const st=lsGet("ddeum_streak",{n:1}),grid=(done.g||"").split("").map(x=>x==="1"?"🟩":"🟥").join("");
   const words=(done.w||[]).map(id=>WD.find(w=>w.id===id)).filter(Boolean);
   const md=d.slice(5).replace("-","/");
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">${md} 오늘의 요즘력</div>
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">${md} 요즘력 테스트</div>
   <div class="score">${done.sc}/5</div><div class="qgrid big">${grid}</div>
   <p class="txt">🔥 ${st.n}일 연속 풀었어요. 내일 새 문제가 나와요.</p>
   <div class="dw">${words.map((w,i)=>`<div class="dwr"><b>${(done.g||"")[i]==="1"?"🟩":"🟥"} ${esc(kn(w.name))}</b><span>${esc(nb(w.one))}</span></div>`).join("")}</div>
   <div class="acts" style="justify-content:center"><button class="b1" id="dsh">결과 보내기</button><button class="b2" onclick="quiz()">10문제 더 풀기</button></div>${APP()?"":`<button class="b2 homeb" onclick="addHome()">📲 홈 화면에 뚜둥 추가하고 내일도 풀기</button>`}</div>`);
   $("#dsh").onclick=async()=>{const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?d";
-    const t=`뚜둥 오늘의 요즘력 ${md} ${done.sc}/5\n${grid} 🔥${st.n}일\n\n${u}`;
+    const t=`뚜둥 요즘력 테스트 ${md} ${done.sc}/5\n${grid} 🔥${st.n}일\n\n${u}`;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
     if(await copy(t))toast("결과를 복사했어요. 단톡방에 붙여넣기!")};
   drawCTA();
@@ -735,7 +735,7 @@ function drawCTA(){
   const dd=lsGet("ddeum_daily",{}),today=dd.d===KST(),st=lsGet("ddeum_streak",{n:0});
   // 12/10 연속 기록 크게: 어제나 오늘 풀었으면 이어지는 중, 아니면 0
   const yd=new Date(Date.parse(KST())-864e5).toISOString().slice(0,10),alive=st.last===KST()||st.last===yd,n=alive?st.n:0;
-  $("#daily").innerHTML=`<div class="quiz">${n?`<span class="fire" title="연속 기록">🔥<b>${n}</b><small>일 연속</small></span>`:""}<div><strong id="dyh">${today?`오늘의 요즘력 ${dd.sc}/5`:"오늘의 요즘력"}</strong><small class="dsub">${today?"내일 새 문제가 나와요":n?`오늘 풀면 ${n+1}일째!`:"하루 5문제 · 요즘 말 알아?"}</small></div>
+  $("#daily").innerHTML=`<div class="quiz">${n?`<span class="fire" title="연속 기록">🔥<b>${n}</b><small>일 연속</small></span>`:""}<div><strong id="dyh">요즘력 테스트</strong><small class="dsub">${today?`오늘 ${dd.sc}/5 · 내일 새 문제`:n?`오늘의 5문제 · 풀면 ${n+1}일째!`:"오늘의 5문제 · 요즘 말 알아?"}</small></div>
   <div class="qbtns"><button id="dayBtn">${today?"결과":"풀기"}</button><button id="quizBtn" class="rbtn">10문제</button><button id="rankBtn" class="rbtn">랭킹</button></div></div>`;
   $("#dayBtn").onclick=dailyQuiz;$("#quizBtn").onclick=quiz;$("#rankBtn").onclick=()=>showRank("");
 }
