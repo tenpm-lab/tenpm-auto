@@ -2168,7 +2168,7 @@
   {
    "kw": "과징금",
    "first": "14:01",
-   "last": "15:58",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2198,7 +2198,7 @@
   {
    "kw": "컵라면",
    "first": "14:01",
-   "last": "15:58",
+   "last": "16:01",
    "best": 2,
    "news": [
     {
@@ -2208,10 +2208,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfT_irRdpkdyriEicsBI0DcMFP4vTsHhrxLMN1oEQDahrB8hXZkQ4or729acY"
     },
     {
-     "t": "'라붐' 소피 마르소, 송혜교 만나 \"넌 최고\" 극찬…60세 안믿기는 동안 미모까지",
-     "u": "https://www.news1.kr/entertain/celebrity-topic/6378063",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLofbL2aFQq-702MO--po_evUIaWRWlTzLUbZVyH4fEI0EWBv_Lz3mGjG-v0s"
+     "t": "소피 마르소, 송혜교에 “넌 최고야”…국경 넘은 두 배우의 만남",
+     "u": "https://www.donga.com/news/Culture/article/all/20261207/135154121/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfe3crYwBae5b2BnM8hTq_Yy7lpys2GJy5wmRtj4fSXPaXNA5GdSxybxIf8no"
     },
     {
      "t": "송혜교, 드레스 입고 컵라면 먹방…감량엔 저녁 두부",
@@ -2287,7 +2287,7 @@
   {
    "kw": "장학금",
    "first": "14:31",
-   "last": "15:58",
+   "last": "16:01",
    "best": 2,
    "news": [
     {
@@ -2343,7 +2343,7 @@
   {
    "kw": "기아",
    "first": "15:01",
-   "last": "15:58",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2373,7 +2373,7 @@
   {
    "kw": "kbs 연예대상",
    "first": "15:01",
-   "last": "15:58",
+   "last": "16:01",
    "best": 2,
    "news": [
     {
@@ -2401,7 +2401,7 @@
   {
    "kw": "듄: 파트 3",
    "first": "15:58",
-   "last": "15:58",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2429,7 +2429,7 @@
   {
    "kw": "더 시즌즈",
    "first": "15:58",
-   "last": "15:58",
+   "last": "16:01",
    "best": 2,
    "news": [
     {
@@ -2457,7 +2457,7 @@
   {
    "kw": "차량 화재",
    "first": "15:58",
-   "last": "15:58",
+   "last": "16:01",
    "best": 3,
    "news": [
     {
@@ -2487,7 +2487,7 @@
   {
    "kw": "한국장기조직기증원",
    "first": "15:58",
-   "last": "15:58",
+   "last": "16:01",
    "best": 4,
    "news": [
     {
@@ -4655,6 +4655,23 @@
    "sd": "2026-12-10",
    "st": 0
   },
+  "과징금": {
+   "why": "공정위가 대리점 등급 차별 등 법위반 행위로 아디다스코리아에 과징금을 부과했대요.",
+   "topic": "아디다스코리아 공정위 과징금",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "img": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/10/jhp_20261210_4.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/econo/article/6872359_36932.html",
+   "story": "공정거래위원회가 대리점 매장에 등급을 매겨 상품 주문을 제한한 아디다스코리아에 제재를 결정했어요. 공정위는 대리점법 위반 행위로 시정명령과 함께 과징금 2억5500만원을 부과하기로 했어요.",
+   "sd": "2026-12-10",
+   "st": 0
+  },
   "한국장기조직기증원": {
    "why": "마트를 운영하던 50대 가장이 장기기증으로 5명에게 새 삶을 선물했대요.",
    "topic": "마트 사장 장기기증",
@@ -4667,6 +4684,21 @@
    "imgs": "동아일보",
    "imgu": "https://www.donga.com/news/Society/article/all/20261210/135175276/2",
    "story": "50대 가장 정재구 씨가 뇌사 장기기증으로 5명의 환자에게 새 삶을 선물했어요. 평소 헌혈과 기부를 실천해 온 고인은 마지막 순간에도 심장과 폐, 간, 양쪽 신장을 기증하고 세상을 떠났어요. 유가족의 작별과 함께 주변의 안타까움과 감동이 이어지고 있어요.",
+   "sd": "2026-12-10",
+   "st": 0
+  },
+  "kbs 연예대상": {
+   "why": "인순이와 리센느 등이 2026 KBS 연예대상 축하 무대에 출격한다고 해요.",
+   "topic": "2026 KBS 연예대상 라인업",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "img": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.050901427179479f8b87dc70c703ab2b_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12230770",
+   "story": "40주년을 맞은 2026 KBS 연예대상 축하 무대 라인업이 공개되었어요. 인순이와 성시경, 박서진, 딘딘, 리센느 등이 무대에 오른대요. 오는 26일 서울 여의도 KBS홀에서 행사가 열릴 예정이에요.",
    "sd": "2026-12-10",
    "st": 0
   },
@@ -4687,33 +4719,18 @@
    "sd": "2026-12-10",
    "st": 0
   },
-  "kbs 연예대상": {
-   "why": "인순이와 리센느 등이 2026 KBS 연예대상 축하 무대에 출격한다고 해요.",
-   "topic": "2026 KBS 연예대상 라인업",
-   "tag": "스포츠",
+  "듄: 파트 3": {
+   "why": "시리즈 역대 최고 사전 예매량을 기록했대요.",
+   "topic": "듄3 사전 예매량",
+   "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "연예",
    "sec2": [],
-   "img": "https://pimg.mk.co.kr/news/cms/202612/10/news-p.v1.20261210.050901427179479f8b87dc70c703ab2b_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12230770",
-   "story": "40주년을 맞은 2026 KBS 연예대상 축하 무대 라인업이 공개되었어요. 인순이와 성시경, 박서진, 딘딘, 리센느 등이 무대에 오른대요. 오는 26일 서울 여의도 KBS홀에서 행사가 열릴 예정이에요.",
-   "sd": "2026-12-10",
-   "st": 0
-  },
-  "더 시즌즈": {
-   "why": "KBS2 더 시즌즈에서 임영웅과 성시경이 한 무대에 섰대요.",
-   "topic": "임영웅 성시경 무대",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://www.chosun.com/resizer/v2/2MO3ZZRSLFDKNDOJKX6F3GNZ3M.jpg?auth=6d3925d74e1170e64123449ff1f617cb62bd10ca5e120b4f04e8779e5b5786df&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
-   "story": "가수 임영웅이 KBS2 음악 토크쇼 더 시즌즈 녹화에 참여했어요. 성시경의 러브콜에 응답해 두 사람이 한 무대에 섰대요. 지하 주차장을 통해 극비리에 녹화가 진행돼 큰 화제를 모았어요.",
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1714,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121014217265044_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/10/2026121014217265044",
+   "story": "영화 듄: 파트 3가 시리즈 역대 최고 사전 예매량을 기록했어요. 사전 예매 28만 장을 돌파하며 12월 극장가 흥행 기대감을 높였어요. 앞으로 영화가 공개된 뒤 어떤 흥행 성적을 거둘지 주목돼요.",
    "sd": "2026-12-10",
    "st": 0
   },
@@ -4749,18 +4766,18 @@
    "sd": "2026-12-10",
    "st": 0
   },
-  "듄: 파트 3": {
-   "why": "시리즈 역대 최고 사전 예매량을 기록했대요.",
-   "topic": "듄3 사전 예매량",
-   "tag": "",
+  "더 시즌즈": {
+   "why": "KBS2 더 시즌즈에서 임영웅과 성시경이 한 무대에 섰대요.",
+   "topic": "임영웅 성시경 무대",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "연예",
    "sec2": [],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1714,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121014217265044_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/10/2026121014217265044",
-   "story": "영화 듄: 파트 3가 시리즈 역대 최고 사전 예매량을 기록했어요. 사전 예매 28만 장을 돌파하며 12월 극장가 흥행 기대감을 높였어요. 앞으로 영화가 공개된 뒤 어떤 흥행 성적을 거둘지 주목돼요.",
+   "img": "https://www.chosun.com/resizer/v2/2MO3ZZRSLFDKNDOJKX6F3GNZ3M.jpg?auth=6d3925d74e1170e64123449ff1f617cb62bd10ca5e120b4f04e8779e5b5786df&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/08/MIZWCYJUHFSGENTCMQ4WKNZZGY/",
+   "story": "가수 임영웅이 KBS2 음악 토크쇼 더 시즌즈 녹화에 참여했어요. 성시경의 러브콜에 응답해 두 사람이 한 무대에 섰대요. 지하 주차장을 통해 극비리에 녹화가 진행돼 큰 화제를 모았어요.",
    "sd": "2026-12-10",
    "st": 0
   },
@@ -4780,23 +4797,6 @@
    "st": 0,
    "sd": "2026-12-10",
    "story": "배우 송혜교가 드레스를 입고 바닥에서 컵라면을 먹는 소탈한 모습이 공개되었대요. 이 영상은 강민경의 유튜브 채널에 올라온 일상 영상에서 공개되었어요. 이 모습이 화제가 되면서 과거 송혜교의 다이어트 경험과 몸매 관리법이 다시 주목받고 있대요."
-  },
-  "과징금": {
-   "why": "공정위가 대리점 등급 차별 등 법위반 행위로 아디다스코리아에 과징금을 부과했대요.",
-   "topic": "아디다스코리아 공정위 과징금",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "img": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/10/jhp_20261210_4.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/econo/article/6872359_36932.html",
-   "story": "공정거래위원회가 대리점 매장에 등급을 매겨 상품 주문을 제한한 아디다스코리아에 제재를 결정했어요. 공정위는 대리점법 위반 행위로 시정명령과 함께 과징금 2억5500만원을 부과하기로 했어요.",
-   "sd": "2026-12-10",
-   "st": 0
   }
  },
  "recent": [
@@ -9340,7 +9340,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -9356,10 +9356,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfT_irRdpkdyriEicsBI0DcMFP4vTsHhrxLMN1oEQDahrB8hXZkQ4or729acY"
     },
     {
-     "t": "'라붐' 소피 마르소, 송혜교 만나 \"넌 최고\" 극찬…60세 안믿기는 동안 미모까지",
-     "u": "https://www.news1.kr/entertain/celebrity-topic/6378063",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLofbL2aFQq-702MO--po_evUIaWRWlTzLUbZVyH4fEI0EWBv_Lz3mGjG-v0s"
+     "t": "소피 마르소, 송혜교에 “넌 최고야”…국경 넘은 두 배우의 만남",
+     "u": "https://www.donga.com/news/Culture/article/all/20261207/135154121/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfe3crYwBae5b2BnM8hTq_Yy7lpys2GJy5wmRtj4fSXPaXNA5GdSxybxIf8no"
     },
     {
      "t": "송혜교, 드레스 입고 컵라면 먹방…감량엔 저녁 두부",
@@ -9368,7 +9368,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM4Wgdk1TBCNMtkqfb9nl49Biih6-p2w-o2W23Hvl7tARAQszez-n4cdOz_t8"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -9451,7 +9451,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3JHww6fs6MpO-TZSXgYkTt0LzH6kZrnXExIwaBXqGdbSE71InLawgM6hz-Us"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "사회",
    "sec2": []
   },
@@ -9503,7 +9503,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWN4xMPJg4T7ds7BORFuMvW4yzIBkJZW_BYuK3ROYNqOuUm1x-LVlyg_xXcvw"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -9531,7 +9531,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPnCH99455JW5IMyKLPOUTYoyDu8Df5MTxexc_C8znHZJhENKoaDkAaGzFjtA"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "연예",
    "sec2": []
   },
@@ -9557,7 +9557,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjIlYEh80KgFxCb4LkCYmugo3DwpFM1jIpzPRNfGkH5ei2ex4bobg8Rk2k91k"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "연예",
    "sec2": []
   },
@@ -9583,7 +9583,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEsASUn_K5mr5YPDaxbobw0OitOfbpE7c-McWiVoaPRhpN82kxpldCxvRIw38"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "연예",
    "sec2": []
   },
@@ -9609,7 +9609,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHh86r-iNLIjtXTJd7g5XqTYSRuSAdo4LjdeODMAR1Wn-IXyrcoqYzznEnZ8c"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -9637,7 +9637,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-WFmjWEovaWppoGKIr1zF33P8PzwWxQHgWu9sP2937LjrZEKq4UqXlFbxHgw"
     }
    ],
-   "at": "2026-12-10 15:58",
+   "at": "2026-12-10 16:01",
    "sec": "사회",
    "sec2": []
   }
@@ -9645,7 +9645,7 @@
  "hits": {
   "mrtrot": "미스터트롯"
  },
- "updated": "2026-12-10 15:58",
+ "updated": "2026-12-10 16:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -9674,7 +9674,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjIlYEh80KgFxCb4LkCYmugo3DwpFM1jIpzPRNfGkH5ei2ex4bobg8Rk2k91k"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -9702,7 +9702,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEsASUn_K5mr5YPDaxbobw0OitOfbpE7c-McWiVoaPRhpN82kxpldCxvRIw38"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -9730,7 +9730,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHh86r-iNLIjtXTJd7g5XqTYSRuSAdo4LjdeODMAR1Wn-IXyrcoqYzznEnZ8c"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -9760,7 +9760,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-WFmjWEovaWppoGKIr1zF33P8PzwWxQHgWu9sP2937LjrZEKq4UqXlFbxHgw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -9788,8 +9788,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWN4xMPJg4T7ds7BORFuMvW4yzIBkJZW_BYuK3ROYNqOuUm1x-LVlyg_xXcvw"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -9818,8 +9818,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPnCH99455JW5IMyKLPOUTYoyDu8Df5MTxexc_C8znHZJhENKoaDkAaGzFjtA"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -9846,8 +9846,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3JHww6fs6MpO-TZSXgYkTt0LzH6kZrnXExIwaBXqGdbSE71InLawgM6hz-Us"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -9874,8 +9874,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -9892,10 +9892,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfT_irRdpkdyriEicsBI0DcMFP4vTsHhrxLMN1oEQDahrB8hXZkQ4or729acY"
     },
     {
-     "t": "'라붐' 소피 마르소, 송혜교 만나 \"넌 최고\" 극찬…60세 안믿기는 동안 미모까지",
-     "u": "https://www.news1.kr/entertain/celebrity-topic/6378063",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLofbL2aFQq-702MO--po_evUIaWRWlTzLUbZVyH4fEI0EWBv_Lz3mGjG-v0s"
+     "t": "소피 마르소, 송혜교에 “넌 최고야”…국경 넘은 두 배우의 만남",
+     "u": "https://www.donga.com/news/Culture/article/all/20261207/135154121/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfe3crYwBae5b2BnM8hTq_Yy7lpys2GJy5wmRtj4fSXPaXNA5GdSxybxIf8no"
     },
     {
      "t": "송혜교, 드레스 입고 컵라면 먹방…감량엔 저녁 두부",
@@ -9904,8 +9904,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM4Wgdk1TBCNMtkqfb9nl49Biih6-p2w-o2W23Hvl7tARAQszez-n4cdOz_t8"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -9933,8 +9933,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCjBAnHC_mXwa3fMERVdK96xfxbCCWckNlt3RwzJHZok6exr3Fw0lZeGuQcbs"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   }
