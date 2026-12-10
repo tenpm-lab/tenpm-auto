@@ -569,7 +569,7 @@ function dailyRes(){
   const st=lsGet("ddeum_streak",{n:1}),grid=(done.g||"").split("").map(x=>x==="1"?"🟩":"🟥").join("");
   const words=(done.w||[]).map(id=>WD.find(w=>w.id===id)).filter(Boolean);
   const md=d.slice(5).replace("-","/");
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">${md} 오늘의 5문제</div>
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">${md} 오늘의 요즘력</div>
   <div class="score">${done.sc}/5</div><div class="qgrid big">${grid}</div>
   <p class="txt">🔥 ${st.n}일 연속 풀었어요. 내일 새 문제가 나와요.</p>
   <div class="dw">${words.map((w,i)=>`<div class="dwr"><b>${(done.g||"")[i]==="1"?"🟩":"🟥"} ${esc(kn(w.name))}</b><span>${esc(nb(w.one))}</span></div>`).join("")}</div>
@@ -635,7 +635,7 @@ function res(){
     if(await copy(t))toast("도전장을 복사했어요. 단톡방에 붙여넣기!")};
   $("#sv").onclick=saveCard;
   try{const n=localStorage.getItem("nick");if(n)$("#nick").value=n}catch(e){}
-  $("#nick").oninput=()=>$("#nerr").textContent="";
+  $("#nick").oninput=e=>{if(!e.isComposing&&$("#nerr").textContent)$("#nerr").textContent=""};
   $("#up").onclick=submitScore;
 }
 async function saveCard(){
@@ -705,7 +705,7 @@ function tipForm(){
   <label class="fl">관련 링크 (선택)<input id="tl" maxlength="300" placeholder="https://"></label>
   <p class="ferr" id="terr"></p>
   <div class="acts"><button class="b1" id="tsend">보내기</button><button class="b2" onclick="closeS()">닫기</button></div>`);
-  $("#tw").oninput=()=>$("#terr").textContent="";
+  $("#tw").oninput=e=>{if(!e.isComposing&&$("#terr").textContent)$("#terr").textContent=""};
   $("#tsend").onclick=async()=>{const w=$("#tw").value.trim();if(!w){$("#terr").textContent="이름을 적어 주세요";return}
     $("#tsend").disabled=true;$("#tsend").textContent="보내는 중…";
     try{const r=await api({kind:"tip",word:w,desc:$("#td").value.trim(),link:$("#tl").value.trim()});
@@ -735,7 +735,7 @@ function drawCTA(){
   const dd=lsGet("ddeum_daily",{}),today=dd.d===KST(),st=lsGet("ddeum_streak",{n:0});
   // 12/10 연속 기록 크게: 어제나 오늘 풀었으면 이어지는 중, 아니면 0
   const yd=new Date(Date.parse(KST())-864e5).toISOString().slice(0,10),alive=st.last===KST()||st.last===yd,n=alive?st.n:0;
-  $("#daily").innerHTML=`<div class="quiz">${n?`<span class="fire" title="연속 기록">🔥<b>${n}</b><small>일 연속</small></span>`:""}<div><strong id="dyh">${today?`오늘 ${dd.sc}/5`:"오늘의 문제"}</strong><small class="dsub">${today?"내일 새 문제가 나와요":n?`오늘 풀면 ${n+1}일째!`:"5문제 · 하루 한 번"}</small></div>
+  $("#daily").innerHTML=`<div class="quiz">${n?`<span class="fire" title="연속 기록">🔥<b>${n}</b><small>일 연속</small></span>`:""}<div><strong id="dyh">${today?`오늘의 요즘력 ${dd.sc}/5`:"오늘의 요즘력"}</strong><small class="dsub">${today?"내일 새 문제가 나와요":n?`오늘 풀면 ${n+1}일째!`:"하루 5문제 · 요즘 말 알아?"}</small></div>
   <div class="qbtns"><button id="dayBtn">${today?"결과":"풀기"}</button><button id="quizBtn" class="rbtn">10문제</button><button id="rankBtn" class="rbtn">랭킹</button></div></div>`;
   $("#dayBtn").onclick=dailyQuiz;$("#quizBtn").onclick=quiz;$("#rankBtn").onclick=()=>showRank("");
 }
@@ -753,7 +753,7 @@ function ideaForm(k){
   <div class="acts"><button class="b1" id="isend">보내기</button><button class="b2" onclick="closeS()">닫기</button></div>`);
   let cur=k;
   document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{cur=b.dataset.k;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#ix").placeholder=IPH[cur]});
-  $("#ix").oninput=()=>$("#ierr").textContent="";
+  $("#ix").oninput=e=>{if(!e.isComposing&&$("#ierr").textContent)$("#ierr").textContent=""};
   $("#isend").onclick=async()=>{const x=$("#ix").value.trim();if(x.length<2){$("#ierr").textContent="내용을 적어 주세요";return}
     $("#isend").disabled=true;$("#isend").textContent="보내는 중…";
     const ua=(/iPhone|iPad/.test(navigator.userAgent)?"아이폰":/Android/.test(navigator.userAgent)?"안드로이드":"PC")+" · "+innerWidth+"px";
@@ -800,6 +800,6 @@ Promise.all([
   const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith("t="))goTab(h.slice(2),1);else if(h)openItem(h);
 }).catch(()=>{$("#rows").innerHTML='<li class="empty" style="display:block">불러오지 못했어요. 새로고침해 주세요.</li>'});
 </script>
-<script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\]'"’”][.?!])\s+(?=\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>
+<script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\]'"’”][.?!])\s+(?=\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){var ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName))return;m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>
 </body>
 </html>
