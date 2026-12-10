@@ -12,7 +12,7 @@ import html, json, os, re, sys
 from datetime import date
 
 SITE = "뚜둥"
-BASE = "https://tenpm-lab.github.io/tenpm-auto/trend/"
+BASE = "https://ttudung.com/"
 TAG = "실검이 돌아왔다. 뜻까지 알려주는 실검"
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
@@ -144,7 +144,8 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}"""
 
 # 12/9 사장님 "창 들어가면 홈이랑 뒤로가기가 있어야할거 같은데" — 하위 페이지 위쪽 고정 막대
-NAV = ('<nav class="sub"><button class="bk" type="button" onclick="(document.referrer.indexOf(location.host)>-1&&history.length>1)?history.back():location.href=\'../\'">← 뒤로</button>'
+MOVE = '<script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\\/tenpm-auto\\/trend/,"")+location.search+location.hash)</script>'
+NAV = (MOVE + '<nav class="sub"><button class="bk" type="button" onclick="(document.referrer.indexOf(location.host)>-1&&history.length>1)?history.back():location.href=\'../\'">← 뒤로</button>'
        f'<a class="sl" href="../" aria-label="{SITE} 홈"><span class="logo">{SITE}</span></a><a class="hm" href="../">홈</a></nav>'
        + '<script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\\]\'"’”][.?!])\\s+(?=\\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>')
 
