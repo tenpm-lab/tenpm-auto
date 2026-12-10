@@ -93,6 +93,7 @@ def day_page(d, rows, prev_d, next_d):
         ns.sort(key=hit, reverse=True)
         if ns and hit(ns[0]) >= 2:
             ns = [n for n in ns if hit(n) >= 2]
+        ns = ns[:1]  # 12/10 동기들 피드백 "뉴스 기사는 1개면 충분"
         news = "".join(f'<a href="{e(n["u"])}" target="_blank" rel="noopener nofollow"><span>{e(re.sub(r"^\[[^]]{1,6}\]\s*", "", n.get("t", "")))}</span><small>{e(n.get("s", ""))}</small></a>' for n in ns)
         more = (f'<div class="dt"><div class="chips"><span>{e(r.get("sec") or "사회")}</span><span>그날 최고 {r["best"]}위</span><span>{tm}</span></div>'
                 + (f'<div class="src">{news}</div>' if news else "")
