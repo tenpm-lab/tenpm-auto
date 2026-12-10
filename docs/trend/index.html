@@ -195,7 +195,7 @@ body:has(.bg.on) .fab{display:none}
 .th{flex:none;width:56px;height:56px;border-radius:12px;overflow:hidden;background:var(--line)}.th img{width:100%;height:100%;object-fit:cover;display:block}
 .hero{display:block;margin:-4px 44px 6px 0;border-radius:16px;overflow:hidden;background:var(--line);height:min(52vw,280px)}.hero img{width:100%;height:100%;object-fit:cover;display:block}.cap{font-size:11.5px;color:var(--mute);margin:0 0 10px}
 .story{background:#FFF9DB;border-radius:14px;padding:14px 16px;margin:14px 0 10px}.story b{display:block;font-size:13px;color:#8a6d00;margin-bottom:6px}.story p{margin:0;font-size:15.5px;line-height:1.8;color:var(--ink);word-break:keep-all}
-.rxq{font-size:14px;font-weight:800;color:var(--ink);margin:16px 0 8px}.rx{display:flex;gap:6px}.rx button{flex:1;border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 2px;font:700 13.5px/1.25 var(--body);color:var(--ink);cursor:pointer}.rx button small{display:block;color:var(--mute);font-size:12px;margin-top:3px;min-height:15px}.rx button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}.rx button[aria-pressed=true] small{color:#fff}
+.rxq{font-size:14px;font-weight:800;color:var(--ink);margin:16px 0 8px}.rx{display:flex;gap:6px}.rx button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:54px;border:2px solid var(--line);background:#fff;border-radius:12px;padding:8px 2px;font:700 13.5px/1.25 var(--body);color:var(--ink);cursor:pointer}.rx button small{display:block;color:var(--mute);font-size:12px}.rx button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff}.rx button[aria-pressed=true] small{color:#fff}
 .more{font-size:13px;color:var(--mute);margin:14px 0 0}.more a{color:var(--ink);font-weight:700;text-decoration:underline;margin-left:10px}
 .txt{font-size:16px;line-height:1.75;color:#33324a;word-break:keep-all}
 .boss{border-left:4px solid var(--hl);background:#FFFBEA;border-radius:0 12px 12px 0;padding:12px 14px;margin:16px 0;font-size:15px;line-height:1.6}
@@ -379,7 +379,7 @@ function openLive(i,dx){
   ${mine?`<p class="lede">요즘 탭에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
   ${W(x.kw).story?`<div class="story"><b>30초 정리</b><p>${esc(W(x.kw).story)}</p></div>`:""}
   ${kn2.length?`<div class="src">${kn2.map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener"><span>${esc(clip(n.t))}</span><small>${esc(n.s)}</small></a>`).join("")}</div>`:(W(x.kw).story?"":`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`)}
-  <div class="rxw" id="rxw" hidden><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
+  <div class="rxw" id="rxw"><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
   <div class="acts"><button class="b2" onclick="closeS()">닫기</button></div>`);
   loadRx(x.kw);
 }
@@ -387,13 +387,17 @@ function openLive(i,dx){
 const RX=[["😮","놀람"],["🤣","웃김"],["😡","화남"],["🤔","글쎄"]];
 function rxKey(kw){return "ddeum_rx_"+(LIVE.date||"")+"_"+kw}
 function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=localStorage.getItem(rxKey(kw))}catch(e){}
-  const tot=c.reduce((a,b)=>a+b,0);
-  box.innerHTML=RX.map((r,i)=>`<button data-i="${i}" aria-pressed="${mine==i}">${r[0]} ${r[1]}<small>${mine!==null&&tot?Math.round(c[i]/tot*100)+"%":(c[i]||"")}</small></button>`).join("");
-  $("#rxw").hidden=false;
-  box.querySelectorAll("button").forEach(b=>b.onclick=async()=>{if(mine!==null)return;const i=+b.dataset.i;mine=String(i);try{localStorage.setItem(rxKey(kw),i)}catch(e){}
-    c=c.slice();c[i]=(c[i]||0)+1;drawRx(kw,c);try{const r=await api({kind:"react",kw,r:i,id:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});if(r.ok&&r.c)drawRx(kw,r.c)}catch(e){}});
+  c=c||[0,0,0,0];const tot=c.reduce((a,b)=>a+b,0);
+  /* 12/10 사장님 "다시 취소가 안되네, 다른거 누르는거도 안되고" → 같은 걸 다시 누르면 취소, 다른 걸 누르면 바꿈 */
+  box.innerHTML=RX.map((r,i)=>`<button data-i="${i}" aria-pressed="${mine==i}"><span>${r[0]} ${r[1]}</span>${mine!==null&&tot?`<small>${Math.round(c[i]/tot*100)}%</small>`:""}</button>`).join("");
+  $("#rxw").hidden=false;RXC[kw]=c;
+  box.querySelectorAll("button").forEach(b=>b.onclick=async()=>{const i=+b.dataset.i,prev=mine===null?-1:+mine,next=prev===i?-1:i;
+    try{next<0?localStorage.removeItem(rxKey(kw)):localStorage.setItem(rxKey(kw),next)}catch(e){}
+    const c2=c.slice();if(prev>=0&&c2[prev]>0)c2[prev]--;if(next>=0)c2[next]++;drawRx(kw,c2);
+    try{const r=await api({kind:"react",kw,r:next,p:prev,id:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});if(r.ok&&r.c)drawRx(kw,r.c)}catch(e){}});
 }
-async function loadRx(kw){try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c))drawRx(kw,r.c)}catch(e){}}
+const RXC={};
+async function loadRx(kw){drawRx(kw,RXC[kw]);try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c))drawRx(kw,r.c)}catch(e){}}
 
 document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{MODE=b.dataset.m;OPEN={};document.querySelectorAll(".sort button").forEach(x=>x.setAttribute("aria-pressed",x===b));rows()});
 function tabs(){

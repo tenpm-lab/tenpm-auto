@@ -8,7 +8,7 @@
  * POST {kind:'tip', word, desc, link}         → 제보 저장 + 디스코드 알림
  * POST {kind:'idea', type, text, contact, ua} → 의견 저장 + 디스코드 알림
  * GET  ?a=react&kw=검색어   → 오늘 그 실검 반응 수 [놀람, 웃김, 화남, 글쎄]
- * POST {kind:'react', kw, r} → 반응 하나 더함 (12/10, '반응' 탭: 날짜·검색어·놀람·웃김·화남·글쎄)
+ * POST {kind:'react', kw, r, p, id} → 반응 r 하나 더하고 p(전에 누른 것) 하나 뺌, r=-1 이면 취소 (12/10, '반응' 탭: 날짜·검색어·놀람·웃김·화남·글쎄)
  *
  * 디스코드 알림: 프로젝트 설정 → 스크립트 속성에 DISCORD_WEBHOOK = 웹후크 주소
  *   (주소는 여기 코드·저장소에 절대 적지 않음)
@@ -123,15 +123,16 @@ function doPost(e) {
       return out_({ ok: true });
     }
     if (b.kind === 'react') {
-      const kw = clean_(b.kw, 40), r = Math.floor(Number(b.r));
-      if (!kw || !(r >= 0 && r <= 3)) return out_({ ok: false, m: '잘못된 반응' });
+      const kw = clean_(b.kw, 40), r = b.r === null || b.r === undefined || b.r === '' ? -1 : Math.floor(Number(b.r));
+      const pv = b.p === null || b.p === undefined || b.p === '' ? -1 : Math.floor(Number(b.p));   // 12/10 바꾸기·취소: 전에 누른 것 하나 뺌
+      if (!kw || !(r >= -1 && r <= 3) || !(pv >= -1 && pv <= 3) || (r < 0 && pv < 0)) return out_({ ok: false, m: '잘못된 반응' });
       if (flood_('react', 3000)) return out_({ ok: false, m: '잠시 뒤에' });
       const x = rxRow_(kw, true);
       // 같은 요청이 두 번 들어와도 한 번만 셈 (12/10 시험에서 한 번 눌렀는데 2가 올라감)
       const nid = clean_(b.id, 40), cc = CacheService.getScriptCache();
       if (nid) { if (cc.get('rx_' + nid)) return out_({ ok: true, c: x.c }); cc.put('rx_' + nid, '1', 600); }
-      x.c[r] += 1;
-      x.s.getRange(x.row, 3 + r).setValue(x.c[r]);
+      if (pv >= 0 && pv !== r && x.c[pv] > 0) { x.c[pv] -= 1; x.s.getRange(x.row, 3 + pv).setValue(x.c[pv]); }
+      if (r >= 0 && r !== pv) { x.c[r] += 1; x.s.getRange(x.row, 3 + r).setValue(x.c[r]); }
       return out_({ ok: true, c: x.c });
     }
     if (b.kind === 'idea') {
