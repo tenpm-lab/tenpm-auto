@@ -258,7 +258,7 @@ body:has(.bg.on) .fab{display:none}
     <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
-  <nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true">실검</button><button role="tab" data-t="word" aria-selected="false">신조어</button><button role="tab" data-t="dict" aria-selected="false">요즘</button><button role="tab" data-t="year" aria-selected="false">결산</button></nav>
+  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true">실검</button><button role="tab" data-t="word" aria-selected="false">신조어</button><button role="tab" data-t="dict" aria-selected="false">요즘</button><button role="tab" data-t="year" aria-selected="false">결산</button></nav>
 
   <div class="pane" data-p="live">
   <section class="board" aria-labelledby="bh">
@@ -832,7 +832,8 @@ function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.se
   document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(t==="word"?"dict":t));
   if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
   if(!keep)history.replaceState(null,"",t==="live"?location.pathname+location.search:"#t="+t);
-  if(!keep&&scrollY>$("#mtab").offsetTop)scrollTo(0,$("#mtab").offsetTop)}
+  /* 12/10 사장님 "신조어 맨위가 열리는게 아니라 스크롤 내린부분부터 보이넹" → 탭(위에 붙는 막대)은 offsetTop 이 같이 움직여서, 막대 바로 위 표시로 계산 */
+  if(!keep){const y=$("#mtop").getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo({top:y,behavior:"instant"})}}
 document.querySelectorAll("#mtab button").forEach(b=>b.onclick=()=>goTab(b.dataset.t));
 $("#q").addEventListener("input",e=>{kw=e.target.value.trim();if(kw)goTab(SET,1);rows()});
 
