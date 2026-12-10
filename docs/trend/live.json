@@ -308,7 +308,7 @@
   {
    "kw": "실버팰리스",
    "first": "02:30",
-   "last": "05:02",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -336,7 +336,7 @@
   {
    "kw": "하포엘 베르셰바 대 유벤투스",
    "first": "04:31",
-   "last": "05:02",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -364,26 +364,26 @@
   {
    "kw": "유로파리그",
    "first": "05:01",
-   "last": "05:02",
+   "last": "05:31",
    "best": 1,
    "news": [
+    {
+     "t": "경기 프리뷰: 야기엘로니안 vs 크리스탈 팰리스, 12월 11일 00:45: 기쁨을 되찾을 기회.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-jagiellonia-vs-crystal-palace-0h45-ngay-11-12-co-hoi-tim-lai-niem-vui",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9bD25k0iVPRtjRj8uiiod8n436LKx7xw2xt949AiX33fIRFWHNX255aqcZsY"
+    },
+    {
+     "t": "야기엘로니아, 크리스털 팰리스와 2-2 무승부…은케티아 동점골",
+     "u": "https://news.jkn.co.kr/post/1157119",
+     "s": "재경일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO8ie0L2i8IEYAWBVOQ0f8CZAF2fT5yVc_8lpFBr9YpWN0ncRjtCoRqft5q3M"
+    },
     {
      "t": "[오피셜] '맨유 화들짝' 깜짝 공식발표, '韓 에이스' 이강인 노렸던 유로파 최다 우승 명장, 빌라와 2031년까지 파격 재계약",
      "u": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
      "s": "스포츠조선",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0l66pn-yG4-QBQLa57FZuU8zBYr9R-pTtgfymSO1UpTJ4aim9kzoFjhPL8Cc"
-    },
-    {
-     "t": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl9904UwS4t1OUWqbGTdMvPaYFAJ3pYZB14s5GYO3heSeWZDIrqAqjt8lMw6Q"
-    },
-    {
-     "t": "경기 프리뷰: AC 밀란 vs 선덜랜드, 12월 11일 오전 3시: 아모림 감독의 팀은 연승 행진을 이어간다.",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
     }
    ],
    "sec": "스포츠",
@@ -392,7 +392,7 @@
   {
    "kw": "오모니아 대 셀틱",
    "first": "05:01",
-   "last": "05:02",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -420,7 +420,7 @@
   {
    "kw": "여객기",
    "first": "05:01",
-   "last": "05:02",
+   "last": "05:31",
    "best": 4,
    "news": [
     {
@@ -443,6 +443,34 @@
     }
    ],
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "밀란 대 선덜랜드",
+   "first": "05:31",
+   "last": "05:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl9904UwS4t1OUWqbGTdMvPaYFAJ3pYZB14s5GYO3heSeWZDIrqAqjt8lMw6Q"
+    },
+    {
+     "t": "경기 프리뷰: AC 밀란 vs 선덜랜드, 12월 11일 오전 3시: 아모림 감독의 팀은 연승 행진을 이어간다.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
+    },
+    {
+     "t": "맨유에서 못 이룬 5연승, AC밀란에서 해냈다···아모림, 14경기 만에 10승 ‘역대급 출발’",
+     "u": "https://sports.khan.co.kr/article/202612071045003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr4s-cEddq8wWM3ZXOJel5BXSyVIWLZCTgF6u7oidKGqG0qkcXbeueYdN9A9Y"
+    }
+   ],
+   "sec": "스포츠",
    "sec2": []
   }
  ],
@@ -4187,6 +4215,22 @@
    "st": 0,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOdRPz0yDUcr8MJbM26YM591X7UWEehdKzS8GX7R15s75LqPw6TNdzZuVkBsI"
   },
+  "오모니아 대 셀틱": {
+   "why": "오모니아 니코시아와 셀틱의 경기 전망 및 홈 이점이 분석되었대요.",
+   "topic": "오모니아 대 셀틱 경기 예측",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796908040231_match_thumb_1636297_0efee29b.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-marseille-vs-celta-vigo-khach-quyet-chan-da-sa-sut",
+   "story": "오모니아 니코시아와 셀틱의 경기가 2026년 12월 11일 0시 45분에 열려요. 두 팀 모두 승점 6점을 기록하고 있어요. 오모니아 니코시아는 홈 이점을 유리한 고지로 활용하고자 해요.",
+   "sd": "2026-12-11",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1TozMr_oZrFBXmFAvbJPg21QdemzbjcXmv-wj02_5n_qAd_RIEGx2dcvvKzY"
+  },
   "실버팰리스": {
    "why": "서브컬처 기대작 실버 팰리스가 14일 정식 출시를 앞두고 출시 및 협업 계획을 공개했대요.",
    "topic": "실버 팰리스 정식 출시",
@@ -4203,21 +4247,21 @@
    "st": 0,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfBF7PskKuCx2kgcTKw2eaaFJvC_C7JvLsbhkD6Sd7EL9vatsAizN8Vzw1Glw"
   },
-  "오모니아 대 셀틱": {
-   "why": "오모니아 니코시아와 셀틱의 경기 전망 및 홈 이점이 분석되었대요.",
-   "topic": "오모니아 대 셀틱 경기 예측",
-   "tag": "",
+  "밀란 대 선덜랜드": {
+   "why": "아모림 감독이 AC밀란에서 14경기 만에 10승을 거뒀대요.",
+   "topic": "아모림 밀란 10승",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
    "sec2": [],
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/10/1796908040231_match_thumb_1636297_0efee29b.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-marseille-vs-celta-vigo-khach-quyet-chan-da-sa-sut",
-   "story": "오모니아 니코시아와 셀틱의 경기가 2026년 12월 11일 0시 45분에 열려요. 두 팀 모두 승점 6점을 기록하고 있어요. 오모니아 니코시아는 홈 이점을 유리한 고지로 활용하고자 해요.",
+   "img": "https://media.yonhapnewstv.co.kr/article/MYH/20261207/MYH20261207235301EoO.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
+   "story": "AC밀란과 선덜랜드의 유로파리그 첫 맞대결이 펼쳐져요. 아모림 감독은 AC밀란 부임 후 14경기 만에 10승을 거두며 가파른 상승세를 달리고 있어요. 양 팀의 다가올 경기 결과에 팬들의 관심이 집중되고 있어요.",
    "sd": "2026-12-11",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1TozMr_oZrFBXmFAvbJPg21QdemzbjcXmv-wj02_5n_qAd_RIEGx2dcvvKzY"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl9904UwS4t1OUWqbGTdMvPaYFAJ3pYZB14s5GYO3heSeWZDIrqAqjt8lMw6Q"
   }
  },
  "recent": [
@@ -10169,7 +10213,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9JjVKN4ltfnrVv59ov7DfA7zpnQqABeY3KHQaZkUuNgVVlrtV1wueze1fWF0"
     }
    ],
-   "at": "2026-12-11 05:02",
+   "at": "2026-12-11 05:31",
    "sec": "IT",
    "sec2": []
   },
@@ -10195,7 +10239,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTznBQW1Vl_bAAMUcOyOiYCn5oQX1cVhDaYDnTb65JHen4wuEatoPiGU75wmQA"
     }
    ],
-   "at": "2026-12-11 05:02",
+   "at": "2026-12-11 05:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -10203,25 +10247,25 @@
    "kw": "유로파리그",
    "news": [
     {
+     "t": "경기 프리뷰: 야기엘로니안 vs 크리스탈 팰리스, 12월 11일 00:45: 기쁨을 되찾을 기회.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-jagiellonia-vs-crystal-palace-0h45-ngay-11-12-co-hoi-tim-lai-niem-vui",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9bD25k0iVPRtjRj8uiiod8n436LKx7xw2xt949AiX33fIRFWHNX255aqcZsY"
+    },
+    {
+     "t": "야기엘로니아, 크리스털 팰리스와 2-2 무승부…은케티아 동점골",
+     "u": "https://news.jkn.co.kr/post/1157119",
+     "s": "재경일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO8ie0L2i8IEYAWBVOQ0f8CZAF2fT5yVc_8lpFBr9YpWN0ncRjtCoRqft5q3M"
+    },
+    {
      "t": "[오피셜] '맨유 화들짝' 깜짝 공식발표, '韓 에이스' 이강인 노렸던 유로파 최다 우승 명장, 빌라와 2031년까지 파격 재계약",
      "u": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
      "s": "스포츠조선",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0l66pn-yG4-QBQLa57FZuU8zBYr9R-pTtgfymSO1UpTJ4aim9kzoFjhPL8Cc"
-    },
-    {
-     "t": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl9904UwS4t1OUWqbGTdMvPaYFAJ3pYZB14s5GYO3heSeWZDIrqAqjt8lMw6Q"
-    },
-    {
-     "t": "경기 프리뷰: AC 밀란 vs 선덜랜드, 12월 11일 오전 3시: 아모림 감독의 팀은 연승 행진을 이어간다.",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
     }
    ],
-   "at": "2026-12-11 05:02",
+   "at": "2026-12-11 05:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -10247,7 +10291,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1vUSw8rb7xH90rTFH3O7jyxtATWIy4aVYwD_4UJHEdDSXXVqMG3Lc7pe6VeA"
     }
    ],
-   "at": "2026-12-11 05:02",
+   "at": "2026-12-11 05:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -10273,28 +10317,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDTavSr23xvQdaha8VkqMr-IwNSET5ndz-nvWqKgrKkwP4-1o6eGSUUfAeRQ"
     }
    ],
-   "at": "2026-12-11 05:02",
+   "at": "2026-12-11 05:31",
    "sec": "사회",
    "sec2": []
-  }
- ],
- "hits": {},
- "updated": "2026-12-11 05:02",
- "source": {
-  "t": "구글 트렌드 한국 급상승 검색어",
-  "u": "https://trends.google.co.kr/trending?geo=KR"
- },
- "items": [
+  },
   {
-   "kw": "유로파리그",
-   "traffic": "100+",
+   "kw": "밀란 대 선덜랜드",
    "news": [
-    {
-     "t": "[오피셜] '맨유 화들짝' 깜짝 공식발표, '韓 에이스' 이강인 노렸던 유로파 최다 우승 명장, 빌라와 2031년까지 파격 재계약",
-     "u": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0l66pn-yG4-QBQLa57FZuU8zBYr9R-pTtgfymSO1UpTJ4aim9kzoFjhPL8Cc"
-    },
     {
      "t": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
      "u": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
@@ -10306,10 +10335,79 @@
      "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
      "s": "Vietnam.vn",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
+    },
+    {
+     "t": "맨유에서 못 이룬 5연승, AC밀란에서 해냈다···아모림, 14경기 만에 10승 ‘역대급 출발’",
+     "u": "https://sports.khan.co.kr/article/202612071045003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr4s-cEddq8wWM3ZXOJel5BXSyVIWLZCTgF6u7oidKGqG0qkcXbeueYdN9A9Y"
     }
    ],
-   "mark": "same",
+   "at": "2026-12-11 05:31",
+   "sec": "스포츠",
+   "sec2": []
+  }
+ ],
+ "hits": {},
+ "updated": "2026-12-11 05:31",
+ "source": {
+  "t": "구글 트렌드 한국 급상승 검색어",
+  "u": "https://trends.google.co.kr/trending?geo=KR"
+ },
+ "items": [
+  {
+   "kw": "밀란 대 선덜랜드",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[오늘의영상] 감독님을 위해서라면…아모림 행복축구는 현재진행형",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261207235301EoO",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl9904UwS4t1OUWqbGTdMvPaYFAJ3pYZB14s5GYO3heSeWZDIrqAqjt8lMw6Q"
+    },
+    {
+     "t": "경기 프리뷰: AC 밀란 vs 선덜랜드, 12월 11일 오전 3시: 아모림 감독의 팀은 연승 행진을 이어간다.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ac-milan-vs-sunderland-3h00-ngay-11-12-thay-tro-amorim-noi-mach-thang-hoa",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJK2Jek_JZomBWADOhO8GHL3GFVR2Q9Qt9K9hAF4z6dG0eteNSm717jXMeUNw"
+    },
+    {
+     "t": "맨유에서 못 이룬 5연승, AC밀란에서 해냈다···아모림, 14경기 만에 10승 ‘역대급 출발’",
+     "u": "https://sports.khan.co.kr/article/202612071045003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr4s-cEddq8wWM3ZXOJel5BXSyVIWLZCTgF6u7oidKGqG0qkcXbeueYdN9A9Y"
+    }
+   ],
+   "mark": "new",
    "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "유로파리그",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "경기 프리뷰: 야기엘로니안 vs 크리스탈 팰리스, 12월 11일 00:45: 기쁨을 되찾을 기회.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-jagiellonia-vs-crystal-palace-0h45-ngay-11-12-co-hoi-tim-lai-niem-vui",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9bD25k0iVPRtjRj8uiiod8n436LKx7xw2xt949AiX33fIRFWHNX255aqcZsY"
+    },
+    {
+     "t": "야기엘로니아, 크리스털 팰리스와 2-2 무승부…은케티아 동점골",
+     "u": "https://news.jkn.co.kr/post/1157119",
+     "s": "재경일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO8ie0L2i8IEYAWBVOQ0f8CZAF2fT5yVc_8lpFBr9YpWN0ncRjtCoRqft5q3M"
+    },
+    {
+     "t": "[오피셜] '맨유 화들짝' 깜짝 공식발표, '韓 에이스' 이강인 노렸던 유로파 최다 우승 명장, 빌라와 2031년까지 파격 재계약",
+     "u": "https://www.sportschosun.com/football/2026-12-10/202612100100066470005072",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0l66pn-yG4-QBQLa57FZuU8zBYr9R-pTtgfymSO1UpTJ4aim9kzoFjhPL8Cc"
+    }
+   ],
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -10336,8 +10434,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1vUSw8rb7xH90rTFH3O7jyxtATWIy4aVYwD_4UJHEdDSXXVqMG3Lc7pe6VeA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -10364,8 +10462,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTznBQW1Vl_bAAMUcOyOiYCn5oQX1cVhDaYDnTb65JHen4wuEatoPiGU75wmQA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -10392,8 +10490,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDTavSr23xvQdaha8VkqMr-IwNSET5ndz-nvWqKgrKkwP4-1o6eGSUUfAeRQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -10420,8 +10518,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9JjVKN4ltfnrVv59ov7DfA7zpnQqABeY3KHQaZkUuNgVVlrtV1wueze1fWF0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "IT",
    "sec2": []
   },
@@ -10448,8 +10546,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzUU3fZchGBuPh83LTToGgOpH6GiKCO4_w8gK5U78AL5OwPv6nfGBWcQvzvwc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -10478,8 +10576,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkcWLj3CELA2hceZ8thxjCDl6Btaz8dEkr5SCS-YA-Ri-sQrgg672wL58tyWM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -10506,8 +10604,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRZU-MRNLtBowBLw2Don3Fe_QJF4Mt0yGk3xnn5G7FW3LU__pA3EeFQOS8abE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "사회"
@@ -10536,40 +10634,12 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXojiq43lPz4w5CC7Dpi6JY-PptaUmXmW97peJXwahkIFPNvAj1yDeqYvKKZA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "경제"
    ]
-  },
-  {
-   "kw": "한지현",
-   "traffic": "",
-   "news": [
-    {
-     "t": "한지현, 운동장서 뜨거운 러닝 열정",
-     "u": "https://www.topstarnews.net/news/articleView.html?idxno=16298427",
-     "s": "톱스타뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm_ZJLX0s9C41rGC1RxYkbv4zlMwknoaiV2ChSWvytI-yXKAF_58eT3max6-s"
-    },
-    {
-     "t": "'무쇠소녀단' 또 부상…대회 3일 전 연우 다쳐",
-     "u": "https://m.imbc.com/enews/view/527677",
-     "s": "MBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUPgGdBCHkEMo8fNUA8M_rjKp-SptBtPSEIXPG79cTWn_JGx7Sl20F0UzKV2k"
-    },
-    {
-     "t": "'무쇠소녀단3', 이토록 지독하고 이토록 다정한 도전 [예능 뜯어보기]",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/09/2026120914007254196",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgfspDh2QAUAy-EvB5hDaE2wxubyMTmtC2iUZd3yqnfA0KpyEIheKlftJboV0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
   }
  ]
 }
