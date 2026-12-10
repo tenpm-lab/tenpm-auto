@@ -237,6 +237,7 @@ body:has(.bg.on) .fab{display:none}
 .fire{flex:none;display:flex;align-items:baseline;gap:2px;background:var(--ink);color:#fff;border-radius:14px;padding:8px 11px;font-size:18px}.fire b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--hl)}.fire small{font-size:12px;font-weight:700;margin-left:2px}.dsub{display:block;font-size:12.5px;font-weight:700;color:#6b5a00;margin-top:2px}
 .homeb{display:block;width:100%;margin-top:12px}
 @media(max-width:560px){#daily .quiz{flex-wrap:wrap;row-gap:12px}#daily .qbtns{margin-left:0;width:100%}#daily .qbtns button{flex:1}}.dsub{white-space:nowrap}
+#rxtop{margin:14px 0 4px}.rxth{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 8px}.rxtl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.rxtl button{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:10px 8px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:0;font:inherit;color:var(--ink)}.rxtl .e{font-size:22px}.rxtl small{font-size:11.5px;font-weight:700;color:var(--mute)}.rxtl b{font-size:14px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rxtl em{font-style:normal;font-size:12px;font-weight:800;color:var(--ddeum)}
 </style>
 </head>
 <body>
@@ -260,6 +261,7 @@ body:has(.bg.on) .fab{display:none}
     <div class="secs" id="secs" role="tablist" aria-label="분야"></div>
     <ol class="ranks" id="ranks"></ol>
     <details class="day" id="day" hidden></details>
+    <div id="rxtop" hidden></div>
     <a class="loglink" href="log/">지난 날 실검 기록장 →</a>
   </section>
 
@@ -720,6 +722,15 @@ const APP=()=>matchMedia("(display-mode: standalone)").matches||navigator.standa
 async function addHome(){if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null;return}
   if(/iPhone|iPad/.test(navigator.userAgent))return openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가</div><h3>앱처럼 바로 열기</h3><p class="txt">1. 사파리 아래쪽 <b>공유 버튼(□↑)</b>을 눌러요<br>2. 목록을 내려 <b>'홈 화면에 추가'</b>를 눌러요<br>3. 오른쪽 위 <b>추가</b>를 누르면 끝</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
   toast("브라우저 메뉴(⋮)에서 '홈 화면에 추가'를 눌러주세요")}
+// 12/10 오늘 반응 순위: 반응 버튼이 쌓이면 '오늘 제일 놀란·웃긴·화난 실검'
+async function loadRxTop(){try{const r=await (await fetch(API+"?a=rxtop")).json();if(!r.ok||!r.rows||!r.rows.length)return;
+  const bad=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1,pickBy=k=>r.rows.filter(x=>x.c[k]>0&&!bad(x.kw)).sort((a,b)=>b.c[k]-a.c[k]||b.c.reduce((p,q)=>p+q,0)-a.c.reduce((p,q)=>p+q,0))[0];
+  const L=[[0,"😮","제일 놀란"],[1,"🤣","제일 웃긴"],[2,"😡","제일 화난"]].map(([k,e,t])=>{const x=pickBy(k);return x?{x,e,t,n:x.c[k]}:null}).filter(Boolean);
+  if(!L.length)return;const el=$("#rxtop");
+  el.innerHTML=`<p class="rxth">오늘 뚜둥 반응 순위</p><div class="rxtl">${L.map((o,i)=>`<button data-i="${i}"><span class="e">${o.e}</span><small>${o.t} 실검</small><b>${esc(W(o.x.kw).topic||o.x.kw)}</b><em>${o.n}명</em></button>`).join("")}</div>`;
+  el.hidden=false;
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{const kw=L[+b.dataset.i].x.kw,i=LIVE.items.findIndex(x=>x.kw===kw);if(i>=0)return openLive(i);
+    const d=(LIVE.day||[]).find(x=>x.kw===kw)||{kw};openLive(-1,{kw,news:d.news||[],traffic:"",best:d.best||"-",first:d.first||"",sec:d.sec})})}catch(e){}}
 function drawCTA(){
   const dd=lsGet("ddeum_daily",{}),today=dd.d===KST(),st=lsGet("ddeum_streak",{n:0});
   // 12/10 연속 기록 크게: 어제나 오늘 풀었으면 이어지는 중, 아니면 0
@@ -777,7 +788,7 @@ Promise.all([
   const H=(l&&l.date===TODAY&&l.hits)||{};
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();
+  drawBoard();drawCTA();tabs();rows();if(LIVE)loadRxTop();
   const sp=new URLSearchParams(location.search);const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
   if(cm)setTimeout(()=>{const ch={s:Math.min(10,+cm[2]),n:(sp.get("n")||"").slice(0,10)};
     openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">⚔️ 요즘 말 퀴즈 도전장</div>

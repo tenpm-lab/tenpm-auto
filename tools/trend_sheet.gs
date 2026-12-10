@@ -8,6 +8,7 @@
  * POST {kind:'tip', word, desc, link}         → 제보 저장 + 디스코드 알림
  * POST {kind:'idea', type, text, contact, ua} → 의견 저장 + 디스코드 알림
  * GET  ?a=react&kw=검색어   → 오늘 그 실검 반응 수 [놀람, 웃김, 화남, 글쎄]
+ * GET  ?a=rxtop             → 오늘 반응 받은 실검 전부 [{kw, c}] (12/10 '오늘 제일 ○○한 실검')
  * POST {kind:'react', kw, r, p, id} → 반응 r 하나 더하고 p(전에 누른 것) 하나 뺌, r=-1 이면 취소 (12/10, '반응' 탭: 날짜·검색어·놀람·웃김·화남·글쎄)
  *
  * 디스코드 알림: 프로젝트 설정 → 스크립트 속성에 DISCORD_WEBHOOK = 웹후크 주소
@@ -76,6 +77,19 @@ function doGet(e) {
     const v = ideas_().getDataRange().getValues().slice(1).filter(r => r[4] === '하는 중' || r[4] === '반영함');
     return out_({ ok: true, ideas: v.slice(-30).reverse().map(r => ({
       d: Utilities.formatDate(new Date(r[0]), 'Asia/Seoul', 'MM.dd'), k: r[1], x: r[2], st: r[4], re: r[5] })) });
+  }
+  if (a === 'rxtop') {
+    const cache = CacheService.getScriptCache(), hit = cache.get('rxtop');
+    if (hit) return out_(JSON.parse(hit));
+    const d = kday_(), v = reacts_().getDataRange().getValues(), rows = [];
+    for (let i = v.length - 1; i >= 1; i--) {
+      const dd = v[i][0] instanceof Date ? Utilities.formatDate(v[i][0], 'Asia/Seoul', 'yyyy-MM-dd') : String(v[i][0]);
+      if (dd !== d) break;
+      rows.push({ kw: v[i][1], c: v[i].slice(2, 6).map(Number) });
+    }
+    const res = { ok: true, d, rows };
+    cache.put('rxtop', JSON.stringify(res), 60);
+    return out_(res);
   }
   if (a === 'react') {
     const kw = clean_(e.parameter.kw, 40);
