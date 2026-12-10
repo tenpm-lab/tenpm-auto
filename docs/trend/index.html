@@ -276,7 +276,7 @@ body:has(.bg.on) .fab{display:none}
 
   <div class="pane" data-p="dict" hidden>
   <section aria-labelledby="dh">
-    <div class="dict-h"><h2 id="dh">요즘 뜨는 것</h2><div class="sort" role="group" aria-label="정렬"><button data-m="new" aria-pressed="true">TOP 10</button><button data-m="status" aria-pressed="false">상태별</button></div></div>
+    <div class="dict-h"><h2 id="dh">요즘 뜨는 것</h2><div class="sort" role="group" aria-label="정렬"><button data-m="new" aria-pressed="true">인기순</button><button data-m="fresh" aria-pressed="false">새로 뜬 것</button></div></div>
     <div class="tabs" id="tabs" role="toolbar" aria-label="분류"></div>
     <ul class="rows" id="rows"></ul>
   </section>
@@ -468,6 +468,15 @@ function rows(){
     const M=L.filter(i=>eff(i)!=="steady").sort((a,b)=>(b.seen||"").localeCompare(a.seen||""));let mh="",cur="";
     for(const it of M){const m=mon(it.seen||"2026-01");if(m!==cur){cur=m;mh+=`<li class="grp sub"><b>${m}</b></li>`}mh+=rowHTML(it)}
     h+=box("mon","월별로 보기",M.length,"달마다 뜬 순서",mh);
+  }
+  else if(MODE==="fresh"){
+    // 12/11 사장님 "유명한순 카테고리랑 신규 카테고리 두개로" — 최근에 기사로 확인된 순(seen), 날짜 머리글
+    const F=L.filter(i=>eff(i)!=="fading"&&eff(i)!=="steady").sort((a,b)=>(b.seen||"").localeCompare(a.seen||"")||(b.added||"").localeCompare(a.added||""));
+    const mk="f|"+SET+"|"+cat,n=Math.min(MORE[mk]||10,F.length);
+    h+=`<li class="grp"><b>새로 뜬 것</b><small>${F.length}</small><em>최근에 화제가 된 순서</em></li>`;
+    let cur="";
+    for(const it of F.slice(0,n)){const d=it.seen||"";const t=d?`${+d.slice(5,7)}월 ${+d.slice(8,10)}일`:"";if(t!==cur){cur=t;h+=`<li class="grp sub"><b>${t}</b></li>`}h+=rowHTML(it)}
+    if(n<F.length)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-mk="${esc(mk)}">${Math.min(10,F.length-n)}개 더 보기 <small>(${n}/${F.length})</small></button></li>`;
   }
   else{
     for(const st of ["hot","rising","steady","fading"]){
