@@ -46,6 +46,43 @@ def numb(t):
     return t  # 12/9 사장님: 숫자·금액 강조 전부 없앰
 
 
+SP = os.path.join(ROOT, "s")
+
+
+def slug(d, kw):
+    """12/10 실검마다 '○○ 왜 실검?' 페이지 주소 (s/2026-12-10-검색어.html)."""
+    return d + "-" + re.sub(r"[^0-9A-Za-z가-힣]+", "-", kw).strip("-")[:40]
+
+
+def has_page(r):
+    return bool(r.get("why"))
+
+
+def kw_page(d, r, others):
+    from urllib.parse import quote
+    name = r.get("topic") or r["kw"]
+    url = f"{BASE}s/{quote(slug(d, r['kw']))}.html"
+    title = f"{name} 왜 실검? {kday(d)} 무슨 일인지 30초 정리"
+    desc = (r.get("why", "") + " " + r.get("story", ""))[:150]
+    ns = [n for n in (r.get("news") or []) if n.get("u")][:1]
+    news = "".join(f'<a href="{e(n["u"])}" target="_blank" rel="noopener nofollow"><span>{e(re.sub(r"^\[[^]]{1,6}\]\s*", "", n.get("t", "")))}</span><small>{e(n.get("s", ""))}</small></a>' for n in ns)
+    tm = r["first"] if r["first"] == r["last"] else f'{r["first"]}~{r["last"]}'
+    ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title, "datePublished": d,
+                     "description": desc, "mainEntityOfPage": url, "publisher": {"@type": "Organization", "name": SITE}}, ensure_ascii=False)
+    oth = "".join(f'<li><a href="{quote(slug(d, o["kw"]))}.html"><b>{e(o.get("topic") or o["kw"])}</b><small>{e(o.get("why", ""))}</small></a></li>' for o in others[:8])
+    return head(title, desc, url).replace("</head>", f'<meta property="og:title" content="{e(name)}, 왜 실검?"><meta property="og:description" content="{e(r.get("why", ""))}"><meta property="og:image" content="{BASE}og/site.jpg"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script></head>', 1) + f"""<article>
+<div class="meta">{kday(d)} 실검 · {e(r.get("sec") or "사회")} · 최고 {r["best"]}위 · {tm}</div>
+<h1><span>{e(name)}, 왜 실검?</span></h1>
+<p class="sum" style="font-size:18px;font-weight:800;color:var(--ink)">{e(r.get("why", ""))}</p>
+""" + (f'<div class="why3"><b>30초 정리</b><p>{e(r["story"])}</p></div>' if r.get("story") else "") + (f'<div class="lg" style="box-shadow:none;border-width:2px"><div class="src" style="margin:0">{news}</div></div>' if news else "") + f"""
+<p style="margin:22px 0"><a class="b1" href="../">지금 실검 보러 가기</a> <a class="b2" href="../log/{d}.html">{kday(d)} 실검 전체</a></p>
+</article>
+""" + (f'<h2>같은 날 뜬 실검</h2><ul class="cal">{oth}</ul>' if oth else "") + f"""
+<footer>구글 트렌드 한국 급상승 검색어를 30분마다 모아, 기사를 바탕으로 정리해요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+</div></body></html>
+"""
+
+
 def kday(d):
     y, m, dd = map(int, d.split("-"))
     return f"{m}월 {dd}일 ({WD[date(y, m, dd).weekday()]})"
@@ -70,6 +107,7 @@ def head(title, desc, url):
 
 
 def day_page(d, rows, prev_d, next_d):
+    from urllib.parse import quote
     url = f"{BASE}log/{d}.html"
     top = [r.get("topic") or r["kw"] for r in rows[:5]]
     title = f"{kday(d)} 실검 순위 — 그날 뜬 검색어 {len(rows)}개"
@@ -98,6 +136,7 @@ def day_page(d, rows, prev_d, next_d):
         more = (f'<div class="dt"><div class="chips"><span>{e(r.get("sec") or "사회")}</span><span>그날 최고 {r["best"]}위</span><span>{tm}</span></div>'
                 + (f'<p class="st" style="margin:10px 0;padding:12px 14px;background:#FFF9DB;border-radius:12px;font-size:15px;line-height:1.75">{e(r["story"])}</p>' if r.get("story") else "")
                 + (f'<div class="src">{news}</div>' if news else "")
+                + (f'<a class="nv" href="../s/{quote(slug(d, r["kw"]))}.html">이 실검 따로 보기 ›</a>' if has_page(r) else "")
                 + '</div>')  # 12/10 사장님 "괜히 네이버로 유도하고 이런게.." → 네이버 링크 뺌
         li.append(f'<li class="{"t" if i < 3 else ""}"><details><summary><span class="rn">{i + 1}</span><span class="kw">{e(r.get("topic") or r["kw"])}</span>{w}</summary>{more}</details></li>')
     nav = (f'<a href="{prev_d}.html">← {kday(prev_d)}</a>' if prev_d else "<span></span>") + \
@@ -159,6 +198,11 @@ def main():
         if i >= len(dates) - 2 or not os.path.exists(os.path.join(LOG, f"{dd}.html")):
             with open(os.path.join(LOG, f"{dd}.html"), "w", encoding="utf-8") as f:
                 f.write(day_page(dd, rows, dates[i - 1] if i else None, dates[i + 1] if i + 1 < len(dates) else None))
+            os.makedirs(SP, exist_ok=True)
+            pg = [r for r in rows if has_page(r)]
+            for r in pg:
+                with open(os.path.join(SP, slug(dd, r["kw"]) + ".html"), "w", encoding="utf-8") as f:
+                    f.write(kw_page(dd, r, [o for o in pg if o is not r]))
         days.append((dd, len(rows), [r.get("topic") or r["kw"] for r in rows[:3]]))
     with open(os.path.join(LOG, "index.html"), "w", encoding="utf-8") as f:
         f.write(index_page(days[::-1]))
@@ -166,7 +210,7 @@ def main():
     sp = os.path.join(ROOT, "sitemap.xml")
     if os.path.exists(sp):
         s = open(sp, encoding="utf-8").read()
-        s = re.sub(r"<url><loc>[^<]*/log/[^<]*</loc>.*?</url>\n?", "", s)
+        s = re.sub(r"<url><loc>[^<]*/(log|s)/[^<]*</loc>.*?</url>\n?", "", s)
         add = "".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in log_urls(dates))
         s = s.replace("</urlset>", add + "</urlset>")
         open(sp, "w", encoding="utf-8").write(s)
@@ -176,8 +220,13 @@ def main():
 def log_urls(dates=None):
     if dates is None:
         dates = sorted(f[:-5] for f in os.listdir(LOG) if re.match(r"\d{4}-\d\d-\d\d\.json$", f)) if os.path.isdir(LOG) else []
+    from urllib.parse import quote
     out = [(f"{BASE}log/", dates[-1])] if dates else []
-    return out + [(f"{BASE}log/{d}.html", d) for d in dates]
+    out += [(f"{BASE}log/{d}.html", d) for d in dates]
+    for d in dates:  # 12/10 실검별 페이지도 검색에 걸리게
+        rows = json.load(open(os.path.join(LOG, f"{d}.json"), encoding="utf-8"))["rows"]
+        out += [(f"{BASE}s/{quote(slug(d, r['kw']))}.html", d) for r in rows if has_page(r)]
+    return out
 
 
 if __name__ == "__main__":
