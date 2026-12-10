@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="naver-site-verification" content="3788feff9dc9ec8d2d5a23372a2e85d31afb5428" />
 <script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\/tenpm-auto\/trend/,"")+location.search+location.hash)</script>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#FF3D6E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>뚜둥 — 실검이 돌아왔다</title>
 <meta name="description" content="매시간 바뀌는 검색 급상승, 요즘 쓰는 말, 성수 팝업, 줄 서는 디저트까지. 출처 달아 정리하고 부장님도 이해하게 풀어드려요.">
@@ -233,6 +234,9 @@ body:has(.bg.on) .fab{display:none}
 .toast.on{opacity:1}
 .vsb{background:var(--ink);color:#fff;border-radius:18px;padding:16px 14px 14px;margin:44px 0 16px;text-align:center}.vsb b{font-size:22px;font-weight:800}.vsr{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px}.vsr span{display:flex;flex-direction:column;align-items:center;font-size:13px;font-weight:700;opacity:.85;max-width:110px;word-break:keep-all}.vsr em{font-style:normal;font-family:var(--display);font-size:40px;line-height:1.1;opacity:1}.vsr i{font-style:normal;font-family:var(--display);color:var(--hl);font-size:20px}
 .chb{display:block;width:100%;margin:16px 0 0;font-size:17px;padding:15px}
+.fire{flex:none;display:flex;align-items:baseline;gap:2px;background:var(--ink);color:#fff;border-radius:14px;padding:8px 11px;font-size:18px}.fire b{font-family:var(--display);font-weight:400;font-size:26px;color:var(--hl)}.fire small{font-size:12px;font-weight:700;margin-left:2px}.dsub{display:block;font-size:12.5px;font-weight:700;color:#6b5a00;margin-top:2px}
+.homeb{display:block;width:100%;margin-top:12px}
+@media(max-width:560px){#daily .quiz{flex-wrap:wrap;row-gap:12px}#daily .qbtns{margin-left:0;width:100%}#daily .qbtns button{flex:1}}.dsub{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -567,7 +571,7 @@ function dailyRes(){
   <div class="score">${done.sc}/5</div><div class="qgrid big">${grid}</div>
   <p class="txt">🔥 ${st.n}일 연속 풀었어요. 내일 새 문제가 나와요.</p>
   <div class="dw">${words.map((w,i)=>`<div class="dwr"><b>${(done.g||"")[i]==="1"?"🟩":"🟥"} ${esc(kn(w.name))}</b><span>${esc(nb(w.one))}</span></div>`).join("")}</div>
-  <div class="acts" style="justify-content:center"><button class="b1" id="dsh">결과 보내기</button><button class="b2" onclick="quiz()">10문제 더 풀기</button></div></div>`);
+  <div class="acts" style="justify-content:center"><button class="b1" id="dsh">결과 보내기</button><button class="b2" onclick="quiz()">10문제 더 풀기</button></div>${APP()?"":`<button class="b2 homeb" onclick="addHome()">📲 홈 화면에 뚜둥 추가하고 내일도 풀기</button>`}</div>`);
   $("#dsh").onclick=async()=>{const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?d";
     const t=`뚜둥 오늘의 요즘력 ${md} ${done.sc}/5\n${grid} 🔥${st.n}일\n\n${u}`;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
@@ -710,9 +714,17 @@ function tipForm(){
 
 
 // ===== 요즘력 퀴즈 카드 (매번 새 10문제) =====
+// 12/10 홈 화면에 추가 (안드로이드 크롬은 바로 창, 아이폰은 방법 안내)
+let DIP=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e});
+const APP=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+async function addHome(){if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null;return}
+  if(/iPhone|iPad/.test(navigator.userAgent))return openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가</div><h3>앱처럼 바로 열기</h3><p class="txt">1. 사파리 아래쪽 <b>공유 버튼(□↑)</b>을 눌러요<br>2. 목록을 내려 <b>'홈 화면에 추가'</b>를 눌러요<br>3. 오른쪽 위 <b>추가</b>를 누르면 끝</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
+  toast("브라우저 메뉴(⋮)에서 '홈 화면에 추가'를 눌러주세요")}
 function drawCTA(){
   const dd=lsGet("ddeum_daily",{}),today=dd.d===KST(),st=lsGet("ddeum_streak",{n:0});
-  $("#daily").innerHTML=`<div class="quiz"><strong id="dyh">${today?`오늘 ${dd.sc}/5 🔥${st.n}`:"오늘의 문제"}</strong>
+  // 12/10 연속 기록 크게: 어제나 오늘 풀었으면 이어지는 중, 아니면 0
+  const yd=new Date(Date.parse(KST())-864e5).toISOString().slice(0,10),alive=st.last===KST()||st.last===yd,n=alive?st.n:0;
+  $("#daily").innerHTML=`<div class="quiz">${n?`<span class="fire" title="연속 기록">🔥<b>${n}</b><small>일 연속</small></span>`:""}<div><strong id="dyh">${today?`오늘 ${dd.sc}/5`:"오늘의 문제"}</strong><small class="dsub">${today?"내일 새 문제가 나와요":n?`오늘 풀면 ${n+1}일째!`:"5문제 · 하루 한 번"}</small></div>
   <div class="qbtns"><button id="dayBtn">${today?"결과":"풀기"}</button><button id="quizBtn" class="rbtn">10문제</button><button id="rankBtn" class="rbtn">랭킹</button></div></div>`;
   $("#dayBtn").onclick=dailyQuiz;$("#quizBtn").onclick=quiz;$("#rankBtn").onclick=()=>showRank("");
 }

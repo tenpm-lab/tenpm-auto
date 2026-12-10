@@ -1,0 +1,16 @@
+{
+ "name": "뚜둥 — 실검이 돌아왔다",
+ "short_name": "뚜둥",
+ "description": "뜻까지 알려주는 실검. 요즘 말·요즘 뜨는 것·오늘의 문제.",
+ "start_url": "/?app=1",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F5F4FA",
+ "theme_color": "#FF3D6E",
+ "lang": "ko",
+ "icons": [
+  {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "/icon-512-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
