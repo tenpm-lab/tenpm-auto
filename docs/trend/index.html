@@ -350,7 +350,7 @@ function drawBoard(){
   const L=SEC==="전체"?cur:pool(SEC);
   const mk=x=>x.mark==="new"?`<span class="mk new">NEW</span>`:
     x.mark==="up"?`<span class="mk up">▲${x.d||""}</span>`:
-    x.mark==="down"?`<span class="mk down">▼${x.d?-x.d:""}</span>`:`<span class="mk same">–</span>`;
+    x.mark==="down"&&x.d?`<span class="mk down">▼${-x.d}</span>`:`<span class="mk same">–</span>`;
   r.innerHTML=L.map((x,i)=>`<li tabindex="0" data-i="${i}"><span class="rn">${i+1}</span>${IMG(PIC(x),"th")}<span class="kw">${esc(W(x.kw).topic||x.kw)}${W(x.kw).why?`<small>${numb(esc(W(x.kw).why))}</small>`:""}</span>${mk(x)}</li>`).join("")||`<li class="past"><span class="kw">아직 이 분야 검색어가 없어요</span></li>`;
   r.querySelectorAll("li[data-i]").forEach(li=>{const x=L[+li.dataset.i];
     const go=()=>x.past?openLive(-1,{kw:x.kw,news:x.news||[],traffic:"",best:x.best||"-",first:x.first||(x.at||"").slice(11),sec:x.sec}):openLive(x.rank-1);
@@ -391,7 +391,7 @@ function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=l
   box.innerHTML=RX.map((r,i)=>`<button data-i="${i}" aria-pressed="${mine==i}">${r[0]} ${r[1]}<small>${mine!==null&&tot?Math.round(c[i]/tot*100)+"%":(c[i]||"")}</small></button>`).join("");
   $("#rxw").hidden=false;
   box.querySelectorAll("button").forEach(b=>b.onclick=async()=>{if(mine!==null)return;const i=+b.dataset.i;mine=String(i);try{localStorage.setItem(rxKey(kw),i)}catch(e){}
-    c=c.slice();c[i]=(c[i]||0)+1;drawRx(kw,c);try{const r=await api({kind:"react",kw,r:i});if(r.ok&&r.c)drawRx(kw,r.c)}catch(e){}});
+    c=c.slice();c[i]=(c[i]||0)+1;drawRx(kw,c);try{const r=await api({kind:"react",kw,r:i,id:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});if(r.ok&&r.c)drawRx(kw,r.c)}catch(e){}});
 }
 async function loadRx(kw){try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c))drawRx(kw,r.c)}catch(e){}}
 

@@ -127,6 +127,9 @@ function doPost(e) {
       if (!kw || !(r >= 0 && r <= 3)) return out_({ ok: false, m: '잘못된 반응' });
       if (flood_('react', 3000)) return out_({ ok: false, m: '잠시 뒤에' });
       const x = rxRow_(kw, true);
+      // 같은 요청이 두 번 들어와도 한 번만 셈 (12/10 시험에서 한 번 눌렀는데 2가 올라감)
+      const nid = clean_(b.id, 40), cc = CacheService.getScriptCache();
+      if (nid) { if (cc.get('rx_' + nid)) return out_({ ok: true, c: x.c }); cc.put('rx_' + nid, '1', 600); }
       x.c[r] += 1;
       x.s.getRange(x.row, 3 + r).setValue(x.c[r]);
       return out_({ ok: true, c: x.c });
