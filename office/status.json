@@ -1,6 +1,6 @@
 {
  "top": {
-  "followers": "74",
+  "followers": "73",
   "posts_total": 103,
   "clicks": 4,
   "earn": 0,
@@ -75,13 +75,13 @@
    "role": "조회·팔로워·쿠팡 클릭 모으기",
    "wf": "insights.yml",
    "when": "매일 23:40",
-   "did": "팔로워 74명 기록",
+   "did": "팔로워 73명 기록",
    "note": "",
    "count": "",
-   "xp": 21,
+   "xp": 22,
    "lv": 3,
    "next_xp": 27,
-   "month_xp": 8,
+   "month_xp": 9,
    "prev_xp": 13
   },
   {
@@ -225,7 +225,7 @@
   "end": "2026-12-30",
   "goal": 1000,
   "base": 69,
-  "today_gain": 0,
+  "today_gain": -1,
   "series": [
    [
     "11/17",
@@ -310,8 +310,12 @@
    [
     "12/09",
     74
+   ],
+   [
+    "12/10",
+    73
    ]
   ]
  },
- "updated": "2026-12-10 20:31"
+ "updated": "2026-12-10 22:45"
 }
