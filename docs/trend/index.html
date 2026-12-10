@@ -394,10 +394,13 @@ function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=l
   box.querySelectorAll("button").forEach(b=>b.onclick=async()=>{const i=+b.dataset.i,prev=mine===null?-1:+mine,next=prev===i?-1:i;
     try{next<0?localStorage.removeItem(rxKey(kw)):localStorage.setItem(rxKey(kw),next)}catch(e){}
     const c2=c.slice();if(prev>=0&&c2[prev]>0)c2[prev]--;if(next>=0)c2[next]++;drawRx(kw,c2);
-    try{const r=await api({kind:"react",kw,r:next,p:prev,id:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});if(r.ok&&r.c)drawRx(kw,r.c)}catch(e){}});
+    /* 12/10 사장님 "바꿔 누르면 100%가 왔다갔다" → 보낸 순서대로 한 줄로 보내고, 마지막으로 누른 것의 답만 화면에 씀 */
+    const my=++RXS[kw]||(RXS[kw]=1);
+    RXQ[kw]=(RXQ[kw]||Promise.resolve()).then(async()=>{try{const r=await api({kind:"react",kw,r:next,p:prev,id:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});
+      if(r.ok&&r.c&&RXS[kw]===my&&$("#rx"))drawRx(kw,r.c)}catch(e){}});});
 }
-const RXC={};
-async function loadRx(kw){drawRx(kw,RXC[kw]);try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c))drawRx(kw,r.c)}catch(e){}}
+const RXC={},RXS={},RXQ={};
+async function loadRx(kw){drawRx(kw,RXC[kw]);const s0=RXS[kw]||0;try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c)&&(RXS[kw]||0)===s0&&!RXQ[kw+"_busy"])drawRx(kw,r.c)}catch(e){}}
 
 document.querySelectorAll(".sort button").forEach(b=>b.onclick=()=>{MODE=b.dataset.m;OPEN={};document.querySelectorAll(".sort button").forEach(x=>x.setAttribute("aria-pressed",x===b));rows()});
 function tabs(){
