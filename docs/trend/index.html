@@ -164,7 +164,7 @@ body:has(.bg.on) .fab{display:none}
 .nw{display:inline-block;font-size:10px;font-weight:800;color:#fff;background:var(--ddeum);border-radius:5px;padding:1px 5px;margin-left:6px;vertical-align:3px;letter-spacing:.3px}
 .all{margin-top:30px;font-size:14px;color:var(--mute)}.all summary{cursor:pointer;font-weight:800;color:var(--ink)}
 .all p{line-height:2.1;margin:10px 0 0}.all a{color:#55546b;margin-right:10px;text-decoration:none;white-space:nowrap}.all a:hover{color:var(--ink);text-decoration:underline}
-.nw.lv{background:var(--ink)}
+.nw.lvt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);font-style:normal}
 .day{margin-top:10px;font-size:14px}.day summary{cursor:pointer;font-weight:800;color:var(--ink);padding:6px 2px}.day .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}.day button{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 10px;font-size:13px;font-weight:700;cursor:pointer;color:var(--ink);font-family:inherit}.day button small{color:var(--mute);font-weight:600;margin-left:4px}
 .tab small{font-size:11px;font-weight:700;margin-left:3px;opacity:.7}
 .nm{font-size:18px;font-weight:800;letter-spacing:-.3px}
@@ -383,7 +383,7 @@ function hit(it){
   if(!kw)return true;
   return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
 }
-function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lv">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
+function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(it.cat)}</span><span class="one">${esc(it.one)}</span></li>`}
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
