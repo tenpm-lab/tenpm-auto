@@ -50,8 +50,8 @@ function rxRow_(kw, make) {
   s.appendRow(["'" + d, kw, 0, 0, 0, 0]);
   return { s, row: s.getLastRow(), c: [0, 0, 0, 0] };
 }
-const KINDS = ['기능', '고쳐', '한마디'];
-const KNAME = { '기능': '💡 이런 기능 있으면', '고쳐': '🔧 고쳐주세요', '한마디': '💬 한마디' };
+const KINDS = ['기능', '고쳐', '한마디', '제휴'];
+const KNAME = { '기능': '💡 이런 기능 있으면', '고쳐': '🔧 고쳐주세요', '한마디': '💬 한마디', '제휴': '🤝 광고·제휴 문의' };
 
 function notify_(text) {
   const hook = PropertiesService.getScriptProperties().getProperty('DISCORD_WEBHOOK');
@@ -86,7 +86,7 @@ function top_(list) {
 function doGet(e) {
   const a = (e && e.parameter && e.parameter.a) || 'top';
   if (a === 'ideas') {
-    const v = ideas_().getDataRange().getValues().slice(1).filter(r => r[4] === '하는 중' || r[4] === '반영함');
+    const v = ideas_().getDataRange().getValues().slice(1).filter(r => r[1] !== '제휴' && (r[4] === '하는 중' || r[4] === '반영함'));
     return out_({ ok: true, ideas: v.slice(-30).reverse().map(r => ({
       d: Utilities.formatDate(new Date(r[0]), 'Asia/Seoul', 'MM.dd'), k: r[1], x: r[2], st: r[4], re: r[5] })) });
   }

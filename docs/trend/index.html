@@ -320,6 +320,7 @@ body:has(.bg.on) .fab{display:none}
       <a href="#t=word" onclick="goTab('word');scrollTo(0,0);return false">신조어</a>
       <a href="#t=dict" onclick="goTab('dict');scrollTo(0,0);return false">요즘 뜨는 것</a>
       <a href="#" onclick="document.getElementById('fab').click();return false">제보·의견</a>
+      <a href="#" onclick="ideaForm('제휴');return false">광고·제휴 문의</a>
     </nav>
     <p class="ft-sm">© 2026 뚜둥 · 만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></p>
   </footer>
@@ -857,21 +858,21 @@ function drawCTA(){
   $("#dayBtn").onclick=dailyQuiz;$("#quizBtn").onclick=quiz;$("#rankBtn").onclick=()=>showRank("");
 }
 // ===== 의견 보내기 =====
-const IK={"기능":"이런 기능 있으면","고쳐":"이거 고쳐주세요","한마디":"그냥 한마디"};
-const IPH={"기능":"예: 실검 뜨면 알림 받고 싶어요","고쳐":"예: 폰에서 테스트 버튼이 잘 안 눌려요","한마디":"예: 출근길에 매일 봐요"};
+const IK={"기능":"이런 기능 있으면","고쳐":"이거 고쳐주세요","한마디":"그냥 한마디","제휴":"광고·제휴"};
+const IPH={"기능":"예: 실검 뜨면 알림 받고 싶어요","고쳐":"예: 폰에서 테스트 버튼이 잘 안 눌려요","한마디":"예: 출근길에 매일 봐요","제휴":"예: 브랜드·팝업 이름, 원하는 소개 방식, 일정"};
 function ideaForm(k){
   k=k||"기능";
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">의견 보내기</div><h3>뚜둥에 바라는 거 있어요?</h3>
   <p class="txt" style="margin:0 0 12px">만든 사람이 바로 읽어요. 고치면 아래 '반영된 의견'에 남겨요.</p>
   <div class="seg" role="group" aria-label="종류">${Object.keys(IK).map(x=>`<button data-k="${x}" aria-pressed="${x===k}">${IK[x]}</button>`).join("")}</div>
   <label class="fl">내용<textarea id="ix" maxlength="500" rows="4" placeholder="${IPH[k]}"></textarea></label>
-  <label class="fl">답장 받을 곳 (선택)<input id="ic" maxlength="100" placeholder="쓰레드 아이디나 이메일"></label>
+  <label class="fl">답장 받을 곳 <span id="icn">(선택)</span><input id="ic" maxlength="100" placeholder="쓰레드 아이디나 이메일"></label>
   <p class="ferr" id="ierr"></p>
   <div class="acts"><button class="b1" id="isend">보내기</button><button class="b2" onclick="closeS()">닫기</button></div>`);
   let cur=k;
-  document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{cur=b.dataset.k;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#ix").placeholder=IPH[cur]});
+  document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{cur=b.dataset.k;document.querySelectorAll(".seg button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#ix").placeholder=IPH[cur];$("#icn").textContent=cur==="제휴"?"(꼭 적어 주세요)":"(선택)"});
   $("#ix").oninput=e=>{if(!e.isComposing&&$("#ierr").textContent)$("#ierr").textContent=""};
-  $("#isend").onclick=async()=>{const x=$("#ix").value.trim();if(x.length<2){$("#ierr").textContent="내용을 적어 주세요";return}
+  $("#isend").onclick=async()=>{const x=$("#ix").value.trim();if(x.length<2){$("#ierr").textContent="내용을 적어 주세요";return}if(cur==="제휴"&&$("#ic").value.trim().length<3){$("#ierr").textContent="답장 받을 곳을 적어 주세요";return}
     $("#isend").disabled=true;$("#isend").textContent="보내는 중…";
     const ua=(/iPhone|iPad/.test(navigator.userAgent)?"아이폰":/Android/.test(navigator.userAgent)?"안드로이드":"PC")+" · "+innerWidth+"px";
     try{const r=await api({kind:"idea",type:cur,text:x,contact:$("#ic").value.trim(),ua});
