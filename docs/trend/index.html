@@ -445,7 +445,9 @@ function tabs(){
   $("#tabs").querySelectorAll(".tab").forEach(b=>b.onclick=()=>{cat=b.dataset.c;OPEN={};tabs();rows()});
 }
 function hit(it){
-  if(kw)return (it.name+" "+it.one+" "+it.body+" "+(it.example||"")).toLowerCase().includes(kw.toLowerCase());
+  /* 12/11 사장님 "366 스트랩 이런식으로 검색해도 뚜둥에서 보이면 좋겠는데" → 띄어쓰기 무시, 낱말마다 들어 있으면 찾음(366 스트랩 → 366일 스트랩) */
+  if(kw){const hay=(it.name+" "+(it.aka||[]).join(" ")+" "+it.one+" "+it.body+" "+(it.example||"")+" "+(it.org||"")).toLowerCase().replace(/\s+/g,"");
+    return kw.toLowerCase().split(/\s+/).filter(Boolean).every(t=>hay.includes(t))}
   if(!inSet(it))return false;
   if(cat!=="전체"&&LBL(it)!==cat)return false;
   return true;

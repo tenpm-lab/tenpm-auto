@@ -124,7 +124,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px
 .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
 h1{font-family:var(--body);font-weight:800;font-size:36px;letter-spacing:-.8px;line-height:1.25;margin:4px 0 12px;word-break:keep-all}
 h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
-.lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}
+.lede{font-size:19px;font-weight:800;line-height:1.5;margin:0 0 16px}.aka{font-size:13px;color:var(--mute);margin:-8px 0 16px}
 .ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
 .why3+.why3{margin-top:-6px}.why3.og{background:#FFF1F5;border-left-color:var(--ddeum)}.why3.og b{color:#C2185B}.why3.us{background:#F1F0F8;border-left-color:var(--ink)}.why3.us b{color:var(--ink)}.why3 .say{display:inline-block;background:#fff;border:1.5px solid #D9D7E8;border-radius:16px 16px 16px 4px;padding:9px 14px;font-weight:700;line-height:1.55}
 .txt{font-size:16px;line-height:1.8;color:#33324a}
@@ -165,14 +165,39 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0
         "%3Ctext x='31' y='45' font-size='23' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3E%EB%9A%9C%EB%91%A5%3C/text%3E%3C/svg%3E")
 
 
+UNIT = re.compile(r"(\d+)\s*(일|개|번|명|살|년|월|시간|분|초|가지|위|등|호|차|대|권|장|층|평|원|만원)(?=\s|$)")
+
+
+def variants(it):
+    """12/11 사장님 "366일 스트랩 이라고 정확히 검색해야 나오는데 366 스트랩 이런식으로 검색해도 뚜둥에서 보이면 좋겠는데"
+    → 숫자 뒤 단위 뺀 이름·띄어쓰기 없는 이름·aka(직접 넣은 다른 이름)를 '이렇게도 불러요'로 페이지에 적음"""
+    n = it["name"]
+    out = list(it.get("aka") or [])
+    out.append(UNIT.sub(r"\1", n))
+    if " " in n:
+        out.append(n.replace(" ", ""))
+    res, seen = [], {n}
+    for v in out:
+        v = re.sub(r"\s+", " ", v).strip()
+        if v and v not in seen:
+            res.append(v)
+            seen.add(v)
+    return res
+
+
 def page(it, related, has_og):
     k = key(it["name"])
     url = f"{BASE}w/{it['id']}.html"
+    alt = variants(it)
     title = f"{k} 뜻 — {it['one']}"
+    if alt and alt[0].replace(" ", "") != k.replace(" ", ""):
+        title = f"{k}({alt[0]}) 뜻 — {it['one']}"
     desc = (it["one"] + ". " + it["body"])[:150]
     og = f"{BASE}og/{it['id']}.jpg" if has_og else f"{BASE}og/site.jpg"
     ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": k, "description": it["one"],
           "inDefinedTermSet": {"@type": "DefinedTermSet", "name": f"{SITE} 트렌드 사전", "url": BASE}, "url": url}
+    if alt:
+        ld["alternateName"] = alt
     srcs = " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["t"])}</a>' for s in it.get("src", []))
     rel = "".join(f'<li><a href="{e(r["id"])}.html"><b>{e(r["name"])}</b><small>{e(r["one"])}</small></a></li>' for r in related)
     # 12/10 사장님 "유래가 뭔지도… 실 사례 예시도 하나정도씩"
@@ -198,6 +223,7 @@ def page(it, related, has_og):
 <div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
 <p class="lede">{e(it['one'])}</p>
+{('<p class="aka">이렇게도 불러요 · ' + ' · '.join(e(a) for a in alt) + '</p>') if alt else ''}
 <div class="why3"><b>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</b>{lines(it['body'])}</div>
 {ex}
 <div class="srcs">출처 {srcs}</div>
