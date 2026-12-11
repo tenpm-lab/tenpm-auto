@@ -128,6 +128,13 @@ h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .ex{background:#fff;border-radius:12px;padding:12px 14px;margin:0 0 16px;font-size:16px;border:2px solid var(--line)}
 .why3+.why3{margin-top:-6px}.why3.og{background:#FFF1F5;border-left-color:var(--ddeum)}.why3.og b{color:#C2185B}.why3.us{background:#F1F0F8;border-left-color:var(--ink)}.why3.us b{color:var(--ink)}.why3 .say{display:inline-block;background:#fff;border:1.5px solid #D9D7E8;border-radius:16px 16px 16px 4px;padding:9px 14px;font-weight:700;line-height:1.55}
 .txt{font-size:16px;line-height:1.8;color:#33324a}
+/* 12/11 사장님 "설명이랑 예시 있는 부분 문구나 디자인이 좀 ai 같대" → 색 상자 3개 대신 사전처럼: 이름 밑 회색 유래, 카톡 말풍선 예문, 선 하나 아래 본문 */
+.ety{font-size:14px;color:var(--mute);margin:-4px 0 12px;line-height:1.55;word-break:keep-all}
+.chat{display:flex;justify-content:flex-end;margin:2px 0 18px}
+.bub{max-width:85%;margin:0;background:var(--hl);color:var(--ink);font-size:15.5px;line-height:1.5;padding:10px 14px;border-radius:18px 18px 4px 18px;word-break:keep-all}
+.wb{border-top:1px solid var(--line);padding-top:14px;margin:0 0 16px}
+.wb h4{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--mute)}
+.wb p{margin:0 0 6px;font-size:17px;line-height:1.75;color:#2b2a40;word-break:keep-all}.wb p:last-child{margin:0}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:16px 18px;margin:8px 0 18px}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:8px}
 .why3 p{margin:0 0 10px;font-size:17px;line-height:1.75;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
@@ -201,8 +208,8 @@ def page(it, related, has_og):
     srcs = " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["t"])}</a>' for s in it.get("src", []))
     rel = "".join(f'<li><a href="{e(r["id"])}.html"><b>{e(r["name"])}</b><small>{e(r["one"])}</small></a></li>' for r in related)
     # 12/10 사장님 "유래가 뭔지도… 실 사례 예시도 하나정도씩"
-    ex = (f'<div class="why3 og"><b>유래</b><p>{e(it["org"])}</p></div>' if it.get("org") else "") + \
-         (f'<div class="why3 us"><b>이렇게 써요</b><p class="say">{e(it["example"])}</p></div>' if it.get("example") else "")
+    ety = f'<p class="ety">{e(it["org"])}</p>' if it.get("org") else ""
+    ex = f'<div class="chat"><p class="bub">{e(it["example"])}</p></div>' if it.get("example") else ""
     return f"""<!doctype html>
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -222,10 +229,10 @@ def page(it, related, has_og):
 <article>
 <div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
 <h1><span>{e(it['name'])}</span></h1>
-<p class="lede">{e(it['one'])}</p>
+{ety}<p class="lede">{e(it['one'])}</p>
 {('<p class="aka">이렇게도 불러요 · ' + ' · '.join(e(a) for a in alt) + '</p>') if alt else ''}
-<div class="why3"><b>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</b>{lines(it['body'])}</div>
 {ex}
+<div class="wb"><h4>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</h4>{lines(it['body'])}</div>
 <div class="srcs">출처 {srcs}</div>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'요즘 말 더 보기' if isw(it) else '요즘 뜨는 거 더 보기'}</a></div>
 </article>

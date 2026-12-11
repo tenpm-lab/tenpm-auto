@@ -191,6 +191,13 @@ body:has(.bg.on) .fab{display:none}
 .meta{font-size:13px;color:var(--mute);margin-bottom:6px}
 .sheet h3{font-family:var(--body);font-weight:800;font-size:28px;letter-spacing:-.6px;margin:4px 48px 10px 0;line-height:1.25;word-break:keep-all}
 .lede{font-size:18px;font-weight:800;line-height:1.55;margin:0 0 16px;word-break:keep-all}
+/* 12/11 사장님 "설명이랑 예시 있는 부분 문구나 디자인이 좀 ai 같대" → 색 상자 3개 대신 사전처럼: 이름 밑 회색 유래, 카톡 말풍선 예문, 선 하나 아래 본문 */
+.ety{font-size:14px;color:var(--mute);margin:-4px 0 12px;line-height:1.55;word-break:keep-all}
+.chat{display:flex;justify-content:flex-end;margin:2px 0 18px}
+.bub{max-width:85%;margin:0;background:var(--hl);color:var(--ink);font-size:15.5px;line-height:1.5;padding:10px 14px;border-radius:18px 18px 4px 18px;word-break:keep-all}
+.wb{border-top:1px solid var(--line);padding-top:14px;margin:0 0 16px}
+.wb h4{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--mute)}
+.wb p{margin:0 0 6px;font-size:16px;line-height:1.75;color:#2b2a40;word-break:keep-all}.wb p:last-child{margin:0}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:14px 16px;margin:6px 0 16px}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:6px}
 .why3 p{margin:0 0 8px;font-size:16px;line-height:1.7;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
@@ -513,10 +520,9 @@ function openItem(id){
   history.replaceState(null,"","#"+id);
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
   <div class="meta">${esc(LBL(it))} · ${ST[eff(it)]} · ${esc(it.since)}</div>
-  <h3>${esc(it.name)}</h3><p class="lede">${esc(it.one)}</p>
-  <div class="why3"><b>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</b>${lines(it.body)}</div>
-  ${it.org?`<div class="why3 og"><b>유래</b><p>${esc(it.org)}</p></div>`:""}
-  ${it.example?`<div class="why3 us"><b>이렇게 써요</b><p class="say">${esc(it.example)}</p></div>`:""}
+  <h3>${esc(it.name)}</h3>${it.org?`<p class="ety">${esc(it.org)}</p>`:""}<p class="lede">${esc(it.one)}</p>
+  ${it.example?`<div class="chat"><p class="bub">${esc(it.example)}</p></div>`:""}
+  <div class="wb"><h4>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</h4>${lines(it.body)}</div>
   <div class="kn" id="kn" hidden></div>
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
   <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
