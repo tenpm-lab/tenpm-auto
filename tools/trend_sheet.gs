@@ -9,6 +9,8 @@
  * POST {kind:'idea', type, text, contact, ua} → 의견 저장 + 디스코드 알림
  * GET  ?a=react&kw=검색어   → 오늘 그 실검 반응 수 [놀람, 웃김, 화남, 글쎄]
  * GET  ?a=rxtop             → 오늘 반응 받은 실검 전부 [{kw, c}] (12/10 '오늘 제일 ○○한 실검')
+ * GET  ?a=know&id=항목id      → 그 말 아는 사람 수 [알음, 모름, 10대 알음·모름, 20대…, 30대…, 40대+…] (12/11)
+ * POST {kind:'know', id, name, k, age, pk, pa, nid} → k(1 알음·0 모름·-1 취소)를 age 칸에 더하고 전에 누른 pk·pa 는 뺌 (12/11, '아는말' 탭)
  * POST {kind:'react', kw, r, p, id} → 반응 r 하나 더하고 p(전에 누른 것) 하나 뺌, r=-1 이면 취소 (12/10, '반응' 탭: 날짜·검색어·놀람·웃김·화남·글쎄)
  *
  * 디스코드 알림: 프로젝트 설정 → 스크립트 속성에 DISCORD_WEBHOOK = 웹후크 주소
@@ -26,6 +28,16 @@ const scores_ = () => sheet_('점수', ['시각', '닉네임', '점수', '유형
 const tips_ = () => sheet_('제보', ['시각', '단어', '설명', '링크', '상태']);
 const ideas_ = () => sheet_('의견', ['시각', '종류', '내용', '연락처', '상태', '답변', '기기']);
 const reacts_ = () => sheet_('반응', ['날짜', '검색어', '놀람', '웃김', '화남', '글쎄']);
+const knows_ = () => sheet_('아는말', ['id', '말', '알음', '모름', '10대알음', '10대모름', '20대알음', '20대모름', '30대알음', '30대모름', '40대+알음', '40대+모름']);
+const AGES = ['10', '20', '30', '40'];
+function knRow_(id, name, make) {
+  const s = knows_(), v = s.getDataRange().getValues();
+  for (let i = 1; i < v.length; i++) if (String(v[i][0]) === id) return { s, row: i + 1, c: v[i].slice(2, 12).map(Number) };
+  const z = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+  if (!make) return { s, row: 0, c: z };
+  s.appendRow([id, name || ''].concat(z));
+  return { s, row: s.getLastRow(), c: z.slice() };
+}
 const kday_ = () => Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyy-MM-dd');
 function rxRow_(kw, make) {
   const s = reacts_(), d = kday_(), v = s.getDataRange().getValues();
@@ -91,6 +103,10 @@ function doGet(e) {
     cache.put('rxtop', JSON.stringify(res), 60);
     return out_(res);
   }
+  if (a === 'know') {
+    const id = clean_(e.parameter.id, 40);
+    return out_({ ok: true, c: id ? knRow_(id, '', false).c : [0, 0, 0, 0, 0, 0, 0, 0, 0, 0] });
+  }
   if (a === 'react') {
     const kw = clean_(e.parameter.kw, 40);
     return out_({ ok: true, c: kw ? rxRow_(kw, false).c : [0, 0, 0, 0] });
@@ -149,6 +165,18 @@ function doPost(e) {
       if (r >= 0 && r !== pv) { x.c[r] += 1; x.s.getRange(x.row, 3 + r).setValue(x.c[r]); }
       return out_({ ok: true, c: x.c });
     }
+    if (b.kind === 'know') {   // 12/11 '이 말 아는 사람 몇 %' + 세대 차이
+      const id = clean_(b.id, 40), num = x => (x === 1 || x === 0 || x === '1' || x === '0') ? Number(x) : -1;
+      const k = num(b.k), pk = num(b.pk), age = AGES.indexOf(String(b.age || '')), pa = AGES.indexOf(String(b.pa || ''));
+      if (!id || (k < 0 && pk < 0)) return out_({ ok: false, m: '잘못된 요청' });
+      if (flood_('know', 3000)) return out_({ ok: false, m: '잠시 뒤에' });
+      const x = knRow_(id, clean_(b.name, 30), true), nid = clean_(b.nid, 40), cc = CacheService.getScriptCache();
+      if (nid) { if (cc.get('kn_' + nid)) return out_({ ok: true, c: x.c }); cc.put('kn_' + nid, '1', 600); }
+      const add = (kk, ai, d) => { if (kk < 0) return; const t = kk ? 0 : 1; x.c[t] = Math.max(0, x.c[t] + d); if (ai >= 0) { const j = 2 + ai * 2 + t; x.c[j] = Math.max(0, x.c[j] + d); } };
+      add(pk, pa, -1); add(k, age, 1);
+      x.s.getRange(x.row, 3, 1, 10).setValues([x.c]);
+      return out_({ ok: true, c: x.c });
+    }
     if (b.kind === 'idea') {
       const k = KINDS.indexOf(b.type) >= 0 ? b.type : '한마디';
       const x = clean_(b.text, 500), c = clean_(b.contact, 100), ua = clean_(b.ua, 120);
@@ -163,7 +191,7 @@ function doPost(e) {
 }
 
 /** 처음 한 번 실행해서 탭을 만들고 권한을 허락받는 용도 */
-function setup() { scores_(); tips_(); ideas_(); reacts_(); }
+function setup() { scores_(); tips_(); ideas_(); reacts_(); knows_(); }
 
 /** 디스코드 알림 시험 — 웹후크 넣은 뒤 한 번 실행 (외부 연결 권한도 이때 허락) */
 function testNotify() { notify_('✅ 뚜둥 알림 연결됐어요. 앞으로 의견·제보가 오면 여기로 와요.'); }

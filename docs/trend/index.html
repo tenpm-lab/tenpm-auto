@@ -238,6 +238,7 @@ body:has(.bg.on) .fab{display:none}
 .homeb{display:block;width:100%;margin-top:12px}
 @media(max-width:560px){#daily .quiz{flex-wrap:wrap;row-gap:12px}#daily .qbtns{margin-left:0;width:100%}#daily .qbtns button{flex:1}}.dsub{white-space:nowrap}
 #brief{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:0 14px;margin:12px 0 4px}#brief summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:12px 0}#brief summary::-webkit-details-marker{display:none}#brief summary:focus-visible{outline:2px solid var(--ddeum);outline-offset:2px;border-radius:8px}#brief .bh{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;flex:1;min-width:0}#brief .bh b{font-family:SUIT,sans-serif;font-weight:900;font-size:16px}#brief .bt{font-size:12px;font-weight:700;color:var(--mute)}#brief .ar{font-size:20px;font-weight:900;transition:transform .2s}#brief[open] .ar{transform:rotate(90deg)}#brief ol{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:2px}#brief li button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px minmax(0,1fr);gap:6px;padding:7px 4px;border-radius:10px;width:calc(100% - 8px)}#brief li button:hover,#brief li button:focus-visible{background:var(--paper)}#brief li button:focus-visible{outline:2px solid var(--ddeum)}#brief .n{font-weight:900;color:var(--ddeum);font-size:15px}#brief .k{font-weight:800;font-size:15px;line-height:1.35;word-break:keep-all}#brief .w{font-size:13.5px;line-height:1.45;color:#4a4860;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#brief .bs{all:unset;cursor:pointer;font-size:13px;font-weight:800;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:6px 12px;margin:0 0 14px}@media (prefers-reduced-motion:reduce){#brief .ar{transition:none}}
+#kn{margin:16px 0 4px;padding:12px 14px;border-radius:14px;background:var(--paper)}#kn .kr{display:flex;align-items:center;gap:6px;flex-wrap:wrap}#kn .q{font-size:13.5px;font-weight:700;color:var(--mute);margin-right:2px}#kn button{font:inherit;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;border:1.5px solid #cfcde0;background:#fff;color:var(--ink);cursor:pointer}#kn button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}#kn button:focus-visible{outline:2px solid var(--ddeum);outline-offset:2px}#kn .ks{display:flex;align-items:center;gap:10px;margin-top:10px}#kn .ks b{font-size:15px;white-space:nowrap}#kn .ks i{flex:1;height:6px;border-radius:9px;background:#e4e2ef;overflow:hidden}#kn .ks s{display:block;height:100%;background:var(--ddeum);text-decoration:none}#kn small{font-size:12.5px;color:var(--mute);white-space:nowrap}#kn .kg{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:var(--mute)}#kn .kg .me{color:var(--ink);font-weight:800}#kn .ka{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:10px}#kn .ka small{flex-basis:100%}#kn .ka button{padding:4px 10px;font-size:12.5px}
 #rxtop{margin:14px 0 4px}.rxth{font-size:13px;font-weight:800;color:var(--mute);margin:0 0 8px}.rxtl{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}@media(max-width:560px){.rxtl{grid-template-columns:repeat(2,1fr)}}.rxtl button{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:10px 8px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:0;font:inherit;color:var(--ink)}.rxtl .e{font-size:22px}.rxtl small{font-size:11.5px;font-weight:700;color:var(--mute)}.rxtl b{font-size:14px;line-height:1.35;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.rxtl em{font-style:normal;font-size:12px;font-weight:800;color:var(--ddeum)}
 .bg{overscroll-behavior:contain}.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .predc{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin:14px 0 4px}.ph{display:flex;justify-content:space-between;align-items:baseline}.ph b{font-size:16px;font-weight:800}.prec{font-size:12.5px;font-weight:800;color:var(--ddeum)}.pt{margin:8px 0 10px;font-size:15px;line-height:1.6;word-break:keep-all}.pbt{display:grid;gap:8px}.pbt button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}.pbt em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--ink);border-radius:6px;padding:2px 6px;flex:none}.pres{border-radius:12px;padding:10px 12px;margin:8px 0 0;font-size:14.5px;word-break:keep-all}.pres.ok{background:#E7F8EC}.pres.no{background:#F4F2F8}.pres b{font-weight:800}
@@ -514,9 +515,39 @@ function openItem(id){
   <div class="why3"><b>${["hot","rising"].includes(eff(it))?"왜 떴냐면":"좀 더 자세히"}</b>${lines(it.body)}</div>
   ${it.org?`<div class="why3 og"><b>유래</b><p>${esc(it.org)}</p></div>`:""}
   ${it.example?`<div class="why3 us"><b>이렇게 써요</b><p class="say">${esc(it.example)}</p></div>`:""}
+  <div class="kn" id="kn" hidden></div>
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
   <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
+  loadKn(it);
 }
+/* 12/11 사장님 "응 1번 하자. 근데 너무 지저분해 보이지 않게.." → 말 창에 '이 말 알았어?' 한 줄. 누르면 아는 사람 비율, 나이대 고르면 세대별 */
+const AGEL={"10":"10대","20":"20대","30":"30대","40":"40대+"};
+function knGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function knSet(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
+async function loadKn(it){const box=$("#kn");if(!box)return;box.dataset.id=it.id;
+  try{const r=await (await fetch(API+"?a=know&id="+encodeURIComponent(it.id))).json();
+    if(!r.ok||!Array.isArray(r.c)||r.c.length!==10)return;/* 서버가 아직 옛 버전이면 숨김 */
+    if(box.dataset.id===it.id)drawKn(it,r.c)}catch(e){}}
+function drawKn(it,c){const box=$("#kn");if(!box||box.dataset.id!==it.id)return;
+  const mine=knGet("ddeum_kn_"+it.id),age=knGet("ddeum_age")||"";
+  const btn=(k,t)=>`<button type="button" data-k="${k}" aria-pressed="${mine===k}">${t}</button>`;
+  let h=`<div class="kr"><span class="q">${mine===null?"이 말 알았어?":"나는"}</span>${btn("1","알았음")}${btn("0","처음 봄")}</div>`;
+  if(mine!==null){const tot=c[0]+c[1],pct=tot?Math.round(c[0]/tot*100):0;
+    h+=tot>=10?`<div class="ks"><b>아는 사람 ${pct}%</b><i><s style="width:${pct}%"></s></i><small>${tot.toLocaleString()}명 중</small></div>`
+              :`<div class="ks"><small>지금까지 ${tot}명 중 ${c[0]}명이 알았어요</small></div>`;
+    const g=["10","20","30","40"].map((a,j)=>{const y=c[2+j*2],n=c[3+j*2],t=y+n;return t>=3?`<span${a===age?' class="me"':""}>${AGEL[a]} ${Math.round(y/t*100)}%</span>`:""}).filter(Boolean);
+    if(g.length)h+=`<div class="kg">${g.join("")}</div>`;
+    if(!age)h+=`<div class="ka"><small>내 나이대를 고르면 세대별로 보여요</small>${["10","20","30","40"].map(a=>`<button type="button" data-a="${a}">${AGEL[a]}</button>`).join("")}</div>`;}
+  box.innerHTML=h;box.hidden=false;
+  box.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k,nk=mine===k?null:k;knSend(it,c,mine,nk,age,age)});
+  box.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>{const a=b.dataset.a;knSet("ddeum_age",a);knSend(it,c,mine,mine,age,a)});
+}
+const KNQ={};
+function knSend(it,c,pk,k,pa,a){knSet("ddeum_kn_"+it.id,k);
+  const c2=c.slice(),mv=(kk,ag,d)=>{if(kk===null)return;const t=kk==="1"?0:1;c2[t]=Math.max(0,c2[t]+d);const j=["10","20","30","40"].indexOf(ag);if(j>=0){const x=2+j*2+t;c2[x]=Math.max(0,c2[x]+d)}};
+  mv(pk,pa,-1);mv(k,a,1);drawKn(it,c2);
+  KNQ[it.id]=(KNQ[it.id]||Promise.resolve()).then(async()=>{try{const r=await api({kind:"know",id:it.id,name:it.name,k:k===null?-1:+k,pk:pk===null?-1:+pk,age:a,pa,nid:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});
+    if(r.ok&&Array.isArray(r.c)&&knGet("ddeum_kn_"+it.id)===k)drawKn(it,r.c)}catch(e){}});}
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
 async function share(text,url){
   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
