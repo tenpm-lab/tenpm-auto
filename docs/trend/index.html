@@ -868,5 +868,7 @@ Promise.all([
 }).catch(()=>{$("#rows").innerHTML='<li class="empty" style="display:block">불러오지 못했어요. 새로고침해 주세요.</li>'});
 </script>
 <script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\]'"’”][.?!])\s+(?=\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){var ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName))return;m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>
+<!-- 12/11 방문자 수 세기(GoatCounter, 쿠키·개인정보 없음) -->
+<script data-goatcounter="https://ttudung.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
