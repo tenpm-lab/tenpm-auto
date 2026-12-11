@@ -526,15 +526,19 @@ function openItem(id){
 const AGEL={"10":"10대","20":"20대","30":"30대","40":"40대+"};
 function knGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function knSet(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
-async function loadKn(it){const box=$("#kn");if(!box)return;box.dataset.id=it.id;
+/* 12/11 사장님 "이말 알았어? 가 바로 뜨는게 아니라 조금 있어야 뜨네" → 버튼은 바로 그리고, 숫자만 서버 답 오면 채움 */
+const KNC={},KNV={};
+async function loadKn(it){const box=$("#kn");if(!box)return;box.dataset.id=it.id;drawKn(it,KNC[it.id]||null);
   try{const r=await (await fetch(API+"?a=know&id="+encodeURIComponent(it.id))).json();
-    if(!r.ok||!Array.isArray(r.c)||r.c.length!==10)return;/* 서버가 아직 옛 버전이면 숨김 */
-    if(box.dataset.id===it.id)drawKn(it,r.c)}catch(e){}}
+    if(!r.ok||!Array.isArray(r.c)||r.c.length!==10)return;
+    if(KNV[it.id])return;/* 그사이 눌렀으면 보낸 답이 더 최신 */
+    KNC[it.id]=r.c;if(box.dataset.id===it.id)drawKn(it,r.c)}catch(e){}}
 function drawKn(it,c){const box=$("#kn");if(!box||box.dataset.id!==it.id)return;
   const mine=knGet("ddeum_kn_"+it.id),age=knGet("ddeum_age")||"";
   const btn=(k,t)=>`<button type="button" data-k="${k}" aria-pressed="${mine===k}">${t}</button>`;
   let h=`<div class="kr"><span class="q">${mine===null?"이 말 알았어?":"나는"}</span>${btn("1","알았음")}${btn("0","처음 봄")}</div>`;
-  if(mine!==null){const tot=c[0]+c[1],pct=tot?Math.round(c[0]/tot*100):0;
+  if(mine!==null&&!c)h+=`<div class="ks"><small>숫자 세는 중…</small></div>`;
+  if(mine!==null&&c){const tot=c[0]+c[1],pct=tot?Math.round(c[0]/tot*100):0;
     h+=tot>=10?`<div class="ks"><b>아는 사람 ${pct}%</b><i><s style="width:${pct}%"></s></i><small>${tot.toLocaleString()}명 중</small></div>`
               :`<div class="ks"><small>지금까지 ${tot}명 중 ${c[0]}명이 알았어요</small></div>`;
     const g=["10","20","30","40"].map((a,j)=>{const y=c[2+j*2],n=c[3+j*2],t=y+n;return t>=3?`<span${a===age?' class="me"':""}>${AGEL[a]} ${Math.round(y/t*100)}%</span>`:""}).filter(Boolean);
@@ -549,11 +553,11 @@ function drawKn(it,c){const box=$("#kn");if(!box||box.dataset.id!==it.id)return;
   box.querySelectorAll("[data-ch]").forEach(b=>b.onclick=()=>{KNAGE=it.id;drawKn(it,c)});
 }
 const KNQ={};let KNAGE=null;
-function knSend(it,c,pk,k,pa,a){knSet("ddeum_kn_"+it.id,k);
-  const c2=c.slice(),mv=(kk,ag,d)=>{if(kk===null)return;const t=kk==="1"?0:1;c2[t]=Math.max(0,c2[t]+d);const j=["10","20","30","40"].indexOf(ag);if(j>=0){const x=2+j*2+t;c2[x]=Math.max(0,c2[x]+d)}};
-  mv(pk,pa,-1);mv(k,a,1);drawKn(it,c2);
+function knSend(it,c,pk,k,pa,a){knSet("ddeum_kn_"+it.id,k);KNV[it.id]=1;
+  if(!c){drawKn(it,null)}else{const c2=c.slice(),mv=(kk,ag,d)=>{if(kk===null)return;const t=kk==="1"?0:1;c2[t]=Math.max(0,c2[t]+d);const j=["10","20","30","40"].indexOf(ag);if(j>=0){const x=2+j*2+t;c2[x]=Math.max(0,c2[x]+d)}};
+  mv(pk,pa,-1);mv(k,a,1);KNC[it.id]=c2;drawKn(it,c2)}
   KNQ[it.id]=(KNQ[it.id]||Promise.resolve()).then(async()=>{try{const r=await api({kind:"know",id:it.id,name:it.name,k:k===null?-1:+k,pk:pk===null?-1:+pk,age:a,pa,nid:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});
-    if(r.ok&&Array.isArray(r.c)&&knGet("ddeum_kn_"+it.id)===k)drawKn(it,r.c)}catch(e){}});}
+    if(r.ok&&Array.isArray(r.c)&&knGet("ddeum_kn_"+it.id)===k){KNC[it.id]=r.c;drawKn(it,r.c)}}catch(e){}});}
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
 async function share(text,url){
   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
