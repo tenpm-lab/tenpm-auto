@@ -38,7 +38,7 @@ KST = timezone(timedelta(hours=9))
 HERE = os.path.dirname(os.path.abspath(__file__))
 # ACCOUNT=deal 이면 쿠팡 전용 계정(posts/deal/...)으로 동작
 ACC = os.environ.get("ACCOUNT", "").strip()
-WHO = "쿠팡 계정" if ACC else "tenpm.lab"
+WHO = {"deal": "쿠팡 계정", "ttudung": "뚜둥 계정"}.get(ACC, ACC) if ACC else "tenpm.lab"
 PBASE = os.path.join(HERE, "posts", ACC) if ACC else os.path.join(HERE, "posts")
 QUEUE = os.path.join(PBASE, "queue")
 DONE = os.path.join(PBASE, "done")
