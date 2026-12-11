@@ -510,16 +510,16 @@ let LOCKY=null;function lockBg(){if(LOCKY!==null)return;LOCKY=scrollY;const b=do
 function unlockBg(){if(LOCKY===null)return;const b=document.body.style;b.position=b.top=b.left=b.right=b.width="";scrollTo(0,LOCKY);LOCKY=null}
 /* 12/10 사장님 "뒤로가기 눌러도 안먹히네" → 창 열 때 기록 하나 쌓고, 뒤로가기는 창 닫기로 */
 let SHP=false;
-function openS(h){lockBg();if(!$("#bg").classList.contains("on")&&!SHP){try{history.pushState({ddsh:1},"");SHP=true}catch(e){}}$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus({preventScroll:true})}
+/* 12/11 사장님 "닫고나면 이전 주소가 아니라 현재주소 그대로야… 새로고침하면 닫기전 창이 나와" → 창 주소는 새 칸(push)에만, 닫으면 뒤로 가서 원래 주소 */
+function openS(h,url){lockBg();if(!$("#bg").classList.contains("on")&&!SHP){try{history.pushState({ddsh:1},"",url||location.href);SHP=true}catch(e){}}else if(url){try{history.replaceState(history.state,"",url)}catch(e){}}$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus({preventScroll:true})}
 addEventListener("popstate",()=>{if(SHP){SHP=false;if($("#bg").classList.contains("on"))closeS(true)}});
-function closeS(pop){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash)history.replaceState(null,"",location.pathname+location.search)}
+function closeS(pop){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash&&!location.hash.startsWith("#t="))history.replaceState(null,"",location.pathname+location.search)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 // 문장마다 한 줄씩 (가독성)
 const lines=t=>String(t||"").split(/(?<=[.!?])\s+/).filter(Boolean).map(x=>`<p>${esc(x)}</p>`).join("");
 function openItem(id){
   const it=D.find(i=>i.id===id);if(!it)return;
-  history.replaceState(null,"","#"+id);
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
   <div class="meta">${esc(LBL(it))} · ${ST[eff(it)]} · ${esc(it.since)}</div>
   <h3>${esc(it.name)}</h3>${it.org?`<p class="ety">${esc(it.org)}</p>`:""}<p class="lede">${esc(it.one)}</p>
@@ -528,7 +528,7 @@ function openItem(id){
   ${it.why?`<details class="wmore"><summary>좀 더 자세히</summary><div class="mb">${lines(it.body)}</div></details>`:""}
   <div class="kn" id="kn" hidden></div>
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
-  <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`);
+  <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`,"#"+id);
   loadKn(it);
 }
 /* 12/11 사장님 "응 1번 하자. 근데 너무 지저분해 보이지 않게.." → 말 창에 '이 말 알았어?' 한 줄. 누르면 아는 사람 비율, 나이대 고르면 세대별 */
@@ -907,7 +907,9 @@ Promise.all([
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
   drawBoard();drawCTA();tabs();rows();if(LIVE){loadRxTop();drawBrief()}
-  const sp=new URLSearchParams(location.search);const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
+  const LOADHASH=location.hash;
+  const sp=new URLSearchParams(location.search);{const u=new URLSearchParams(location.search);["c","n","d","q"].forEach(k=>u.delete(k));const h0=location.hash,clean=location.pathname+(u.toString()?"?"+u:"")+(h0.startsWith("#t=")?h0:"");history.replaceState(null,"",clean)}
+  const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
   if(cm)setTimeout(()=>{const ch={s:Math.min(10,+cm[2]),n:(sp.get("n")||"").slice(0,10)};
     openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="res"><div class="meta">⚔️ 요즘 말 퀴즈 도전장</div>
     <h3 style="margin:10px 0 6px">${esc(ch.n||"친구")}님이 10문제 중<br><span style="color:var(--ddeum)">${ch.s}개</span> 맞혔어요</h3>
@@ -915,7 +917,7 @@ Promise.all([
     <div class="acts" style="justify-content:center"><button class="b1" id="go">도전하기</button><button class="b2" onclick="closeS()">구경만 할게요</button></div></div>`);
     $("#go").onclick=()=>quiz(cm[1],ch)},300);
   else if(sp.has("d"))setTimeout(dailyQuiz,300);else if(sp.has("q"))setTimeout(quiz,300);
-  const h=decodeURIComponent(location.hash.slice(1));if(h.startsWith("t="))goTab(h.slice(2),1);else if(h)openItem(h);
+  const h=decodeURIComponent(LOADHASH.slice(1));if(h.startsWith("t="))goTab(h.slice(2),1);else if(h)openItem(h);
 }).catch(()=>{$("#rows").innerHTML='<li class="empty" style="display:block">불러오지 못했어요. 새로고침해 주세요.</li>'});
 </script>
 <script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\]'"’”][.?!])\s+(?=\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){var ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName))return;m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>
