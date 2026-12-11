@@ -135,6 +135,8 @@ h1 span{background:linear-gradient(transparent 58%,var(--hl) 58%)}
 .wb{border-top:1px solid var(--line);padding-top:14px;margin:0 0 16px}
 .wb h4{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--mute)}
 .wb p{margin:0 0 6px;font-size:17px;line-height:1.75;color:#2b2a40;word-break:keep-all}.wb p:last-child{margin:0}
+.wmore{margin:-6px 0 16px}.wmore summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-size:13.5px;font-weight:700;color:var(--mute);padding:4px 0}.wmore summary::-webkit-details-marker{display:none}.wmore summary::after{content:"▾";font-size:11px;transition:transform .15s}.wmore[open] summary::after{transform:rotate(180deg)}.wmore summary:focus-visible{outline:2px solid var(--ddeum);outline-offset:2px;border-radius:4px}
+.wmore .mb{padding:6px 0 0 12px;border-left:2px solid var(--line);margin-top:4px}.wmore .mb p{margin:0 0 6px;font-size:16.5px;line-height:1.75;color:#2b2a40;word-break:keep-all}.wmore .mb p:last-child{margin:0}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:16px 18px;margin:8px 0 18px}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:8px}
 .why3 p{margin:0 0 10px;font-size:17px;line-height:1.75;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
@@ -232,7 +234,8 @@ def page(it, related, has_og):
 {ety}<p class="lede">{e(it['one'])}</p>
 {('<p class="aka">이렇게도 불러요 · ' + ' · '.join(e(a) for a in alt) + '</p>') if alt else ''}
 {ex}
-<div class="wb"><h4>{'왜 떴냐면' if eff(it) in ('hot','rising') else '좀 더 자세히'}</h4>{lines(it['body'])}</div>
+<div class="why3"><b>왜 떴냐면</b>{('<p>' + e(it['why']) + '</p>') if it.get('why') else lines(it['body'])}</div>
+{('<details class="wmore" open><summary>좀 더 자세히</summary><div class="mb">' + lines(it['body']) + '</div></details>') if it.get('why') else ''}
 <div class="srcs">출처 {srcs}</div>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'요즘 말 더 보기' if isw(it) else '요즘 뜨는 거 더 보기'}</a></div>
 </article>
