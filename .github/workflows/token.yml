@@ -41,6 +41,14 @@ jobs:
           GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: python token_refresh.py
+      - name: 뚜둥 계정 연장 (있을 때만)
+        if: always()
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN_TTUDUNG }}
+          SECRET_NAME: THREADS_TOKEN_TTUDUNG
+          GH_SECRETS_PAT: ${{ secrets.GH_SECRETS_PAT }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: '[ -n "$THREADS_TOKEN" ] && python token_refresh.py || echo "뚜둥 토큰 아직 없음"'
       - name: 검색 토큰 연장 (있을 때만)
         if: always()
         env:
