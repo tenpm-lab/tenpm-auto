@@ -109,7 +109,7 @@ jobs:
         run: |
           git config user.name "tenpm-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A posts images/deal images/ttudung curate stats office
+          git add -A posts images/deal curate stats office; git add -A images/ttudung 2>/dev/null || true
           git diff --cached --quiet || git commit -m "자동 게시 기록"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep 5; done
 
