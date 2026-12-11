@@ -418,7 +418,7 @@ function openLive(i,dx){
 /* 12/10 커뮤니티 글은 긁지 않고(약관·명예훼손 위험), 바로가기도 뺌(사장님 "유입을 뺏기잖아") → 뚜둥 안 반응 투표 */
 const RX=[["😮","놀람"],["🤣","웃김"],["😡","화남"],["🤔","글쎄"]];
 function rxKey(kw){return "ddeum_rx_"+(LIVE.date||"")+"_"+kw}
-function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=localStorage.getItem(rxKey(kw))}catch(e){}
+function drawRx(kw,c){const box=$("#rx");if(!box)return;/* 12/11 사장님 "반응 누르고 다른 기사 가면 내가 방금 누른 반응이 그대로 눌려있어" → 늦게 온 이전 실검의 답이 지금 창을 덮지 않게 */if(box.dataset.kw!==kw)return;let mine=null;try{mine=localStorage.getItem(rxKey(kw))}catch(e){}
   const fresh=!!c;c=c||[0,0,0,0];const tot=c.reduce((a,b)=>a+b,0);
   /* 12/10 사장님 "다시 취소가 안되네, 다른거 누르는거도 안되고" → 같은 걸 다시 누르면 취소, 다른 걸 누르면 바꿈 */
   box.innerHTML=RX.map((r,i)=>`<button data-i="${i}" aria-pressed="${mine==i}"><span>${r[0]} ${r[1]}</span>${mine!==null&&tot?`<small>${Math.round(c[i]/tot*100)}%</small>`:""}</button>`).join("");
@@ -433,6 +433,7 @@ function drawRx(kw,c){const box=$("#rx");if(!box)return;let mine=null;try{mine=l
 }
 const RXC={},RXS={},RXQ={};
 async function loadRx(kw){/* 12/10 사장님 "처음 새로고침하고 들어가면 100%가 안뜨네" → 마지막으로 본 숫자를 먼저 보여주고 최신 숫자가 오면 바꿈. 처음 보는 실검은 내가 누른 것만 표시(가짜 100% 없음) */
+  {const b=$("#rx");if(b)b.dataset.kw=kw}
   let c0=RXC[kw];if(!c0){try{c0=JSON.parse(localStorage.getItem(rxKey(kw)+"_c")||"null")}catch(e){}}
   drawRx(kw,c0);const s0=RXS[kw]||0;try{const r=await (await fetch(API+"?a=react&kw="+encodeURIComponent(kw))).json();if(r.ok&&Array.isArray(r.c)&&(RXS[kw]||0)===s0&&!RXQ[kw+"_busy"])drawRx(kw,r.c)}catch(e){}}
 
