@@ -1,4 +1,66 @@
 {
- "items": [],
- "feeds": []
+ "items": [
+  {
+   "name": "팝업 거지",
+   "cat": "말",
+   "one": "팝업스토어에서 무료 굿즈와 샘플만 챙기는 사람",
+   "why": "성수동 팝업의 과도한 사은품 사냥이 화제여서예요",
+   "body": "성수동 등지의 팝업스토어를 돌며 물건은 사지 않고 무료 배포용 증정품이나 샘플만 싹쓸이하는 사람들을 가리키는 말이에요. 팝업 문화가 과열되면서 무료 혜택만을 노리는 얌체족들이 늘어나자 이를 꼬집는 목소리가 나오고 있어요.",
+   "org": "",
+   "example": "성수동 팝업 투어 갔더니 팝업 거지들 진짜 많더라",
+   "refs": [
+    {
+     "t": "뉴스퀘스트 · [데스크 칼럼] 성수동 '팝업 거지'를 아십니까",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQ1BmN2o3T2tYU2VzaUpYQ0lwZWJmY3ViWXJwTjFsMDZrN0FfdzQ3eEN2c3BaSXd4M0JYakx0VkY2Q1c1QUNKSTRheGJ4VUI2ZERISXBuLTBJTHpsSk5RdTBhZGl5bVhMbXRMbDB2VQ?oc=5"
+    }
+   ],
+   "srcs": 1,
+   "sure": true,
+   "found": "2026-12-12"
+  },
+  {
+   "name": "마시는 디저트",
+   "cat": "먹거리",
+   "one": "씨앗호떡이나 케이크 맛을 구현한 음료",
+   "why": "카페업계가 겨울철 인기 간식을 음료로 재해석해서예요",
+   "body": "베이커리나 전통 길거리 간식을 마실 수 있는 음료 형태로 탈바꿈한 메뉴들이에요. 씨앗호떡이나 고구마케이크 맛 라떼처럼 디저트의 맛과 식감을 빨대로 간편하게 즐길 수 있어 인기를 끌고 있어요.",
+   "org": "",
+   "example": "카페 신메뉴로 나온 마시는 디저트 먹어봤는데 완전 호떡 맛이야",
+   "refs": [
+    {
+     "t": "컨슈머타임스 · 씨앗호떡·고구마케이크도 '호로록'…카페업계, '마시는 디저트' 주목",
+     "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GdmJvWVpoV2d6YkV2c3ItV0hwSDlHX1ZzRE1LMkN5WVd2QUdRZmJIMHFUTlRwbkRjWHQ2RjZfb2hDVHZzajF3YURMNl91NHh2TnBCWG1rQm44aEk1QndaUTV2RWtxcDdDdFE?oc=5"
+    }
+   ],
+   "srcs": 1,
+   "sure": true,
+   "found": "2026-12-12"
+  },
+  {
+   "name": "비녀 패션",
+   "cat": "키워드",
+   "one": "전통 장신구인 비녀를 머리에 꽂아 완성하는 스타일",
+   "why": "지드래곤이 장발에 비녀를 꽂은 스타일을 선보여서예요",
+   "body": "전통 한복 장신구인 비녀를 현대적인 스트리트 패션에 포인트로 매치하는 유행이에요. 최근 지드래곤이 공식 석상에서 장발 머리에 비녀를 꽂고 등장하며 큰 주목을 받았어요. 한국적인 멋과 개성을 동시에 드러낼 수 있는 파격적인 패션 아이템으로 떠오르고 있어요.",
+   "org": "",
+   "example": "지디가 비녀 패션 한 거 봤어? 진짜 소화력 대박이다",
+   "refs": [
+    {
+     "t": "Chosunbiz · '장발' 지드래곤 (GD), 이젠 '비녀' 패션 유행시키나..파격 스타일링",
+     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSWJLTXlYYWdwQUhjaDd3TWJHVFI2QmFmN01BdEN6NDc4R01jLTc5Wnh4dExlVnlNeUVQSUxGNlRTdzVabGF1UVFEa3ZRSExzcXhiQjBDSTZfeHBPNlFQaHFLWUg5RGI2dGIxa0pIMzU3OTlYaVNPaW5DRnZJU25kSVZSNVRiUkJJRDVodHhmOW1ackXSAacBQVVfeXFMUGwwcktJMWJUSGRLMWZwcWFVcVFmRzQ4ZWpjQW5ESUhyclEzakw4d2xjT1FnckRsQzY5RC1NWUppbTlZdFNtcXFzUUd2dFNhTGFFN09UM1U2bG9nRUNFUVhOVFJpWS1Ca2M4ZHJFOWtSZy16YW1WV1E4OWxPenhJNThwR0d3WFQ1cTRTQmZsQ2tCdXN6a3JHWTd5N2JNWmotS2NnZEZMUjQ?oc=5"
+    }
+   ],
+   "srcs": 1,
+   "sure": true,
+   "found": "2026-12-12"
+  }
+ ],
+ "feeds": [
+  "https://gogumafarm.kr/%ed%98%bc%ec%9e%90-%eb%b3%b4%ea%b8%b0-%ec%95%84%ea%b9%8c%ec%9a%b4-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%eb%b8%8c%ec%9d%b4%eb%a1%9c%ea%b7%b8-%ec%b1%84%eb%84%90-z%ec%84%b8%eb%8c%80%ec%97%90%ea%b2%8c-%eb%b0%94/",
+  "https://gogumafarm.kr/%ec%98%ac%ea%b2%a8%ec%9a%b8-%eb%96%a0%ec%98%a4%eb%a5%b4%eb%8a%94-%ed%8a%b8%eb%a0%8c%eb%93%9c%eb%8a%94-%ed%83%80%ec%9e%84%eb%9d%bc%ec%9d%b8%ec%9d%84-%ec%b1%84%ec%9a%b4-%ea%b2%a8%ec%9a%b8-%ec%86%8c/",
+  "https://gogumafarm.kr/%ec%95%88-%ec%93%b0%eb%8a%94-%ec%9d%b4%eb%aa%a8%ed%8b%b0%ec%bd%98-%ec%98%b7-%ec%b1%85-%eb%b0%94%ea%bf%94%eb%93%9c%eb%a0%a4%ec%9a%94-%ec%9a%94%ec%a6%98-%ec%a3%bc%eb%aa%a9%eb%b0%9b%ec%9d%80-%eb%b8%8c/",
+  "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-%ec%9c%a0%ed%8a%9c%eb%b8%8c-%ed%8a%b8%eb%a0%8c%eb%93%9c-181/",
+  "https://gogumafarm.kr/%ea%b8%b8%ea%b1%b0%eb%a6%ac%ec%97%90%ec%84%9c-%eb%a7%8c%eb%82%98%eb%8a%94-%eb%b8%8c%eb%9e%9c%eb%93%9c-%ea%b5%bf%ec%a6%88-%ec%b5%9c%ec%8b%a0-%ea%b2%8c%eb%a6%b4%eb%9d%bc-%eb%93%9c%eb%a1%ad-%eb%a7%88/",
+  "https://gogumafarm.kr/%ec%98%a4%eb%8a%98%ec%9d%98-%eb%89%b4%ec%8a%a4%ed%81%b4%eb%a6%ac%ed%95%91%ea%b3%bc-ai-%ed%8a%b8%eb%a0%8c%eb%93%9c-65/"
+ ]
 }
