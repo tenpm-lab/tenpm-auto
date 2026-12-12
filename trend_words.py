@@ -1,0 +1,225 @@
+"""뚜둥 '요즘 뜨는 말' 자동 찾기 (12/12 사장님 "최신용어들이 반영이 빠르지 않은것 같은데 로직을 개선 할수 있을까").
+
+하루 두 번(아침·저녁) trend_live.yml 안에서 돈다. Claude 사용량 0, 키는 이미 있는 GEMINI_KEYS 만.
+
+1) 구글 뉴스(최근 2일)에서 신조어·밈·유행 먹거리·팝업 같은 기사 제목을 모은다.
+   + 사람들이 뚜둥에서 찾았는데 없던 말(stats/ttudung/report.md)도 같이 찾아본다.
+2) 이미 있는 항목이 오늘 기사 2곳 이상에 다시 나오면 seen 을 오늘로 → '새로 뜬 것'·TOP 위로 올라옴.
+3) 제미나이에게 '기사에 나온 새 말'만 골라 뜻을 쓰게 한다.
+   - 서로 다른 언론사 2곳 이상 제목에 그 말이 그대로 있고, 뜻이 제목에서 확인되면 → 바로 추가(status rising, auto=1)
+   - 아니면 docs/trend/candidates.json 에 후보로만 남김 → 월·목 정리 때 Claude 가 출처 확인 뒤 넣거나 버림
+4) 한 번에 바로 추가는 최대 5개. 숫자는 기사 제목에 있는 것만 통과.
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trend_live as TL  # 제미나이 키 돌려쓰기·모델 고르기 재사용
+
+KST = timezone(timedelta(hours=9))
+DATA = Path("docs/trend/data.json")
+CAND = Path("docs/trend/candidates.json")
+MISS = Path("stats/ttudung/report.md")
+TODAY = datetime.now(KST).strftime("%Y-%m-%d")
+CATS = ["말", "온라인", "먹거리", "장소", "물건", "볼거리", "키워드"]
+MAX_ADD = 5
+
+QUERIES = [
+    "신조어 뜻", "요즘 유행어", "MZ 신조어", "밈 유행", "요즘 밈", "챌린지 유행 숏폼",
+    "디저트 유행", "품절 대란 디저트", "오픈런 신상", "팝업스토어 성수", "편의점 신상 화제",
+    "트렌드 키워드", "유행하는 말", "줄임말 뜻", "틱톡 유행",
+]
+GNEWS = "https://news.google.com/rss/search?q={q}+when:2d&hl=ko&gl=KR&ceid=KR:ko"
+HAN = re.compile(r"[가-힣]")
+
+
+def norm(s):
+    return re.sub(r"[\s·\-_'\"‘’“”!?.,:()（）\[\]]+", "", str(s or "")).lower()
+
+
+def news(q, n=25):
+    try:
+        req = urllib.request.Request(GNEWS.format(q=urllib.parse.quote(q)), headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
+        with urllib.request.urlopen(req, timeout=15) as r:
+            root = ET.fromstring(r.read())
+    except Exception as e:
+        print("뉴스 실패", q, type(e).__name__)
+        return []
+    out = []
+    for it in root.iter("item"):
+        t = (it.findtext("title") or "").strip()
+        s = (it.findtext("source") or "").strip()
+        if s and t.endswith(" - " + s):
+            t = t[: -len(s) - 3].strip()
+        if HAN.search(t):
+            out.append({"t": t, "s": s or "?", "u": (it.findtext("link") or "").strip()})
+        if len(out) >= n:
+            break
+    return out
+
+
+def misses():
+    """report.md 의 '못 찾은 검색어' 칸 (2번 이상 찾은 말)."""
+    if not MISS.exists():
+        return []
+    txt = MISS.read_text(encoding="utf-8")
+    m = re.search(r"## 뚜둥에 없어서 못 찾은 검색어.*?\n\n(.*?)(\n\n|$)", txt, re.S)
+    if not m:
+        return []
+    return [re.sub(r"^- \d+ · ", "", l).strip() for l in m.group(1).splitlines() if l.startswith("- ") and "없음" not in l][:10]
+
+
+PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최근 2일 뉴스 제목 목록(번호·언론사·제목)이야.
+여기서 '요즘 새로 뜬 말·밈·유행 먹거리·핫플·물건·볼거리'를 골라. 이미 있는 말 목록에 있는 건 빼.
+고르면 안 되는 것: 사람 이름, 회사·브랜드 이름만 있는 것, 일반 뉴스 사건·사고·정치, 오래된 일반 단어.
+항목마다:
+- name: 기사 제목에 나온 그대로의 표기 (2~15자)
+- cat: 말/온라인/먹거리/장소/물건/볼거리/키워드 중 하나 (말=신조어·줄임말, 온라인=밈·챌린지, 키워드=현상·트렌드 이름)
+- one: 뜻 한 줄 (25자 안팎, 마침표 없이)
+- why: 왜 떴는지 한 문장 ('~래요/~예요'로 끝, 45자 이내)
+- body: 2~3문장 설명 ('~예요/~해요' 말투)
+- org: 줄임말이면 풀이(예: 스(스로) 불(러온) 재(앙)), 모르면 ""
+- example: 친구한테 카톡으로 쓰는 예문 한 줄, 확실하지 않으면 ""
+- refs: 근거가 되는 기사 번호 배열 (그 말이 제목에 그대로 들어간 기사만)
+- sure: 뜻을 제목만으로 확실히 알 수 있으면 true, 짐작이면 false
+규칙: 제목에 없는 사실·숫자 지어내지 마. 확실하지 않으면 sure=false. 없으면 빈 배열.
+JSON 배열로만 답해."""
+
+
+def ask_gemini(text):
+    if not TL.GEM_KEYS:
+        print("GEMINI_KEYS 없음 — 새 말 찾기는 건너뜀")
+        return []
+    start = int(datetime.now().timestamp() // 3600) % len(TL.GEM_KEYS)
+    for n in range(len(TL.GEM_KEYS)):
+        key = TL.GEM_KEYS[(start + n) % len(TL.GEM_KEYS)]
+        model = TL.gem_model(key)
+        if not model:
+            continue
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+            data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + text}]}],
+                             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode(),
+            headers={"Content-Type": "application/json"}, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=90) as r:
+                j = json.loads(r.read())
+            txt = j["candidates"][0]["content"]["parts"][0]["text"]
+            arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
+            print(f"제미나이 {model}: 후보 {len(arr)}개")
+            return [a for a in arr if isinstance(a, dict)]
+        except Exception as e:
+            print("제미나이 실패", type(e).__name__, "→ 다음 키")
+    return []
+
+
+def nums_ok(text, titles):
+    """설명 속 숫자는 기사 제목에 있는 것만."""
+    have = set(re.findall(r"\d[\d,.]*", " ".join(titles)))
+    return all(x in have for x in re.findall(r"\d[\d,.]*", text))
+
+
+def main():
+    d = json.loads(DATA.read_text(encoding="utf-8"))
+    items = d["items"]
+    known = {}
+    for it in items:
+        for nm in [it["name"]] + list(it.get("aka") or []):
+            if len(norm(nm)) >= 2:
+                known[norm(nm)] = it
+
+    pool, seen_u = [], set()
+    for q in QUERIES + misses():
+        for a in news(q):
+            k = norm(a["t"])
+            if k in seen_u:
+                continue
+            seen_u.add(k)
+            pool.append(a)
+    print("기사", len(pool))
+    if not pool:
+        return
+
+    # 2) 이미 있는 항목 다시 뜸 → seen 갱신
+    bumped = []
+    for nk, it in known.items():
+        if len(nk) < 3 or it.get("status") not in ("hot", "rising"):
+            continue
+        srcs = {a["s"] for a in pool if nk in norm(a["t"])}
+        if len(srcs) >= 2 and (it.get("seen") or "") < TODAY:
+            it["seen"] = TODAY
+            bumped.append(it["name"])
+    bumped = sorted(set(bumped))
+    print("다시 뜬 항목:", bumped)
+
+    # 3) 새 말 후보
+    sel = pool[:180]
+    text = "이미 있는 말(일부): " + ", ".join(sorted({it["name"] for it in items if it.get("seen", "") >= "2026-10-01"})[:200])
+    text += "\n\n" + "\n".join(f"[{i}] {a['s']} | {a['t']}" for i, a in enumerate(sel))
+    cands = ask_gemini(text)
+
+    old = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {"items": []}
+    oldk = {norm(c["name"]) for c in old["items"]}
+    added, queued = [], []
+    ids = {it["id"] for it in items}
+    for c in cands:
+        name = str(c.get("name", "")).strip()
+        nk = norm(name)
+        if not (2 <= len(nk) <= 20) or nk in known or not HAN.search(name):
+            continue
+        refs = [sel[i] for i in c.get("refs") or [] if isinstance(i, int) and 0 <= i < len(sel)]
+        refs = [a for a in refs if nk in norm(a["t"])]          # 제목에 그 말이 정말 있는 기사만
+        srcs = {a["s"] for a in refs}
+        cat = c.get("cat") if c.get("cat") in CATS else "키워드"
+        one, why, body = (str(c.get(k, "")).strip() for k in ("one", "why", "body"))
+        titles = [a["t"] for a in refs]
+        good = (len(srcs) >= 2 and c.get("sure") is True and one and why and body and len(one) <= 40
+                and nums_ok(one + why + body, titles) and len(added) < MAX_ADD)
+        if good:
+            base = "a" + hashlib.md5(nk.encode()).hexdigest()[:8]
+            nid = base
+            while nid in ids:
+                nid += "x"
+            ids.add(nid)
+            it = {"id": nid, "name": name, "cat": cat, "status": "rising", "since": datetime.now(KST).strftime("%Y년 %-m월"),
+                  "one": one.rstrip("."), "why": why, "body": body, "org": str(c.get("org", "")).strip(),
+                  "example": str(c.get("example", "")).strip(),
+                  "src": [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in refs[:3]],
+                  "seen": TODAY, "added": TODAY, "auto": 1}
+            if cat == "온라인":
+                it["word"] = 1
+            items.append(it)
+            known[nk] = it
+            added.append(name)
+        elif nk not in oldk and refs:
+            old["items"].append({"name": name, "cat": cat, "one": one, "why": why, "body": body,
+                                 "org": str(c.get("org", "")).strip(), "example": str(c.get("example", "")).strip(),
+                                 "refs": [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in refs[:3]],
+                                 "srcs": len(srcs), "sure": bool(c.get("sure")), "found": TODAY})
+            oldk.add(nk)
+            queued.append(name)
+
+    old["items"] = [c for c in old["items"] if c.get("found", "") >= (datetime.now(KST) - timedelta(days=21)).strftime("%Y-%m-%d")
+                    and norm(c["name"]) not in known]
+    CAND.write_text(json.dumps(old, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if added or bumped:
+        d["updated"] = TODAY
+        DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("바로 추가:", added)
+    print("후보로:", queued)
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as e:
+        print("새 말 찾기 실패:", type(e).__name__, e)
+        sys.exit(0)

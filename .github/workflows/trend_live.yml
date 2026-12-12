@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # data.json 바뀌면 페이지 만들기(trend_build) 깨우기
   models: read   # 왜 떴는지 한 줄 (GitHub Models, 무료)
 
 concurrency:
@@ -28,6 +29,14 @@ jobs:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
       - name: 실검 기록장
         run: python trend_log.py && python trend_year.py
+      - name: 요즘 뜨는 말 자동 찾기 (하루 두 번 07시·19시, 실패해도 계속)
+        continue-on-error: true
+        run: |
+          H=$(date -u +%H); M=$(date -u +%M)
+          { [ "$H" = "22" ] || [ "$H" = "10" ]; } && [ "$M" -lt 30 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ] || exit 0
+          python trend_words.py
+        env:
+          GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
       - name: 뚜둥 방문자 숫자 (매시 한 번, 실패해도 계속)
         continue-on-error: true
         run: |
@@ -41,7 +50,13 @@ jobs:
           git config user.email "tenpm-bot@users.noreply.github.com"
           git add docs/trend/live.json docs/trend/log docs/trend/year docs/trend/s docs/trend/sitemap.xml
           git add stats/ttudung 2>/dev/null || true
+          git add docs/trend/data.json 2>/dev/null || true
+          git add docs/trend/candidates.json 2>/dev/null || true
+          CH=$(git diff --cached --name-only | grep -c 'docs/trend/data.json' || true)
           git diff --cached --quiet && exit 0
           git commit -m "실검판 갱신"
           git stash -u -q || true   # 남은 찌꺼기 파일 때문에 pull 이 막히지 않게 (12/10 s/ 페이지 빠져서 30분 동안 멈췄음)
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          if [ "${CH:-0}" -gt 0 ]; then gh workflow run trend_build.yml || true; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
