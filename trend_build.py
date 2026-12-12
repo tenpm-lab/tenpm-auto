@@ -111,7 +111,8 @@ def lines(t):
     import re as _re
     return "".join(f"<p>{e(x)}</p>" for x in _re.split(r"(?<=[.!?])\s+", t or "") if x.strip())
 
-CSS = """:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+CSS = """figure.card{margin:18px 0 6px}figure.card img{width:100%;height:auto;border-radius:14px;display:block;border:1px solid #E4E2EE}figure.card figcaption{font-size:12px;color:#8A8AA3;margin-top:6px;text-align:center}
+:root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
 .wrap{max-width:720px;margin:0 auto;padding:0 18px 72px}
@@ -170,8 +171,7 @@ def lbl(it):
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
               '<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">'
               '<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">')
-ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23FF3D6E'/%3E"
-        "%3Ctext x='31' y='45' font-size='23' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'%3E%EB%9A%9C%EB%91%A5%3C/text%3E%3C/svg%3E")
+ICON = "/favicon.ico"   # 12/13 data: 아이콘은 구글 검색 결과에 안 떠서(지구본) 실제 파일로
 
 
 UNIT = re.compile(r"(\d+)\s*(일|개|번|명|살|년|월|시간|분|초|가지|위|등|호|차|대|권|장|층|평|원|만원)(?=\s|$)")
@@ -204,7 +204,7 @@ def page(it, related, has_og):
     desc = (it["one"] + ". " + it["body"])[:150]
     og = f"{BASE}og/{it['id']}.jpg" if has_og else f"{BASE}og/site.jpg"
     ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": k, "description": it["one"],
-          "inDefinedTermSet": {"@type": "DefinedTermSet", "name": f"{SITE} 트렌드 사전", "url": BASE}, "url": url}
+          "inDefinedTermSet": {"@type": "DefinedTermSet", "name": f"{SITE} 트렌드 사전", "url": BASE}, "url": url, "image": og}
     if alt:
         ld["alternateName"] = alt
     srcs = " ".join(f'<a href="{e(s["u"])}" target="_blank" rel="noopener nofollow">{e(s["t"])}</a>' for s in it.get("src", []))
@@ -223,7 +223,7 @@ def page(it, related, has_og):
 <meta property="og:type" content="article"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="robots" content="max-image-preview:large">
 {HEAD_FONTS}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><div class="wrap">
@@ -236,6 +236,7 @@ def page(it, related, has_og):
 {ex}
 <div class="why3"><b>왜 떴냐면</b>{('<p>' + e(it['why']) + '</p>') if it.get('why') else lines(it['body'])}</div>
 {('<details class="wmore" open><summary>좀 더 자세히</summary><div class="mb">' + lines(it['body']) + '</div></details>') if it.get('why') else ''}
+<figure class="card"><img src="{og}" alt="{e(k)} 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 {srcs}</div>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'요즘 말 더 보기' if isw(it) else '요즘 뜨는 거 더 보기'}</a></div>
 </article>
@@ -279,13 +280,16 @@ def main():
     # sitemap
     today = date.today().isoformat()
     urls = [f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod></url>"]
-    urls += [f"<url><loc>{BASE}w/{it['id']}.html</loc><lastmod>{it.get('seen', today)}</lastmod></url>" for it in items]
+    def img(it):
+        return (f"<image:image><image:loc>{BASE}og/{it['id']}.jpg</image:loc></image:image>"
+                if os.path.exists(os.path.join(ROOT, "og", f"{it['id']}.jpg")) else "")
+    urls += [f"<url><loc>{BASE}w/{it['id']}.html</loc><lastmod>{it.get('seen', today)}</lastmod>{img(it)}</url>" for it in items]
     from trend_log import log_urls  # 실검 기록장 주소도
     urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in log_urls()]
     from trend_year import year_urls  # 올해의 키워드 주소도
     urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in year_urls()]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
-        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(urls) + "\n</urlset>\n")
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "\n".join(urls) + "\n</urlset>\n")
     # index.html 전체 목록 (가나다순, 검색엔진도 링크를 따라갈 수 있게)
     ip = os.path.join(ROOT, "index.html")
     s = open(ip, encoding="utf-8").read()
