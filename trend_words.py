@@ -35,7 +35,8 @@ MAX_ADD = 5
 QUERIES = [
     "신조어 뜻", "요즘 유행어", "MZ 신조어", "밈 유행", "요즘 밈", "챌린지 유행 숏폼",
     "디저트 유행", "품절 대란 디저트", "오픈런 신상", "팝업스토어 성수", "편의점 신상 화제",
-    "트렌드 키워드", "유행하는 말", "줄임말 뜻", "틱톡 유행",
+    "트렌드 키워드", "유행하는 말", "줄임말 뜻", "틱톡 유행", "무슨 뜻 MZ", "신상 디저트 인기",
+    "인스타 유행", "숏폼 밈", "요즘 뜨는",
 ]
 GNEWS = "https://news.google.com/rss/search?q={q}+when:2d&hl=ko&gl=KR&ceid=KR:ko"
 HAN = re.compile(r"[가-힣]")
@@ -66,6 +67,34 @@ def news(q, n=25):
     return out
 
 
+FEEDS = [("고구마팜", "https://gogumafarm.kr/feed/")]   # 밈·트렌드 해설 매체, 본문까지 들어 있음 → 뜻 확인 가능
+TRUST = {"고구마팜"}
+
+
+def feed_items(done):
+    out = []
+    for name, url in FEEDS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                root = ET.fromstring(r.read())
+        except Exception as e:
+            print("피드 실패", name, type(e).__name__)
+            continue
+        CE = "{http://purl.org/rss/1.0/modules/content/}encoded"
+        for it in root.iter("item"):
+            u = (it.findtext("link") or "").strip()
+            if not u or u in done:
+                continue
+            body = it.findtext(CE) or it.findtext("description") or ""
+            body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body))
+            body = re.sub(r"&[a-z#0-9]+;", " ", body).strip()
+            out.append({"t": (it.findtext("title") or "").strip(), "s": name, "u": u, "b": body[:3500]})
+            if len(out) >= 6:
+                break
+    return out
+
+
 def misses():
     """report.md 의 '못 찾은 검색어' 칸 (2번 이상 찾은 말)."""
     if not MISS.exists():
@@ -78,6 +107,7 @@ def misses():
 
 
 PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최근 2일 뉴스 제목 목록(번호·언론사·제목)이야.
+본문이 붙은 글은 밈·트렌드 해설 매체 글이라 뜻을 본문에서 확인할 수 있어.
 여기서 '요즘 새로 뜬 말·밈·유행 먹거리·핫플·물건·볼거리'를 골라. 이미 있는 말 목록에 있는 건 빼.
 고르면 안 되는 것: 사람 이름, 회사·브랜드 이름만 있는 것, 일반 뉴스 사건·사고·정치, 오래된 일반 단어.
 항목마다:
@@ -89,15 +119,15 @@ PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최�
 - org: 줄임말이면 풀이(예: 스(스로) 불(러온) 재(앙)), 모르면 ""
 - example: 친구한테 카톡으로 쓰는 예문 한 줄, 확실하지 않으면 ""
 - refs: 근거가 되는 기사 번호 배열 (그 말이 제목에 그대로 들어간 기사만)
-- sure: 뜻을 제목만으로 확실히 알 수 있으면 true, 짐작이면 false
-규칙: 제목에 없는 사실·숫자 지어내지 마. 확실하지 않으면 sure=false. 없으면 빈 배열.
+- sure: 뜻을 제목이나 본문에서 확실히 확인할 수 있으면 true, 짐작이면 false
+규칙: 제목·본문에 없는 사실·숫자 지어내지 마. 확실하지 않으면 sure=false. 없으면 빈 배열.
 JSON 배열로만 답해."""
 
 
 def ask_gemini(text):
     if not TL.GEM_KEYS:
         print("GEMINI_KEYS 없음 — 새 말 찾기는 건너뜀")
-        return []
+        return None
     start = int(datetime.now().timestamp() // 3600) % len(TL.GEM_KEYS)
     for n in range(len(TL.GEM_KEYS)):
         key = TL.GEM_KEYS[(start + n) % len(TL.GEM_KEYS)]
@@ -118,7 +148,7 @@ def ask_gemini(text):
             return [a for a in arr if isinstance(a, dict)]
         except Exception as e:
             print("제미나이 실패", type(e).__name__, "→ 다음 키")
-    return []
+    return None
 
 
 def nums_ok(text, titles):
@@ -144,8 +174,11 @@ def main():
                 continue
             seen_u.add(k)
             pool.append(a)
-    print("기사", len(pool))
-    if not pool:
+    old = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {"items": []}
+    done = set(old.get("feeds") or [])
+    feeds = feed_items(done)
+    print("기사", len(pool), "/ 해설 글", len(feeds))
+    if not pool and not feeds:
         return
 
     # 2) 이미 있는 항목 다시 뜸 → seen 갱신
@@ -163,10 +196,11 @@ def main():
     # 3) 새 말 후보
     sel = pool[:180]
     text = "이미 있는 말(일부): " + ", ".join(sorted({it["name"] for it in items if it.get("seen", "") >= "2026-10-01"})[:200])
-    text += "\n\n" + "\n".join(f"[{i}] {a['s']} | {a['t']}" for i, a in enumerate(sel))
+    sel = sel + feeds
+    text += "\n\n" + "\n".join(f"[{i}] {a['s']} | {a['t']}" + (f"\n    본문: {a['b']}" if a.get("b") else "") for i, a in enumerate(sel))
     cands = ask_gemini(text)
-
-    old = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {"items": []}
+    old["feeds"] = (list(done) + [a["u"] for a in feeds])[-200:] if cands is not None else list(done)
+    cands = cands or []
     oldk = {norm(c["name"]) for c in old["items"]}
     added, queued = [], []
     ids = {it["id"] for it in items}
@@ -176,12 +210,12 @@ def main():
         if not (2 <= len(nk) <= 20) or nk in known or not HAN.search(name):
             continue
         refs = [sel[i] for i in c.get("refs") or [] if isinstance(i, int) and 0 <= i < len(sel)]
-        refs = [a for a in refs if nk in norm(a["t"])]          # 제목에 그 말이 정말 있는 기사만
+        refs = [a for a in refs if nk in norm(a["t"]) or nk in norm(a.get("b", ""))]   # 제목·본문에 그 말이 정말 있는 글만
         srcs = {a["s"] for a in refs}
         cat = c.get("cat") if c.get("cat") in CATS else "키워드"
         one, why, body = (str(c.get(k, "")).strip() for k in ("one", "why", "body"))
-        titles = [a["t"] for a in refs]
-        good = (len(srcs) >= 2 and c.get("sure") is True and one and why and body and len(one) <= 40
+        titles = [a["t"] + " " + a.get("b", "") for a in refs]
+        good = ((len(srcs) >= 2 or srcs & TRUST) and c.get("sure") is True and one and why and body and len(one) <= 40
                 and nums_ok(one + why + body, titles) and len(added) < MAX_ADD)
         if good:
             base = "a" + hashlib.md5(nk.encode()).hexdigest()[:8]
