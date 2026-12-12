@@ -463,11 +463,14 @@ function hit(it){
   return true;
 }
 function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':"")}</span><span class="ct">${esc(LBL(it))}</span><span class="one">${esc(it.one)}</span></li>`}
-const MORE={};
+const MORE={};let MISST=0;
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
-  if(!L.length){$("#rows").innerHTML=`<li class="empty" style="display:block;cursor:default">'${esc(kw)}'은 아직 없어요. 제보해 주시면 찾아서 정리할게요.</li>`;return}
+  if(!L.length){$("#rows").innerHTML=`<li class="empty" style="display:block;cursor:default">'${esc(kw)}'은 아직 없어요. 알려주시면 찾아서 정리할게요.<br><button id="missTip" class="rbtn" style="margin-top:10px">'${esc(kw)}' 제보하기</button></li>`;
+    $("#missTip").onclick=()=>{const q=kw;tipForm();setTimeout(()=>{const t=$("#tw");if(t)t.value=q},0)};
+    /* 12/12 사장님 "잠봉뵈르 토스트 이런건 검색이 안되네" → 못 찾은 검색어를 GoatCounter 이벤트로 세서 다음 업데이트 때 채움 */
+    clearTimeout(MISST);const q=kw;MISST=setTimeout(()=>{try{if(q===kw&&q.length>=2&&q.length<=20&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"search-miss/"+q,title:q,event:true})}catch(e){}},2500);return}
   let h="";
   if(kw){h=L.map(it=>rowHTML(it)).join("")}
   else if(MODE==="new"){

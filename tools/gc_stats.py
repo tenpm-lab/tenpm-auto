@@ -61,7 +61,9 @@ def main():
             w.writerow([d, old[d]])
 
     week0 = today - timedelta(days=6)
-    hits = get("stats/hits", start=iso(week0), end=iso(now), limit=15).get("hits", [])
+    allh = get("stats/hits", start=iso(week0), end=iso(now), limit=100).get("hits", [])
+    hits = [h for h in allh if not str(h.get("path", "")).startswith("search-miss/")][:15]
+    misses = [h for h in allh if str(h.get("path", "")).startswith("search-miss/")]
     refs = get("stats/toprefs", start=iso(week0), end=iso(now), limit=15).get("stats", [])
     last7 = sum(n for d, n in rows[-7:])
     prev7 = sum(n for d, n in rows[:7])
@@ -70,6 +72,9 @@ def main():
          f"- 최근 7일 {last7}명 (그 전 7일 {prev7}명)", "",
          "## 날짜별", ""] + [f"- {d} {n}" for d, n in rows] + ["", "## 많이 본 페이지 (7일)", ""]
     L += [f"- {h.get('count', 0)} · {h.get('path', '')} {h.get('title', '') or ''}".rstrip() for h in hits] or ["- 없음"]
+    miss = misses
+    L += ["", "## 뚜둥에 없어서 못 찾은 검색어 (7일, 2번 이상)", ""]
+    L += [f"- {h.get('count', 0)} · {h['path'][12:]}" for h in miss if int(h.get('count') or 0) >= 2] or ["- 없음"]
     L += ["", "## 들어온 곳 (7일)", ""]
     L += [f"- {r.get('count', 0)} · {r.get('name') or '(바로 들어옴)'}" for r in refs] or ["- 없음"]
     with open(os.path.join(OUT, "report.md"), "w", encoding="utf-8") as f:
