@@ -746,7 +746,7 @@
   {
    "kw": "로또",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 1,
    "news": [
     {
@@ -768,13 +768,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA3h-uSIen5ohayNKod2V1l-GINOqg0i7sfD8p7XixSD27BUe0SdgDIriw_5k"
     }
    ],
-   "sec": "사회",
+   "sec": "생활",
    "sec2": []
   },
   {
    "kw": "기온",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 2,
    "news": [
     {
@@ -802,7 +802,7 @@
   {
    "kw": "로몬",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 3,
    "news": [
     {
@@ -830,7 +830,7 @@
   {
    "kw": "가능한 사랑",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 4,
    "news": [
     {
@@ -853,14 +853,12 @@
     }
    ],
    "sec": "연예",
-   "sec2": [
-    "스포츠"
-   ]
+   "sec2": []
   },
   {
    "kw": "아시아나항공",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 5,
    "news": [
     {
@@ -882,13 +880,15 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuZuyJhAzDMSjgpd7xnVQhmUZjMEOg4xtpnqE4MI0NbUvpwsEX7Xpabv8xYVY"
     }
    ],
-   "sec": "사회",
-   "sec2": []
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "세르비아",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 6,
    "news": [
     {
@@ -916,7 +916,7 @@
   {
    "kw": "하루",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 7,
    "news": [
     {
@@ -944,7 +944,7 @@
   {
    "kw": "유영우",
    "first": "21:54",
-   "last": "21:54",
+   "last": "21:56",
    "best": 8,
    "news": [
     {
@@ -954,10 +954,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
     },
     {
-     "t": "'90년대 제니' 김희선, 유재석 패션 보더니 독설 \"좀 창피하다\"(놀뭐)",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GE2DKZLBGAYWMZLDMRTDQNBSMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQP9Y_9AMDGo9uUNGfvWGrIBjkXfOi7eN2KcmeIMUgyAbMtBP5Szsx4BnvPRk"
+     "t": "김희선, 호피 미니스커트로 뽐낸 각선미…50세 앞두고 전성기 미모 그대로",
+     "u": "https://www.newsis.com/view/NISX20261212_0003906392",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9Okwc0Vwr2w8XMg-5sb36kj19ANOOte0JfBAwsmtrW274ANGvPL-qV3gNeWs"
     },
     {
      "t": "‘놀면 뭐하니?’ 1995년 감성 부활…MBC 서울가요제 본선 무대 개막",
@@ -6686,6 +6686,22 @@
    "st": 0,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcIo9HLLmGJA4paX9TPzCOnQGF-04x36ssgYp60xhk7AuHIf1FOzTaWVFp5sE"
   },
+  "하루": {
+   "why": "입사 1년 미만의 금호타이어 직원이 직장 내 괴롭힘을 호소하며 사망했대요.",
+   "topic": "금호타이어 직원 사망",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1212/202612121651534639_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_ln/0103_202612121651534639",
+   "story": "입사 1년도 안 된 금호타이어 30대 직원이 회사 화장실에서 쓰러진 채 발견되어 병원으로 옮겨졌으나 하루 만에 숨졌어요. 생전 직장 내 괴롭힘을 호소했다는 글이 올라왔대요.",
+   "sd": "2026-12-12",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAATmxCzOyK2eCo3qh58O4Gzc065WdhqOvvleRcnr5moQSi9YHft6VygWyhn4"
+  },
   "유영우": {
    "why": "기사 내용과 검색어가 일치하지 않아 관련 내용을 확인할 수 없대요.",
    "topic": "유영우 관련 소식",
@@ -6702,19 +6718,37 @@
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
   },
-  "아시아나항공": {
-   "why": "굿바이 아시아나항공",
+  "로또": {
+   "why": "제1254회 로또 1등 당첨번호가 발표되고 14억7천만 원씩 받게 되었대요.",
+   "topic": "1254회 로또 1등 당첨번호",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
+   "ev": "발표",
+   "sec": "생활",
+   "sec2": [],
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=800,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121220424476664_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/12/2026121220424476664",
+   "story": "제1254회 로또 1등 당첨번호가 발표되었어요. 1등은 모두 20명으로 각 14억 6,506만 원씩 받게 되었대요. 당첨번호는 24, 33, 36, 39, 41, 43이며 보너스 번호는 23이에요.",
+   "sd": "2026-12-12",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLToW6B0fB4QOXNj3HQaO-AgaMtTfd8mnCRzV_dqq0xTtIitDZEymY-2PQkW4"
+  },
+  "기온": {
+   "why": "비가 온 뒤 찬 바람이 불면서 아침 최저 영하 5도를 기록하는 등 쌀쌀해졌대요.",
+   "topic": "비 온 뒤 찬 바람 기온 뚝",
+   "tag": "",
+   "by": "AI",
    "ev": "",
-   "topic": "",
-   "n": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.801654bfe90444c89f75aa2544786eb4_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12232109"
+   "sec": "생활",
+   "sec2": [],
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121117231032978_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
+   "story": "비가 온 뒤 찬 바람이 불면서 아침 최저 영하 5도를 기록하는 등 쌀쌀해졌대요. 주말 동안 내륙을 중심으로 아침 기온이 0도 안팎까지 떨어지며 춥겠어요. 내일부터는 남부와 제주 등에 비나 눈 소식이 있어요.",
+   "sd": "2026-12-12",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIcokzDFnEiyfuXWhQU5pEm9he0DnbOryN53HyY0PLeAdumQiX27TNmVuMnoE"
   },
   "세르비아": {
    "why": "세르비아 폭발물 공장에서 연쇄 폭발 사고가 발생해 300명이 넘는 부상자가 발생했대요.",
@@ -6748,63 +6782,39 @@
    "st": 0,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
   },
-  "하루": {
-   "why": "병원 이송 하루 만에 숨져",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "병원 이송 하루",
-   "n": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1212/202612121651534639_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_ln/0103_202612121651534639"
-  },
-  "가능한 사랑": {
-   "why": "이창동의 가능한 사랑 BBC 올해 최고의 영화 26편에 선정",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img.khan.co.kr/news/2026/12/12/news-p.v1.20261212.759c1f9747874247855fbc6a8808f57d_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612121555001"
-  },
-  "기온": {
-   "why": "비가 온 뒤 찬 바람이 불면서 아침 최저 영하 5도를 기록하는 등 쌀쌀해졌대요.",
-   "topic": "비 온 뒤 찬 바람 기온 뚝",
+  "아시아나항공": {
+   "why": "아시아나항공이 38년 만에 비행을 마치고 김포공항에 마지막 착륙을 했대요.",
+   "topic": "아시아나항공 마지막 비행",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121117231032978_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
-   "story": "비가 온 뒤 찬 바람이 불면서 아침 최저 영하 5도를 기록하는 등 쌀쌀해졌대요. 주말 동안 내륙을 중심으로 아침 기온이 0도 안팎까지 떨어지며 춥겠어요. 내일부터는 남부와 제주 등에 비나 눈 소식이 있어요.",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "img": "https://pimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.801654bfe90444c89f75aa2544786eb4_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12232109",
+   "story": "아시아나항공이 38년 만에 비행을 마치고 마침표를 찍어요. 오는 16일 도쿄 하네다발 김포행 항공편이 마지막 독자 운항이래요.",
    "sd": "2026-12-12",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIcokzDFnEiyfuXWhQU5pEm9he0DnbOryN53HyY0PLeAdumQiX27TNmVuMnoE"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtLh49zDjpsq5Mz66OZsbGwdxXADnEppKpEbzl-eV_3jeGYkQ2IaIiWQ_yeaY"
   },
-  "로또": {
-   "why": "로또 1등 당첨번호 24",
+  "가능한 사랑": {
+   "why": "이창동 감독의 가능한 사랑이 BBC 올해 최고의 영화 26편에 선정되었대요.",
+   "topic": "이창동 영화 가능한 사랑",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "로또 당첨번호",
-   "n": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=800,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121220424476664_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/12/2026121220424476664"
+   "sec": "연예",
+   "sec2": [],
+   "img": "https://img.khan.co.kr/news/2026/12/12/news-p.v1.20261212.759c1f9747874247855fbc6a8808f57d_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612121555001",
+   "story": "이창동 감독의 영화 가능한 사랑이 BBC가 선정한 올해 최고의 영화 26편에 선정되었대요. 이번 목록에서 6위에 오르며 외신의 호평이 이어지고 있어요.",
+   "sd": "2026-12-12",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhQw0-TRJ1AbpFWLYmbRKzPCOhknO5mrdSsczpvVr9gSYMG1GQzAd08WPoY8U"
   }
  },
  "recent": [
@@ -13776,8 +13786,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA3h-uSIen5ohayNKod2V1l-GINOqg0i7sfD8p7XixSD27BUe0SdgDIriw_5k"
     }
    ],
-   "at": "2026-12-12 21:54",
-   "sec": "사회",
+   "at": "2026-12-12 21:56",
+   "sec": "생활",
    "sec2": []
   },
   {
@@ -13802,7 +13812,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzMqyMjA_OzCJld5qxFP4hGkgAdfk0gbLWbhOB4wIygNHGd7VH_bsro0pbcvI"
     }
    ],
-   "at": "2026-12-12 21:54",
+   "at": "2026-12-12 21:56",
    "sec": "생활",
    "sec2": []
   },
@@ -13828,7 +13838,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRjAUTCq6KgBwOtAZsjV0YJn3FbqFcJI7QqUrzFC_xApdlUYpJSIGW3BRFKeI"
     }
    ],
-   "at": "2026-12-12 21:54",
+   "at": "2026-12-12 21:56",
    "sec": "연예",
    "sec2": []
   },
@@ -13854,11 +13864,9 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8gIKMs_AYKxrG_bUmLS4C7Es9GU_MzeuAs3125Nrq70uQKpbId3TWb6cvq0U"
     }
    ],
-   "at": "2026-12-12 21:54",
+   "at": "2026-12-12 21:56",
    "sec": "연예",
-   "sec2": [
-    "스포츠"
-   ]
+   "sec2": []
   },
   {
    "kw": "아시아나항공",
@@ -13882,9 +13890,11 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuZuyJhAzDMSjgpd7xnVQhmUZjMEOg4xtpnqE4MI0NbUvpwsEX7Xpabv8xYVY"
     }
    ],
-   "at": "2026-12-12 21:54",
-   "sec": "사회",
-   "sec2": []
+   "at": "2026-12-12 21:56",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "세르비아",
@@ -13908,7 +13918,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwWhy5F-IioOoKDLmCop6qL6AHTFYl-Tc06bNpiQn2v26MYzk9wuqKV7QfzwA"
     }
    ],
-   "at": "2026-12-12 21:54",
+   "at": "2026-12-12 21:56",
    "sec": "사회",
    "sec2": []
   },
@@ -13934,7 +13944,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhHEbY0vOov1uFJQZvmajOTspvUHm3rRTIoC8ZBKyrf3AEkzJvrcjIwHnzds"
     }
    ],
-   "at": "2026-12-12 21:54",
+   "at": "2026-12-12 21:56",
    "sec": "사회",
    "sec2": []
   },
@@ -13948,10 +13958,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
     },
     {
-     "t": "'90년대 제니' 김희선, 유재석 패션 보더니 독설 \"좀 창피하다\"(놀뭐)",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GE2DKZLBGAYWMZLDMRTDQNBSMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQP9Y_9AMDGo9uUNGfvWGrIBjkXfOi7eN2KcmeIMUgyAbMtBP5Szsx4BnvPRk"
+     "t": "김희선, 호피 미니스커트로 뽐낸 각선미…50세 앞두고 전성기 미모 그대로",
+     "u": "https://www.newsis.com/view/NISX20261212_0003906392",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9Okwc0Vwr2w8XMg-5sb36kj19ANOOte0JfBAwsmtrW274ANGvPL-qV3gNeWs"
     },
     {
      "t": "‘놀면 뭐하니?’ 1995년 감성 부활…MBC 서울가요제 본선 무대 개막",
@@ -13960,18 +13970,46 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ89R3-pFQ-xKhS4M4T7re4tbFufUiAOfLeRpXOmZK-1FqVv8rjxDAD0oAQrDM"
     }
    ],
-   "at": "2026-12-12 21:54",
+   "at": "2026-12-12 21:56",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-12 21:54",
+ "updated": "2026-12-12 21:56",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "로또",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "[속보] 로또 1등 당첨번호 '24, 33, 36, 39, 41, 43'…보너스 '23'",
+     "u": "https://www.mt.co.kr/society/2026/12/12/2026121220424476664",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLToW6B0fB4QOXNj3HQaO-AgaMtTfd8mnCRzV_dqq0xTtIitDZEymY-2PQkW4"
+    },
+    {
+     "t": "1254회 로또 1등 20명…당첨금 각 14억7천만원(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261212046900002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDojG0rxMjHEg6RktkqbSbTHoSXxpEzvKQYdOWd95IJjblSKFbeOg95gUwlg"
+    },
+    {
+     "t": "로또 1등 '14.6억'씩 20명…판매점 한 곳서만 수동 1등 5건",
+     "u": "https://www.news1.kr/society/general-society/6384845",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA3h-uSIen5ohayNKod2V1l-GINOqg0i7sfD8p7XixSD27BUe0SdgDIriw_5k"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "기온",
    "traffic": "200+",
@@ -13995,8 +14033,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzMqyMjA_OzCJld5qxFP4hGkgAdfk0gbLWbhOB4wIygNHGd7VH_bsro0pbcvI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -14023,10 +14061,68 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRjAUTCq6KgBwOtAZsjV0YJn3FbqFcJI7QqUrzFC_xApdlUYpJSIGW3BRFKeI"
     }
    ],
+   "mark": "down",
+   "d": -1,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "가능한 사랑",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "“‘기생충’보다 더 깊은 감동”···이창동의 ‘가능한 사랑’ BBC 올해 최고의 영화 26편에 선정",
+     "u": "https://www.khan.co.kr/article/202612121555001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhQw0-TRJ1AbpFWLYmbRKzPCOhknO5mrdSsczpvVr9gSYMG1GQzAd08WPoY8U"
+    },
+    {
+     "t": "‘가능한 사랑’, BBC ‘올해 최고의 영화 26편’ 선정",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/12/MC6Q4QYQHBFDJBGKHIPEPYILIA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuJf2QxMGinwVx0VwXxFwIPY2nEBJxrsiS-dwsETVunBBl8jGvV6Lswgodics"
+    },
+    {
+     "t": "이창동 감독 ‘가능한 사랑’, BBC 올해의 영화 선정…한국 영화 존재감 재확인",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=851404",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8gIKMs_AYKxrG_bUmLS4C7Es9GU_MzeuAs3125Nrq70uQKpbId3TWb6cvq0U"
+    }
+   ],
    "mark": "new",
    "d": 0,
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "아시아나항공",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "“굿바이 아시아나항공”…38년 만에 찍는 마침표, 통합 이후에는",
+     "u": "https://www.mk.co.kr/news/business/12232109",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtLh49zDjpsq5Mz66OZsbGwdxXADnEppKpEbzl-eV_3jeGYkQ2IaIiWQ_yeaY"
+    },
+    {
+     "t": "\"아시아나 이제 안녕\"…38년 비행 마치고 16일 김포공항에 마지막 착륙",
+     "u": "https://news.jtbc.co.kr/video/NB12332051",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnT1Ttv7Zd-HvZvk60VtLJaGOi2DFXYZWUqz4Jo6zujU82_k3pw7fctfbZbJg"
+    },
+    {
+     "t": "[굿바이 아시아나 ①] 보잉 737 한대로 시작···세계 최고 서비스 항공사로",
+     "u": "https://www.seoulfn.com/news/articleView.html?idxno=645527",
+     "s": "서울파이낸스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuZuyJhAzDMSjgpd7xnVQhmUZjMEOg4xtpnqE4MI0NbUvpwsEX7Xpabv8xYVY"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "세르비아",
@@ -14051,6 +14147,34 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwWhy5F-IioOoKDLmCop6qL6AHTFYl-Tc06bNpiQn2v26MYzk9wuqKV7QfzwA"
     }
    ],
+   "mark": "down",
+   "d": -3,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "하루",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "단독 인사평가 캐묻고 \"배신자들\"...금호타이어 \"조사 협조할 것\"",
+     "u": "https://www.ytn.co.kr/_ln/0103_202612121651534639",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAATmxCzOyK2eCo3qh58O4Gzc065WdhqOvvleRcnr5moQSi9YHft6VygWyhn4"
+    },
+    {
+     "t": "입사 1년도 안 된 금호타이어 30대 직원 사망…생전 직장 내 괴롭힘 호소",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60694",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg9G9zimgvvTL67EKRQyVjZFsPnWLPEQCDPzic15_osfAb09-SRmsyVPVarLU"
+    },
+    {
+     "t": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만에 숨져",
+     "u": "https://www.khan.co.kr/article/202612121150001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqhHEbY0vOov1uFJQZvmajOTspvUHm3rRTIoC8ZBKyrf3AEkzJvrcjIwHnzds"
+    }
+   ],
    "mark": "new",
    "d": 0,
    "sec": "사회",
@@ -14067,10 +14191,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
     },
     {
-     "t": "'90년대 제니' 김희선, 유재석 패션 보더니 독설 \"좀 창피하다\"(놀뭐)",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GE2DKZLBGAYWMZLDMRTDQNBSMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQP9Y_9AMDGo9uUNGfvWGrIBjkXfOi7eN2KcmeIMUgyAbMtBP5Szsx4BnvPRk"
+     "t": "김희선, 호피 미니스커트로 뽐낸 각선미…50세 앞두고 전성기 미모 그대로",
+     "u": "https://www.newsis.com/view/NISX20261212_0003906392",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9Okwc0Vwr2w8XMg-5sb36kj19ANOOte0JfBAwsmtrW274ANGvPL-qV3gNeWs"
     },
     {
      "t": "‘놀면 뭐하니?’ 1995년 감성 부활…MBC 서울가요제 본선 무대 개막",
@@ -14079,8 +14203,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ89R3-pFQ-xKhS4M4T7re4tbFufUiAOfLeRpXOmZK-1FqVv8rjxDAD0oAQrDM"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -14108,7 +14232,7 @@
     }
    ],
    "mark": "down",
-   "d": -8,
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -14136,117 +14260,9 @@
     }
    ],
    "mark": "down",
-   "d": -8,
+   "d": -4,
    "sec": "IT",
    "sec2": []
-  },
-  {
-   "kw": "박현호",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'은가은♥' 박현호, 母와 육아 문제 갈등? \"서원이 태어날 때부터 혈관종 있어\"",
-     "u": "https://biz.chosun.com/entertainment/tv/2026/12/12/ME4DAY3EMEYGMYJXG5RWKNBTMQ/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-    },
-    {
-     "t": "박현호 고백 \"딸 서원이, 태어날 때부터 혈관종 있었다\"",
-     "u": "https://www.newsis.com/view/NISX20261212_0003906379",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyCSRWEzIPlMHQ7JZ_PRTcczkhzUZ9_WFEPv-MlTdXKykEt8ENHmrg_3vlqpY"
-    },
-    {
-     "t": "박현호♥은가은, 딸 혈관종에 남모를 마음고생…“태어날 때부터 있었다”",
-     "u": "https://sports.donga.com/ent/article/all/20261212/135187826/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyr3i2z09_49Fx5c1spKNf41unH8g9gP2IPmSI9gVqsRMB5FrbwQk5ipb3aW0"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "연예"
-  },
-  {
-   "kw": "풀무원",
-   "traffic": "",
-   "news": [
-    {
-     "t": "“현관 비밀번호 바꾸세요”… 풀무원, 고객 개인정보 유출",
-     "u": "https://www.munhwa.com/article/11638203",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGM0gYIg27WjhCUSbg8CJzpgNKPxwd_elYCj8ZEa8jBe2vHksH9M26zTU7qNk"
-    },
-    {
-     "t": "“택배 받으려 적어둔 현관 비번까지 털렸다”…당장 관리사무소 달려가야 하는 이유",
-     "u": "https://www.mk.co.kr/news/it/12232679",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBK_Jmf8wGF4RFRbhbbgHE2NEk3w10eUNyDBY0QJG5F7WZQmgDbNm6ip5Igr0"
-    },
-    {
-     "t": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261212033451030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHi9klxEBPOaAlQZnzhyXklICgegI2NNou5rNd4nyQpqSoXmETF2f8PguZQrI"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "경제"
-  },
-  {
-   "kw": "이지호",
-   "traffic": "",
-   "news": [
-    {
-     "t": "이재용 장남 이지호, UAE 아크부대 해외 파병 자원",
-     "u": "https://www.chosun.com/economy/industry-company/2026/12/11/5FORTDX6W5H3RCEIMEK527HV5U/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyGxIY86Vg9NpoPdLp_AsVLORl37pMKMgxRibhraVjC7QV275NQvzvUW7RQwA"
-    },
-    {
-     "t": "해외파 재계 3·4세, 외국어 '특기' 살려 통역장교로…美 시민권 포기·파병 자원도 잇따라",
-     "u": "https://www.newsis.com/view/NISX20261211_0003906011",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpxDkcImpBDfSY9Mii3Mk_KM-54pNv-GmJ4PG7I1N_nfzZghIiEyJoPXzdO9U"
-    },
-    {
-     "t": "아들은 중동 파병, 딸은 구글행…이재용 자녀 '파격 행보'",
-     "u": "https://www.hankyung.com/article/202612125757v",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC7st0lSPKhtUdZCxcKdflOxltLgaPaD-LURn3ANn24U82E48NEGerGXhKAVY"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "경제"
-  },
-  {
-   "kw": "광주",
-   "traffic": "",
-   "news": [
-    {
-     "t": "전남광주 통합지원금 최대 20조 원, 시민 사업 제안 17일까지",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=851410",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaPRTyqDRllgdpJAhRx-6q46b98MpqVJp6a-LHk0VfLNra_QiZNBhnEjIkPFM"
-    },
-    {
-     "t": "영암사회단체 \"서남권 광역 복합컨벤션센터, 나불도에 건립해야\"",
-     "u": "https://www.yna.co.kr/view/AKR20261211129000054",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvkl4V5B5FXi9C-PLu3hDtq8r7IFiK4pok8d8hymqtfhn4h567Ml05_07xBLQ"
-    },
-    {
-     "t": "전남광주 통합지원금 20조원 활용 모색…\"투자사업 발굴\"",
-     "u": "https://www.newsis.com/view/NISX20261209_0003901889",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-VoHEnqljI8VOFgCsZhKc05scah_pYFkKzDm15isNGAZYG3Njj4bo-yRFnCY"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "사회"
   }
  ]
 }
