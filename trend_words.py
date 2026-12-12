@@ -120,8 +120,24 @@ PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최�
 - example: 친구한테 카톡으로 쓰는 예문 한 줄, 확실하지 않으면 ""
 - refs: 근거가 되는 기사 번호 배열 (그 말이 제목에 그대로 들어간 기사만)
 - sure: 뜻을 제목이나 본문에서 확실히 확인할 수 있으면 true, 짐작이면 false
+해설 글 본문에는 새 말이 여러 개 들어 있는 경우가 많아. 빠뜨리지 말고 다 골라(보통 5~20개).
 규칙: 제목·본문에 없는 사실·숫자 지어내지 마. 확실하지 않으면 sure=false. 없으면 빈 배열.
 JSON 배열로만 답해."""
+
+
+def pick_model(key):
+    """하루 두 번뿐이라 lite 보다 똑똑한 flash 를 먼저 씀 (없으면 trend_live 방식)."""
+    try:
+        with urllib.request.urlopen("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key=" + key, timeout=20) as r:
+            ms = [m["name"].split("/")[-1] for m in json.loads(r.read()).get("models", [])
+                  if "generateContent" in m.get("supportedGenerationMethods", [])]
+        ok = [m for m in ms if re.fullmatch(r"gemini-\d+(\.\d+)?-flash", m)]
+        ok.sort(key=lambda m: float(re.search(r"gemini-(\d+(?:\.\d+)?)", m).group(1)), reverse=True)
+        if ok:
+            return ok[0]
+    except Exception as e:
+        print("모델 목록 실패", type(e).__name__)
+    return TL.gem_model(key)
 
 
 def ask_gemini(text):
@@ -131,7 +147,7 @@ def ask_gemini(text):
     start = int(datetime.now().timestamp() // 3600) % len(TL.GEM_KEYS)
     for n in range(len(TL.GEM_KEYS)):
         key = TL.GEM_KEYS[(start + n) % len(TL.GEM_KEYS)]
-        model = TL.gem_model(key)
+        model = pick_model(key)
         if not model:
             continue
         req = urllib.request.Request(
@@ -144,7 +160,7 @@ def ask_gemini(text):
                 j = json.loads(r.read())
             txt = j["candidates"][0]["content"]["parts"][0]["text"]
             arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
-            print(f"제미나이 {model}: 후보 {len(arr)}개")
+            print(f"제미나이 {model}: 후보 {len(arr)}개", [a.get("name") for a in arr if isinstance(a, dict)])
             return [a for a in arr if isinstance(a, dict)]
         except Exception as e:
             print("제미나이 실패", type(e).__name__, "→ 다음 키")
@@ -208,6 +224,7 @@ def main():
         name = str(c.get("name", "")).strip()
         nk = norm(name)
         if not (2 <= len(nk) <= 20) or nk in known or not HAN.search(name):
+            print("  뺌(이미 있음/모양):", name)
             continue
         refs = [sel[i] for i in c.get("refs") or [] if isinstance(i, int) and 0 <= i < len(sel)]
         refs = [a for a in refs if nk in norm(a["t"]) or nk in norm(a.get("b", ""))]   # 제목·본문에 그 말이 정말 있는 글만
@@ -233,7 +250,9 @@ def main():
             items.append(it)
             known[nk] = it
             added.append(name)
-        elif nk not in oldk and refs:
+        else:
+            print("  바로 추가 안 함:", name, "출처", len(srcs), "확실", c.get("sure"), "숫자", nums_ok(one + why + body, titles))
+        if not good and nk not in oldk and refs:
             old["items"].append({"name": name, "cat": cat, "one": one, "why": why, "body": body,
                                  "org": str(c.get("org", "")).strip(), "example": str(c.get("example", "")).strip(),
                                  "refs": [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in refs[:3]],
