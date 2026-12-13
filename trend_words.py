@@ -250,29 +250,32 @@ def pick_model(key):
 
 
 def ask_gemini(text):
+    """12/14: flash 가 시간 초과·한도(429)로 자주 실패 → 같은 키로 lite 도 한 번 더 시도, 기다림 90→180초."""
     if not TL.GEM_KEYS:
         print("GEMINI_KEYS 없음 — 새 말 찾기는 건너뜀")
         return None
     start = int(datetime.now().timestamp() // 3600) % len(TL.GEM_KEYS)
     for n in range(len(TL.GEM_KEYS)):
         key = TL.GEM_KEYS[(start + n) % len(TL.GEM_KEYS)]
-        model = pick_model(key)
-        if not model:
-            continue
-        req = urllib.request.Request(
-            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
-            data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + text}]}],
-                             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode(),
-            headers={"Content-Type": "application/json"}, method="POST")
-        try:
-            with urllib.request.urlopen(req, timeout=90) as r:
-                j = json.loads(r.read())
-            txt = j["candidates"][0]["content"]["parts"][0]["text"]
-            arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
-            print(f"제미나이 {model}: 후보 {len(arr)}개", [a.get("name") for a in arr if isinstance(a, dict)])
-            return [a for a in arr if isinstance(a, dict)]
-        except Exception as e:
-            print("제미나이 실패", type(e).__name__, "→ 다음 키")
+        models = []
+        for m in (pick_model(key), TL.gem_model(key)):
+            if m and m not in models:
+                models.append(m)
+        for model in models:
+            req = urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
+                data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + text}]}],
+                                 "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}).encode(),
+                headers={"Content-Type": "application/json"}, method="POST")
+            try:
+                with urllib.request.urlopen(req, timeout=180) as r:
+                    j = json.loads(r.read())
+                txt = j["candidates"][0]["content"]["parts"][0]["text"]
+                arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
+                print(f"제미나이 {model}: 후보 {len(arr)}개", [a.get("name") for a in arr if isinstance(a, dict)])
+                return [a for a in arr if isinstance(a, dict)]
+            except Exception as e:
+                print("제미나이 실패", model, type(e).__name__, getattr(e, "code", ""), "→ 다음")
     return None
 
 
