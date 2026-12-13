@@ -10,6 +10,7 @@
    - 아니면 docs/trend/candidates.json 에 후보로만 남김 → 월·목 정리 때 Claude 가 출처 확인 뒤 넣거나 버림
 4) 한 번에 바로 추가는 최대 5개. 숫자는 기사 제목에 있는 것만 통과.
 """
+import email.utils
 import hashlib
 import json
 import os
@@ -57,9 +58,43 @@ def verify(name):
     return hits
 
 
+def first_seen(name):
+    """12/13 사장님 "12월에 새로 등록된건 우리사이트에 처음 등록된거지, 실제는 몇달전부터 사용중이엇을수도" →
+    그 말이 기사 제목에 처음 나온 날을 찾음. 45일 전·1년 전 '이전' 기사를 차례로 검색해서 가장 이른 날짜.
+    돌려주는 것: (가장 이른 날 YYYY-MM-DD 또는 "", 45일보다 오래됐는지)"""
+    nk = norm(name)
+    today = datetime.now(KST)
+    dates, old = [], False
+    for back in (45, 365):
+        b = (today - timedelta(days=back)).strftime("%Y-%m-%d")
+        got = [a["d"] for a in news(f'"{name}" before:{b}', n=40, span=None) if nk in norm(a["t"]) and a["d"]]
+        if not got:
+            break
+        old = True
+        dates += got
+    if not dates:
+        dates = [a["d"] for a in news(f'"{name}"', n=40, span="45d") if nk in norm(a["t"]) and a["d"]]
+    return (min(dates) if dates else ""), old
+
+
+def set_age(it):
+    """자동으로 넣는 말: '언제부터'·막 뜬 말 여부를 기사 첫 등장 날짜로 정함 (우리 사이트에 넣은 날 아님)."""
+    f, old = first_seen(it["name"])
+    it.pop("fresh", None)
+    if f:
+        it["first"] = f
+        y, m = int(f[:4]), int(f[5:7])
+        it["since"] = f"{y}년 {m}월"
+    if not old:
+        it["fresh"] = 1   # 기사에 처음 나온 지 45일 안 = 진짜 막 뜬 말
+    print("  첫 등장:", it["name"], f or "모름", "오래된 말" if old else "막 뜬 말")
+
+
 def news(q, n=25, span="2d"):
     try:
-        req = urllib.request.Request(GNEWS.format(q=urllib.parse.quote(q)).replace("when:2d", "when:" + span), headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
+        url = GNEWS.format(q=urllib.parse.quote(q))
+        url = url.replace("+when:2d", "") if not span else url.replace("when:2d", "when:" + span)
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
         with urllib.request.urlopen(req, timeout=15) as r:
             root = ET.fromstring(r.read())
     except Exception as e:
@@ -72,7 +107,12 @@ def news(q, n=25, span="2d"):
         if s and t.endswith(" - " + s):
             t = t[: -len(s) - 3].strip()
         if HAN.search(t):
-            out.append({"t": t, "s": s or "?", "u": (it.findtext("link") or "").strip()})
+            pd = ""
+            try:
+                pd = email.utils.parsedate_to_datetime(it.findtext("pubDate") or "").astimezone(KST).strftime("%Y-%m-%d")
+            except Exception:
+                pass
+            out.append({"t": t, "s": s or "?", "u": (it.findtext("link") or "").strip(), "d": pd})
         if len(out) >= n:
             break
     return out
@@ -275,8 +315,7 @@ def main():
                   "example": str(c.get("example", "")).strip(),
                   "src": [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in refs[:3]],
                   "seen": TODAY, "added": TODAY, "auto": 1}
-            if fresh:
-                it["fresh"] = 1   # 막 뜬 말 (소개한 곳이 아직 적음) — 화면에 꼬리표
+            set_age(it)
             if cat == "온라인":
                 it["word"] = 1
             items.append(it)
@@ -314,17 +353,28 @@ def main():
               "since": datetime.now(KST).strftime("%Y년 %-m월"), "one": c["one"].rstrip("."), "why": c.get("why", ""),
               "body": c["body"], "org": c.get("org", ""), "example": c.get("example", ""),
               "src": (c.get("refs") or [])[:2] + [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in more[:2]],
-              "seen": TODAY, "added": TODAY, "auto": 1, "fresh": 1}
+              "seen": TODAY, "added": TODAY, "auto": 1}
+        set_age(it)
         if it["cat"] == "온라인":
             it["word"] = 1
         items.append(it)
         known[nk] = it
         added.append(c["name"])
 
+    # 예전에 자동으로 넣은 말도 첫 등장 날짜를 한 번씩 확인 (한 번에 5개)
+    fixed = 0
+    for it in items:
+        if it.get("auto") and "first" not in it and fixed < 5:
+            set_age(it)
+            it.setdefault("first", "")
+            fixed += 1
+    if fixed:
+        d["updated"] = TODAY
+
     old["items"] = [c for c in old["items"] if c.get("found", "") >= (datetime.now(KST) - timedelta(days=21)).strftime("%Y-%m-%d")
                     and norm(c["name"]) not in known]
     CAND.write_text(json.dumps(old, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    if added or bumped:
+    if added or bumped or fixed:
         d["updated"] = TODAY
         DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("바로 추가:", added)

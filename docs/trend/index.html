@@ -465,7 +465,7 @@ function hit(it){
   if(cat!=="전체"&&LBL(it)!==cat)return false;
   return true;
 }
-function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':(it.fresh&&(it.added||"")>=MONTH?'<i class="nw fr">막 뜬 말</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':""))}</span><span class="ct">${esc(LBL(it))}</span><span class="one">${esc(it.one)}</span></li>`}
+function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?'<i class="nw lvt">실검 등장</i>':(it.fresh&&(it.first||it.added||"")>=MONTH?'<i class="nw fr">막 뜬 말</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':""))}</span><span class="ct">${esc(LBL(it))}</span><span class="one">${esc(it.one)}</span></li>`}
 const MORE={};let MISST=0;
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
@@ -528,7 +528,7 @@ const lines=t=>String(t||"").split(/(?<=[.!?])\s+/).filter(Boolean).map(x=>`<p>$
 function openItem(id){
   const it=D.find(i=>i.id===id);if(!it)return;
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button>
-  <div class="meta">${esc(LBL(it))} · ${ST[eff(it)]} · ${esc(it.since)}</div>${it.fresh&&(it.added||"")>=MONTH?'<p class="frn">🌱 막 뜬 말이에요. 아직 소개한 곳이 많지 않아요.</p>':""}
+  <div class="meta">${esc(LBL(it))} · ${ST[eff(it)]} · ${esc(it.since)}</div>${it.fresh&&(it.first||it.added||"")>=MONTH?'<p class="frn">🌱 막 뜬 말이에요. 아직 소개한 곳이 많지 않아요.</p>':""}
   <h3>${esc(it.name)}</h3>${it.org?`<p class="ety">${esc(it.org)}</p>`:""}<p class="lede">${esc(it.one)}</p>
   ${it.example?`<div class="chat"><p class="bub">${esc(it.example)}</p></div>`:""}
   <div class="why3"><b>왜 떴냐면</b>${it.why?`<p>${esc(it.why)}</p>`:lines(it.body)}</div>

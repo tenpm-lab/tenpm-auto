@@ -9,7 +9,7 @@ docs/trend/data.json 을 읽어서
 를 만든다. 사이트 이름·주소는 맨 위 두 줄만 바꾸면 된다.
 """
 import html, json, os, re, sys
-from datetime import date
+from datetime import date, datetime, timedelta
 
 SITE = "뚜둥"
 BASE = "https://ttudung.com/"
@@ -229,7 +229,7 @@ def page(it, related, has_og):
 <style>{CSS}</style></head><body><div class="wrap">
 {NAV}
 <article>
-<div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>{'<p style="margin:6px 0 0;font-size:13px;color:#2F7A55">🌱 막 뜬 말이에요. 아직 소개한 곳이 많지 않아요.</p>' if it.get('fresh') else ''}
+<div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>{'<p style="margin:6px 0 0;font-size:13px;color:#2F7A55">🌱 막 뜬 말이에요. 아직 소개한 곳이 많지 않아요.</p>' if it.get('fresh') and (it.get('first') or it.get('added') or '') >= (datetime.now() - timedelta(days=30)).strftime('%Y-%m-%d') else ''}
 <h1><span>{e(it['name'])}</span></h1>
 {ety}<p class="lede">{e(it['one'])}</p>
 {('<p class="aka">이렇게도 불러요 · ' + ' · '.join(e(a) for a in alt) + '</p>') if alt else ''}
