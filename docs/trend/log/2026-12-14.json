@@ -23,7 +23,7 @@
 "kw": "트렌드",
 "best": 1,
 "first": "00:31",
-"last": "02:01",
+"last": "02:31",
 "sec": "생활",
 "why": "핀터레스트가 예측한 2027년 내년 패션 유행을 소개했대요.",
 "ev": "",
@@ -79,7 +79,7 @@
 "kw": "실버팰리스 사전예약",
 "best": 2,
 "first": "00:07",
-"last": "01:01",
+"last": "02:31",
 "sec": "IT",
 "why": "엘리멘타 실버 팰리스의 글로벌 사전예약이 3500만명을 돌파했대요.",
 "ev": "",
@@ -129,19 +129,13 @@
 "kw": "원더독스",
 "best": 3,
 "first": "00:07",
-"last": "02:01",
+"last": "02:31",
 "sec": "스포츠",
 "why": "원더독스가 대학부 강팀인 경일대와 맞대결을 치른대요.",
 "ev": "",
 "topic": "원더독스 대학 최강 맞대결",
 "story": "신인감독 김연경2에서 원더독스가 시즌2 여섯 번째 대결 상대로 경일대학교 배구단과 맞대결을 벌여요. 이번 경기에는 김다솔의 선발 세터 투입이 예고되었어요. 필승 원더독스가 대학부 강팀을 상대로 승부에 나섰어요.",
 "news": [
-{
-"t": "'신인감독 김연경2' 김연경&원더독스, 이번엔 전승 우승팀과 맞붙",
-"u": "https://www.mt.co.kr/entertainment/2026/12/13/2026121313327253138",
-"s": "머니투데이",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWwrUc_xZrcntLOvDxXD5485x2KICwQe4-KgZPo5aCrdA9FEgEeRFSDOdcNs8"
-},
 {
 "t": "원더독스, '대학 최강'과 맞대결…'신인감독 김연경2' 경일대 戰",
 "u": "https://www.etnews.com/20261213000069",
@@ -170,35 +164,10 @@
 ]
 },
 {
-"kw": "일본",
-"best": 4,
-"first": "00:07",
-"last": "02:01",
-"sec": "정치",
-"why": "북한이 일본의 장거리 미사일 배치에 강력 반발하며 전략무기 대응 조치를 예고했대요.",
-"ev": "",
-"topic": "북한 일본 미사일 배치 반발",
-"story": "북한이 일본의 홋카이도 장사정 미사일 배치에 강력 반발했어요. 일본 방위성의 고속활공탄 추가 배치를 문제 삼았어요. 이에 대응해 군사적 대응 가능성과 전략무기 대응 조치를 예고했어요.",
-"news": [
-{
-"t": "\"연봉 1400만원 깎여도 간다\"…일본으로 향하는 韓 청년들",
-"u": "https://www.edaily.co.kr/News/Read?newsId=01689206645678192&mediaCodeNo=257",
-"s": "이데일리",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2rUjflAWI55HleRPnstZEgoU1v7yhG1QQYn02G_y25xIPv6st0LZqsckX-MI"
-},
-{
-"t": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
-"u": "https://www.yna.co.kr/view/AKR20261212046600004",
-"s": "연합뉴스",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz4URaiXV8y1Jx8EnWpkMzB_DoowduvmDZMKVirBpOdek2ddWIrZhNiUSF-9c"
-}
-]
-},
-{
 "kw": "마인츠 05 대 sc 프라이부르크",
-"best": 4,
+"best": 3,
 "first": "02:01",
-"last": "02:01",
+"last": "02:31",
 "sec": "스포츠",
 "why": "마인츠가 프라이부르크에 1대 4로 패배했대요.",
 "ev": "",
@@ -226,10 +195,35 @@
 ]
 },
 {
+"kw": "일본",
+"best": 4,
+"first": "00:07",
+"last": "02:31",
+"sec": "정치",
+"why": "북한이 일본의 장거리 미사일 배치에 강력 반발하며 전략무기 대응 조치를 예고했대요.",
+"ev": "",
+"topic": "북한 일본 미사일 배치 반발",
+"story": "북한이 일본의 홋카이도 장사정 미사일 배치에 강력 반발했어요. 일본 방위성의 고속활공탄 추가 배치를 문제 삼았어요. 이에 대응해 군사적 대응 가능성과 전략무기 대응 조치를 예고했어요.",
+"news": [
+{
+"t": "\"연봉 1400만원 깎여도 간다\"…일본으로 향하는 韓 청년들",
+"u": "https://www.edaily.co.kr/News/Read?newsId=01689206645678192&mediaCodeNo=257",
+"s": "이데일리",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2rUjflAWI55HleRPnstZEgoU1v7yhG1QQYn02G_y25xIPv6st0LZqsckX-MI"
+},
+{
+"t": "\"일본은 신입 채용 선호\"…취업난에 눈돌리는 한국 청년들",
+"u": "https://www.yna.co.kr/view/AKR20261212046600004",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz4URaiXV8y1Jx8EnWpkMzB_DoowduvmDZMKVirBpOdek2ddWIrZhNiUSF-9c"
+}
+]
+},
+{
 "kw": "배유나",
 "best": 5,
 "first": "00:07",
-"last": "02:01",
+"last": "02:31",
 "sec": "스포츠",
 "why": "관련 기사 내용이 검색어와 직접 일치하지 않아요.",
 "ev": "",
@@ -243,16 +237,16 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREnhPgrA36GQe1CQn21ltAcVylwfjVWdqGxdXeUNjeVPK42mEPFtjHWTWA12E"
 },
 {
-"t": "조나현 치어리더, 시선강탈 개미허리[O! SPORTS 숏폼]",
-"u": "https://biz.chosun.com/sports/sports_general/2026/12/12/GNSDSNTDMUZDMMBZHEYTCYRQGQ/",
-"s": "Chosunbiz",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU5Kmo-pW323sKDMIGDRqRFrhNEpNf6FRmuXmyGEfjfCsAP_RMrKXxldECK_c"
-},
-{
 "t": "[사진]조나현 치어리더, 배꼽 피어싱",
 "u": "https://www.mt.co.kr/sports/2026/12/12/202612121244775555O",
 "s": "머니투데이",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfS3wZG8zLE-KQVtHSJPTqcbdaiWx0qOnVVwqBsBddtH1mNuHbuJ5RYHuZN1Y"
+},
+{
+"t": "'정지윤 13점' 현대건설, GS칼텍스 8연승 저지",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888001",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbFzHPgq7Z24whApx-mF3nny7spaMhc84U3YeZ-AY4taDsfa7s5ts_CqJCx2c"
 }
 ]
 },
@@ -260,7 +254,7 @@
 "kw": "그랜드 테프트 오토",
 "best": 6,
 "first": "00:07",
-"last": "02:01",
+"last": "02:31",
 "sec": "IT",
 "why": "미국 GTA6 등 대작 게임이 AI로 무단 복제되면서 게임사들이 대응에 고심하고 있대요.",
 "ev": "",
@@ -279,7 +273,7 @@
 "kw": "아스널 대 본머스",
 "best": 7,
 "first": "00:07",
-"last": "01:01",
+"last": "02:31",
 "sec": "스포츠",
 "why": "프리미어리그 15라운드 경기가 열렸대요.",
 "ev": "",
@@ -287,22 +281,22 @@
 "story": "프리미어리그 15라운드 아스널과 본머스의 경기가 열렸어요. 미켈 아르테타 감독은 요케레스에게 외부 얘기를 신경 쓰지 말라고 조언했어요. 두 팀의 실시간 경기가 진행 중이에요.",
 "news": [
 {
-"t": "아스널 vs 본머스 1-0 (전반전): 골!!! 아스널 득점!",
-"u": "https://www.vietnam.vn/ko/truc-tiep-arsenal-vs-bournemouth-1-0-h1-vao-arsenal-ghi-ban",
-"s": "Vietnam.vn",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHzz9ogr5bg4VM0XcwH_Y8V3grs_eXmVeu0FwNFHNteJMOa3KGFtJUjv7v3yU"
-},
-{
-"t": "아스널 vs 본머스 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-"u": "https://m.dongqiudi.com/ko/live/4558625",
-"s": "懂球帝",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUlL_IbxbnBjFpc_9jF7tSVuwsvikEUY1uMhQ9DJZAmzjZN83QmHY6F7QnN6g"
+"t": "외데가르드, 본머스전서 아스널 네 번째 골…동료들과 기쁨",
+"u": "https://www.gukjenews.com/news/articleView.html?idxno=3780699",
+"s": "국제뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQabmm7QZc9du0tZv4wrfRiWReD4Nma4cLqnF1O_lOx4XXC3EkV8tFHf95SXC0"
 },
 {
 "t": "“아스널 9번 공격수의 무게, 알고 있지?”… ‘EPL 11경기 0골’ 요케레스 향한 아르테타 감독의 조언, “외부 얘기 신경 쓰지 마”",
 "u": "https://www.besteleven.com/news/articleView.html?idxno=314853",
 "s": "베스트일레븐",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSITCPstvVUNOXWcogP0HfBdZur_WT-KYK4JyBbfaoE6Hxt0Yv2Ne2NHPdMF3M"
+},
+{
+"t": "아스날과 본머스를 경계해야 하는 이유",
+"u": "https://ko.laodong.vn/the-thao/arsenal-va-ly-do-phai-canh-giac-voi-bournemouth-1816089.ldo",
+"s": "Laodong.vn",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWo-W6aGfnYIoGQWG6Sr6gp4NoRIEnfXMcCMiwsxU3fgHS5c5K3-7Q_IKhhuA"
 }
 ]
 }
