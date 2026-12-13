@@ -23,7 +23,7 @@
 "kw": "트렌드",
 "best": 1,
 "first": "00:31",
-"last": "01:31",
+"last": "02:01",
 "sec": "생활",
 "why": "핀터레스트가 예측한 2027년 내년 패션 유행을 소개했대요.",
 "ev": "",
@@ -48,7 +48,7 @@
 "kw": "실버팰리스",
 "best": 1,
 "first": "01:31",
-"last": "01:31",
+"last": "02:01",
 "sec": "IT",
 "why": "서브컬처 기대작 실버 팰리스가 14일 정식 출시를 앞두고 출시 및 협업 계획을 공개했대요.",
 "ev": "신상",
@@ -129,13 +129,19 @@
 "kw": "원더독스",
 "best": 3,
 "first": "00:07",
-"last": "01:31",
+"last": "02:01",
 "sec": "스포츠",
 "why": "원더독스가 대학부 강팀인 경일대와 맞대결을 치른대요.",
 "ev": "",
 "topic": "원더독스 대학 최강 맞대결",
 "story": "신인감독 김연경2에서 원더독스가 시즌2 여섯 번째 대결 상대로 경일대학교 배구단과 맞대결을 벌여요. 이번 경기에는 김다솔의 선발 세터 투입이 예고되었어요. 필승 원더독스가 대학부 강팀을 상대로 승부에 나섰어요.",
 "news": [
+{
+"t": "'신인감독 김연경2' 김연경&원더독스, 이번엔 전승 우승팀과 맞붙",
+"u": "https://www.mt.co.kr/entertainment/2026/12/13/2026121313327253138",
+"s": "머니투데이",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWwrUc_xZrcntLOvDxXD5485x2KICwQe4-KgZPo5aCrdA9FEgEeRFSDOdcNs8"
+},
 {
 "t": "원더독스, '대학 최강'과 맞대결…'신인감독 김연경2' 경일대 戰",
 "u": "https://www.etnews.com/20261213000069",
@@ -148,7 +154,7 @@
 "kw": "세리에 a",
 "best": 3,
 "first": "01:31",
-"last": "01:31",
+"last": "02:01",
 "sec": "스포츠",
 "why": "교황 레오 14세가 로마와 라치오 선수단을 만났대요.",
 "ev": "",
@@ -167,7 +173,7 @@
 "kw": "일본",
 "best": 4,
 "first": "00:07",
-"last": "01:31",
+"last": "02:01",
 "sec": "정치",
 "why": "북한이 일본의 장거리 미사일 배치에 강력 반발하며 전략무기 대응 조치를 예고했대요.",
 "ev": "",
@@ -189,10 +195,41 @@
 ]
 },
 {
+"kw": "마인츠 05 대 sc 프라이부르크",
+"best": 4,
+"first": "02:01",
+"last": "02:01",
+"sec": "스포츠",
+"why": "마인츠가 프라이부르크에 1대 4로 패배했대요.",
+"ev": "",
+"topic": "마인츠 프라이부르크전 패배",
+"story": "마인츠가 프라이부르크와의 경기에서 1대 4로 패배했어요. 프라이부르크는 마타노비치가 2골을 넣으며 완파했고 2위로 도약했어요. 이재성은 교체로 출전했어요.",
+"news": [
+{
+"t": "FSV 마인츠 05 vs SC 프라이부르크 경기 예측: 원정 경기에서의 경기력 시험대에 오를 전망",
+"u": "https://www.vietnam.vn/ko/nhan-dinh-fsv-mainz-05-vs-sc-freiburg-ban-linh-san-khach-duoc-thu-lua",
+"s": "Vietnam.vn",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaa1jpnZVr1VoKtYtJzmrHu84fZG6fYnAkpHI-XkhfvjbOYhLP9woUwgWAcUU"
+},
+{
+"t": "마인츠, 프라이부르크에 1-4 패배…이재성 교체 출전",
+"u": "https://news.jkn.co.kr/post/1163329",
+"s": "재경일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiqhFILOjHaeGNHnCADm2iJtoiP6mY4Y3bf92my-4fspeqZD4iYuCryyLq11s"
+},
+{
+"t": "프라이부르크, 마인츠 4-1 완파…마타노비치 2골로 2위 도약",
+"u": "https://news.jkn.co.kr/post/1163320",
+"s": "재경일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmbVJ9EZMIgsFGugYaP0OwGevjKHCm7WtQhZYdCrfTqO1s_2EY_skp20FZU3I"
+}
+]
+},
+{
 "kw": "배유나",
 "best": 5,
 "first": "00:07",
-"last": "01:31",
+"last": "02:01",
 "sec": "스포츠",
 "why": "관련 기사 내용이 검색어와 직접 일치하지 않아요.",
 "ev": "",
@@ -206,16 +243,16 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREnhPgrA36GQe1CQn21ltAcVylwfjVWdqGxdXeUNjeVPK42mEPFtjHWTWA12E"
 },
 {
-"t": "[사진]조나현 치어리더, 개미허리",
-"u": "https://www.chosun.com/sports/sports_photo/2026/12/12/HFSWMM3BHFSGENDCMEYDCNJVHE/",
-"s": "조선일보",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWVnWQgyW4clsoaA-H562exdFYHtgabmXwyrtLiot_qpmRWG0512-hThpLEjE"
+"t": "조나현 치어리더, 시선강탈 개미허리[O! SPORTS 숏폼]",
+"u": "https://biz.chosun.com/sports/sports_general/2026/12/12/GNSDSNTDMUZDMMBZHEYTCYRQGQ/",
+"s": "Chosunbiz",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU5Kmo-pW323sKDMIGDRqRFrhNEpNf6FRmuXmyGEfjfCsAP_RMrKXxldECK_c"
 },
 {
-"t": "조나현 치어리더, 시선강탈 개미허리[O! SPORTS 숏폼]",
-"u": "https://www.mt.co.kr/sports/2026/12/12/202612121258770780O",
+"t": "[사진]조나현 치어리더, 배꼽 피어싱",
+"u": "https://www.mt.co.kr/sports/2026/12/12/202612121244775555O",
 "s": "머니투데이",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOypIHrjEHtFKv5MEU6yfDYZIXvYnrSNaUl7tdPHtOkqRdkvKzKrPEnpt0JAQ"
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfS3wZG8zLE-KQVtHSJPTqcbdaiWx0qOnVVwqBsBddtH1mNuHbuJ5RYHuZN1Y"
 }
 ]
 },
@@ -223,7 +260,7 @@
 "kw": "그랜드 테프트 오토",
 "best": 6,
 "first": "00:07",
-"last": "01:31",
+"last": "02:01",
 "sec": "IT",
 "why": "미국 GTA6 등 대작 게임이 AI로 무단 복제되면서 게임사들이 대응에 고심하고 있대요.",
 "ev": "",
