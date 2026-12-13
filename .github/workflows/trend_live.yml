@@ -27,7 +27,6 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
-          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
       - name: 실검 기록장
         run: python trend_log.py && python trend_year.py
       - name: 요즘 뜨는 말 자동 찾기 (하루 두 번 07시·19시, 실패해도 계속)
@@ -38,6 +37,7 @@ jobs:
           python trend_words.py
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
       - name: 뚜둥 방문자 숫자 (매시 한 번, 실패해도 계속)
         continue-on-error: true
         run: |
