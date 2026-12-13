@@ -31,7 +31,7 @@ CAND = Path("docs/trend/candidates.json")
 MISS = Path("stats/ttudung/report.md")
 TODAY = datetime.now(KST).strftime("%Y-%m-%d")
 CATS = ["말", "온라인", "먹거리", "장소", "물건", "볼거리", "키워드"]
-MAX_ADD = 5
+MAX_ADD = 8   # 12/14 지난 글 채우기 붙이면서 5→8
 
 QUERIES = [
     "신조어 뜻", "요즘 유행어", "MZ 신조어", "밈 유행", "요즘 밈", "챌린지 유행 숏폼",
@@ -153,6 +153,53 @@ def feed_items(done):
             got += 1
             if got >= cap:
                 break
+    return out
+
+
+BF_LIST = "https://maily.so/trendaword?page={p}"
+BF_LAST = 70   # 트렌드어워드 목록 마지막 쪽쯤 (676호 ÷ 10)
+
+
+def _get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return r.read().decode("utf-8", "ignore")
+
+
+def backfill_items(old, done):
+    """12/14 지난 말 채우기: 트렌드어워드 지난 글을 목록 2쪽부터 한 번에 한 쪽(10개)씩 거꾸로 읽음.
+    (사장님 "과거꺼는 이미 다 놓친거 아닌가?") 글마다 본문·날짜를 같이 넘겨서, 넣을 때 그 날짜를 '언제부터'로 씀."""
+    pg = int(old.get("bf_page") or 2)
+    if pg > BF_LAST:
+        return []
+    try:
+        html_ = _get(BF_LIST.format(p=pg))
+    except Exception as e:
+        print("지난 글 목록 실패", pg, type(e).__name__)
+        return []
+    links = []
+    for m in re.finditer(r'/trendaword/posts/([a-z0-9]{8,})', html_):
+        u = "https://maily.so/trendaword/posts/" + m.group(1)
+        if u not in links:
+            links.append(u)
+    out = []
+    for u in links[:12]:
+        if u in done:
+            continue
+        try:
+            h = _get(u)
+        except Exception:
+            continue
+        t = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', h) or re.search(r"<title>([^<]*)</title>", h)
+        body = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", h)
+        body = re.sub(r"&[a-z#0-9]+;", " ", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body))).strip()
+        title = (t.group(1) if t else "").strip()
+        i = max(body.find(title[:12]) if title else -1, 0)
+        dm = re.search(r'(20\d\d)[.\-] ?(\d{1,2})[.\-] ?(\d{1,2})', body[max(i - 300, 0):i + 1500])
+        out.append({"t": title, "s": "트렌드어워드", "u": u, "b": body[i:i + 3500],
+                    "d": f"{dm.group(1)}-{int(dm.group(2)):02d}-{int(dm.group(3)):02d}" if dm else ""})
+    old["_bf_next"] = pg + 1
+    print("지난 글", pg, "쪽:", len(out), "개")
     return out
 
 
@@ -300,6 +347,7 @@ def main():
     old = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {"items": []}
     done = set(old.get("feeds") or [])
     feeds = feed_items(done)
+    feeds += backfill_items(old, done)
     print("기사", len(pool), "/ 해설 글", len(feeds))
     if not pool and not feeds:
         return
@@ -323,6 +371,9 @@ def main():
     text += "\n\n" + "\n".join(f"[{i}] {a['s']} | {a['t']}" + (f"\n    본문: {a['b']}" if a.get("b") else "") for i, a in enumerate(sel))
     cands = ask_gemini(text)
     old["feeds"] = (list(done) + [a["u"] for a in feeds])[-200:] if cands is not None else list(done)
+    nxt = old.pop("_bf_next", None)
+    if cands is not None and nxt:
+        old["bf_page"] = nxt          # 제미나이가 읽었을 때만 다음 쪽으로
     cands = cands or []
     oldk = {norm(c["name"]) for c in old["items"]}
     added, queued = [], []
@@ -362,6 +413,14 @@ def main():
                   "src": [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in refs[:3]],
                   "seen": TODAY, "added": TODAY, "auto": 1}
             set_age(it)
+            ds = sorted(a["d"] for a in refs if a.get("d"))
+            if ds:   # 지난 글에서 찾은 말: 그 글 날짜가 '언제부터'·'마지막으로 뜬 날'
+                if not it.get("first") or ds[0] < it["first"]:
+                    it["first"] = ds[0]
+                    it["since"] = f"{int(ds[0][:4])}년 {int(ds[0][5:7])}월"
+                it["seen"] = max(ds)
+                if it["first"] < (datetime.now(KST) - timedelta(days=45)).strftime("%Y-%m-%d"):
+                    it.pop("fresh", None)
             if cat == "온라인":
                 it["word"] = 1
             items.append(it)
