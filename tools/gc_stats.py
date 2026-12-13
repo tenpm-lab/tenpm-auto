@@ -24,6 +24,10 @@ def get(path, **q):
             if e.code == 429:
                 time.sleep(3 + i * 3)
                 continue
+            body = e.read().decode("utf-8", "replace")[:300]
+            print(f"GoatCounter {e.code} · {path} · {body}")
+            if e.code == 404:
+                return {}
             raise
     return {}
 
