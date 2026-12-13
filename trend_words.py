@@ -85,7 +85,7 @@ def set_age(it):
         it["first"] = f
         y, m = int(f[:4]), int(f[5:7])
         it["since"] = f"{y}년 {m}월"
-    if not old:
+    if f and not old:
         it["fresh"] = 1   # 기사에 처음 나온 지 45일 안 = 진짜 막 뜬 말
     print("  첫 등장:", it["name"], f or "모름", "오래된 말" if old else "막 뜬 말")
 
@@ -364,7 +364,7 @@ def main():
     # 예전에 자동으로 넣은 말도 첫 등장 날짜를 한 번씩 확인 (한 번에 5개)
     fixed = 0
     for it in items:
-        if it.get("auto") and "first" not in it and fixed < 5:
+        if it.get("auto") and "first" not in it and fixed < 10:
             set_age(it)
             it.setdefault("first", "")
             fixed += 1
