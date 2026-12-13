@@ -374,7 +374,7 @@
   {
    "kw": "아틀레티코 대 발렌시아",
    "first": "22:19",
-   "last": "22:25",
+   "last": "22:39",
    "best": 1,
    "news": [
     {
@@ -402,7 +402,7 @@
   {
    "kw": "공유",
    "first": "22:19",
-   "last": "22:25",
+   "last": "22:39",
    "best": 2,
    "news": [
     {
@@ -430,7 +430,7 @@
   {
    "kw": "삼성전자",
    "first": "22:19",
-   "last": "22:25",
+   "last": "22:39",
    "best": 3,
    "news": [
     {
@@ -460,7 +460,7 @@
   {
    "kw": "데이터 센터",
    "first": "22:19",
-   "last": "22:19",
+   "last": "22:39",
    "best": 4,
    "news": [
     {
@@ -470,16 +470,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS35WzHXp9xRHOWAGCg6tCpKMBY2JHm60LaCL8pte5POIC8eSLhW6AnboGP-YU"
     },
     {
-     "t": "‘AI 시대’ 건설, 새 먹거리 데이터센터…전력이 변수",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005011",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9lTdgmalcvCRRKwgDk26voN6XHGgaxNmQCDx25o82xHUdR6Vu6Y1FD78Pnug"
-    },
-    {
      "t": "GPU를 넘어 인프라로… 팬듀이트, 한국 AI 확장 이면의 인프라 과제 조명",
      "u": "https://zdnet.co.kr/view/?no=20261211111003",
      "s": "지디넷코리아",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdKfKnM2dm1TClZMjTdERyu_MQLkabK3aYHmqaU7FajR5JY4sHJMfxd65v3aI"
+    },
+    {
+     "t": "AI 데이터센터 건설을 서둘러야 하는 이유[기고/한순구]",
+     "u": "https://www.donga.com/news/Economy/article/all/20261210/135179130/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8mVXvbR9I0pPR8TIS5OhcDhsTFPy8ZOL3QhXgq5Pfwpo65PgqRapHsd1FVKM"
     }
    ],
    "sec": "IT",
@@ -490,7 +490,7 @@
   {
    "kw": "안영준",
    "first": "22:19",
-   "last": "22:25",
+   "last": "22:39",
    "best": 4,
    "news": [
     {
@@ -598,6 +598,36 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "기프트",
+   "first": "22:39",
+   "last": "22:39",
+   "best": 1,
+   "news": [
+    {
+     "t": "SS급 강속구! '기프트' 한시현, 덕천고 히든카드 출격",
+     "u": "https://www.etnews.com/20261213000080",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQKbojmf_mXI7DIRNH-eF69bAytAGXbLXx41sEPz7gi-tMdldQODrZP0xchtk"
+    },
+    {
+     "t": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBvzxn0hQ9q6UN7-YNC4O-WaxmqSd2iaxVbrQAasI7vsLVr7_KQ3SYvgc4utc"
+    },
+    {
+     "t": "‘모짜르트 vs 살리에리’ 야구판, tvN ‘기프트’ 선발투수 누구?",
+     "u": "https://sports.donga.com/ent/article/all/20261213/135190344/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOUpIbJ6RcI4cQ6LkS32Mw-KH6x4d9NWbkN8pkQxfh98BhFV3249VW7qQ0EDY"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ]
   }
  ],
  "why": {
@@ -6607,6 +6637,105 @@
    "st": 0,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsTy1rJyhxNZXQoiA93BV1-XFBYX5-kj9N8zk15G4rnHhno1LuwlG27E5eIYo"
   },
+  "라치오 대 로마": {
+   "why": "이탈리아 세리에A에서 13일 라치오와 로마의 더비 등 4경기가 개최된대요.",
+   "topic": "세리에A 라치오 로마 더비",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700552_836300_3124_v150.jpg",
+   "imgs": "인터풋볼",
+   "imgu": "https://www.interfootball.co.kr/news/articleView.html?idxno=700552",
+   "story": "13일 오후 8시 30분 이탈리아 로마의 스타디오 올림피코에서 세리에A 라치오와 AS 로마의 더비 경기가 개최돼요. 두 팀은 선두 자리를 놓고 경쟁 중이에요. AS 로마 레전드 토티는 라치오가 우승하지 못하길 바란다고 밝혔어요.",
+   "sd": "2026-12-13",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqHGl8ju0Hamoj91UFM9FP7s7T_VXSjDn1PzYWCyP_S8MgqNDFnbXFqoKm4q4"
+  },
+  "축제": {
+   "why": "크리스마스 시즌을 맞아 24일 담양 산타축제가 개막한대요.",
+   "topic": "담양 산타축제 개막",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "imgt": 1,
+   "img": "https://img1.newsis.com/2026/12/09/NISI20261209_0002314733_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261209_0003901757",
+   "story": "논산 양촌곶감축제에 13만 5000여 명의 방문객이 찾았어요. 장작불에 밤을 굽고 다양한 체험 행사가 진행됐어요. 달콤한 곶감 판매로 성황리에 폐막했어요.",
+   "sd": "2026-12-13",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlF3kjSFC5-OqSO0j2kTbmQvKNns3CgADirTCJw7hQEhe7pIh_Ec7R-vKFzIg"
+  },
+  "고령화": {
+   "why": "10년 뒤 국민 10명 중 3명이 노인이 되고 2075년엔 절반이 65세 이상이 된대요.",
+   "topic": "2075년 노인 인구 절반",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261213085236_2432532_1200_675.png",
+   "imgs": "이투데이",
+   "imgu": "https://bravo.etoday.co.kr/view/atc_view/20731",
+   "story": "국가데이터처가 장래인구추계 2025~2075년을 발표했어요. 10년 뒤인 2036년에는 고령인구가 30%를 돌파하고, 2075년에는 65세 이상 인구가 절반이 된대요. 70세 이상 인구는 2033년에 1,000만 명을 돌파할 거래요.",
+   "sd": "2026-12-13",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAL9zQBQPk2LjInPudKLdwctxWI4R-HA9FVjMmKL5eXVPLB9vo12-gtFpEe8Y"
+  },
+  "아틀레티코 대 발렌시아": {
+   "why": "친정팀 발렌시아를 상대로 선발 출전이 공식 발표되었대요.",
+   "topic": "이강인 발렌시아전 선발 출격",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/851705_439331_2338_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=851705",
+   "story": "축구선수 이강인이 친정팀 발렌시아를 상대로 선발 출전해요. 아틀레티코 마드리드는 발렌시아와 라리가 홈경기를 치러요. 주축 공격 자원들의 부상 공백을 채울 수 있을지 주목돼요.",
+   "sd": "2026-12-13",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsuIDae3GjPiUs6aDxMJ37Y22LwU58p04x4nUenRY08FDuwZ-CJUXV9Q0d-O8"
+  },
+  "기프트": {
+   "why": "tvN 기프트에서 모짜르트와 살리에리 야구판의 선발투수가 누구인지 궁금증을 모으고 있대요.",
+   "topic": "tvN 기프트 선발투수",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ],
+   "img": "https://www.chosun.com/resizer/v2/V4U64S7PLJKSNPGATWVB3XWEMU.jpg?auth=0b9244ada29182df382758e723e7c5f78ac7051c0d5ba58e1cca8be2260bbe56&width=1200&height=630&focal=1242,468",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
+   "story": "tvN 드라마 '기프트'에서 덕천고 선발투수 자리를 두고 차빈과 한시현의 맞대결이 예고되었어요. 노력파 차빈과 천재형 한시현 중 김우빈이 누구를 선택할지 궁금증을 모으고 있어요. 마운드 위에서 펼쳐질 두 사람의 불꽃 튀는 대결이 어떻게 전개될지 주목돼요.",
+   "sd": "2026-12-13",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQKbojmf_mXI7DIRNH-eF69bAytAGXbLXx41sEPz7gi-tMdldQODrZP0xchtk"
+  },
+  "안영준": {
+   "why": "선두 정관장을 격파하는 경기에서 활약을 펼쳤대요.",
+   "topic": "안영준 소속 SK 정관장 격파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213038451007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261213038451007",
+   "story": "프로농구 서울 SK가 선두 안양 정관장을 격파했어요. 안영준은 경기에 나서 맹활약을 펼쳤어요. SK는 이 승리로 단독 3위에 올랐어요.",
+   "sd": "2026-12-13",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnvEqy2fYzbO9r9JB-1oso8l9K72TmalbzDR2ed5MUPc8OCTwD3yr-LSE7p1U"
+  },
   "데이터 센터": {
    "why": "수조 원 규모의 투자를 놓칠 판에 한국 대신 일본행을 검토 중이래요.",
    "topic": "MS 한국 투자 대신 일본행 검토",
@@ -6643,54 +6772,6 @@
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmqtTFQXCuOgqflIA-adJYwqS6Q2aJ9pmULD8HZobrxs6WRfP6f-PYJ8oHIKk"
   },
-  "아틀레티코 대 발렌시아": {
-   "why": "친정팀 발렌시아를 상대로 선발 출전이 공식 발표되었대요.",
-   "topic": "이강인 발렌시아전 선발 출격",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/851705_439331_2338_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "http://www.jemin.com/news/articleView.html?idxno=851705",
-   "story": "축구선수 이강인이 친정팀 발렌시아를 상대로 선발 출전해요. 아틀레티코 마드리드는 발렌시아와 라리가 홈경기를 치러요. 주축 공격 자원들의 부상 공백을 채울 수 있을지 주목돼요.",
-   "sd": "2026-12-13",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsuIDae3GjPiUs6aDxMJ37Y22LwU58p04x4nUenRY08FDuwZ-CJUXV9Q0d-O8"
-  },
-  "안영준": {
-   "why": "선두 정관장을 격파하는 경기에서 활약을 펼쳤대요.",
-   "topic": "안영준 소속 SK 정관장 격파",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/13/AKR20261213038451007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261213038451007",
-   "story": "프로농구 서울 SK가 선두 안양 정관장을 격파했어요. 안영준은 경기에 나서 맹활약을 펼쳤어요. SK는 이 승리로 단독 3위에 올랐어요.",
-   "sd": "2026-12-13",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnvEqy2fYzbO9r9JB-1oso8l9K72TmalbzDR2ed5MUPc8OCTwD3yr-LSE7p1U"
-  },
-  "라치오 대 로마": {
-   "why": "이탈리아 세리에A에서 13일 라치오와 로마의 더비 등 4경기가 개최된대요.",
-   "topic": "세리에A 라치오 로마 더비",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700552_836300_3124_v150.jpg",
-   "imgs": "인터풋볼",
-   "imgu": "https://www.interfootball.co.kr/news/articleView.html?idxno=700552",
-   "story": "13일 오후 8시 30분 이탈리아 로마의 스타디오 올림피코에서 세리에A 라치오와 AS 로마의 더비 경기가 개최돼요. 두 팀은 선두 자리를 놓고 경쟁 중이에요. AS 로마 레전드 토티는 라치오가 우승하지 못하길 바란다고 밝혔어요.",
-   "sd": "2026-12-13",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqHGl8ju0Hamoj91UFM9FP7s7T_VXSjDn1PzYWCyP_S8MgqNDFnbXFqoKm4q4"
-  },
   "공유": {
    "why": "노희경 작가의 신작 드라마에서 송혜교와 함께 호흡을 맞추며 첫발을 내디뎠대요.",
    "topic": "공유 송혜교 신작 베일 벗어",
@@ -6706,39 +6787,6 @@
    "sd": "2026-12-13",
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1YLM82M7csyk7cw6wROAoWzEjVuXT9TY8EWG8FNKFYXftFhYgpEr63IUDxXs"
-  },
-  "축제": {
-   "why": "크리스마스 시즌을 맞아 24일 담양 산타축제가 개막한대요.",
-   "topic": "담양 산타축제 개막",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "imgt": 1,
-   "img": "https://img1.newsis.com/2026/12/09/NISI20261209_0002314733_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261209_0003901757",
-   "story": "논산 양촌곶감축제에 13만 5000여 명의 방문객이 찾았어요. 장작불에 밤을 굽고 다양한 체험 행사가 진행됐어요. 달콤한 곶감 판매로 성황리에 폐막했어요.",
-   "sd": "2026-12-13",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlF3kjSFC5-OqSO0j2kTbmQvKNns3CgADirTCJw7hQEhe7pIh_Ec7R-vKFzIg"
-  },
-  "고령화": {
-   "why": "10년 뒤 국민 10명 중 3명이 노인이 되고 2075년엔 절반이 65세 이상이 된대요.",
-   "topic": "2075년 노인 인구 절반",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261213085236_2432532_1200_675.png",
-   "imgs": "이투데이",
-   "imgu": "https://bravo.etoday.co.kr/view/atc_view/20731",
-   "story": "국가데이터처가 장래인구추계 2025~2075년을 발표했어요. 10년 뒤인 2036년에는 고령인구가 30%를 돌파하고, 2075년에는 65세 이상 인구가 절반이 된대요. 70세 이상 인구는 2033년에 1,000만 명을 돌파할 거래요.",
-   "sd": "2026-12-13",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAL9zQBQPk2LjInPudKLdwctxWI4R-HA9FVjMmKL5eXVPLB9vo12-gtFpEe8Y"
   }
  },
  "recent": [
@@ -6984,32 +7032,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "한경",
-   "news": [
-    {
-     "t": "[한경에세이] 토요일 오후, 신촌 캠퍼스에서",
-     "u": "https://www.hankyung.com/article/2026121027461",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzRKRwZi0_oQx_zhlx-6GUxteC0ovQmdeWy-H1NSzHBTP9xB8gYDt4nIFbXwk"
-    },
-    {
-     "t": "고점서 30% 넘게 추락한 금값…내년에 5천달러 회복할까?",
-     "u": "https://www.hankyung.com/article/202612103039i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6uq2BzzoJkHFoDfdOahl8_JibyH4s61iRpgEVGo6aFudvHdU_3Ov3hEq64PY"
-    },
-    {
-     "t": "연말 금 매수 기회 열리자 3개사 전망 제시…수개월간 하락 압력 지속 가능성, 2027년 목표가 최고 4,500달러",
-     "u": "https://www.tmgm.com/ko/analysis/market-insight/gold-outlook-seasonal-demand",
-     "s": "www.tmgm.com",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZHoKUd6rrzgPtFMH6UJBdknae3dSDv1zBj65XaFkAgdgDukUGK_P0laWXrvc"
-    }
-   ],
-   "at": "2026-12-10 22:30",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "손태진",
@@ -11086,7 +11108,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZpuhzIm3_cYNKumrN1hkUQ14LROYQPxdMXJ78FkbCfgpfe9wYDE4VSsyKJVs"
     }
    ],
-   "at": "2026-12-13 22:25",
+   "at": "2026-12-13 22:39",
    "sec": "스포츠",
    "sec2": []
   },
@@ -11112,7 +11134,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUjZxV3I3CDOBS_o8qc4icdhFn-6KMVgZcrZ7GwBAxH-gH12kYOtRL2a5hLjA"
     }
    ],
-   "at": "2026-12-13 22:25",
+   "at": "2026-12-13 22:39",
    "sec": "연예",
    "sec2": []
   },
@@ -11138,7 +11160,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_8Eot8Vh8wgqmgmadAibfKLNU6XrZH-cM-LeiHDEefVpQckMmQ8W3-Z8UYFk"
     }
    ],
-   "at": "2026-12-13 22:25",
+   "at": "2026-12-13 22:39",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -11154,19 +11176,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS35WzHXp9xRHOWAGCg6tCpKMBY2JHm60LaCL8pte5POIC8eSLhW6AnboGP-YU"
     },
     {
-     "t": "‘AI 시대’ 건설, 새 먹거리 데이터센터…전력이 변수",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005011",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9lTdgmalcvCRRKwgDk26voN6XHGgaxNmQCDx25o82xHUdR6Vu6Y1FD78Pnug"
-    },
-    {
      "t": "GPU를 넘어 인프라로… 팬듀이트, 한국 AI 확장 이면의 인프라 과제 조명",
      "u": "https://zdnet.co.kr/view/?no=20261211111003",
      "s": "지디넷코리아",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdKfKnM2dm1TClZMjTdERyu_MQLkabK3aYHmqaU7FajR5JY4sHJMfxd65v3aI"
+    },
+    {
+     "t": "AI 데이터센터 건설을 서둘러야 하는 이유[기고/한순구]",
+     "u": "https://www.donga.com/news/Economy/article/all/20261210/135179130/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8mVXvbR9I0pPR8TIS5OhcDhsTFPy8ZOL3QhXgq5Pfwpo65PgqRapHsd1FVKM"
     }
    ],
-   "at": "2026-12-13 22:19",
+   "at": "2026-12-13 22:39",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -11194,7 +11216,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkvyF9CPZ71Fe0j4QeQF6RjHIHAC0AM7guuOuk5Tz7thk-dJhN0hgm-hjf6Hc"
     }
    ],
-   "at": "2026-12-13 22:25",
+   "at": "2026-12-13 22:39",
    "sec": "스포츠",
    "sec2": []
   },
@@ -11275,15 +11297,73 @@
    "at": "2026-12-13 22:25",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "기프트",
+   "news": [
+    {
+     "t": "SS급 강속구! '기프트' 한시현, 덕천고 히든카드 출격",
+     "u": "https://www.etnews.com/20261213000080",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQKbojmf_mXI7DIRNH-eF69bAytAGXbLXx41sEPz7gi-tMdldQODrZP0xchtk"
+    },
+    {
+     "t": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBvzxn0hQ9q6UN7-YNC4O-WaxmqSd2iaxVbrQAasI7vsLVr7_KQ3SYvgc4utc"
+    },
+    {
+     "t": "‘모짜르트 vs 살리에리’ 야구판, tvN ‘기프트’ 선발투수 누구?",
+     "u": "https://sports.donga.com/ent/article/all/20261213/135190344/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOUpIbJ6RcI4cQ6LkS32Mw-KH6x4d9NWbkN8pkQxfh98BhFV3249VW7qQ0EDY"
+    }
+   ],
+   "at": "2026-12-13 22:39",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-13 22:25",
+ "updated": "2026-12-13 22:39",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "기프트",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "SS급 강속구! '기프트' 한시현, 덕천고 히든카드 출격",
+     "u": "https://www.etnews.com/20261213000080",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQKbojmf_mXI7DIRNH-eF69bAytAGXbLXx41sEPz7gi-tMdldQODrZP0xchtk"
+    },
+    {
+     "t": "‘신민아♥’ 김우빈, 쏟아지는 미담..“23명 후배들, 밥 사주고 고민 상담” (혜리)",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/12/GVSDAZRXMRTGENDBMQ3TOMZSGQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBvzxn0hQ9q6UN7-YNC4O-WaxmqSd2iaxVbrQAasI7vsLVr7_KQ3SYvgc4utc"
+    },
+    {
+     "t": "‘모짜르트 vs 살리에리’ 야구판, tvN ‘기프트’ 선발투수 누구?",
+     "u": "https://sports.donga.com/ent/article/all/20261213/135190344/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOUpIbJ6RcI4cQ6LkS32Mw-KH6x4d9NWbkN8pkQxfh98BhFV3249VW7qQ0EDY"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ]
+  },
   {
    "kw": "아틀레티코 대 발렌시아",
    "traffic": "10000+",
@@ -11307,8 +11387,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZpuhzIm3_cYNKumrN1hkUQ14LROYQPxdMXJ78FkbCfgpfe9wYDE4VSsyKJVs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -11335,8 +11415,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQUjZxV3I3CDOBS_o8qc4icdhFn-6KMVgZcrZ7GwBAxH-gH12kYOtRL2a5hLjA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -11363,11 +11443,41 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_8Eot8Vh8wgqmgmadAibfKLNU6XrZH-cM-LeiHDEefVpQckMmQ8W3-Z8UYFk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
+   ]
+  },
+  {
+   "kw": "데이터 센터",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
+     "u": "https://www.hankyung.com/article/202612136369i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS35WzHXp9xRHOWAGCg6tCpKMBY2JHm60LaCL8pte5POIC8eSLhW6AnboGP-YU"
+    },
+    {
+     "t": "GPU를 넘어 인프라로… 팬듀이트, 한국 AI 확장 이면의 인프라 과제 조명",
+     "u": "https://zdnet.co.kr/view/?no=20261211111003",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdKfKnM2dm1TClZMjTdERyu_MQLkabK3aYHmqaU7FajR5JY4sHJMfxd65v3aI"
+    },
+    {
+     "t": "AI 데이터센터 건설을 서둘러야 하는 이유[기고/한순구]",
+     "u": "https://www.donga.com/news/Economy/article/all/20261210/135179130/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8mVXvbR9I0pPR8TIS5OhcDhsTFPy8ZOL3QhXgq5Pfwpo65PgqRapHsd1FVKM"
+    }
+   ],
+   "mark": "up",
+   "d": 3,
+   "sec": "IT",
+   "sec2": [
+    "경제"
    ]
   },
   {
@@ -11393,14 +11503,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkvyF9CPZ71Fe0j4QeQF6RjHIHAC0AM7guuOuk5Tz7thk-dJhN0hgm-hjf6Hc"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "축제",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "장작불에 밤 굽고 곶감 따 먹고... 논산 양촌서 즐기는 겨울 추억여행",
@@ -11421,14 +11531,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1hsrOCWjTJmemIpjpEw5w3-ai0Jg8Z1R8-yNmkMOmFBfxFK7yT4YCKxMu-Mo"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": []
   },
   {
    "kw": "고령화",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "10년 뒤 국민 10명 중 3명은 노인, 2075년엔 절반이 65세 이상",
@@ -11449,14 +11559,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGGbUdC3andEyoq3shIoHUgylOadSbHiTDnd6fB0exXBY9BaJ9E2DwFrZ_W6Y"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "라치오 대 로마",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "“라치오 우승? 차라리 매일 전립선 검사 받겠다”…로마 레전드 토티의 ‘충격’ 선택",
@@ -11477,40 +11587,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiqhFILOjHaeGNHnCADm2iJtoiP6mY4Y3bf92my-4fspeqZD4iYuCryyLq11s"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "데이터 센터",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-     "u": "https://www.hankyung.com/article/202612136369i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS35WzHXp9xRHOWAGCg6tCpKMBY2JHm60LaCL8pte5POIC8eSLhW6AnboGP-YU"
-    },
-    {
-     "t": "‘AI 시대’ 건설, 새 먹거리 데이터센터…전력이 변수",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005011",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9lTdgmalcvCRRKwgDk26voN6XHGgaxNmQCDx25o82xHUdR6Vu6Y1FD78Pnug"
-    },
-    {
-     "t": "GPU를 넘어 인프라로… 팬듀이트, 한국 AI 확장 이면의 인프라 과제 조명",
-     "u": "https://zdnet.co.kr/view/?no=20261211111003",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdKfKnM2dm1TClZMjTdERyu_MQLkabK3aYHmqaU7FajR5JY4sHJMfxd65v3aI"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "홍준표",
@@ -11536,36 +11616,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "아파트",
-   "traffic": "",
-   "news": [
-    {
-     "t": "李대통령 언급한 일본 부동산, 지금은 어떤 모습일까[손바닥부동산]",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01472726645677864&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJvcdvjBI-mNLqLIoay_5PdeLLN1LPXrV2wWzZmZlcBOH6QIScoNN4NURqOGQ"
-    },
-    {
-     "t": "\"강남 이어 마용성까지 꺾였다\"…전문가 \"서울 집값 하락 초입\"",
-     "u": "https://www.newsis.com/view/NISX20261213_0003906725",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6h2p-OkpRF9-s8rcxiD8bQa31qmDhBYq8fOfjq4Llk5Ox0dVa5_OD3HBVqPk"
-    },
-    {
-     "t": "서울 평균 하락에 월세 부담까지, 교통망 확충은 어디로 향하나 (12월 1주 부동산)",
-     "u": "https://story.pay.naver.com/content/4196_24_C10",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCdiCXl_wXy7noOHf5LQkkZWlwnO6d5QCwHQAAUxIDILwNyyzEhB92b9wozZM"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
    "sec2": []
   }
  ]
