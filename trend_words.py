@@ -87,7 +87,7 @@ def set_age(it):
         it["since"] = f"{y}년 {m}월"
     if f and not old:
         it["fresh"] = 1   # 기사에 처음 나온 지 45일 안 = 진짜 막 뜬 말
-    print("  첫 등장:", it["name"], f or "모름", "오래된 말" if old else "막 뜬 말")
+    print("  첫 등장:", it["name"], f or "모름", "막 뜬 말" if it.get("fresh") else "45일 넘음·모름")
 
 
 def news(q, n=25, span="2d"):
