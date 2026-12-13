@@ -67,13 +67,20 @@ def news(q, n=25):
     return out
 
 
-FEEDS = [("고구마팜", "https://gogumafarm.kr/feed/")]   # 밈·트렌드 해설 매체, 본문까지 들어 있음 → 뜻 확인 가능
+# (이름, 주소, 한 번에 몇 개, 제목 거르기). 12/13 사장님 "좀 더 다양한 곳에서 가져오는건 좀 어렵나... 트렌드에 조금 뒤쳐지지 않나 걱정되서"
+FEEDS = [
+    ("고구마팜", "https://gogumafarm.kr/feed/", 6, None),          # 밈·트렌드 해설, 본문 있음 → 뜻 확인 가능
+    ("트렌드어워드", "https://maily.so/trendaword/feed", 4, None),  # 매일 트렌드 말 하나(본문 없음, 제목·요약만)
+    ("모비인사이드", "https://www.mobiinside.co.kr/feed/", 3,      # 마케팅 매체, 본문 있음 — 트렌드 글만
+     re.compile(r"트렌드|밈|유행|신조어|MZ|Z세대|잘파|팝업|챌린지|숏폼|요즘")),
+]
 TRUST = {"고구마팜"}
 
 
 def feed_items(done):
     out = []
-    for name, url in FEEDS:
+    for name, url, cap, keep in FEEDS:
+        got = 0
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
             with urllib.request.urlopen(req, timeout=20) as r:
@@ -86,11 +93,14 @@ def feed_items(done):
             u = (it.findtext("link") or "").strip()
             if not u or u in done:
                 continue
+            if keep and not keep.search(it.findtext("title") or ""):
+                continue
             body = it.findtext(CE) or it.findtext("description") or ""
             body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body))
             body = re.sub(r"&[a-z#0-9]+;", " ", body).strip()
             out.append({"t": (it.findtext("title") or "").strip(), "s": name, "u": u, "b": body[:3500]})
-            if len(out) >= 6:
+            got += 1
+            if got >= cap:
                 break
     return out
 
