@@ -290,6 +290,17 @@ def main():
     urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in year_urls()]
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "\n".join(urls) + "\n</urlset>\n")
+    # RSS (12/14: 네이버 서치어드바이저 'RSS 제출'용 — 새 말이 들어오면 네이버가 더 빨리 가져감)
+    from email.utils import format_datetime
+    def rdate(d):
+        try: return format_datetime(datetime.fromisoformat(d[:10]).replace(hour=9))
+        except Exception: return format_datetime(datetime.now())
+    fresh = sorted(items, key=lambda x: x.get("added") or x.get("seen") or "", reverse=True)[:50]
+    ritems = "".join(f"<item><title>{e(key(x['name']))} 뜻</title><link>{BASE}w/{e(x['id'])}.html</link><guid>{BASE}w/{e(x['id'])}.html</guid>"
+                     f"<description>{e(x.get('one', ''))}</description><pubDate>{rdate(x.get('added') or x.get('seen') or '')}</pubDate></item>" for x in fresh)
+    with open(os.path.join(ROOT, "rss.xml"), "w", encoding="utf-8") as f:
+        f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{SITE} — 요즘 뜨는 말</title><link>{BASE}</link>'
+                f'<description>실검과 요즘 뜨는 말, 뜻까지</description><language>ko</language>{ritems}</channel></rss>\n')
     # index.html 전체 목록 (가나다순, 검색엔진도 링크를 따라갈 수 있게)
     ip = os.path.join(ROOT, "index.html")
     s = open(ip, encoding="utf-8").read()
