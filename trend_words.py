@@ -351,6 +351,10 @@ def main():
     done = set(old.get("feeds") or [])
     feeds = feed_items(done)
     feeds += backfill_items(old, done)
+    if old.get("_bf_next"):          # 한 번에 두 쪽(20개)씩 → 한 달 안 걸려 676호까지
+        old["bf_page"], keep = old["_bf_next"], old.get("bf_page")
+        feeds += backfill_items(old, done)
+        old["bf_page"] = keep
     print("기사", len(pool), "/ 해설 글", len(feeds))
     if not pool and not feeds:
         return
