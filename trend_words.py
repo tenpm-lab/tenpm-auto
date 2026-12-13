@@ -169,6 +169,7 @@ def misses():
 
 PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최근 2일 뉴스 제목 목록(번호·언론사·제목)이야.
 본문이 붙은 글은 밈·트렌드 해설 매체 글이라 뜻을 본문에서 확인할 수 있어.
+언론사 자리에 '유튜브·채널명'이 붙은 줄은 유튜브 인기 영상·쇼츠 제목이야(SNS 유행이 기사보다 먼저 보임). 여러 채널에서 같이 쓰는 낯선 말·챌린지 이름을 눈여겨봐. 뜻을 확실히 모르면 sure 를 false 로.
 여기서 '요즘 새로 뜬 말·밈·유행 먹거리·핫플·물건·볼거리'를 골라. 이미 있는 말 목록에 있는 건 빼.
 고르면 안 되는 것: 사람 이름, 회사·브랜드 이름만 있는 것, 일반 뉴스 사건·사고·정치, 오래된 일반 단어.
 항목마다:
@@ -234,6 +235,46 @@ def nums_ok(text, titles):
     return all(x in have for x in re.findall(r"\d[\d,.]*", text))
 
 
+YT_KEY = os.environ.get("YOUTUBE_KEY", "").strip()
+YT = "https://www.googleapis.com/youtube/v3/"
+YT_Q = ["챌린지", "밈", "유행어", "요즘 유행"]   # search.list 는 한 번에 100점(하루 무료 10,000점) → 하루 2번 × 4개 = 800점
+
+
+def yt_get(path, **q):
+    q["key"] = YT_KEY
+    with urllib.request.urlopen(YT + path + "?" + urllib.parse.urlencode(q), timeout=20) as r:
+        return json.load(r)
+
+
+def yt_items():
+    """12/14 사장님 "기사로 안쓰이면? 아예 놓치나?" → 유튜브 인기 영상·최근 3일 많이 본 쇼츠 제목.
+    출처 이름은 '유튜브·채널명' 이라 여러 채널에서 같은 말이 나오면 '출처 2곳 이상'이 됨."""
+    if not YT_KEY:
+        return []
+    out, seen = [], set()
+
+    def add(sn, vid):
+        t = (sn.get("title") or "").strip()
+        if not vid or vid in seen or not HAN.search(t):
+            return
+        seen.add(vid)
+        out.append({"t": t, "s": "유튜브·" + (sn.get("channelTitle") or "?"), "u": "https://youtu.be/" + vid,
+                    "b": re.sub(r"\s+", " ", sn.get("description") or "")[:300], "d": (sn.get("publishedAt") or "")[:10]})
+    try:
+        for v in yt_get("videos", part="snippet", chart="mostPopular", regionCode="KR", maxResults=50).get("items", []):
+            add(v.get("snippet") or {}, v.get("id"))
+        after = (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        for q in YT_Q:
+            r = yt_get("search", part="snippet", q=q + " #shorts", type="video", order="viewCount", regionCode="KR",
+                       relevanceLanguage="ko", publishedAfter=after, maxResults=25)
+            for v in r.get("items", []):
+                add(v.get("snippet") or {}, (v.get("id") or {}).get("videoId"))
+    except Exception as e:
+        print("유튜브 실패", type(e).__name__)
+    print("유튜브 영상", len(out))
+    return out
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     items = d["items"]
@@ -249,6 +290,11 @@ def main():
             k = norm(a["t"])
             if k in seen_u:
                 continue
+            seen_u.add(k)
+            pool.append(a)
+    for a in yt_items():
+        k = norm(a["t"])
+        if k not in seen_u:
             seen_u.add(k)
             pool.append(a)
     old = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {"items": []}
@@ -271,7 +317,7 @@ def main():
     print("다시 뜬 항목:", bumped)
 
     # 3) 새 말 후보
-    sel = pool[:180]
+    sel = pool[:300]
     text = "이미 있는 말(일부): " + ", ".join(sorted({it["name"] for it in items if it.get("seen", "") >= "2026-10-01"})[:200])
     sel = sel + feeds
     text += "\n\n" + "\n".join(f"[{i}] {a['s']} | {a['t']}" + (f"\n    본문: {a['b']}" if a.get("b") else "") for i, a in enumerate(sel))
