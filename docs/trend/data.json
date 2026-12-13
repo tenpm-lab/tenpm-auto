@@ -11826,7 +11826,7 @@
    "name": "라이팅힙",
    "cat": "키워드",
    "status": "rising",
-   "since": "2026년 12월",
+   "since": "2025년 2월",
    "one": "손으로 직접 글씨를 쓰는 필사를 즐기는 문화",
    "why": "손글씨로 힐링과 성취감을 얻는 2030이 늘어서래요",
    "body": "책을 눈으로만 읽는 데 그치지 않고 마음에 드는 문장을 공책에 직접 필사하는 유행이에요. 디지털 기기에서 벗어나 아날로그 감성과 온전한 몰입을 즐기려는 젊은 층 사이에서 큰 호응을 얻고 있어요. 다이소 등 유통가에서도 필사용 노트와 만년필 기획전을 열며 발 빠르게 대응하고 있어요.",
@@ -11848,7 +11848,8 @@
    ],
    "seen": "2026-12-12",
    "added": "2026-12-12",
-   "auto": 1
+   "auto": 1,
+   "first": "2025-02-17"
   },
   {
    "id": "a7121bf43",
@@ -11869,7 +11870,9 @@
    ],
    "seen": "2026-12-12",
    "added": "2026-12-12",
-   "auto": 1
+   "auto": 1,
+   "fresh": 1,
+   "first": ""
   },
   {
    "id": "a009ec857",
@@ -11891,7 +11894,9 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "word": 1
+   "word": 1,
+   "fresh": 1,
+   "first": ""
   },
   {
    "id": "a025b9acd",
@@ -11913,14 +11918,16 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "word": 1
+   "word": 1,
+   "fresh": 1,
+   "first": ""
   },
   {
    "id": "a1cafbde3",
    "name": "크초생",
    "cat": "먹거리",
    "status": "rising",
-   "since": "2026년 12월",
+   "since": "2026년 11월",
    "one": "투썸플레이스의 스초생 케이크 위에 크림을 얹은 신메뉴",
    "why": "대표 인기 케이크를 풍성한 크림으로 재해석한 홀리데이 제품이라서래요",
    "body": "투썸플레이스의 시그니처 케이크인 '스트로베리 초콜릿 생크림'을 재해석한 '크림탑 스초생'의 줄임말이에요. 초콜릿 시트와 생딸기 위에 부드러운 크림을 풍성하게 올려 연말 홈파티용으로 인기예요.",
@@ -11934,7 +11941,9 @@
    ],
    "seen": "2026-12-13",
    "added": "2026-12-13",
-   "auto": 1
+   "auto": 1,
+   "first": "2026-11-11",
+   "fresh": 1
   },
   {
    "id": "afc9b6f95",
@@ -12056,6 +12065,33 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
+   "fresh": 1
+  },
+  {
+   "id": "a72c85450",
+   "name": "딸기 생초코파이",
+   "cat": "먹거리",
+   "status": "rising",
+   "since": "2026년 12월",
+   "one": "세븐일레븐에서 선보인 겨울 시즌 디저트",
+   "why": "편의점 디저트 유행에 맞춰 새로 출시됐대요",
+   "body": "부드러운 생초코파이에 제철 과일인 딸기 맛을 접목한 신상 디저트예요. 홈파티나 연말 간식 수요에 맞춰 편디족들의 관심을 받고 있어요.",
+   "org": "",
+   "example": "세븐일레븐에 딸기 생초코파이 팔던데 먹어봤어?",
+   "src": [
+    {
+     "t": "키즈맘 · “요즘 뜨는 디저트, 편의점에 다 있네”…CU 머랭롤·세븐일레븐 딸기 생초코파이",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Eel84UzZ4VkNSTHNyTUtPRjB5ei1rN21DSkpBb0FuYWxXTWNfZUtsU1RYY0hwd3hCOWdmT1V5S2lVSVR0ejJDSVExT1dCWTQ3Sk83SW9YTHJ6TWV1YUVXRDMycVlCNDAy?oc=5"
+    },
+    {
+     "t": "전남일보|진일보 · 세븐일레븐, 글로벌 디저트 7종 할인…딸기 생초코파이 첫선",
+     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CeTh1MTBoS3pSZHA0SS0zQ0JHb19pWktrVnlaMGw5Y1pkTzlmOVlvalh1MzNJcDk1OW96TE5obXgtUXUtemxwckNUNFk1WVpMcEU2akdHb0pSTVYyMVUwVHRpNUxrYjlyOVNsXzFrUQ?oc=5"
+    }
+   ],
+   "seen": "2026-12-13",
+   "added": "2026-12-13",
+   "auto": 1,
+   "first": "2026-12-13",
    "fresh": 1
   }
  ]
