@@ -121,3 +121,17 @@ jobs:
         run: |
           m=$(TZ=Asia/Seoul date +%-M)
           if [ $((m % 30)) -lt 15 ]; then gh workflow run trend_live.yml -R "$GITHUB_REPOSITORY" && echo "실검판 갱신 요청"; fi
+
+      - name: 다음 차례 부르기 (12/13 cron-job.org 열쇠 만료로 깨우기가 끊겨서 스스로 이어달리기, 다음 15분 칸 +1분까지 잠)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          now=$(date +%s)
+          next=$(( (now / 900 + 1) * 900 + 60 ))
+          wait=$(( next - now ))
+          [ $wait -lt 120 ] && wait=$(( wait + 900 ))
+          echo "${wait}초 뒤 다음 차례"
+          sleep $wait
+          gh workflow run post.yml -R "$GITHUB_REPOSITORY" --ref main
