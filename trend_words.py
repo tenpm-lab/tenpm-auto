@@ -389,6 +389,7 @@ def main():
             continue
         refs = [sel[i] for i in c.get("refs") or [] if isinstance(i, int) and 0 <= i < len(sel)]
         refs = [a for a in refs if nk in norm(a["t"]) or nk in norm(a.get("b", ""))]   # 제목·본문에 그 말이 정말 있는 글만
+        refs = [a for k, a in enumerate(refs) if a["u"] not in {r["u"] for r in refs[:k]}]   # 같은 글 두 번 X
         srcs = {a["s"] for a in refs}
         cat = c.get("cat") if c.get("cat") in CATS else "키워드"
         one, why, body = (str(c.get(k, "")).strip() for k in ("one", "why", "body"))
@@ -418,7 +419,8 @@ def main():
             set_age(it)
             ds = sorted(a["d"] for a in refs if a.get("d"))
             if ds:   # 지난 글에서 찾은 말: 그 글 날짜가 '언제부터'·'마지막으로 뜬 날'
-                if not it.get("first") or ds[0] < it["first"]:
+                lo = (datetime.fromisoformat(ds[0]) - timedelta(days=120)).strftime("%Y-%m-%d")
+                if not it.get("first") or it["first"] < lo or ds[0] < it["first"]:   # 기사 날짜가 넉 달 넘게 앞서면 다른 뜻의 같은 글자로 봄
                     it["first"] = ds[0]
                     it["since"] = f"{int(ds[0][:4])}년 {int(ds[0][5:7])}월"
                 it["seen"] = max(ds)
