@@ -503,6 +503,16 @@ def run():
             notify("⚠️ 쓰레드 게시 건너뜀", f"{name}\n{problems[0]}")
             failed = True
             continue
+        # 12/13 두 번째 안전장치: 기록 저장(push)이 실패해 같은 파일이 큐에 남아도,
+        # 올리기 직전에 내 최근 글 5개 첫 줄과 비교해서 이미 있으면 안 올리고 '올림'으로 처리 (12/11 blog14 반복 게시 사고)
+        if not REPLY_TO.get(path):
+            dup = already_posted(token, parts[0]["text"])
+            if dup:
+                print(f"↷ {name} 쓰레드에 같은 글이 이미 있음 → 안 올리고 완료로 옮김")
+                shutil.move(path, os.path.join(DONE, name))
+                with open(LOG, "a", encoding="utf-8") as f:
+                    f.write(f"{datetime.now(KST):%Y-%m-%d %H:%M}\t{name}\t{dup}\n")
+                continue
         try:
             previous, ids = REPLY_TO.get(path), []
             for p in parts:

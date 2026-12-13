@@ -48,6 +48,18 @@ def wait(cid):
     raise RuntimeError("인스타 준비가 너무 오래 걸림")
 
 
+def already(caption):
+    """최근 인스타 글 5개 중 첫 줄이 같은 게 있으면 그 id (12/13: 기록 저장 실패 때 반복 게시 막기)"""
+    first = caption.strip().splitlines()[0].strip() if caption.strip() else ""
+    try:
+        for m in call("GET", f"/{IG_ID}/media", fields="id,caption", limit="5").get("data", []):
+            if first and (m.get("caption") or "").strip().startswith(first):
+                return m["id"]
+    except RuntimeError:
+        pass
+    return None
+
+
 def publish(images, caption):
     urls = [RAW + urllib.parse.quote(n) for n in images]
     if not all(ready(u) for u in urls):
@@ -84,7 +96,7 @@ def main():
             job["skipped"] = now.isoformat()
         else:
             try:
-                mid = publish(job["images"], job["caption"])
+                mid = already(job["caption"]) or publish(job["images"], job["caption"])
             except RuntimeError as e:
                 print("❌ 인스타 실패:", fn, e)
                 job.setdefault("fails", 0)
