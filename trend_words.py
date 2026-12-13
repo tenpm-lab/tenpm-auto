@@ -47,13 +47,25 @@ def norm(s):
     return re.sub(r"[\s·\-_'\"‘’“”!?.,:()（）\[\]]+", "", str(s or "")).lower()
 
 
+TREND_W = re.compile(r"뜻|밈|신조어|유행|챌린지|MZ|Z세대|젠지|화제|인기|열풍|대란|품절|오픈런|숏폼|틱톡|릴스|트렌드|줄임말|SNS")
+
+
+def about(title, name):
+    """12/14: 그 말이 '유행어로서' 나온 제목만 (오디세이 → 삼성 모니터, 흥칫뿡 → 2020년 다른 기사 같은 같은 글자 막기).
+    따옴표로 감싸 썼거나, 제목에 유행 관련 낱말이 같이 있어야 함."""
+    if norm(name) not in norm(title):
+        return False
+    q = re.escape(name)
+    return bool(re.search(r"[‘'\"“「《<]\s*" + q + r"\s*[’'\"”」》>]", title) or TREND_W.search(title))
+
+
 def verify(name):
     """12/13 사장님 "실제로 그 단어나 말을 검색해서 나오나 보면 되지 않나?" → 최근 30일 뉴스에서 그 말 그대로 검색,
     제목에 그 말이 정말 들어간 기사만 셈. 돌려주는 것: 그런 기사 목록."""
     nk = norm(name)
     hits = []
     for a in news(f'"{name}"', n=20, span="30d"):
-        if nk in norm(a["t"]):
+        if about(a["t"], name):
             hits.append(a)
     return hits
 
@@ -67,13 +79,13 @@ def first_seen(name):
     dates, old = [], False
     for back in (45, 365):
         b = (today - timedelta(days=back)).strftime("%Y-%m-%d")
-        got = [a["d"] for a in news(f'"{name}" before:{b}', n=40, span=None) if nk in norm(a["t"]) and a["d"]]
+        got = [a["d"] for a in news(f'"{name}" before:{b}', n=40, span=None) if about(a["t"], name) and a["d"]]
         if not got:
             break
         old = True
         dates += got
     if not dates:
-        dates = [a["d"] for a in news(f'"{name}"', n=40, span="45d") if nk in norm(a["t"]) and a["d"]]
+        dates = [a["d"] for a in news(f'"{name}"', n=40, span="45d") if about(a["t"], name) and a["d"]]
     return (min(dates) if dates else ""), old
 
 
