@@ -229,7 +229,7 @@ def page(it, related, has_og):
 <style>{CSS}</style></head><body><div class="wrap">
 {NAV}
 <article>
-<div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>
+<div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>{'<p style="margin:6px 0 0;font-size:13px;color:#2F7A55">🌱 막 뜬 말이에요. 아직 소개한 곳이 많지 않아요.</p>' if it.get('fresh') else ''}
 <h1><span>{e(it['name'])}</span></h1>
 {ety}<p class="lede">{e(it['one'])}</p>
 {('<p class="aka">이렇게도 불러요 · ' + ' · '.join(e(a) for a in alt) + '</p>') if alt else ''}

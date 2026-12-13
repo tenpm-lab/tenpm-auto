@@ -46,9 +46,20 @@ def norm(s):
     return re.sub(r"[\s·\-_'\"‘’“”!?.,:()（）\[\]]+", "", str(s or "")).lower()
 
 
-def news(q, n=25):
+def verify(name):
+    """12/13 사장님 "실제로 그 단어나 말을 검색해서 나오나 보면 되지 않나?" → 최근 30일 뉴스에서 그 말 그대로 검색,
+    제목에 그 말이 정말 들어간 기사만 셈. 돌려주는 것: 그런 기사 목록."""
+    nk = norm(name)
+    hits = []
+    for a in news(f'"{name}"', n=20, span="30d"):
+        if nk in norm(a["t"]):
+            hits.append(a)
+    return hits
+
+
+def news(q, n=25, span="2d"):
     try:
-        req = urllib.request.Request(GNEWS.format(q=urllib.parse.quote(q)), headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
+        req = urllib.request.Request(GNEWS.format(q=urllib.parse.quote(q)).replace("when:2d", "when:" + span), headers={"User-Agent": "Mozilla/5.0 (ttudung)"})
         with urllib.request.urlopen(req, timeout=15) as r:
             root = ET.fromstring(r.read())
     except Exception as e:
@@ -242,8 +253,17 @@ def main():
         cat = c.get("cat") if c.get("cat") in CATS else "키워드"
         one, why, body = (str(c.get(k, "")).strip() for k in ("one", "why", "body"))
         titles = [a["t"] + " " + a.get("b", "") for a in refs]
-        good = ((len(srcs) >= 2 or srcs & TRUST) and c.get("sure") is True and one and why and body and len(one) <= 40
-                and nums_ok(one + why + body, titles) and len(added) < MAX_ADD)
+        shape = c.get("sure") is True and one and why and body and len(one) <= 40 and nums_ok(one + why + body, titles)
+        good = (len(srcs) >= 2 or srcs & TRUST) and shape and len(added) < MAX_ADD
+        fresh = False
+        if not good and shape and refs and len(added) < MAX_ADD:
+            # 출처 1곳뿐이면 그 말로 직접 검색 → 다른 기사에도 나오거나, 출처 본문에 그 말이 들어 있으면(뜻 확인 가능) '막 뜬 말'로 넣음
+            more = [a for a in verify(name) if a["u"] not in {r["u"] for r in refs}]
+            in_body = any(nk in norm(a.get("b", "")) for a in refs)
+            print("  검색 확인:", name, "다른 기사", len(more), "본문에 있음", in_body)
+            if more or in_body:
+                good, fresh = True, True
+                refs = refs + more[:2]
         if good:
             base = "a" + hashlib.md5(nk.encode()).hexdigest()[:8]
             nid = base
@@ -255,6 +275,8 @@ def main():
                   "example": str(c.get("example", "")).strip(),
                   "src": [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in refs[:3]],
                   "seen": TODAY, "added": TODAY, "auto": 1}
+            if fresh:
+                it["fresh"] = 1   # 막 뜬 말 (소개한 곳이 아직 적음) — 화면에 꼬리표
             if cat == "온라인":
                 it["word"] = 1
             items.append(it)
@@ -269,6 +291,34 @@ def main():
                                  "srcs": len(srcs), "sure": bool(c.get("sure")), "found": TODAY})
             oldk.add(nk)
             queued.append(name)
+
+    # 예전 후보도 다시 검색해 보고, 다른 기사에 나오기 시작했으면 '막 뜬 말'로 올림 (한 번에 6개까지 확인)
+    checked = 0
+    for c in list(old["items"]):
+        nk = norm(c["name"])
+        if nk in known or len(added) >= MAX_ADD or checked >= 6 or not (c.get("sure") and c.get("one") and c.get("body")):
+            continue
+        checked += 1
+        prev = {r["u"] for r in c.get("refs") or []}
+        more = [a for a in verify(c["name"]) if a["u"] not in prev]
+        print("  후보 다시 확인:", c["name"], "다른 기사", len(more))
+        if not more:
+            continue
+        base = "a" + hashlib.md5(nk.encode()).hexdigest()[:8]
+        nid = base
+        while nid in ids:
+            nid += "x"
+        ids.add(nid)
+        it = {"id": nid, "name": c["name"], "cat": c.get("cat") or "키워드", "status": "rising",
+              "since": datetime.now(KST).strftime("%Y년 %-m월"), "one": c["one"].rstrip("."), "why": c.get("why", ""),
+              "body": c["body"], "org": c.get("org", ""), "example": c.get("example", ""),
+              "src": (c.get("refs") or [])[:2] + [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in more[:2]],
+              "seen": TODAY, "added": TODAY, "auto": 1, "fresh": 1}
+        if it["cat"] == "온라인":
+            it["word"] = 1
+        items.append(it)
+        known[nk] = it
+        added.append(c["name"])
 
     old["items"] = [c for c in old["items"] if c.get("found", "") >= (datetime.now(KST) - timedelta(days=21)).strftime("%Y-%m-%d")
                     and norm(c["name"]) not in known]
