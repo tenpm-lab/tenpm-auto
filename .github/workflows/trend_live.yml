@@ -56,7 +56,9 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "실검판 갱신"
           git stash -u -q || true   # 남은 찌꺼기 파일 때문에 pull 이 막히지 않게 (12/10 s/ 페이지 빠져서 30분 동안 멈췄음)
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          # 12/13: 페이지 만들기(trend_build)가 같은 때 sitemap 등을 올리면 부딪혀서 이번 결과(새 말 추가)가 통째로 사라졌음
+          # → 부딪히면 이번 실행 쪽을 살림(-X theirs = 다시 얹는 내 커밋 쪽), 실패하면 rebase 정리하고 다시
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
           if [ "${CH:-0}" -gt 0 ]; then gh workflow run trend_build.yml || true; fi
         env:
           GH_TOKEN: ${{ github.token }}
