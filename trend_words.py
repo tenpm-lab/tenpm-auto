@@ -345,7 +345,7 @@ def main():
         if not good and shape and refs and len(added) < MAX_ADD:
             # 출처 1곳뿐이면 그 말로 직접 검색 → 다른 기사에도 나오거나, 출처 본문에 그 말이 들어 있으면(뜻 확인 가능) '막 뜬 말'로 넣음
             more = [a for a in verify(name) if a["u"] not in {r["u"] for r in refs} and norm(a["t"]) not in {norm(r["t"]) for r in refs}]
-            in_body = any(nk in norm(a.get("b", "")) for a in refs)
+            in_body = any(nk in norm(a.get("b", "")) for a in refs if not a["s"].startswith("유튜브·"))  # 영상 설명은 확인으로 안 침
             print("  검색 확인:", name, "다른 기사", len(more), "본문에 있음", in_body)
             if more or in_body:
                 good, fresh = True, True
