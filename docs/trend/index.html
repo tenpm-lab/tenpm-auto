@@ -273,7 +273,7 @@ body:has(.bg.on) .fab{display:none}
 
   <div class="pane" data-p="live">
   <section class="board" aria-labelledby="bh">
-    <div class="board-h"><h2 id="bh">인기 급상승</h2><span class="live"><i></i>30분마다</span><span class="board-src" id="bsrc"></span></div>
+    <div class="board-h"><h2 id="bh">인기 급상승</h2><span class="live"><i></i>15분마다</span><span class="board-src" id="bsrc"></span></div>
     <div class="secs" id="secs" role="tablist" aria-label="분야"></div>
     <ol class="ranks" id="ranks"></ol>
     <details class="brief" id="brief" hidden></details>
@@ -839,7 +839,7 @@ async function loadRxTop(){try{const r=await (await fetch(API+"?a=rxtop")).json(
     const d=(LIVE.day||[]).find(x=>x.kw===kw)||{kw};openLive(-1,{kw,news:d.news||[],traffic:"",best:d.best||"-",first:d.first||"",sec:d.sec})})}catch(e){}}
 // 12/10 실검 예측: "30분 뒤 더 올라갈 실검은?" → 다음 갱신 때 결과 (다시 들어올 이유)
 // 12/10 사장님 "정확히 0분, 30분 단위로 표기되면 신뢰도가" → 갱신 시각을 그 30분 칸으로 (16:01 → 16:00, 15:58 → 16:00)
-function SLOT(u){const m=(u||"").match(/(\d\d):(\d\d)$/);if(!m)return u||"";let t=+m[1]*60+ +m[2];t=Math.round(t/30)*30%1440;return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")}
+function SLOT(u){const m=(u||"").match(/(\d\d):(\d\d)$/);if(!m)return u||"";let t=+m[1]*60+ +m[2];t=Math.round(t/15)*15%1440;return String(Math.floor(t/60)).padStart(2,"0")+":"+String(t%60).padStart(2,"0")}
 // 12/10 실검 예측 v2 (사장님 "실검이 올라가는 경우가 거의 없어. 새로운게 채워지기만 하지") → "다음에 새로 1위 될 실검은 어느 분야?"
 // 1위가 바뀔 때까지 기다렸다가 새 1위의 분야로 판정. 폰에 저장(ddeum_pred2·ddeum_pst)
 const PG=[["연예","🎤"],["스포츠","⚽"],["정치","🏛️"],["경제·IT","💰"],["사회","📰"],["생활","🏠"]];
@@ -851,7 +851,7 @@ function drawPred(){const el=$("#pred");if(!el||!LIVE||!LIVE.items||!LIVE.items.
     msg=`<div class="pres ${win?"ok":"no"}"><b>${win?"적중! 🎯":"아쉬워요 😅"}</b> 새 1위 '${esc(W(top.kw).topic||top.kw)}' = ${tsec}${win&&S.s>1?` · ${S.s}연속`:""}${win?"":` (내 선택 ${P.pick})`}</div>`;P=null;lsSet("ddeum_pred2",null)}
   const rec=S.w+S.l?`<small class="prec">내 적중 ${S.w}/${S.w+S.l}</small>`:"";
   const head=`<div class="ph"><b>🔮 다음 1위 맞히기</b>${rec}</div>`;
-  if(P){el.innerHTML=`<div class="predc">${head}${msg}<p class="pt">내 선택: <b>${PG.find(g=>g[0]===P.pick)[1]} ${P.pick}</b><br>지금 1위 '${esc(W(top.kw).topic||top.kw)}'가 내려오고 <b>새 1위</b>가 뜨면 결과가 나와요. 30분마다 확인!</p></div>`;return}
+  if(P){el.innerHTML=`<div class="predc">${head}${msg}<p class="pt">내 선택: <b>${PG.find(g=>g[0]===P.pick)[1]} ${P.pick}</b><br>지금 1위 '${esc(W(top.kw).topic||top.kw)}'가 내려오고 <b>새 1위</b>가 뜨면 결과가 나와요. 15분마다 확인!</p></div>`;return}
   el.innerHTML=`<div class="predc">${head}${msg}<p class="pt">다음에 <b>새로 1위</b>로 뜰 실검은 어느 분야일까요?</p><div class="pgr">${PG.map(g=>`<button data-g="${g[0]}"><span>${g[1]}</span>${g[0]}</button>`).join("")}</div></div>`;
   el.querySelectorAll(".pgr button").forEach(b=>b.onclick=()=>{lsSet("ddeum_pred2",{top:top.kw,pick:b.dataset.g,u:LIVE.updated});toast("골랐어요! 새 1위가 뜨면 결과가 나와요");drawPred()});
 }

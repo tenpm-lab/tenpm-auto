@@ -78,7 +78,7 @@ def kw_page(d, r, others):
 <p style="margin:22px 0"><a class="b1" href="../">지금 실검 보러 가기</a> <a class="b2" href="../log/{d}.html">{kday(d)} 실검 전체</a></p>
 </article>
 """ + (f'<h2>같은 날 뜬 실검</h2><ul class="cal">{oth}</ul>' if oth else "") + f"""
-<footer>구글 트렌드 한국 급상승 검색어를 30분마다 모아, 기사를 바탕으로 정리해요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+<footer>구글 트렌드 한국 급상승 검색어를 15분마다 모아, 기사를 바탕으로 정리해요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div></body></html>
 """
 
@@ -150,7 +150,7 @@ def day_page(d, rows, prev_d, next_d):
 <ol class="lg">{"".join(li)}</ol>
 </article>
 <h2>다른 날 실검</h2><p><a class="b2" href="./">날짜별로 보기</a> <a class="b1" href="../">지금 실검 보기</a></p>
-<footer>구글 트렌드 한국 급상승 검색어를 30분마다 모아 남겨요. 한 줄 설명은 기사 제목을 줄인 거예요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+<footer>구글 트렌드 한국 급상승 검색어를 15분마다 모아 남겨요. 한 줄 설명은 기사 제목을 줄인 거예요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div></body></html>
 """
 
