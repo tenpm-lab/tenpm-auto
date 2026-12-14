@@ -843,7 +843,7 @@
   {
    "kw": "약",
    "first": "08:01",
-   "last": "09:00",
+   "last": "09:01",
    "best": 1,
    "news": [
     {
@@ -874,7 +874,7 @@
   {
    "kw": "미국 대 자메이카",
    "first": "08:01",
-   "last": "09:00",
+   "last": "09:01",
    "best": 2,
    "news": [
     {
@@ -960,7 +960,7 @@
   {
    "kw": "교황",
    "first": "08:31",
-   "last": "09:00",
+   "last": "09:01",
    "best": 1,
    "news": [
     {
@@ -988,7 +988,7 @@
   {
    "kw": "모두의 ai",
    "first": "08:31",
-   "last": "09:00",
+   "last": "09:01",
    "best": 2,
    "news": [
     {
@@ -1016,7 +1016,7 @@
   {
    "kw": "버거킹",
    "first": "09:00",
-   "last": "09:00",
+   "last": "09:01",
    "best": 1,
    "news": [
     {
@@ -1046,7 +1046,7 @@
   {
    "kw": "초음속",
    "first": "09:00",
-   "last": "09:00",
+   "last": "09:01",
    "best": 2,
    "news": [
     {
@@ -1074,7 +1074,7 @@
   {
    "kw": "베르더 대 레버쿠젠",
    "first": "09:00",
-   "last": "09:00",
+   "last": "09:01",
    "best": 5,
    "news": [
     {
@@ -1102,7 +1102,7 @@
   {
    "kw": "우리들의 발라드",
    "first": "09:00",
-   "last": "09:00",
+   "last": "09:01",
    "best": 6,
    "news": [
     {
@@ -7828,38 +7828,6 @@
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIGUuRcNDwGpAJNIpMuLYNf0FfaAd4AjW9heVZi_GeR5uJg2ltoSfIkTLIRnQ"
   },
-  "교황": {
-   "why": "즉위 후 첫 추기경 7명을 발표했는데 한국인은 제외됐대요.",
-   "topic": "교황 첫 추기경 임명",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://img.khan.co.kr/news/2026/12/13/rcv.YNA.20261213.PEP20261213197601009_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612132235001",
-   "story": "레오 14세 교황이 즉위 후 처음으로 새 추기경 7명을 발표했어요. 하지만 이번 명단에 한국인은 포함되지 않았어요. 이로 인해 국내 교구의 현직 추기경 공백은 당분간 이어지게 됐대요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMQXRqxa2rT_eubeoI182WyutWIEZJC0Csl1pb7TUrdJharsJBLpUXjZJffE"
-  },
-  "초음속": {
-   "why": "콩코드 이후 민간 여객기 첫 초음속 비행을 성공적으로 마쳤대요.",
-   "topic": "민간 여객기 초음속 비행",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://img.khan.co.kr/news/2026/12/13/l_2026121401000387500036721.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612132026015",
-   "story": "콩코드가 퇴역한 이후 2003년 이후 처음으로 민간 여객기가 초음속 비행에 성공해 기네스북 인증을 받았어요. 마하 1을 돌파하며 음속 장벽을 넘었대요. 앞으로 민간 여객기 시장에 어떤 영향을 줄지 주목돼요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6bx9BUg0zcLR7185ELXMP3VccyDxiNLdo8CnC69M2_dv68Jpo1r_1qr1Ccvo"
-  },
   "모두의 ai": {
    "why": "5000만 국민이 키우는 AI 비서 서비스가 곧 출격한다고 해요.",
    "topic": "모두의 AI 서비스 출격",
@@ -7876,39 +7844,21 @@
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBXGxMO_3KR49xKXN5f4p_8Yw1pB5jLOiq6OeOJXo1aONUKSLvtyoWcVvsLUM"
   },
-  "버거킹": {
-   "why": "점주 60명이 상품매출 418억 마진으로 다툼을 벌이며 소송을 제기했대요.",
-   "topic": "버거킹 점주 60명 소송",
-   "tag": "",
+  "우리들의 발라드": {
+   "why": "발라드 오디션 프로그램에서 개성 넘치는 TOP 6를 전격 분석했대요.",
+   "topic": "우리들의 발라드 TOP6",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "img": "https://cdn.numbers.co.kr/news/photo/202612/23443_33645_1797119998.png",
-   "imgs": "넘버스",
-   "imgu": "https://www.numbers.co.kr/news/articleView.html?idxno=23443",
-   "story": "버거킹 가맹점주 60명이 운영사 비케이알을 상대로 차액가맹금 반환 소송을 벌이고 있어요. 소송에 참여한 점주는 전체 가맹점 133곳의 45%에 이르는 규모예요. 상품매출 418억 마진을 두고 다툼이 이어지고 있어요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzU-QK_9RUt1aztiOs-f5DrBNx9cUSDnJaKjpOrnKCxQjjRIqTTUS6m604KI"
-  },
-  "베르더 대 레버쿠젠": {
-   "why": "분데스리가 베르더 브레멘과 바이어 레버쿠젠의 경기 결과와 선발 라인업이 공개되었대요.",
-   "topic": "베르더 대 레버쿠젠 경기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
+   "sec": "연예",
    "sec2": [],
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/13/1797168843983_match_thumb_1575255_5d490264.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-werder-bremen-vs-bayer-leverkusen-co-hoi-bam-duoi-ngoi-dau",
-   "story": "분데스리가 베르더 브레멘과 바이어 레버쿠젠의 경기 결과와 선발 라인업이 공개되었어요. 바이어 레버쿠젠은 최근 5경기에서 4승을 거두며 선두 자리를 노릴 기회를 맞이했어요. 경기는 베저슈타디온에서 펼쳐졌대요.",
+   "img": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/13/f593b9a2-7c1f-49c9-bda0-69b0a9a9e3b6.jpg",
+   "imgs": "iMBC 연예",
+   "imgu": "https://enews.imbc.com/News/RetrieveNewsInfo/528010",
+   "story": "SBS 오디션 프로그램 우리들의 발라드 2 파이널 생방송에서 최종 우승자가 가려져요. 평균 나이 17.9세의 TOP 6가 왕좌를 두고 최종 경쟁을 벌이고 있어요. 대중의 최종 선택을 받을 최후의 1인이 누가 될지 관심을 모으고 있어요.",
    "sd": "2026-12-14",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNe8V04TmNm9bgvYpMxhXd8yA-LIJ4LipWUrGakgALh78UFtnwxRwfU4xR1ms"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKNLzaxL_5FMXrptcboBFhG3qCgf1jn5aUwpsubNKsGjHAW2YHwb3cyLSZpG0"
   },
   "약": {
    "why": "먹는 임신중지약이 건강보험이 적용되지 않으면 최대 100만원이 든대요.",
@@ -7945,21 +7895,71 @@
    "st": 0,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh0OautZez82zlzPf1KlYTI8hxvkhupj8QE0KSCrZMx-uIULkTMW-lrndHMoA"
   },
-  "우리들의 발라드": {
-   "why": "발라드 오디션 프로그램에서 개성 넘치는 TOP 6를 전격 분석했대요.",
-   "topic": "우리들의 발라드 TOP6",
-   "tag": "스포츠",
+  "초음속": {
+   "why": "콩코드 이후 민간 여객기 첫 초음속 비행을 성공적으로 마쳤대요.",
+   "topic": "민간 여객기 초음속 비행",
+   "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "생활",
    "sec2": [],
-   "img": "https://talkimg.imbc.com/TVianUpload/tvian/TViews/image/2026/12/13/f593b9a2-7c1f-49c9-bda0-69b0a9a9e3b6.jpg",
-   "imgs": "iMBC 연예",
-   "imgu": "https://enews.imbc.com/News/RetrieveNewsInfo/528010",
-   "story": "SBS 오디션 프로그램 우리들의 발라드 2 파이널 생방송에서 최종 우승자가 가려져요. 평균 나이 17.9세의 TOP 6가 왕좌를 두고 최종 경쟁을 벌이고 있어요. 대중의 최종 선택을 받을 최후의 1인이 누가 될지 관심을 모으고 있어요.",
+   "img": "https://img.khan.co.kr/news/2026/12/13/l_2026121401000387500036721.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612132026015",
+   "story": "콩코드가 퇴역한 이후 2003년 이후 처음으로 민간 여객기가 초음속 비행에 성공해 기네스북 인증을 받았어요. 마하 1을 돌파하며 음속 장벽을 넘었대요. 앞으로 민간 여객기 시장에 어떤 영향을 줄지 주목돼요.",
    "sd": "2026-12-14",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKNLzaxL_5FMXrptcboBFhG3qCgf1jn5aUwpsubNKsGjHAW2YHwb3cyLSZpG0"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6bx9BUg0zcLR7185ELXMP3VccyDxiNLdo8CnC69M2_dv68Jpo1r_1qr1Ccvo"
+  },
+  "버거킹": {
+   "why": "점주 60명이 상품매출 418억 마진으로 다툼을 벌이며 소송을 제기했대요.",
+   "topic": "버거킹 점주 60명 소송",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "img": "https://cdn.numbers.co.kr/news/photo/202612/23443_33645_1797119998.png",
+   "imgs": "넘버스",
+   "imgu": "https://www.numbers.co.kr/news/articleView.html?idxno=23443",
+   "story": "버거킹 가맹점주 60명이 운영사 비케이알을 상대로 차액가맹금 반환 소송을 벌이고 있어요. 소송에 참여한 점주는 전체 가맹점 133곳의 45%에 이르는 규모예요. 상품매출 418억 마진을 두고 다툼이 이어지고 있어요.",
+   "sd": "2026-12-14",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzU-QK_9RUt1aztiOs-f5DrBNx9cUSDnJaKjpOrnKCxQjjRIqTTUS6m604KI"
+  },
+  "베르더 대 레버쿠젠": {
+   "why": "분데스리가 베르더 브레멘과 바이어 레버쿠젠의 경기 결과와 선발 라인업이 공개되었대요.",
+   "topic": "베르더 대 레버쿠젠 경기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/13/1797168843983_match_thumb_1575255_5d490264.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-werder-bremen-vs-bayer-leverkusen-co-hoi-bam-duoi-ngoi-dau",
+   "story": "분데스리가 베르더 브레멘과 바이어 레버쿠젠의 경기 결과와 선발 라인업이 공개되었어요. 바이어 레버쿠젠은 최근 5경기에서 4승을 거두며 선두 자리를 노릴 기회를 맞이했어요. 경기는 베저슈타디온에서 펼쳐졌대요.",
+   "sd": "2026-12-14",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNe8V04TmNm9bgvYpMxhXd8yA-LIJ4LipWUrGakgALh78UFtnwxRwfU4xR1ms"
+  },
+  "교황": {
+   "why": "즉위 후 첫 추기경 7명을 발표했는데 한국인은 제외됐대요.",
+   "topic": "교황 첫 추기경 임명",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [],
+   "img": "https://img.khan.co.kr/news/2026/12/13/rcv.YNA.20261213.PEP20261213197601009_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612132235001",
+   "story": "레오 14세 교황이 즉위 후 처음으로 새 추기경 7명을 발표했어요. 하지만 이번 명단에 한국인은 포함되지 않았어요. 이로 인해 국내 교구의 현직 추기경 공백은 당분간 이어지게 됐대요.",
+   "sd": "2026-12-14",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwMQXRqxa2rT_eubeoI182WyutWIEZJC0Csl1pb7TUrdJharsJBLpUXjZJffE"
   }
  },
  "recent": [
@@ -12568,7 +12568,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4cDVEB7gm97Y95pusG5Y4xeFk0LuazfxeApmQCPFpbRcetN6SXo6iGhsT2W4"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "사회",
    "sec2": [
     "경제",
@@ -12597,7 +12597,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-ObjRXAr16JO5zHJXk2_Ap05lD0nwM5x2lEOcS2EPYiDz8XJnCiTTWhNfnDw"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -12677,7 +12677,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHZ6TWm1v35l_iUZQfKx8GXCrLhGXPKHDB71_ziurPna8xzdu78VFYx8nUz5o"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "사회",
    "sec2": []
   },
@@ -12703,7 +12703,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSz6fl_6MAwS_bxEeA6dWYgPElCCJ_gZH1WRCuNRa7dURmhX_gkUiwXrvP2zY"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "IT",
    "sec2": []
   },
@@ -12729,7 +12729,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQReCvGCxTx_FgV15Rey220oJL_wADEreW6f2pn8tMJ7gZmntc7V7q1oaf5UCY"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -12757,7 +12757,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS89SLcevn0Bh7FN_74WOjf3LIXpSLMuDad0wKAPjKpldzHNQ5mdFbzEmdLYfg"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "생활",
    "sec2": []
   },
@@ -12783,7 +12783,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBm5mHj1rcNbdhlWnT_cCx1tHUaPrroJLu6bet-CNU_35JVFIL7xMs1NyS2Kk"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -12809,13 +12809,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxrvYgP1xCIn2BQFduaQYZSzIWKUp6ehphbjBlVP-26sjY4ZukRRYuNHdNbiw"
     }
    ],
-   "at": "2026-12-14 09:00",
+   "at": "2026-12-14 09:01",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-14 09:00",
+ "updated": "2026-12-14 09:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -12844,7 +12844,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQReCvGCxTx_FgV15Rey220oJL_wADEreW6f2pn8tMJ7gZmntc7V7q1oaf5UCY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -12874,7 +12874,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS89SLcevn0Bh7FN_74WOjf3LIXpSLMuDad0wKAPjKpldzHNQ5mdFbzEmdLYfg"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": []
@@ -12902,8 +12902,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHZ6TWm1v35l_iUZQfKx8GXCrLhGXPKHDB71_ziurPna8xzdu78VFYx8nUz5o"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -12930,8 +12930,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSz6fl_6MAwS_bxEeA6dWYgPElCCJ_gZH1WRCuNRa7dURmhX_gkUiwXrvP2zY"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": []
   },
@@ -12958,7 +12958,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBm5mHj1rcNbdhlWnT_cCx1tHUaPrroJLu6bet-CNU_35JVFIL7xMs1NyS2Kk"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -12986,7 +12986,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxrvYgP1xCIn2BQFduaQYZSzIWKUp6ehphbjBlVP-26sjY4ZukRRYuNHdNbiw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -13014,8 +13014,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4cDVEB7gm97Y95pusG5Y4xeFk0LuazfxeApmQCPFpbRcetN6SXo6iGhsT2W4"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "경제",
@@ -13045,8 +13045,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-ObjRXAr16JO5zHJXk2_Ap05lD0nwM5x2lEOcS2EPYiDz8XJnCiTTWhNfnDw"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -13073,8 +13073,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZTxNIlkalpAEqeEOAMqbLw9VDcNdLb3DTyTcZFUWrXLj7w-OgP4YxdRxV-pM"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -13103,8 +13103,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR2LtWysai-4yESsyEA6uNEbJbXYbPMnfhT9p3Ns3EPhwM6q_Sf-_Z3SK6wjw"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
