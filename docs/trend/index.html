@@ -96,8 +96,10 @@ button{font-family:inherit}
 .mtab{position:sticky;top:0;z-index:30;display:flex;gap:6px;margin:0 -18px 18px;padding:10px 18px;background:var(--paper)}
 .mtab button{flex:1;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:12px;padding:10px 0;font:800 16px/1 var(--body);cursor:pointer}
 .mtab button[aria-selected="true"]{background:var(--ink);color:#fff}
-.mtab button{white-space:nowrap;letter-spacing:-.02em}.mtab button i{font-style:normal;margin-right:4px;font-size:.92em}
-@media (max-width:420px){.mtab{gap:5px}.mtab button{font-size:14.5px;padding:9px 0}.mtab button i{display:block;margin:0 0 3px;font-size:17px}}
+/* 12/15 사장님 "이모티콘 까지 포함해서 가운데 정렬이라 글자가 다 오른쪽으로 쏠림" → 글자만 가운데, 이모지는 글자 왼쪽 바깥에 걸어 둠 */
+.mtab button{white-space:nowrap;letter-spacing:-.02em}.mtab .tl{position:relative;display:inline-block}
+.mtab .tl i{position:absolute;right:100%;top:50%;transform:translateY(-50%);margin-right:6px;font-style:normal;font-size:.92em}
+@media (max-width:420px){.mtab{gap:5px}.mtab button{font-size:14.5px;padding:9px 0}.mtab .tl i{position:static;transform:none;display:block;margin:0 0 3px;font-size:17px;text-align:center}}
 .ph{margin:4px 0 12px}
 .card{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:16px 18px;border:2px solid var(--ink);border-radius:18px;background:#fff;text-decoration:none;color:var(--ink);flex-wrap:wrap}
 .card b{font-size:17px;font-weight:800}.card span{flex-basis:100%;order:3;font-size:14px;color:var(--mute)}.card i{margin-left:auto;font-style:normal;font-weight:800;font-size:14px}
@@ -313,7 +315,7 @@ body:has(.bg.on) .fab{display:none}
     <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
-  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true"><i aria-hidden="true">🔥</i>실검</button><button role="tab" data-t="word" aria-selected="false"><i aria-hidden="true">💬</i>이게 뭔 말</button><button role="tab" data-t="dict" aria-selected="false"><i aria-hidden="true">👀</i>이게 뭔데</button><button role="tab" data-t="year" aria-selected="false"><i aria-hidden="true">🏆</i>결산</button></nav>
+  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true"><span class="tl"><i aria-hidden="true">🔥</i>실검</span></button><button role="tab" data-t="word" aria-selected="false"><span class="tl"><i aria-hidden="true">💬</i>이게 뭔 말</span></button><button role="tab" data-t="dict" aria-selected="false"><span class="tl"><i aria-hidden="true">👀</i>이게 뭔데</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl"><i aria-hidden="true">🏆</i>결산</span></button></nav>
 
   <div class="pane" data-p="live">
   <section class="board" aria-labelledby="bh">
