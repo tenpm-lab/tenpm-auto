@@ -58,7 +58,7 @@ function notify_(text) {
   if (!hook) return;
   try {
     UrlFetchApp.fetch(hook, { method: 'post', contentType: 'application/json', muteHttpExceptions: true,
-      payload: JSON.stringify({ content: String(text).slice(0, 1900), allowed_mentions: { parse: [] } }) });
+      payload: JSON.stringify({ username: '뚜둥', content: String(text).slice(0, 1900), allowed_mentions: { parse: [] } }) });   // 12/15 디스코드에 옛 이름 '뜸'으로 보여서 보내는 이름을 코드에서 정함
   } catch (x) { /* 알림 실패해도 저장은 됨 */ }
 }
 function flood_(key, max) { // 한 시간에 max 개 넘게 들어오면 막음 (도배 방지)
