@@ -1015,7 +1015,7 @@
 "kw": "갈등",
 "best": 1,
 "first": "15:46",
-"last": "17:01",
+"last": "17:16",
 "sec": "사회",
 "why": "배달 오토바이 출입을 거부한 아파트에서 라이더가 분신을 시도했대요.",
 "ev": "",
@@ -1046,13 +1046,19 @@
 "kw": "노동자",
 "best": 1,
 "first": "16:16",
-"last": "17:01",
+"last": "17:16",
 "sec": "사회",
 "why": "조선소에서 숨진 노동자의 사인은 질식사래요.",
 "ev": "",
 "topic": "조선소 노동자 질식사",
 "story": "전남광주 영암군 HD현대삼호 조선소에서 숨진 20대 하청노동자의 사인이 질식사로 추정된다는 국립과학수사연구원 부검 결과가 나왔어요. 전국금속노조 광주전남지부는 밀폐공간 중대재해를 인정하라고 촉구했어요. 정확한 진상 규명이 이뤄질지 주목돼요.",
 "news": [
+{
+"t": "금속노조 \"영암 조선소 노동자 사인은 질식사…중대재해 인정해야\"",
+"u": "https://www.news1.kr/local/gwangju-jeonnam/6387816",
+"s": "뉴스1",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUzV3-Wyb5FwCBOVUQ5Pk2bW83HpXuIxWN0aEglyhz2QvzxNE6Tvj_g7wafs4"
+},
 {
 "t": "HD현대삼호 청년 하청노동자 ‘질식사’ 소견···노조 “밀폐공간 중대재해 인정해야”",
 "u": "https://www.khan.co.kr/article/202612151457001",
@@ -1071,7 +1077,7 @@
 "kw": "루이바오",
 "best": 1,
 "first": "16:46",
-"last": "17:01",
+"last": "17:16",
 "sec": "생활",
 "why": "푸바오 동생 쌍둥이 판다 루이·후이바오가 오늘 중국으로 떠났대요.",
 "ev": "",
@@ -1090,7 +1096,7 @@
 "kw": "네이버페이",
 "best": 1,
 "first": "17:01",
-"last": "17:01",
+"last": "17:16",
 "sec": "IT",
 "why": "팀네이버와 티오리가 정보보호 역량 강화를 위해 업무협약을 맺었대요.",
 "ev": "",
@@ -1098,10 +1104,41 @@
 "story": "팀네이버와 네이버페이가 티오리와 업무협약을 맺었어요. AI 기반 모의해킹 플랫폼을 도입하고 보안 기술을 공동으로 연구해요. 전문 인재 양성에도 함께 나설 예정이랍니다.",
 "news": [
 {
-"t": "티오리-네이버·네이버페이, 보안 협력 강화",
-"u": "https://www.etnews.com/20261215000209",
+"t": "[테크스냅] 네이버페이, 해외결제 2% 적립 3D 선불카드 한정판 출시",
+"u": "https://www.yna.co.kr/view/AKR20261214039800017",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRZPwQQLuDARdQrpuQZs4ejA8Ks8kjDbTV3vRHVK_vxUpcoRLyILgBfNK57rM"
+},
+{
+"t": "“공중에 지구 형상이…” 네이버페이, ‘Npay 머니카드 3D 에디션’ 한정판 출시",
+"u": "https://www.donga.com/news/Economy/article/all/20261214/135195383/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2YNr4KNJ2L1CQe5KgVXlCVDOd6V5VbDHNBFNWBQ-s6E1LrDlurNJnJ_HAfHw"
+},
+{
+"t": "네이버페이, 세계 최초 3D 이미지 결제카드 출시",
+"u": "https://www.etnews.com/20261214000059",
 "s": "전자신문",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvuuAvannW3Y4qwHQVpf68C-vTJjJ__jDsqH8AH_sCMIeMq075kQFonEA81OU"
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbXOIArhP62eNlgn7r8mQYIZOtp5UI2vA1JI5l6gIJ6SjxaYvduJ6aKehcTD8"
+}
+]
+},
+{
+"kw": "평가",
+"best": 1,
+"first": "17:16",
+"last": "17:16",
+"sec": "사회",
+"why": "권익위에서 2년 연속 최하위를 기록한 검경 등을 포함한 공공기관 청렴도 평가를 공개했대요.",
+"ev": "",
+"topic": "공공기관 종합청렴도 평가 공개",
+"story": "국민권익위원회에서 공공기관 종합청렴도 평가 결과를 공개했어요. 검찰과 경찰은 2년 연속으로 최하위 등급을 기록했대요. 전남광주통합특별시도 행정통합 이후 첫 평가에서 전국 최하위권에 머물렀어요.",
+"news": [
+{
+"t": "검경, 2년 연속 청렴도 ‘최하위’…권익위, 공공기관 청렴도 평가 공개",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8739244",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBHKwWhnuJ7BK5gn8T8Uh19kpckL7kRBYB8jBsoXy7yz8f_zYzerAI8HXG9Z8"
 }
 ]
 },
@@ -1726,7 +1763,7 @@
 "kw": "화순전남대학교병원",
 "best": 2,
 "first": "16:16",
-"last": "17:01",
+"last": "17:16",
 "sec": "사회",
 "why": "상급종합병원 지정 탈락 후폭풍으로 병원 경영이 직격탄을 맞았대요.",
 "ev": "",
@@ -1741,15 +1778,15 @@
 },
 {
 "t": "상급종합병원 간판에 걸린 병원 경영…중증진료 투자한 병원들 촉각",
-"u": "https://m.medigatenews.com/news/3193173381",
+"u": "https://www.medigatenews.com/news/3193173381",
 "s": "MEDI:GATE NEWS",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkCqh9si0ILwrCHqaaeceHi80TC7fCZSK3LU2O49J7uyK5m5-q8JGaymYzo_I"
 },
 {
-"t": "﻿고신대복음병원 “상급종병 탈락 아니다” 진화",
-"u": "https://dailymedi.com/news/news_view.php?wr_id=943646",
-"s": "데일리메디",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9eQEPjs0SSc2lIir9MxbQoHjF2j_515P096hLvvoiKNU27znvBgzEU_wTCcw"
+"t": "상급종병 소요병상 축소에 국민 반발 확산...행정예고 반대 의견 380건 넘어",
+"u": "https://www.bosa.co.kr/news/articleView.html?idxno=3018884",
+"s": "의학신문",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQG3Af94FUd3-N0FzoYuvjbrq4KO1zjKgg8oXBkQW2r6NooYQ6UMmaC_Whm3js"
 }
 ]
 },
@@ -1757,7 +1794,7 @@
 "kw": "대한민국 국무총리",
 "best": 2,
 "first": "16:46",
-"last": "17:01",
+"last": "17:16",
 "sec": "사회",
 "why": "제6회 대한민국 착한기부대상에서 국무총리 표창을 수상했대요.",
 "ev": "",
@@ -1771,10 +1808,10 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRH_hVghe5BSbvcHr6dWlz7lGSfjkjsQ8YO69zEeTnF_1dN4rCxMgEXERihKoE"
 },
 {
-"t": "AIA생명, '대한민국 착한 기부대상' 행안부 장관상 수상",
-"u": "https://www.newspim.com/news/view/20261215000875",
-"s": "뉴스핌",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRb-ZCZ2l5oLDNsxaff4nuD3FlECdLpR-NOZfIBXLyLVMhZWQWtBtp19g6UfyI"
+"t": "롯데百, ‘대한민국 착한 기부대상’ 행안부 표창 수상…사회공헌 캠페인 지속 공로",
+"u": "https://www.donga.com/news/Economy/article/all/20261215/135205434/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTdKQbRfz3CyFJrEHbn9Pi4O-uau8bLLwNL-053hye_t1TQSvfT-nUPblwk6k"
 }
 ]
 },
@@ -1782,7 +1819,7 @@
 "kw": "dl그룹",
 "best": 2,
 "first": "17:01",
-"last": "17:01",
+"last": "17:16",
 "sec": "경제",
 "why": "DL이앤씨노조가 이해욱 회장에게 직접 사과를 요구하고 세금폭탄을 맞았대요.",
 "ev": "",
@@ -2063,7 +2100,7 @@
 "kw": "장윤기",
 "best": 3,
 "first": "16:16",
-"last": "17:01",
+"last": "17:16",
 "sec": "사회",
 "why": "1심에서 무기징역을 선고받은 장윤기가 항소심 첫 공판에서 양형 부당을 주장했대요.",
 "ev": "",
@@ -2077,16 +2114,16 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJSXwV3bEzlVi578lEV4PJmIJfm8ETlkHL30-b2D0RP6DcbX3lKhjskS-S8iI"
 },
 {
-"t": "\"기절시켰다면\"…납치 못하고 살해, 범행 곱씹은 장윤기",
-"u": "https://www.yna.co.kr/view/AKR20261215033751054",
+"t": "\"기절시켰다면\"…납치 못하고 살해, 범행 곱씹은 장윤기(종합)",
+"u": "https://www.yna.co.kr/view/AKR20261215033752054?section=society/all",
 "s": "연합뉴스",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyU-Mwtb7mFAxpCDx5mwWJEzIcJ0keh2GSJkknGq4AD4vrhKscRPMbxr01N9w"
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh-UKletPUFm6fJBerSwxvjBy8AhgTppF_yFEuaFxpr-AKjtGskmagG0dEPwg"
 },
 {
-"t": "장윤기 항소심 오늘 시작…유가족 \"사형 선고해야\"",
-"u": "https://www.yonhapnewstv.co.kr/news/MYH20261215002553l50",
-"s": "연합뉴스TV",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToysPkKy5uxFSuG1Fw_detWqLQk8IT9TwxByNVwkxuGHDysxEmod_3GQIK3NI"
+"t": "[자막뉴스] 법정서 \"살인마\" 소리친 이채원 양 어머니…\"차라리 장윤기 풀어달라\" 절규한 이유",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894064&plink=RSSLINK&cooper=GSTAND",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKdoukcbeuMra7j7nknKq0QtlKRw0QhmB-sV-30lDhW2cqLK5GPaTheBCy5TY"
 }
 ]
 },
@@ -2930,7 +2967,7 @@
 "kw": "종합 부동산 세",
 "best": 7,
 "first": "16:46",
-"last": "17:01",
+"last": "17:16",
 "sec": "사회",
 "why": "종합부동산세를 줄이려 친척에게 부동산을 명의신탁한 40대가 송치됐대요.",
 "ev": "",
