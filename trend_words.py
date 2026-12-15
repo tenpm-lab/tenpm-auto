@@ -350,6 +350,9 @@ def main():
         for nm in [it["name"]] + list(it.get("aka") or []):
             if len(norm(nm)) >= 2:
                 known[norm(nm)] = it
+            base = re.sub(r"\s*\(.*?\)", "", nm).strip()   # 12/15 '우영우 (우 to the 영…)' 있는데 '우영우 인사법'이 또 들어옴 → 괄호 앞 이름도 기억
+            if len(norm(base)) >= 3:
+                known[norm(base)] = it
 
     pool, seen_u = [], set()
     for q in QUERIES + misses():
@@ -405,7 +408,7 @@ def main():
     for c in cands:
         name = str(c.get("name", "")).strip()
         nk = norm(name)
-        if not (2 <= len(nk) <= 20) or nk in known or not HAN.search(name):
+        if not (2 <= len(nk) <= 20) or nk in known or not HAN.search(name) or any(len(k) >= 3 and nk.startswith(k) for k in known):
             print("  뺌(이미 있음/모양):", name)
             continue
         refs = [sel[i] for i in c.get("refs") or [] if isinstance(i, int) and 0 <= i < len(sel)]
@@ -447,6 +450,8 @@ def main():
                 it["seen"] = max(ds)
                 if it["first"] < (datetime.now(KST) - timedelta(days=45)).strftime("%Y-%m-%d"):
                     it.pop("fresh", None)
+                if it["seen"] < (datetime.now(KST) - timedelta(days=60)).strftime("%Y-%m-%d"):
+                    it["status"] = "fading"   # 12/15 사장님 "별 이슈가 없었던데" — 옛날 글에서 찾은 말은 '떠오르는 중' 아님
             if cat == "온라인":
                 it["word"] = 1
             items.append(it)
