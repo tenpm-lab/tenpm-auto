@@ -72,6 +72,40 @@ def norm(s):
     return re.sub(r"[\s·,.!?~'\"()\[\]○]+", "", (s or "").lower())
 
 
+TREND = ["밈", "뜻", "유행", "챌린지", "신조어", "요즘", "mz", "쇼츠", "릴스", "틱톡", "숏폼", "유행어", "핫플", "팝업", "트렌드"]
+STOP = set("그리고 하는 있는 되는 같은 이런 저런 많이 정말 요즘 사람 사람들 우리 이것 그것 해서 하고 에서 으로 까지 처럼 대해 위해 통해".split())
+
+
+def ctx_words(it):
+    """12/15 사장님 "산사는 영상이 다른것들로 잘못올라가있네" (온라인 절 → 유네스코 산사·산사나무 열매)
+    짧은 이름은 흔한 낱말과 겹침 → 그 말 설명에 나오는 낱말이나 유행 낱말이 제목에 같이 있어야 맞는 영상으로 봄."""
+    paren = " ".join(re.findall(r"\((.*?)\)", it.get("name", "")))
+    words = re.findall(r"[가-힣A-Za-z0-9]{2,}", " ".join([paren, it.get("one", ""), it.get("why", ""), it.get("org", "")]))
+    out = []
+    for w in words:
+        w = re.sub(r"(으로|에서|에게|까지|처럼|이랑|하고|이고|이라|라고|해요|했어요|어요|아요|이에요|예요|은|는|이|가|을|를|의|에|도|로|와|과)$", "", w)
+        if re.fullmatch(r"[A-Za-z0-9]+", w) and len(w) < 4:   # 'ai' 같은 짧은 영어는 아무 제목에나 들어감(Mountain → ai)
+            continue
+        if re.search(r"(다|니|서|면|든|져|요|고|며|게|지|어|아|았|었|해|한|된|던|는|던)$", w):   # 동사·형용사 꼴(보니·만든·퍼져)은 뺌
+            continue
+        if len(w) >= 2 and w not in STOP and norm(w) != norm(it.get("name", "")):
+            out.append(norm(w))
+    return list(dict.fromkeys(out)) + TREND, paren.strip()
+
+
+def fits(it, name, title):
+    t = norm(title)
+    keys = [norm(x) for x in [name, it["name"]] + list(it.get("aka") or []) if len(norm(x)) >= 2]
+    if not any(k in t for k in keys):
+        return False
+    # 이름에 괄호 설명이 붙은 말(산사 (온라인 절)·호프 (나홍진 감독))·두 글자 이하·amb:1 표시한 말만 '흔한 낱말과 겹침'으로 봄
+    # (머랭롤·늙크크·밤티처럼 새로 생긴 말은 이름만으로 충분 — 12/15 처음에 4글자 이하 전부로 했다가 맞는 영상까지 지워짐)
+    if not ("(" in it["name"] or len(norm(name)) <= 2 or it.get("amb")):
+        return True
+    cw, _ = ctx_words(it)
+    return any(w in t for w in cw if w not in keys)
+
+
 def related():
     d = json.loads(DATA.read_text(encoding="utf-8"))["items"]
     rel = json.loads(REL.read_text(encoding="utf-8")) if REL.exists() else {}
@@ -85,7 +119,11 @@ def related():
     done = 0
     for it in todo[:RELN]:
         name = re.sub(r"\s*\(.*?\)", "", re.sub(r"[○]+", "", it["name"])).strip() or it["name"]   # '호프 (나홍진 감독)' → '호프'로 찾고 맞춤
-        q = name if len(norm(name)) >= 3 else name + " " + ("챌린지" if "챌린지" in it["name"] else "뜻")
+        _, paren = ctx_words(it)
+        if not ("(" in it["name"] or len(norm(name)) <= 2 or it.get("amb")):
+            q = name
+        else:   # 짧은 이름: 괄호 속 설명(온라인 절)이나 '밈·챌린지'를 붙여 찾음
+            q = name + " " + (paren or ("챌린지" if "챌린지" in it["name"] else ("뜻" if it.get("cat") == "말" else "밈")))
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
                     safeSearch="strict", maxResults=8)
@@ -94,8 +132,7 @@ def related():
             break
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
-        keys = [norm(x) for x in [name, it["name"]] + list(it.get("aka") or []) if len(norm(x)) >= 2]
-        good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and any(k in norm(v["t"]) for k in keys)]
+        good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
         good.sort(key=lambda v: v["n"], reverse=True)
         rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:3]]}
         done += 1
