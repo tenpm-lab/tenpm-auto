@@ -847,7 +847,7 @@
 "kw": "데이비드 베이커",
 "best": 1,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "사회",
 "why": "노벨화학상 교수도 AI 검증에 사과하며 일부 데이터가 인위적으로 생성됐대요.",
 "ev": "",
@@ -855,16 +855,16 @@
 "story": "단백질 구조 설계 연구로 2024년 노벨화학상을 받은 데이비드 베이커 미국 워싱턴대 교수가 자신의 연구팀 논문에서 비정상적인 실험 데이터가 발견된 사실을 인정하고 공식 사과했어요. 연구 진실성 검증 스타트업 블랙라이트가 논문의 원자료를 검사한 결과, 난수 생성기 출력과 일치하는 측정 데이터가 논문 500편에서 공개됐어요.",
 "news": [
 {
-"t": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
-"u": "https://news.hada.io/topic?id=38869",
-"s": "GeekNews",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmQWU_sxPi-btSRzPufAi880OhrYzQHpB6ZC-Xnj-a054Obo5QA24oiR3M-x0"
-},
-{
 "t": "노벨화학상 교수도 AI 검증에 사과…“일부 데이터 인위적 생성”",
 "u": "https://www.hani.co.kr/arti/science/science_general/1292032.html",
 "s": "한겨레",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDd5WHKXAbCkJmltUqZuLtjOQGzOM48WzUsWt2QyZDE9Rm5Cd3jxYkkKw9tQc"
+},
+{
+"t": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
+"u": "https://news.hada.io/topic?id=38869",
+"s": "GeekNews",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmQWU_sxPi-btSRzPufAi880OhrYzQHpB6ZC-Xnj-a054Obo5QA24oiR3M-x0"
 },
 {
 "t": "[연구·신뢰] 난수와 일치한 논문 500편…‘해외 연구’ 광고 믿을까",
@@ -878,7 +878,7 @@
 "kw": "호랑이",
 "best": 1,
 "first": "14:01",
-"last": "14:16",
+"last": "14:31",
 "sec": "사회",
 "why": "인도에서 사람을 공격했던 식인 호랑이가 8일 만에 생포되었대요.",
 "ev": "",
@@ -909,7 +909,7 @@
 "kw": "백화점",
 "best": 1,
 "first": "14:16",
-"last": "14:16",
+"last": "14:31",
 "sec": "경제",
 "why": "2030세대가 백화점 식품관의 큰손으로 떠올랐대요.",
 "ev": "",
@@ -921,12 +921,25 @@
 "u": "https://www.yna.co.kr/view/AKR20261215038400030",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDvPvyvap_hfsDXNdjnU39WsxG88Q9AOqxfTSLxYpIXf5YnDIntXByAFq9SSY"
+}
+]
 },
 {
-"t": "\"제철 과일, 야채 소분 반했다\"...2030대 현대백화점 식품관 '큰 손'",
-"u": "https://www.mt.co.kr/living/2026/12/15/2026121510574215532",
-"s": "머니투데이",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusqoB37d64r6X2TjA22BkVuEheT2-y7UPy8hmxdxE-QVOAS3lvNNf_rgwvG0"
+"kw": "엔제리너스",
+"best": 1,
+"first": "14:31",
+"last": "14:31",
+"sec": "생활",
+"why": "저가 커피에 밀린 엔제리너스 건대역점이 22년 만에 문을 닫았대요.",
+"ev": "",
+"topic": "엔제리너스 건대역점 폐점",
+"story": "서울 건대입구역 인근에 있던 엔제리너스 건대역점이 22년 만에 문을 닫았대요. 저가 커피 공세와 대학가 상권 침체 등으로 임대차 계약 만료에 따라 영업을 종료한 거래요. 1세대 커피 브랜드인 엔제리너스 매장은 12년 새 4분의 1로 줄어들었어요.",
+"news": [
+{
+"t": "저가에 밀린 1세대 커피…엔제리너스 건대역점, 22년 만에 폐점",
+"u": "https://www.yna.co.kr/view/AKR20261214087200030",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtPC1FbUmYm6hpHxJ-1Kxqath4L8ImvwyUmbKHWkUY5vHBDbjSHpq-dCR3quU"
 }
 ]
 },
@@ -1489,7 +1502,7 @@
 "kw": "미스터 트롯 4",
 "best": 2,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "연예",
 "why": "현역과 비현역의 대격돌과 육각형 인재를 찾기 위한 마스터로 황신혜가 합류했대요.",
 "ev": "",
@@ -1751,7 +1764,7 @@
 "kw": "듄3",
 "best": 3,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "연예",
 "why": "듄3와 둠스데이 사전 예매액이 1억 달러를 돌파하며 동시 개봉 기대감을 높였대요.",
 "ev": "신상",
@@ -2050,7 +2063,7 @@
 "kw": "돔 경기장",
 "best": 4,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "사회",
 "why": "달서구가 두류공원 돔구장 유치를 기원하며 SNS 홍보에 나섰대요.",
 "ev": "",
@@ -2336,7 +2349,7 @@
 "kw": "박동원",
 "best": 5,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "스포츠",
 "why": "양의지와 김태군의 잔류로 좁아진 FA 포수 시장에서 박동원의 적정가와 거취가 주목받고 있대요.",
 "ev": "이적",
@@ -2350,10 +2363,10 @@
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtHChJCBnwFGon9JiKmV3OYlnfuapdqjl54DCLBJ5spm9xXpAD3YNogR4NKf0"
 },
 {
-"t": "오리무중인 ‘FA 박동원’ 다음 목적지…‘일단’ LG·박동원은 서로에게 ‘니즈’가 맞다 [SS포커스]",
-"u": "https://www.sportsseoul.com/news/read/1656630",
-"s": "스포츠서울",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR2Lqr0GXx-KMcIpbyBMDgyb7SbsQcgxsC9GQ6TdlwWkt8cZ2A8ThQHG6jAC4"
+"t": "양의지·김태군은 잔류…좁아진 FA 포수 시장, 박동원·최재훈의 거취는",
+"u": "https://www.news1.kr/sports/baseball/6385017",
+"s": "뉴스1",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScA6u0plccjCblhvUtVRpPWnYoj3WYYzvBr-4zknHQyJQpm0GtBKeXTu2CSvs"
 }
 ]
 },
@@ -2480,7 +2493,7 @@
 "kw": "카를로스 알카라스",
 "best": 6,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "스포츠",
 "why": "시너보다 알카라스와 경기하는 게 낫다며 백핸드 높은 쪽이 공략 포인트로 꼽혔대요.",
 "ev": "",
@@ -2549,7 +2562,7 @@
 "kw": "부산 kcc 이지스",
 "best": 7,
 "first": "13:46",
-"last": "14:16",
+"last": "14:31",
 "sec": "스포츠",
 "why": "허훈이 부산 KCC의 반등을 이끌며 6시즌 만에 프로농구 라운드 MVP를 수상했대요.",
 "ev": "우승",
@@ -2563,10 +2576,10 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKgWdsqR1pKpAu6DS2X88RkUKAxP9zme81Z265AOKbAMKAgK2tKckEPBJx_Vw"
 },
 {
-"t": "KCC 허훈, 프로농구 2라운드 MVP…개인 통산 4번째 수상",
-"u": "https://www.newsis.com/view/NISX20261214_0003907917",
-"s": "뉴시스",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjjXJtVwUfMrL2zoa10gMD3F8JoZTBk5YqcmbBF7aOZD69_cwhILM4ZpxKNyY"
+"t": "부산 KCC 허훈, 6시즌 만에 프로농구 라운드 MVP",
+"u": "https://www.yonhapnewstv.co.kr/news/AKR20261214155009OlZ",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS9Y6LZaqm8KCIPWV36lndvytTwMcDjxFj1J77PdlBolls2Gjurs_oAo_bW1M"
 }
 ]
 },
