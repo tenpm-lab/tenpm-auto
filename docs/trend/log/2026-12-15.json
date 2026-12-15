@@ -822,7 +822,7 @@
 "kw": "과학기술유공자",
 "best": 1,
 "first": "13:31",
-"last": "13:31",
+"last": "13:46",
 "sec": "IT",
 "why": "원자력 아버지 장인순 박사와 전길남 명예교수 등 6명이 새로 선정되었대요.",
 "ev": "",
@@ -830,16 +830,47 @@
 "story": "과학기술정보통신부가 대한민국 과학기술 발전에 공헌한 6명을 신규 과학기술유공자로 지정했어요. 전길남 명예교수와 고 김수태 서울대 명예교수 등이 이름을 올렸대요. 선정된 이들에게는 대통령 명의 증서 수여와 명예의 전당 헌정 등의 예우가 제공된대요.",
 "news": [
 {
-"t": "'원자력 아버지' 장인순 박사 등 6人, 과학기술유공자 선정",
-"u": "https://stock.mk.co.kr/news/view/1217480",
-"s": "매일경제 마켓",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwbDQrE4Bc8h4gkXeHXpyv8vhULkvc_922G30NhBvBSLxs-qJHhNKZIChK44o"
-},
-{
 "t": "과기정통부, 과학기술유공자 6명 새로 선정",
 "u": "https://www.chosun.com/economy/science/2026/12/15/52CKOAAMCFC7JDZ4MDCKARSC7M/",
 "s": "조선일보",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDFojX24-1W8BsBVmUzNix6fI9gMg_2baIf3Ti_8srES9sxCvX7ldlHxPtOk4"
+},
+{
+"t": "장인순 전 원자력연 원장 등 6인, 과학기술유공자 신규 지정",
+"u": "https://www.edaily.co.kr/News/Read?newsId=02942166645678848&mediaCodeNo=257",
+"s": "이데일리",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSakWDTHx1aHYfeBpZz9iaL2huGRShcaKFNr7V4Uipa3vuvW7UKWtU8wW-YkOE"
+}
+]
+},
+{
+"kw": "데이비드 베이커",
+"best": 1,
+"first": "13:46",
+"last": "13:46",
+"sec": "사회",
+"why": "노벨화학상 교수도 AI 검증에 사과하며 일부 데이터가 인위적으로 생성됐대요.",
+"ev": "",
+"topic": "데이비드 베이커 논문 데이터 논란",
+"story": "단백질 구조 설계 연구로 2024년 노벨화학상을 받은 데이비드 베이커 미국 워싱턴대 교수가 자신의 연구팀 논문에서 비정상적인 실험 데이터가 발견된 사실을 인정하고 공식 사과했어요. 연구 진실성 검증 스타트업 블랙라이트가 논문의 원자료를 검사한 결과, 난수 생성기 출력과 일치하는 측정 데이터가 논문 500편에서 공개됐어요.",
+"news": [
+{
+"t": "수백 편의 논문이 난수로 생성한 숫자를 데이터로 보고함",
+"u": "https://news.hada.io/topic?id=38869",
+"s": "GeekNews",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmQWU_sxPi-btSRzPufAi880OhrYzQHpB6ZC-Xnj-a054Obo5QA24oiR3M-x0"
+},
+{
+"t": "노벨화학상 교수도 AI 검증에 사과…“일부 데이터 인위적 생성”",
+"u": "https://www.hani.co.kr/arti/science/science_general/1292032.html",
+"s": "한겨레",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDd5WHKXAbCkJmltUqZuLtjOQGzOM48WzUsWt2QyZDE9Rm5Cd3jxYkkKw9tQc"
+},
+{
+"t": "[연구·신뢰] 난수와 일치한 논문 500편…‘해외 연구’ 광고 믿을까",
+"u": "https://www.coinreaders.com/278360",
+"s": "코인리더스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeGkRFObcCS5l4uUFDHg2drFtWsVYDNJ68JR1M4rBcn1fn01qLKXICOHzKBl0"
 }
 ]
 },
@@ -1371,7 +1402,7 @@
 "kw": "대전광역시",
 "best": 2,
 "first": "13:31",
-"last": "13:31",
+"last": "13:46",
 "sec": "IT",
 "why": "대전시가 생성형 AI를 활용한 새로운 통계 서비스를 처음으로 선보였대요.",
 "ev": "",
@@ -1391,10 +1422,41 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ-TxLrho5vgZ6RJNQ7Xk9Rordm65kWUOvPH5vbq60w1YiI17ncXBHr0hgwfw"
 },
 {
-"t": "대전시, 생성형 AI 활용 통계 서비스 첫선…청년통계 공표 - 보도자료 | 기사",
-"u": "https://news.tf.co.kr/read/releasecopy/2401144.htm",
-"s": "더팩트",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVYDDGUri7rydTvJsj9eitQcIhmdNcqV33IyCvZ0VxBtca3H3HPSmkjGcVZXA"
+"t": "대전시, 생성형 인공지능 활용한 통계 서비스 개시",
+"u": "https://www.news1.kr/local/daejeon-chungnam/6386747",
+"s": "뉴스1",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUljTtNDXSJisULX1g4CvaKGTP3qe7rIx3XsgZzRH94LEoKmhaGwAjPrsGNqk"
+}
+]
+},
+{
+"kw": "미스터 트롯 4",
+"best": 2,
+"first": "13:46",
+"last": "13:46",
+"sec": "연예",
+"why": "현역과 비현역의 대격돌과 육각형 인재를 찾기 위한 마스터로 황신혜가 합류했대요.",
+"ev": "",
+"topic": "미스터트롯4 참가자 모집 시작",
+"story": "TV조선 미스터트롯4가 87팀이 참여한 가운데 현역과 비현역의 대결 구도로 시작해요. 차세대 스타 발굴을 위해 배우 황신혜가 새 마스터로 합류했어요. 안정환 마스터의 거침없는 심사평도 화제를 모았어요.",
+"news": [
+{
+"t": "현역vs비현역 대격돌… 시작 전부터 치열한 ‘미스터트롯4’",
+"u": "https://www.chosun.com/culture-life/culture_general/2026/12/15/5CODLPO57ZGLLP62XUAV63OV5A/",
+"s": "조선일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdxFUJfAB9dsnPIFQbGqzzX3a34RVNFd5Z6e8kRTKTx-FyjGs2NBIgBazjTDo"
+},
+{
+"t": "미스터트롯4 \"임영웅·안성훈·김용빈 이을 육각형 인재 찾는다\"",
+"u": "https://www.yna.co.kr/view/AKR20261214091400005",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGtY24peQccw3JM4VqzwbmjWQ0afz0O1AgzAs7Ho2iUlpbd-XuG4XxU-bDiPE"
+},
+{
+"t": "\"시청자 마음 사로잡을 참가자 찾겠다\"…황신혜, '미스터트롯4' 마스터",
+"u": "https://www.etnews.com/20261215000051",
+"s": "전자신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiE-nO8MarC8x36nn-8Eoe8bMemh7TKoE-i9oh4G6nms1TnQTLJfA3yQRYlp0"
 }
 ]
 },
@@ -1626,6 +1688,25 @@
 "u": "https://www.yna.co.kr/view/RPR20261215000900353",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKHigSHEqK0IDHVADOzvpxAqNy5gf5C9WRf9poJ-mKaWj0T1g0-c1EfLeQ-Uc"
+}
+]
+},
+{
+"kw": "듄3",
+"best": 3,
+"first": "13:46",
+"last": "13:46",
+"sec": "연예",
+"why": "듄3와 둠스데이 사전 예매액이 1억 달러를 돌파하며 동시 개봉 기대감을 높였대요.",
+"ev": "신상",
+"topic": "듄3 사전 예매액 돌파",
+"story": "올해 할리우드 기대작인 어벤져스: 둠스데이와 듄: 파트3(듄3)의 사전 예매액이 1억 달러를 돌파했어요. 두 작품이 동시 개봉하면서 극장가 기대감을 높이고 있어요. 첫 주말 세계 흥행 1조 3000억 원이 전망돼요.",
+"news": [
+{
+"t": "'듄3'-'둠스데이' 동시개봉 극장가 기대…\"주말새 1.3조원 예상\"",
+"u": "https://www.yna.co.kr/view/AKR20261215021000075",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvvAzNdXIogiq3CYCTaRi_4bOeOEjZB9LlohEPvT7kVXlgSB3Y5q1KwgmnnQo"
 }
 ]
 },
@@ -1910,6 +1991,37 @@
 ]
 },
 {
+"kw": "돔 경기장",
+"best": 4,
+"first": "13:46",
+"last": "13:46",
+"sec": "사회",
+"why": "달서구가 두류공원 돔구장 유치를 기원하며 SNS 홍보에 나섰대요.",
+"ev": "",
+"topic": "달서구 두류공원 돔구장 유치",
+"story": "대구 달서구가 문화체육관광부가 추진하는 스포츠·공연 복합형 돔구장의 두류공원 유치를 기원하고 있어요. 달서구는 이를 위해 SNS 홍보 영상을 제작했어요.",
+"news": [
+{
+"t": "[대구소식] 달서구, 두류공원 돔구장 유치 기원 SNS 홍보",
+"u": "https://www.yna.co.kr/view/AKR20261215082000053",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3CTPOcaJOEnPIVIUUWPlcn1ceL5qyeby2StO7aANGkfN3l7h3U7BVELf6CGA"
+},
+{
+"t": "[패트롤] 광명시-군포시-부천시-시흥시-안양시",
+"u": "https://m.ekn.kr/view.php?key=20261215028513349",
+"s": "에너지경제신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZVNxeHTraRlLoSm94IXdKt-WlL1Mf-JxclXP5UE0TMC608v6q7yudH8G1z9g"
+},
+{
+"t": "쇼핑몰 갖춘 돔, 콘서트장 품은 축구장…북항 돔이 갈 길",
+"u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261214.22008004253",
+"s": "국제신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5cvs7ynBNoUe_fy0iSC3_j8dHOVqQzRItIELoZ7XQOktJQbonEAVMc4oVj0M"
+}
+]
+},
+{
 "kw": "뉴스",
 "best": 5,
 "first": "00:01",
@@ -2165,6 +2277,31 @@
 ]
 },
 {
+"kw": "박동원",
+"best": 5,
+"first": "13:46",
+"last": "13:46",
+"sec": "스포츠",
+"why": "양의지와 김태군의 잔류로 좁아진 FA 포수 시장에서 박동원의 적정가와 거취가 주목받고 있대요.",
+"ev": "이적",
+"topic": "박동원 FA 포수 거취 관심",
+"story": "양의지와 김태군이 원소속팀에 잔류하면서 FA 포수 시장이 좁아졌어요. 홍창기가 KIA 타이거즈로 떠난 LG에 남은 내부 FA 박동원의 거취가 주목받고 있어요.",
+"news": [
+{
+"t": "'39세 양의지 55억·37세 김태군 25억' 36세 박동원 얼마가 적정가인가... 홍창기 떠난 LG도 느긋할 수 없다",
+"u": "https://www.mt.co.kr/sports/2026/12/14/2026121414513836850",
+"s": "머니투데이",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtHChJCBnwFGon9JiKmV3OYlnfuapdqjl54DCLBJ5spm9xXpAD3YNogR4NKf0"
+},
+{
+"t": "양의지·김태군은 잔류…좁아진 FA 포수 시장, 박동원·최재훈의 거취는",
+"u": "https://www.news1.kr/sports/baseball/6385017",
+"s": "뉴스1",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScA6u0plccjCblhvUtVRpPWnYoj3WYYzvBr-4zknHQyJQpm0GtBKeXTu2CSvs"
+}
+]
+},
+{
 "kw": "내포신도시",
 "best": 6,
 "first": "00:01",
@@ -2284,6 +2421,25 @@
 ]
 },
 {
+"kw": "카를로스 알카라스",
+"best": 6,
+"first": "13:46",
+"last": "13:46",
+"sec": "스포츠",
+"why": "시너보다 알카라스와 경기하는 게 낫다며 백핸드 높은 쪽이 공략 포인트로 꼽혔대요.",
+"ev": "",
+"topic": "카를로스 알카라스 경기 분석",
+"story": "홀거 루네가 시너보다 알카라스와 경기하는 게 낫다고 밝혔어요. 알카라스의 백핸드 높은 쪽이 공략 포인트로 꼽혔어요.",
+"news": [
+{
+"t": "“시너보다 알카라스와 경기하는 게 낫다”…홀거 루네 “알카라스 백핸드 높은 쪽이 공략 포인트”",
+"u": "https://www.tennis.co.kr/news/articleView.html?idxno=54491",
+"s": "테니스코리아",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0Ph8ejzrKrBNU9rph9w9Gg-TCtElxhqkfJxqNEaVNK5hKUsXsHghYecaaEPY"
+}
+]
+},
+{
 "kw": "ai 버블",
 "best": 7,
 "first": "00:01",
@@ -2330,6 +2486,31 @@
 "u": "https://m.ytn.co.kr/news_view.php?key=202612150059100086&s_mcd=0104",
 "s": "YTN",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWHxZM7bJQD4x48VcTOfnN7BwFw1XBnYsgLgXedXFDxFOhpLawm4LHjLS7Hq4"
+}
+]
+},
+{
+"kw": "부산 kcc 이지스",
+"best": 7,
+"first": "13:46",
+"last": "13:46",
+"sec": "스포츠",
+"why": "허훈이 부산 KCC의 반등을 이끌며 6시즌 만에 프로농구 라운드 MVP를 수상했대요.",
+"ev": "우승",
+"topic": "부산 KCC 허훈 라운드 MVP",
+"story": "남자 프로농구 부산 KCC의 가드 허훈이 2026-2027 KCC 프로농구 2라운드 MVP로 선정됐어요. 허훈은 무려 6시즌 만에 라운드 최우수선수 타이틀을 되찾았어요. 탁월한 경기 조율 능력으로 팀의 반등을 이끌었어요.",
+"news": [
+{
+"t": "'무려 6시즌 만에 수상' KCC 허훈, KT 배스 제치고 KBL 2R MVP 선정",
+"u": "https://www.mt.co.kr/sports/2026/12/14/2026121413380519079",
+"s": "머니투데이",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKgWdsqR1pKpAu6DS2X88RkUKAxP9zme81Z265AOKbAMKAgK2tKckEPBJx_Vw"
+},
+{
+"t": "허훈, 6시즌 만에 라운드 MVP 탈환…부산 KCC 반등 이끈 ‘코트 사령관’",
+"u": "https://www.segye.com/newsView/20261214512980",
+"s": "세계일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTveVHRenPGBirL59OmbZMPkUIPH33LCSxYNWB6g6CYGj1CUaCUEy3jhFUsDPw"
 }
 ]
 },
@@ -2392,6 +2573,31 @@
 "u": "https://www.news1.kr/world/international-economy/6386683",
 "s": "뉴스1",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZKVwjpeRMUwSfGZ7fLO7p76g0VP4oglSWT--n__m84bCzK0XE0kK8r7XIXsU"
+}
+]
+},
+{
+"kw": "마우리시오 포체티노",
+"best": 8,
+"first": "13:46",
+"last": "13:46",
+"sec": "스포츠",
+"why": "맨유가 최악의 성적을 기록하며 강등 이야기가 나오자 포체티노가 깜짝 발언을 했대요.",
+"ev": "",
+"topic": "포체티노 맨유 강등 위기 언급",
+"story": "맨체스터 유나이티드가 최하위 팀에도 지며 19위로 내려앉았어요. 강등 이야기가 나오자 포체티노 감독은 우리가 더 많은 기회를 만들었지만 결정력이 부족했다고 밝혔어요.",
+"news": [
+{
+"t": "\"경기를 치를수록 강등 이야기가…\" 기자의 돌직구 질문에 포체티노가 밝힌 속내",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891711",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPIG3cO7B6iyp-qx87jIQ0zP8a2OJFwILTJsq08mMx2Wq6gu-6dsoijBbZltA"
+},
+{
+"t": "맨유, 꼴찌 팀에도 졌다! 95년 만의 최악 성적...\"놀라지 않았다\" 포체티노 깜짝 발언→\"이것도 지면 대체 언제 이겨?\" 英 언론 일침",
+"u": "https://www.chosun.com/sports/world-football/2026/12/14/HBSWMMRTGVSTMM3DMFQWMYZWGY/",
+"s": "조선일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSzpRnOi3TVfBmFGNuQEXVziYXLEv8y2KKzC54JJAQKO18I1QQUcoICB340ous"
 }
 ]
 },
