@@ -15,7 +15,7 @@ YT = "https://www.googleapis.com/youtube/v3/"
 ROOT = Path(__file__).parent / "docs" / "trend"
 DATA, SHORTS, REL, LIVE, LREL = (ROOT / "data.json", ROOT / "shorts.json", ROOT / "rel.json",
                                  ROOT / "live.json", ROOT / "lrel.json")
-RELN = int(os.environ.get("RELN", "25"))        # 하루 2번 × 25 × 100점 = 5,000점
+RELN = int(os.environ.get("RELN", "4"))         # 한 번에 찾는 말 수(15분마다 4개 = 400점). 하루 총량은 아래 장부(CAP)로 막음
 LIVE_DAY = 30                                   # 실검 영상 검색 하루 최대 30번 = 3,000점 (+ trend_words 800점 → 하루 8,800 / 10,000)
 # 12/15 사장님: 쇼츠에 '장례식 유행어'·'정향물 간'·'턱 짧은 얼굴' 같은 게 섞임 → 제목에 이런 말 있으면 뺌
 SH_BAN = re.compile(r"장례|사망|숨진|부고|빈소|간이|간 건강|질환|질병|암 |증상|병원|의사|한의사|약사|영양제|다이어트|살 빠|뱃살|"
@@ -25,7 +25,35 @@ KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
 
 
+# 12/15 사장님 "데이터를 더 빨리 많이 받아올수 있으면" → 하루 한도(10,000점, 미국 서부 자정 = 한국 17시 초기화)를
+# 장부(ytq.json)에 적어가며 남는 만큼 말 영상 찾기에 씀. trend_words 몫 1,000점은 늘 남겨 둠.
+QF = ROOT / "ytq.json"
+CAP = 9000
+PT = timezone(timedelta(hours=-8))
+
+
+def qday():
+    return datetime.now(PT).strftime("%Y-%m-%d")
+
+
+def qload():
+    try:
+        q = json.loads(QF.read_text(encoding="utf-8"))
+    except Exception:
+        q = {}
+    return q if q.get("d") == qday() else {"d": qday(), "used": 0, "live": 0}
+
+
+def qsave(q):
+    QF.write_text(json.dumps(q), encoding="utf-8")
+
+
+Q = qload()
+
+
 def get(path, **q):
+    Q["used"] = Q.get("used", 0) + (100 if path == "search" else 1)
+    qsave(Q)
     q["key"] = KEY
     with urllib.request.urlopen(YT + path + "?" + urllib.parse.urlencode(q), timeout=20) as r:
         return json.load(r)
@@ -113,11 +141,17 @@ def related():
     order = {"hot": 0, "rising": 1, "steady": 2, "fading": 3}
     gone = (NOW - timedelta(days=60)).strftime("%Y-%m-%d")
     # 12/15 사장님 "과거 데이터 다 영상 가져와야해서 시간도 많이" → 화면에 '지금' 보이는 말만(지난 유행 950개 중 735개는 안 찾음)
-    vis = [i for i in d if i.get("status") == "steady" or (i.get("status") != "fading" and (i.get("seen") or "") >= gone)]
-    todo = [i for i in vis if i["id"] not in rel or rel[i["id"]].get("at", "") < old]
-    todo.sort(key=lambda i: (i["id"] in rel, order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
+    # 12/15 사장님 "최신 데이터 부터 채우되, 과거 데이터도 다 영상 참조 넣으면 좋을것 같아. 우선순위는 좀 뒤로" →
+    # 화면에 '지금' 보이는 말 먼저(최근 순) → 그다음 지난 유행도 최근 것부터 전부
+    vis = lambda i: i.get("status") == "steady" or (i.get("status") != "fading" and (i.get("seen") or "") >= gone)
+    todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old]
+    todo.sort(key=lambda i: (i["id"] in rel, not vis(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
+    reserve = max(0, LIVE_DAY - Q.get("live", 0)) * 100   # 실검 영상 몫은 남겨 둠
     for it in todo[:RELN]:
+        if Q.get("used", 0) + 100 > CAP - reserve:
+            print("오늘 유튜브 한도 다 씀", Q)
+            break
         name = re.sub(r"\s*\(.*?\)", "", re.sub(r"[○]+", "", it["name"])).strip() or it["name"]   # '호프 (나홍진 감독)' → '호프'로 찾고 맞춤
         _, paren = ctx_words(it)
         if not ("(" in it["name"] or len(norm(name)) <= 2 or it.get("amb")):
@@ -148,14 +182,14 @@ def live_rel():
     why = lv.get("why") or {}
     lr = json.loads(LREL.read_text(encoding="utf-8")) if LREL.exists() else {}
     today = NOW.strftime("%Y-%m-%d")
-    cnt = lr.pop("_n", {})
-    n = cnt.get(today, 0)
+    lr.pop("_n", None)
+    n = Q.get("live", 0)
     keep_from = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
     lr = {k: v for k, v in lr.items() if v.get("at", "") >= keep_from}     # 사흘 지난 실검은 지움
     after = (NOW - timedelta(days=7)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for x in (lv.get("items") or [])[:10]:
         kw = x.get("kw") or ""
-        if not kw or kw in lr or n >= LIVE_DAY:
+        if not kw or kw in lr or n >= LIVE_DAY or Q.get("used", 0) + 100 > CAP:
             continue
         w = why.get(kw) or {}
         if w.get("by") != "AI" and w.get("ai"):      # 사이트에서 빼는 검색어(검사 떨어진 것)는 안 찾음
@@ -171,6 +205,8 @@ def live_rel():
             print("실검 영상 검색 멈춤", e.code)
             break
         n += 1
+        Q["live"] = n
+        qsave(Q)
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
         keys = [norm(kw)]
@@ -178,7 +214,6 @@ def live_rel():
                 and all(k in norm(v["t"]) for k in keys)]   # 제목에 검색어가 정말 있는 영상만
         good.sort(key=lambda v: v["n"], reverse=True)
         lr[kw] = {"at": today, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:3]]}
-    lr["_n"] = {today: n}
     LREL.write_text(json.dumps(lr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"실검 영상 오늘 검색 {n}/{LIVE_DAY} · 영상 있는 실검 {sum(1 for k, v in lr.items() if k != '_n' and v.get('v'))}")
 
@@ -186,11 +221,13 @@ def live_rel():
 if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
-    if sys.argv[1:] == ["live"]:
-        try:
-            live_rel()
-        except Exception as e:
-            print("live_rel 실패", type(e).__name__, e)
+    if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
+        for f in (live_rel, related):
+            try:
+                f()
+            except Exception as e:
+                print(f.__name__, "실패", type(e).__name__, e)
+        print("오늘 유튜브 사용", Q)
         sys.exit(0)
     for f in (shorts, related):
         try:
