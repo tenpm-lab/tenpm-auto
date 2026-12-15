@@ -313,7 +313,7 @@ def yt_items():
     출처 이름은 '유튜브·채널명' 이라 여러 채널에서 같은 말이 나오면 '출처 2곳 이상'이 됨."""
     if not YT_KEY:
         return []
-    out, seen = [], set()
+    out, seen, sids = [], set(), []
 
     def add(sn, vid):
         t = (sn.get("title") or "").strip()
@@ -330,12 +330,13 @@ def yt_items():
             r = yt_get("search", part="snippet", q=q + " #shorts", type="video", order="viewCount", regionCode="KR",
                        relevanceLanguage="ko", publishedAfter=after, maxResults=25)
             for v in r.get("items", []):
+                sids.append((v.get("id") or {}).get("videoId"))
                 add(v.get("snippet") or {}, (v.get("id") or {}).get("videoId"))
     except Exception as e:
         print("유튜브 실패", type(e).__name__)
     print("유튜브 영상", len(out))
     try:   # 12/15 trend_yt.py 가 '지금 뜨는 쇼츠' 칸에 다시 씀(검색 비용 0)
-        Path("/tmp/yt_shorts.json").write_text(json.dumps([a["u"].rsplit("/", 1)[-1] for a in out]), encoding="utf-8")
+        Path("/tmp/yt_shorts.json").write_text(json.dumps([i for i in sids if i]), encoding="utf-8")
     except Exception:
         pass
     return out

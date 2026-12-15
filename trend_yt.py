@@ -75,7 +75,7 @@ def related():
     todo.sort(key=lambda i: (i["id"] in rel, order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     for it in todo[:RELN]:
-        name = re.sub(r"[○]+", "", it["name"]).strip()
+        name = re.sub(r"\s*\(.*?\)", "", re.sub(r"[○]+", "", it["name"])).strip() or it["name"]   # '호프 (나홍진 감독)' → '호프'로 찾고 맞춤
         q = name if len(norm(name)) >= 3 else name + " " + ("챌린지" if "챌린지" in it["name"] else "뜻")
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
@@ -85,7 +85,7 @@ def related():
             break
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
-        keys = [norm(x) for x in [name] + list(it.get("aka") or []) if len(norm(x)) >= 2]
+        keys = [norm(x) for x in [name, it["name"]] + list(it.get("aka") or []) if len(norm(x)) >= 2]
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and any(k in norm(v["t"]) for k in keys)]
         good.sort(key=lambda v: v["n"], reverse=True)
         rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:3]]}

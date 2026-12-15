@@ -568,9 +568,9 @@ let REL=null;
 async function loadRel(id){const box=$("#rv");if(!box)return;box.dataset.id=id;
   try{if(!REL)REL=await (await fetch("rel.json?v="+TODAY)).json()}catch(e){REL={}}
   const r=(REL[id]||{}).v||[];if(!r.length||box.dataset.id!==id)return;
-  box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;box.hidden=false}
+  box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;box.hidden=false}
 async function drawShorts(){try{const d=await (await fetch("shorts.json?v="+Date.now())).json(),it=(d.items||[]).slice(0,18);if(!it.length)return;
-  $("#ysc").innerHTML=it.map(v=>`<a class="sh" href="https://www.youtube.com/shorts/${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy"><span class="vw">${VN(v.n)}회</span></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)}</div></a>`).join("");
+  $("#ysc").innerHTML=it.map(v=>`<a class="sh" href="https://www.youtube.com/shorts/${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><span class="vw">${VN(v.n)}회</span></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)}</div></a>`).join("");
   $("#ysw").textContent="최근 일주일 · 조회수 순";$("#shorts").hidden=false}catch(e){}}
 /* 12/11 사장님 "응 1번 하자. 근데 너무 지저분해 보이지 않게.." → 말 창에 '이 말 알았어?' 한 줄. 누르면 아는 사람 비율, 나이대 고르면 세대별 */
 const AGEL={"10":"10대","20":"20대","30":"30대","40":"40대+"};
