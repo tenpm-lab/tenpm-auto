@@ -363,7 +363,7 @@ const W=k=>(LIVE&&LIVE.why&&LIVE.why[k])||{};
 /* 12/10 사장님(동기들) "사진이 안보여서 낚시성이 부족" → 구글 트렌드 기사 사진(작은 것) 먼저, 없으면 기사 대표 사진 */
 const SECI={"연예":"🎤","스포츠":"⚽","정치":"🏛️","경제":"💰","사회":"📰","IT":"💻","생활":"🏠"};
 const PIC=(x,big)=>{const n=(x.news||[]).find(n=>n.p),f=W(x.kw).fi||{};return big?(W(x.kw).img||(n&&n.p)||W(x.kw).p||f.u||""):((n&&n.p)||W(x.kw).p||W(x.kw).img||f.s||f.u||"")};
-function heroFit(i){const b=i.parentNode,r=i.naturalWidth/i.naturalHeight,br=b.clientWidth/Math.max(1,b.clientHeight);if(i.naturalWidth>=b.clientWidth*.8&&r>=br*.75)i.classList.add("fill")}
+function heroFit(i){const b=i.parentNode,r=i.naturalWidth/i.naturalHeight,br=b.clientWidth/Math.max(1,b.clientHeight);if(i.naturalWidth>=b.clientWidth*.8&&r>=1.2)i.classList.add("fill")}
 const PCAP=x=>{const w=W(x.kw),f=w.fi,n=(x.news||[]).find(n=>n.p);if(w.img)return w.imgs||"";if(n)return n.s||"";if(w.p)return "";if(f&&f.u)return [f.by,f.lic].filter(Boolean).join(" · ")||"무료 사진";return ""};
 const IMG=(u,c)=>u?(c==="hero"?`<span class="hero"><img class="hb" src="${esc(u)}" alt="" aria-hidden="true" referrerpolicy="no-referrer"><img class="hf" src="${esc(u)}" alt="" referrerpolicy="no-referrer" onload="heroFit(this)" onerror="this.parentNode.remove()"></span>`:`<span class="${c}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></span>`):"";
 let SEC="전체";
