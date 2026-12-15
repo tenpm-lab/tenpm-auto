@@ -206,7 +206,11 @@ def main():
         try:
             vids = search(menu)
         except urllib.error.HTTPError as e:
-            print(f"유튜브 한도/오류 {e.code} → 오늘은 여기까지")
+            try:
+                why = json.loads(e.read()).get("error", {}).get("message", "")[:200]
+            except Exception:
+                why = ""
+            print(f"유튜브 한도/오류 {e.code} {why} → 오늘은 여기까지")
             break
         recs = extract(menu, vids) if vids else {}
         keep = []
