@@ -128,11 +128,13 @@ def model():
 PROMPT = """너는 레시피 정리 담당이야. 유튜브 요리 영상의 제목과 설명란을 보고 재료와 만드는 순서를 뽑아.
 - 설명란에 적힌 재료만. 설명란에 없는 재료는 절대 넣지 마. 양(분량)도 적혀 있을 때만.
 - 재료 이름은 흔한 이름으로(예: 대파, 양파, 돼지고기 앞다리살, 진간장). 양념도 재료로 넣어.
+- 재료마다 r: 1=필수(빼면 이 요리가 안 됨), 0=선택(토핑·취향·대체 가능, 설명란에 '선택'·'생략 가능'·'취향껏'이면 0).
+- 재료마다 b: 1=집에 늘 있는 기본 양념(소금·후추·설탕·식용유·참기름·간장·다진마늘·물 등), 아니면 0.
 - steps: 설명란에 순서가 있으면 너의 말로 아주 짧게 3~7단계(한 단계 30자 이내, 원문 문장을 그대로 베끼지 마). 순서가 없으면 [].
 - 설명란에 재료가 3개 미만이면 ok:false.
 - servings(몇 인분), minutes(걸리는 시간)는 적혀 있을 때만 숫자, 없으면 null.
 - level: 재료 수·단계로 판단해 1(아주 쉬움)~3(손 많이 감).
-JSON 배열로만 답해: [{"vid":"영상 id","ok":true,"ing":[{"n":"재료","q":"양 또는 빈칸"}],"steps":["..."],"servings":null,"minutes":null,"level":1}]"""
+JSON 배열로만 답해: [{"vid":"영상 id","ok":true,"ing":[{"n":"재료","q":"양 또는 빈칸","r":1,"b":0}],"steps":["..."],"servings":null,"minutes":null,"level":1}]"""
 
 
 def extract(menu, vids):
@@ -160,11 +162,11 @@ def extract(menu, vids):
     return {}
 
 
-STEP_PROMPT = """이 요리 영상을 보고 만드는 순서를 정리해.
-- 3~8단계, 한 단계 35자 이내. 너의 말로 짧게(영상 속 말을 그대로 옮기지 마).
-- 영상에 실제로 나온 것만. 불 세기·시간이 나오면 넣어.
-- 재료 목록 참고: {ing}
-JSON으로만 답해: {{"steps":["..."]}}"""
+STEP_PROMPT = """이 요리 영상을 보고 정리해.
+1) steps: 만드는 순서 3~8단계, 한 단계 35자 이내. 너의 말로 짧게(영상 속 말을 그대로 옮기지 마). 영상에 실제로 나온 것만. 불 세기·시간이 나오면 넣어. 단계 앞에 번호는 붙이지 마.
+2) qty: 아래 재료 중 양이 빈 것만, 영상에서 말하거나 화면에 나온 양(예: 1큰술, 200g, 반 개). 안 나오면 넣지 마.
+재료: {ing}
+JSON으로만 답해: {{"steps":["..."],"qty":{{"재료이름":"양"}}}}"""
 VIDEO_MAX = int(os.environ.get("VIDEO_MAX", "40"))   # 제미나이 무료 영상 한도(하루 몇 시간) 안에서
 
 
@@ -178,8 +180,12 @@ def video_steps(vid, ing):
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
             j = json.loads(r.read())
-        steps = json.loads(re.search(r"\{.*\}", j["candidates"][0]["content"]["parts"][0]["text"], re.S).group(0)).get("steps") or []
-        steps = [re.sub(r"\s+", " ", str(x)).strip()[:45] for x in steps if str(x).strip()][:8]
+        o = json.loads(re.search(r"\{.*\}", j["candidates"][0]["content"]["parts"][0]["text"], re.S).group(0))
+        steps = [re.sub(r"^\s*\d+[.)]\s*", "", re.sub(r"\s+", " ", str(x))).strip()[:45] for x in (o.get("steps") or []) if str(x).strip()][:8]
+        qty = {str(k): str(v).strip()[:20] for k, v in (o.get("qty") or {}).items() if str(v).strip()}
+        for x in ing:
+            if not x.get("q") and qty.get(x["n"]):
+                x["q"], x["qv"] = qty[x["n"]], 1   # qv = 영상에서 본 양
         return steps if len(steps) >= 3 else None
     except urllib.error.HTTPError as e:
         try:
@@ -199,7 +205,7 @@ def fill_steps():
     for p in DATA.glob("*.json"):
         d = json.loads(p.read_text(encoding="utf-8"))
         for r in d["recipes"]:
-            if not r.get("steps") and not r.get("vt"):
+            if not r.get("vt") and (not r.get("steps") or any(not x.get("q") for x in r["ing"])):
                 rows.append((r["score"], p, r["id"]))
     rows.sort(key=lambda x: -x[0])
     done = 0
@@ -214,7 +220,7 @@ def fill_steps():
             time.sleep(10)
             continue
         r["vt"] = 1   # 한 번 시도함
-        if st:
+        if st and not r.get("steps"):
             r["steps"], r["sv"] = st, 1   # sv = 영상 보고 정리
             done += 1
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -238,10 +244,10 @@ def check(rec, desc):
         core = norm(re.sub(r"\(.*?\)", "", n))
         # 이름 전체 또는 앞 두 글자 이상이 설명란에 있어야 인정 (예: '돼지고기 앞다리살' → '돼지고기')
         if core and (core in d or any(norm(w) in d for w in n.split() if len(norm(w)) >= 2)):
-            ing.append({"n": n, "q": str(x.get("q", "")).strip()[:20]})
+            ing.append({"n": n, "q": str(x.get("q", "")).strip()[:20], "r": 0 if x.get("r") == 0 else 1, "b": 1 if x.get("b") == 1 else 0})
     if len(ing) < 3:
         return None
-    steps = [re.sub(r"\s+", " ", str(s)).strip()[:40] for s in (rec.get("steps") or []) if str(s).strip()][:7]
+    steps = [re.sub(r"^\s*\d+[.)]\s*", "", re.sub(r"\s+", " ", str(s))).strip()[:45] for s in (rec.get("steps") or []) if str(s).strip()][:7]
     return {"ing": ing, "steps": steps, "servings": rec.get("servings") if isinstance(rec.get("servings"), (int, float)) else None,
             "minutes": rec.get("minutes") if isinstance(rec.get("minutes"), (int, float)) else None,
             "level": rec.get("level") if rec.get("level") in (1, 2, 3) else 2}
@@ -261,6 +267,10 @@ def main():
         sys.exit("키 없음: RECIPE_YOUTUBE_KEY / RECIPE_GEMINI_KEY")
     DATA.mkdir(exist_ok=True)
     st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"done": [], "empty": []}
+    redo = [json.loads(p.read_text(encoding="utf-8"))["menu"] for p in DATA.glob("*.json")
+            if any("r" not in x for r in json.loads(p.read_text(encoding="utf-8"))["recipes"] for x in r["ing"])]
+    for m in redo:   # 12/15 필수·선택 표시가 없던 첫 시험분은 다시 모음
+        st["done"].remove(m) if m in st["done"] else None
     todo = [m for m in menus() if m not in st["done"] and m not in st["empty"]][:MAX_MENUS]
     today = datetime.now(KST).strftime("%Y-%m-%d")
     print(f"오늘 모을 요리 {len(todo)}개 (남은 것 {len([m for m in menus() if m not in st['done']])}개), 모델 {model()}")
