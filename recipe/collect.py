@@ -160,6 +160,66 @@ def extract(menu, vids):
     return {}
 
 
+STEP_PROMPT = """이 요리 영상을 보고 만드는 순서를 정리해.
+- 3~8단계, 한 단계 35자 이내. 너의 말로 짧게(영상 속 말을 그대로 옮기지 마).
+- 영상에 실제로 나온 것만. 불 세기·시간이 나오면 넣어.
+- 재료 목록 참고: {ing}
+JSON으로만 답해: {{"steps":["..."]}}"""
+VIDEO_MAX = int(os.environ.get("VIDEO_MAX", "40"))   # 제미나이 무료 영상 한도(하루 몇 시간) 안에서
+
+
+def video_steps(vid, ing):
+    """12/15 사장님 "만드는 순서가 중요할것 같긴한데" → 설명란에 순서가 없으면 제미나이가 영상을 직접 보고 순서 정리(구글 공식 기능)."""
+    body = {"contents": [{"parts": [{"file_data": {"file_uri": f"https://www.youtube.com/watch?v={vid}"}},
+                                    {"text": STEP_PROMPT.format(ing=", ".join(x["n"] for x in ing))}]}],
+            "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json", "mediaResolution": "MEDIA_RESOLUTION_LOW"}}
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent?key={GEM}",
+                                 data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            j = json.loads(r.read())
+        steps = json.loads(re.search(r"\{.*\}", j["candidates"][0]["content"]["parts"][0]["text"], re.S).group(0)).get("steps") or []
+        steps = [re.sub(r"\s+", " ", str(x)).strip()[:45] for x in steps if str(x).strip()][:8]
+        return steps if len(steps) >= 3 else None
+    except urllib.error.HTTPError as e:
+        try:
+            why = json.loads(e.read()).get("error", {}).get("message", "")[:150]
+        except Exception:
+            why = ""
+        print("  영상 보기 실패", e.code, why)
+        return False if e.code == 429 else None
+    except Exception as e:
+        print("  영상 보기 실패", type(e).__name__)
+        return None
+
+
+def fill_steps():
+    """순서가 빈 레시피 중 점수 높은 것부터, 하루 VIDEO_MAX 개까지 영상으로 채움."""
+    rows = []
+    for p in DATA.glob("*.json"):
+        d = json.loads(p.read_text(encoding="utf-8"))
+        for r in d["recipes"]:
+            if not r.get("steps") and not r.get("vt"):
+                rows.append((r["score"], p, r["id"]))
+    rows.sort(key=lambda x: -x[0])
+    done = 0
+    for _, p, vid in rows[:VIDEO_MAX]:
+        d = json.loads(p.read_text(encoding="utf-8"))
+        r = next(x for x in d["recipes"] if x["id"] == vid)
+        st = video_steps(vid, r["ing"])
+        if st is False:
+            print("영상 한도 → 내일 이어서")
+            break
+        r["vt"] = 1   # 한 번 시도함
+        if st:
+            r["steps"], r["sv"] = st, 1   # sv = 영상 보고 정리
+            done += 1
+        p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+        time.sleep(6)
+    print(f"영상 보고 순서 채움 {done}/{min(len(rows), VIDEO_MAX)} (남은 빈 순서 {max(0, len(rows) - VIDEO_MAX)})")
+    return done
+
+
 def norm(s):
     return re.sub(r"[\s·,()]+", "", s)
 
@@ -238,6 +298,7 @@ def main():
         print(f"[{k}/{len(todo)}] {menu}: 영상 {len(vids)} → 레시피 {len(keep)}")
         STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
         time.sleep(4)   # 제미나이 무료 한도(분당 요청 수) 지키기
+    filled = fill_steps()
     n_rec = sum(len(json.loads(p.read_text(encoding="utf-8"))["recipes"]) for p in DATA.glob("*.json"))
     (ROOT / "status.md").write_text(
         f"# 레시피 수집 현황 ({datetime.now(KST):%m/%d %H:%M})\n\n- 요리 {len(st['done'])}개 · 레시피 {n_rec}개\n"
