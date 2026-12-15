@@ -19,7 +19,7 @@ RELN = int(os.environ.get("RELN", "25"))        # 하루 2번 × 25 × 100점 = 
 LIVE_DAY = 30                                   # 실검 영상 검색 하루 최대 30번 = 3,000점 (+ trend_words 800점 → 하루 8,800 / 10,000)
 # 12/15 사장님: 쇼츠에 '장례식 유행어'·'정향물 간'·'턱 짧은 얼굴' 같은 게 섞임 → 제목에 이런 말 있으면 뺌
 SH_BAN = re.compile(r"장례|사망|숨진|부고|빈소|간이|간 건강|질환|질병|암 |증상|병원|의사|한의사|약사|영양제|다이어트|살 빠|뱃살|"
-                    r"턱|얼굴형|성형|피부|탈모|주식|코인|재테크|부동산|대출|정치|대통령|국회|사고|사건|범죄|19금|노출|섹시|몸매")
+                    r"턱|얼굴형|성형|피부|탈모|주식|코인|재테크|부동산|대출|정치|대통령|국회|사고|사건|범죄|폭행|살해|속보|19금|노출|섹시|몸매")
 HAN = re.compile(r"[가-힣]")
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
@@ -77,7 +77,10 @@ def related():
     rel = json.loads(REL.read_text(encoding="utf-8")) if REL.exists() else {}
     old = (NOW - timedelta(days=29)).strftime("%Y-%m-%d")
     order = {"hot": 0, "rising": 1, "steady": 2, "fading": 3}
-    todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old]
+    gone = (NOW - timedelta(days=60)).strftime("%Y-%m-%d")
+    # 12/15 사장님 "과거 데이터 다 영상 가져와야해서 시간도 많이" → 화면에 '지금' 보이는 말만(지난 유행 950개 중 735개는 안 찾음)
+    vis = [i for i in d if i.get("status") == "steady" or (i.get("status") != "fading" and (i.get("seen") or "") >= gone)]
+    todo = [i for i in vis if i["id"] not in rel or rel[i["id"]].get("at", "") < old]
     todo.sort(key=lambda i: (i["id"] in rel, order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     for it in todo[:RELN]:
@@ -112,7 +115,7 @@ def live_rel():
     n = cnt.get(today, 0)
     keep_from = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
     lr = {k: v for k, v in lr.items() if v.get("at", "") >= keep_from}     # 사흘 지난 실검은 지움
-    after = (NOW - timedelta(days=3)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    after = (NOW - timedelta(days=7)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for x in (lv.get("items") or [])[:10]:
         kw = x.get("kw") or ""
         if not kw or kw in lr or n >= LIVE_DAY:
@@ -120,8 +123,10 @@ def live_rel():
         w = why.get(kw) or {}
         if w.get("by") != "AI" and w.get("ai"):      # 사이트에서 빼는 검색어(검사 떨어진 것)는 안 찾음
             continue
-        topic = (w.get("topic") or kw).strip()
-        q = topic if len(norm(topic)) > len(norm(kw)) else kw
+        if w.get("sec") not in ("연예", "스포츠", "IT", "생활"):   # 정치·사회·경제 실검은 영상이 뉴스 클립뿐 → 안 찾음(한도 아낌)
+            lr[kw] = {"at": today, "v": [], "skip": 1}
+            continue
+        q = kw
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
                     safeSearch="strict", publishedAfter=after, maxResults=10)
@@ -131,7 +136,7 @@ def live_rel():
         n += 1
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
-        keys = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2] or [norm(kw)]
+        keys = [norm(kw)]
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and not SH_BAN.search(v["t"])
                 and all(k in norm(v["t"]) for k in keys)]   # 제목에 검색어가 정말 있는 영상만
         good.sort(key=lambda v: v["n"], reverse=True)
