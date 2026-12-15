@@ -43,6 +43,11 @@ jobs:
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+      - name: 실검 영상 (처음 보는 실검만, 하루 30번까지, 실패해도 계속)
+        continue-on-error: true
+        run: python trend_yt.py live
+        env:
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
       - name: 뚜둥 방문자 숫자 (매시 한 번, 실패해도 계속)
         continue-on-error: true
         run: |
@@ -58,7 +63,7 @@ jobs:
           git add stats/ttudung 2>/dev/null || true
           git add docs/trend/data.json 2>/dev/null || true
           git add docs/trend/candidates.json 2>/dev/null || true
-          git add docs/trend/shorts.json docs/trend/rel.json 2>/dev/null || true
+          git add docs/trend/shorts.json docs/trend/rel.json docs/trend/lrel.json 2>/dev/null || true
           CH=$(git diff --cached --name-only | grep -c 'docs/trend/data.json' || true)
           git diff --cached --quiet && exit 0
           git commit -m "실검판 갱신"

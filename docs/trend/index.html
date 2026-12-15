@@ -218,6 +218,16 @@ body:has(.bg.on) .fab{display:none}
 .rvc .th i{position:absolute;inset:0;margin:auto;width:44px;height:31px;background:rgba(255,0,0,.88);border-radius:6px}
 .rvc .th i::after{content:"";position:absolute;left:17px;top:9px;border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
 .rvc .tt{font-size:14px}
+/* 12/15 사장님 "처음 화면에서 영상이 뜨는게 확실히 좋을것 같긴해" → 실검·요즘·신조어 첫 화면 영상 띠 (누르면 뚜둥 창, 유튜브는 창 안에서) */
+.vb .vc{flex:0 0 232px;scroll-snap-align:start;text-align:left;background:none;border:0;padding:0;cursor:pointer;color:var(--ink);font:inherit;min-width:0}
+.vb .vc .th{position:relative;width:100%!important;height:auto!important;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#d9d7e6}
+.vb .vc img{width:100%;height:100%;object-fit:cover;display:block}
+.vb .vc .th i{position:absolute;inset:0;margin:auto;width:40px;height:28px;background:rgba(255,0,0,.88);border-radius:6px}
+.vb .vc .th i::after{content:"";position:absolute;left:15px;top:8px;border-left:11px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.vb .vc .rk{position:absolute;left:7px;top:7px;background:var(--pink,#FF3D6E);color:#fff;font:800 12px/1 "SUIT",sans-serif;padding:4px 7px;border-radius:8px}
+.vb .vc b{display:block;font:800 15px/1.3 "SUIT",sans-serif;margin-top:7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vb .vc small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;font-size:12.5px;color:var(--mute);margin-top:2px}
+.dv{margin:4px 0 14px}
 .sh .th,.rvc .th{width:100%!important;height:auto!important;flex:none}
 .back{background:#FFF0F4;border-left:4px solid var(--ddeum);border-radius:0 14px 14px 0;padding:12px 16px;margin:6px 0 12px}.back b{display:block;font-size:13px;font-weight:800;color:#c4174a;margin-bottom:4px}.back p{margin:0 0 6px;font-size:15px;line-height:1.6;word-break:keep-all}.back a{font-size:13px;color:var(--mute);text-decoration:underline;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:14px 16px;margin:6px 0 16px}
@@ -302,6 +312,7 @@ body:has(.bg.on) .fab{display:none}
     <a class="loglink" href="log/">지난 날 실검 기록장 →</a>
   </section>
 
+  <section class="yt vb" id="lvid" aria-labelledby="lvh" hidden><div class="yt-h"><h2 id="lvh">실검 영상</h2><small>지금 실검 관련 최신 영상</small></div><div class="ysc" id="lvsc"></div></section>
   <section id="daily" aria-labelledby="dyh"></section>
   <section class="yt" id="shorts" aria-labelledby="ysh" hidden><div class="yt-h"><h2 id="ysh">지금 뜨는 쇼츠</h2><small id="ysw"></small></div><div class="ysc" id="ysc"></div></section>
   </div>
@@ -310,6 +321,7 @@ body:has(.bg.on) .fab{display:none}
   <section aria-labelledby="dh">
     <div class="dict-h"><h2 id="dh">요즘 뜨는 것</h2><div class="sort" role="group" aria-label="정렬"><button data-m="new" aria-pressed="true">인기순</button><button data-m="fresh" aria-pressed="false">새로 뜬 것</button></div></div>
     <div class="tabs" id="tabs" role="toolbar" aria-label="분류"></div>
+    <div class="vb dv" id="dvid" hidden><div class="ysc" id="dvsc"></div></div>
     <ul class="rows" id="rows"></ul>
   </section>
 
@@ -450,9 +462,10 @@ function openLive(i,dx){
   ${mine?`<p class="lede">요즘 탭에 있어요. ${esc(mine.one)}</p><button class="b2" onclick="openItem('${esc(mine.id)}')">뜻 보기</button>`:""}
   ${W(x.kw).story?`<div class="story"><b>30초 정리</b><p>${esc(W(x.kw).story)}</p></div>`:""}
   ${kn2.length?`<div class="src">${kn2.map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener"><span>${esc(clip(n.t))}</span><small>${esc(n.s)}</small></a>`).join("")}</div>`:(W(x.kw).story?"":`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`)}
+  <div class="rv" id="lrv" hidden></div>
   <div class="rxw" id="rxw"><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
   <div class="acts">${SURL(x.kw)?`<button class="b1" onclick="shareLive()">친구한테 보내기</button><a class="b2" href="${SURL(x.kw)}">페이지로 보기</a>`:""}<button class="b2" onclick="closeS()">닫기</button></div>`);
-  loadRx(x.kw);
+  loadRx(x.kw);loadLRel(x.kw);
 }
 /* 12/10 커뮤니티 글은 긁지 않고(약관·명예훼손 위험), 바로가기도 뺌(사장님 "유입을 뺏기잖아") → 뚜둥 안 반응 투표 */
 const RX=[["😮","놀람"],["🤣","웃김"],["😡","화남"],["🤔","글쎄"]];
@@ -503,7 +516,7 @@ function rows(){
   if(kw){h=L.map(it=>rowHTML(it)).join("")}
   else if(MODE==="new"){
     // 12/10 사장님 "TOP 10 아래에서 더보기로 10개씩" — 대세 순서 그대로 쭉, 지난 유행은 맨 뒤로
-    const sc=i=>(i.live?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
+    const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
     const A=[...L].sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||""));
     const mk=SET+"|"+cat,n=Math.min(MORE[mk]||10,A.length);
     h+=`<li class="grp"><b>요즘 대세</b><small>${n<A.length?"TOP "+n:"전체 "+n}</small><em>실검·출처 많은 순</em></li>`;
@@ -532,7 +545,7 @@ function rows(){
       if(G.length>lim)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-st="${st}">${ST[st]} ${G.length-lim}개 더 보기</button></li>`;
     }
   }
-  $("#rows").innerHTML=h;
+  $("#rows").innerHTML=h;drawDVid();
   $("#rows").querySelectorAll("li[data-id]").forEach(li=>{const go=()=>openItem(li.dataset.id);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
   $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{if(b.dataset.mk){MORE[b.dataset.mk]=(MORE[b.dataset.mk]||10)+10}else OPEN[b.dataset.st]=1;rows()});
   $("#rows").querySelectorAll(".fh").forEach(b=>b.onclick=()=>{OPEN[b.dataset.k]=!OPEN[b.dataset.k];rows()});
@@ -572,9 +585,26 @@ const VN=n=>n>=1e8?(n/1e8).toFixed(n<1e9?1:0).replace(/\.0$/,"")+"억":n>=1e4?(n
 const YIMG=v=>`https://i.ytimg.com/vi/${encodeURIComponent(v)}/hqdefault.jpg`;
 let REL=null;
 async function loadRel(id){const box=$("#rv");if(!box)return;box.dataset.id=id;
-  try{if(!REL)REL=await (await fetch("rel.json?v="+TODAY)).json()}catch(e){REL={}}
+  await getRel();
   const r=(REL[id]||{}).v||[];if(!r.length||box.dataset.id!==id)return;
   box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;box.hidden=false}
+let LREL=null;
+const RVH=r=>`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;
+async function getLRel(){if(!LREL){try{LREL=await (await fetch("lrel.json?v="+Date.now())).json()}catch(e){LREL={}}}return LREL}
+async function getRel(){if(!REL){try{REL=await (await fetch("rel.json?v="+TODAY)).json()}catch(e){REL={}}}return REL}
+async function loadLRel(kw){const box=$("#lrv");if(!box)return;box.dataset.kw=kw;const r=((await getLRel())[kw]||{}).v||[];
+  if(!r.length||box.dataset.kw!==kw)return;box.innerHTML=RVH(r);box.hidden=false}
+const VC=(v,title,sub,rk,on)=>`<button class="vc" ${on}><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i>${rk?`<span class="rk">${rk}위</span>`:""}</div><b>${esc(title)}</b><small>${esc(sub)}</small></button>`;
+async function drawLVid(){try{if(!LIVE||!LIVE.items)return;const lr=await getLRel();const BAD=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1;
+  const cs=[];LIVE.items.filter(x=>!BAD(x.kw)).slice(0,10).forEach((x,k)=>{const v=((lr[x.kw]||{}).v||[])[0];if(v)cs.push(VC(v,W(x.kw).topic||x.kw,v.t,k+1,`data-kw="${esc(x.kw)}"`))});
+  if(cs.length<2)return;$("#lvsc").innerHTML=cs.join("");$("#lvid").hidden=false;
+  $("#lvsc").querySelectorAll(".vc").forEach(b=>b.onclick=()=>{const i=LIVE.items.findIndex(x=>x.kw===b.dataset.kw);if(i>=0)openLive(i)})}catch(e){}}
+async function drawDVid(){const box=$("#dvid");if(!box)return;if(kw){box.hidden=true;return}const rel=await getRel();
+  const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
+  const L=D.filter(i=>inSet(i)&&(cat==="전체"||LBL(i)===cat)&&eff(i)!=="fading"&&((rel[i.id]||{}).v||[]).length).sort((a,b)=>sc(b)-sc(a)).slice(0,12);
+  if(L.length<2){box.hidden=true;return}
+  $("#dvsc").innerHTML=L.map(i=>VC(rel[i.id].v[0],i.name,i.one||"",0,`data-id="${esc(i.id)}"`)).join("");box.hidden=false;
+  $("#dvsc").querySelectorAll(".vc").forEach(b=>b.onclick=()=>openItem(b.dataset.id))}
 async function drawShorts(){try{const d=await (await fetch("shorts.json?v="+Date.now())).json(),it=(d.items||[]).slice(0,18);if(!it.length)return;
   $("#ysc").innerHTML=it.map(v=>`<a class="sh" href="https://www.youtube.com/shorts/${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><span class="vw">${VN(v.n)}회</span></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)}</div></a>`).join("");
   $("#ysw").textContent="최근 일주일 · 조회수 순";$("#shorts").hidden=false}catch(e){}}
@@ -952,9 +982,10 @@ Promise.all([
   d.items.forEach(i=>i.s0=i.status);D=d.items;LIVE=l;
   const H=(l&&l.date===TODAY&&l.hits)||{};
   /* 12/15 사장님 "우 to the 영 to the 우 가 갑자기 왜떳지? 엄청 옜날건데? … 다시 떠오른 이유도 명시가 되야할듯?" → 옛 항목이 실검에 오르면 '다시 뜸' + 그 실검의 '왜 떴냐면' */
-  D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if(it.status==="fading"||ago(it.seen)>60)it.back=1;if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
+  /* 12/15 사장님 "우 투더영 투더 우도 사실 별 이슈가 없었던데" (멜라니아가 오찬에서 언급해 실검) → 옛 말은 '다시 뜸' 표시·창 안 상자만, 순위·상태는 안 올림 */
+  D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if(it.status==="fading"||ago(it.seen)>60){it.back=1;return}if((it.seen||"")<TODAY)it.seen=TODAY}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();drawShorts();if(LIVE){loadRxTop();drawBrief()}
+  drawBoard();drawCTA();tabs();rows();drawShorts();drawLVid();if(LIVE){loadRxTop();drawBrief()}
   const LOADHASH=location.hash;
   const sp=new URLSearchParams(location.search);{const u=new URLSearchParams(location.search);["c","n","d","q"].forEach(k=>u.delete(k));const h0=location.hash,clean=location.pathname+(u.toString()?"?"+u:"")+(h0.startsWith("#t=")?h0:"");history.replaceState(null,"",clean)}
   const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);

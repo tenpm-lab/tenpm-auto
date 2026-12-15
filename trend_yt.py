@@ -13,8 +13,13 @@ from pathlib import Path
 KEY = os.environ.get("YOUTUBE_KEY", "").strip()
 YT = "https://www.googleapis.com/youtube/v3/"
 ROOT = Path(__file__).parent / "docs" / "trend"
-DATA, SHORTS, REL = ROOT / "data.json", ROOT / "shorts.json", ROOT / "rel.json"
-RELN = int(os.environ.get("RELN", "30"))        # 하루 2번 × 30 × 100점 = 6,000점 (키 하루 10,000점 중 trend_words 800점)
+DATA, SHORTS, REL, LIVE, LREL = (ROOT / "data.json", ROOT / "shorts.json", ROOT / "rel.json",
+                                 ROOT / "live.json", ROOT / "lrel.json")
+RELN = int(os.environ.get("RELN", "25"))        # 하루 2번 × 25 × 100점 = 5,000점
+LIVE_DAY = 30                                   # 실검 영상 검색 하루 최대 30번 = 3,000점 (+ trend_words 800점 → 하루 8,800 / 10,000)
+# 12/15 사장님: 쇼츠에 '장례식 유행어'·'정향물 간'·'턱 짧은 얼굴' 같은 게 섞임 → 제목에 이런 말 있으면 뺌
+SH_BAN = re.compile(r"장례|사망|숨진|부고|빈소|간이|간 건강|질환|질병|암 |증상|병원|의사|한의사|약사|영양제|다이어트|살 빠|뱃살|"
+                    r"턱|얼굴형|성형|피부|탈모|주식|코인|재테크|부동산|대출|정치|대통령|국회|사고|사건|범죄|19금|노출|섹시|몸매")
 HAN = re.compile(r"[가-힣]")
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
@@ -54,7 +59,8 @@ def shorts():
         return
     st = stats(list(dict.fromkeys(ids)))
     week = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
-    vs = [v for v in st.values() if v["ok"] and 0 < v["s"] <= 180 and HAN.search(v["t"]) and v["d"] >= week]
+    vs = [v for v in st.values() if v["ok"] and 0 < v["s"] <= 180 and HAN.search(v["t"]) and v["d"] >= week
+          and not SH_BAN.search(v["t"])]
     vs.sort(key=lambda v: v["n"], reverse=True)
     keep = [{k: v[k] for k in ("v", "t", "ch", "d", "n")} for v in vs[:24]]
     if keep:
@@ -95,9 +101,55 @@ def related():
     print(f"관련 영상 이번 {done}개 찾음 · 영상 있는 말 {have}/{len(d)} · 남은 말 {max(0, len(todo) - done)}")
 
 
+def live_rel():
+    """12/15 사장님 "처음 화면에서 영상이 뜨는게 확실히 좋을것 같긴해" → 지금 실검 10개마다 최근 영상 3개.
+    15분마다 돌고, 처음 보는 검색어만 찾음(하루 LIVE_DAY 번까지). docs/trend/lrel.json {검색어: {at, v:[...]}}"""
+    lv = json.loads(LIVE.read_text(encoding="utf-8"))
+    why = lv.get("why") or {}
+    lr = json.loads(LREL.read_text(encoding="utf-8")) if LREL.exists() else {}
+    today = NOW.strftime("%Y-%m-%d")
+    cnt = lr.pop("_n", {})
+    n = cnt.get(today, 0)
+    keep_from = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
+    lr = {k: v for k, v in lr.items() if v.get("at", "") >= keep_from}     # 사흘 지난 실검은 지움
+    after = (NOW - timedelta(days=3)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for x in (lv.get("items") or [])[:10]:
+        kw = x.get("kw") or ""
+        if not kw or kw in lr or n >= LIVE_DAY:
+            continue
+        w = why.get(kw) or {}
+        if w.get("by") != "AI" and w.get("ai"):      # 사이트에서 빼는 검색어(검사 떨어진 것)는 안 찾음
+            continue
+        topic = (w.get("topic") or kw).strip()
+        q = topic if len(norm(topic)) > len(norm(kw)) else kw
+        try:
+            r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
+                    safeSearch="strict", publishedAfter=after, maxResults=10)
+        except urllib.error.HTTPError as e:
+            print("실검 영상 검색 멈춤", e.code)
+            break
+        n += 1
+        ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
+        st = stats([i for i in ids if i]) if any(ids) else {}
+        keys = [norm(t) for t in re.split(r"[\s·]+", kw) if len(norm(t)) >= 2] or [norm(kw)]
+        good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and not SH_BAN.search(v["t"])
+                and all(k in norm(v["t"]) for k in keys)]   # 제목에 검색어가 정말 있는 영상만
+        good.sort(key=lambda v: v["n"], reverse=True)
+        lr[kw] = {"at": today, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:3]]}
+    lr["_n"] = {today: n}
+    LREL.write_text(json.dumps(lr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"실검 영상 오늘 검색 {n}/{LIVE_DAY} · 영상 있는 실검 {sum(1 for k, v in lr.items() if k != '_n' and v.get('v'))}")
+
+
 if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
+    if sys.argv[1:] == ["live"]:
+        try:
+            live_rel()
+        except Exception as e:
+            print("live_rel 실패", type(e).__name__, e)
+        sys.exit(0)
     for f in (shorts, related):
         try:
             f()
