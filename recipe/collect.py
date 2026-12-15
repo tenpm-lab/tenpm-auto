@@ -187,7 +187,7 @@ def video_steps(vid, ing):
         except Exception:
             why = ""
         print("  영상 보기 실패", e.code, why)
-        return False if e.code == 429 else None
+        return False if e.code == 429 else ("retry" if e.code in (500, 503) else None)
     except Exception as e:
         print("  영상 보기 실패", type(e).__name__)
         return None
@@ -210,6 +210,9 @@ def fill_steps():
         if st is False:
             print("영상 한도 → 내일 이어서")
             break
+        if st == "retry":   # 구글 쪽 일시 과부하 → 표시 안 하고 다음에 다시
+            time.sleep(10)
+            continue
         r["vt"] = 1   # 한 번 시도함
         if st:
             r["steps"], r["sv"] = st, 1   # sv = 영상 보고 정리
