@@ -122,6 +122,15 @@ jobs:
           m=$(TZ=Asia/Seoul date +%-M)
           gh workflow run trend_live.yml -R "$GITHUB_REPOSITORY" -f auto=1 && echo "실검판 갱신 요청(15분마다)"
 
+      - name: 레시피 수집 깨우기 (하루 한 번 17:15~17:29, 12/15 레시피 사이트)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          H=$(TZ=Asia/Seoul date +%-H); M=$(TZ=Asia/Seoul date +%-M)
+          if [ "$H" = "17" ] && [ "$M" -ge 15 ] && [ "$M" -lt 30 ]; then gh workflow run recipe.yml -R "$GITHUB_REPOSITORY" && echo "레시피 수집 요청"; fi
+
       - name: 다음 차례 부르기 (12/13 cron-job.org 열쇠 만료로 깨우기가 끊겨서 스스로 이어달리기, 다음 15분 칸 +1분까지 잠)
         if: always()
         continue-on-error: true

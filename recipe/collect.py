@@ -1,0 +1,246 @@
+"""레시피 수집 봇 (12/15 사장님 레시피 사이트 아이디어 — 냉장고 재료 → 만들 수 있는 요리 → 레시피 비교·평점).
+
+하루 한 번 돈다. menus.txt 에서 아직 안 모은 요리를 차례대로 골라
+① 유튜브에서 '<요리> 레시피' 검색 → 반응 좋은 영상 10개
+② 영상 설명란에서 재료·순서를 제미나이로 뽑음 (설명란에 없는 재료는 버림)
+③ 댓글에서 '맛있다·성공' 같은 반응을 셈 → 처음 점수
+결과는 recipe/data/<요리>.json. 원문 설명·댓글은 저장하지 않음(저작권) — 뽑은 사실(재료·순서 요약)·숫자·영상 주소만.
+
+키는 레시피 전용(뚜둥과 따로): Secrets RECIPE_YOUTUBE_KEY, RECIPE_GEMINI_KEY.
+유튜브 무료 한도 하루 10,000점: 검색 100 + 영상 정보 1 + 댓글 10 ≈ 요리 하나에 111점 → 하루 MAX_MENUS 개.
+"""
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).parent
+DATA = ROOT / "data"
+STATE = ROOT / "state.json"
+KST = timezone(timedelta(hours=9))
+YT = os.environ.get("RECIPE_YOUTUBE_KEY", "")
+GEM = os.environ.get("RECIPE_GEMINI_KEY", "")
+MAX_MENUS = int(os.environ.get("MAX_MENUS", "70"))
+PER_MENU = 10
+GOOD = re.compile(r"맛있|존맛|대박|성공|최고|따라\s*했|해\s*먹었|해먹었|만들어\s*봤|만들어봤|맛나|감사합니다|강추|인생")
+BAD = re.compile(r"실패|별로|맛없|짜요|짰어|싱거|비려|망했")
+
+
+def get(url, tries=2):
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "recipe-bot/1.0"}), timeout=20) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):
+                raise
+            if i == tries - 1:
+                raise
+            time.sleep(2)
+
+
+def yt(path, **q):
+    q["key"] = YT
+    return get("https://www.googleapis.com/youtube/v3/" + path + "?" + urllib.parse.urlencode(q))
+
+
+def menus():
+    seen, out = set(), []
+    for line in (ROOT / "menus.txt").read_text(encoding="utf-8").splitlines():
+        m = line.strip()
+        if m and not m.startswith("#") and m not in seen:
+            seen.add(m)
+            out.append(m)
+    return out
+
+
+def slug(m):
+    return re.sub(r"[^\w가-힣]+", "_", m).strip("_")
+
+
+def num(x):
+    try:
+        return int(x)
+    except Exception:
+        return 0
+
+
+def search(menu):
+    """검색 1번(100점) + 영상 정보(1점). 설명란에 재료가 있을 법한 영상만, 반응 좋은 순 PER_MENU 개."""
+    r = yt("search", part="snippet", q=f"{menu} 레시피", type="video", maxResults=25,
+           regionCode="KR", relevanceLanguage="ko", safeSearch="strict")
+    ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
+    if not ids:
+        return []
+    v = yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids))
+    out = []
+    for it in v.get("items", []):
+        sn, st = it["snippet"], it.get("statistics", {})
+        desc = sn.get("description", "")
+        if len(desc) < 40:   # 설명란이 비면 재료를 못 뽑음
+            continue
+        views, likes, cmts = num(st.get("viewCount")), num(st.get("likeCount")), num(st.get("commentCount"))
+        out.append({"id": it["id"], "title": sn.get("title", ""), "ch": sn.get("channelTitle", ""),
+                    "date": sn.get("publishedAt", "")[:10], "views": views, "likes": likes, "cmts": cmts,
+                    "dur": it.get("contentDetails", {}).get("duration", ""), "_desc": desc[:3000]})
+    out.sort(key=lambda x: x["views"], reverse=True)
+    return out[:PER_MENU]
+
+
+def reactions(vid):
+    """인기 댓글 50개에서 '맛있다·성공' / '실패·별로' 개수만 셈(1점). 댓글 글은 저장 안 함."""
+    try:
+        r = yt("commentThreads", part="snippet", videoId=vid, maxResults=50, order="relevance", textFormat="plainText")
+    except urllib.error.HTTPError as e:
+        if e.code == 403:   # 댓글 막힌 영상
+            return 0, 0, 0
+        raise
+    g = b = n = 0
+    for it in r.get("items", []):
+        t = it["snippet"]["topLevelComment"]["snippet"].get("textDisplay", "")
+        n += 1
+        g += bool(GOOD.search(t))
+        b += bool(BAD.search(t))
+    return n, g, b
+
+
+_model = [None]
+
+
+def model():
+    if _model[0]:
+        return _model[0]
+    j = get("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key=" + GEM)
+    ms = [m["name"].split("/")[-1] for m in j.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])]
+    ok = [m for m in ms if m.startswith("gemini") and not re.search(r"image|tts|live|audio|embedding|exp|thinking|computer", m)]
+    ok.sort(key=lambda m: (("flash-lite" in m) * 2 + ("flash" in m), "preview" not in m,
+                           float((re.search(r"gemini-(\d+(?:\.\d+)?)", m) or [0, 0])[1])), reverse=True)
+    _model[0] = ok[0]
+    return ok[0]
+
+
+PROMPT = """너는 레시피 정리 담당이야. 유튜브 요리 영상의 제목과 설명란을 보고 재료와 만드는 순서를 뽑아.
+- 설명란에 적힌 재료만. 설명란에 없는 재료는 절대 넣지 마. 양(분량)도 적혀 있을 때만.
+- 재료 이름은 흔한 이름으로(예: 대파, 양파, 돼지고기 앞다리살, 진간장). 양념도 재료로 넣어.
+- steps: 설명란에 순서가 있으면 너의 말로 아주 짧게 3~7단계(한 단계 30자 이내, 원문 문장을 그대로 베끼지 마). 순서가 없으면 [].
+- 설명란에 재료가 3개 미만이면 ok:false.
+- servings(몇 인분), minutes(걸리는 시간)는 적혀 있을 때만 숫자, 없으면 null.
+- level: 재료 수·단계로 판단해 1(아주 쉬움)~3(손 많이 감).
+JSON 배열로만 답해: [{"vid":"영상 id","ok":true,"ing":[{"n":"재료","q":"양 또는 빈칸"}],"steps":["..."],"servings":null,"minutes":null,"level":1}]"""
+
+
+def extract(menu, vids):
+    body = "\n\n".join(f"영상 id: {v['id']}\n요리: {menu}\n제목: {v['title']}\n설명란:\n{v['_desc']}" for v in vids)
+    req = urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent?key={GEM}",
+        data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + body}]}],
+                         "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}).encode(),
+        headers={"Content-Type": "application/json"}, method="POST")
+    for i in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                j = json.loads(r.read())
+            txt = j["candidates"][0]["content"]["parts"][0]["text"]
+            return {a.get("vid"): a for a in json.loads(re.search(r"\[.*\]", txt, re.S).group(0)) if isinstance(a, dict)}
+        except urllib.error.HTTPError as e:
+            print("  제미나이", e.code)
+            if e.code == 429:
+                time.sleep(30 * (i + 1))
+                continue
+            return {}
+        except Exception as e:
+            print("  제미나이 실패", type(e).__name__)
+            time.sleep(5)
+    return {}
+
+
+def norm(s):
+    return re.sub(r"[\s·,()]+", "", s)
+
+
+def check(rec, desc):
+    """설명란에 없는 재료는 뺌(AI가 지어낸 것 막기). 남은 재료 3개 미만이면 버림."""
+    d = norm(desc)
+    ing = []
+    for x in rec.get("ing") or []:
+        n = str(x.get("n", "")).strip()
+        if not n or len(n) > 20:
+            continue
+        core = norm(re.sub(r"\(.*?\)", "", n))
+        # 이름 전체 또는 앞 두 글자 이상이 설명란에 있어야 인정 (예: '돼지고기 앞다리살' → '돼지고기')
+        if core and (core in d or any(norm(w) in d for w in n.split() if len(norm(w)) >= 2)):
+            ing.append({"n": n, "q": str(x.get("q", "")).strip()[:20]})
+    if len(ing) < 3:
+        return None
+    steps = [re.sub(r"\s+", " ", str(s)).strip()[:40] for s in (rec.get("steps") or []) if str(s).strip()][:7]
+    return {"ing": ing, "steps": steps, "servings": rec.get("servings") if isinstance(rec.get("servings"), (int, float)) else None,
+            "minutes": rec.get("minutes") if isinstance(rec.get("minutes"), (int, float)) else None,
+            "level": rec.get("level") if rec.get("level") in (1, 2, 3) else 2}
+
+
+def score(v):
+    """처음 점수(0~100): 댓글 반응(맛있다·성공 비율)이 가장 크고, 좋아요 비율·조회수가 뒤를 받침. 실제 후기가 쌓이면 그쪽이 이김."""
+    import math
+    like = v["likes"] / v["views"] if v["views"] else 0
+    pos = (v["good"] - v["bad"] * 2) / v["cn"] if v.get("cn") else 0
+    s = 45 * max(0, min(pos * 2.5, 1)) + 30 * min(like / 0.04, 1) + 25 * min(math.log10(v["views"] + 1) / 7, 1)
+    return round(s)
+
+
+def main():
+    if not YT or not GEM:
+        sys.exit("키 없음: RECIPE_YOUTUBE_KEY / RECIPE_GEMINI_KEY")
+    DATA.mkdir(exist_ok=True)
+    st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {"done": [], "empty": []}
+    todo = [m for m in menus() if m not in st["done"] and m not in st["empty"]][:MAX_MENUS]
+    today = datetime.now(KST).strftime("%Y-%m-%d")
+    print(f"오늘 모을 요리 {len(todo)}개 (남은 것 {len([m for m in menus() if m not in st['done']])}개), 모델 {model()}")
+    got_total = 0
+    for k, menu in enumerate(todo, 1):
+        try:
+            vids = search(menu)
+        except urllib.error.HTTPError as e:
+            print(f"유튜브 한도/오류 {e.code} → 오늘은 여기까지")
+            break
+        recs = extract(menu, vids) if vids else {}
+        keep = []
+        for v in vids:
+            r = check(recs.get(v["id"]) or {}, v["_desc"]) if (recs.get(v["id"]) or {}).get("ok") else None
+            if not r:
+                continue
+            try:
+                v["cn"], v["good"], v["bad"] = reactions(v["id"])
+            except urllib.error.HTTPError:
+                v["cn"] = v["good"] = v["bad"] = 0
+            v.pop("_desc", None)
+            v.update(r)
+            v["score"] = score(v)
+            v["fetched"] = today
+            keep.append(v)
+        keep.sort(key=lambda x: x["score"], reverse=True)
+        if keep:
+            (DATA / f"{slug(menu)}.json").write_text(json.dumps({"menu": menu, "updated": today, "recipes": keep},
+                                                               ensure_ascii=False, indent=1), encoding="utf-8")
+            st["done"].append(menu)
+            got_total += len(keep)
+        else:
+            st["empty"].append(menu)
+        print(f"[{k}/{len(todo)}] {menu}: 영상 {len(vids)} → 레시피 {len(keep)}")
+        STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+        time.sleep(4)   # 제미나이 무료 한도(분당 요청 수) 지키기
+    n_rec = sum(len(json.loads(p.read_text(encoding="utf-8"))["recipes"]) for p in DATA.glob("*.json"))
+    (ROOT / "status.md").write_text(
+        f"# 레시피 수집 현황 ({datetime.now(KST):%m/%d %H:%M})\n\n- 요리 {len(st['done'])}개 · 레시피 {n_rec}개\n"
+        f"- 오늘 새로 {got_total}개\n- 재료를 못 뽑은 요리 {len(st['empty'])}개\n- 남은 요리 {len([m for m in menus() if m not in st['done'] and m not in st['empty']])}개\n",
+        encoding="utf-8")
+    print(f"끝: 오늘 레시피 {got_total}개, 전체 {n_rec}개")
+
+
+if __name__ == "__main__":
+    main()
