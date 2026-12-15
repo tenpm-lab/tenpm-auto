@@ -144,7 +144,7 @@ def extract(menu, vids):
         data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + body}]}],
                          "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}).encode(),
         headers={"Content-Type": "application/json"}, method="POST")
-    for i in range(3):
+    for i in range(5):
         try:
             with urllib.request.urlopen(req, timeout=120) as r:
                 j = json.loads(r.read())
@@ -152,14 +152,14 @@ def extract(menu, vids):
             return {a.get("vid"): a for a in json.loads(re.search(r"\[.*\]", txt, re.S).group(0)) if isinstance(a, dict)}
         except urllib.error.HTTPError as e:
             print("  제미나이", e.code)
-            if e.code == 429:
-                time.sleep(30 * (i + 1))
+            if e.code in (429, 500, 502, 503, 504):   # 한도·붐빔은 기다렸다 다시
+                time.sleep(20 * (i + 1))
                 continue
-            return {}
+            return None
         except Exception as e:
             print("  제미나이 실패", type(e).__name__)
             time.sleep(5)
-    return {}
+    return None   # 끝내 못 받음 = 실패(빈 요리 아님)
 
 
 STEP_PROMPT = """이 요리 영상을 보고 정리해.
@@ -271,10 +271,13 @@ def main():
             if any("r" not in x for r in json.loads(p.read_text(encoding="utf-8"))["recipes"] for x in r["ing"])]
     for m in redo:   # 12/15 필수·선택 표시가 없던 첫 시험분은 다시 모음
         st["done"].remove(m) if m in st["done"] else None
+    if not st.get("empty_v2"):   # 12/15 제미나이 503 때문에 잘못 '빈 요리'로 찍힌 것 되돌림
+        st["empty"], st["empty_v2"] = [], 1
     todo = [m for m in menus() if m not in st["done"] and m not in st["empty"]][:MAX_MENUS]
     today = datetime.now(KST).strftime("%Y-%m-%d")
     print(f"오늘 모을 요리 {len(todo)}개 (남은 것 {len([m for m in menus() if m not in st['done']])}개), 모델 {model()}")
     got_total = 0
+    fails = 0
     for k, menu in enumerate(todo, 1):
         try:
             vids = search(menu)
@@ -286,6 +289,15 @@ def main():
             print(f"유튜브 한도/오류 {e.code} {why} → 오늘은 여기까지")
             break
         recs = extract(menu, vids) if vids else {}
+        if recs is None:   # 제미나이 붐빔 → 빈 요리로 찍지 않고 다음 날 다시
+            fails += 1
+            print(f"[{k}/{len(todo)}] {menu}: 제미나이 실패 → 다음에 다시")
+            if fails >= 5:
+                print("제미나이가 계속 붐빔 → 오늘은 여기까지")
+                break
+            time.sleep(30)
+            continue
+        fails = 0
         keep = []
         for v in vids:
             r = check(recs.get(v["id"]) or {}, v["_desc"]) if (recs.get(v["id"]) or {}).get("ok") else None
