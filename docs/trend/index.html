@@ -201,6 +201,22 @@ body:has(.bg.on) .fab{display:none}
 .wb p{margin:0 0 6px;font-size:16px;line-height:1.75;color:#2b2a40;word-break:keep-all}.wb p:last-child{margin:0}
 .wmore{margin:-6px 0 16px}.wmore summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:4px;font-size:13.5px;font-weight:700;color:var(--mute);padding:4px 0}.wmore summary::-webkit-details-marker{display:none}.wmore summary::after{content:"▾";font-size:11px;transition:transform .15s}.wmore[open] summary::after{transform:rotate(180deg)}.wmore summary:focus-visible{outline:2px solid var(--ddeum);outline-offset:2px;border-radius:4px}
 .wmore .mb{padding:6px 0 0 12px;border-left:2px solid var(--line);margin-top:4px}.wmore .mb p{margin:0 0 6px;font-size:15.5px;line-height:1.75;color:#2b2a40;word-break:keep-all}.wmore .mb p:last-child{margin:0}
+/* 12/15 유튜브 칸 — 썸네일·주소는 유튜브 것 그대로(내려받지 않음) */
+.yt{margin:0 0 28px}.yt-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 10px}
+.yt-h h2{font:800 20px/1.2 "SUIT",sans-serif;margin:0}.yt-h small{color:var(--mute);font-size:13px}
+.ysc{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px;-webkit-overflow-scrolling:touch}
+.ysc::-webkit-scrollbar{height:6px}.ysc::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
+.sh{flex:0 0 132px;scroll-snap-align:start;text-decoration:none;color:var(--ink);min-width:0}
+.sh .th{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#d9d7e6}
+.sh img,.rvc img{width:100%;height:100%;object-fit:cover;display:block}
+.sh .vw{position:absolute;left:6px;bottom:6px;background:rgba(27,26,51,.82);color:#fff;font-size:12px;font-weight:700;padding:2px 7px;border-radius:8px}
+.sh .tt,.rvc .tt{font-size:13px;font-weight:700;line-height:1.35;margin-top:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.sh .cn,.rvc .cn{font-size:12px;color:var(--mute);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rv{margin:4px 0 16px}.rv>b{display:block;font-size:13px;font-weight:800;color:var(--mute);margin-bottom:8px}
+.rvs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rvc{text-decoration:none;color:var(--ink);min-width:0}.rvc .th{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#d9d7e6}
+.rvc .th i{position:absolute;inset:0;margin:auto;width:30px;height:21px;background:rgba(255,0,0,.88);border-radius:6px}
+.rvc .th i::after{content:"";position:absolute;left:12px;top:6px;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
 .why3{background:#FFFBEA;border-left:4px solid var(--hl);border-radius:0 14px 14px 0;padding:14px 16px;margin:6px 0 16px}
 .why3 b{display:block;font-size:13px;font-weight:800;color:#8a6d00;margin-bottom:6px}
 .why3 p{margin:0 0 8px;font-size:16px;line-height:1.7;color:#2b2a40;word-break:keep-all}.why3 p:last-child{margin:0}
@@ -284,6 +300,7 @@ body:has(.bg.on) .fab{display:none}
   </section>
 
   <section id="daily" aria-labelledby="dyh"></section>
+  <section class="yt" id="shorts" aria-labelledby="ysh" hidden><div class="yt-h"><h2 id="ysh">지금 뜨는 쇼츠</h2><small id="ysw"></small></div><div class="ysc" id="ysc"></div></section>
   </div>
 
   <div class="pane" data-p="dict" hidden>
@@ -336,9 +353,11 @@ body:has(.bg.on) .fab{display:none}
 <script>
 /* 12/10 사장님 "요즘 용어는 별도로 관리되야하지 않을까?" → 탭 4개(실검·신조어·요즘·결산). 신조어 = 말·키워드·말로 쓰는 밈(word=1), 요즘 = 먹거리·장소·볼거리·물건·SNS 유행 */
 let SET="dict";
-const ISW=i=>i.cat==="말"||(i.cat==="키워드"&&!i.hot)||!!i.word;
-const LBL=i=>ISW(i)?(i.cat==="말"?"유행어":i.cat==="키워드"?"트렌드 용어":"밈"):(i.cat==="온라인"?"SNS":i.cat==="키워드"?"트렌드":i.cat);
-const CATSET={word:["전체","유행어","밈","트렌드 용어"],dict:["전체","먹거리","장소","볼거리","물건","SNS","트렌드"]};
+/* 12/15 사장님 "저런 챌린지 나 이런거도 넣고싶어" → 이름에 '챌린지'가 들어간 건 요즘 탭 '챌린지' 분류로 */
+const ISCH=i=>!!i.ch||/챌린지/.test(i.name);
+const ISW=i=>!ISCH(i)&&(i.cat==="말"||(i.cat==="키워드"&&!i.hot)||!!i.word);
+const LBL=i=>ISCH(i)?"챌린지":ISW(i)?(i.cat==="말"?"유행어":i.cat==="키워드"?"트렌드 용어":"밈"):(i.cat==="온라인"?"SNS":i.cat==="키워드"?"트렌드":i.cat);
+const CATSET={word:["전체","유행어","밈","트렌드 용어"],dict:["전체","챌린지","먹거리","장소","볼거리","물건","SNS","트렌드"]};
 const inSet=i=>SET==="word"?ISW(i):!ISW(i);
 const ST={hot:"요즘 대세",rising:"떠오르는 중",steady:"꾸준히 씀",fading:"지난 유행"};
 const ORD={hot:0,rising:1,steady:2,fading:3};
@@ -536,11 +555,23 @@ function openItem(id){
   ${it.example?`<div class="chat"><p class="bub">${esc(it.example)}</p></div>`:""}
   <div class="why3"><b>왜 떴냐면</b>${it.why?`<p>${esc(it.why)}</p>`:lines(it.body)}</div>
   ${it.why?`<details class="wmore"><summary>좀 더 자세히</summary><div class="mb">${lines(it.body)}</div></details>`:""}
+  <div class="rv" id="rv" hidden></div>
   <div class="kn" id="kn" hidden></div>
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
   <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`,"#"+id);
-  loadKn(it);
+  loadKn(it);loadRel(it.id);
 }
+/* 12/15 유튜브: 지금 뜨는 쇼츠 + 말마다 관련 영상 (trend_yt.py 가 shorts.json·rel.json 을 채움) */
+const VN=n=>n>=1e8?(n/1e8).toFixed(n<1e9?1:0).replace(/\.0$/,"")+"억":n>=1e4?(n/1e4).toFixed(n<1e5?1:0).replace(/\.0$/,"")+"만":n.toLocaleString();
+const YIMG=v=>`https://i.ytimg.com/vi/${encodeURIComponent(v)}/hqdefault.jpg`;
+let REL=null;
+async function loadRel(id){const box=$("#rv");if(!box)return;box.dataset.id=id;
+  try{if(!REL)REL=await (await fetch("rel.json?v="+TODAY)).json()}catch(e){REL={}}
+  const r=(REL[id]||{}).v||[];if(!r.length||box.dataset.id!==id)return;
+  box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;box.hidden=false}
+async function drawShorts(){try{const d=await (await fetch("shorts.json?v="+Date.now())).json(),it=(d.items||[]).slice(0,18);if(!it.length)return;
+  $("#ysc").innerHTML=it.map(v=>`<a class="sh" href="https://www.youtube.com/shorts/${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy"><span class="vw">${VN(v.n)}회</span></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)}</div></a>`).join("");
+  $("#ysw").textContent="최근 일주일 · 조회수 순";$("#shorts").hidden=false}catch(e){}}
 /* 12/11 사장님 "응 1번 하자. 근데 너무 지저분해 보이지 않게.." → 말 창에 '이 말 알았어?' 한 줄. 누르면 아는 사람 비율, 나이대 고르면 세대별 */
 const AGEL={"10":"10대","20":"20대","30":"30대","40":"40대+"};
 function knGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
@@ -916,7 +947,7 @@ Promise.all([
   const H=(l&&l.date===TODAY&&l.hits)||{};
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if((it.seen||"")<TODAY)it.seen=TODAY;if(it.status==="fading")it.status="hot"}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();if(LIVE){loadRxTop();drawBrief()}
+  drawBoard();drawCTA();tabs();rows();drawShorts();if(LIVE){loadRxTop();drawBrief()}
   const LOADHASH=location.hash;
   const sp=new URLSearchParams(location.search);{const u=new URLSearchParams(location.search);["c","n","d","q"].forEach(k=>u.delete(k));const h0=location.hash,clean=location.pathname+(u.toString()?"?"+u:"")+(h0.startsWith("#t=")?h0:"");history.replaceState(null,"",clean)}
   const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);

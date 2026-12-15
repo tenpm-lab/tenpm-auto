@@ -162,8 +162,10 @@ NAV = (MOVE + GC + '<nav class="sub"><button class="bk" type="button" onclick="(
        + '<script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\\]\'"’”][.?!])\\s+(?=\\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>')
 
 # 12/10 탭 4개: 신조어(말·키워드·말로 쓰는 밈 word=1) / 요즘(나머지)
-def isw(it): return it.get("cat") == "말" or (it.get("cat") == "키워드" and not it.get("hot")) or bool(it.get("word"))
+def isch(it): return bool(it.get("ch")) or "챌린지" in it.get("name", "")
+def isw(it): return not isch(it) and (it.get("cat") == "말" or (it.get("cat") == "키워드" and not it.get("hot")) or bool(it.get("word")))
 def lbl(it):
+    if isch(it): return "챌린지"
     if isw(it): return {"말": "유행어", "키워드": "트렌드 용어"}.get(it["cat"], "밈")
     return {"온라인": "SNS", "키워드": "트렌드"}.get(it.get("cat"), it.get("cat", ""))
 

@@ -334,6 +334,10 @@ def yt_items():
     except Exception as e:
         print("유튜브 실패", type(e).__name__)
     print("유튜브 영상", len(out))
+    try:   # 12/15 trend_yt.py 가 '지금 뜨는 쇼츠' 칸에 다시 씀(검색 비용 0)
+        Path("/tmp/yt_shorts.json").write_text(json.dumps([a["u"].rsplit("/", 1)[-1] for a in out]), encoding="utf-8")
+    except Exception:
+        pass
     return out
 
 

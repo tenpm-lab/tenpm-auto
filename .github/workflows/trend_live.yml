@@ -39,6 +39,7 @@ jobs:
           H=$(date -u +%H); M=$(date -u +%M)
           { [ "$H" = "22" ] || [ "$H" = "10" ]; } && [ "$M" -lt 15 ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "1" ]; } || exit 0
           python trend_words.py
+          python trend_yt.py || true
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
@@ -57,6 +58,7 @@ jobs:
           git add stats/ttudung 2>/dev/null || true
           git add docs/trend/data.json 2>/dev/null || true
           git add docs/trend/candidates.json 2>/dev/null || true
+          git add docs/trend/shorts.json docs/trend/rel.json 2>/dev/null || true
           CH=$(git diff --cached --name-only | grep -c 'docs/trend/data.json' || true)
           git diff --cached --quiet && exit 0
           git commit -m "실검판 갱신"
