@@ -3440,7 +3440,7 @@
   {
    "kw": "둠스데이",
    "first": "17:46",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3468,14 +3468,14 @@
   {
    "kw": "고양시",
    "first": "18:16",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
-     "t": "라이브네이션, 고양 아레나 공사 4년 만에 재개…2032년 준공",
-     "u": "https://www.chosun.com/national/national_general/2026/12/15/KSJC6H7O45DQ3I3CVB36NRSXXM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj2108o-g60BDv4wNXno-JYKNpN2faoAIQW0uv0TLdjdDGLXtErYaMjZLE7Y4"
+     "t": "고양 K-컬처밸리 아레나 공사 내년 3월 재개…2032년 준공",
+     "u": "https://www.yna.co.kr/view/AKR20261215096800061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBaxnZURuw37tLWBjvNtXN5_hK4YOmi2pE3E_kpXpgBQybfKqxK393qNoAWA"
     },
     {
      "t": "최대 99년 임대… 라이브네이션, 고양에 2만석 아레나 짓는다",
@@ -3498,15 +3498,9 @@
   {
    "kw": "면직",
    "first": "18:16",
-   "last": "19:01",
+   "last": "19:16",
    "best": 2,
    "news": [
-    {
-     "t": "[속보] '진술회유 의혹' 박상용 검사 \"법무부서 면직 통보받아\"",
-     "u": "https://www.yna.co.kr/view/AKR20261215159800004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4m2gHVELDFLlBtwVmCJhhmB_Wg6pWtSiWRarx536vKMvhfR2ihpN4wiUafZA"
-    },
     {
      "t": "대북 송금 수사했다고... 박상용 검사 면직 처분",
      "u": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/",
@@ -3514,10 +3508,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKAcLRfOdo5IcfMKLyabauSkeDJUIsWncgMfeXjKwmfQyTOf8TnyusjY9Wt1c"
     },
     {
-     "t": "법무부, '대북송금 진술회유 의혹' 박상용 검사 면직 징계",
-     "u": "https://www.hankookilbo.com/news/article/A2026121516520002353",
-     "s": "한국일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiQo6vFw3yBzCYOh_-p7-Oe7aZ63hXh5Em7S5EfHEEErrxqOjprSMrZUTW9UM"
+     "t": "野, 박상용 면직에 \"이러려고 이용철 임명했나…명백한 정치보복\"",
+     "u": "https://www.yna.co.kr/view/AKR20261215178000001",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_F647-zqQbOcopzTYpbZbhz-52bxdrHeELOt4b9oIf-SlprhnoUeoaYlxk_E"
+    },
+    {
+     "t": "정점식 \"박상용 면직, 이재명 조폭 정권의 정치보복\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10000782_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx99sNqIEGl-J5Y_lBS4GMZ8-GT0XCSZNu73kqSQXsbwJoyMSX2ZHiqL-F1EA"
     }
    ],
    "sec": "사회",
@@ -3528,7 +3528,7 @@
   {
    "kw": "한덕수",
    "first": "18:31",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3558,7 +3558,7 @@
   {
    "kw": "여론",
    "first": "18:31",
-   "last": "19:01",
+   "last": "19:16",
    "best": 2,
    "news": [
     {
@@ -3587,7 +3587,7 @@
   {
    "kw": "천무 다연장로켓",
    "first": "18:47",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3617,7 +3617,7 @@
   {
    "kw": "노소영",
    "first": "18:47",
-   "last": "19:01",
+   "last": "19:16",
    "best": 6,
    "news": [
     {
@@ -3673,37 +3673,99 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "영남대",
+   "first": "19:16",
+   "last": "19:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
+     "u": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfUCR3P9V1_2q1PE0suJCgfHVf72CN8eHNsBKQ0v_SPOknS57nz8bdHty4Us"
+    },
+    {
+     "t": "[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해",
+     "u": "https://www.khan.co.kr/article/202612151822001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMle0Vwf0z78Lg4lC3Idbxj7syBq0d1Zp_8gnpWsDokEFrng_PEW64VITUdDs"
+    },
+    {
+     "t": "[속보]한동훈 의원 영남대서 강경 보수 폭행에 쓰러져",
+     "u": "https://www.newsis.com/view/NISX20261215_0003910300",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFkKdohZu4zIHn6o-PRgC99yI_7A5ABT8Zjxm-OOikGR49dLAFsLElXC6au6Q"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "상여금",
+   "first": "19:16",
+   "last": "19:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
+     "u": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
+     "s": "참여와혁신",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0QSQtHDhlAalJAWdzNTRKysvek30BhHg4LdscoGYl5KubJzs3OFiijwnYmA"
+    },
+    {
+     "t": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
+     "u": "https://www.yna.co.kr/view/AKR20261215076000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrB00pHbzQnkP2g6it-T2hOoyVspJrjL56lXHIwg2mKi96nShJLpqJPJ9sGAo"
+    },
+    {
+     "t": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝'",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02955286645678848&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlExZM72I0WIP95GZdVP-EzuriAHtnukVYUdyTbgStqhpazM9sktGkk5HP7Ew"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "first": "19:16",
+   "last": "19:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
+     "u": "https://www.mk.co.kr/news/it/12233770",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDvt_it6QrLwDBmsttN7dFqRRyTeUG5ASoxjCxle5yL_Um6ukpMNZQis9d-YA"
+    },
+    {
+     "t": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
+     "u": "https://www.hankyung.com/article/2026121501881",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvqtI3Z7_TCBNmmp0fiJGSeTIdobEtOnksjMuYDU55UIsg2Z-BaAenI2osVD0"
+    },
+    {
+     "t": "“비싸도 너무 비싸” 10명 중 7명은 200만원 미만 원하는데…몸값 더 뛸 수도 있는 ‘접는 스마트폰’",
+     "u": "https://www.sedaily.com/article/20126168",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSc1sRfnkrSinl2ZzQTX30dU7SyEOnUeoKcroXnDZJADIRRqk3kGqvau9r7wY"
+    }
+   ],
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "현대 싼타페": {
-   "why": "현대차가 3년 만에 더 강인해지고 디자인이 바뀐 더 뉴 싼타페 디자인을 공개했대요.",
-   "topic": "현대차 더 뉴 싼타페 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "imgt": 1,
-   "img": "https://img.khan.co.kr/news/2026/12/09/news-p.v1.20261209.271d62fe81b1470ba86dd7b2efc8d03a_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612091133001"
-  },
-  "철도 파업": {
-   "why": "철도노조가 무기한 총파업을 예고해 지자체가 비상수송대책을 가동했대요.",
-   "topic": "철도노조 무기한 파업",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "imgt": 1,
-   "img": "https://www.chosun.com/resizer/v2/5TFQIAR7LFOVZLB7D6IAOXBEFU.JPG?auth=63982f5081c8c4bb4c882375122db6ffa7c176bbe053d91d1c1aad492b033d28&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/national_general/2026/12/09/CKZ3BALWDJBR7PXS5PMVO4U3MY/"
-  },
   "박수홍": {
    "why": "박수홍의 2살 딸 재이가 어린이집에 다니지 않는데도 케이크 만들기에 성공하는 야무진 행동을 보였대요.",
    "topic": "박수홍 딸 재이 뜻밖 행동",
@@ -6939,22 +7001,6 @@
    "sd": "2026-12-11",
    "st": 0,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtfiDar9FN4NCmotu3LmLd_VLXplJ2pB1gqLqI84zpYYm9gzgxyfveD4UK9Iw"
-  },
-  "삼성 갤럭시 z 시리즈": {
-   "why": "삼성 갤럭시 Z폴드8이 소비자 평가에서 아이폰 듀오를 제치고 여러 항목에서 앞섰대요.",
-   "topic": "갤럭시 Z폴드8 아이폰 제쳐",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135181280.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261210/135179772/2",
-   "story": "삼성 갤럭시 Z폴드8이 소비자 평가에서 아이폰 듀오를 앞질렀어요. 컨슈머인사이트 조사 결과 12개 평가 항목 모두에서 우위를 보였어요. 내구성 등에서 큰 격차를 기록하며 구매 희망 모델 1위를 차지했어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtliaDgJKk_EbXlvZACpi7ibZmo8G0fwzNN1JUIb9WvgkulDyPC5w7yPhjTOI"
   },
   "오늘 날씨": {
    "why": "전국에 내리던 겨울비가 대부분 그치고 눈·비 뒤 기온이 뚝 떨어졌대요.",
@@ -13674,15 +13720,68 @@
    "topic": "",
    "n": 1,
    "iqt": 1,
-   "ai": 1,
+   "ai": 2,
    "imgt": 1,
    "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/15/tmddk307_20261215_160357_472ab188.jpg",
    "imgs": "MBC 뉴스",
    "imgu": "https://imnews.imbc.com/news/2026/society/article/10000709_36918.html"
   },
-  "여론": {
-   "why": "무상 여론조사 수수 혐의에 대한 대법원 선고가 24일에 내려진대요.",
-   "topic": "윤석열 무상 여론조사 선고",
+  "절대 평가": {
+   "why": "국가교육위원회가 수능 개편안과 절대평가 도입 등을 본격적으로 논의하고 있대요.",
+   "topic": "수능 서논술형 및 절대평가 논의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korea school exam"
+   },
+   "img": "https://imggo.seoul.co.kr/img/go_share.png",
+   "imgs": "서울Pn",
+   "imgu": "https://go.seoul.co.kr/news/prnewsView.php?id=462529",
+   "story": "국가교육위원회가 수능 절대평가 전환과 서·논술형 평가 도입 등을 본격적으로 논의하고 있대요. AI 시대에 맞춘 대입제도 개편 방향을 담을 중장기 국가교육발전계획 시안 발표를 앞두고 검토 중인 거래요. 다만 구체적인 개편안이 확정된 것은 아니며 신중한 공론화 과정을 거치고 있대요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/74/The_exam_location_%28Puhung_High_School%29%2C_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg",
+    "s": "https://api.openverse.org/v1/images/fcffc65c-c039-4c97-a12f-81d737af90ad/thumb/?format=json",
+    "by": "고려",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=64302850"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
+  },
+  "삼성 갤럭시 z 시리즈": {
+   "why": "폴더블폰 시장이 커졌지만 비싼 가격이 소비자의 걸림돌이 되고 있대요.",
+   "topic": "비싼 폴더블폰 시장 가격 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135181280.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261210/135179772/2",
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtliaDgJKk_EbXlvZACpi7ibZmo8G0fwzNN1JUIb9WvgkulDyPC5w7yPhjTOI",
+   "iqt": 1,
+   "story": "폴더블폰 시장이 커졌지만 비싼 가격이 소비자의 걸림돌이 되고 있대요. 10명 중 7명은 200만 원 미만을 원하고 있으나 부품원가 상승 등으로 몸값이 더 뛸 수도 있대요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "foldable smartphone display"
+   },
+   "ft": 1
+  },
+  "영남대": {
+   "why": "한동훈 의원이 영남대에서 탄핵 반대 집회 중 폭행을 당했대요.",
+   "topic": "영남대서 폭행당한 한동훈",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -13693,116 +13792,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "supreme court building"
+    "q": "protest crowd political rally"
    },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/15/f2c5b880-2490-4460-9336-0e19bf0f8909.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12333110",
-   "story": "윤석열 전 대통령과 명태균 씨의 무상 여론조사 수수 혐의에 대한 대법원 선고가 24일에 내려져요. 윤 전 대통령은 2심에서 무죄를 선고받았고, 김건희 씨는 무죄가 확정되었어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/5/50/Israeli_supreme_court_building_nightshot.JPG",
-    "s": "https://api.openverse.org/v1/images/4f15afb1-c716-4302-8d61-3e9d928e01b6/thumb/?format=json",
-    "by": "Adiel lo",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=7262366"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
-  },
-  "면직": {
-   "why": "법무부가 대북 송금 수사 관련 진술회유 의혹을 받는 박상용 검사에게 면직을 통보했대요.",
-   "topic": "박상용 검사 면직 처분",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korean courthouse"
-   },
-   "img": "https://www.chosun.com/resizer/v2/C3T2FI3DPNHVVAJ4J2BUMNYHMY.JPG?auth=584cfcf99687e31c9cbb63f47f68398c347720d9d9d406d05881d0971ec8e896&width=1200&height=630&focal=831,387",
+   "img": "https://www.chosun.com/resizer/v2/XUNJ7RFFHBAGXM6LWJZAYNBPIE.gif?auth=1e66164d57d824df1318a249181a59b7c1ad599842fb03e7b8ce23221becb199&width=480&height=252&smart=true",
    "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/",
-   "story": "법무부가 대북 송금 수사 관련 진술회유 의혹을 받는 박상용 검사에게 면직을 통보했어요. 박 검사는 직무 수행의 결과라며 끝까지 맞서겠다고 밝혔어요. 대통령의 재가만 남은 상태예요.",
+   "imgu": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+   "story": "한동훈 의원이 영남대에서 열린 대법원장 탄핵 규탄 집회에 참석했다가 봉변을 당했어요. 현장에서 일부 시민이 던진 물체에 맞고 쓰러지는 돌발 상황이 벌어졌는데요. 한 의원은 부상을 입었으나 현장 일정을 이어갔고 이후 현장을 떠났대요.",
    "sd": "2026-12-15",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Korean_War_Memorial%2C_Old_Newberry_County_Courthouse%2C_Main_Street_and_Caldwell_Street%2C_Newberry%2C_SC_-_53411255679.jpg",
-    "s": "https://api.openverse.org/v1/images/0a28340b-7364-440c-9f6a-a7dfd25ec45a/thumb/?format=json",
-    "by": "w_lemay",
+    "u": "https://live.staticflickr.com/3718/9377515138_892d7834af_b.jpg",
+    "s": "https://api.openverse.org/v1/images/707be7b9-1c08-446c-ac6c-cfdd4121297c/thumb/?format=json",
+    "by": "John Englart (Takver)",
     "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=142567536"
+    "src": "https://www.flickr.com/photos/81043308@N00/9377515138"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFhDrhwcAUQ_VAD7wrvCh4HrHFyuw5mtfWpnSKMqblwDk0gDW_avuWVvDRX8I"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfUCR3P9V1_2q1PE0suJCgfHVf72CN8eHNsBKQ0v_SPOknS57nz8bdHty4Us"
   },
-  "노소영": {
-   "why": "최태원 회장과 노소영 관장의 재산분할 재상고심 선고가 24일에 열린대요.",
-   "topic": "노소영 최태원 재산분할 재상고심",
+  "둠스데이": {
+   "why": "개봉을 하루 앞두고 예매량이 133만 장을 돌파하며 역대 사전 예매량 TOP2를 기록했대요.",
+   "topic": "어벤져스 둠스데이 예매량",
    "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
+   "ev": "신상",
+   "sec": "연예",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "supreme court building korea"
+    "q": "movie theater audience popcorn"
    },
-   "img": "https://img.khan.co.kr/news/2026/12/15/news-p.v1.20261118.7f184186f1f24d47bfb3a43c5777b6ac_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612151456001",
-   "story": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 이혼 소송 재상고심 선고가 오는 24일에 열려요. 대법원은 두 사람의 재산분할 소송 선고를 진행할 예정이에요. 이번 선고로 9년이 넘는 법정 공방이 마무리될지 주목받고 있어요.",
+   "img": "https://img1.newsis.com/2026/12/15/NISI20261215_0021568944_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISI20261215_0021568944",
+   "story": "영화 '어벤져스: 둠스데이'가 개봉을 앞두고 사전 예매량 133만 장을 돌파했대요. '엔드게임' 이후 7년 만에 돌아오는 어벤져스 시리즈의 다섯 번째 영화로 절대 악당 닥터 둠과 영웅들의 이야기를 그린대요. 북미보다 먼저 영화를 만나볼 수 있어 전 세계적인 흥행 기대감을 모으고 있대요.",
    "sd": "2026-12-15",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7216/7253749004_8c408c1f77_b.jpg",
-    "s": "https://api.openverse.org/v1/images/987d568d-eac8-41da-88e5-bcffae876d70/thumb/?format=json",
-    "by": "USAG-Humphreys",
+    "u": "https://live.staticflickr.com/7524/15980526582_7b2381803f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/45a42751-a78d-4df5-ae19-4d252dcddde1/thumb/?format=json",
+    "by": "Coco Mault",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/7253749004"
+    "src": "https://www.flickr.com/photos/90957268@N00/15980526582"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd14CWdngkOs9kSqv98oouJIUX88HYDu_xfaU_LnONO1fWUtRv-aYaThzRBts"
-  },
-  "고양시": {
-   "why": "라이브네이션이 고양 아레나 공사를 4년 만에 재개해 2032년 준공한대요.",
-   "topic": "고양 아레나 공사 재개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern concert arena"
-   },
-   "img": "https://www.chosun.com/resizer/v2/K6WOANM5VZHAJO5CQMS4RGTGK4.png?auth=96625ef39fe2a592cd96ac4e80dd9c6c17517b314d2851e783928555973936a0&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/national_general/2026/12/15/KSJC6H7O45DQ3I3CVB36NRSXXM/",
-   "story": "고양 K-컬처밸리 아레나 조성사업이 4년 만에 다시 추진돼요. 라이브네이션이 사업에 참여해 2차례에 걸친 공사를 거쳐 2032년에 완공할 예정이래요. 내년 3월에 공사가 재개되며, 2028년에는 임시 공연장이 먼저 개장될 거래요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5542/9505637121_56622e3c60_b.jpg",
-    "s": "https://api.openverse.org/v1/images/aeef9a51-ea17-42df-b266-e4026fee2d46/thumb/?format=json",
-    "by": "shannonpatrick17",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/10799351@N00/9505637121"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj2108o-g60BDv4wNXno-JYKNpN2faoAIQW0uv0TLdjdDGLXtErYaMjZLE7Y4"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdIFi2nJGaSziXtxvx6Dx_P-O6ib0TrT9E8s0R9UexEEjncGM4sIxBeM_r0mA"
   },
   "천무 다연장로켓": {
    "why": "말레이시아가 FA-50에 이어 천무와 K2까지 눈여겨보고 있대요.",
@@ -13835,63 +13870,36 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQI29YzcJYyKmYIRBezHdth8ZmsF-AF18Wrn1Sk4Vanhp5n-jMy7URpUbQiuE"
   },
-  "둠스데이": {
-   "why": "개봉을 하루 앞두고 예매량이 133만 장을 돌파하며 역대 사전 예매량 TOP2를 기록했대요.",
-   "topic": "어벤져스 둠스데이 예매량",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie theater audience popcorn"
-   },
-   "img": "https://img1.newsis.com/2026/12/15/NISI20261215_0021568944_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISI20261215_0021568944",
-   "story": "영화 '어벤져스: 둠스데이'가 개봉을 앞두고 사전 예매량 133만 장을 돌파했대요. '엔드게임' 이후 7년 만에 돌아오는 어벤져스 시리즈의 다섯 번째 영화로 절대 악당 닥터 둠과 영웅들의 이야기를 그린대요. 북미보다 먼저 영화를 만나볼 수 있어 전 세계적인 흥행 기대감을 모으고 있대요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7524/15980526582_7b2381803f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/45a42751-a78d-4df5-ae19-4d252dcddde1/thumb/?format=json",
-    "by": "Coco Mault",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/90957268@N00/15980526582"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdIFi2nJGaSziXtxvx6Dx_P-O6ib0TrT9E8s0R9UexEEjncGM4sIxBeM_r0mA"
-  },
-  "절대 평가": {
-   "why": "국가교육위원회가 수능 개편안과 절대평가 도입 등을 본격적으로 논의하고 있대요.",
-   "topic": "수능 서논술형 및 절대평가 논의",
+  "면직": {
+   "why": "법무부가 대북 송금 수사 관련 진술회유 의혹을 받는 박상용 검사에게 면직을 통보했대요.",
+   "topic": "박상용 검사 면직 처분",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
-   "sec2": [],
+   "sec2": [
+    "정치"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "south korea school exam"
+    "q": "south korean courthouse"
    },
-   "img": "https://imggo.seoul.co.kr/img/go_share.png",
-   "imgs": "서울Pn",
-   "imgu": "https://go.seoul.co.kr/news/prnewsView.php?id=462529",
-   "story": "국가교육위원회가 수능 절대평가 전환과 서·논술형 평가 도입 등을 본격적으로 논의하고 있대요. AI 시대에 맞춘 대입제도 개편 방향을 담을 중장기 국가교육발전계획 시안 발표를 앞두고 검토 중인 거래요. 다만 구체적인 개편안이 확정된 것은 아니며 신중한 공론화 과정을 거치고 있대요.",
+   "img": "https://www.chosun.com/resizer/v2/C3T2FI3DPNHVVAJ4J2BUMNYHMY.JPG?auth=584cfcf99687e31c9cbb63f47f68398c347720d9d9d406d05881d0971ec8e896&width=1200&height=630&focal=831,387",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/",
+   "story": "법무부가 대북 송금 수사 관련 진술회유 의혹을 받는 박상용 검사에게 면직을 통보했어요. 박 검사는 직무 수행의 결과라며 끝까지 맞서겠다고 밝혔어요. 대통령의 재가만 남은 상태예요.",
    "sd": "2026-12-15",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/74/The_exam_location_%28Puhung_High_School%29%2C_for_The_South_Korea_College_Scholastic_Ability_Test%2C_2018.jpg",
-    "s": "https://api.openverse.org/v1/images/fcffc65c-c039-4c97-a12f-81d737af90ad/thumb/?format=json",
-    "by": "고려",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=64302850"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Korean_War_Memorial%2C_Old_Newberry_County_Courthouse%2C_Main_Street_and_Caldwell_Street%2C_Newberry%2C_SC_-_53411255679.jpg",
+    "s": "https://api.openverse.org/v1/images/0a28340b-7364-440c-9f6a-a7dfd25ec45a/thumb/?format=json",
+    "by": "w_lemay",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=142567536"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFhDrhwcAUQ_VAD7wrvCh4HrHFyuw5mtfWpnSKMqblwDk0gDW_avuWVvDRX8I"
   },
   "한덕수": {
    "why": "파기환송심에서 尹 유신 당시 美 지지 필요 진술 증거를 신청했대요.",
@@ -13923,6 +13931,123 @@
     "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNXIEDLvHqG2zF8kkpr6pfXrCHOGR04wILM3siUsjsl6_28NFzE7UmLaqoT_Y"
+  },
+  "노소영": {
+   "why": "최태원 회장과 노소영 관장의 재산분할 재상고심 선고가 24일에 열린대요.",
+   "topic": "노소영 최태원 재산분할 재상고심",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "supreme court building korea"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/15/news-p.v1.20261118.7f184186f1f24d47bfb3a43c5777b6ac_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612151456001",
+   "story": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 이혼 소송 재상고심 선고가 오는 24일에 열려요. 대법원은 두 사람의 재산분할 소송 선고를 진행할 예정이에요. 이번 선고로 9년이 넘는 법정 공방이 마무리될지 주목받고 있어요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7216/7253749004_8c408c1f77_b.jpg",
+    "s": "https://api.openverse.org/v1/images/987d568d-eac8-41da-88e5-bcffae876d70/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/7253749004"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd14CWdngkOs9kSqv98oouJIUX88HYDu_xfaU_LnONO1fWUtRv-aYaThzRBts"
+  },
+  "상여금": {
+   "why": "낙찰률과 명절상여금 미지급이 공무직 차별이라는 판결이 나왔대요.",
+   "topic": "명절상여금 미지급 공무직 차별",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "money bonus payroll cash"
+   },
+   "img": "https://cdn.laborplus.co.kr/news/photo/202612/42009_75628_5151.jpg",
+   "imgs": "참여와혁신",
+   "imgu": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
+   "story": "낙찰률과 명절상여금 미지급이 공무직 차별이라는 판결이 나왔대요. 공공부문 도급노동자 보호지침 시행 속에서 공무직들이 지침에 따른 낙찰률 폐지와 명절상여금 지급이 시급하다고 밝혔어요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0QSQtHDhlAalJAWdzNTRKysvek30BhHg4LdscoGYl5KubJzs3OFiijwnYmA"
+  },
+  "여론": {
+   "why": "무상 여론조사 수수 혐의에 대한 대법원 선고가 24일에 내려진대요.",
+   "topic": "윤석열 무상 여론조사 선고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "supreme court building"
+   },
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/15/f2c5b880-2490-4460-9336-0e19bf0f8909.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12333110",
+   "story": "윤석열 전 대통령과 명태균 씨의 무상 여론조사 수수 혐의에 대한 대법원 선고가 24일에 내려져요. 윤 전 대통령은 2심에서 무죄를 선고받았고, 김건희 씨는 무죄가 확정되었어요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/50/Israeli_supreme_court_building_nightshot.JPG",
+    "s": "https://api.openverse.org/v1/images/4f15afb1-c716-4302-8d61-3e9d928e01b6/thumb/?format=json",
+    "by": "Adiel lo",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=7262366"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
+  },
+  "고양시": {
+   "why": "라이브네이션이 고양 아레나 공사를 4년 만에 재개해 2032년 준공한대요.",
+   "topic": "고양 아레나 공사 재개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern concert arena"
+   },
+   "img": "https://www.chosun.com/resizer/v2/K6WOANM5VZHAJO5CQMS4RGTGK4.png?auth=96625ef39fe2a592cd96ac4e80dd9c6c17517b314d2851e783928555973936a0&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/national_general/2026/12/15/KSJC6H7O45DQ3I3CVB36NRSXXM/",
+   "story": "고양 K-컬처밸리 아레나 조성사업이 4년 만에 다시 추진돼요. 라이브네이션이 사업에 참여해 2차례에 걸친 공사를 거쳐 2032년에 완공할 예정이래요. 내년 3월에 공사가 재개되며, 2028년에는 임시 공연장이 먼저 개장될 거래요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5542/9505637121_56622e3c60_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aeef9a51-ea17-42df-b266-e4026fee2d46/thumb/?format=json",
+    "by": "shannonpatrick17",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10799351@N00/9505637121"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj2108o-g60BDv4wNXno-JYKNpN2faoAIQW0uv0TLdjdDGLXtErYaMjZLE7Y4"
   }
  },
  "recent": [
@@ -21588,7 +21713,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4mP8icCmAx23UeQWgpFQNl2NX-U1lNJ1_QN5ZmkUR4uVLRIsUE9PoHbkPrOk"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "연예",
    "sec2": []
   },
@@ -21596,10 +21721,10 @@
    "kw": "고양시",
    "news": [
     {
-     "t": "라이브네이션, 고양 아레나 공사 4년 만에 재개…2032년 준공",
-     "u": "https://www.chosun.com/national/national_general/2026/12/15/KSJC6H7O45DQ3I3CVB36NRSXXM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj2108o-g60BDv4wNXno-JYKNpN2faoAIQW0uv0TLdjdDGLXtErYaMjZLE7Y4"
+     "t": "고양 K-컬처밸리 아레나 공사 내년 3월 재개…2032년 준공",
+     "u": "https://www.yna.co.kr/view/AKR20261215096800061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBaxnZURuw37tLWBjvNtXN5_hK4YOmi2pE3E_kpXpgBQybfKqxK393qNoAWA"
     },
     {
      "t": "최대 99년 임대… 라이브네이션, 고양에 2만석 아레나 짓는다",
@@ -21614,7 +21739,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHCuTspFK4wxNCihmCQ0p7Y1wORU3G7XWW3-wWWsEaknuzBvk9eNbgkT0419Y"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -21624,25 +21749,25 @@
    "kw": "면직",
    "news": [
     {
-     "t": "[속보] '진술회유 의혹' 박상용 검사 \"법무부서 면직 통보받아\"",
-     "u": "https://www.yna.co.kr/view/AKR20261215159800004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4m2gHVELDFLlBtwVmCJhhmB_Wg6pWtSiWRarx536vKMvhfR2ihpN4wiUafZA"
-    },
-    {
      "t": "대북 송금 수사했다고... 박상용 검사 면직 처분",
      "u": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKAcLRfOdo5IcfMKLyabauSkeDJUIsWncgMfeXjKwmfQyTOf8TnyusjY9Wt1c"
     },
     {
-     "t": "법무부, '대북송금 진술회유 의혹' 박상용 검사 면직 징계",
-     "u": "https://www.hankookilbo.com/news/article/A2026121516520002353",
-     "s": "한국일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiQo6vFw3yBzCYOh_-p7-Oe7aZ63hXh5Em7S5EfHEEErrxqOjprSMrZUTW9UM"
+     "t": "野, 박상용 면직에 \"이러려고 이용철 임명했나…명백한 정치보복\"",
+     "u": "https://www.yna.co.kr/view/AKR20261215178000001",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_F647-zqQbOcopzTYpbZbhz-52bxdrHeELOt4b9oIf-SlprhnoUeoaYlxk_E"
+    },
+    {
+     "t": "정점식 \"박상용 면직, 이재명 조폭 정권의 정치보복\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10000782_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx99sNqIEGl-J5Y_lBS4GMZ8-GT0XCSZNu73kqSQXsbwJoyMSX2ZHiqL-F1EA"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -21670,7 +21795,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdNcv89cg7VoAyGo5Hwb215YPnvB5u1QCkujzTwREy9uFLBx3RZGKkP5Xpzhc"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -21697,7 +21822,7 @@
      "s": "조선일보"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -21725,7 +21850,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4C6D6lWfTapDU454pzTzJ9LmYnXt4-WSWMZ3hZ2aJBKpJcrTPsA3q0Zc-_M"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "경제",
    "sec2": [
     "정치"
@@ -21753,7 +21878,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5SVTkOgBgUjvqwZRwdO5g7jGDudVFryUf4xFuYv0yOyq1uC89Yqi7Vl2jNBg"
     }
    ],
-   "at": "2026-12-15 19:01",
+   "at": "2026-12-15 19:16",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -21786,17 +21911,191 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "영남대",
+   "news": [
+    {
+     "t": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
+     "u": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfUCR3P9V1_2q1PE0suJCgfHVf72CN8eHNsBKQ0v_SPOknS57nz8bdHty4Us"
+    },
+    {
+     "t": "[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해",
+     "u": "https://www.khan.co.kr/article/202612151822001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMle0Vwf0z78Lg4lC3Idbxj7syBq0d1Zp_8gnpWsDokEFrng_PEW64VITUdDs"
+    },
+    {
+     "t": "[속보]한동훈 의원 영남대서 강경 보수 폭행에 쓰러져",
+     "u": "https://www.newsis.com/view/NISX20261215_0003910300",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFkKdohZu4zIHn6o-PRgC99yI_7A5ABT8Zjxm-OOikGR49dLAFsLElXC6au6Q"
+    }
+   ],
+   "at": "2026-12-15 19:16",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "상여금",
+   "news": [
+    {
+     "t": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
+     "u": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
+     "s": "참여와혁신",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0QSQtHDhlAalJAWdzNTRKysvek30BhHg4LdscoGYl5KubJzs3OFiijwnYmA"
+    },
+    {
+     "t": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
+     "u": "https://www.yna.co.kr/view/AKR20261215076000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrB00pHbzQnkP2g6it-T2hOoyVspJrjL56lXHIwg2mKi96nShJLpqJPJ9sGAo"
+    },
+    {
+     "t": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝'",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02955286645678848&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlExZM72I0WIP95GZdVP-EzuriAHtnukVYUdyTbgStqhpazM9sktGkk5HP7Ew"
+    }
+   ],
+   "at": "2026-12-15 19:16",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "news": [
+    {
+     "t": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
+     "u": "https://www.mk.co.kr/news/it/12233770",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDvt_it6QrLwDBmsttN7dFqRRyTeUG5ASoxjCxle5yL_Um6ukpMNZQis9d-YA"
+    },
+    {
+     "t": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
+     "u": "https://www.hankyung.com/article/2026121501881",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvqtI3Z7_TCBNmmp0fiJGSeTIdobEtOnksjMuYDU55UIsg2Z-BaAenI2osVD0"
+    },
+    {
+     "t": "“비싸도 너무 비싸” 10명 중 7명은 200만원 미만 원하는데…몸값 더 뛸 수도 있는 ‘접는 스마트폰’",
+     "u": "https://www.sedaily.com/article/20126168",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSc1sRfnkrSinl2ZzQTX30dU7SyEOnUeoKcroXnDZJADIRRqk3kGqvau9r7wY"
+    }
+   ],
+   "at": "2026-12-15 19:16",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {
   "woo": "우영우"
  },
- "updated": "2026-12-15 19:01",
+ "updated": "2026-12-15 19:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "영남대",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[속보] 한동훈, 영남대서 폭행당해... 탄핵 반대 집회 중에 ‘봉변’",
+     "u": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQfUCR3P9V1_2q1PE0suJCgfHVf72CN8eHNsBKQ0v_SPOknS57nz8bdHty4Us"
+    },
+    {
+     "t": "[속보]조희대 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변 당해",
+     "u": "https://www.khan.co.kr/article/202612151822001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMle0Vwf0z78Lg4lC3Idbxj7syBq0d1Zp_8gnpWsDokEFrng_PEW64VITUdDs"
+    },
+    {
+     "t": "[속보]한동훈 의원 영남대서 강경 보수 폭행에 쓰러져",
+     "u": "https://www.newsis.com/view/NISX20261215_0003910300",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFkKdohZu4zIHn6o-PRgC99yI_7A5ABT8Zjxm-OOikGR49dLAFsLElXC6au6Q"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "상여금",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "낙찰률·명절상여금 미지급···“공무직 차별 이유 없어”",
+     "u": "https://www.laborplus.co.kr/news/articleView.html?idxno=42009",
+     "s": "참여와혁신",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM0QSQtHDhlAalJAWdzNTRKysvek30BhHg4LdscoGYl5KubJzs3OFiijwnYmA"
+    },
+    {
+     "t": "10월 통화량 4.4조원 늘어…은행채 발행·수출대금 유입 영향",
+     "u": "https://www.yna.co.kr/view/AKR20261215076000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrB00pHbzQnkP2g6it-T2hOoyVspJrjL56lXHIwg2mKi96nShJLpqJPJ9sGAo"
+    },
+    {
+     "t": "코스피 급락한 달에 개미들 우르르…가계 통화 증가폭 7분의 1로 '뚝'",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02955286645678848&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlExZM72I0WIP95GZdVP-EzuriAHtnukVYUdyTbgStqhpazM9sktGkk5HP7Ew"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "“정말 갖고 싶은데 너무 비싸요”…판 커진 ‘폴더블폰’ 시장, 가격이 걸림돌",
+     "u": "https://www.mk.co.kr/news/it/12233770",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDvt_it6QrLwDBmsttN7dFqRRyTeUG5ASoxjCxle5yL_Um6ukpMNZQis9d-YA"
+    },
+    {
+     "t": "눈꽃 여행부터 연말 모임까지…갤럭시 Z로 즐기는 AI 일상",
+     "u": "https://www.hankyung.com/article/2026121501881",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvqtI3Z7_TCBNmmp0fiJGSeTIdobEtOnksjMuYDU55UIsg2Z-BaAenI2osVD0"
+    },
+    {
+     "t": "“비싸도 너무 비싸” 10명 중 7명은 200만원 미만 원하는데…몸값 더 뛸 수도 있는 ‘접는 스마트폰’",
+     "u": "https://www.sedaily.com/article/20126168",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSc1sRfnkrSinl2ZzQTX30dU7SyEOnUeoKcroXnDZJADIRRqk3kGqvau9r7wY"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
+  },
   {
    "kw": "천무 다연장로켓",
    "traffic": "500+",
@@ -21820,8 +22119,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQb4C6D6lWfTapDU454pzTzJ9LmYnXt4-WSWMZ3hZ2aJBKpJcrTPsA3q0Zc-_M"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "정치"
@@ -21850,8 +22149,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdNcv89cg7VoAyGo5Hwb215YPnvB5u1QCkujzTwREy9uFLBx3RZGKkP5Xpzhc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -21879,8 +22178,8 @@
      "s": "조선일보"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -21891,10 +22190,10 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "라이브네이션, 고양 아레나 공사 4년 만에 재개…2032년 준공",
-     "u": "https://www.chosun.com/national/national_general/2026/12/15/KSJC6H7O45DQ3I3CVB36NRSXXM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRj2108o-g60BDv4wNXno-JYKNpN2faoAIQW0uv0TLdjdDGLXtErYaMjZLE7Y4"
+     "t": "고양 K-컬처밸리 아레나 공사 내년 3월 재개…2032년 준공",
+     "u": "https://www.yna.co.kr/view/AKR20261215096800061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPBaxnZURuw37tLWBjvNtXN5_hK4YOmi2pE3E_kpXpgBQybfKqxK393qNoAWA"
     },
     {
      "t": "최대 99년 임대… 라이브네이션, 고양에 2만석 아레나 짓는다",
@@ -21909,8 +22208,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHCuTspFK4wxNCihmCQ0p7Y1wORU3G7XWW3-wWWsEaknuzBvk9eNbgkT0419Y"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -21921,26 +22220,26 @@
    "traffic": "2000+",
    "news": [
     {
-     "t": "[속보] '진술회유 의혹' 박상용 검사 \"법무부서 면직 통보받아\"",
-     "u": "https://www.yna.co.kr/view/AKR20261215159800004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4m2gHVELDFLlBtwVmCJhhmB_Wg6pWtSiWRarx536vKMvhfR2ihpN4wiUafZA"
-    },
-    {
      "t": "대북 송금 수사했다고... 박상용 검사 면직 처분",
      "u": "https://www.chosun.com/national/court_law/2026/12/15/P2GI2DXD7VE4TP5QJM6ZEHTFQQ/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKAcLRfOdo5IcfMKLyabauSkeDJUIsWncgMfeXjKwmfQyTOf8TnyusjY9Wt1c"
     },
     {
-     "t": "법무부, '대북송금 진술회유 의혹' 박상용 검사 면직 징계",
-     "u": "https://www.hankookilbo.com/news/article/A2026121516520002353",
-     "s": "한국일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiQo6vFw3yBzCYOh_-p7-Oe7aZ63hXh5Em7S5EfHEEErrxqOjprSMrZUTW9UM"
+     "t": "野, 박상용 면직에 \"이러려고 이용철 임명했나…명백한 정치보복\"",
+     "u": "https://www.yna.co.kr/view/AKR20261215178000001",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_F647-zqQbOcopzTYpbZbhz-52bxdrHeELOt4b9oIf-SlprhnoUeoaYlxk_E"
+    },
+    {
+     "t": "정점식 \"박상용 면직, 이재명 조폭 정권의 정치보복\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10000782_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx99sNqIEGl-J5Y_lBS4GMZ8-GT0XCSZNu73kqSQXsbwJoyMSX2ZHiqL-F1EA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -21969,8 +22268,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5SVTkOgBgUjvqwZRwdO5g7jGDudVFryUf4xFuYv0yOyq1uC89Yqi7Vl2jNBg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -21999,93 +22298,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4mP8icCmAx23UeQWgpFQNl2NX-U1lNJ1_QN5ZmkUR4uVLRIsUE9PoHbkPrOk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "절대 평가",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "국교위 수능개편 본격화…서·논술형·절대평가에 대학별시험 검토(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261215097851530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3gs1w8Co2qoVoprN-bTJ44VbyhixYpT6BkdaYkz8rxptJ0TXMJ8kSM2XZzsg"
-    },
-    {
-     "t": "[설명자료] 현재 평가 및 대입제도에 대한 공론화 과정 중에 있으며, 확정된 사항은 없습니다",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=462529",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    },
-    {
-     "t": "교육발전계획에 수능 서논술형 전환 담길까…18일 논의 '촉각'",
-     "u": "https://www.newsis.com/view/NISX20261215_0003910144",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZg62K4dpC3qAJATVAZx4r4XJhxq1ep4OQBijz-XJMypU8OYB1SGIl99Ri6q0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "삼현",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "[단독] 삼현, 방산에 다 쏟는다…전용 공장 짓고 M&A 추진 [배창학의 방산인사이드]",
-     "u": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612150095",
-     "s": "한국경제TV",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN8NIiyo8bFNkl3yYHwp5VRkkyM6x0Mwk1oIr6wElJeLsGZrnIugc7nD8g6p0"
-    },
-    {
-     "t": "전장 넘어 로봇까지…현대모비스 로봇 확대 기대에 한국피아이엠·삼현 '부르릉'",
-     "u": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512865",
-     "s": "핀포인트뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1b8O7OsiazOqaiMS2Jm-1LTvMJyhXJQ9dd4RyaYBDRMZZvufAOcyKEO1EJEM"
-    },
-    {
-     "t": "[마감분석] 삼현 4%대 상승세로 마감하며 8만5900원 기록",
-     "u": "https://news.jkn.co.kr/post/1167649",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpM7MHm1KylaIFeSKwdTTjUAvGF3jvHTAD0LuTjKmjCz5y8kEY44OABkpZroE"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "평가",
-   "traffic": "",
-   "news": [
-    {
-     "t": "권익위 \"작년보다 부패사건 증가‥광역의회 청렴도 대폭 낮아져\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10000641_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcxtQLdNQNXJtxAk5JCUxt9VwJP_u4wQuHEgnA9RDYr3KWs4j5j7s5hYzHo3Y"
-    },
-    {
-     "t": "전남광주특별시교육청, 2026년 종합청렴도 평가 3등급 달성",
-     "u": "https://www.yna.co.kr/view/RPR20261215007600353",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5Gg-aSC8I-WeHeObU1dr808FZH61WMN20Shc62V_cXW8MlM_S3GAXdDzvTw"
-    },
-    {
-     "t": "[군포시정 톺아보기] ‘꼴찌의 수모’ 씻어낸 군포시, 종합청렴도 3계단 수직상승…‘시스템 청렴’ 통했다",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339444",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrMeb_TO1AMZD_NnJ54wkvglhkPYH0LDT6Hf2KnGeiQ8h8gHNL-JoLwCNRyro"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "사회"
   }
  ]
 }
