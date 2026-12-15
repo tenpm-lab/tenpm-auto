@@ -199,8 +199,11 @@ def page(it, related, has_og):
     url = f"{BASE}w/{it['id']}.html"
     alt = variants(it)
     title = f"{k} 뜻 — {it['one']}"
-    if alt and alt[0].replace(" ", "") != k.replace(" ", ""):
-        title = f"{k}({alt[0]}) 뜻 — {it['one']}"
+    t_alt = [a for a in alt if a.replace(" ", "") not in (k.replace(" ", ""), it["name"].replace(" ", ""))]
+    if "(" in it["name"] and it["name"].replace(" ", "") != k.replace(" ", ""):   # 이름에 괄호 설명이 있으면 그대로 (케데헌(케이팝데몬헌터스) 뜻)
+        title = f"{re.sub(r'\s*\(', '(', it['name'])} 뜻 — {it['one']}"
+    elif t_alt:   # 12/15 '67 (식스세븐)' 제목이 '67(67(식스세븐)) 뜻'으로 겹쳤음 → 이름과 띄어쓰기만 다른 건 제목에 안 붙임
+        title = f"{k}({t_alt[0]}) 뜻 — {it['one']}"
     desc = (it["one"] + ". " + it["body"])[:150]
     og = f"{BASE}og/{it['id']}.jpg" if has_og else f"{BASE}og/site.jpg"
     ld = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": k, "description": it["one"],

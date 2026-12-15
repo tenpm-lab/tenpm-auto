@@ -348,7 +348,13 @@ GEM_PROMPT = """너는 한국 '실시간 검색어' 편집자야. 검색어마�
    운동선수·경기는 스포츠, 배우·가수·방송은 연예, 국회·정당·정부 정책은 정치, 기업·주식·부동산·환율은 경제,
    AI·반도체·앱·통신·로봇은 IT, 날씨·음식·여행·쇼핑·건강·축제는 생활, 사건·사고·재판·교육·노동은 사회.
 4) sec2: 그 기사가 정말 다른 분야 뉴스로도 읽힐 때만 0~2개 배열. 애매하면 []. (야구 선수 이적은 스포츠만, 정치 아님)
-JSON 배열로만 답해: [{"kw":"검색어","name":"...","why":"...","sec":"...","sec2":[]}]"""
+5) 불륜·이혼·소송·재판·범죄·마약·성범죄·폭행·사망·자살 같은 얘기에 사람 이름이 나오면 그 사람이 당사자인지,
+   증인·장소 주인·방송에서 일화를 말한 사람인지 기사 그대로 구분해. '연루' 같은 애매한 말은 쓰지 마.
+   당사자가 아니면 name 에 그 사람 이름과 불륜·소송 같은 낱말을 같이 붙이지 마. (예: 송은이 사옥 CCTV 일화)
+6) img: 이 일과 연관된 사진 찾기용. {"t":"person","q":"한국어 위키백과 문서 이름"} 또는 {"t":"thing","q":"영어 검색어 2~4단어"}.
+   유명인 한 명이 주인공이고 5)번 같은 민감한 얘기가 아닐 때만 person. 그 외(민감한 얘기 포함)는 thing 으로
+   상황을 나타내는 평범한 사진 검색어(예: courtroom, olympic stadium, winter fur jacket, kart racing game). 사람 이름은 thing 에 넣지 마.
+JSON 배열로만 답해: [{"kw":"검색어","name":"...","why":"...","sec":"...","sec2":[],"img":{"t":"thing","q":"..."}}]"""
 
 
 def gem_model(key):
@@ -391,7 +397,8 @@ def gemini_batch(rows):
             arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
             print(f"제미나이 {model} 키{(start + n) % len(GEM_KEYS) + 1}: {len(arr)}개")
             return {str(a.get("kw", "")).strip(): (str(a.get("name", "")).strip(), str(a.get("why", "")).strip(),
-                    str(a.get("sec", "")).strip(), [x for x in (a.get("sec2") or []) if isinstance(x, str)])
+                    str(a.get("sec", "")).strip(), [x for x in (a.get("sec2") or []) if isinstance(x, str)],
+                    a.get("img") if isinstance(a.get("img"), dict) else {})
                     for a in arr if isinstance(a, dict)}
         except urllib.error.HTTPError as e:
             print("제미나이 실패", e.code, "→ 다음 키")   # 429 = 한도
@@ -430,6 +437,7 @@ STORY_PROMPT = """너는 한국 실검 사이트 '뚜둥'의 뉴스 정리 담�
 - 말투는 '~했어요 / ~래요 / ~예요'.
 - 기사 제목에 나온 사실만 써. 숫자·이름·날짜는 제목에 있는 것만. 짐작·평가·감정·비난은 쓰지 마.
 - 사람 이름이 나오면 기사에 나온 사실만, 기사에 없는 죄·사건·소문을 붙이지 마.
+- 불륜·소송·범죄·사망 같은 얘기면 그 사람이 당사자인지, 증인·장소 주인·일화를 말한 사람인지 분명히 써. '연루' 같은 애매한 말은 쓰지 마.
 - 꼭 '한 줄 설명'과 같은 사건 하나만 써. 같은 검색어라도 다른 사건 기사(예: 모기 → 다른 나라 환자 이야기)는 섞지 마. 부족하면 문장 수를 줄여(최소 2문장).
 - 숫자는 기사 제목에 적힌 모양 그대로(1,000억이면 1,000억).
 JSON 배열로만 답해: [{"kw":"검색어","story":"..."}]"""
@@ -468,7 +476,7 @@ def gemini_story(rows):
 def story_ok(story, titles):
     """지어낸 숫자·영문이 없고 길이가 맞는지."""
     src = norm(" ".join(titles))
-    if not (45 <= len(story) <= 380) or len(re.findall(r"[.!?]", story)) < 2:
+    if not (45 <= len(story) <= 380) or len(re.findall(r"[.!?]", story)) < 2 or "연루" in story:
         return False
     for tok in re.findall(r"\d[\d.,]*", story):
         if norm(tok.rstrip(".,")) not in src:
@@ -483,6 +491,8 @@ def ai_ok(kw, name, why, titles):
     """AI 가 지어낸 건 버림: 길이, 숫자·영문 이름이 기사에 있는지."""
     src = norm(" ".join(titles))
     if not (2 <= len(name) <= 18 and 8 <= len(why) <= 60):
+        return False
+    if "연루" in name + why:   # 12/15 '송은이 불륜 소송 연루' — 당사자인지 흐리는 말은 안 씀
         return False
     for tok in re.findall(r"\d[\d.,]*", name + " " + why):
         if norm(tok.rstrip(".,")) not in src:
@@ -559,6 +569,56 @@ def hits_for(words):
                 out[it["id"]] = w
                 break
     return out
+
+
+UA = {"User-Agent": "ttudung-bot/1.0 (https://ttudung.com)"}
+
+
+def _get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
+        return json.loads(r.read())
+
+
+def free_image(iq):
+    """12/15 사장님 "연관만 되면 크게 상관 없어" → 저작권 걱정 없는 사진 먼저.
+    person = 한국어 위키백과 대표 사진(자유 이용 사진만), thing = Openverse(상업 이용 가능한 CC 사진).
+    돌려줌: {"u": 큰 사진, "s": 작은 사진, "by": 지은이, "lic": 라이선스, "src": 원본 쪽} 또는 {}. 429 면 None."""
+    q = (iq or {}).get("q", "").strip()
+    if not q:
+        return {}
+    try:
+        if iq.get("t") == "person":
+            j = _get("https://ko.wikipedia.org/w/api.php?action=query&format=json&redirects=1&prop=pageimages"
+                     "&piprop=name&pilicense=free&titles=" + urllib.parse.quote(q))
+            name_ = next((pg.get("pageimage") for pg in j.get("query", {}).get("pages", {}).values() if pg.get("pageimage")), "")
+            if not name_:
+                return {}
+            j = _get("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata"
+                     "&iiurlwidth=900&titles=" + urllib.parse.quote("File:" + name_))
+            ii = next(iter(j.get("query", {}).get("pages", {}).values()), {}).get("imageinfo", [{}])[0]
+            em = ii.get("extmetadata", {})
+            by = re.sub(r"<[^>]+>", "", em.get("Artist", {}).get("value", "")).strip()[:40]
+            u = ii.get("thumburl") or ii.get("url", "")
+            if not u:
+                return {}
+            return {"u": u, "s": u, "by": by, "lic": em.get("LicenseShortName", {}).get("value", "")[:20],
+                    "src": ii.get("descriptionurl", "")}
+        j = _get("https://api.openverse.org/v1/images/?format=json&license_type=commercial&mature=false&page_size=10&q="
+                 + urllib.parse.quote(q))
+        rs = [r for r in j.get("results", []) if (r.get("width") or 0) >= 600 and r.get("url", "").startswith("https://")]
+        rs.sort(key=lambda r: ((r.get("width") or 0) >= (r.get("height") or 0), r.get("width") or 0), reverse=True)  # 가로 사진 먼저
+        if not rs:
+            return {}
+        r = rs[0]
+        lic = ("CC " + str(r.get("license", "")).upper() + " " + str(r.get("license_version", "") or "")).strip()
+        return {"u": r["url"], "s": r.get("thumbnail") or r["url"], "by": str(r.get("creator") or "")[:40],
+                "lic": lic.replace("CC CC0", "CC0").replace("CC PDM", "PD"), "src": r.get("foreign_landing_url", "")}
+    except urllib.error.HTTPError as e:
+        print("무료 사진 실패", e.code, q)
+        return None if e.code == 429 else {}
+    except Exception as e:
+        print("무료 사진 실패", type(e).__name__, q)
+        return {}
 
 
 def main():
@@ -678,16 +738,26 @@ def main():
     if GEM_KEYS:
         now_rank = {x["kw"]: i for i, x in enumerate(items)}   # 지금 실검판에 떠 있는 것부터
         todo = [d for d in sorted(day, key=lambda d: (now_rank.get(d["kw"], 99), d.get("best", 99)))
-                if ((why.get(d["kw"]) or {}).get("by") != "AI" or not (why.get(d["kw"]) or {}).get("sec")) and (why.get(d["kw"]) or {}).get("ai", 0) < 3
+                if ((why.get(d["kw"]) or {}).get("by") != "AI" or not (why.get(d["kw"]) or {}).get("sec")
+                     or (d["kw"] in now_rank and now_rank[d["kw"]] < 10 and not (why.get(d["kw"]) or {}).get("iq")
+                         and not (why.get(d["kw"]) or {}).get("iqt")))   # 12/15 사진 검색어가 없는 지금 10개도 한 번 다시
+                and (why.get(d["kw"]) or {}).get("ai", 0) < 3
                 and any(re.search(r"[가-힣]", n.get("t", "")) for n in d.get("news", []))][:20]
         got = gemini_batch([(d["kw"], [clean(n["t"]) for n in d.get("news", [])]) for d in todo])
         for d in todo:
             w = why.setdefault(d["kw"], {"why": "", "tag": "", "by": "기사"})
-            nm, wy, sc, sc2 = (list(got.get(d["kw"], ())) + ["", "", "", []])[:4]
+            if got:
+                w["iqt"] = 1
+            nm, wy, sc, sc2, iq = (list(got.get(d["kw"], ())) + ["", "", "", [], {}])[:5]
             titles = [clean(n["t"]) for n in d.get("news", [])]
             if got and nm and wy and ai_ok(d["kw"], nm, wy, titles):
                 why[d["kw"]] = {"why": wy, "topic": nm, "tag": w.get("tag", ""), "by": "AI", "ev": event(wy),
                                 "sec": sc if sc in SEC_ORDER else "", "sec2": [x for x in sc2 if x in SEC_ORDER and x != sc][:2]}
+                for k_ in ("img", "imgs", "imgu", "imgt", "p", "fi", "ft", "iqt", "story", "sd", "st"):   # 사진 찾은 기록은 그대로 둠
+                    if k_ in w:
+                        why[d["kw"]][k_] = w[k_]
+                if iq.get("t") in ("person", "thing") and str(iq.get("q", "")).strip():
+                    why[d["kw"]]["iq"] = {"t": iq["t"], "q": str(iq["q"]).strip()[:40]}
             elif got:
                 w["ai"] = w.get("ai", 0) + 1   # AI 가 못 쓰거나 검사에서 떨어짐 → 3번까지만 다시
         # 12/9 사장님 "그래 그렇게 하자" → 분야도 AI 가 정한 걸로 (낱말로 나누면 정치 탭에 야구 선수가 섞였음)
@@ -760,6 +830,21 @@ def main():
                 if m["img"]:
                     w["img"], w["imgs"], w["imgu"] = m["img"], n.get("s", ""), n["u"]
         print("AI 이름 예:", " / ".join(f'{d["kw"]}→{why[d["kw"]].get("topic")}' for d in todo[:8] if why.get(d["kw"], {}).get("by") == "AI"))
+    # 12/15 무료 사진(위키백과·Openverse) 먼저 — 지금 실검판 10개 중 아직 안 찾은 것, 한 번에 6개까지, 검색어마다 한 번만
+    fcnt = 0
+    for x in items[:10]:
+        w = why.get(x["kw"])
+        if fcnt >= 6 or not w or w.get("fi") or w.get("ft") or not w.get("iq"):
+            continue
+        fcnt += 1
+        fi = free_image(w["iq"])
+        if fi is None:   # 한도(429) → 다음 차례에
+            break
+        w["ft"] = 1
+        if fi:
+            w["fi"] = fi
+    if fcnt:
+        print("무료 사진 찾기:", fcnt, "개")
     # 12/10 분야 탭의 지난 검색어도 사진이 나오게: 실검판에 있을 때 구글 기사 작은 사진을 why 에 남겨 둠
     for x in items:
         pic = next((n.get("p") for n in (x.get("news") or []) if n.get("p")), "")
