@@ -89,6 +89,15 @@ def first_seen(name):
     return (min(dates) if dates else ""), old
 
 
+FORMAT = re.compile(r"챌린지|영상|릴스|숏폼|쇼츠|사이트|앱|게임|포즈|놀이|계정|필터|인증샷|댄스|춤|브이로그|캐릭터|테스트|ASMR")
+
+
+def is_phrase(it):
+    """12/15 사장님 "신조어랑 요즘에 카테고리들이 약간 섞인 느낌" → 온라인 유행 중 사람들이 입으로 따라 쓰는 말만 '이게 뭔 말'(밈),
+    영상·놀이·앱 같은 형식이면 '이게 뭔데'(SNS·챌린지)."""
+    return not (FORMAT.search(it.get("one", "")) or FORMAT.search(it.get("name", "")))
+
+
 def set_age(it):
     """자동으로 넣는 말: '언제부터'·막 뜬 말 여부를 기사 첫 등장 날짜로 정함 (우리 사이트에 넣은 날 아님)."""
     f, old = first_seen(it["name"])
@@ -452,7 +461,7 @@ def main():
                     it.pop("fresh", None)
                 if it["seen"] < (datetime.now(KST) - timedelta(days=60)).strftime("%Y-%m-%d"):
                     it["status"] = "fading"   # 12/15 사장님 "별 이슈가 없었던데" — 옛날 글에서 찾은 말은 '떠오르는 중' 아님
-            if cat == "온라인":
+            if cat == "온라인" and is_phrase(it):
                 it["word"] = 1
             items.append(it)
             known[nk] = it
@@ -491,7 +500,7 @@ def main():
               "src": (c.get("refs") or [])[:2] + [{"t": f"{a['s']} · {a['t']}", "u": a["u"]} for a in more[:2]],
               "seen": TODAY, "added": TODAY, "auto": 1}
         set_age(it)
-        if it["cat"] == "온라인":
+        if it["cat"] == "온라인" and is_phrase(it):
             it["word"] = 1
         items.append(it)
         known[nk] = it

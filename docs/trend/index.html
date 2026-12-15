@@ -96,6 +96,8 @@ button{font-family:inherit}
 .mtab{position:sticky;top:0;z-index:30;display:flex;gap:6px;margin:0 -18px 18px;padding:10px 18px;background:var(--paper)}
 .mtab button{flex:1;border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:12px;padding:10px 0;font:800 16px/1 var(--body);cursor:pointer}
 .mtab button[aria-selected="true"]{background:var(--ink);color:#fff}
+.mtab button{white-space:nowrap;letter-spacing:-.02em}.mtab button i{font-style:normal;margin-right:4px;font-size:.92em}
+@media (max-width:420px){.mtab{gap:5px}.mtab button{font-size:14.5px;padding:9px 0}.mtab button i{display:block;margin:0 0 3px;font-size:17px}}
 .ph{margin:4px 0 12px}
 .card{display:flex;align-items:center;gap:10px;margin:0 0 10px;padding:16px 18px;border:2px solid var(--ink);border-radius:18px;background:#fff;text-decoration:none;color:var(--ink);flex-wrap:wrap}
 .card b{font-size:17px;font-weight:800}.card span{flex-basis:100%;order:3;font-size:14px;color:var(--mute)}.card i{margin-left:auto;font-style:normal;font-weight:800;font-size:14px}
@@ -311,7 +313,7 @@ body:has(.bg.on) .fab{display:none}
     <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
-  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true">실검</button><button role="tab" data-t="word" aria-selected="false">신조어</button><button role="tab" data-t="dict" aria-selected="false">요즘</button><button role="tab" data-t="year" aria-selected="false">결산</button></nav>
+  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true"><i aria-hidden="true">🔥</i>실검</button><button role="tab" data-t="word" aria-selected="false"><i aria-hidden="true">💬</i>이게 뭔 말</button><button role="tab" data-t="dict" aria-selected="false"><i aria-hidden="true">👀</i>이게 뭔데</button><button role="tab" data-t="year" aria-selected="false"><i aria-hidden="true">🏆</i>결산</button></nav>
 
   <div class="pane" data-p="live">
   <section class="board" aria-labelledby="bh">
@@ -362,8 +364,8 @@ body:has(.bg.on) .fab{display:none}
       <a href="#t=live" onclick="goTab('live');scrollTo(0,0);return false">지금 실검</a>
       <a href="log/">실검 기록장</a>
       <a href="year/">올해의 키워드</a>
-      <a href="#t=word" onclick="goTab('word');scrollTo(0,0);return false">신조어</a>
-      <a href="#t=dict" onclick="goTab('dict');scrollTo(0,0);return false">요즘 뜨는 것</a>
+      <a href="#t=word" onclick="goTab('word');scrollTo(0,0);return false">이게 뭔 말</a>
+      <a href="#t=dict" onclick="goTab('dict');scrollTo(0,0);return false">이게 뭔데</a>
       <a href="#" onclick="document.getElementById('fab').click();return false">제보·의견</a>
       <a href="#" onclick="ideaForm('제휴');return false">광고·제휴 문의</a>
       <a href="privacy/">개인정보 처리방침</a>
@@ -381,9 +383,10 @@ body:has(.bg.on) .fab{display:none}
 let SET="dict";
 /* 12/15 사장님 "저런 챌린지 나 이런거도 넣고싶어" → 이름에 '챌린지'가 들어간 건 요즘 탭 '챌린지' 분류로 */
 const ISCH=i=>!!i.ch||/챌린지/.test(i.name);
-const ISW=i=>!ISCH(i)&&(i.cat==="말"||(i.cat==="키워드"&&!i.hot)||!!i.word);
-const LBL=i=>ISCH(i)?"챌린지":ISW(i)?(i.cat==="말"?"유행어":i.cat==="키워드"?"트렌드 용어":"밈"):(i.cat==="온라인"?"SNS":i.cat==="키워드"?"트렌드":i.cat);
-const CATSET={word:["전체","유행어","밈","트렌드 용어"],dict:["전체","챌린지","먹거리","장소","볼거리","물건","SNS","트렌드"]};
+/* 12/15 사장님 "신조어랑 요즘에 카테고리들이 약간 섞인 느낌" → 기준 하나: 입으로 따라 말하면 '이게 뭔 말'(word), 먹고·가고·사고·보고·따라 하면 '이게 뭔데'(dict) */
+const ISW=i=>!ISCH(i)&&(i.cat==="말"||i.cat==="키워드"||!!i.word);
+const LBL=i=>ISW(i)?(i.cat==="말"?"유행어":i.cat==="키워드"?"트렌드 용어":"밈"):(ISCH(i)||i.cat==="온라인"?"SNS·챌린지":i.cat);
+const CATSET={word:["전체","유행어","밈","트렌드 용어"],dict:["전체","SNS·챌린지","먹거리","장소","볼거리","물건"]};
 const inSet=i=>SET==="word"?ISW(i):!ISW(i);
 const ST={hot:"요즘 대세",rising:"떠오르는 중",steady:"꾸준히 씀",fading:"지난 유행"};
 const ORD={hot:0,rising:1,steady:2,fading:3};
@@ -986,7 +989,7 @@ fetch(API+"?a=ideas").then(r=>r.json()).then(d=>{const L=(d&&d.ideas)||[];if(!L.
 // 12/9 사장님 "A안 가자" — 위쪽 탭: 실검 / 사전 / 결산
 function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
   document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(t==="word"?"dict":t));
-  if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
+  if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 쓰는 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
   if(!keep)history.replaceState(null,"",t==="live"?location.pathname+location.search:"#t="+t);
   /* 12/10 사장님 "신조어 맨위가 열리는게 아니라 스크롤 내린부분부터 보이넹" → 탭(위에 붙는 막대)은 offsetTop 이 같이 움직여서, 막대 바로 위 표시로 계산 */
   if(!keep){const y=$("#mtop").getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo({top:y,behavior:"instant"})}}

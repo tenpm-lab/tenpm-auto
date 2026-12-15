@@ -163,11 +163,11 @@ NAV = (MOVE + GC + '<nav class="sub"><button class="bk" type="button" onclick="(
 
 # 12/10 탭 4개: 신조어(말·키워드·말로 쓰는 밈 word=1) / 요즘(나머지)
 def isch(it): return bool(it.get("ch")) or "챌린지" in it.get("name", "")
-def isw(it): return not isch(it) and (it.get("cat") == "말" or (it.get("cat") == "키워드" and not it.get("hot")) or bool(it.get("word")))
+def isw(it): return not isch(it) and (it.get("cat") in ("말", "키워드") or bool(it.get("word")))   # 12/15 말이면 '이게 뭔 말', 것이면 '이게 뭔데'
 def lbl(it):
-    if isch(it): return "챌린지"
     if isw(it): return {"말": "유행어", "키워드": "트렌드 용어"}.get(it["cat"], "밈")
-    return {"온라인": "SNS", "키워드": "트렌드"}.get(it.get("cat"), it.get("cat", ""))
+    if isch(it) or it.get("cat") == "온라인": return "SNS·챌린지"
+    return it.get("cat", "")
 
 
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -243,7 +243,7 @@ def page(it, related, has_og):
 {('<details class="wmore" open><summary>좀 더 자세히</summary><div class="mb">' + lines(it['body']) + '</div></details>') if it.get('why') else ''}
 <figure class="card"><img src="{og}" alt="{e(k)} 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 {srcs}</div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'요즘 말 더 보기' if isw(it) else '요즘 뜨는 거 더 보기'}</a></div>
+<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'이게 뭔 말 더 보기' if isw(it) else '이게 뭔데 더 보기'}</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel">{rel}</ul>
 <footer>마지막 확인 {e(it.get('seen'))} · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
