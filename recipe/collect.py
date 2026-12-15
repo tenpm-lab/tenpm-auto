@@ -130,7 +130,7 @@ PROMPT = """너는 레시피 정리 담당이야. 유튜브 요리 영상의 제
 - 재료 이름은 흔한 이름으로(예: 대파, 양파, 돼지고기 앞다리살, 진간장). 양념도 재료로 넣어.
 - 재료마다 r: 1=필수(빼면 이 요리가 안 됨), 0=선택(토핑·취향·대체 가능, 설명란에 '선택'·'생략 가능'·'취향껏'이면 0).
 - 재료마다 b: 1=집에 늘 있는 기본 양념(소금·후추·설탕·식용유·참기름·간장·다진마늘·물 등), 아니면 0.
-- steps: 설명란에 순서가 있으면 너의 말로 아주 짧게 3~7단계(한 단계 30자 이내, 원문 문장을 그대로 베끼지 마). 순서가 없으면 [].
+- steps: 설명란에 순서가 있으면 너의 말로 아주 짧게 3~7단계(한 단계 30자 이내, 원문 문장을 그대로 베끼지 마). 말투는 명료체 '~한다.'(예: '돼지고기를 중불에 3분 볶는다.'), '~해요·~하세요' 금지. 순서가 없으면 [].
 - 설명란에 재료가 3개 미만이면 ok:false.
 - servings(몇 인분), minutes(걸리는 시간)는 적혀 있을 때만 숫자, 없으면 null.
 - level: 재료 수·단계로 판단해 1(아주 쉬움)~3(손 많이 감).
@@ -163,7 +163,7 @@ def extract(menu, vids):
 
 
 STEP_PROMPT = """이 요리 영상을 보고 정리해.
-1) steps: 만드는 순서 3~8단계, 한 단계 35자 이내. 너의 말로 짧게(영상 속 말을 그대로 옮기지 마). 영상에 실제로 나온 것만. 불 세기·시간이 나오면 넣어. 단계 앞에 번호는 붙이지 마.
+1) steps: 만드는 순서 3~8단계, 한 단계 35자 이내. 너의 말로 짧게(영상 속 말을 그대로 옮기지 마). 영상에 실제로 나온 것만. 불 세기·시간이 나오면 넣어. 단계 앞에 번호는 붙이지 마. 말투는 명료체 '~한다.'(예: '물 500ml를 붓고 10분 끓인다.'), '~해요·~하세요' 금지.
 2) qty: 아래 재료 중 양이 빈 것만, 영상에서 말하거나 화면에 나온 양(예: 1큰술, 200g, 반 개). 안 나오면 넣지 마.
 재료: {ing}
 JSON으로만 답해: {{"steps":["..."],"qty":{{"재료이름":"양"}}}}"""
@@ -181,7 +181,7 @@ def video_steps(vid, ing):
         with urllib.request.urlopen(req, timeout=300) as r:
             j = json.loads(r.read())
         o = json.loads(re.search(r"\{.*\}", j["candidates"][0]["content"]["parts"][0]["text"], re.S).group(0))
-        steps = [re.sub(r"^\s*\d+[.)]\s*", "", re.sub(r"\s+", " ", str(x))).strip()[:45] for x in (o.get("steps") or []) if str(x).strip()][:8]
+        steps = [re.sub(r"^\s*(\d+\s*단계\s*[:.)]?|\d+[.)])\s*", "", re.sub(r"\s+", " ", str(x))).strip()[:45] for x in (o.get("steps") or []) if str(x).strip()][:8]
         qty = {str(k): str(v).strip()[:20] for k, v in (o.get("qty") or {}).items() if str(v).strip()}
         for x in ing:
             if not x.get("q") and qty.get(x["n"]):
@@ -247,7 +247,7 @@ def check(rec, desc):
             ing.append({"n": n, "q": str(x.get("q", "")).strip()[:20], "r": 0 if x.get("r") == 0 else 1, "b": 1 if x.get("b") == 1 else 0})
     if len(ing) < 3:
         return None
-    steps = [re.sub(r"^\s*\d+[.)]\s*", "", re.sub(r"\s+", " ", str(s))).strip()[:45] for s in (rec.get("steps") or []) if str(s).strip()][:7]
+    steps = [re.sub(r"^\s*(\d+\s*단계\s*[:.)]?|\d+[.)])\s*", "", re.sub(r"\s+", " ", str(s))).strip()[:45] for s in (rec.get("steps") or []) if str(s).strip()][:7]
     return {"ing": ing, "steps": steps, "servings": rec.get("servings") if isinstance(rec.get("servings"), (int, float)) else None,
             "minutes": rec.get("minutes") if isinstance(rec.get("minutes"), (int, float)) else None,
             "level": rec.get("level") if rec.get("level") in (1, 2, 3) else 2}
