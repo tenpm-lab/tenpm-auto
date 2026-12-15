@@ -4030,7 +4030,7 @@
   {
    "kw": "장유빈",
    "first": "21:16",
-   "last": "22:16",
+   "last": "22:31",
    "best": 1,
    "news": [
     {
@@ -4086,7 +4086,7 @@
   {
    "kw": "내일 날씨",
    "first": "22:01",
-   "last": "22:16",
+   "last": "22:31",
    "best": 1,
    "news": [
     {
@@ -4096,16 +4096,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfiMHNuOMQGl-VEN1f2vM1lee0VXx9je7LR612lGvgUzpWI_rCUF2DxraTreQ"
     },
     {
+     "t": "“출근길 우산 챙기세요”…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼7도",
+     "u": "https://www.mk.co.kr/news/society/12235051",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5eBRZTMxyICDQvvmNBcjXH2KBA3pepA-nP5k3E6Famc2jh_JqCdtzsUOHSg"
+    },
+    {
      "t": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD4rQpblh34zRHCRvG_PRq1d4ghjRf5RHHWU5YErKInWgWIzk83r3lxiwJOJ4"
-    },
-    {
-     "t": "동해안 다시 폭설…이번 주도 잦은 눈비",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8738723",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ94G8DEfE6m3oYuMO0qXTLYIp4W4Bygv5iup6ikKYWuA10jIMp2hKKI4ZhLTc"
     }
    ],
    "sec": "생활",
@@ -4116,7 +4116,7 @@
   {
    "kw": "강제 징수",
    "first": "22:01",
-   "last": "22:16",
+   "last": "22:31",
    "best": 1,
    "news": [
     {
@@ -4146,14 +4146,14 @@
   {
    "kw": "공유",
    "first": "22:01",
-   "last": "22:16",
+   "last": "22:31",
    "best": 2,
    "news": [
     {
-     "t": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852113",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_3HRbLAQHNQNfaGk-7QkXqMYbWsbsGWEyFy-XLul8SCiNmz1MT-LC7mJxKTs"
+     "t": "\"그때보다 예뻐졌다\"…공유, 3년 만에 만난 장도연과 번호 교환",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/15/2026121520241936129",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIW9a1EgIBOz4ZwzyRDvmZJT-kqpXo6RWK95xGPv9uZtf4YeCL8T45xgbnm2A"
     },
     {
      "t": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
@@ -4161,10 +4161,10 @@
      "s": "조선일보"
     },
     {
-     "t": "공유 \"방송국서 겪은 무례함을 기억해\"…데뷔 초 회상",
-     "u": "https://www.news1.kr/entertain/broadcast-tv/6387985",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9tT8m6oOnPmwmrn8f-Kl5CSJgMz7mzAoJp1d-AATYHdKdMH_nW7t1O0wVfdk"
+     "t": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852113",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_3HRbLAQHNQNfaGk-7QkXqMYbWsbsGWEyFy-XLul8SCiNmz1MT-LC7mJxKTs"
     }
    ],
    "sec": "연예",
@@ -4173,7 +4173,7 @@
   {
    "kw": "유럽",
    "first": "22:13",
-   "last": "22:16",
+   "last": "22:31",
    "best": 1,
    "news": [
     {
@@ -4199,22 +4199,37 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "이마트 트레이더스",
+   "first": "22:31",
+   "last": "22:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
+     "u": "https://www.yna.co.kr/view/AKR20261215112000030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK32vQup9EQAimEg3i1UUXa1QBI2cBZWmQClehPS0L06Bvpw73c1tnL4CceSA"
+    },
+    {
+     "t": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
+     "u": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQux2Pku5y0Rk6MTwT4VBxMnaco9PRns2M3jrqMmId4kkY5uDOP1jseQlY0Bis"
+    },
+    {
+     "t": "트레이더스 거침없는 확장, 코스트코 텃밭까지 흔든다",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=317769",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP3Q1hNlBEY-0IceqVrEidBXquXZbU65IZ2vS2Fiucn8VsXdkPGnSckCO_LZQ"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
   }
  ],
  "why": {
-  "김광규": {
-   "why": "김광규가 30년 된 연희동 집을 싹 고쳐 모델하우스 같아 만족한다고 밝혔대요.",
-   "topic": "김광규 연희동 집 수리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "imgt": 1,
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=570,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120905390216605_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/09/2026120905390216605"
-  },
   "부총리": {
    "why": "배경훈이 6G가 피지컬 AI 시대를 주도해 2030년까지 시장점유율 20%에 도전한대요.",
    "topic": "배경훈 피지컬 AI 주도",
@@ -14280,8 +14295,6 @@
    "tag": "",
    "by": "기사",
    "topic": "",
-   "iqt": 1,
-   "ai": 1,
    "imgt": 1,
    "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
    "imgs": "연합뉴스",
@@ -14455,27 +14468,34 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=110216112"
    }
   },
-  "공유": {
-   "why": "공유가 장도연과의 살롱드립 재회에서 3년 만에 전화번호를 주고받으며 설렘을 전했대요.",
-   "topic": "배우 공유 방송 출연",
-   "tag": "",
+  "카이 하베르츠": {
+   "why": "6경기 무승 끝에 본머스를 완파하고 선두 독주를 재시동했대요.",
+   "topic": "아스널 본머스 4-1 완파",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "스포츠",
    "sec2": [],
-   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212002100005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261212002100005",
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1YLM82M7csyk7cw6wROAoWzEjVuXT9TY8EWG8FNKFYXftFhYgpEr63IUDxXs",
    "iqt": 1,
-   "story": "배우 공유가 유튜브 예능 '살롱드립'에서 장도연과 3년 만에 재회했어요. 두 사람은 방송에서 3년 만에 전화번호를 주고받으며 설렘을 전했대요.",
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261214074552_2432747_1200_1081.jpeg",
+   "imgs": "이투데이",
+   "imgu": "https://www.etoday.co.kr/news/view/2660243",
+   "story": "아스널이 6경기 무승 끝에 본머스를 4-1로 완파하며 프리미어리그 선두 독주를 재시동했어요. 외데고르는 하베르츠가 원한 페널티킥을 맡아 아스널 통산 50골을 넣었어요. 한편 바이에른 뮌헨이 하베르츠 영입을 추진한다는 소식이 나왔어요.",
    "sd": "2026-12-15",
    "st": 0,
-   "iq": {
-    "t": "person",
-    "q": "공유"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
-   "ft": 1
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhiVoxfkluxYNcLCa64EJ6AbKd-KEdySoFPfyg8j1dw85py5HgY_ohXMNmITI"
   },
   "유럽": {
    "why": "새 유로화 지폐 도안으로 유럽 토종새와 강이 선정되었대요.",
@@ -14508,34 +14528,65 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLMlf3vwUu70F-MfdAn1dABDI2RxUa_StEy0H0v0Cbgbdq12VaKn4mETmQ7q4"
   },
-  "카이 하베르츠": {
-   "why": "6경기 무승 끝에 본머스를 완파하고 선두 독주를 재시동했대요.",
-   "topic": "아스널 본머스 4-1 완파",
-   "tag": "스포츠",
+  "이마트 트레이더스": {
+   "why": "트레이더스 의정부점, 나흘간 10만명 방문",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "imgt": 1,
+   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/12/10/PYH2026121017310001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261215112000030",
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK32vQup9EQAimEg3i1UUXa1QBI2cBZWmQClehPS0L06Bvpw73c1tnL4CceSA"
+  },
+  "강제 징수": {
+   "why": "국세청이 세탁 바구니에 현금을 숨긴 고액체납자 등 914명을 집중 추적해 재산을 압류했대요.",
+   "topic": "고액체납자 재산 강제 징수",
+   "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "soccer stadium match"
+    "q": "tax evasion courtroom money seizure"
    },
-   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261214074552_2432747_1200_1081.jpeg",
-   "imgs": "이투데이",
-   "imgu": "https://www.etoday.co.kr/news/view/2660243",
-   "story": "아스널이 6경기 무승 끝에 본머스를 4-1로 완파하며 프리미어리그 선두 독주를 재시동했어요. 외데고르는 하베르츠가 원한 페널티킥을 맡아 아스널 통산 50골을 넣었어요. 한편 바이에른 뮌헨이 하베르츠 영입을 추진한다는 소식이 나왔어요.",
+   "img": "https://www.segye.com/content/image/2026/12/15/20261215508989.jpg",
+   "imgs": "세계일보",
+   "imgu": "https://www.segye.com/newsView/20261215507831",
+   "story": "국세청이 세탁 바구니에 현금을 숨긴 고액체납자 등 914명을 집중 추적해 재산을 압류했어요. 올해 고액체납자가 숨긴 3조 2000억 원의 재산을 징수하고 확보했대요.",
    "sd": "2026-12-15",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwwO3ue513oArb59VRmzrvm6N9ksQ1bE2LeY6uDzlsHGwNDj30hjqEeH9qiHs"
+  },
+  "공유": {
+   "why": "공유가 장도연과의 살롱드립 재회에서 3년 만에 전화번호를 주고받으며 설렘을 전했대요.",
+   "topic": "배우 공유 방송 출연",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/12/AKR20261212002100005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261212002100005",
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1YLM82M7csyk7cw6wROAoWzEjVuXT9TY8EWG8FNKFYXftFhYgpEr63IUDxXs",
+   "iqt": 1,
+   "story": "배우 공유가 유튜브 예능 '살롱드립'에서 장도연과 3년 만에 재회했어요. 두 사람은 방송에서 3년 만에 전화번호를 주고받으며 설렘을 전했대요.",
+   "sd": "2026-12-15",
+   "st": 0,
+   "iq": {
+    "t": "person",
+    "q": "공유"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhiVoxfkluxYNcLCa64EJ6AbKd-KEdySoFPfyg8j1dw85py5HgY_ohXMNmITI"
+   "ft": 1
   },
   "내일 날씨": {
    "why": "강원 산간에 최고 30㎝ 폭설이 내리며 대설특보가 내려졌대요.",
@@ -14586,30 +14637,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=175843576"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmFwooZjYpudJzh5cswe-VQpFKsoST_1c5yc4yKt0RPnCWk_thaM5ZQzXmktU"
-  },
-  "강제 징수": {
-   "why": "국세청이 세탁 바구니에 현금을 숨긴 고액체납자 등 914명을 집중 추적해 재산을 압류했대요.",
-   "topic": "고액체납자 재산 강제 징수",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tax evasion courtroom money seizure"
-   },
-   "img": "https://www.segye.com/content/image/2026/12/15/20261215508989.jpg",
-   "imgs": "세계일보",
-   "imgu": "https://www.segye.com/newsView/20261215507831",
-   "story": "국세청이 세탁 바구니에 현금을 숨긴 고액체납자 등 914명을 집중 추적해 재산을 압류했어요. 올해 고액체납자가 숨긴 3조 2000억 원의 재산을 징수하고 확보했대요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwwO3ue513oArb59VRmzrvm6N9ksQ1bE2LeY6uDzlsHGwNDj30hjqEeH9qiHs"
   }
  },
  "recent": [
@@ -15039,10 +15066,10 @@
    "kw": "공유",
    "news": [
     {
-     "t": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852113",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_3HRbLAQHNQNfaGk-7QkXqMYbWsbsGWEyFy-XLul8SCiNmz1MT-LC7mJxKTs"
+     "t": "\"그때보다 예뻐졌다\"…공유, 3년 만에 만난 장도연과 번호 교환",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/15/2026121520241936129",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIW9a1EgIBOz4ZwzyRDvmZJT-kqpXo6RWK95xGPv9uZtf4YeCL8T45xgbnm2A"
     },
     {
      "t": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
@@ -15050,13 +15077,13 @@
      "s": "조선일보"
     },
     {
-     "t": "공유 \"방송국서 겪은 무례함을 기억해\"…데뷔 초 회상",
-     "u": "https://www.news1.kr/entertain/broadcast-tv/6387985",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9tT8m6oOnPmwmrn8f-Kl5CSJgMz7mzAoJp1d-AATYHdKdMH_nW7t1O0wVfdk"
+     "t": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852113",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_3HRbLAQHNQNfaGk-7QkXqMYbWsbsGWEyFy-XLul8SCiNmz1MT-LC7mJxKTs"
     }
    ],
-   "at": "2026-12-15 22:16",
+   "at": "2026-12-15 22:31",
    "sec": "연예",
    "sec2": []
   },
@@ -22426,7 +22453,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWx7PaI2mc6pPoXryVW7k0EXULLpEgr98hKYZS0s31Hw3kV3nvM7V2UbIyIp4"
     }
    ],
-   "at": "2026-12-15 22:16",
+   "at": "2026-12-15 22:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -22466,19 +22493,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfiMHNuOMQGl-VEN1f2vM1lee0VXx9je7LR612lGvgUzpWI_rCUF2DxraTreQ"
     },
     {
+     "t": "“출근길 우산 챙기세요”…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼7도",
+     "u": "https://www.mk.co.kr/news/society/12235051",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5eBRZTMxyICDQvvmNBcjXH2KBA3pepA-nP5k3E6Famc2jh_JqCdtzsUOHSg"
+    },
+    {
      "t": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD4rQpblh34zRHCRvG_PRq1d4ghjRf5RHHWU5YErKInWgWIzk83r3lxiwJOJ4"
-    },
-    {
-     "t": "동해안 다시 폭설…이번 주도 잦은 눈비",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8738723",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ94G8DEfE6m3oYuMO0qXTLYIp4W4Bygv5iup6ikKYWuA10jIMp2hKKI4ZhLTc"
     }
    ],
-   "at": "2026-12-15 22:16",
+   "at": "2026-12-15 22:31",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -22506,7 +22533,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnu78RAj5IjRu506MhOImyM1sdHtUDSNdm_LicPk7NtAfm8Ko-eZbrOToLHqw"
     }
    ],
-   "at": "2026-12-15 22:16",
+   "at": "2026-12-15 22:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -22534,17 +22561,43 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSilMsE39KRPfrwDcGR7OeTtySHTQKMYpuL78ymvoYqlXCcl1MLdnzxtS8S1ag"
     }
    ],
-   "at": "2026-12-15 22:16",
+   "at": "2026-12-15 22:31",
    "sec": "경제",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "이마트 트레이더스",
+   "news": [
+    {
+     "t": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
+     "u": "https://www.yna.co.kr/view/AKR20261215112000030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK32vQup9EQAimEg3i1UUXa1QBI2cBZWmQClehPS0L06Bvpw73c1tnL4CceSA"
+    },
+    {
+     "t": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
+     "u": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQux2Pku5y0Rk6MTwT4VBxMnaco9PRns2M3jrqMmId4kkY5uDOP1jseQlY0Bis"
+    },
+    {
+     "t": "트레이더스 거침없는 확장, 코스트코 텃밭까지 흔든다",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=317769",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP3Q1hNlBEY-0IceqVrEidBXquXZbU65IZ2vS2Fiucn8VsXdkPGnSckCO_LZQ"
+    }
+   ],
+   "at": "2026-12-15 22:31",
+   "sec": "정치",
+   "sec2": []
   }
  ],
  "hits": {
   "woo": "우영우"
  },
- "updated": "2026-12-15 22:16",
+ "updated": "2026-12-15 22:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -22581,6 +22634,33 @@
    ]
   },
   {
+   "kw": "이마트 트레이더스",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
+     "u": "https://www.yna.co.kr/view/AKR20261215112000030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK32vQup9EQAimEg3i1UUXa1QBI2cBZWmQClehPS0L06Bvpw73c1tnL4CceSA"
+    },
+    {
+     "t": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
+     "u": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQux2Pku5y0Rk6MTwT4VBxMnaco9PRns2M3jrqMmId4kkY5uDOP1jseQlY0Bis"
+    },
+    {
+     "t": "트레이더스 거침없는 확장, 코스트코 텃밭까지 흔든다",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=317769",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP3Q1hNlBEY-0IceqVrEidBXquXZbU65IZ2vS2Fiucn8VsXdkPGnSckCO_LZQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치"
+  },
+  {
    "kw": "내일 날씨",
    "traffic": "200000+",
    "news": [
@@ -22591,20 +22671,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfiMHNuOMQGl-VEN1f2vM1lee0VXx9je7LR612lGvgUzpWI_rCUF2DxraTreQ"
     },
     {
+     "t": "“출근길 우산 챙기세요”…내일 전국 흐리고 곳곳 비·눈, 아침 최저 1∼7도",
+     "u": "https://www.mk.co.kr/news/society/12235051",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5eBRZTMxyICDQvvmNBcjXH2KBA3pepA-nP5k3E6Famc2jh_JqCdtzsUOHSg"
+    },
+    {
      "t": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD4rQpblh34zRHCRvG_PRq1d4ghjRf5RHHWU5YErKInWgWIzk83r3lxiwJOJ4"
-    },
-    {
-     "t": "동해안 다시 폭설…이번 주도 잦은 눈비",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8738723",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ94G8DEfE6m3oYuMO0qXTLYIp4W4Bygv5iup6ikKYWuA10jIMp2hKKI4ZhLTc"
     }
    ],
-   "mark": "up",
-   "d": 6,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -22645,10 +22725,10 @@
    "traffic": "100+",
    "news": [
     {
-     "t": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852113",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_3HRbLAQHNQNfaGk-7QkXqMYbWsbsGWEyFy-XLul8SCiNmz1MT-LC7mJxKTs"
+     "t": "\"그때보다 예뻐졌다\"…공유, 3년 만에 만난 장도연과 번호 교환",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/15/2026121520241936129",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIW9a1EgIBOz4ZwzyRDvmZJT-kqpXo6RWK95xGPv9uZtf4YeCL8T45xgbnm2A"
     },
     {
      "t": "공유도 피해자였다..신인시절 방송국 갑질 폭로 \"무례함, 잊지 못해\" ('살롱드립')",
@@ -22656,10 +22736,10 @@
      "s": "조선일보"
     },
     {
-     "t": "공유 \"방송국서 겪은 무례함을 기억해\"…데뷔 초 회상",
-     "u": "https://www.news1.kr/entertain/broadcast-tv/6387985",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9tT8m6oOnPmwmrn8f-Kl5CSJgMz7mzAoJp1d-AATYHdKdMH_nW7t1O0wVfdk"
+     "t": "공유·장도연, 3년 만에 전화번호 주고받았다…‘살롱드립’ 재회에 설렘 가득",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852113",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_3HRbLAQHNQNfaGk-7QkXqMYbWsbsGWEyFy-XLul8SCiNmz1MT-LC7mJxKTs"
     }
    ],
    "mark": "down",
@@ -22697,7 +22777,7 @@
   },
   {
    "kw": "카이 하베르츠",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "김민재 초대박 소식! 'PL 디펜딩 챔피언' 아스널 공격수 하베르츠, 케인 부상 속 뮌헨 이적 가능성! \"재계약 논의 X....855억에 영입 가능\"",
@@ -22806,41 +22886,11 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr16Tb-FpR_qKolciaTw-RhzZKV9sXV7iW594ogewLY94UAW-LhRs0Otwjk-w"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": [
     "연예"
-   ]
-  },
-  {
-   "kw": "한동훈 봉변",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[속보]‘조희대 탄핵 규탄’ 영남대총학 집회 찾은 한동훈, 시민이 던진 물건에 봉변 당해",
-     "u": "https://www.khan.co.kr/article/202612151822001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMle0Vwf0z78Lg4lC3Idbxj7syBq0d1Zp_8gnpWsDokEFrng_PEW64VITUdDs"
-    },
-    {
-     "t": "집회서 날아든 물체 맞은 한동훈 \"괜찮다…민주당 폭정 지킬 힘 모을 때\"",
-     "u": "https://biz.chosun.com/topics/topics_social/2026/12/15/VFWVHPJHZNCX5BUDE2SYKKTCVI/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj35OJU6Yb2tJZhf2SdP2zpLHSMb5cJzVeWumTH77wM_N3aTKFViFk3PVFUDA"
-    },
-    {
-     "t": "'대법원장 탄핵 반대' 거리로 나온 총학생회‥찬반 맞불 기자회견도",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10000796_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfIjnQyqQmVyfN-t3N8aEgX-P-maVbyTXmle6zcNQyH9bv5YdxPX73FkqmuHI"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": [
-    "사회"
    ]
   }
  ]
