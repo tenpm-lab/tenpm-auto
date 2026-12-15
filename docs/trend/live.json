@@ -960,7 +960,7 @@
   {
    "kw": "날씨",
    "first": "07:46",
-   "last": "08:01",
+   "last": "08:16",
    "best": 1,
    "news": [
     {
@@ -970,16 +970,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcmlvSN193wQUDFFTwtNHIlLKNqEqhrGToD0KgP3mVwYdzoiftgZfW_kmNVPQ"
     },
     {
-     "t": "전국 또 겨울비…강원 산지 15㎝ 눈 더 온다",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261215212336ISg",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2FcZeJHm7uVLm1p6CsFBrdHXGmpC9n8Fgf9cv7ZIljy3y0Rlw-hELAprWwl0"
-    },
-    {
      "t": "대구·경북 흐리고 곳에 따라 비 또는 눈…낮 최고 11도",
      "u": "https://www.yna.co.kr/view/AKR20261216012100053",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeAwkj5j4OLP6WKn9rg2so4dj8JBCxf1226RExNU_c0dwrzvMVLrME5D4f93s"
+    },
+    {
+     "t": "내일도 눈·비…금요일부터 ‘영하’로",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8739338",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGvEU0j3r4x85xvBlNjpKtPiDqOsLBI2AR1YCzMav5Q0fAbyBk1mrbIGvamWc"
     }
    ],
    "sec": "생활",
@@ -1070,38 +1070,97 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "관리종목",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "상폐 위기에 자금줄까지 막혔다···코스닥 관리종목 '이중고'",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026121511020662045",
+     "s": "뉴스웨이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8b0883cHIbNS7qwzNAGGAEvGDoObJ78RToy8YYLwwR6rysH7GRFc1_kzk6UU"
+    },
+    {
+     "t": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
+     "u": "https://www.newskr.kr/news/articleView.html?idxno=108828",
+     "s": "센트럴경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV4juFCDTHRuE0Hj5LpseePe1pcoCpyQ3cJxwRDomQiKJJ9UJ-a57ItAlc1C0"
+    },
+    {
+     "t": "자금 조달 줄줄이 무산된 더코디…수십억에 대주주 변경?",
+     "u": "https://www.sedaily.com/article/20125211",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSG88GhKoijc3rknHTWQUra6ISamo4jiI1quFMbvtEIfDurPDhyeBthKOxA"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "이해욱",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8739801",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6oVPYJ5ShKv7WSnDVmY5AUwAXqjVogJsvFn6e37b_pPof6rCZChuQHk4-Wc"
+    },
+    {
+     "t": "DL이앤씨 노조, 투쟁 수위 높인다…이해욱 회장 고발도 검토",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02197606645678848",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFUWfj7aE_DJzUzl9KPK-Q_moDu8p1zJhidpFCt4tWL6UUaPq4BEQJi3-b0Sc"
+    },
+    {
+     "t": "손실 우려에 심야 소집도…DL이앤씨, 플랜트 사업 어떻길래",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449395",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVoaquSkTc1mwn_DVDSQrlV9gAeAjFqGMJvoGJGJ16K-ucDfNmEidHCDp8zA"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "제네시스 g90",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개 | 영상미디어 | 현대자동차그룹",
+     "u": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
+     "s": "Hyundai Motor Group",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiE3D8RYE01ajrWavLnDGXO8Z9-ILeqveIlhxcS8bwUMjI51O3fFOYoAxUE3k"
+    },
+    {
+     "t": "제네시스, ‘G90·GV90’ 플래그십 투톱 가동⋯ 수입차 럭셔리 아성 넘본다",
+     "u": "https://www.viva100.com/article/20261213500442",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjCRuxjPF6Elpx58DT4mCL4bobk3D9PRKq1heyhqEHuyUJCLUVoJEhuubEv6s"
+    },
+    {
+     "t": "제네시스 신형 G90 블랙 실내 최초 포착, 한층 깊어진 고급감",
+     "u": "https://thedrive.co.kr/news/newsview.php?ncode=1065597990404530",
+     "s": "더드라이브",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzynNZObdw7zYnvyhZLjn_QONo0bi06oJjEocI5wpc60CN6BQZ4c4OtP3gS90"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "why": {
-  "보스턴 다이내믹스": {
-   "why": "현대차 보스턴다이내믹스가 美 의회에서 국가 로봇 전략을 강력 촉구했대요.",
-   "topic": "보스턴다이내믹스 美 의회 촉구",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT",
-    "정치"
-   ],
-   "imgt": 1,
-   "img": "https://cdn.creditnews.kr/news/photo/202612/33511_4682_4010.png",
-   "imgs": "한국신용신문",
-   "imgu": "https://www.creditnews.kr/news/articleView.html?idxno=33511"
-  },
-  "박현빈": {
-   "why": "박현빈이 어머니의 한 달 행사 100개로 빚을 갚았고 무대 후 응급실에 갔었대요.",
-   "topic": "박현빈 빚 청산과 응급실",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "imgt": 1,
-   "img": "https://biz.chosun.com/resizer/v2/MQYWCMRZGU2TEMRTMQ4TAZDBGQ.jpg?auth=4a03b9df362ecebd031b5cf5d45420a197c848054c983e7058b2934d3c368a35&width=900&height=472&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/tv/2026/12/09/GMZTAYTDHA4DQOLDHBSDMNRZGQ/"
-  },
   "김정근": {
    "why": "아나운서 출신 김정근이 문무로 신인 배우가 되어 사극에 데뷔했대요.",
    "topic": "김정근 신인 배우 데뷔",
@@ -2258,21 +2317,6 @@
    "img": "https://img1.newsis.com/2026/12/10/NISI20261210_0002315897_web.jpg",
    "imgs": "뉴시스",
    "imgu": "https://www.newsis.com/view/NISX20261210_0003903401"
-  },
-  "제네시스 g90": {
-   "why": "제네시스가 더 뉴 G90 디자인을 공개했대요.",
-   "topic": "제네시스 G90 디자인 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "st": 0,
-   "sd": "2026-12-10",
-   "imgt": 1,
-   "img": "https://img.khan.co.kr/news/2026/12/10/news-p.v1.20261210.8a06a4ba06154cecb15901781641e42d_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612100932001"
   },
   "강백호": {
    "why": "36년 만의 신인왕과 골글 허인서 캐릭터에 이어 강백호와 상품을 출시했대요.",
@@ -11937,6 +11981,98 @@
    },
    "ft": 1
   },
+  "관리종목": {
+   "why": "상장폐지 위기와 자금줄 차단으로 이중고를 겪고 있대요.",
+   "topic": "코스닥 관리종목 이중고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://nimage.newsway.co.kr/photo/2026/12/15/20261215009234_1200.png",
+   "imgs": "뉴스웨이",
+   "imgu": "https://www.newsway.co.kr/news/view?ud=2026121511020662045",
+   "story": "코스닥 상장사들이 상장폐지 위기와 자금줄 차단으로 이중고를 겪고 있어요. 유상증자 실패와 공시 위반 등으로 거래가 정지되거나 관리종목으로 지정되는 기업이 늘어나는 추세예요. 앞으로 기업들의 수익성 회복과 상장 유지 여부에 관심이 쏠려요.",
+   "sd": "2026-12-16",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8b0883cHIbNS7qwzNAGGAEvGDoObJ78RToy8YYLwwR6rysH7GRFc1_kzk6UU"
+  },
+  "제네시스 g90": {
+   "why": "미래를 향한 우아함을 담은 디자인이 최초로 공개되었대요.",
+   "topic": "제네시스 더 뉴 G90 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "img": "https://img.khan.co.kr/news/2026/12/10/news-p.v1.20261210.8a06a4ba06154cecb15901781641e42d_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612100932001",
+   "imgt": 1,
+   "iqt": 1,
+   "sd": "2026-12-16",
+   "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "luxury sedan car"
+   },
+   "story": "제네시스가 더 뉴 G90 디자인을 최초로 공개했어요. 윙 페이스 MLA 헤드램프와 새 디스플레이를 적용해 고급감을 더했대요. 최상위 모델인 G90 블랙의 실내 모습도 함께 포착되었어요.",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
+    "by": "jl.cernadas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiE3D8RYE01ajrWavLnDGXO8Z9-ILeqveIlhxcS8bwUMjI51O3fFOYoAxUE3k"
+  },
+  "이해욱": {
+   "why": "DL이앤씨 노조가 지속적인 갑질과 관련해 고발을 검토하고 있대요.",
+   "topic": "이해욱 회장 고발 검토",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "corporate office building"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121501001718000180321.jpg",
+   "imgs": "마켓인",
+   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=02197606645678848",
+   "story": "DL이앤씨 노조가 지속적인 갑질 논란과 관련해 이해욱 회장의 직접 사과를 요구하며 최후통첩을 보냈어요. 회사의 대응에 따라 고발 및 전면 투쟁을 검토하고 있대요. 향후 노조의 요구에 회사가 어떤 입장을 낼지 주목돼요.",
+   "sd": "2026-12-16",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
+    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
+    "by": "Harrison Keely",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6oVPYJ5ShKv7WSnDVmY5AUwAXqjVogJsvFn6e37b_pPof6rCZChuQHk4-Wc"
+  },
   "날씨": {
    "why": "오후에 전국적으로 비가 내리고 강원산지에는 눈이 온대요.",
    "topic": "전국 비와 눈 소식",
@@ -20584,19 +20720,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcmlvSN193wQUDFFTwtNHIlLKNqEqhrGToD0KgP3mVwYdzoiftgZfW_kmNVPQ"
     },
     {
-     "t": "전국 또 겨울비…강원 산지 15㎝ 눈 더 온다",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261215212336ISg",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2FcZeJHm7uVLm1p6CsFBrdHXGmpC9n8Fgf9cv7ZIljy3y0Rlw-hELAprWwl0"
-    },
-    {
      "t": "대구·경북 흐리고 곳에 따라 비 또는 눈…낮 최고 11도",
      "u": "https://www.yna.co.kr/view/AKR20261216012100053",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeAwkj5j4OLP6WKn9rg2so4dj8JBCxf1226RExNU_c0dwrzvMVLrME5D4f93s"
+    },
+    {
+     "t": "내일도 눈·비…금요일부터 ‘영하’로",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8739338",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGvEU0j3r4x85xvBlNjpKtPiDqOsLBI2AR1YCzMav5Q0fAbyBk1mrbIGvamWc"
     }
    ],
-   "at": "2026-12-16 08:01",
+   "at": "2026-12-16 08:16",
    "sec": "생활",
    "sec2": []
   },
@@ -20651,15 +20787,185 @@
    "at": "2026-12-16 08:01",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "관리종목",
+   "news": [
+    {
+     "t": "상폐 위기에 자금줄까지 막혔다···코스닥 관리종목 '이중고'",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026121511020662045",
+     "s": "뉴스웨이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8b0883cHIbNS7qwzNAGGAEvGDoObJ78RToy8YYLwwR6rysH7GRFc1_kzk6UU"
+    },
+    {
+     "t": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
+     "u": "https://www.newskr.kr/news/articleView.html?idxno=108828",
+     "s": "센트럴경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV4juFCDTHRuE0Hj5LpseePe1pcoCpyQ3cJxwRDomQiKJJ9UJ-a57ItAlc1C0"
+    },
+    {
+     "t": "자금 조달 줄줄이 무산된 더코디…수십억에 대주주 변경?",
+     "u": "https://www.sedaily.com/article/20125211",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSG88GhKoijc3rknHTWQUra6ISamo4jiI1quFMbvtEIfDurPDhyeBthKOxA"
+    }
+   ],
+   "at": "2026-12-16 08:16",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "이해욱",
+   "news": [
+    {
+     "t": "‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8739801",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6oVPYJ5ShKv7WSnDVmY5AUwAXqjVogJsvFn6e37b_pPof6rCZChuQHk4-Wc"
+    },
+    {
+     "t": "DL이앤씨 노조, 투쟁 수위 높인다…이해욱 회장 고발도 검토",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02197606645678848",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFUWfj7aE_DJzUzl9KPK-Q_moDu8p1zJhidpFCt4tWL6UUaPq4BEQJi3-b0Sc"
+    },
+    {
+     "t": "손실 우려에 심야 소집도…DL이앤씨, 플랜트 사업 어떻길래",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449395",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVoaquSkTc1mwn_DVDSQrlV9gAeAjFqGMJvoGJGJ16K-ucDfNmEidHCDp8zA"
+    }
+   ],
+   "at": "2026-12-16 08:16",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "제네시스 g90",
+   "news": [
+    {
+     "t": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개 | 영상미디어 | 현대자동차그룹",
+     "u": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
+     "s": "Hyundai Motor Group",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiE3D8RYE01ajrWavLnDGXO8Z9-ILeqveIlhxcS8bwUMjI51O3fFOYoAxUE3k"
+    },
+    {
+     "t": "제네시스, ‘G90·GV90’ 플래그십 투톱 가동⋯ 수입차 럭셔리 아성 넘본다",
+     "u": "https://www.viva100.com/article/20261213500442",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjCRuxjPF6Elpx58DT4mCL4bobk3D9PRKq1heyhqEHuyUJCLUVoJEhuubEv6s"
+    },
+    {
+     "t": "제네시스 신형 G90 블랙 실내 최초 포착, 한층 깊어진 고급감",
+     "u": "https://thedrive.co.kr/news/newsview.php?ncode=1065597990404530",
+     "s": "더드라이브",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzynNZObdw7zYnvyhZLjn_QONo0bi06oJjEocI5wpc60CN6BQZ4c4OtP3gS90"
+    }
+   ],
+   "at": "2026-12-16 08:16",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-16 08:01",
+ "updated": "2026-12-16 08:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "관리종목",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "상폐 위기에 자금줄까지 막혔다···코스닥 관리종목 '이중고'",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026121511020662045",
+     "s": "뉴스웨이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8b0883cHIbNS7qwzNAGGAEvGDoObJ78RToy8YYLwwR6rysH7GRFc1_kzk6UU"
+    },
+    {
+     "t": "크라우드웍스, 결국 거래정지…본지 지적 현실로",
+     "u": "https://www.newskr.kr/news/articleView.html?idxno=108828",
+     "s": "센트럴경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV4juFCDTHRuE0Hj5LpseePe1pcoCpyQ3cJxwRDomQiKJJ9UJ-a57ItAlc1C0"
+    },
+    {
+     "t": "자금 조달 줄줄이 무산된 더코디…수십억에 대주주 변경?",
+     "u": "https://www.sedaily.com/article/20125211",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcSG88GhKoijc3rknHTWQUra6ISamo4jiI1quFMbvtEIfDurPDhyeBthKOxA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "이해욱",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "‘대기’ 팻말 아래 앉히고 퇴사 압박…DL이앤씨 지속적 ‘갑질’",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8739801",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs6oVPYJ5ShKv7WSnDVmY5AUwAXqjVogJsvFn6e37b_pPof6rCZChuQHk4-Wc"
+    },
+    {
+     "t": "DL이앤씨 노조, 투쟁 수위 높인다…이해욱 회장 고발도 검토",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02197606645678848",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFUWfj7aE_DJzUzl9KPK-Q_moDu8p1zJhidpFCt4tWL6UUaPq4BEQJi3-b0Sc"
+    },
+    {
+     "t": "손실 우려에 심야 소집도…DL이앤씨, 플랜트 사업 어떻길래",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449395",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbVoaquSkTc1mwn_DVDSQrlV9gAeAjFqGMJvoGJGJ16K-ucDfNmEidHCDp8zA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "제네시스 g90",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "미래를 향한 우아함, 제네시스 더 뉴 G90 디자인 최초 공개 | 영상미디어 | 현대자동차그룹",
+     "u": "https://www.hyundaimotorgroup.com/ko/tv/the-new-genesis-g90-a-new-expression-of-luxury-design",
+     "s": "Hyundai Motor Group",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiE3D8RYE01ajrWavLnDGXO8Z9-ILeqveIlhxcS8bwUMjI51O3fFOYoAxUE3k"
+    },
+    {
+     "t": "제네시스, ‘G90·GV90’ 플래그십 투톱 가동⋯ 수입차 럭셔리 아성 넘본다",
+     "u": "https://www.viva100.com/article/20261213500442",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjCRuxjPF6Elpx58DT4mCL4bobk3D9PRKq1heyhqEHuyUJCLUVoJEhuubEv6s"
+    },
+    {
+     "t": "제네시스 신형 G90 블랙 실내 최초 포착, 한층 깊어진 고급감",
+     "u": "https://thedrive.co.kr/news/newsview.php?ncode=1065597990404530",
+     "s": "더드라이브",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzynNZObdw7zYnvyhZLjn_QONo0bi06oJjEocI5wpc60CN6BQZ4c4OtP3gS90"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
+  },
   {
    "kw": "날씨",
    "traffic": "500000+",
@@ -20671,26 +20977,26 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcmlvSN193wQUDFFTwtNHIlLKNqEqhrGToD0KgP3mVwYdzoiftgZfW_kmNVPQ"
     },
     {
-     "t": "전국 또 겨울비…강원 산지 15㎝ 눈 더 온다",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261215212336ISg",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2FcZeJHm7uVLm1p6CsFBrdHXGmpC9n8Fgf9cv7ZIljy3y0Rlw-hELAprWwl0"
-    },
-    {
      "t": "대구·경북 흐리고 곳에 따라 비 또는 눈…낮 최고 11도",
      "u": "https://www.yna.co.kr/view/AKR20261216012100053",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeAwkj5j4OLP6WKn9rg2so4dj8JBCxf1226RExNU_c0dwrzvMVLrME5D4f93s"
+    },
+    {
+     "t": "내일도 눈·비…금요일부터 ‘영하’로",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8739338",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGvEU0j3r4x85xvBlNjpKtPiDqOsLBI2AR1YCzMav5Q0fAbyBk1mrbIGvamWc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "생활",
    "sec2": []
   },
   {
    "kw": "fifa u-17 월드컵",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "'이탈리아 축구의 새 역사' 스페인 3-1 격파하고 U-17 월드컵 첫 정상…무적함대는 또 정상에서 눈물",
@@ -20711,14 +21017,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS53NDbHrKSb5YlxeeBdyj_-V1zf4uTlqaWz8kD4LSg39uCX-dIwhpn4igzFiI"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "브라이언 마타",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "'삼성行 임박' 160㎞ 강속구 외인, 관건은 팔꿈치…메디컬 넘으면 日 피홈런 0 '라팍 맞춤형' 품는다",
@@ -20739,14 +21045,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6bRwzA_OcKaFLkiHckvMS_LbMsBGp5dr4_hwY10_Ge-uxxPtQL3jPutkQTno"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "데이터 센터",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "아파트 지하에 '데이터센터' 생기자…“한겨울에도 에어컨 풀가동·45도 넘는 수돗물 콸콸”",
@@ -20767,8 +21073,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyH0Klt_dcumXJPMaEUFooT18FP_4580M0sTrz4_UJ_p_kvSDGosEGpHs7TOU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -20797,8 +21103,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUbMaEpUdWN4OBb43Z8cJXQ7Qs9FqF2SSlM6uuRcoY4dkha1UtCTkP0deFMCU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -20827,8 +21133,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt035tUsQxcfnLPLXhwxVZ71CMMs_uOLgL9kFxY0hkvqXwUyn8Ht3PvyJGSZk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -20857,98 +21163,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDuizFq9vO6AFToVtuEZEUAjQkajLV6HxFE4WmbLaA_Ka9nIQ19LZrsqa8VFM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "lg그룹",
-   "traffic": "",
-   "news": [
-    {
-     "t": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 취득",
-     "u": "https://dbr.donga.com/kfocus/view/article_no/4161",
-     "s": "동아비즈니스리뷰",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShG-xnMRfkRdprDLcHwfp196zNJY3p8zBfsd1IqNZyZUlpBe-w9ChcojX9yRU"
-    },
-    {
-     "t": "LG전자, 산업용 로봇 AI 글로벌 안전 인증 획득",
-     "u": "https://www.chosun.com/economy/tech_it/2026/12/15/LNBKTZI4CRGWFMLMC245MB6HWA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2Isy0DKcXju4kDm2mVUbF30zKxGZWultB4nHOmEyhYqpVr_5sPNRAFe-c0ao"
-    },
-    {
-     "t": "LG전자 휴머노이드 클로이드, 바퀴 떼고 두 발로 걷는다…가정용 출시는 언제",
-     "u": "https://www.g-enews.com/article/World/2026/12/2026121513403012922bd56fbc3c_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5-gcSaSbJ2H4PmULSxl-PuUHUWVzpFgqpywT2LfUz5twaKeVnqVGViy9Lids"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "성과급",
-   "traffic": "",
-   "news": [
-    {
-     "t": "삼성, '실적 호조' 6개 계열사 연말 특별 성과급 쏜다(종합)",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=04473926645678848&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLXz3CVWSzGaYO4bcE0oG2MD1V2_YsArkNxrR7MIYzDNkBoqD8ULEy5n9dIoY"
-    },
-    {
-     "t": "삼성, 전기·중공업 등 6곳에 최대 300% 한계돌파 격려금",
-     "u": "https://www.yna.co.kr/view/AKR20261215138000003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTooP6kq1HmWkwAwzO-JNcx2cZwsPtWUDW7mIAUCx_L3hitV40H8OIFD3pgygg"
-    },
-    {
-     "t": "‘통 큰 산타’ 이재용…크리스마스이브에 기본급 300% 쏜다",
-     "u": "https://www.kyeonggi.com/article/20261215580616",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvVuFDqCB6YQux9LGFF3UPRJZw4eJkzx3mhoTwvxNEvW6EoE1Bs0BWe5vw2K8"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "전투기",
-   "traffic": "",
-   "news": [
-    {
-     "t": "전투기에 신형 미사일 장착… 북한, 30년 만에 공군력 현대화 박차",
-     "u": "https://weekly.donga.com/List/article/all/11/6502621/1",
-     "s": "주간동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-08qE_TGJKcL0ODYBBtYD277Q47S02v9B4-fLgOhCOs6745nfpyV_L2rMJsc"
-    },
-    {
-     "t": "\"오합지졸이던 북한군, 2년새 드론 정예군으로… 한국, 우크라 와서 배워야\"",
-     "u": "https://www.chosun.com/international/europe/2026/12/09/7PWMNRBKVNEEZMHNPSWYE5H7HM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE2gJ6U3Bm5nC2ONbHTP61Nrgo6sJXq7nMsQMVnBUd85-AnqUQlLV6CsxyZVs"
-    },
-    {
-     "t": "엄효식 한국국방안보포럼 실장 “북한은 실전 무인기·요새화 중… 군 ‘행정·미래타령’에서 깨어나야”",
-     "u": "https://www.newsimpact.co.kr/news/articleView.html?idxno=4002495",
-     "s": "뉴스임팩트",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3tc30dOcrQJMluS69GpFbX-GsR4xUbxANuKQRD643hodbUGXpNY6klXG5UFo"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ]
   }
  ]
 }
