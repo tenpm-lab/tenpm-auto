@@ -67,13 +67,14 @@ def secs(d):
 def stats(ids):
     out = {}
     for i in range(0, len(ids), 50):
-        r = get("videos", part="snippet,statistics,contentDetails", id=",".join(ids[i:i + 50]))
+        r = get("videos", part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50]))
         for v in r.get("items", []):
             sn, st = v.get("snippet") or {}, v.get("statistics") or {}
             out[v["id"]] = {"v": v["id"], "t": (sn.get("title") or "").strip()[:80], "ch": (sn.get("channelTitle") or "")[:30],
                             "d": (sn.get("publishedAt") or "")[:10], "n": int(st.get("viewCount") or 0),
                             "s": secs((v.get("contentDetails") or {}).get("duration")),
-                            "ok": (v.get("contentDetails") or {}).get("contentRating", {}).get("ytRating") != "ytAgeRestricted"}
+                            "ok": (v.get("contentDetails") or {}).get("contentRating", {}).get("ytRating") != "ytAgeRestricted"
+                                  and (v.get("status") or {}).get("embeddable", True) is not False}   # 12/16 퍼가기 막힌 영상 빼기(쇼츠 화면에서 재생 안 됨)
     return out
 
 
@@ -160,7 +161,7 @@ def related():
             q = name + " " + (paren or ("챌린지" if "챌린지" in it["name"] else ("뜻" if it.get("cat") == "말" else "밈")))
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
-                    safeSearch="strict", maxResults=8)
+                    safeSearch="strict", videoEmbeddable="true", maxResults=8)
         except urllib.error.HTTPError as e:
             print("관련 영상 검색 멈춤", e.code)
             break
@@ -168,11 +169,33 @@ def related():
         st = stats([i for i in ids if i]) if any(ids) else {}
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
         good.sort(key=lambda v: v["n"], reverse=True)
-        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:3]]}
+        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 1, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:5]]}
         done += 1
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     have = sum(1 for x in rel.values() if x.get("v"))
     print(f"관련 영상 이번 {done}개 찾음 · 영상 있는 말 {have}/{len(d)} · 남은 말 {max(0, len(todo) - done)}")
+
+
+def recheck():
+    """12/16 사장님 "소유자가 다른 웹사이트에서 재생 못하게 했대" → 이미 모아 둔 말 영상도 퍼가기 되는지 한 번씩 확인(50개에 1점). 확인한 말은 e=1"""
+    if not REL.exists():
+        return
+    rel = json.loads(REL.read_text(encoding="utf-8"))
+    todo = [k for k, x in rel.items() if x.get("v") and not x.get("e")]
+    if not todo:
+        return
+    ids = sorted({v["v"] for k in todo for v in rel[k]["v"]})
+    st = stats(ids)
+    cut = 0
+    for k in todo:
+        keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok")]
+        cut += len(rel[k]["v"]) - len(keep)
+        rel[k]["v"] = keep
+        rel[k]["e"] = 1
+        if not keep:
+            rel[k]["at"] = "2000-01-01"   # 다 빠지면 다시 찾게
+    REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"퍼가기 확인 {len(todo)}개 말 · 영상 {len(ids)}개 중 {cut}개 뺌")
 
 
 def live_rel():
@@ -200,7 +223,7 @@ def live_rel():
         q = kw
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
-                    safeSearch="strict", publishedAfter=after, maxResults=10)
+                    safeSearch="strict", videoEmbeddable="true", publishedAfter=after, maxResults=10)
         except urllib.error.HTTPError as e:
             print("실검 영상 검색 멈춤", e.code)
             break
@@ -222,14 +245,14 @@ if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
     if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
-        for f in (live_rel, related):
+        for f in (recheck, live_rel, related):
             try:
                 f()
             except Exception as e:
                 print(f.__name__, "실패", type(e).__name__, e)
         print("오늘 유튜브 사용", Q)
         sys.exit(0)
-    for f in (shorts, related):
+    for f in (recheck, shorts, related):
         try:
             f()
         except Exception as e:
