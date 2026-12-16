@@ -335,6 +335,7 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 .sv .pn h4{margin:0 0 4px;font-size:21px;font-weight:900}.sv .pn .ety{margin:0 0 8px}.sv .pn .lede{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.5}
 .sv .pn .why3{margin:10px 0}.sv .pn .acts{display:flex;gap:8px;margin-top:12px}
 .sv .pn .cls{position:absolute;right:10px;top:8px;background:none;border:0;font-size:24px;cursor:pointer;color:#1B1A33}
+#gptr{position:fixed;left:50%;top:10px;z-index:60;transform:translate(-50%,-60px);opacity:0;background:#1B1A33;color:#fff;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;pointer-events:none;transition:opacity .2s}
 .pane[data-p=sf]{position:relative}.ptr{position:absolute;left:50%;top:6px;z-index:9;transform:translate(-50%,0);opacity:0;background:#1B1A33;color:#fff;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;pointer-events:none;transition:opacity .2s}.ptr.on{opacity:1;transform:translate(-50%,40px)}
 .sfp{position:absolute;z-index:0;overflow:hidden;background:#000;pointer-events:none}@media(min-width:561px){.sfp{border-radius:20px}}
 .sfp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.55);transform:scale(1.15)}
@@ -1118,6 +1119,19 @@ function sfBuild(){return SFMODE==="all"?buildFeed(SFALL.length?SFALL:undefined)
 async function sfRefresh(){if(SFBUSY)return;SFBUSY=true;const pt=$("#ptr");if(pt){pt.classList.add("on");pt.textContent="↻ 새로 불러오는 중"}
   try{FEEDP=fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);if(SFMODE!=="all"){await buildRank();toast("새로 불러왔어요")}else{const L=feedItems(await FEEDP,260);await buildFeed(L.length?L:undefined);toast("새 순서로 섞었어요")}}
   finally{SFBUSY=false;if(pt){pt.classList.remove("on");pt.style.transform="";pt.style.opacity=""}}}
+/* 12/16 사장님 "맨 위쪽을 드래그하면 어느 화면이든 새로고침 되어야할거같은데. 지금은 고정이야"
+   → 어느 탭이든 맨 위에서 80px 넘게 당기면 새로고침. 쇼츠·순위 쇼츠는 영상 목록만 새로(sfRefresh), 다른 탭은 페이지 다시 불러오기(보던 탭 그대로).
+     영상 칸(#feed) 안에서 당기는 건 sfPTR 이 맡음, 창(뜻 창·시트)이 열려 있으면 안 함 */
+(function gPTR(){const ind=document.createElement("div");ind.id="gptr";document.body.appendChild(ind);let y0=null,x0=0,dy=0;
+  addEventListener("touchstart",e=>{y0=null;dy=0;const t=e.target;
+    if($("#bg")&&$("#bg").classList.contains("on"))return;if(t.closest&&(t.closest("#feed")||t.closest(".pn")||t.closest(".sfc")))return;
+    if(scrollY>2)return;y0=e.touches[0].clientY;x0=e.touches[0].clientX},{passive:true});
+  addEventListener("touchmove",e=>{if(y0===null)return;dy=e.touches[0].clientY-y0;const dx=Math.abs(e.touches[0].clientX-x0);
+    if(dx>dy){y0=null;ind.style.opacity="";ind.style.transform="";return}
+    if(dy>8&&scrollY<=2){ind.style.opacity=Math.min(1,dy/70);ind.style.transform=`translate(-50%,${Math.min(dy,140)/2.2-10}px)`;ind.textContent=dy>80?"↻ 놓으면 새로고침":"↓ 당겨서 새로고침"}},{passive:true});
+  addEventListener("touchend",()=>{if(y0!==null&&dy>80){ind.textContent="↻ 새로 불러오는 중";
+      if(document.body.classList.contains("sf")){sfRefresh();setTimeout(()=>{ind.style.opacity="";ind.style.transform=""},700)}else location.reload()}
+    else{ind.style.opacity="";ind.style.transform=""}y0=null;dy=0},{passive:true})})();
 function sfPTR(){const f=$("#feed");if(!f||f._ptr)return;f._ptr=1;const ind=document.createElement("div");ind.id="ptr";ind.className="ptr";f.parentNode.insertBefore(ind,f);
   let y0=null,dy=0;
   f.addEventListener("touchstart",e=>{y0=f.scrollTop<=2?e.touches[0].clientY:null;dy=0},{passive:true});
