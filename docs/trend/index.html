@@ -1050,7 +1050,9 @@ let SF=[],SFIO=null,SND=false,SFCUR=-1;
 const BAITS={w:["이거 알면 MZ","모르면 단톡방에서 못 낌","부장님은 모르는 말","요즘 다들 이 말 씀"],먹거리:["요즘 줄 서서 먹는 거","이거 아직 안 먹어봤어?"],장소:["요즘 다들 가는 곳","주말에 여기 다 있음"],x:["피드에 계속 뜨는 그거","요즘 다들 이거 봄","이거 모르면 뒤처짐"]};
 function hsh(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
 function bait(it){if(it.live&&!it.back)return "🔥 오늘 실검에 뜬 그거";const L=ISW(it)?BAITS.w:(BAITS[it.cat]||BAITS.x);return L[hsh(it.id)%L.length]}
-function pickV(r){const ok=r.filter(v=>!sfBad(v.v));const a=ok.filter(v=>v.s&&v.s<=60),b=ok.filter(v=>v.s&&v.s<=180);return (a.length?a:b.length?b:ok).slice().sort((x,y)=>y.n-x.n)}
+/* 12/16 사장님 "잘리는 경우도 있고" → 세로인지는 길이로 짐작하지 않고 유튜브가 알려준 화면 비율(o)로. 모르면 1분 이하만 세로로 봄 */
+const TALL=v=>!!v&&(v.o?v.o==="v":!!(v.s&&v.s<=60));
+function pickV(r){const ok=r.filter(v=>!sfBad(v.v));const a=ok.filter(TALL);return (a.length?a:ok).slice().sort((x,y)=>y.n-x.n)}
 function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]")).includes(v)}catch(e){return false}}
 /* 12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠는 작은 feed.json(영상 있는 말만, trend_yt.feed)만 받아 바로 그림. 큰 data.json 은 안 기다림 */
 const FEEDV=()=>Math.floor(Date.now()/9e5);
@@ -1062,14 +1064,14 @@ async function buildFeed(L){const box=$("#feed");if(!box)return;
       if(!D.length){SFWAIT=true;return}await getRel();
       const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
       L=D.filter(it=>eff(it)!=="fading"&&!it.back).map(it=>({it:{...it,e:eff(it)},v:pickV((REL[it.id]||{}).v||[])})).filter(x=>x.v.length)
-        .map(x=>({...x,k:sc(x.it)+(x.v[0].s&&x.v[0].s<=180?150:0)})).sort((a,b)=>b.k-a.k)}}
+        .map(x=>({...x,k:sc(x.it)+(TALL(x.v[0])?150:0)})).sort((a,b)=>b.k-a.k)}}
   SFALL=L;L=L.filter(x=>sfCatOk(x.it));sfChips();
   if(SFIO)SFIO.disconnect();SFCUR=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
   box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>오늘 영상은 여기까지 👏</b><small>맨 위에서 아래로 당기면 순서가 새로 섞여요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
   box.scrollTop=0;
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
-  box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize()}
+  box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize();requestAnimationFrame(sfFitAll)}
 let SFWAIT=false,SFBUSY=false;
 /* 12/16 사장님 "스크롤을 맨위로 하면 리프레시가 되야", "뚜둥 마크나 … 누르면 홈으로(리프레시)" → 새로 받아서 순서를 조금 섞어 다시 그림(소리 켠 건 유지) */
 async function sfRefresh(){if(SFBUSY)return;SFBUSY=true;const pt=$("#ptr");if(pt){pt.classList.add("on");pt.textContent="↻ 새로 불러오는 중"}
@@ -1092,9 +1094,20 @@ function sfChips(){const box=$("#sfc");if(!box)return;const n={};SFALL.forEach(x
     try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-cat/"+SFCAT,title:"쇼츠 분류 "+SFCAT,event:true})}catch(e){}})}
 /* 12/16 사장님 "제목 부분이 몇줄씩 되면 약간 좀 그렇지 않을까" → 괄호 설명은 작은 줄로 빼고, 길이에 따라 글자 크기 줄임(최대 2줄) */
 function sfTitle(name){const m=name.match(/^(.*?)\s*\((.+)\)\s*$/);const main=(m?m[1]:name).trim()||name,sub=m?m[2]:"";
-  const L=[...main].length,fs=L<=6?46:L<=9?40:L<=13?32:L<=18?27:23;
-  return `<h2 class="nm2" style="font-size:${fs}px">${esc(main)}</h2>${sub?`<p class="nsub">${esc(sub)}</p>`:""}`}
-function sfCard(x,i){const it=x.it,v=x.v[0],tall=v.s&&v.s<=180;
+  return `<h2 class="nm2">${esc(main)}</h2>${sub?`<p class="nsub">${esc(sub)}</p>`:""}`}
+/* 12/16 사장님 "잘리는 경우도 있고, 이쁘지 않게 두줄로 써지는 경우도 있네" → 글자 수로 크기를 짐작하지 않고 실제 폭에 맞춤:
+   ① 한 줄로 들어가면 한 줄(48→30px까지 줄여 봄) ② 그래도 길면 두 줄로, 줄 길이를 비슷하게(balance) 나누고 두 줄 안에 들어갈 때까지 줄임.
+   띄어쓰기 없는 긴 말은 글자 사이에서 끊음(안 그러면 오른쪽이 잘림) */
+function sfFit(el){if(!el||!el.clientWidth)return;const st=el.style,W=el.clientWidth+1,sp=/\s/.test(el.textContent.trim());
+  st.whiteSpace="nowrap";st.display="block";st.webkitLineClamp="unset";let fs=48;st.fontSize=fs+"px";
+  while(el.scrollWidth>W&&fs>30){fs-=2;st.fontSize=fs+"px"}
+  if(el.scrollWidth<=W)return;
+  st.whiteSpace="normal";st.textWrap="balance";st.wordBreak=sp?"keep-all":"break-all";st.overflowWrap="anywhere";fs=38;st.fontSize=fs+"px";
+  while((el.scrollHeight>fs*1.08*2+18||el.scrollWidth>W)&&fs>20){fs-=2;st.fontSize=fs+"px"}}
+function sfFitAll(){document.querySelectorAll("#feed .nm2").forEach(sfFit)}
+addEventListener("resize",()=>{clearTimeout(sfFitAll.t);sfFitAll.t=setTimeout(sfFitAll,150)});
+try{document.fonts&&document.fonts.ready.then(()=>sfFitAll())}catch(e){}
+function sfCard(x,i){const it=x.it,v=x.v[0],tall=TALL(v);
   const pill=it.live&&!it.back?'<span class="pill">🔥 실검 등장</span>':it.fresh&&(it.first||it.added||"")>=MONTH?'<span class="pill g">🌱 막 뜬 말</span>':`<span class="pill">${esc(ST[it.e||eff(it)]||"")}</span>`;
   return `<section class="sc" data-i="${i}"><div class="sv${tall?" tall":""}" id="sv${i}">
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
@@ -1121,7 +1134,7 @@ function sfNext(i){let j=i+1;while(SF[j]&&SF[j].dead)j++;return SF[j]?j:-1}
 function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const box=$("#sfp"),f=$("#feed"),sv=$("#sv"+i);if(!box||!f||!sv)return;
   const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
   Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
-  const n=SF[i].v[0];box.classList.toggle("tall",!!(n.s&&n.s<=180));const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
+  const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
 function sfLoad(i){const x=SF[i];if(!x||!x.v.length)return;const v=x.v[0].v;sfBox(i);SFST=-1;SFUM=0;
   document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));
   if(!SFP){SFP=document.createElement("iframe");SFP.allow="autoplay; encrypted-media; picture-in-picture";SFP.title="요즘 말 영상";SFP.src=sfSrc(v);SFPV=v;
@@ -1159,7 +1172,7 @@ function sfBadVid(i,v,code){const x=SF[i];if(!x)return;
   x.dead=1;const sec=sv.closest(".sc"),wasCur=i===SFCUR;if(wasCur)SFCUR=-1;
   if(sec){if(SFIO)SFIO.unobserve(sec);sec.remove()}
   if(wasCur)setTimeout(sfResume,60)}
-function sfShow(i){const n=SF[i].v[0],sv=$("#sv"+i);sv.classList.toggle("tall",!!(n.s&&n.s<=180));sv.querySelectorAll(".po,.pv").forEach(m=>m.src=YIMG(n.v));
+function sfShow(i){const n=SF[i].v[0],sv=$("#sv"+i);sv.classList.toggle("tall",TALL(n));sv.querySelectorAll(".po,.pv").forEach(m=>m.src=YIMG(n.v));
   $("#vt"+i).innerHTML=`▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(n.v)}" target="_blank" rel="noopener">${esc(n.ch)}</a> · ${esc(n.t)}`}
 function sfTap(i){const sv=$("#sv"+i);if(sv.classList.contains("op")){sfMean(i,0);return}if(Date.now()-SNDT<500)return;
   if(!SND||sv.dataset.mb){sv.dataset.mb="";sfSound(true);return}if(sv.dataset.p==="1"){sfMsg(i,"pauseVideo");sv.dataset.p="0";sv.dataset.up="1";toast("⏸ 멈춤")}else{sv.dataset.up="";sfMsg(i,"playVideo");sv.dataset.p="1"}}
@@ -1196,7 +1209,7 @@ function goHome(){try{if($("#bg")&&$("#bg").classList.contains("on"))closeS(true
 function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
   document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(t==="word"?"dict":t));
   if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 쓰는 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
-  document.body.classList.toggle("sf",t==="sf");if(t==="sf"){scrollTo({top:0,behavior:"instant"});sfSize();setTimeout(sfResume,50)}else sfStopAll();
+  document.body.classList.toggle("sf",t==="sf");if(t==="sf"){scrollTo({top:0,behavior:"instant"});sfSize();setTimeout(sfResume,50);setTimeout(sfFitAll,60)}else sfStopAll();
   if(!keep)history.replaceState(null,"",t==="sf"?location.pathname+location.search:"#t="+t);
   /* 12/10 사장님 "신조어 맨위가 열리는게 아니라 스크롤 내린부분부터 보이넹" → 탭(위에 붙는 막대)은 offsetTop 이 같이 움직여서, 막대 바로 위 표시로 계산 */
   if(!keep){const y=$("#mtop").getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo({top:y,behavior:"instant"})}}

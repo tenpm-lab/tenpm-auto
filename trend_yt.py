@@ -67,7 +67,7 @@ def secs(d):
 def stats(ids):
     out = {}
     for i in range(0, len(ids), 50):
-        r = get("videos", part="snippet,statistics,contentDetails,status", id=",".join(ids[i:i + 50]))
+        r = get("videos", part="snippet,statistics,contentDetails,status,player", id=",".join(ids[i:i + 50]), maxWidth=360)
         for v in r.get("items", []):
             sn, st = v.get("snippet") or {}, v.get("statistics") or {}
             out[v["id"]] = {"v": v["id"], "t": (sn.get("title") or "").strip()[:80], "ch": (sn.get("channelTitle") or "")[:30],
@@ -75,6 +75,11 @@ def stats(ids):
                             "s": secs((v.get("contentDetails") or {}).get("duration")),
                             "ok": (v.get("contentDetails") or {}).get("contentRating", {}).get("ytRating") != "ytAgeRestricted"
                                   and (v.get("status") or {}).get("embeddable", True) is not False}   # 12/16 퍼가기 막힌 영상 빼기(쇼츠 화면에서 재생 안 됨)
+            pl = v.get("player") or {}
+            try:   # 12/16 사장님 "잘리는 경우도 있고" → 영상 길이(3분 이하)로 세로라고 짐작하던 걸 실제 화면 비율로(o: v 세로, h 가로)
+                out[v["id"]]["o"] = "v" if int(pl.get("embedHeight") or 0) > int(pl.get("embedWidth") or 0) > 0 else "h"
+            except Exception:
+                pass
     return out
 
 
@@ -169,7 +174,7 @@ def related():
         st = stats([i for i in ids if i]) if any(ids) else {}
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
         good.sort(key=lambda v: v["n"], reverse=True)
-        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 1, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:5]]}
+        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 1, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:5]]}
         done += 1
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     have = sum(1 for x in rel.values() if x.get("v"))
@@ -241,6 +246,27 @@ def live_rel():
     print(f"실검 영상 오늘 검색 {n}/{LIVE_DAY} · 영상 있는 실검 {sum(1 for k, v in lr.items() if k != '_n' and v.get('v'))}")
 
 
+def orient_fill(limit=500):
+    """12/16 이미 모은 영상에 화면 비율(o) 채우기 — 50개에 1점"""
+    n = 0
+    for path in (REL, LREL):
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        need = [x["v"] for e in data.values() if isinstance(e, dict) for x in (e.get("v") or []) if "o" not in x][:max(0, limit - n)]
+        if not need:
+            continue
+        st = stats(list(dict.fromkeys(need)))
+        for e in data.values():
+            if isinstance(e, dict):
+                for x in e.get("v") or []:
+                    if "o" not in x and x["v"] in st and "o" in st[x["v"]]:
+                        x["o"] = st[x["v"]]["o"]
+        path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        n += len(need)
+    print(f"화면 비율 채움 {n}개")
+
+
 def feed():
     """12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠 첫 화면이 큰 파일(data.json 0.8MB·live.json 1.2MB)을 기다리지 않게
     영상 있는 말만 골라 작은 docs/trend/feed.json 으로 (화면 eff()·대세 점수와 같은 규칙)"""
@@ -281,7 +307,7 @@ def feed():
             continue
         live = i["id"] in hits
         sc = (1000 if live else 0) + {"hot": 300, "rising": 100, "steady": 50}.get(e, 0) + min(len(i.get("src") or []), 3) * 40 \
-            + (60 if (i.get("seen") or "") >= week else 0) + (150 if any(0 < (x.get("s") or 0) <= 180 for x in v) else 0)
+            + (60 if (i.get("seen") or "") >= week else 0) + (150 if any(x.get("o") == "v" for x in v) else 0)
         keep = {k: i[k] for k in ("id", "name", "cat", "one", "why", "example", "org", "fresh", "first", "added", "word", "ch") if i.get(k)}
         if not i.get("why") and i.get("body"):
             keep["body"] = i["body"]
@@ -298,14 +324,14 @@ if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
     if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
-        for f in (recheck, live_rel, related, feed):
+        for f in (recheck, live_rel, related, orient_fill, feed):
             try:
                 f()
             except Exception as e:
                 print(f.__name__, "실패", type(e).__name__, e)
         print("오늘 유튜브 사용", Q)
         sys.exit(0)
-    for f in (recheck, shorts, related, feed):
+    for f in (recheck, shorts, related, orient_fill, feed):
         try:
             f()
         except Exception as e:
