@@ -141,6 +141,11 @@ def fits(it, name, title):
     return any(w in t for w in cw if w not in keys)
 
 
+def is_tall(x):
+    """세로 영상인지: 유튜브 화면 비율(o)로, 모르면 1분 이하만 세로로 봄"""
+    return x.get("o") == "v" if x.get("o") else 0 < (x.get("s") or 0) <= 60
+
+
 def related():
     d = json.loads(DATA.read_text(encoding="utf-8"))["items"]
     rel = json.loads(REL.read_text(encoding="utf-8")) if REL.exists() else {}
@@ -155,7 +160,11 @@ def related():
     # 12/16 사장님 "머랭롤이나 이런거 영상 다 많이 있었는데 갑자기 영상들이 많이 사라진거 같은데?" → 3분 넘는 영상 빼서 비워진 말(at 2000-01-01)이
     # 아직 안 찾은 지난 유행 800여 개 뒤로 밀렸었음 → 화면에 보이는 말 먼저, 그 안에서 비워진 말·안 찾은 말 먼저
     wiped = lambda i: (rel.get(i["id"]) or {}).get("at") == "2000-01-01"
-    todo.sort(key=lambda i: (not vis(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
+    # 세로 영상이 아직 없고 세로 기준으로 다시 찾지 않은 말(e<3)도 다시 찾음 — 있는 영상은 그대로 둔 채
+    needv = lambda i: i["id"] in rel and (rel[i["id"]].get("e") or 0) < 3 and not any(is_tall(v) for v in rel[i["id"]].get("v") or [])
+    todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old or needv(i)]
+    hasv = lambda i: bool((rel.get(i["id"]) or {}).get("v"))
+    todo.sort(key=lambda i: (not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
     for it in todo[:RELN]:
@@ -176,9 +185,14 @@ def related():
             break
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
-        good = [v for v in st.values() if v["ok"] and 0 < v["s"] <= SHORT and HAN.search(v["t"]) and fits(it, name, v["t"])]   # 12/16 쇼츠만
-        good.sort(key=lambda v: v["n"], reverse=True)
-        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 2, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:5]]}
+        # 12/16 사장님 "분수보다 오히려 세로영상 기준으로 잡는게 맞을거 같은데?", "영상을 받아오기 전까진 있는거로라도 써야되지않겠어?"
+        # → 길이 대신 세로 영상을 앞에, 예전 영상은 버리지 않고 뒤에 붙여 둠(세로를 못 찾으면 있는 걸로 보여줌)
+        good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
+        old_v = (rel.get(it["id"]) or {}).get("v") or []
+        seen_ids = {v["v"] for v in good}
+        allv = [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good] + [v for v in old_v if v["v"] not in seen_ids]
+        allv.sort(key=lambda v: (not is_tall(v), -(v.get("n") or 0)))
+        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 3, "v": allv[:6]}
         done += 1
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     have = sum(1 for x in rel.values() if x.get("v"))
@@ -197,10 +211,10 @@ def recheck():
     st = stats(ids)
     cut = 0
     for k in todo:
-        keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok") and 0 < (v.get("s") or 0) <= SHORT]
+        keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok")]   # 12/16 길이로는 안 뺌(세로 기준, 있는 영상은 씀)
         cut += len(rel[k]["v"]) - len(keep)
         rel[k]["v"] = keep
-        rel[k]["e"] = 2
+        rel[k]["e"] = max(2, rel[k].get("e") or 0)
         if not keep:
             rel[k]["at"] = "2000-01-01"   # 다 빠지면 다시 찾게
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -307,8 +321,8 @@ def feed():
     for i in d:
         # 12/16 사장님 "취지상 다 숏폼만" → 세로 영상만(세로 여부 모르면 1분 이하만)
         # 12/16 순위 쇼츠(이게 뭔 말·뭔데)는 3분 이하 가로 영상도 씀 → 3분 이하는 다 넣고 세로 먼저. 쇼츠 탭은 화면(pickV)에서 세로만 거름
-        tall = lambda x: x.get("o") == "v" if x.get("o") else (x.get("s") or 0) <= 60
-        v = sorted([x for x in ((rel.get(i["id"]) or {}).get("v") or []) if 0 < (x.get("s") or 0) <= SHORT], key=lambda x: not tall(x))
+        tall = is_tall
+        v = sorted((rel.get(i["id"]) or {}).get("v") or [], key=lambda x: not tall(x))   # 세로 먼저, 없으면 있는 영상(가로·긴 것)도
         e = eff(i)
         if not v:   # 12/16 지난 유행도 쇼츠에(점수 낮게 → 지금 말 다 본 뒤에 나옴)
             continue

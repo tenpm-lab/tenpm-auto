@@ -1061,8 +1061,8 @@ function bait(it){if(it.live&&!it.back)return "🔥 오늘 실검에 뜬 그거"
 const TALL=v=>!!v&&(v.o?v.o==="v":!!(v.s&&v.s<=60));
 /* 12/16 사장님 "영상은 지금 롱폼,숏폼 다 있는건가? 취지상 다 숏폼만" → 세로 쇼츠만(세로 여부 모르면 1분 이하), 3분 넘는 건 안 씀 */
 /* 순위 쇼츠: 3분 이하면 가로 영상도(세로 먼저) */
-function pickR(r){return r.filter(v=>!sfBad(v.v)&&v.s&&v.s<=180).sort((x,y)=>(TALL(y)-TALL(x))||y.n-x.n)}
-function pickV(r){return r.filter(v=>!sfBad(v.v)&&v.s&&v.s<=180&&TALL(v)).sort((x,y)=>y.n-x.n)}
+function pickR(r){return r.filter(v=>!sfBad(v.v)).sort((x,y)=>(TALL(y)-TALL(x))||y.n-x.n)}
+function pickV(r){return r.filter(v=>!sfBad(v.v)&&TALL(v)).sort((x,y)=>y.n-x.n)}
 function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]")).includes(v)}catch(e){return false}}
 /* 12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠는 작은 feed.json(영상 있는 말만, trend_yt.feed)만 받아 바로 그림. 큰 data.json 은 안 기다림 */
 const FEEDV=()=>Math.floor(Date.now()/9e5);
