@@ -29,6 +29,7 @@ NOW = datetime.now(KST)
 # 장부(ytq.json)에 적어가며 남는 만큼 말 영상 찾기에 씀. trend_words 몫 1,000점은 늘 남겨 둠.
 QF = ROOT / "ytq.json"
 CAP = 9000
+SHORT = 180   # 12/16 사장님 "취지상 다 숏폼만 가져오는게 좋지 않을까" → 3분(유튜브 쇼츠 최대 길이) 넘는 영상은 안 씀
 PT = timezone(timedelta(hours=-8))
 
 
@@ -166,15 +167,15 @@ def related():
             q = name + " " + (paren or ("챌린지" if "챌린지" in it["name"] else ("뜻" if it.get("cat") == "말" else "밈")))
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
-                    safeSearch="strict", videoEmbeddable="true", maxResults=8)
+                    safeSearch="strict", videoEmbeddable="true", videoDuration="short", maxResults=8)
         except urllib.error.HTTPError as e:
             print("관련 영상 검색 멈춤", e.code)
             break
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
-        good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
+        good = [v for v in st.values() if v["ok"] and 0 < v["s"] <= SHORT and HAN.search(v["t"]) and fits(it, name, v["t"])]   # 12/16 쇼츠만
         good.sort(key=lambda v: v["n"], reverse=True)
-        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 1, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:5]]}
+        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 2, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:5]]}
         done += 1
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     have = sum(1 for x in rel.values() if x.get("v"))
@@ -186,17 +187,17 @@ def recheck():
     if not REL.exists():
         return
     rel = json.loads(REL.read_text(encoding="utf-8"))
-    todo = [k for k, x in rel.items() if x.get("v") and not x.get("e")]
+    todo = [k for k, x in rel.items() if x.get("v") and (x.get("e") or 0) < 2]
     if not todo:
         return
     ids = sorted({v["v"] for k in todo for v in rel[k]["v"]})
     st = stats(ids)
     cut = 0
     for k in todo:
-        keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok")]
+        keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok") and 0 < (v.get("s") or 0) <= SHORT]
         cut += len(rel[k]["v"]) - len(keep)
         rel[k]["v"] = keep
-        rel[k]["e"] = 1
+        rel[k]["e"] = 2
         if not keep:
             rel[k]["at"] = "2000-01-01"   # 다 빠지면 다시 찾게
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
@@ -301,7 +302,9 @@ def feed():
 
     out = []
     for i in d:
-        v = (rel.get(i["id"]) or {}).get("v") or []
+        # 12/16 사장님 "취지상 다 숏폼만" → 세로 영상만(세로 여부 모르면 1분 이하만)
+        v = [x for x in ((rel.get(i["id"]) or {}).get("v") or []) if 0 < (x.get("s") or 0) <= SHORT
+             and (x.get("o") == "v" if x.get("o") else (x.get("s") or 0) <= 60)]
         e = eff(i)
         if not v or e == "fading":
             continue

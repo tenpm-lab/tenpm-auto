@@ -1052,7 +1052,8 @@ function hsh(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))|0;return Math.
 function bait(it){if(it.live&&!it.back)return "🔥 오늘 실검에 뜬 그거";const L=ISW(it)?BAITS.w:(BAITS[it.cat]||BAITS.x);return L[hsh(it.id)%L.length]}
 /* 12/16 사장님 "잘리는 경우도 있고" → 세로인지는 길이로 짐작하지 않고 유튜브가 알려준 화면 비율(o)로. 모르면 1분 이하만 세로로 봄 */
 const TALL=v=>!!v&&(v.o?v.o==="v":!!(v.s&&v.s<=60));
-function pickV(r){const ok=r.filter(v=>!sfBad(v.v));const a=ok.filter(TALL);return (a.length?a:ok).slice().sort((x,y)=>y.n-x.n)}
+/* 12/16 사장님 "영상은 지금 롱폼,숏폼 다 있는건가? 취지상 다 숏폼만" → 세로 쇼츠만(세로 여부 모르면 1분 이하), 3분 넘는 건 안 씀 */
+function pickV(r){return r.filter(v=>!sfBad(v.v)&&v.s&&v.s<=180&&TALL(v)).sort((x,y)=>y.n-x.n)}
 function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]")).includes(v)}catch(e){return false}}
 /* 12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠는 작은 feed.json(영상 있는 말만, trend_yt.feed)만 받아 바로 그림. 큰 data.json 은 안 기다림 */
 const FEEDV=()=>Math.floor(Date.now()/9e5);
