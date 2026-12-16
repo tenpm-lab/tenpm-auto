@@ -356,6 +356,15 @@ body.sfgate .sfp,body.sfgate .sfp iframe{pointer-events:auto}
 .sfc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 8px;padding:1px 0}.sfc::-webkit-scrollbar{display:none}
 .sfc button{flex:none;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:99px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;white-space:nowrap}
 .sfc button[aria-selected=true]{background:var(--ink);color:#fff}
+/* 12/16 23:25 폰 쇼츠 화면은 위 칸을 납작하게(사장님 "위 공간을 좀 이상하지 않을정도로 압축하면") → 영상 칸이 세로로 길어져 덜 잘림 */
+@media(max-width:560px){
+body.sf .top{margin:0 0 2px;gap:8px}body.sf .logo{width:30px;height:30px;border-radius:9px;font-size:11px}body.sf .logo::after{display:none}
+body.sf .brand{font-size:17px}
+body.sf .mtab{padding:4px 18px 6px;margin-bottom:4px;gap:5px}
+body.sf .mtab button{font-size:13px;padding:7px 0;border-radius:10px;border-width:1.5px}
+body.sf .mtab .tl i{position:static;transform:none;display:inline;margin:0 2px 0 0;font-size:12px}
+}@media(max-width:420px){body.sf .mtab .tl i{display:none}}@media(max-width:560px){body.sf .sfc{margin:0 0 5px}body.sf .sfc button{padding:4px 10px;font-size:12.5px}
+}
 /* 12/16 이게 뭔 말·이게 뭔데 순위 쇼츠: 영상 아직 없는 말 = 글자 카드 */
 .sv.tx{background:linear-gradient(165deg,#FF3D6E 0%,#8A2E8E 48%,#1B1A33 100%)!important}
 .sv.tx .txb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 clamp(130px,42vw,230px)/1 'Black Han Sans',sans-serif;color:rgba(255,255,255,.13);pointer-events:none;letter-spacing:-.04em}
