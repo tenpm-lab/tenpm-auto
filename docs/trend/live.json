@@ -982,7 +982,7 @@
   {
    "kw": "변호사",
    "first": "08:01",
-   "last": "08:16",
+   "last": "08:21",
    "best": 1,
    "news": [
     {
@@ -1013,7 +1013,7 @@
   {
    "kw": "필라델피아 반도체 지수",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:21",
    "best": 1,
    "news": [
     {
@@ -1043,7 +1043,7 @@
   {
    "kw": "비야 디",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:21",
    "best": 2,
    "news": [
     {
@@ -1071,7 +1071,7 @@
   {
    "kw": "셀트리온",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:21",
    "best": 3,
    "news": [
     {
@@ -1101,7 +1101,7 @@
   {
    "kw": "오커스",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:21",
    "best": 4,
    "news": [
     {
@@ -1129,7 +1129,7 @@
   {
    "kw": "맥도날드",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:21",
    "best": 6,
    "news": [
     {
@@ -13837,36 +13837,30 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdaKpqTO3_x1XK9EfI7HE_Lz5yXFLcQ7ubevy4v2Jlic2lzCb1YbK_CWWDsvA"
   },
-  "맥도날드": {
-   "why": "사재기를 막기 위해 치이카와 2차 판매를 1인당 4개로 제한했대요.",
-   "topic": "맥도날드 치이카와 2차 판매",
-   "tag": "",
+  "변호사": {
+   "why": "변호사 없이 챗GPT를 활용해 대형 보험사를 상대로 소송에서 이겼대요.",
+   "topic": "AI 활용 보험 소송 승소",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
+   "sec": "사회",
    "sec2": [
-    "경제"
+    "경제",
+    "IT"
    ],
+   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/14/135193700.1.jpg",
+   "imgs": "스포츠동아",
+   "imgu": "https://sports.donga.com/ent/article/all/20261214/135193707/1",
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_eUQ5JurvMoCUeA3y5n70saC8L8Tl1lEzvgqMDr-ldZMqiBTD2Ya-nkRcnzc",
    "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fast food restaurant counter"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121601001894400199031.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02427206645679176&mediaCodeNo=257",
-   "story": "일본 인기 캐릭터 치이카와 해피밀 1차 판매 당시 사재기와 조기 품절 사태가 빚어졌어요. 부작용이 속출하자 맥도날드는 2차 판매를 맞아 1인당 구매 수량을 4개로 제한했답니다.",
+   "story": "30대 여성이 변호사 없이 챗GPT 등 인공지능을 활용해 대형 보험사를 상대로 낸 보험금 청구 소송 1심에서 승소했어요. 비용 부담을 줄이기 위해 직접 소송을 준비하는 사례가 늘고 있기 때문이래요. 앞으로 AI가 실손보험 소송의 새로운 변수가 될지 주목돼요.",
    "sd": "2026-12-17",
    "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7432/16458057962_dc2dee223a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6fc598bd-1a46-4ab5-a145-4b0a3e0f7cc9/thumb/?format=json",
-    "by": "infomatique",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/80824546@N00/16458057962"
+   "iq": {
+    "t": "thing",
+    "q": "artificial intelligence legal document"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc8b77AEqSNLBczahXs_7zXNjNMHM0IkbLVHDCW0rmZOZ511-ocDd3yJpvALg"
+   "ft": 1
   },
   "오커스": {
    "why": "한국 핵잠수함 도입과 관련해 오커스와의 협력 가능성이 주목받고 있대요.",
@@ -13896,6 +13890,35 @@
     "src": "https://www.flickr.com/photos/28650594@N03/7315372288"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnm7aye9EPo8rYQnsrzG2k2EKNGHCbrhafwVzSgh-aMl7G8nrrARMhi56y0Ms"
+  },
+  "비야 디": {
+   "why": "미 의회의 중국 자동차 규제로 공장 존속과 고용이 위기에 놓였대요.",
+   "topic": "미국 비야디 공장 기로",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "electric bus factory"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215146700009_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261215146700009",
+   "st": 0,
+   "sd": "2026-12-17",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7907/46494814585_df8edd953a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/abe62426-dcbf-402b-82d6-4acd6ecf5a56/thumb/?format=json",
+    "by": "hans-johnson",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/69825860@N04/46494814585"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs",
+   "story": "미국 하원에서 중국 자동차의 시장 진입을 금지하는 법안이 통과됐어요. 이 규제로 인해 미국에 있는 비야디의 전기버스 공장과 1천 명의 일자리가 위기에 놓였어요. 앞으로 미국과 유럽의 규제 속에서 K-자동차와 배터리가 어떤 영향을 받을지 지켜봐야 해요."
   },
   "필라델피아 반도체 지수": {
    "why": "AI 반도체주 강세에 힘입어 지수가 6% 급등했대요.",
@@ -13959,58 +13982,36 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=56078832"
    }
   },
-  "비야 디": {
-   "why": "미 의회의 중국 자동차 규제로 공장 존속과 고용이 위기에 놓였대요.",
-   "topic": "미국 비야디 공장 기로",
+  "맥도날드": {
+   "why": "사재기를 막기 위해 치이카와 2차 판매를 1인당 4개로 제한했대요.",
+   "topic": "맥도날드 치이카와 2차 판매",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "electric bus factory"
+    "q": "fast food restaurant counter"
    },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215146700009_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261215146700009",
-   "st": 1,
-   "sd": "2026-12-17",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7907/46494814585_df8edd953a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/abe62426-dcbf-402b-82d6-4acd6ecf5a56/thumb/?format=json",
-    "by": "hans-johnson",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/69825860@N04/46494814585"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs"
-  },
-  "변호사": {
-   "why": "변호사 없이 챗GPT를 활용해 대형 보험사를 상대로 소송에서 이겼대요.",
-   "topic": "AI 활용 보험 소송 승소",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제",
-    "IT"
-   ],
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/14/135193700.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/ent/article/all/20261214/135193707/1",
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_eUQ5JurvMoCUeA3y5n70saC8L8Tl1lEzvgqMDr-ldZMqiBTD2Ya-nkRcnzc",
-   "iqt": 1,
-   "story": "30대 여성이 변호사 없이 챗GPT 등 인공지능을 활용해 대형 보험사를 상대로 낸 보험금 청구 소송 1심에서 승소했어요. 비용 부담을 줄이기 위해 직접 소송을 준비하는 사례가 늘고 있기 때문이래요. 앞으로 AI가 실손보험 소송의 새로운 변수가 될지 주목돼요.",
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121601001894400199031.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02427206645679176&mediaCodeNo=257",
+   "story": "일본 인기 캐릭터 치이카와 해피밀 1차 판매 당시 사재기와 조기 품절 사태가 빚어졌어요. 부작용이 속출하자 맥도날드는 2차 판매를 맞아 1인당 구매 수량을 4개로 제한했답니다.",
    "sd": "2026-12-17",
    "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "artificial intelligence legal document"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7432/16458057962_dc2dee223a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6fc598bd-1a46-4ab5-a145-4b0a3e0f7cc9/thumb/?format=json",
+    "by": "infomatique",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/80824546@N00/16458057962"
    },
-   "ft": 1
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc8b77AEqSNLBczahXs_7zXNjNMHM0IkbLVHDCW0rmZOZ511-ocDd3yJpvALg"
   }
  },
  "recent": [
@@ -14804,7 +14805,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTF9Vjz320rlLYLK6gsh-XiIQTkY1ZSudluY2ykNS76AzJGyKsM1o-MEYJjzY"
     }
    ],
-   "at": "2026-12-17 08:16",
+   "at": "2026-12-17 08:21",
    "sec": "사회",
    "sec2": [
     "경제",
@@ -15549,7 +15550,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-vJ_b9aFNVDIHshzMErt34ipz2uhBhwOP9FD5oYKUKZRLWcPDVKbWwIZ76Ss"
     }
    ],
-   "at": "2026-12-17 08:16",
+   "at": "2026-12-17 08:21",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -18239,7 +18240,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF4b34An4sCVgfXV51d4LKWDfS0zTeo_8Ni0ZHBqeoDR_Bbx9WSuAENKKIuYU"
     }
    ],
-   "at": "2026-12-17 08:16",
+   "at": "2026-12-17 08:21",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -24604,7 +24605,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMsoDG7SSICBRpDG-WoSJ5uRGC4CNRL2R6XDTmZBbjp5-dL0JFSBnSz3Df-8Y"
     }
    ],
-   "at": "2026-12-17 08:16",
+   "at": "2026-12-17 08:21",
    "sec": "경제",
    "sec2": []
   },
@@ -24630,7 +24631,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe5lATpP84yTJZaldZDGL7SAo9O_pz2ozQj4UZ7bCkYFdaBOpuvi6P3G7RvUQ"
     }
    ],
-   "at": "2026-12-17 08:16",
+   "at": "2026-12-17 08:21",
    "sec": "정치",
    "sec2": []
   },
@@ -24656,7 +24657,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMVJIrbOjDal9dFteZS3J5zd2Mx_YtINBKaojyRUfSUsZmLbI8LAjqAcotP3o"
     }
    ],
-   "at": "2026-12-17 08:16",
+   "at": "2026-12-17 08:21",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -24664,7 +24665,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-17 08:16",
+ "updated": "2026-12-17 08:21",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -24693,7 +24694,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF4b34An4sCVgfXV51d4LKWDfS0zTeo_8Ni0ZHBqeoDR_Bbx9WSuAENKKIuYU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -24723,7 +24724,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMsoDG7SSICBRpDG-WoSJ5uRGC4CNRL2R6XDTmZBbjp5-dL0JFSBnSz3Df-8Y"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -24751,7 +24752,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-vJ_b9aFNVDIHshzMErt34ipz2uhBhwOP9FD5oYKUKZRLWcPDVKbWwIZ76Ss"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -24781,7 +24782,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe5lATpP84yTJZaldZDGL7SAo9O_pz2ozQj4UZ7bCkYFdaBOpuvi6P3G7RvUQ"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": []
@@ -24809,8 +24810,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTF9Vjz320rlLYLK6gsh-XiIQTkY1ZSudluY2ykNS76AzJGyKsM1o-MEYJjzY"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "경제",
@@ -24840,7 +24841,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMVJIrbOjDal9dFteZS3J5zd2Mx_YtINBKaojyRUfSUsZmLbI8LAjqAcotP3o"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": [
@@ -24870,8 +24871,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2fPnm8rvcKeloI6QMMpKIUCZzsDsMDYa2eWMdltM2hBa4CPurQbfXWaqnim0"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -24898,8 +24899,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmFNON3q_S3SquxTf72ZzEUfSpwIgKIJ4oCKOKK938i-Z99CH8ftekSP6_H3E"
     }
    ],
-   "mark": "down",
-   "d": -6,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -24926,8 +24927,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMTl75FHWqXuVGrN-IF4crSkczYjqzirdtkiyMmBiETQNkhtvVXhxaWr0V2Kk"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -24956,8 +24957,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgNFClWlzw9bmAZKC-YsNb8D5N1PWeX2JnS9PrH2xTU9XmFmLTUVZrE9SQkcU"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
