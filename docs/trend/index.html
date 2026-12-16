@@ -347,7 +347,7 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 .sfc button{flex:none;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:99px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;white-space:nowrap}
 .sfc button[aria-selected=true]{background:var(--ink);color:#fff}
 /* 12/16 이게 뭔 말·이게 뭔데 순위 쇼츠: 영상 아직 없는 말 = 글자 카드 */
-.sv.tx{background:linear-gradient(165deg,#FF3D6E 0%,#8A2E8E 48%,#1B1A33 100%)}
+.sv.tx{background:linear-gradient(165deg,#FF3D6E 0%,#8A2E8E 48%,#1B1A33 100%)!important}
 .sv.tx .txb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 clamp(130px,42vw,230px)/1 'Black Han Sans',sans-serif;color:rgba(255,255,255,.13);pointer-events:none;letter-spacing:-.04em}
 .sv.tx .txn{position:absolute;left:16px;right:70px;top:46%;z-index:3;color:rgba(255,255,255,.82);font-size:14px;font-weight:700;pointer-events:none}
 .sfc button.ls{margin-left:auto;border-style:dashed}
@@ -1060,6 +1060,8 @@ function bait(it){if(it.live&&!it.back)return "🔥 오늘 실검에 뜬 그거"
 /* 12/16 사장님 "잘리는 경우도 있고" → 세로인지는 길이로 짐작하지 않고 유튜브가 알려준 화면 비율(o)로. 모르면 1분 이하만 세로로 봄 */
 const TALL=v=>!!v&&(v.o?v.o==="v":!!(v.s&&v.s<=60));
 /* 12/16 사장님 "영상은 지금 롱폼,숏폼 다 있는건가? 취지상 다 숏폼만" → 세로 쇼츠만(세로 여부 모르면 1분 이하), 3분 넘는 건 안 씀 */
+/* 순위 쇼츠: 3분 이하면 가로 영상도(세로 먼저) */
+function pickR(r){return r.filter(v=>!sfBad(v.v)&&v.s&&v.s<=180).sort((x,y)=>(TALL(y)-TALL(x))||y.n-x.n)}
 function pickV(r){return r.filter(v=>!sfBad(v.v)&&v.s&&v.s<=180&&TALL(v)).sort((x,y)=>y.n-x.n)}
 function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]")).includes(v)}catch(e){return false}}
 /* 12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠는 작은 feed.json(영상 있는 말만, trend_yt.feed)만 받아 바로 그림. 큰 data.json 은 안 기다림 */
@@ -1099,7 +1101,7 @@ async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   const fd=await FEEDP,FV={};(fd&&fd.items||[]).forEach(it=>FV[it.id]=it.v||[]);const m=sfSeenM();
   const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
   const L=D.filter(i=>inSet(i)&&eff(i)!=="fading"&&(RKCAT==="전체"||LBL(i)===RKCAT)).sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||"")).slice(0,RKN);
-  SF=L.map((it,j)=>{const v=pickV(FV[it.id]||[]);return {it:{...it,e:eff(it)},v:v.filter(x=>!m[x.v]).concat(v.filter(x=>m[x.v])),rk:j+1}});
+  SF=L.map((it,j)=>{const v=pickR(FV[it.id]||[]);return {it:{...it,e:eff(it)},v:v.filter(x=>!m[x.v]).concat(v.filter(x=>m[x.v])),rk:j+1}});
   const nm=SET==="word"?"요즘 쓰는 말":"요즘 뜨는 것";
   box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>${esc(nm)} TOP ${SF.length}까지 봤어요 👏</b><small>새로 뜬 것·월별·전체 목록은 목록에서 볼 수 있어요</small><button onclick="sfList()">📋 목록으로 보기</button><button onclick="goTab('sf')">🎬 쇼츠 섞어 보기</button></div></div>`;
   box.scrollTop=0;
@@ -1188,7 +1190,7 @@ function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const bo
   const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
   Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
   const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
-function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);if(SFP)sfMsg(i,"pauseVideo");document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));return}const v=x.v[0].v;sfBox(i);SFST=-1;SFUM=0;
+function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);if(SFP)sfMsg(i,"pauseVideo");$("#sfp").style.visibility="hidden";document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));return}const v=x.v[0].v;$("#sfp").style.visibility="";sfBox(i);SFST=-1;SFUM=0;
   document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));
   if(!SFP){SFP=document.createElement("iframe");SFP.allow="autoplay; encrypted-media; picture-in-picture";SFP.title="요즘 말 영상";SFP.src=sfSrc(v);SFPV=v;
     SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP)}
@@ -1211,7 +1213,7 @@ addEventListener("message",e=>{if(!SFP||e.source!==SFP.contentWindow)return;
   let d;try{d=typeof e.data==="string"?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.event)return;const i=SFCUR;
   if(d.event==="onError"){if(i>=0)sfBadVid(i,SFPV,d.info);return}
   let st=null;if(d.event==="onStateChange")st=d.info;else if(d.event==="infoDelivery"&&d.info&&typeof d.info.playerState==="number")st=d.info.playerState;
-  if(st===null||st===SFST)return;const prev=SFST;SFST=st;const sv=i>=0?$("#sv"+i):null;
+  if(st===null||st===SFST)return;if(i>=0&&SF[i]&&!SF[i].v.length){SFST=st;return}/* 글자 카드엔 지난 영상 상태가 안 붙게 */const prev=SFST;SFST=st;const sv=i>=0?$("#sv"+i):null;
   if(st===1){if(!sv||!document.body.classList.contains("sf")){sfMsg(i,"pauseVideo");return}sv.classList.add("live");sv.dataset.p="1";
     {const pv=SFPV;clearTimeout(sfSeenAdd.t);sfSeenAdd.t=setTimeout(()=>{if(SFCUR===i&&SFPV===pv&&SFST===1)sfSeenAdd(pv)},2000)}
     if(SND&&!SFUM&&!sv.dataset.mb){SFUM=Date.now();sfMsg(i,"unMute");sfMsg(i,"setVolume",[80])}}

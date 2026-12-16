@@ -152,7 +152,10 @@ def related():
     # 화면에 '지금' 보이는 말 먼저(최근 순) → 그다음 지난 유행도 최근 것부터 전부
     vis = lambda i: i.get("status") == "steady" or (i.get("status") != "fading" and (i.get("seen") or "") >= gone)
     todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old]
-    todo.sort(key=lambda i: (i["id"] in rel, not vis(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
+    # 12/16 사장님 "머랭롤이나 이런거 영상 다 많이 있었는데 갑자기 영상들이 많이 사라진거 같은데?" → 3분 넘는 영상 빼서 비워진 말(at 2000-01-01)이
+    # 아직 안 찾은 지난 유행 800여 개 뒤로 밀렸었음 → 화면에 보이는 말 먼저, 그 안에서 비워진 말·안 찾은 말 먼저
+    wiped = lambda i: (rel.get(i["id"]) or {}).get("at") == "2000-01-01"
+    todo.sort(key=lambda i: (not vis(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
     for it in todo[:RELN]:
@@ -303,14 +306,15 @@ def feed():
     out = []
     for i in d:
         # 12/16 사장님 "취지상 다 숏폼만" → 세로 영상만(세로 여부 모르면 1분 이하만)
-        v = [x for x in ((rel.get(i["id"]) or {}).get("v") or []) if 0 < (x.get("s") or 0) <= SHORT
-             and (x.get("o") == "v" if x.get("o") else (x.get("s") or 0) <= 60)]
+        # 12/16 순위 쇼츠(이게 뭔 말·뭔데)는 3분 이하 가로 영상도 씀 → 3분 이하는 다 넣고 세로 먼저. 쇼츠 탭은 화면(pickV)에서 세로만 거름
+        tall = lambda x: x.get("o") == "v" if x.get("o") else (x.get("s") or 0) <= 60
+        v = sorted([x for x in ((rel.get(i["id"]) or {}).get("v") or []) if 0 < (x.get("s") or 0) <= SHORT], key=lambda x: not tall(x))
         e = eff(i)
         if not v:   # 12/16 지난 유행도 쇼츠에(점수 낮게 → 지금 말 다 본 뒤에 나옴)
             continue
         live = i["id"] in hits
         sc = (1000 if live else 0) + {"hot": 300, "rising": 100, "steady": 50, "fading": -1000}.get(e, 0) + min(len(i.get("src") or []), 3) * 40 \
-            + (60 if (i.get("seen") or "") >= week else 0) + (150 if any(x.get("o") == "v" for x in v) else 0)
+            + (60 if (i.get("seen") or "") >= week else 0) + (150 if any(tall(x) for x in v) else 0)
         keep = {k: i[k] for k in ("id", "name", "cat", "one", "why", "example", "org", "fresh", "first", "added", "word", "ch") if i.get(k)}
         if not i.get("why") and i.get("body"):
             keep["body"] = i["body"]
