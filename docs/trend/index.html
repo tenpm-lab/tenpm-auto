@@ -1182,7 +1182,7 @@ addEventListener("keydown",e=>{if(!document.body.classList.contains("sf")||$("#b
    → 고침: 유튜브 창(플레이어)을 딱 하나만 두고 넘길 때마다 그 창에 '다음 영상'만 바꿔 넣음(loadVideoById).
      한 번 소리 켠 같은 창이라 다음 영상도 소리 난 채로 이어짐(유튜브 쇼츠·틱톡 웹이 쓰는 방식).
      플레이어는 피드 뒤에 깔고, 지금 장(.cur)만 속이 비쳐서 영상이 보이게 함. 다른 장은 썸네일. */
-const sfSrc=v=>`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}?autoplay=1&mute=1&playsinline=1&controls=0&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+const sfSrc=(v,ap=1)=>`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}?autoplay=${ap}&mute=1&playsinline=1&controls=0&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
 let SFP=null,SFPV="",SFST=-1,SFUM=0,SFT=[];
 function sfMsg(i,func,args){if(SFP&&SFP.contentWindow)try{SFP.contentWindow.postMessage(JSON.stringify({event:"command",func,args:args||[]}),"*")}catch(e){}}
 function sfNext(i){let j=i+1;while(SF[j]&&SF[j].dead)j++;return SF[j]?j:-1}
@@ -1190,7 +1190,11 @@ function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const bo
   const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
   Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
   const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
-function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);if(SFP)sfMsg(i,"pauseVideo");$("#sfp").style.visibility="hidden";document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));return}const v=x.v[0].v;$("#sfp").style.visibility="";sfBox(i);SFST=-1;SFUM=0;
+function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);
+    /* 12/16 사장님 "영상 없는데서 아래로 내려서 영상 있는데로 오면 멈추는 현상" → 플레이어를 숨기지 않고(숨기면 폰이 재생을 막음) 멈추기만.
+       플레이어가 아직 없으면(첫 장이 글자 카드) 다음 영상으로 미리 만들어 둠 — 첫 터치(소리 켜기) 때 이미 있어야 그 뒤 영상도 소리째 재생됨 */
+    if(SFP)sfMsg(i,"pauseVideo");else{let j=i+1;while(SF[j]&&!SF[j].v.length)j++;if(SF[j]){const nv=SF[j].v[0].v;SFP=document.createElement("iframe");SFP.allow="autoplay; encrypted-media; picture-in-picture";SFP.title="요즘 말 영상";SFP.src=sfSrc(nv,0);SFPV=nv;
+      SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP)}}document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));return}const v=x.v[0].v;sfBox(i);SFST=-1;SFUM=0;
   document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));
   if(!SFP){SFP=document.createElement("iframe");SFP.allow="autoplay; encrypted-media; picture-in-picture";SFP.title="요즘 말 영상";SFP.src=sfSrc(v);SFPV=v;
     SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP)}
@@ -1198,7 +1202,7 @@ function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearT
   else sfMsg(i,"playVideo");
   /* 혹시 안 움직이면: 소리 그대로 다시 → 그래도 안 되면 소리 없이(이건 폰이 안 막음) */
   SFT.forEach(clearTimeout);SFT=[600,1400].map(t=>setTimeout(()=>{if(SFCUR===i&&SFST!==1&&SFST!==3){sfMsg(i,"playVideo")}},t))
-    .concat([2600,4200].map(t=>setTimeout(()=>{if(SFCUR===i&&SFST!==1&&SFST!==3){sfMsg(i,"mute");sfMsg(i,"playVideo");if(SND){const sv=$("#sv"+i);if(sv){sv.dataset.mb="1";sfHint()}}}},t)))}
+    .concat([2600,4200].map(t=>setTimeout(()=>{if(SFCUR===i&&SFST!==1&&SFST!==3){sfMsg(i,"mute");if(t>3000)sfMsg(i,"loadVideoById",[v,0]);sfMsg(i,"playVideo");if(SND){const sv=$("#sv"+i);if(sv){sv.dataset.mb="1";sfHint()}}}},t)))}
 function sfPlay(i){if(SF[i]&&SF[i].dead)return;const ff=$("#feed");if(ff)ff.classList.remove("lock");if(SFCUR!==i&&SFCUR>=0){const o=$("#sv"+SFCUR);if(o){o.classList.remove("cur","live","op")}}
   SFCUR=i;const sv=$("#sv"+i);if(!sv)return;sv.classList.add("cur");sv.dataset.up="";sv.dataset.mb="";
   sfLoad(i);sfHint();
@@ -1233,7 +1237,7 @@ function sfShow(i){const n=SF[i].v[0],sv=$("#sv"+i);sv.classList.toggle("tall",T
 function sfTap(i){const sv=$("#sv"+i);if(sv.classList.contains("op")){sfMean(i,0);return}if(Date.now()-SNDT<500)return;
   if(!SND||sv.dataset.mb){sv.dataset.mb="";sfSound(true);return}if(sv.dataset.p==="1"){sfMsg(i,"pauseVideo");sv.dataset.p="0";sv.dataset.up="1";toast("⏸ 멈춤")}else{sv.dataset.up="";sfMsg(i,"playVideo");sv.dataset.p="1"}}
 function sfSound(on){SND=on===undefined?!SND:!!on;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent=SND?"🔊":"🔇");
-  if(SFCUR>=0){const v=$("#sv"+SFCUR);if(v){v.dataset.mb="";v.dataset.up=""}SFUM=SND?Date.now()+1e9:0;sfMsg(SFCUR,SND?"unMute":"mute");if(SND)sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo")}
+  if(SFCUR>=0){const v=$("#sv"+SFCUR);if(v){v.dataset.mb="";v.dataset.up=""}SFUM=SND?Date.now()+1e9:0;sfMsg(SFCUR,SND?"unMute":"mute");if(SND)sfMsg(SFCUR,"setVolume",[80]);if(SF[SFCUR]&&SF[SFCUR].v.length)sfMsg(SFCUR,"playVideo")}
   sfHint();if(on===undefined)toast(SND?"🔊 소리 켰어요":"🔇 소리 껐어요")}
 /* 소리는 브라우저 규칙상 사람이 한 번 눌러야 켤 수 있음 → 쇼츠 화면 어디든 첫 터치(넘기기 말고 누르기) 한 번이면 켬 */
 ["pointerup","keydown"].forEach(ev=>addEventListener(ev,e=>{if(SND||SNDOFF||!document.body.classList.contains("sf"))return;if(e.target.closest&&e.target.closest(".rb"))return;SNDT=Date.now();sfSound(true)},true));
