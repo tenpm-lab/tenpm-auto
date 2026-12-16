@@ -146,6 +146,31 @@ def is_tall(x):
     return x.get("o") == "v" if x.get("o") else 0 < (x.get("s") or 0) <= 60
 
 
+def rank_top(d, n=50):
+    """화면 '이게 뭔 말'·'이게 뭔데' 순위 쇼츠와 같은 점수로 각 TOP n 의 id 순위(0부터).
+    12/17 사장님 "적어도 탑텐까지는 영상이 다 있어야지.. 열자마자 없는건 좀 아닌듯.. 우선적으로 받아와줘" """
+    today = NOW.strftime("%Y-%m-%d"); week = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
+    def ago(x):
+        try: return (NOW.date() - datetime.strptime(x[:10], "%Y-%m-%d").date()).days
+        except Exception: return 999
+    def eff(i):
+        s = i.get("status")
+        if s in ("steady", "fading"): return s
+        if i.get("until") and i["until"] < today: return "fading"
+        a = ago(i.get("seen") or "")
+        if a > 60: return "fading"
+        return "rising" if s == "hot" and a > 21 else s
+    isch = lambda i: bool(i.get("ch")) or "챌린지" in (i.get("name") or "")
+    isw = lambda i: not isch(i) and (i.get("cat") in ("말", "키워드") or bool(i.get("word")))
+    sc = lambda i: {"hot": 300, "rising": 100, "steady": 50}.get(eff(i), 0) + min(len(i.get("src") or []), 3) * 40 + (60 if (i.get("seen") or "") >= week else 0)
+    pos = {}
+    for side in (True, False):
+        L = [i for i in d if isw(i) == side and eff(i) != "fading"]
+        L.sort(key=lambda i: (-sc(i), "".join(chr(0x10FFFF - ord(c)) for c in (i.get("seen") or ""))))
+        for k, i in enumerate(L[:n]): pos[i["id"]] = min(pos.get(i["id"], 999), k)
+    return pos
+
+
 def related():
     d = json.loads(DATA.read_text(encoding="utf-8"))["items"]
     rel = json.loads(REL.read_text(encoding="utf-8")) if REL.exists() else {}
@@ -164,7 +189,12 @@ def related():
     needv = lambda i: i["id"] in rel and (rel[i["id"]].get("e") or 0) < 3 and not any(is_tall(v) for v in rel[i["id"]].get("v") or [])
     todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old or needv(i)]
     hasv = lambda i: bool((rel.get(i["id"]) or {}).get("v"))
-    todo.sort(key=lambda i: (not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
+    top = rank_top(d)
+    # 순위 쇼츠 TOP 50 안에서 세로 영상 없는 말이 맨 먼저(순위 높은 것부터)
+    tneed = lambda i: i["id"] in top and not any(is_tall(v) for v in (rel.get(i["id"]) or {}).get("v") or [])
+    todo = [i for i in todo if not (tneed(i) and i["id"] in rel and (rel[i["id"]].get("e") or 0) >= 3 and rel[i["id"]].get("at", "") >= (NOW - timedelta(days=3)).strftime("%Y-%m-%d"))] + \
+           [i for i in d if tneed(i) and i not in todo and (rel.get(i["id"]) or {}).get("at", "") < (NOW - timedelta(days=3)).strftime("%Y-%m-%d")]
+    todo.sort(key=lambda i: (not tneed(i), top.get(i["id"], 999) if tneed(i) else 0, not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
     for it in todo[:RELN]:
