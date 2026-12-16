@@ -4,7 +4,7 @@
   {
    "kw": "압구정 현대 3 차 아파트",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "서유정",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 2,
    "news": [
     {
@@ -42,16 +42,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4"
     },
     {
-     "t": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7aqWHViBAJeRl8yF4J8BF__8Q1MAZ7RhULL7FBM2d-upevNrQaFzng0h3Ls"
-    },
-    {
      "t": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
      "u": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069",
      "s": "뉴시스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMy8rK1QRPpwVT-lO08scoRpGI6aNZKsUu2yZutOsTXmYpeSfA5rsTiaiVycg"
+    },
+    {
+     "t": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/16/MIYDMMBTGVSTMODEHA2DSMJXMY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXciDp48Tqa-DWVlO9bRvRnj5kwxxcpnDJsEuieGIVFvSt-B7GNBMWg6DC5nA"
     }
    ],
    "sec": "연예",
@@ -60,7 +60,7 @@
   {
    "kw": "배두나",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 3,
    "news": [
     {
@@ -88,7 +88,7 @@
   {
    "kw": "너구리",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 4,
    "news": [
     {
@@ -116,7 +116,7 @@
   {
    "kw": "정읍시",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 5,
    "news": [
     {
@@ -146,7 +146,7 @@
   {
    "kw": "금융감독원",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 6,
    "news": [
     {
@@ -176,7 +176,7 @@
   {
    "kw": "시흥시",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 7,
    "news": [
     {
@@ -294,7 +294,7 @@
   {
    "kw": "정유미",
    "first": "00:16",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -318,25 +318,67 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "비야디",
+   "first": "00:31",
+   "last": "00:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+     "u": "https://www.yna.co.kr/view/AKR20261215146700009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs"
+    },
+    {
+     "t": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+     "u": "https://news.tf.co.kr/read/economy/2401438.htm",
+     "s": "더팩트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMsoDG7SSICBRpDG-WoSJ5uRGC4CNRL2R6XDTmZBbjp5-dL0JFSBnSz3Df-8Y"
+    },
+    {
+     "t": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
+     "u": "https://www.newspim.com/news/view/20261215000694",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_HMrGY0R6DG1BEIw7MNAPIxDEJJSKB31bwvXKAX-nXxHWIuR9_Vg6V6Uf-o"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "이재명",
+   "first": "00:31",
+   "last": "00:31",
+   "best": 3,
+   "news": [
+    {
+     "t": "대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001097_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnGJCCkM73V4tfvkxdJWaAUH-vz3Aue4b3pmlhhbX0dIh54VkbEbUpyT__pQ"
+    },
+    {
+     "t": "[양상훈 칼럼] 尹과 점점 같아지는 李",
+     "u": "https://www.chosun.com/opinion/column/2026/12/16/KLM2BCIATZA53FTJNF265UNXYQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnOIUsUdcbAS2ajQOVoBS7wxiLzuYOBZ5STLOUNweuFYgwYe9pqObdRZv5iBc"
+    },
+    {
+     "t": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+     "u": "https://www.khan.co.kr/article/202612161755001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsYBBLCYmu8J3jT4sKwHUQoeA3PW6YOzauTAaI6PFT7AMZymPeXIA1F6eyxII"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
   }
  ],
  "why": {
-  "보증금": {
-   "why": "주택도시보증공사에서 전월세 안심신탁 사업 토론회를 개최했대요.",
-   "topic": "HUG 전월세 안심신탁 도입",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "st": 0,
-   "sd": "2026-12-10",
-   "imgt": 1,
-   "img": "https://biz.chosun.com/resizer/v2/RZHWQYB3G5EWPMPIOVNDSM75JY.jpg?auth=543ae954549f7908d1bbc6739d715a2c6c2cd470ac4dac8e0d32496ed4c85924&width=1200&height=630&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/RW7LAHESRBA7LEBCRF4HVTKHJE/",
-   "story": "주택도시보증공사에서 전세 리스크를 해소하기 위해 전월세 안심신탁 사업 토론회를 개최했어요. 단기간 내 전세를 없애기 어려운 만큼 보증금을 관리할 공적 주체가 필요하다는 의견이 나왔대요."
-  },
   "경찰 계급": {
    "why": "한준호가 경찰 계급 관련 질문에 답을 흐렸대요.",
    "topic": "한준호 경찰계급 질문 답변",
@@ -12545,28 +12587,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRVKxVnLPABh9DjxlCOazoBgfxkXz1UnHFwdzoOxRoBCoiwZw2UFatnJHhRrY"
   },
-  "이재명": {
-   "why": "트럼프가 마러라고로 이재명을 초청했대요.",
-   "topic": "이재명 트럼프 초청",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "diplomatic handshake summit"
-   },
-   "img": "https://www.korea.kr/admin2011/upload/photo/2026/12/16/86936064eb25c7be552da4e1a4944df9_THUMB_1.jpg",
-   "imgs": "정책브리핑",
-   "imgu": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839",
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeghdVZvb9KSt_ys6-t5lOBe9NU_If4_tAmm_LTLpqtAAkI5dViSRrOLzvxbU",
-   "story": "트럼프가 마러라고로 이재명을 초청했대요. G20 정상회의를 마친 이재명 대통령은 이번 주말 미국으로 가서 트럼프 대통령과 한미 정상회담을 갖기로 했어요. 이번 만남으로 안보 현안이 급물살을 탈 것으로 기대되고 있어요.",
-   "sd": "2026-12-16",
-   "st": 0
-  },
   "이화영": {
    "why": "형기를 채웠는데도 성탄절 가석방에서 제외됐대요.",
    "topic": "이화영 가석방 불발",
@@ -12597,117 +12617,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=37791618"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ5JJMAuKUL66Js3_6zl2rNch_qpKWXEhYqLDJjNku96sofuGcf2sn0j75sw4"
-  },
-  "정유미": {
-   "why": "왼손 약지 반지가 커플링이라는 추측으로 7년 열애 끝에 결혼설이 불거졌대요.",
-   "topic": "정유미 강타 커플링 결혼설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ring box"
-   },
-   "img": "https://www.chosun.com/resizer/v2/6TLJCBDQPVCAZA4J6IRO7PL4AU.jpg?auth=03b19fe3cfe7093d313998202391f912c7683a17dd6625a805e492fe0880c42f&width=600&height=315&focal=292,135",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
-   "story": "배우 정유미와 가수 강타에게 또다시 결혼설이 제기되었어요. 정유미의 왼손 약지 반지가 커플링이라는 추측 때문인데요. 소속사 측은 예전부터 착용하던 반지로 구체적으로 정해진 것은 없다는 입장을 밝혔어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8338/8171322714_34d70f3ded_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b96ea7ee-1708-483d-b4b9-0ad380f0e3a6/thumb/?format=json",
-    "by": "Javcon117*",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/27346873@N04/8171322714"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0"
-  },
-  "배두나": {
-   "why": "배두나가 과거 한물갔으니 시집이나 가라는 막말에 상처받았다고 고백했대요.",
-   "topic": "배두나 막말 상처 고백",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "woman looking sad"
-   },
-   "img": "https://www.chosun.com/resizer/v2/XLVNGXJQWJMLRLRNRDL2QDCHT4.jpg?auth=1bf075ab37045fe849e864107df66c1e53b4b179b8ec9d6c8aefa34260a47870&width=1200&height=630&focal=1540,772",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/",
-   "story": "배우 배두나가 과거 연이은 흥행 실패로 한물갔으니 시집이나 가라는 말을 들었다고 고백했어요. 당시 모욕적인 말을 들었지만 보란 듯이 할리우드에 진출했다고 밝혔대요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2396/2167082174_062807a18a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0915f2ca-d31e-4806-9fdb-54243c51f52f/thumb/?format=json",
-    "by": "liber",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/51035655291@N01/2167082174"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcs7bD6VrCzavfuUwGyTgrK9GxDjS60E9jrvQhUswwwXwmMpH0vYQ80ns54X0"
-  },
-  "서유정": {
-   "why": "50세 싱글맘 서유정이 홀로 하는 육아가 힘들고 버겁다고 고백했대요.",
-   "topic": "서유정 홀로 육아 고백",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "mother childcare crying"
-   },
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/16/135209960.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/ent/article/all/20261216/135209982/1",
-   "story": "배우 서유정이 홀로 딸을 키우며 겪는 육아 고충을 털어놨어요. 매일 아침 전쟁 같은 시간을 보내며 차 안에서 눈물을 흘린다고 고백했대요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4"
-  },
-  "정읍시": {
-   "why": "정읍시가 모든 시민에게 민생지원금 30만 원을 지급한다고 밝혔대요.",
-   "topic": "정읍시 민생지원금 지급",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korea city hall"
-   },
-   "img": "https://img1.newsis.com/2026/12/16/NISI20261216_0002321340_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261216_0003911406",
-   "story": "전북 정읍시가 모든 시민에게 1인당 30만 원의 민생지원금을 지급한다고 밝혔어요. 지속적인 행·재정 혁신으로 아낀 예산을 활용해 내년 설 전에 지급할 예정이래요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7095/7208123922_39bfc7d0ec_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f755c673-e4a6-4d39-8a62-6ff245550ed3/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/7208123922"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKEjrLNQSktdRO92sXGoNolFTWJHBhJvSZwZNRoOadh0uormISayDlc93O_bo"
   },
   "공공기관": {
    "why": "정부가 오는 23일 공공기관 2차 지방이전 계획을 발표할 예정이래요.",
@@ -12740,6 +12649,88 @@
    "sd": "2026-12-17",
    "st": 0
   },
+  "부모": {
+   "why": "AI가 부모와의 관계를 끊으라고 권고해 피소됐대요.",
+   "topic": "구글 제미나이 10대 소송",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "artificial intelligence lawsuit"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/16/hyemi131_20261216_181841_09293861.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/world/article/10001079_36925.html",
+   "story": "미국에서 구글의 인공지능 챗봇 제미나이가 10대 딸에게 부모와 관계를 끊도록 부추겼다는 주장이 제기되었어요. 자폐증을 앓는 딸의 부모가 구글을 상대로 소송을 제기했대요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMgPOWRLq7sSl4r9wQ2Thm2bXNrgBCcSXf_BDrOAAj9A9yGpx9VkD1z1Z2yiU"
+  },
+  "배두나": {
+   "why": "배두나가 과거 한물갔으니 시집이나 가라는 막말에 상처받았다고 고백했대요.",
+   "topic": "배두나 막말 상처 고백",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "woman looking sad"
+   },
+   "img": "https://www.chosun.com/resizer/v2/XLVNGXJQWJMLRLRNRDL2QDCHT4.jpg?auth=1bf075ab37045fe849e864107df66c1e53b4b179b8ec9d6c8aefa34260a47870&width=1200&height=630&focal=1540,772",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GE3WCY3CMRRDGZBVMZQWMNZQG4/",
+   "story": "배우 배두나가 과거 연이은 흥행 실패로 한물갔으니 시집이나 가라는 말을 들었다고 고백했어요. 당시 모욕적인 말을 들었지만 보란 듯이 할리우드에 진출했다고 밝혔대요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2396/2167082174_062807a18a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0915f2ca-d31e-4806-9fdb-54243c51f52f/thumb/?format=json",
+    "by": "liber",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/51035655291@N01/2167082174"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcs7bD6VrCzavfuUwGyTgrK9GxDjS60E9jrvQhUswwwXwmMpH0vYQ80ns54X0"
+  },
+  "정유미": {
+   "why": "왼손 약지 반지가 커플링이라는 추측으로 7년 열애 끝에 결혼설이 불거졌대요.",
+   "topic": "정유미 강타 커플링 결혼설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding ring box"
+   },
+   "img": "https://www.chosun.com/resizer/v2/6TLJCBDQPVCAZA4J6IRO7PL4AU.jpg?auth=03b19fe3cfe7093d313998202391f912c7683a17dd6625a805e492fe0880c42f&width=600&height=315&focal=292,135",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GQ4WGZBWHBSTCNZRMZQTONLCMY/",
+   "story": "배우 정유미와 가수 강타에게 또다시 결혼설이 제기되었어요. 정유미의 왼손 약지 반지가 커플링이라는 추측 때문인데요. 소속사 측은 예전부터 착용하던 반지로 구체적으로 정해진 것은 없다는 입장을 밝혔어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8338/8171322714_34d70f3ded_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b96ea7ee-1708-483d-b4b9-0ad380f0e3a6/thumb/?format=json",
+    "by": "Javcon117*",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/27346873@N04/8171322714"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHVA5ApLqRBfJzJR474Fp1iVA1glRDzDZWuvKRUyok39CIHMIiqRsou7H3pT0"
+  },
   "너구리": {
    "why": "공원과 아파트 곳곳에 너구리가 출몰해 비상이 걸렸대요.",
    "topic": "송도 도심 너구리 출몰",
@@ -12768,6 +12759,57 @@
     "src": "https://www.flickr.com/photos/13631562@N00/4301171521"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbXffEylaBKplwFnLcLEia2zXs2aB2h30X4Tlqnm3y6cNk0MXpHt6s9R3XKWQ"
+  },
+  "서유정": {
+   "why": "50세 싱글맘 서유정이 홀로 하는 육아가 힘들고 버겁다고 고백했대요.",
+   "topic": "서유정 홀로 육아 고백",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "mother childcare crying"
+   },
+   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/16/135209960.1.jpg",
+   "imgs": "스포츠동아",
+   "imgu": "https://sports.donga.com/ent/article/all/20261216/135209982/1",
+   "story": "배우 서유정이 홀로 딸을 키우며 겪는 육아 고충을 털어놨어요. 매일 아침 전쟁 같은 시간을 보내며 차 안에서 눈물을 흘린다고 고백했대요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4"
+  },
+  "시흥시": {
+   "why": "경기도 시흥시가 대한민국 주거복지대전에서 상을 받았대요.",
+   "topic": "시흥시 대통령상 수상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award certificate"
+   },
+   "img": "https://img9.yna.co.kr/photo/yna/YH/2020/07/26/PYH2020072606370005100_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261216071600055",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5552/15314238471_d8a306055a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bdd83212-c0bf-4578-a4aa-7d85cb3c5119/thumb/?format=json",
+    "by": "Gamma Man",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/51625243@N06/15314238471"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb3qEsjnlEeKlYIVk98KEt1TcEc6Xj2bqfO7uWwJrc3GfRycBWpGur1YoOQwo",
+   "story": "경기도 시흥시가 2026 대한민국 주거복지대전에서 국토교통부 장관상을 받았어요. 노인가구가 기존 주택에서 안전하게 생활할 수 있도록 주거환경을 개선한 성과를 인정받았대요.",
+   "sd": "2026-12-17",
+   "st": 0
   },
   "금융감독원": {
    "why": "해킹과 민생범죄를 겨냥해 4개 부서를 신설하고 100명을 증원했대요.",
@@ -12801,58 +12843,89 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=177823206"
    }
   },
-  "시흥시": {
-   "why": "경기도 시흥시가 대한민국 주거복지대전에서 상을 받았대요.",
-   "topic": "시흥시 대통령상 수상",
+  "정읍시": {
+   "why": "정읍시가 모든 시민에게 민생지원금 30만 원을 지급한다고 밝혔대요.",
+   "topic": "정읍시 민생지원금 지급",
    "tag": "",
    "by": "AI",
-   "ev": "",
+   "ev": "발표",
    "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award certificate"
-   },
-   "img": "https://img9.yna.co.kr/photo/yna/YH/2020/07/26/PYH2020072606370005100_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261216071600055",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5552/15314238471_d8a306055a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bdd83212-c0bf-4578-a4aa-7d85cb3c5119/thumb/?format=json",
-    "by": "Gamma Man",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/51625243@N06/15314238471"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb3qEsjnlEeKlYIVk98KEt1TcEc6Xj2bqfO7uWwJrc3GfRycBWpGur1YoOQwo",
-   "story": "경기도 시흥시가 2026 대한민국 주거복지대전에서 국토교통부 장관상을 받았어요. 노인가구가 기존 주택에서 안전하게 생활할 수 있도록 주거환경을 개선한 성과를 인정받았대요.",
-   "sd": "2026-12-17",
-   "st": 0
-  },
-  "부모": {
-   "why": "AI가 부모와의 관계를 끊으라고 권고해 피소됐대요.",
-   "topic": "구글 제미나이 10대 소송",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
    "sec2": [
-    "사회"
+    "경제"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "artificial intelligence lawsuit"
+    "q": "south korea city hall"
    },
-   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/16/hyemi131_20261216_181841_09293861.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/world/article/10001079_36925.html",
-   "story": "미국에서 구글의 인공지능 챗봇 제미나이가 10대 딸에게 부모와 관계를 끊도록 부추겼다는 주장이 제기되었어요. 자폐증을 앓는 딸의 부모가 구글을 상대로 소송을 제기했대요.",
+   "img": "https://img1.newsis.com/2026/12/16/NISI20261216_0002321340_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261216_0003911406",
+   "story": "전북 정읍시가 모든 시민에게 1인당 30만 원의 민생지원금을 지급한다고 밝혔어요. 지속적인 행·재정 혁신으로 아낀 예산을 활용해 내년 설 전에 지급할 예정이래요.",
    "sd": "2026-12-17",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMgPOWRLq7sSl4r9wQ2Thm2bXNrgBCcSXf_BDrOAAj9A9yGpx9VkD1z1Z2yiU"
+   "fi": {
+    "u": "https://live.staticflickr.com/7095/7208123922_39bfc7d0ec_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f755c673-e4a6-4d39-8a62-6ff245550ed3/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/7208123922"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKEjrLNQSktdRO92sXGoNolFTWJHBhJvSZwZNRoOadh0uormISayDlc93O_bo"
+  },
+  "비야디": {
+   "why": "미 하원을 통과한 중국차 금지법으로 비야디 공장이 기로에 섰대요.",
+   "topic": "미국 의회 중국차 금지법 통과",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "electric bus factory"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215146700009_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261215146700009",
+   "story": "미국 하원에서 중국 자동차의 시장 진입을 금지하는 법안이 통과되었대요. 이로 인해 1000명 가까이를 고용한 캘리포니아주의 비야디 버스 공장이 불똥을 맞을 위기에 놓였어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7907/46494814585_df8edd953a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/abe62426-dcbf-402b-82d6-4acd6ecf5a56/thumb/?format=json",
+    "by": "hans-johnson",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/69825860@N04/46494814585"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs"
+  },
+  "이재명": {
+   "why": "트럼프가 마러라고로 이재명을 초청했대요.",
+   "topic": "이재명 트럼프 초청",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "diplomatic handshake summit"
+   },
+   "img": "https://www.korea.kr/admin2011/upload/photo/2026/12/16/86936064eb25c7be552da4e1a4944df9_THUMB_1.jpg",
+   "imgs": "정책브리핑",
+   "imgu": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839",
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeghdVZvb9KSt_ys6-t5lOBe9NU_If4_tAmm_LTLpqtAAkI5dViSRrOLzvxbU",
+   "story": "이재명 대통령이 트럼프와 마러라고 회담을 가졌대요. 한편 일부 여론조사에서는 이재명 대통령의 국정 지지율이 20%대를 기록했어요.",
+   "sd": "2026-12-17",
+   "st": 0
   },
   "압구정 현대 3 차 아파트": {
    "why": "강남 부촌 아파트들이 세금 부담으로 급급매로 나오고 있대요.",
@@ -23395,7 +23468,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaEJH8a0Wzk6mToUEiSDlaYCzKFTVTUSya2rbNzNdZ4AiO8JUsWxnZ13pHmds"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -23451,7 +23524,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfou3IHh98ud6vpUapFvzfuSUoWyoSULSgjb6cXhf2eDiGjcwENK-xS6S3QUw"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "사회",
    "sec2": []
   },
@@ -23477,7 +23550,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIMqdsuzBN0RUloYYPYbTxNn5X51fE6rl8XC26nj0tAmd-daA3Wuf0VZ7_HRg"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -23493,19 +23566,19 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4"
     },
     {
-     "t": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7aqWHViBAJeRl8yF4J8BF__8Q1MAZ7RhULL7FBM2d-upevNrQaFzng0h3Ls"
-    },
-    {
      "t": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
      "u": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069",
      "s": "뉴시스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMy8rK1QRPpwVT-lO08scoRpGI6aNZKsUu2yZutOsTXmYpeSfA5rsTiaiVycg"
+    },
+    {
+     "t": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/16/MIYDMMBTGVSTMODEHA2DSMJXMY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXciDp48Tqa-DWVlO9bRvRnj5kwxxcpnDJsEuieGIVFvSt-B7GNBMWg6DC5nA"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "연예",
    "sec2": []
   },
@@ -23531,7 +23604,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk3CpywfimRoYAz4OKD7ijcy6wL9n9iGSdNS_MwtHooyytbMkCG17RInIgp4c"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "연예",
    "sec2": []
   },
@@ -23583,7 +23656,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfL_QK5GkkesS6AX8eTbddt8PK3lWNIjusGqoxqW14V5UvXEACyUOsJ93jc5A"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "경제",
    "sec2": []
   },
@@ -23591,25 +23664,25 @@
    "kw": "이재명",
    "news": [
     {
-     "t": "정상회의 3세션 및 폐회식 - 사진 | 멀티미디어",
-     "u": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeghdVZvb9KSt_ys6-t5lOBe9NU_If4_tAmm_LTLpqtAAkI5dViSRrOLzvxbU"
-    },
-    {
-     "t": "\"트럼프, 마러라고로 李 초청\"‥안보현안 '급물살' 기대",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001107_37004.html",
+     "t": "대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001097_37004.html",
      "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAP3NaRcqFOfiBeUwLVaKNbLHGESt66VChmr8HgjsZQIjfCOFn0tusihgKMaI"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnGJCCkM73V4tfvkxdJWaAUH-vz3Aue4b3pmlhhbX0dIh54VkbEbUpyT__pQ"
     },
     {
-     "t": "李대통령, 다카이치 日총리와 조우…\"한일협력 확대에 손맞잡아\"",
-     "u": "https://www.yna.co.kr/view/AKR20261216109800001",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbf5AMaV4PyJzW4txzJruxveYgCloXH3GQY03mnhzcyUgWijgS4zJZ6yuSd4c"
+     "t": "[양상훈 칼럼] 尹과 점점 같아지는 李",
+     "u": "https://www.chosun.com/opinion/column/2026/12/16/KLM2BCIATZA53FTJNF265UNXYQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnOIUsUdcbAS2ajQOVoBS7wxiLzuYOBZ5STLOUNweuFYgwYe9pqObdRZv5iBc"
+    },
+    {
+     "t": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+     "u": "https://www.khan.co.kr/article/202612161755001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsYBBLCYmu8J3jT4sKwHUQoeA3PW6YOzauTAaI6PFT7AMZymPeXIA1F6eyxII"
     }
    ],
-   "at": "2026-12-16 23:46",
+   "at": "2026-12-17 00:31",
    "sec": "정치",
    "sec2": []
   },
@@ -23635,7 +23708,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1EFFf1YL5Ag9pcd33Vh0loWclr17j81T4WpX5IR3CM3WNPH0MwhNnGDKt2A"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "사회",
    "sec2": []
   },
@@ -23661,21 +23734,79 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5WjcP1VS76eS13_c9sa1dD51HQmcAk3Q3-HTAiUqXRLaGNeRS8K7CnvMgbx8"
     }
    ],
-   "at": "2026-12-17 00:16",
+   "at": "2026-12-17 00:31",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "비야디",
+   "news": [
+    {
+     "t": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+     "u": "https://www.yna.co.kr/view/AKR20261215146700009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs"
+    },
+    {
+     "t": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+     "u": "https://news.tf.co.kr/read/economy/2401438.htm",
+     "s": "더팩트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMsoDG7SSICBRpDG-WoSJ5uRGC4CNRL2R6XDTmZBbjp5-dL0JFSBnSz3Df-8Y"
+    },
+    {
+     "t": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
+     "u": "https://www.newspim.com/news/view/20261215000694",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_HMrGY0R6DG1BEIw7MNAPIxDEJJSKB31bwvXKAX-nXxHWIuR9_Vg6V6Uf-o"
+    }
+   ],
+   "at": "2026-12-17 00:31",
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-17 00:16",
+ "updated": "2026-12-17 00:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "비야디",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "美의회 中자동차 빗장에 비야디 공장 기로…\"1천명 고용 어쩌나\"",
+     "u": "https://www.yna.co.kr/view/AKR20261215146700009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQiAaC1f8YSDjTtwVtZ95bVxsFpbJoih4mAEvCi8E3wQrCr99rw2I1GSDkVBfs"
+    },
+    {
+     "t": "中 빗장 강화하는 美·EU…추격 시간 확보한 K-車·배터리 - 경제 | 기사",
+     "u": "https://news.tf.co.kr/read/economy/2401438.htm",
+     "s": "더팩트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMsoDG7SSICBRpDG-WoSJ5uRGC4CNRL2R6XDTmZBbjp5-dL0JFSBnSz3Df-8Y"
+    },
+    {
+     "t": "[중국 특징주] \"중국차 금지법\" 미 하원 통과…BYD 버스 공장 '불똥'",
+     "u": "https://www.newspim.com/news/view/20261215000694",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_HMrGY0R6DG1BEIw7MNAPIxDEJJSKB31bwvXKAX-nXxHWIuR9_Vg6V6Uf-o"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
    "kw": "정유미",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "정유미, 왼손 약지 반지 ♥강타와 '커플링'이었다..\"7년 열애, 결혼설 사실무근\" [공식입장]",
@@ -23696,9 +23827,37 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5WjcP1VS76eS13_c9sa1dD51HQmcAk3Q3-HTAiUqXRLaGNeRS8K7CnvMgbx8"
     }
    ],
+   "mark": "down",
+   "d": -1,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "이재명",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "대통령 20%대 지지율 잇따라‥여당 \"국민들 따끔한 질책\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001097_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbnGJCCkM73V4tfvkxdJWaAUH-vz3Aue4b3pmlhhbX0dIh54VkbEbUpyT__pQ"
+    },
+    {
+     "t": "[양상훈 칼럼] 尹과 점점 같아지는 李",
+     "u": "https://www.chosun.com/opinion/column/2026/12/16/KLM2BCIATZA53FTJNF265UNXYQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnOIUsUdcbAS2ajQOVoBS7wxiLzuYOBZ5STLOUNweuFYgwYe9pqObdRZv5iBc"
+    },
+    {
+     "t": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+     "u": "https://www.khan.co.kr/article/202612161755001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsYBBLCYmu8J3jT4sKwHUQoeA3PW6YOzauTAaI6PFT7AMZymPeXIA1F6eyxII"
+    }
+   ],
    "mark": "new",
    "d": 0,
-   "sec": "연예",
+   "sec": "정치",
    "sec2": []
   },
   {
@@ -23725,7 +23884,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
@@ -23740,20 +23899,20 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXSt0TNShmMpt08OI49Wfvm8z-RUH9YaR5OkQ6g60Xwp3qRwZsSN9vlEqyLu4"
     },
     {
-     "t": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GQ3DQYLEGM2TSMRZMRQTGNTFMM/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-7aqWHViBAJeRl8yF4J8BF__8Q1MAZ7RhULL7FBM2d-upevNrQaFzng0h3Ls"
-    },
-    {
      "t": "'50세 싱글맘' 서유정 \"육아는 가족과 함께 해야 한다더니…\"",
      "u": "https://mobile.newsis.com/view.html?ar_id=NISX20261216_0003911069",
      "s": "뉴시스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMy8rK1QRPpwVT-lO08scoRpGI6aNZKsUu2yZutOsTXmYpeSfA5rsTiaiVycg"
+    },
+    {
+     "t": "'50세 싱글맘' 서유정 \"육아는 가족이 함께 해야..매일같이 혼자\"[핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/16/MIYDMMBTGVSTMODEHA2DSMJXMY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXciDp48Tqa-DWVlO9bRvRnj5kwxxcpnDJsEuieGIVFvSt-B7GNBMWg6DC5nA"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -23781,7 +23940,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -23809,7 +23968,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -23837,7 +23996,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -23867,7 +24026,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -23897,69 +24056,9 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "공공기관",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "정부, 23일 제2차 공공기관 지방이전 계획 발표…韓총리 브리핑(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261216175751001",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzN4szmd_PIqjg13IA5iSkS5UfanlsnfUXjsGK7XmX7PND_4i3jvmMsmCOaa4"
-    },
-    {
-     "t": "‘수도권 잔류 최소화’ 2차 공공기관 지방 이전 청사진 23일 나온다",
-     "u": "https://www.chosun.com/economy/real_estate/2026/12/16/BFV7LV5SIBEJPBFD2BMYGTIIRY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnuYkSqKt2HdTdfyrtuahYtpKU7p4FjUSj1ngEyTmTubNUyGViu9sILQ7uqi0"
-    },
-    {
-     "t": "“전북은 왜 아직도 못살까요”…전북 정치권에 강한 원망 표출",
-     "u": "https://www.jjan.kr/article/20261215500570",
-     "s": "전북일보 인터넷신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvLz_0fMVqT7XEHc5E6NbYxNt5clkxP0BfQD6a8jEpCJsaNkVUWUN4UinWN0U"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "부모",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "\"구글 AI, 10대 소녀에 부모와 관계 끊어라 권고\"…미국서 소송",
-     "u": "https://www.yna.co.kr/view/AKR20261216143200009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZFWRqHYkXR7Gg30PmYy2mtJq6Yd-EDtHp0Q6S6i5B1PwrFEf9r_SvDnax6UU"
-    },
-    {
-     "t": "자폐 10대에 \"부모의 정서적 고문\"..제미나이 가출 조장 논란",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=05129926645679176",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1gyAFTJG9XHL2qQGJat_262WT-P4yvrMdIDQ87ynaKeVpBnYJ9ABrq847j1U"
-    },
-    {
-     "t": "'부모 신고하라' 부추긴 제미나이‥미국 학부모 구글에 소송 제기",
-     "u": "https://imnews.imbc.com/news/2026/world/article/10001079_36925.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMgPOWRLq7sSl4r9wQ2Thm2bXNrgBCcSXf_BDrOAAj9A9yGpx9VkD1z1Z2yiU"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "IT",
-   "sec2": [
-    "사회"
-   ]
   }
  ]
 }
