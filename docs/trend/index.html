@@ -352,7 +352,7 @@ body.sfgate .sv.cur.live::after{content:"🔊 화면 가운데를 눌러 소리 
 body.sfgate .sv.cur.live .mu{display:none}
 body.sfgate .sfp,body.sfgate .sfp iframe{pointer-events:auto}
 .sv.cur.live{background:transparent}.sv.cur.live .po,.sv.cur.live .pv{opacity:0;transition:opacity .2s}
-@media(max-width:560px){.sc{background:transparent}.sv{background:#0E0D1A}}
+@media(max-width:560px){.sc{background:transparent}.sv{background:#0E0D1A;max-width:none}}/* 12/16 23:15 폰은 어느 브라우저든 가로 꽉(홈 화면 앱처럼) */
 .sfc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 8px;padding:1px 0}.sfc::-webkit-scrollbar{display:none}
 .sfc button{flex:none;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:99px;padding:6px 12px;font:inherit;font-size:13.5px;font-weight:800;cursor:pointer;white-space:nowrap}
 .sfc button[aria-selected=true]{background:var(--ink);color:#fff}
@@ -1220,12 +1220,13 @@ addEventListener("blur",()=>setTimeout(()=>{if(!SFP||document.activeElement!==SF
   const sv=$("#sv"+SFCUR);if(sv){sv.dataset.mb="";sv.dataset.up=""}
   if(SFCUR>=0){sfMsg(SFCUR,"unMute");sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo");setTimeout(()=>{sfMsg(SFCUR,"playVideo")},400)}
   sfGate();sfHint();setTimeout(()=>{try{SFP.blur();window.focus()}catch(e){}},600)},0));
+const SAFARI=(()=>{const u=navigator.userAgent;return navigator.standalone===true||(/iP(hone|ad|od)/.test(u)&&/Safari/.test(u)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|whale/i.test(u))})();
 let SNDBLK=false;try{SNDBLK=sessionStorage.getItem("ddeum_sndblk")==="1"}catch(e){}
 function sfBlock(){SNDBLK=true;SNDOK=false;try{sessionStorage.setItem("ddeum_sndblk","1")}catch(e){}}
 setInterval(function sfWatch(){if(!document.body.classList.contains("sf")||document.hidden||SFCUR<0||!SFP)return;const x=SF[SFCUR],sv=$("#sv"+SFCUR);
   if(!x||!x.v.length||!sv||sv.dataset.up||($("#bg")&&$("#bg").classList.contains("on")))return;
   if(SFST===1||SFST===3){SFOK=Date.now();SFKICK=0;return}
-  if(Date.now()-SFOK<3000)return;SFOK=Date.now();SFKICK++;
+  if(Date.now()-SFOK<(SAFARI?3000:1500))return;SFOK=Date.now();SFKICK++;
   sfMsg(SFCUR,"mute");if(SFKICK>=2)sfMsg(SFCUR,"loadVideoById",[SFPV,0]);sfMsg(SFCUR,"playVideo");
   if(SFKICK>=3&&!sv.dataset.mb){sv.dataset.mb="1";sfHint()}},1500);
 function sfMsg(i,func,args){if(SFP&&SFP.contentWindow)try{SFP.contentWindow.postMessage(JSON.stringify({event:"command",func,args:args||[]}),"*")}catch(e){}}
@@ -1233,7 +1234,9 @@ function sfNext(i){let j=i+1;while(SF[j]&&SF[j].dead)j++;return SF[j]?j:-1}
 function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const box=$("#sfp"),f=$("#feed"),sv=$("#sv"+i);if(!box||!f||!sv||!SF[i]||!SF[i].v.length)return;
   const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
   Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
-  const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
+  const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));
+  {/* 세로 영상은 칸을 꽉 채우게 9:16 크기로 키우고 가운데 맞춤(넘치는 위아래·양옆은 잘림) */const fr2=SFP;if(fr2){if(TALL(n)){const W=sr.width,H=f.clientHeight;let w=W,h=W*16/9;if(h<H){h=H;w=H*9/16}
+    Object.assign(fr2.style,{width:w+"px",height:h+"px",left:((W-w)/2)+"px",top:((H-h)/2)+"px",transform:"none",aspectRatio:"auto"})}else Object.assign(fr2.style,{width:"",height:"",left:"",top:"",transform:"",aspectRatio:""})}}const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
 function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);
     /* 12/16 사장님 "영상 없는데서 아래로 내려서 영상 있는데로 오면 멈추는 현상" → 플레이어를 숨기지 않고(숨기면 폰이 재생을 막음) 멈추기만.
        플레이어가 아직 없으면(첫 장이 글자 카드) 다음 영상으로 미리 만들어 둠 — 첫 터치(소리 켜기) 때 이미 있어야 그 뒤 영상도 소리째 재생됨 */
@@ -1241,7 +1244,7 @@ function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearT
       SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP)}}document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));return}const v=x.v[0].v;sfBox(i);SFST=-1;SFUM=0;SFOK=Date.now();SFKICK=0;
   document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));
   if(!SFP){SFP=document.createElement("iframe");SFP.allow="autoplay; encrypted-media; picture-in-picture";SFP.title="요즘 말 영상";SFP.src=sfSrc(v);SFPV=v;
-    SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP)}
+    SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP);sfBox(i)}
   else if(SFPV!==v){SFPV=v;sfMsg(i,"loadVideoById",[v,0])}
   else sfMsg(i,"playVideo");
   /* 혹시 안 움직이면: 소리 그대로 다시 → 그래도 안 되면 소리 없이(이건 폰이 안 막음) */
