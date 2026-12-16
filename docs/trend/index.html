@@ -1212,7 +1212,7 @@ let SFP=null,SFPV="",SFST=-1,SFUM=0,SFT=[],SFOK=0,SFKICK=0;
    ① 한 번 막히면(SNDBLK) 그 뒤 영상은 자동으로 소리 켜지 않고 소리 없이 계속 재생(소리 버튼을 직접 누를 때만 다시 시도)
    ② 지켜보기(sfWatch): 지금 장이 사람이 멈춘 게 아닌데 3초 넘게 안 돌면 소리 없이 다시 재생, 그래도 안 되면 영상 다시 불러오기 */
 let SNDOFF=false,SNDT=0,SNDOK=false;/* 새로고침하면 유튜브 창도 새로 생겨 허락이 사라지니 저장 안 함 */
-function sfGate(){document.body.classList.toggle("sfgate",!SNDOK&&!SNDOFF&&(!SND||SNDBLK))}
+function sfGate(){document.body.classList.remove("sfgate")}/* 12/16 23:00 꺼둠: 아이폰 크롬에서 가운데 눌러도 소리 안 나고 넘기기가 막힘(사장님 캡처) */
 /* 유튜브 창을 직접 누르면 우리 창이 blur 되고 그 창이 activeElement 가 됨 → 그 창이 소리 허락을 받음(같은 창이라 다음 영상도 소리) */
 addEventListener("blur",()=>setTimeout(()=>{if(!SFP||document.activeElement!==SFP||!document.body.classList.contains("sf"))return;
   SNDOK=true;SNDBLK=false;try{sessionStorage.removeItem("ddeum_sndblk")}catch(e){}
