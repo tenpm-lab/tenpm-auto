@@ -10,8 +10,9 @@ on:
 permissions:
   contents: write
 
+# 12/16 post.yml 이 이어달리기(늘 다음 차례가 줄 서 있음)로 바뀐 뒤 같은 줄(post-queue)에 선 작업은 전부 취소됐음 → 따로 줄 세움
 concurrency:
-  group: post-queue
+  group: goldbox
   cancel-in-progress: false
 
 jobs:
