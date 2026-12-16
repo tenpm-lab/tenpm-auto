@@ -360,12 +360,17 @@ body.sfgate .sfp,body.sfgate .sfp iframe{pointer-events:auto}
 .sfc button[aria-selected=true]{background:var(--ink);color:#fff}
 /* 12/16 23:25 폰 쇼츠 화면은 위 칸을 납작하게(사장님 "위 공간을 좀 이상하지 않을정도로 압축하면") → 영상 칸이 세로로 길어져 덜 잘림 */
 @media(max-width:560px){
-body.sf .top{margin:0 0 2px;gap:8px}body.sf .logo{width:30px;height:30px;border-radius:9px;font-size:11px}body.sf .logo::after{display:none}
-body.sf .brand{font-size:17px}
-body.sf .mtab{padding:4px 18px 6px;margin-bottom:4px;gap:5px}
-body.sf .mtab button{font-size:13px;padding:7px 0;border-radius:10px;border-width:1.5px}
-body.sf .mtab .tl i{position:static;transform:none;display:inline;margin:0 2px 0 0;font-size:12px}
-}@media(max-width:420px){body.sf .mtab .tl i{display:none}}@media(max-width:560px){body.sf .sfc{margin:0 0 5px}body.sf .sfc button{padding:4px 10px;font-size:12.5px}
+body.sf .top{margin:2px 0 6px;gap:9px}body.sf .logo{width:32px;height:32px;border-radius:10px;font-size:11.5px;transform:rotate(-4deg)}body.sf .logo::after{display:none}
+body.sf .brand{font-family:var(--body);font-weight:900;font-size:17px;letter-spacing:-.4px}
+/* 12/17 사장님 "위에를 좀 가독성있는 디자인으로" → 탭은 한 줄 알약 막대(눌린 것만 진하게), 분류는 가는 글자 칩 */
+body.sf .mtab{margin:0 0 8px;padding:0;gap:0;background:#E9E7F2;border-radius:13px;padding:3px;position:relative;top:auto}
+body.sf .mtab button{border:0;background:transparent;color:#5D5B73;font-size:14px;font-weight:800;padding:8px 0;border-radius:10px}
+body.sf .mtab button[aria-selected="true"]{background:var(--ink);color:#fff;box-shadow:0 2px 6px rgba(27,26,51,.25)}
+body.sf .mtab .tl i{display:none}
+body.sf .sfc{margin:0 0 8px;gap:4px}
+body.sf .sfc button{border:0;background:transparent;color:#77758C;padding:4px 10px;font-size:13.5px;font-weight:800}
+body.sf .sfc button[aria-selected=true]{background:transparent;color:var(--ink);box-shadow:inset 0 -2.5px 0 var(--ddeum);border-radius:0}
+body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B73;padding:3px 10px}
 }
 /* 12/16 이게 뭔 말·이게 뭔데 순위 쇼츠: 영상 아직 없는 말 = 글자 카드 */
 .sv.tx{background:linear-gradient(165deg,#FF3D6E 0%,#8A2E8E 48%,#1B1A33 100%)!important}
