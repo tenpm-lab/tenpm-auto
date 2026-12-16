@@ -336,6 +336,13 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 .sv .pn .why3{margin:10px 0}.sv .pn .acts{display:flex;gap:8px;margin-top:12px}
 .sv .pn .cls{position:absolute;right:10px;top:8px;background:none;border:0;font-size:24px;cursor:pointer;color:#1B1A33}
 .pane[data-p=sf]{position:relative}.ptr{position:absolute;left:50%;top:6px;z-index:9;transform:translate(-50%,0);opacity:0;background:#1B1A33;color:#fff;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;pointer-events:none;transition:opacity .2s}.ptr.on{opacity:1;transform:translate(-50%,40px)}
+.sfp{position:absolute;z-index:0;overflow:hidden;background:#000;pointer-events:none}@media(min-width:561px){.sfp{border-radius:20px}}
+.sfp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.55);transform:scale(1.15)}
+.sfp iframe{position:absolute;border:0;left:0;width:100%;top:50%;transform:translateY(-50%);aspect-ratio:16/9;height:auto;pointer-events:none}
+.sfp.tall iframe{top:0;transform:none;height:100%;aspect-ratio:auto}
+.feed{position:relative;z-index:1}
+.sv.cur.live{background:transparent}.sv.cur.live .po,.sv.cur.live .pv{opacity:0;transition:opacity .2s}
+@media(max-width:560px){.sc{background:transparent}.sv{background:#0E0D1A}}
 .sfe{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:20px}
 .sfe button{background:#fff;border:0;border-radius:99px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer}
 </style>
@@ -356,7 +363,7 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 
   <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="sf" aria-selected="true"><span class="tl"><i aria-hidden="true">🎬</i>쇼츠</span></button><button role="tab" data-t="live" aria-selected="false"><span class="tl"><i aria-hidden="true">🔥</i>실검</span></button><button role="tab" data-t="word" aria-selected="false"><span class="tl"><i aria-hidden="true">💬</i>이게 뭔 말</span></button><button role="tab" data-t="dict" aria-selected="false"><span class="tl"><i aria-hidden="true">👀</i>이게 뭔데</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl"><i aria-hidden="true">🏆</i>결산</span></button></nav>
 
-  <div class="pane" data-p="sf"><div class="feed" id="feed" aria-label="요즘 말 영상, 위로 넘기기"></div></div>
+  <div class="pane" data-p="sf"><div class="sfp" id="sfp"><img alt=""></div><div class="feed" id="feed" aria-label="요즘 말 영상, 위로 넘기기"></div></div>
 
   <div class="pane" data-p="live" hidden>
   <section class="board" aria-labelledby="bh">
@@ -1048,7 +1055,7 @@ async function buildFeed(L){const box=$("#feed");if(!box)return;
       const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
       L=D.filter(it=>eff(it)!=="fading"&&!it.back).map(it=>({it:{...it,e:eff(it)},v:pickV((REL[it.id]||{}).v||[])})).filter(x=>x.v.length)
         .map(x=>({...x,k:sc(x.it)+(x.v[0].s&&x.v[0].s<=180?150:0)})).sort((a,b)=>b.k-a.k)}}
-  if(SFIO)SFIO.disconnect();SFCUR=-1;SFPREV=-1;SF=L;
+  if(SFIO)SFIO.disconnect();SFCUR=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
   box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>오늘 영상은 여기까지 👏</b><small>맨 위에서 아래로 당기면 순서가 새로 섞여요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
   box.scrollTop=0;
@@ -1081,29 +1088,31 @@ function sfCard(x,i){const it=x.it,v=x.v[0],tall=v.s&&v.s<=180;
 function sfSize(){const f=$("#feed");if(!f||f.closest(".pane").hidden)return;const y=f.getBoundingClientRect().top+scrollY;document.documentElement.style.setProperty("--sft",Math.round(y+(innerWidth<=560?0:16))+"px")}
 addEventListener("resize",sfSize);
 addEventListener("keydown",e=>{if(!document.body.classList.contains("sf")||$("#bg").classList.contains("on")||/^(INPUT|TEXTAREA)$/.test((document.activeElement||{}).tagName||""))return;const f=$("#feed");if(e.key==="ArrowDown"||e.key==="PageDown"||e.key===" "){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:"smooth"})}else if(e.key==="ArrowUp"||e.key==="PageUp"){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:"smooth"})}});
-function sfMsg(i,func,args){const f=document.querySelector(`#sv${i} iframe`);if(f&&f.contentWindow)try{f.contentWindow.postMessage(JSON.stringify({event:"command",func,args:args||[]}),"*")}catch(e){}}
-/* 12/16 사장님 "버퍼 걸리는거 같은데, 바로 영상 열리게" → 다음 장 영상을 미리 불러 두고(멈춘 채), 재생이 실제로 시작되면 그때 영상을 보여줌(그 전엔 썸네일).
-   "퍼가기 막힌 영상은 나오는 영상을 띄워주는게 맞을거 같은데" → 유튜브가 오류(101·150 등)를 알려주면 그 말의 다음 영상으로, 없으면 그 장을 뺌 */
-const sfSrc=(v,ap)=>`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}?autoplay=${ap?1:0}&mute=1&playsinline=1&loop=1&playlist=${encodeURIComponent(v)}&controls=0&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
-let SFPREV=-1,SFPT=0;
-function sfPre(i){if(SFCUR!==i)return;const j=sfNext(i);if(j>=0)sfMount(j,0)}
-function sfMount(i,ap){const x=SF[i],sv=$("#sv"+i);if(!x||x.dead||!sv||!x.v.length)return null;const v=x.v[0].v;let f=sv.querySelector("iframe");
-  if(f&&f.dataset.v===v)return f;if(f)f.remove();
-  f=document.createElement("iframe");f.dataset.v=v;f.dataset.i=i;f.src=sfSrc(v,ap);f.allow="autoplay; encrypted-media; picture-in-picture";f.title=x.it.name+" 영상";
-  f.onload=()=>{try{f.contentWindow.postMessage(JSON.stringify({event:"listening",id:i,channel:"widget"}),"*")}catch(e){}
-    [250,800,1600,3000].forEach(t=>setTimeout(()=>{if(SFCUR===i&&f.isConnected&&f.dataset.st!=="1"){sfMsg(i,"playVideo");sfMsg(i,SND?"unMute":"mute")}},t));
-    setTimeout(()=>{if(f.isConnected&&SFCUR===i)f.classList.add("on")},4500)};
-  sv.querySelector(".tap").before(f);return f}
+/* 12/16 사장님 "첫 영상에서 소리를 켰잖아? 그러고 다음거 넘기면 눌러야 시작돼. 소리를 끄면 영상이 자동으로 넘어가네.."
+   → 원인: 장마다 새 유튜브 창(iframe)을 만들어서, 폰이 '새 창은 소리 켜고 자동 재생 안 됨'으로 막음.
+   → 고침: 유튜브 창(플레이어)을 딱 하나만 두고 넘길 때마다 그 창에 '다음 영상'만 바꿔 넣음(loadVideoById).
+     한 번 소리 켠 같은 창이라 다음 영상도 소리 난 채로 이어짐(유튜브 쇼츠·틱톡 웹이 쓰는 방식).
+     플레이어는 피드 뒤에 깔고, 지금 장(.cur)만 속이 비쳐서 영상이 보이게 함. 다른 장은 썸네일. */
+const sfSrc=v=>`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}?autoplay=1&mute=1&playsinline=1&controls=0&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+let SFP=null,SFPV="",SFST=-1,SFUM=0,SFT=[];
+function sfMsg(i,func,args){if(SFP&&SFP.contentWindow)try{SFP.contentWindow.postMessage(JSON.stringify({event:"command",func,args:args||[]}),"*")}catch(e){}}
 function sfNext(i){let j=i+1;while(SF[j]&&SF[j].dead)j++;return SF[j]?j:-1}
-function sfPlay(i){if(SF[i]&&SF[i].dead)return;if(SFCUR!==i&&SFCUR>=0){sfPause(SFCUR);SFPREV=SFCUR}SFCUR=i;const sv=$("#sv"+i);if(!sv)return;
-  /* 12/16 사장님 "화면을 클릭해야 영상이 시작되는데? 유튜브 쇼츠처럼 스크롤 내리면 다음 영상이 바로" → 폰은 소리 켠 채 자동 재생을 막음.
-     그래서 늘 '소리 없이' 먼저 재생시키고(이건 막히지 않음), 재생이 시작된 뒤에 소리를 켜 봄. 소리 켜다 멈추면 소리 없이 다시 재생 */
-  const f=sfMount(i,1);sv.dataset.up="";sv.dataset.mb="";if(f){f.dataset.um=""}
-  sfMsg(i,"mute");sfMsg(i,"playVideo");
-  [300,900,1800,3000].forEach(t=>setTimeout(()=>{const g=document.querySelector(`#sv${i} iframe`);if(SFCUR===i&&g&&g.dataset.st!=="1"&&!sv.dataset.up){sfMsg(i,"mute");sfMsg(i,"playVideo")}},t));
-  const j=sfNext(i);clearTimeout(SFPT);SFPT=setTimeout(()=>sfPre(i),3000);
-  document.querySelectorAll("#feed iframe").forEach(fr=>{const k=+fr.dataset.i;if(k!==i&&k!==j&&k!==SFPREV)fr.remove()});
-  sfHint();
+function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const box=$("#sfp"),f=$("#feed"),sv=$("#sv"+i);if(!box||!f||!sv)return;
+  const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
+  Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
+  const n=SF[i].v[0];box.classList.toggle("tall",!!(n.s&&n.s<=180));const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
+function sfLoad(i){const x=SF[i];if(!x||!x.v.length)return;const v=x.v[0].v;sfBox(i);SFST=-1;SFUM=0;
+  document.querySelectorAll(".sv.live").forEach(e=>e.classList.remove("live"));
+  if(!SFP){SFP=document.createElement("iframe");SFP.allow="autoplay; encrypted-media; picture-in-picture";SFP.title="요즘 말 영상";SFP.src=sfSrc(v);SFPV=v;
+    SFP.onload=()=>{try{SFP.contentWindow.postMessage(JSON.stringify({event:"listening",id:1,channel:"widget"}),"*")}catch(e){}};$("#sfp").appendChild(SFP)}
+  else if(SFPV!==v){SFPV=v;sfMsg(i,"loadVideoById",[v,0])}
+  else sfMsg(i,"playVideo");
+  /* 혹시 안 움직이면: 소리 그대로 다시 → 그래도 안 되면 소리 없이(이건 폰이 안 막음) */
+  SFT.forEach(clearTimeout);SFT=[600,1400].map(t=>setTimeout(()=>{if(SFCUR===i&&SFST!==1&&SFST!==3){sfMsg(i,"playVideo")}},t))
+    .concat([2600,4200].map(t=>setTimeout(()=>{if(SFCUR===i&&SFST!==1&&SFST!==3){sfMsg(i,"mute");sfMsg(i,"playVideo");if(SND){const sv=$("#sv"+i);if(sv){sv.dataset.mb="1";sfHint()}}}},t)))}
+function sfPlay(i){if(SF[i]&&SF[i].dead)return;if(SFCUR!==i&&SFCUR>=0){const o=$("#sv"+SFCUR);if(o){o.classList.remove("cur","live","op")}}
+  SFCUR=i;const sv=$("#sv"+i);if(!sv)return;sv.classList.add("cur");sv.dataset.up="";sv.dataset.mb="";
+  sfLoad(i);sfHint();
   try{if(i>0&&i%5===0&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-"+i,title:"쇼츠 "+i+"장",event:true})}catch(e){}}
 function sfPause(i){sfMsg(i,"pauseVideo");const sv=$("#sv"+i);if(sv){sv.classList.remove("op");sv.dataset.p="0"}}
 function sfStop(i){sfPause(i);if(SFCUR===i)SFCUR=-1}
@@ -1111,34 +1120,35 @@ function sfStopAll(){if(SFCUR>=0)sfStop(SFCUR)}
 function sfAt(){const f=$("#feed");if(!f)return -1;let best=-1,bd=1e9;f.querySelectorAll(".sc[data-i]").forEach(el=>{const d=Math.abs(el.offsetTop-f.scrollTop);if(d<bd){bd=d;best=+el.dataset.i}});return best}
 function sfResume(){if(!document.body.classList.contains("sf")||!SF.length||SFCUR>=0)return;const i=sfAt();if(i>=0)sfPlay(i)}
 function sfHint(){document.querySelectorAll(".sv").forEach(v=>{const m=v.querySelector(".mu");if(m)m.classList.toggle("off",SND&&!v.dataset.mb)})}
-addEventListener("message",e=>{let h="";try{h=new URL(e.origin).hostname}catch(_){return}if(!/(^|\.)youtube(-nocookie)?\.com$/.test(h))return;
-  let d;try{d=typeof e.data==="string"?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.event)return;
-  const f=[...document.querySelectorAll("#feed iframe")].find(x=>x.contentWindow===e.source);if(!f)return;const i=+f.dataset.i;
-  if(d.event==="onError"){sfBadVid(i,f.dataset.v,d.info);return}
+addEventListener("message",e=>{if(!SFP||e.source!==SFP.contentWindow)return;
+  let d;try{d=typeof e.data==="string"?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.event)return;const i=SFCUR;
+  if(d.event==="onError"){if(i>=0)sfBadVid(i,SFPV,d.info);return}
   let st=null;if(d.event==="onStateChange")st=d.info;else if(d.event==="infoDelivery"&&d.info&&typeof d.info.playerState==="number")st=d.info.playerState;
-  if(st===null)return;f.dataset.st=String(st);
-  const sv=$("#sv"+i);
-  if(st===1){if(i!==SFCUR){sfMsg(i,"pauseVideo");return}f.classList.add("on");clearTimeout(SFPT);SFPT=setTimeout(()=>sfPre(i),400);if(sv)sv.dataset.p="1";
-    if(SND&&!f.dataset.um){f.dataset.um=String(Date.now());sfMsg(i,"unMute");sfMsg(i,"setVolume",[80])}}
-  else if(st===2&&i===SFCUR&&sv&&!sv.dataset.up&&f.dataset.um&&Date.now()-(+f.dataset.um)<2500){
-    /* 소리 켜자 폰이 멈춰버림 → 소리 없이 계속 재생 + '누르면 소리' 안내 */
+  if(st===null||st===SFST)return;const prev=SFST;SFST=st;const sv=i>=0?$("#sv"+i):null;
+  if(st===1){if(!sv||!document.body.classList.contains("sf")){sfMsg(i,"pauseVideo");return}sv.classList.add("live");sv.dataset.p="1";
+    if(SND&&!SFUM&&!sv.dataset.mb){SFUM=Date.now();sfMsg(i,"unMute");sfMsg(i,"setVolume",[80])}}
+  else if(st===0){sfMsg(i,"seekTo",[0,true]);sfMsg(i,"playVideo")}   /* 끝나면 처음부터 반복 */
+  else if(st===2&&sv&&!sv.dataset.up&&SFUM&&Date.now()-SFUM<2500){/* 소리 켜자 폰이 멈춤 → 소리 없이 계속 + 안내 */
     sv.dataset.mb="1";sfMsg(i,"mute");sfMsg(i,"playVideo");sfHint()}});
 function sfBadVid(i,v,code){const x=SF[i];if(!x)return;
   try{const b=JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]");if(!b.includes(v)){b.push(v);localStorage.setItem("ddeum_sfbad",JSON.stringify(b.slice(-300)))}}catch(e){}
   try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"yt-err/"+code+"/"+v,title:x.it.name,event:true})}catch(e){}
-  x.v=x.v.filter(z=>z.v!==v);const sv=$("#sv"+i);if(!sv)return;const f=sv.querySelector("iframe");if(f)f.remove();
-  if(x.v.length){sfShow(i);if(i===SFCUR)sfMount(i,1);else if(Math.abs(i-SFCUR)<=2)sfMount(i,0);return}
+  x.v=x.v.filter(z=>z.v!==v);const sv=$("#sv"+i);if(!sv)return;
+  if(x.v.length){sfShow(i);if(i===SFCUR)sfLoad(i);return}
   x.dead=1;const sec=sv.closest(".sc"),wasCur=i===SFCUR;if(wasCur)SFCUR=-1;
   if(sec){if(SFIO)SFIO.unobserve(sec);sec.remove()}
-  if(wasCur)setTimeout(sfResume,60);else if(SFCUR>=0){const j=sfNext(SFCUR);if(j>=0)sfMount(j,0)}}
+  if(wasCur)setTimeout(sfResume,60)}
 function sfShow(i){const n=SF[i].v[0],sv=$("#sv"+i);sv.classList.toggle("tall",!!(n.s&&n.s<=180));sv.querySelectorAll(".po,.pv").forEach(m=>m.src=YIMG(n.v));
   $("#vt"+i).innerHTML=`▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(n.v)}" target="_blank" rel="noopener">${esc(n.ch)}</a> · ${esc(n.t)}`}
 function sfTap(i){const sv=$("#sv"+i);if(sv.classList.contains("op")){sfMean(i,0);return}if(Date.now()-SNDT<500)return;
   if(!SND||sv.dataset.mb){sv.dataset.mb="";sfSound(true);return}if(sv.dataset.p==="1"){sfMsg(i,"pauseVideo");sv.dataset.p="0";sv.dataset.up="1";toast("⏸ 멈춤")}else{sv.dataset.up="";sfMsg(i,"playVideo");sv.dataset.p="1"}}
-function sfSound(on){SND=on===undefined?!SND:!!on;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent=SND?"🔊":"🔇");if(SFCUR>=0){const v=$("#sv"+SFCUR);if(v){v.dataset.mb="";v.dataset.up=""}const g=document.querySelector(`#sv${SFCUR} iframe`);if(g)g.dataset.um=SND?"x":"";sfMsg(SFCUR,SND?"unMute":"mute");if(SND)sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo")}sfHint();if(on===undefined)toast(SND?"🔊 소리 켰어요":"🔇 소리 껐어요")}
+function sfSound(on){SND=on===undefined?!SND:!!on;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent=SND?"🔊":"🔇");
+  if(SFCUR>=0){const v=$("#sv"+SFCUR);if(v){v.dataset.mb="";v.dataset.up=""}SFUM=SND?Date.now()+1e9:0;sfMsg(SFCUR,SND?"unMute":"mute");if(SND)sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo")}
+  sfHint();if(on===undefined)toast(SND?"🔊 소리 켰어요":"🔇 소리 껐어요")}
 /* 소리는 브라우저 규칙상 사람이 한 번 눌러야 켤 수 있음 → 쇼츠 화면 어디든 첫 터치(넘기기 말고 누르기) 한 번이면 켬 */
 ["pointerup","keydown"].forEach(ev=>addEventListener(ev,e=>{if(SND||SNDOFF||!document.body.classList.contains("sf"))return;if(e.target.closest&&e.target.closest(".rb"))return;SNDT=Date.now();sfSound(true)},true));
 let SNDOFF=false,SNDT=0;
+addEventListener("resize",()=>{if(SFCUR>=0)sfBox(SFCUR)});
 function sfMean(i,o){$("#sv"+i).classList.toggle("op",!!o)}
 async function sfReport(i){const x=SF[i];if(!x||!x.v.length)return;const v=x.v[0];
   api({kind:"idea",type:"고쳐",text:`[쇼츠 영상 안 맞음] ${x.it.name} (${x.it.id}) · youtu.be/${v.v} · ${v.t}`.slice(0,500),contact:"",ua:"쇼츠 신고"}).catch(()=>{});
