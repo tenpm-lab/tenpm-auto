@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="naver-site-verification" content="3788feff9dc9ec8d2d5a23372a2e85d31afb5428" />
+<script>/* 12/16 23:35 카톡 안 브라우저는 영상 자동 재생을 아예 막음(사장님 캡처 "카톡으로 보내서 열면 아예 영상 시작자체가 안되네") → 바깥 브라우저(아이폰 사파리·안드로이드 기본 브라우저)로 바로 넘김, 한 번만 */
+(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("ddeum_kx")){sessionStorage.setItem("ddeum_kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href)}}catch(e){}})();</script>
 <script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\/tenpm-auto\/trend/,"")+location.search+location.hash)</script>
 <link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="뚜둥" href="/rss.xml"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#FF3D6E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
