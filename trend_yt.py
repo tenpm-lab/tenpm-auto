@@ -15,7 +15,7 @@ YT = "https://www.googleapis.com/youtube/v3/"
 ROOT = Path(__file__).parent / "docs" / "trend"
 DATA, SHORTS, REL, LIVE, LREL = (ROOT / "data.json", ROOT / "shorts.json", ROOT / "rel.json",
                                  ROOT / "live.json", ROOT / "lrel.json")
-RELN = int(os.environ.get("RELN", "4"))         # 한 번에 찾는 말 수(15분마다 4개 = 400점). 하루 총량은 아래 장부(CAP)로 막음
+RELN = int(os.environ.get("RELN", "10"))         # 한 번에 찾는 말 수(15분마다 4개 = 400점). 하루 총량은 아래 장부(CAP)로 막음
 LIVE_DAY = 30                                   # 실검 영상 검색 하루 최대 30번 = 3,000점 (+ trend_words 800점 → 하루 8,800 / 10,000)
 # 12/15 사장님: 쇼츠에 '장례식 유행어'·'정향물 간'·'턱 짧은 얼굴' 같은 게 섞임 → 제목에 이런 말 있으면 뺌
 SH_BAN = re.compile(r"장례|사망|숨진|부고|빈소|간이|간 건강|질환|질병|암 |증상|병원|의사|한의사|약사|영양제|다이어트|살 빠|뱃살|"
@@ -154,7 +154,7 @@ def related():
     todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old]
     todo.sort(key=lambda i: (i["id"] in rel, not vis(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
-    reserve = max(0, LIVE_DAY - Q.get("live", 0)) * 100   # 실검 영상 몫은 남겨 둠
+    reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
     for it in todo[:RELN]:
         if Q.get("used", 0) + 100 > CAP - reserve:
             print("오늘 유튜브 한도 다 씀", Q)
@@ -306,10 +306,10 @@ def feed():
         v = [x for x in ((rel.get(i["id"]) or {}).get("v") or []) if 0 < (x.get("s") or 0) <= SHORT
              and (x.get("o") == "v" if x.get("o") else (x.get("s") or 0) <= 60)]
         e = eff(i)
-        if not v or e == "fading":
+        if not v:   # 12/16 지난 유행도 쇼츠에(점수 낮게 → 지금 말 다 본 뒤에 나옴)
             continue
         live = i["id"] in hits
-        sc = (1000 if live else 0) + {"hot": 300, "rising": 100, "steady": 50}.get(e, 0) + min(len(i.get("src") or []), 3) * 40 \
+        sc = (1000 if live else 0) + {"hot": 300, "rising": 100, "steady": 50, "fading": -1000}.get(e, 0) + min(len(i.get("src") or []), 3) * 40 \
             + (60 if (i.get("seen") or "") >= week else 0) + (150 if any(x.get("o") == "v" for x in v) else 0)
         keep = {k: i[k] for k in ("id", "name", "cat", "one", "why", "example", "org", "fresh", "first", "added", "word", "ch") if i.get(k)}
         if not i.get("why") and i.get("body"):
@@ -327,7 +327,7 @@ if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
     if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
-        for f in (recheck, live_rel, related, orient_fill, feed):
+        for f in (recheck, related, orient_fill, feed):   # 12/16 실검 영상(live_rel) 끔
             try:
                 f()
             except Exception as e:

@@ -1058,19 +1058,27 @@ function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[
 /* 12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠는 작은 feed.json(영상 있는 말만, trend_yt.feed)만 받아 바로 그림. 큰 data.json 은 안 기다림 */
 const FEEDV=()=>Math.floor(Date.now()/9e5);
 let FEEDP=fetch("feed.json?v="+FEEDV()).then(r=>r.ok?r.json():null).catch(()=>null);
-function feedItems(d,jit){return (d&&d.items||[]).map(it=>({it:{...it,status:it.e},v:pickV(it.v||[]),k:it.sc+(jit?Math.random()*jit:0)})).filter(x=>x.v.length).sort((a,b)=>b.k-a.k)}
+/* 12/16 사장님 "본 영상은 지우지 말고 뒤로 미루는거 좋은것 같아" → 2초 넘게 본 영상은 폰에 기억(ddeum_sfseen),
+   순서 = 안 본 지금 말 → 안 본 지난 유행 → 다 본 말(맨 뒤). 같은 말이라도 안 본 영상이 있으면 그 영상부터 */
+function sfSeenM(){try{return JSON.parse(localStorage.getItem("ddeum_sfseen")||"{}")}catch(e){return {}}}
+function sfSeenAdd(v){try{const m=sfSeenM();m[v]=Date.now();const ks=Object.keys(m);if(ks.length>3000)ks.sort((a,b)=>m[a]-m[b]).slice(0,ks.length-3000).forEach(k=>delete m[k]);localStorage.setItem("ddeum_sfseen",JSON.stringify(m))}catch(e){}}
+function sfOrder(L){const m=sfSeenM();return L.map(x=>{const nv=x.v.filter(v=>!m[v.v]),sv=x.v.filter(v=>m[v.v]);
+  return {...x,v:nv.concat(sv),seen:!nv.length,g:!nv.length?2:(x.it.e==="fading"||eff(x.it)==="fading")?1:0}}).sort((a,b)=>a.g-b.g||b.k-a.k)}
+function feedItems(d,jit){return sfOrder((d&&d.items||[]).map(it=>({it:{...it,status:it.e},v:pickV(it.v||[]),k:it.sc+(jit?Math.random()*jit:0)})).filter(x=>x.v.length))}
 async function buildFeed(L){const box=$("#feed");if(!box)return;
   if(!L){L=feedItems(await FEEDP);
     if(!L.length){/* feed.json 없으면 예전 방식(큰 파일 다 받은 뒤) */
       if(!D.length){SFWAIT=true;return}await getRel();
       const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
       L=D.filter(it=>eff(it)!=="fading"&&!it.back).map(it=>({it:{...it,e:eff(it)},v:pickV((REL[it.id]||{}).v||[])})).filter(x=>x.v.length)
-        .map(x=>({...x,k:sc(x.it)+(TALL(x.v[0])?150:0)})).sort((a,b)=>b.k-a.k)}}
+        .map(x=>({...x,k:sc(x.it)+(TALL(x.v[0])?150:0)}));L=sfOrder(L)}}
   SFALL=L;L=L.filter(x=>sfCatOk(x.it));sfChips();
   if(SFIO)SFIO.disconnect();SFCUR=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
-  box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>오늘 영상은 여기까지 👏</b><small>맨 위에서 아래로 당기면 순서가 새로 섞여요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
+  const nNew=SF.filter(x=>!x.seen).length,fs=SF.findIndex(x=>x.seen);
+  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`:"")+sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 순서가 새로 섞여요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
   box.scrollTop=0;
+  if(!buildFeed.told&&nNew&&Object.keys(sfSeenM()).length){buildFeed.told=1;setTimeout(()=>toast(`안 본 영상 ${nNew}개`),800)}
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
   box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize();requestAnimationFrame(sfFitAll)}
 let SFWAIT=false,SFBUSY=false;
@@ -1113,7 +1121,7 @@ function sfFitAll(){document.querySelectorAll("#feed .nm2").forEach(sfFit)}
 addEventListener("resize",()=>{clearTimeout(sfFitAll.t);sfFitAll.t=setTimeout(sfFitAll,150)});
 try{document.fonts&&document.fonts.ready.then(()=>sfFitAll())}catch(e){}
 function sfCard(x,i){const it=x.it,v=x.v[0],tall=TALL(v);
-  const pill=it.live&&!it.back?'<span class="pill">🔥 실검 등장</span>':it.fresh&&(it.first||it.added||"")>=MONTH?'<span class="pill g">🌱 막 뜬 말</span>':`<span class="pill">${esc(ST[it.e||eff(it)]||"")}</span>`;
+  const pill=it.live&&!it.back?'<span class="pill">🔥 실검 등장</span>':it.fresh&&(it.first||it.added||"")>=MONTH?'<span class="pill g">🌱 막 뜬 말</span>':`<span class="pill">${(it.e||eff(it))==="fading"?"⏪ 그때 그 유행":esc(ST[it.e||eff(it)]||"")}</span>`;
   return `<section class="sc" data-i="${i}"><div class="sv${tall?" tall":""}" id="sv${i}">
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
@@ -1165,6 +1173,7 @@ addEventListener("message",e=>{if(!SFP||e.source!==SFP.contentWindow)return;
   let st=null;if(d.event==="onStateChange")st=d.info;else if(d.event==="infoDelivery"&&d.info&&typeof d.info.playerState==="number")st=d.info.playerState;
   if(st===null||st===SFST)return;const prev=SFST;SFST=st;const sv=i>=0?$("#sv"+i):null;
   if(st===1){if(!sv||!document.body.classList.contains("sf")){sfMsg(i,"pauseVideo");return}sv.classList.add("live");sv.dataset.p="1";
+    {const pv=SFPV;clearTimeout(sfSeenAdd.t);sfSeenAdd.t=setTimeout(()=>{if(SFCUR===i&&SFPV===pv&&SFST===1)sfSeenAdd(pv)},2000)}
     if(SND&&!SFUM&&!sv.dataset.mb){SFUM=Date.now();sfMsg(i,"unMute");sfMsg(i,"setVolume",[80])}}
   else if(st===0){sfMsg(i,"seekTo",[0,true]);sfMsg(i,"playVideo")}   /* 끝나면 처음부터 반복 */
   else if(st===2&&sv&&!sv.dataset.up&&SFUM&&Date.now()-SFUM<2500){/* 소리 켜자 폰이 멈춤 → 소리 없이 계속 + 안내 */
