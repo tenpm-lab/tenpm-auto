@@ -241,18 +241,71 @@ def live_rel():
     print(f"실검 영상 오늘 검색 {n}/{LIVE_DAY} · 영상 있는 실검 {sum(1 for k, v in lr.items() if k != '_n' and v.get('v'))}")
 
 
+def feed():
+    """12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠 첫 화면이 큰 파일(data.json 0.8MB·live.json 1.2MB)을 기다리지 않게
+    영상 있는 말만 골라 작은 docs/trend/feed.json 으로 (화면 eff()·대세 점수와 같은 규칙)"""
+    d = json.loads(DATA.read_text(encoding="utf-8"))["items"]
+    rel = json.loads(REL.read_text(encoding="utf-8")) if REL.exists() else {}
+    hits = {}
+    try:
+        lv = json.loads(LIVE.read_text(encoding="utf-8"))
+        if lv.get("date") == NOW.strftime("%Y-%m-%d"):
+            hits = lv.get("hits") or {}
+    except Exception:
+        pass
+    today = NOW.strftime("%Y-%m-%d")
+    week = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
+
+    def ago(x):
+        try:
+            return (NOW.date() - datetime.strptime(x, "%Y-%m-%d").date()).days
+        except Exception:
+            return 999
+
+    def eff(i):
+        st = i.get("status")
+        if st in ("steady", "fading"):
+            return st
+        if i.get("until") and i["until"] < today:
+            return "fading"
+        a = ago(i.get("seen") or "")
+        if a > 60:
+            return "fading"
+        return "rising" if st == "hot" and a > 21 else st
+
+    out = []
+    for i in d:
+        v = (rel.get(i["id"]) or {}).get("v") or []
+        e = eff(i)
+        if not v or e == "fading":
+            continue
+        live = i["id"] in hits
+        sc = (1000 if live else 0) + {"hot": 300, "rising": 100, "steady": 50}.get(e, 0) + min(len(i.get("src") or []), 3) * 40 \
+            + (60 if (i.get("seen") or "") >= week else 0) + (150 if any(0 < (x.get("s") or 0) <= 180 for x in v) else 0)
+        keep = {k: i[k] for k in ("id", "name", "cat", "one", "why", "example", "org", "fresh", "first", "added", "word", "ch") if i.get(k)}
+        if not i.get("why") and i.get("body"):
+            keep["body"] = i["body"]
+        keep.update({"e": e, "sc": sc, "v": v[:5]})
+        if live:
+            keep["live"] = 1
+        out.append(keep)
+    out.sort(key=lambda x: -x["sc"])
+    (ROOT / "feed.json").write_text(json.dumps({"at": NOW.strftime("%Y-%m-%d %H:%M"), "items": out}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"쇼츠 feed.json {len(out)}개")
+
+
 if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
     if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
-        for f in (recheck, live_rel, related):
+        for f in (recheck, live_rel, related, feed):
             try:
                 f()
             except Exception as e:
                 print(f.__name__, "실패", type(e).__name__, e)
         print("오늘 유튜브 사용", Q)
         sys.exit(0)
-    for f in (recheck, shorts, related):
+    for f in (recheck, shorts, related, feed):
         try:
             f()
         except Exception as e:

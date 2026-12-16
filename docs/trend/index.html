@@ -335,6 +335,7 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 .sv .pn h4{margin:0 0 4px;font-size:21px;font-weight:900}.sv .pn .ety{margin:0 0 8px}.sv .pn .lede{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.5}
 .sv .pn .why3{margin:10px 0}.sv .pn .acts{display:flex;gap:8px;margin-top:12px}
 .sv .pn .cls{position:absolute;right:10px;top:8px;background:none;border:0;font-size:24px;cursor:pointer;color:#1B1A33}
+.pane[data-p=sf]{position:relative}.ptr{position:absolute;left:50%;top:6px;z-index:9;transform:translate(-50%,0);opacity:0;background:#1B1A33;color:#fff;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;pointer-events:none;transition:opacity .2s}.ptr.on{opacity:1;transform:translate(-50%,40px)}
 .sfe{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:20px}
 .sfe button{background:#fff;border:0;border-radius:99px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer}
 </style>
@@ -343,8 +344,8 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 <body>
 <div class="wrap">
   <div class="top">
-    <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면"><div class="logo" aria-hidden="true">뚜둥</div>
-    <div><div class="brand">실검이 돌아왔다</div><div class="tag">뜻까지 알려주는 실검, 뚜둥</div></div></a>
+    <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면 (새로고침)"><div class="logo" aria-hidden="true">뚜둥</div>
+    <div><div class="brand">요즘 뭐 뜸? 넘겨보면 앎</div><div class="tag">요즘 말·실검, 뜻까지 알려주는 뚜둥</div></div></a>
     <div class="when" id="when"></div>
   </div>
 
@@ -1036,16 +1037,37 @@ function hsh(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))|0;return Math.
 function bait(it){if(it.live&&!it.back)return "🔥 오늘 실검에 뜬 그거";const L=ISW(it)?BAITS.w:(BAITS[it.cat]||BAITS.x);return L[hsh(it.id)%L.length]}
 function pickV(r){const ok=r.filter(v=>!sfBad(v.v));const a=ok.filter(v=>v.s&&v.s<=60),b=ok.filter(v=>v.s&&v.s<=180);return (a.length?a:b.length?b:ok).slice().sort((x,y)=>y.n-x.n)}
 function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]")).includes(v)}catch(e){return false}}
-async function buildFeed(){const box=$("#feed");if(!box)return;await getRel();
-  const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
-  SF=D.filter(it=>eff(it)!=="fading"&&!it.back).map(it=>({it,v:pickV((REL[it.id]||{}).v||[])})).filter(x=>x.v.length)
-    .map(x=>({...x,k:sc(x.it)+(x.v[0].s&&x.v[0].s<=180?150:0)})).sort((a,b)=>b.k-a.k);
+/* 12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠는 작은 feed.json(영상 있는 말만, trend_yt.feed)만 받아 바로 그림. 큰 data.json 은 안 기다림 */
+const FEEDV=()=>Math.floor(Date.now()/9e5);
+let FEEDP=fetch("feed.json?v="+FEEDV()).then(r=>r.ok?r.json():null).catch(()=>null);
+function feedItems(d,jit){return (d&&d.items||[]).map(it=>({it:{...it,status:it.e},v:pickV(it.v||[]),k:it.sc+(jit?Math.random()*jit:0)})).filter(x=>x.v.length).sort((a,b)=>b.k-a.k)}
+async function buildFeed(L){const box=$("#feed");if(!box)return;
+  if(!L){L=feedItems(await FEEDP);
+    if(!L.length){/* feed.json 없으면 예전 방식(큰 파일 다 받은 뒤) */
+      if(!D.length){SFWAIT=true;return}await getRel();
+      const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
+      L=D.filter(it=>eff(it)!=="fading"&&!it.back).map(it=>({it:{...it,e:eff(it)},v:pickV((REL[it.id]||{}).v||[])})).filter(x=>x.v.length)
+        .map(x=>({...x,k:sc(x.it)+(x.v[0].s&&x.v[0].s<=180?150:0)})).sort((a,b)=>b.k-a.k)}}
+  if(SFIO)SFIO.disconnect();SFCUR=-1;SFPREV=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
-  box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>오늘 영상은 여기까지 👏</b><small>매일 새 말 영상이 늘어나요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
-  SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6)sfPlay(i);else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
+  box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>오늘 영상은 여기까지 👏</b><small>맨 위에서 아래로 당기면 순서가 새로 섞여요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
+  box.scrollTop=0;
+  SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
   box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize()}
+let SFWAIT=false,SFBUSY=false;
+/* 12/16 사장님 "스크롤을 맨위로 하면 리프레시가 되야", "뚜둥 마크나 … 누르면 홈으로(리프레시)" → 새로 받아서 순서를 조금 섞어 다시 그림(소리 켠 건 유지) */
+async function sfRefresh(){if(SFBUSY)return;SFBUSY=true;const pt=$("#ptr");if(pt){pt.classList.add("on");pt.textContent="↻ 새로 불러오는 중"}
+  try{FEEDP=fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);const L=feedItems(await FEEDP,260);await buildFeed(L.length?L:undefined);toast("새 순서로 섞었어요")}
+  finally{SFBUSY=false;if(pt){pt.classList.remove("on");pt.style.transform="";pt.style.opacity=""}}}
+function sfPTR(){const f=$("#feed");if(!f||f._ptr)return;f._ptr=1;const ind=document.createElement("div");ind.id="ptr";ind.className="ptr";f.parentNode.insertBefore(ind,f);
+  let y0=null,dy=0;
+  f.addEventListener("touchstart",e=>{y0=f.scrollTop<=2?e.touches[0].clientY:null;dy=0},{passive:true});
+  f.addEventListener("touchmove",e=>{if(y0===null)return;dy=e.touches[0].clientY-y0;if(dy>8&&f.scrollTop<=2){ind.style.opacity=Math.min(1,dy/70);ind.style.transform=`translate(-50%,${Math.min(dy,140)/2.2}px)`;ind.textContent=dy>80?"↻ 놓으면 새로고침":"↓ 당겨서 새로고침"}},{passive:true});
+  f.addEventListener("touchend",()=>{if(y0!==null&&dy>80)sfRefresh();else{ind.style.opacity="";ind.style.transform=""}y0=null;dy=0},{passive:true});
+  /* PC: 맨 위에서 휠을 위로 세게 굴리면 */
+  let wsum=0,wt=0;f.addEventListener("wheel",e=>{if(f.scrollTop>2||e.deltaY>=0){wsum=0;return}const n=Date.now();if(n-wt>600)wsum=0;wt=n;wsum-=e.deltaY;if(wsum>500){wsum=0;sfRefresh()}},{passive:true})}
 function sfCard(x,i){const it=x.it,v=x.v[0],tall=v.s&&v.s<=180;
-  const pill=it.live&&!it.back?'<span class="pill">🔥 실검 등장</span>':it.fresh&&(it.first||it.added||"")>=MONTH?'<span class="pill g">🌱 막 뜬 말</span>':`<span class="pill">${esc(ST[eff(it)]||"")}</span>`;
+  const pill=it.live&&!it.back?'<span class="pill">🔥 실검 등장</span>':it.fresh&&(it.first||it.added||"")>=MONTH?'<span class="pill g">🌱 막 뜬 말</span>':`<span class="pill">${esc(ST[it.e||eff(it)]||"")}</span>`;
   return `<section class="sc" data-i="${i}"><div class="sv${tall?" tall":""}" id="sv${i}">
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
@@ -1063,7 +1085,8 @@ function sfMsg(i,func,args){const f=document.querySelector(`#sv${i} iframe`);if(
 /* 12/16 사장님 "버퍼 걸리는거 같은데, 바로 영상 열리게" → 다음 장 영상을 미리 불러 두고(멈춘 채), 재생이 실제로 시작되면 그때 영상을 보여줌(그 전엔 썸네일).
    "퍼가기 막힌 영상은 나오는 영상을 띄워주는게 맞을거 같은데" → 유튜브가 오류(101·150 등)를 알려주면 그 말의 다음 영상으로, 없으면 그 장을 뺌 */
 const sfSrc=(v,ap)=>`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}?autoplay=${ap?1:0}&mute=1&playsinline=1&loop=1&playlist=${encodeURIComponent(v)}&controls=0&rel=0&modestbranding=1&iv_load_policy=3&disablekb=1&fs=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
-let SFPREV=-1;
+let SFPREV=-1,SFPT=0;
+function sfPre(i){if(SFCUR!==i)return;const j=sfNext(i);if(j>=0)sfMount(j,0)}
 function sfMount(i,ap){const x=SF[i],sv=$("#sv"+i);if(!x||x.dead||!sv||!x.v.length)return null;const v=x.v[0].v;let f=sv.querySelector("iframe");
   if(f&&f.dataset.v===v)return f;if(f)f.remove();
   f=document.createElement("iframe");f.dataset.v=v;f.dataset.i=i;f.src=sfSrc(v,ap);f.allow="autoplay; encrypted-media; picture-in-picture";f.title=x.it.name+" 영상";
@@ -1074,7 +1097,7 @@ function sfMount(i,ap){const x=SF[i],sv=$("#sv"+i);if(!x||x.dead||!sv||!x.v.leng
 function sfNext(i){let j=i+1;while(SF[j]&&SF[j].dead)j++;return SF[j]?j:-1}
 function sfPlay(i){if(SF[i]&&SF[i].dead)return;if(SFCUR!==i&&SFCUR>=0){sfPause(SFCUR);SFPREV=SFCUR}SFCUR=i;const sv=$("#sv"+i);if(!sv)return;
   const f=sfMount(i,1);if(f&&f.dataset.st!=="1"){sfMsg(i,"playVideo")}sfMsg(i,SND?"unMute":"mute");if(SND)sfMsg(i,"setVolume",[80]);
-  const j=sfNext(i);if(j>=0)sfMount(j,0);
+  const j=sfNext(i);clearTimeout(SFPT);SFPT=setTimeout(()=>sfPre(i),3000);
   document.querySelectorAll("#feed iframe").forEach(fr=>{const k=+fr.dataset.i;if(k!==i&&k!==j&&k!==SFPREV)fr.remove()});
   sfHint();
   try{if(i>0&&i%5===0&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-"+i,title:"쇼츠 "+i+"장",event:true})}catch(e){}}
@@ -1090,7 +1113,7 @@ addEventListener("message",e=>{let h="";try{h=new URL(e.origin).hostname}catch(_
   if(d.event==="onError"){sfBadVid(i,f.dataset.v,d.info);return}
   let st=null;if(d.event==="onStateChange")st=d.info;else if(d.event==="infoDelivery"&&d.info&&typeof d.info.playerState==="number")st=d.info.playerState;
   if(st===null)return;f.dataset.st=String(st);
-  if(st===1){if(i!==SFCUR){sfMsg(i,"pauseVideo");return}f.classList.add("on");const sv=$("#sv"+i);if(sv)sv.dataset.p="1"}});
+  if(st===1){if(i!==SFCUR){sfMsg(i,"pauseVideo");return}f.classList.add("on");clearTimeout(SFPT);SFPT=setTimeout(()=>sfPre(i),400);const sv=$("#sv"+i);if(sv)sv.dataset.p="1"}});
 function sfBadVid(i,v,code){const x=SF[i];if(!x)return;
   try{const b=JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]");if(!b.includes(v)){b.push(v);localStorage.setItem("ddeum_sfbad",JSON.stringify(b.slice(-300)))}}catch(e){}
   try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"yt-err/"+code+"/"+v,title:x.it.name,event:true})}catch(e){}
@@ -1111,10 +1134,11 @@ function sfMean(i,o){$("#sv"+i).classList.toggle("op",!!o)}
 async function sfReport(i){const x=SF[i];if(!x||!x.v.length)return;const v=x.v[0];
   api({kind:"idea",type:"고쳐",text:`[쇼츠 영상 안 맞음] ${x.it.name} (${x.it.id}) · youtu.be/${v.v} · ${v.t}`.slice(0,500),contact:"",ua:"쇼츠 신고"}).catch(()=>{});
   const more=x.v.length>1;sfBadVid(i,v.v,"report");toast(more?"알려줘서 고마워요. 다른 영상으로 바꿨어요":"알려줘서 고마워요. 이 영상은 뺄게요")}
+if(!location.hash.startsWith("#t=")||location.hash==="#t=sf")document.body.classList.add("sf");sfPTR();buildFeed();
 // 12/9 사장님 "A안 가자" — 위쪽 탭: 실검 / 사전 / 결산
 function goHome(){try{if($("#bg")&&$("#bg").classList.contains("on"))closeS(true)}catch(e){}
   const q=$("#q");if(q&&q.value){q.value="";kw="";}SEC="전체";
-  goTab("sf");history.replaceState(null,"",location.pathname);try{drawBoard()}catch(e){}scrollTo({top:0,behavior:"smooth"})}
+  goTab("sf");history.replaceState(null,"",location.pathname);try{drawBoard()}catch(e){}scrollTo({top:0,behavior:"instant"});sfRefresh()}
 function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
   document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(t==="word"?"dict":t));
   if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 쓰는 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
@@ -1136,7 +1160,7 @@ Promise.all([
   /* 12/15 사장님 "우 투더영 투더 우도 사실 별 이슈가 없었던데" (멜라니아가 오찬에서 언급해 실검) → 옛 말은 '다시 뜸' 표시·창 안 상자만, 순위·상태는 안 올림 */
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if(it.status==="fading"||ago(it.seen)>60){it.back=1;return}if((it.seen||"")<TODAY)it.seen=TODAY}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();drawNow();document.body.classList.add("sf");buildFeed();if(LIVE){loadRxTop();drawBrief()}
+  drawBoard();drawCTA();tabs();rows();drawNow();if(SFWAIT){SFWAIT=false;buildFeed()}if(LIVE){loadRxTop();drawBrief()}
   const LOADHASH=location.hash;
   const sp=new URLSearchParams(location.search);{const u=new URLSearchParams(location.search);["c","n","d","q"].forEach(k=>u.delete(k));const h0=location.hash,clean=location.pathname+(u.toString()?"?"+u:"")+(h0.startsWith("#t=")?h0:"");history.replaceState(null,"",clean)}
   const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
