@@ -8,13 +8,13 @@
 <script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\/tenpm-auto\/trend/,"")+location.search+location.hash)</script>
 <link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="뚜둥" href="/rss.xml"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#FF3D6E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>뚜둥 — 실검이 돌아왔다</title>
+<title>뚜둥 — 요즘 뭐 뜸? 넘겨보면 앎</title>
 <meta name="description" content="매시간 바뀌는 검색 급상승, 요즘 쓰는 말, 성수 팝업, 줄 서는 디저트까지. 출처 달아 정리하고 부장님도 이해하게 풀어드려요.">
-<meta property="og:title" content="뚜둥 — 실검이 돌아왔다">
-<meta property="og:description" content="지금 검색 급상승부터 요즘 뜨는 말·장소·먹거리까지 한눈에. 나의 요즘력 테스트도 있어요.">
+<meta property="og:title" content="뚜둥 — 요즘 뭐 뜸? 넘겨보면 앎">
+<meta property="og:description" content="요즘 뜨는 말·장소·먹거리를 쇼츠처럼 넘겨 보고, 뜻까지 3초 만에. 실검·요즘력 테스트도 있어요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ttudung.com/">
-<meta property="og:image" content="https://ttudung.com/og/site.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://ttudung.com/og/site2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://ttudung.com/">
 <meta name="theme-color" content="#FF3D6E">
@@ -449,7 +449,7 @@ body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B
   <footer class="ft">
     <div class="ft-top">
       <div class="logo ft-logo" aria-hidden="true">뚜둥</div>
-      <div><b>뚜둥</b><span>뜻까지 알려주는 실검</span></div>
+      <div><b>뚜둥</b><span>뜻까지 알려주는 요즘 쇼츠</span></div>
     </div>
     <nav class="ft-nav">
       <a href="#t=live" onclick="goTab('live');scrollTo(0,0);return false">지금 실검</a>
@@ -916,7 +916,7 @@ async function saveCard(){
   g.save();g.translate(150,190);g.rotate(-4*Math.PI/180);g.fillStyle="#FF3D6E";g.beginPath();g.roundRect(-70,-70,140,140,40);g.fill();
   g.fillStyle="#fff";g.font='52px "Black Han Sans"';g.textAlign="center";g.textBaseline="middle";g.fillText("뚜둥",0,4);g.restore();
   g.textAlign="left";g.textBaseline="alphabetic";g.fillStyle="#1B1A33";g.font='60px "Black Han Sans"';g.fillText("나의 요즘력",250,180);
-  g.fillStyle="#8A8AA3";g.font='800 34px SUIT, sans-serif';g.fillText("뜻까지 알려주는 실검 · 뚜둥",252,232);
+  g.fillStyle="#8A8AA3";g.font='800 34px SUIT, sans-serif';g.fillText("뜻까지 알려주는 요즘 쇼츠 · 뚜둥",252,232);
   // 유형
   g.textAlign="center";g.fillStyle="#8A8AA3";g.font='800 44px SUIT, sans-serif';g.fillText("내 유형은",540,520);
   let fs=130;g.font=`${fs}px "Black Han Sans"`;while(g.measureText(T.n).width>940&&fs>70){fs-=8;g.font=`${fs}px "Black Han Sans"`}

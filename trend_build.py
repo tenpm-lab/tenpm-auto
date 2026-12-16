@@ -13,7 +13,7 @@ from datetime import date, datetime, timedelta
 
 SITE = "뚜둥"
 BASE = "https://ttudung.com/"
-TAG = "실검이 돌아왔다. 뜻까지 알려주는 실검"
+TAG = "요즘 뭐 뜸? 넘겨보면 앎"  # 12/17 사장님 슬로건(이전: 실검이 돌아왔다)
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs", "trend")
 # 12/9 사장님 "멘트가 좀 별로… 후킹되서 눌러보면 좋을듯" → 미리보기는 답을 숨기고 궁금하게
@@ -71,7 +71,7 @@ def og_image(path, title, sub, chip):
     tile = tile.rotate(4, resample=Image.BICUBIC, expand=True)
     im.paste(tile, (64, 58), tile)
     d.text((210, 92), SITE, font=big(44), fill="#1B1A33", anchor="lm")
-    d.text((210, 140), "뜻까지 알려주는 실검", font=reg(28), fill="#8A8AA3", anchor="lm")
+    d.text((210, 140), "뜻까지 알려주는 요즘 쇼츠", font=reg(28), fill="#8A8AA3", anchor="lm")
     # 분류 칩
     if chip:
         f = big(26)
@@ -266,7 +266,8 @@ def main():
     if not os.path.exists(vf) or open(vf).read().strip() != OG_VER:
         only_new = False  # 그림 모양이 바뀌면 전부 다시
         open(vf, "w").write(OG_VER)
-    og_image(os.path.join(ROOT, "og", "site.jpg"), "실검이 돌아왔다", "요즘 뜨는 말·장소·먹거리, 뜻까지 3초 정리", "")
+    for _f in ("site.jpg", "site2.jpg"):
+        og_image(os.path.join(ROOT, "og", _f), "요즘 뭐 뜸? 넘겨보면 앎", "요즘 뜨는 말·장소·먹거리, 영상 보고 뜻까지 3초", "")
     ids = set()
     for it in items:
         ids.add(it["id"])
