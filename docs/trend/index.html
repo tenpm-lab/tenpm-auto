@@ -342,6 +342,15 @@ body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@
 .sfp iframe{position:absolute;border:0;left:0;width:100%;top:50%;transform:translateY(-50%);aspect-ratio:16/9;height:auto;pointer-events:none}
 .sfp.tall iframe{top:0;transform:none;height:100%;aspect-ratio:auto}
 .feed{position:relative;z-index:1}
+/* 12/16 22:50 소리 문 — 카톡·크롬은 유튜브 창을 직접 한 번 눌러야 그 창에서 소리가 계속 남 → 가운데 구멍으로 유튜브 창을 누르게 함 */
+body.sfgate #feed,body.sfgate .sc,body.sfgate .sv.cur.live{pointer-events:none}
+body.sfgate .sv.cur.live>*{pointer-events:auto}
+body.sfgate .sv.cur.live .po,body.sfgate .sv.cur.live .pv{pointer-events:none}
+body.sfgate .sv.cur.live .tap{clip-path:polygon(evenodd,0 0,100% 0,100% 100%,0 100%,0 0,12% 34%,12% 66%,88% 66%,88% 34%,12% 34%)}
+body.sfgate .sv.cur.live::after{content:"🔊 화면 가운데를 눌러 소리 켜기";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;pointer-events:none;background:rgba(255,61,110,.92);color:#fff;font-weight:800;font-size:15px;padding:12px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.35);animation:sgp 1.4s ease-in-out infinite}
+@keyframes sgp{50%{transform:translate(-50%,-50%) scale(1.06)}}
+body.sfgate .sv.cur.live .mu{display:none}
+body.sfgate .sfp,body.sfgate .sfp iframe{pointer-events:auto}
 .sv.cur.live{background:transparent}.sv.cur.live .po,.sv.cur.live .pv{opacity:0;transition:opacity .2s}
 @media(max-width:560px){.sc{background:transparent}.sv{background:#0E0D1A}}
 .sfc{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 8px;padding:1px 0}.sfc::-webkit-scrollbar{display:none}
@@ -1202,8 +1211,17 @@ let SFP=null,SFPV="",SFST=-1,SFUM=0,SFT=[],SFOK=0,SFKICK=0;
    → 카톡 안 브라우저·크롬은 유튜브 창 안을 직접 누르지 않으면 소리 켜기를 막고 영상을 멈춰 버림.
    ① 한 번 막히면(SNDBLK) 그 뒤 영상은 자동으로 소리 켜지 않고 소리 없이 계속 재생(소리 버튼을 직접 누를 때만 다시 시도)
    ② 지켜보기(sfWatch): 지금 장이 사람이 멈춘 게 아닌데 3초 넘게 안 돌면 소리 없이 다시 재생, 그래도 안 되면 영상 다시 불러오기 */
+let SNDOFF=false,SNDT=0,SNDOK=false;/* 새로고침하면 유튜브 창도 새로 생겨 허락이 사라지니 저장 안 함 */
+function sfGate(){document.body.classList.toggle("sfgate",!SNDOK&&!SNDOFF&&(!SND||SNDBLK))}
+/* 유튜브 창을 직접 누르면 우리 창이 blur 되고 그 창이 activeElement 가 됨 → 그 창이 소리 허락을 받음(같은 창이라 다음 영상도 소리) */
+addEventListener("blur",()=>setTimeout(()=>{if(!SFP||document.activeElement!==SFP||!document.body.classList.contains("sf"))return;
+  SNDOK=true;SNDBLK=false;try{sessionStorage.removeItem("ddeum_sndblk")}catch(e){}
+  SND=true;SNDOFF=false;SFUM=Date.now()+1e9;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent="🔊");
+  const sv=$("#sv"+SFCUR);if(sv){sv.dataset.mb="";sv.dataset.up=""}
+  if(SFCUR>=0){sfMsg(SFCUR,"unMute");sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo");setTimeout(()=>{sfMsg(SFCUR,"playVideo")},400)}
+  sfGate();sfHint();setTimeout(()=>{try{SFP.blur();window.focus()}catch(e){}},600)},0));
 let SNDBLK=false;try{SNDBLK=sessionStorage.getItem("ddeum_sndblk")==="1"}catch(e){}
-function sfBlock(){SNDBLK=true;try{sessionStorage.setItem("ddeum_sndblk","1")}catch(e){}}
+function sfBlock(){SNDBLK=true;SNDOK=false;try{sessionStorage.setItem("ddeum_sndblk","1")}catch(e){}}
 setInterval(function sfWatch(){if(!document.body.classList.contains("sf")||document.hidden||SFCUR<0||!SFP)return;const x=SF[SFCUR],sv=$("#sv"+SFCUR);
   if(!x||!x.v.length||!sv||sv.dataset.up||($("#bg")&&$("#bg").classList.contains("on")))return;
   if(SFST===1||SFST===3){SFOK=Date.now();SFKICK=0;return}
@@ -1238,7 +1256,7 @@ function sfStop(i){sfPause(i);if(SFCUR===i)SFCUR=-1}
 function sfStopAll(){if(SFCUR>=0)sfStop(SFCUR)}
 function sfAt(){const f=$("#feed");if(!f)return -1;let best=-1,bd=1e9;f.querySelectorAll(".sc[data-i]").forEach(el=>{const d=Math.abs(el.offsetTop-f.scrollTop);if(d<bd){bd=d;best=+el.dataset.i}});return best}
 function sfResume(){if(!document.body.classList.contains("sf")||!SF.length||SFCUR>=0)return;const i=sfAt();if(i>=0)sfPlay(i)}
-function sfHint(){document.querySelectorAll(".sv").forEach(v=>{const m=v.querySelector(".mu");if(m)m.classList.toggle("off",SND&&!v.dataset.mb)})}
+function sfHint(){sfGate();document.querySelectorAll(".sv").forEach(v=>{const m=v.querySelector(".mu");if(m)m.classList.toggle("off",SND&&!v.dataset.mb)})}
 addEventListener("message",e=>{if(!SFP||e.source!==SFP.contentWindow)return;
   let d;try{d=typeof e.data==="string"?JSON.parse(e.data):e.data}catch(_){return}if(!d||!d.event)return;const i=SFCUR;
   if(d.event==="onError"){if(i>=0)sfBadVid(i,SFPV,d.info);return}
@@ -1267,7 +1285,7 @@ function sfSound(on){SND=on===undefined?!SND:!!on;document.querySelectorAll(".sv
   sfHint();if(on===undefined)toast(SND?"🔊 소리 켰어요":"🔇 소리 껐어요")}
 /* 소리는 브라우저 규칙상 사람이 한 번 눌러야 켤 수 있음 → 쇼츠 화면 어디든 첫 터치(넘기기 말고 누르기) 한 번이면 켬 */
 ["pointerup","keydown"].forEach(ev=>addEventListener(ev,e=>{if(SND||SNDOFF||!document.body.classList.contains("sf"))return;if(e.target.closest&&e.target.closest(".rb"))return;SNDT=Date.now();sfSound(true)},true));
-let SNDOFF=false,SNDT=0;
+
 addEventListener("resize",()=>{if(SFCUR>=0)sfBox(SFCUR)});
 function sfMean(i,o){const sv=$("#sv"+i);if(!sv)return;sv.classList.toggle("op",!!o);const f=$("#feed");if(f)f.classList.toggle("lock",!!o);
   const pn=sv.querySelector(".pn");if(!pn)return;pn.style.transform="";if(o)pn.scrollTop=0;
