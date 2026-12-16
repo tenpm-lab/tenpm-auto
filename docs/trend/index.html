@@ -1103,7 +1103,11 @@ function sfFit(el){if(!el||!el.clientWidth)return;const st=el.style,W=el.clientW
   st.whiteSpace="nowrap";st.display="block";st.webkitLineClamp="unset";let fs=48;st.fontSize=fs+"px";
   while(el.scrollWidth>W&&fs>30){fs-=2;st.fontSize=fs+"px"}
   if(el.scrollWidth<=W)return;
-  st.whiteSpace="normal";st.textWrap="balance";st.wordBreak=sp?"keep-all":"break-all";st.overflowWrap="anywhere";fs=38;st.fontSize=fs+"px";
+  /* 12/16 사장님 캡처 '서울윈터페스티 / 벌 2026' — 띄어쓰기 있는 제목은 낱말 중간에서 안 끊고, 제일 긴 낱말이 한 줄에 들어갈 때까지 글자를 줄임 */
+  fs=38;if(sp){const cv=sfFit.cv||(sfFit.cv=document.createElement("canvas").getContext("2d")),ff=getComputedStyle(el).fontFamily,
+    longest=el.textContent.trim().split(/\s+/).reduce((a,b)=>b.length>a.length?b:a,""),pad=(parseFloat(getComputedStyle(el).paddingLeft)||0)*2+4;
+    const ww=f=>{cv.font=`${f}px ${ff}`;return cv.measureText(longest).width};while(ww(fs)>W-pad&&fs>20)fs-=2}
+  st.whiteSpace="normal";st.textWrap="balance";st.wordBreak=sp?"keep-all":"break-all";st.overflowWrap=sp?"normal":"anywhere";st.fontSize=fs+"px";
   while((el.scrollHeight>fs*1.08*2+18||el.scrollWidth>W)&&fs>20){fs-=2;st.fontSize=fs+"px"}}
 function sfFitAll(){document.querySelectorAll("#feed .nm2").forEach(sfFit)}
 addEventListener("resize",()=>{clearTimeout(sfFitAll.t);sfFitAll.t=setTimeout(sfFitAll,150)});
