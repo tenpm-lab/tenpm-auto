@@ -302,6 +302,41 @@ body:has(.bg.on) .fab{display:none}
 .predc{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:14px 16px;margin:14px 0 4px}.ph{display:flex;justify-content:space-between;align-items:baseline}.ph b{font-size:16px;font-weight:800}.prec{font-size:12.5px;font-weight:800;color:var(--ddeum)}.pt{margin:8px 0 10px;font-size:15px;line-height:1.6;word-break:keep-all}.pbt{display:grid;gap:8px}.pbt button{display:flex;gap:10px;align-items:center;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}.pbt em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--ink);border-radius:6px;padding:2px 6px;flex:none}.pres{border-radius:12px;padding:10px 12px;margin:8px 0 0;font-size:14.5px;word-break:keep-all}.pres.ok{background:#E7F8EC}.pres.no{background:#F4F2F8}.pres b{font-weight:800}
 .pgr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.pgr button{display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:10px 4px;font:inherit;font-size:14.5px;font-weight:800;color:var(--ink);cursor:pointer}.pgr span{font-size:22px}
 .thx{display:flex;align-items:center;justify-content:center;font-size:24px;background:var(--paper);position:relative}.thx img{position:absolute;inset:0}.s24{font-size:11.5px;color:var(--mute);font-weight:700;align-self:center;margin-left:4px;white-space:nowrap}
+
+/* 12/16 쇼츠 첫 화면 (사장님 "영상 딱 나오면서 어그로 끌리는 ui/ux") */
+body.sf .search,body.sf #fab,body.sf footer,body.sf .ft{display:none!important}@media(max-width:560px){body.sf .top{margin:0 0 8px}body.sf .tag{display:none}}body.sf{overflow:hidden}body.sf .wrap{padding-bottom:0}body.sf .mtab{margin-bottom:10px}
+.feed{height:calc(100dvh - var(--sft,190px));overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:20px}
+.feed::-webkit-scrollbar{display:none}
+@media(max-width:560px){.feed{margin:0 -18px;border-radius:0}}
+.sc{height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;justify-content:center;background:#0E0D1A}
+.sv{position:relative;height:100%;width:100%;max-width:calc((100dvh - var(--sft,190px))*0.5625);overflow:hidden;background:#000;color:#fff}
+@media(min-width:561px){.sc{background:transparent}.sv{border-radius:20px}}
+.sv .po{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.55);transform:scale(1.15)}
+.sv .pv{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);width:100%;aspect-ratio:16/9;object-fit:cover}
+.sv.tall .pv{inset:0;top:0;transform:none;height:100%;aspect-ratio:auto;filter:none}
+.sv iframe{position:absolute;border:0;left:0;width:100%;top:50%;transform:translateY(-50%);aspect-ratio:16/9;height:auto;pointer-events:none}
+.sv.tall iframe{top:0;transform:none;height:100%;aspect-ratio:auto}
+.sv .tap{position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,rgba(0,0,0,.55) 0,transparent 26%,transparent 55%,rgba(0,0,0,.75) 100%);cursor:pointer}
+.sv .hd{position:absolute;left:16px;right:70px;top:16px;z-index:3;pointer-events:none}
+.sv .pill{display:inline-block;font-size:12px;font-weight:800;padding:4px 9px;border-radius:99px;background:var(--ddeum);color:#fff;margin-bottom:8px}
+.sv .pill.g{background:#FFE45C;color:#1B1A33}
+.sv .nm2{font-family:'Black Han Sans',sans-serif;font-size:clamp(34px,10vw,48px);line-height:1.08;word-break:keep-all;text-shadow:0 2px 10px rgba(0,0,0,.6);margin:0}
+.sv .bait{margin:8px 0 0;font-size:16px;font-weight:800;color:#FFE45C;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+.sv .rb{position:absolute;right:10px;bottom:120px;z-index:3;display:flex;flex-direction:column;gap:14px}
+.sv .rb button{width:50px;display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:#fff;font:inherit;font-size:11px;font-weight:800;cursor:pointer;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.sv .rb button span{width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.42);display:flex;align-items:center;justify-content:center;font-size:21px}
+.sv .bt{position:absolute;left:14px;right:70px;bottom:16px;z-index:3}
+.sv .mean{background:#fff;color:#1B1A33;border:0;border-radius:99px;padding:11px 16px;font:inherit;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.sv .vt{margin:10px 0 0;font-size:12px;opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.sv .vt a{color:#fff}
+.sv .mu{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:3;background:rgba(0,0,0,.55);border-radius:99px;padding:9px 14px;font-size:14px;font-weight:800;pointer-events:none;transition:opacity .3s}
+.sv .mu.off{opacity:0}
+.sv .pn{position:absolute;left:0;right:0;bottom:0;z-index:4;background:#fff;color:#1B1A33;border-radius:20px 20px 0 0;padding:18px 18px 20px;max-height:72%;overflow:auto;transform:translateY(105%);transition:transform .25s}
+.sv.op .pn{transform:none}
+.sv .pn h4{margin:0 0 4px;font-size:21px;font-weight:900}.sv .pn .ety{margin:0 0 8px}.sv .pn .lede{margin:0 0 10px;font-size:16px;font-weight:700;line-height:1.5}
+.sv .pn .why3{margin:10px 0}.sv .pn .acts{display:flex;gap:8px;margin-top:12px}
+.sv .pn .cls{position:absolute;right:10px;top:8px;background:none;border:0;font-size:24px;cursor:pointer;color:#1B1A33}
+.sfe{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:20px}
+.sfe button{background:#fff;border:0;border-radius:99px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -318,9 +353,11 @@ body:has(.bg.on) .fab{display:none}
     <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
-  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="live" aria-selected="true"><span class="tl"><i aria-hidden="true">🔥</i>실검</span></button><button role="tab" data-t="word" aria-selected="false"><span class="tl"><i aria-hidden="true">💬</i>이게 뭔 말</span></button><button role="tab" data-t="dict" aria-selected="false"><span class="tl"><i aria-hidden="true">👀</i>이게 뭔데</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl"><i aria-hidden="true">🏆</i>결산</span></button></nav>
+  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="sf" aria-selected="true"><span class="tl"><i aria-hidden="true">🎬</i>쇼츠</span></button><button role="tab" data-t="live" aria-selected="false"><span class="tl"><i aria-hidden="true">🔥</i>실검</span></button><button role="tab" data-t="word" aria-selected="false"><span class="tl"><i aria-hidden="true">💬</i>이게 뭔 말</span></button><button role="tab" data-t="dict" aria-selected="false"><span class="tl"><i aria-hidden="true">👀</i>이게 뭔데</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl"><i aria-hidden="true">🏆</i>결산</span></button></nav>
 
-  <div class="pane" data-p="live">
+  <div class="pane" data-p="sf"><div class="feed" id="feed" aria-label="요즘 말 영상, 위로 넘기기"></div></div>
+
+  <div class="pane" data-p="live" hidden>
   <section class="board" aria-labelledby="bh">
     <div class="board-h"><h2 id="bh">인기 급상승</h2><span class="live"><i></i>15분마다</span><span class="board-src" id="bsrc"></span></div>
     <div class="secs" id="secs" role="tablist" aria-label="분야"></div>
@@ -575,9 +612,9 @@ function unlockBg(){if(LOCKY===null)return;const b=document.body.style;b.positio
 /* 12/10 사장님 "뒤로가기 눌러도 안먹히네" → 창 열 때 기록 하나 쌓고, 뒤로가기는 창 닫기로 */
 let SHP=false;
 /* 12/11 사장님 "닫고나면 이전 주소가 아니라 현재주소 그대로야… 새로고침하면 닫기전 창이 나와" → 창 주소는 새 칸(push)에만, 닫으면 뒤로 가서 원래 주소 */
-function openS(h,url){lockBg();if(!$("#bg").classList.contains("on")&&!SHP){try{history.pushState({ddsh:1},"",url||location.href);SHP=true}catch(e){}}else if(url){try{history.replaceState(history.state,"",url)}catch(e){}}$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus({preventScroll:true})}
+function openS(h,url){try{sfStopAll()}catch(e){}lockBg();if(!$("#bg").classList.contains("on")&&!SHP){try{history.pushState({ddsh:1},"",url||location.href);SHP=true}catch(e){}}else if(url){try{history.replaceState(history.state,"",url)}catch(e){}}$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus({preventScroll:true})}
 addEventListener("popstate",()=>{if(SHP){SHP=false;if($("#bg").classList.contains("on"))closeS(true)}});
-function closeS(pop){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash&&!location.hash.startsWith("#t="))history.replaceState(null,"",location.pathname+location.search)}
+function closeS(pop){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();if(document.body.classList.contains("sf")&&SF.length&&SFCUR<0)setTimeout(()=>{const f=$("#feed");sfPlay(Math.min(Math.round(f.scrollTop/(f.clientHeight||1)),SF.length-1))},80);if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash&&!location.hash.startsWith("#t="))history.replaceState(null,"",location.pathname+location.search)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 // 문장마다 한 줄씩 (가독성)
@@ -991,14 +1028,67 @@ $("#fab").onclick=()=>openS(`<button class="x" onclick="closeS()" aria-label="�
 $("#ideaBtn").onclick=()=>ideaForm();
 fetch(API+"?a=ideas").then(r=>r.json()).then(d=>{const L=(d&&d.ideas)||[];if(!L.length)return;
   $("#done").innerHTML=L.slice(0,6).map(i=>`<li><em class="${i.st==="하는 중"?"go":""}">${esc(i.st)}</em>${esc(i.x)}${i.re?`<small>→ ${esc(i.re)}</small>`:""}</li>`).join("");$("#done").hidden=false}).catch(()=>{});
+
+// ===== 12/16 쇼츠 첫 화면 (사장님 "실검이 메인이면 안될것 같아, 영상 딱 나오면서 어그로 끌리는 ui/ux") =====
+let SF=[],SFIO=null,SND=false,SFCUR=-1;
+const BAITS={w:["이거 알면 MZ","모르면 단톡방에서 못 낌","부장님은 모르는 말","요즘 다들 이 말 씀"],먹거리:["요즘 줄 서서 먹는 거","이거 아직 안 먹어봤어?"],장소:["요즘 다들 가는 곳","주말에 여기 다 있음"],x:["피드에 계속 뜨는 그거","요즘 다들 이거 봄","이거 모르면 뒤처짐"]};
+function hsh(t){let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
+function bait(it){if(it.live&&!it.back)return "🔥 오늘 실검에 뜬 그거";const L=ISW(it)?BAITS.w:(BAITS[it.cat]||BAITS.x);return L[hsh(it.id)%L.length]}
+function pickV(r){const ok=r.filter(v=>!sfBad(v.v));const a=ok.filter(v=>v.s&&v.s<=60),b=ok.filter(v=>v.s&&v.s<=180);return (a.length?a:b.length?b:ok).slice().sort((x,y)=>y.n-x.n)}
+function sfBad(v){try{return (JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]")).includes(v)}catch(e){return false}}
+async function buildFeed(){const box=$("#feed");if(!box)return;await getRel();
+  const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
+  SF=D.filter(it=>eff(it)!=="fading"&&!it.back).map(it=>({it,v:pickV((REL[it.id]||{}).v||[])})).filter(x=>x.v.length)
+    .map(x=>({...x,k:sc(x.it)+(x.v[0].s&&x.v[0].s<=180?150:0)})).sort((a,b)=>b.k-a.k);
+  if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
+  box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>오늘 영상은 여기까지 👏</b><small>매일 새 말 영상이 늘어나요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
+  SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6)sfPlay(i);else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
+  box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize()}
+function sfCard(x,i){const it=x.it,v=x.v[0],tall=v.s&&v.s<=180;
+  const pill=it.live&&!it.back?'<span class="pill">🔥 실검 등장</span>':it.fresh&&(it.first||it.added||"")>=MONTH?'<span class="pill g">🌱 막 뜬 말</span>':`<span class="pill">${esc(ST[eff(it)]||"")}</span>`;
+  return `<section class="sc" data-i="${i}"><div class="sv${tall?" tall":""}" id="sv${i}">
+  <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
+  <div class="vh"></div><div class="tap" onclick="sfTap(${i})"></div><div class="mu off" id="mu${i}">🔇 눌러서 소리 켜기</div>
+  <div class="hd">${pill}<h2 class="nm2">${esc(it.name)}</h2><p class="bait">${esc(bait(it))}</p></div>
+  <div class="rb"><button onclick="sfSound()" aria-label="소리"><span class="snd">${SND?"🔊":"🔇"}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>📤</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>🙅</span>안 맞음</button></div>
+  <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button><p class="vt" id="vt${i}">▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener">${esc(v.ch)}</a> · ${esc(v.t)}</p></div>
+  <div class="pn"><button class="cls" onclick="sfMean(${i},0)" aria-label="닫기">×</button><div class="meta">${esc(LBL(it))}</div><h4>${esc(it.name)}</h4>${it.org?`<p class="ety">${esc(it.org)}</p>`:""}<p class="lede">${esc(it.one)}</p>
+  ${it.example?`<div class="chat"><p class="bub">${esc(it.example)}</p></div>`:""}<div class="why3"><b>왜 떴냐면</b>${it.why?`<p>${esc(it.why)}</p>`:lines(it.body)}</div>
+  <div class="acts"><button class="b1" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button class="b2" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></div>
+  </div></section>`}
+function sfSize(){const f=$("#feed");if(!f||f.closest(".pane").hidden)return;const y=f.getBoundingClientRect().top+scrollY;document.documentElement.style.setProperty("--sft",Math.round(y+(innerWidth<=560?0:16))+"px")}
+addEventListener("resize",sfSize);
+addEventListener("keydown",e=>{if(!document.body.classList.contains("sf")||$("#bg").classList.contains("on")||/^(INPUT|TEXTAREA)$/.test((document.activeElement||{}).tagName||""))return;const f=$("#feed");if(e.key==="ArrowDown"||e.key==="PageDown"||e.key===" "){e.preventDefault();f.scrollBy({top:f.clientHeight,behavior:"smooth"})}else if(e.key==="ArrowUp"||e.key==="PageUp"){e.preventDefault();f.scrollBy({top:-f.clientHeight,behavior:"smooth"})}});
+function sfMsg(i,func,args){const f=document.querySelector(`#sv${i} iframe`);if(f&&f.contentWindow)try{f.contentWindow.postMessage(JSON.stringify({event:"command",func,args:args||[]}),"*")}catch(e){}}
+function sfPlay(i){if(SFCUR!==i&&SFCUR>=0)sfStop(SFCUR);SFCUR=i;const x=SF[i],sv=$("#sv"+i);if(!x||!sv)return;
+  if(!sv.querySelector("iframe")){const v=x.v[0].v,f=document.createElement("iframe");
+    f.src=`https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}?autoplay=1&mute=1&playsinline=1&loop=1&playlist=${encodeURIComponent(v)}&controls=0&rel=0&modestbranding=1&iv_load_policy=3&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+    f.allow="autoplay; encrypted-media; picture-in-picture";f.title=x.it.name+" 영상";
+    f.onload=()=>{[300,900,2000].forEach(t=>setTimeout(()=>{sfMsg(i,"playVideo");if(SND)sfMsg(i,"unMute")},t))};sv.querySelector(".vh").replaceWith(f)}
+  else{sfMsg(i,"playVideo")}sv.dataset.p="1";
+  const mu=$("#mu"+i);if(mu){mu.classList.toggle("off",SND);if(!SND)setTimeout(()=>mu.classList.add("off"),2600)}
+  try{if(i>0&&i%5===0&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-"+i,title:"쇼츠 "+i+"장",event:true})}catch(e){}}
+function sfStop(i){const sv=$("#sv"+i);if(!sv)return;const f=sv.querySelector("iframe");if(f){const d=document.createElement("div");d.className="vh";f.replaceWith(d)}sv.classList.remove("op");if(SFCUR===i)SFCUR=-1}
+function sfStopAll(){if(SFCUR>=0)sfStop(SFCUR)}
+function sfTap(i){const sv=$("#sv"+i);if(sv.classList.contains("op")){sfMean(i,0);return}
+  if(!SND){sfSound();return}if(sv.dataset.p==="1"){sfMsg(i,"pauseVideo");sv.dataset.p="0";toast("⏸ 멈춤")}else{sfMsg(i,"playVideo");sv.dataset.p="1"}}
+function sfSound(){SND=!SND;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent=SND?"🔊":"🔇");if(SFCUR>=0){sfMsg(SFCUR,SND?"unMute":"mute");if(SND)sfMsg(SFCUR,"setVolume",[80]);const mu=$("#mu"+SFCUR);if(mu)mu.classList.add("off")}toast(SND?"🔊 소리 켰어요":"🔇 소리 껐어요")}
+function sfMean(i,o){$("#sv"+i).classList.toggle("op",!!o)}
+async function sfReport(i){const x=SF[i];if(!x)return;const v=x.v[0];
+  try{const b=JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]");b.push(v.v);localStorage.setItem("ddeum_sfbad",JSON.stringify(b.slice(-200)))}catch(e){}
+  api({kind:"idea",type:"고쳐",text:`[쇼츠 영상 안 맞음] ${x.it.name} (${x.it.id}) · youtu.be/${v.v} · ${v.t}`.slice(0,500),contact:"",ua:"쇼츠 신고"}).catch(()=>{});
+  x.v.shift();if(x.v.length){sfStop(i);const n=x.v[0],sv=$("#sv"+i);sv.classList.toggle("tall",!!(n.s&&n.s<=180));sv.querySelectorAll(".po,.pv").forEach(m=>m.src=YIMG(n.v));
+    $("#vt"+i).innerHTML=`▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(n.v)}" target="_blank" rel="noopener">${esc(n.ch)}</a> · ${esc(n.t)}`;sfPlay(i);toast("알려줘서 고마워요. 다른 영상으로 바꿨어요")}
+  else toast("알려줘서 고마워요. 확인해서 고칠게요")}
 // 12/9 사장님 "A안 가자" — 위쪽 탭: 실검 / 사전 / 결산
 function goHome(){try{if($("#bg")&&$("#bg").classList.contains("on"))closeS(true)}catch(e){}
   const q=$("#q");if(q&&q.value){q.value="";kw="";}SEC="전체";
-  goTab("live");history.replaceState(null,"",location.pathname);try{drawBoard()}catch(e){}scrollTo({top:0,behavior:"smooth"})}
+  goTab("sf");history.replaceState(null,"",location.pathname);try{drawBoard()}catch(e){}scrollTo({top:0,behavior:"smooth"})}
 function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
   document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(t==="word"?"dict":t));
   if((t==="word"||t==="dict")&&SET!==t){SET=t;cat="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 쓰는 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
-  if(!keep)history.replaceState(null,"",t==="live"?location.pathname+location.search:"#t="+t);
+  document.body.classList.toggle("sf",t==="sf");if(t==="sf"){scrollTo({top:0,behavior:"instant"});sfSize();if(SFCUR<0&&SF.length)setTimeout(()=>{const f=$("#feed"),i=Math.round(f.scrollTop/(f.clientHeight||1));sfPlay(Math.min(i,SF.length-1))},50)}else sfStopAll();
+  if(!keep)history.replaceState(null,"",t==="sf"?location.pathname+location.search:"#t="+t);
   /* 12/10 사장님 "신조어 맨위가 열리는게 아니라 스크롤 내린부분부터 보이넹" → 탭(위에 붙는 막대)은 offsetTop 이 같이 움직여서, 막대 바로 위 표시로 계산 */
   if(!keep){const y=$("#mtop").getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo({top:y,behavior:"instant"})}}
 document.querySelectorAll("#mtab button").forEach(b=>b.onclick=()=>goTab(b.dataset.t));
@@ -1015,7 +1105,7 @@ Promise.all([
   /* 12/15 사장님 "우 투더영 투더 우도 사실 별 이슈가 없었던데" (멜라니아가 오찬에서 언급해 실검) → 옛 말은 '다시 뜸' 표시·창 안 상자만, 순위·상태는 안 올림 */
   D.forEach(it=>{if(H[it.id]){it.live=H[it.id];if(it.status==="fading"||ago(it.seen)>60){it.back=1;return}if((it.seen||"")<TODAY)it.seen=TODAY}});
   $("#when").textContent=`사전 ${d.updated.slice(5).replace("-",".")} 정리`;
-  drawBoard();drawCTA();tabs();rows();drawNow();if(LIVE){loadRxTop();drawBrief()}
+  drawBoard();drawCTA();tabs();rows();drawNow();document.body.classList.add("sf");buildFeed();if(LIVE){loadRxTop();drawBrief()}
   const LOADHASH=location.hash;
   const sp=new URLSearchParams(location.search);{const u=new URLSearchParams(location.search);["c","n","d","q"].forEach(k=>u.delete(k));const h0=location.hash,clean=location.pathname+(u.toString()?"?"+u:"")+(h0.startsWith("#t=")?h0:"");history.replaceState(null,"",clean)}
   const cm=(sp.get("c")||"").match(/^([a-z0-9]{4,10})-(\d{1,2})$/);
