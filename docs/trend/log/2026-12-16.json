@@ -442,7 +442,7 @@
 "kw": "박기량",
 "best": 1,
 "first": "09:31",
-"last": "10:01",
+"last": "10:16",
 "sec": "스포츠",
 "why": "문경은 감독이 엄지척을 날렸대요.",
 "ev": "",
@@ -473,7 +473,7 @@
 "kw": "로스앤젤레스 다저스",
 "best": 1,
 "first": "09:46",
-"last": "10:01",
+"last": "10:16",
 "sec": "스포츠",
 "why": "미겔 로하스가 다저스 슈퍼 특별보좌로 제2의 야구 인생을 시작했대요.",
 "ev": "",
@@ -497,6 +497,25 @@
 "u": "https://www.sportsseoul.com/news/read/1656187",
 "s": "스포츠서울",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzmyVzu1c-6iRlLv6OMSrXDWng-x1EGOT0WuGuTG3ehckY-N-gyTiy5r0fe4o"
+}
+]
+},
+{
+"kw": "한준호",
+"best": 1,
+"first": "10:16",
+"last": "10:16",
+"sec": "정치",
+"why": "한겨레가 1면에서 임명을 작심 비판했대요.",
+"ev": "",
+"topic": "한준호 임명 비판 여진",
+"story": "한겨레가 1면에서 한준호 행정안전부 장관 임명을 비판했어요. 한준호 장관은 취임 첫날 서대문 주택 화재에 인명구조와 진화를 지시했어요. 향후 부정적 여론을 극복할지 주목돼요.",
+"news": [
+{
+"t": "한겨레, 1면에 한준호 임명 작심비판 “이혜훈·용혜인 철회 뒤 역주행”",
+"u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339156",
+"s": "미디어오늘",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyOzqOfpvZ7uBKSX2rDRzbQWPmfOeja1Juk1p1GUKpzS5rIPqjiyBRCLftwGo"
 }
 ]
 },
@@ -786,7 +805,7 @@
 "kw": "규제",
 "best": 2,
 "first": "09:46",
-"last": "10:01",
+"last": "10:16",
 "sec": "정치",
 "why": "G20 회의에서 미중 정상회담이 열려 AI 안전장치 마련 가능성이 논의됐대요.",
 "ev": "",
@@ -800,16 +819,47 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbR-lhfjYwKa5gNQI1WupUwkXyMAGx3fKjlhmCY58GpDE2nu4tfqSzRPxGABg"
 },
 {
-"t": "트럼프 “시진핑과 회담서 AI 안전장치 마련 가능성”",
-"u": "https://news.kbs.co.kr/news/view.do?ncd=8740041",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF830OZ-i6nRqSqseUPZHgPtXZeRitSQqwD1_CDutRZfjJWaHwZIgh9Zeb_So"
+"t": "시진핑 \"AI, 인간이 통제해야\"…G20에 中 주도 협력기구 참여 요청",
+"u": "https://www.yonhapnewstv.co.kr/news/AKR20261216095452frF",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdtzczIx7UkkoypQjWhMn32bC7WgbSnOFW_sLVJHGR6V5pRyFH_XZhnWI_KgE"
 },
 {
-"t": "미, G20 ‘도럴 선언’ 공개···사상 처음 사라진 기후변화, 브라질은 서명 거부",
-"u": "https://www.khan.co.kr/article/202612160621001",
-"s": "경향신문",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFJRtEM6aT6flvrpc50AwPqpfhm6NQN7070QThc9gWjNZrqJi_gp0VF1lfmgM"
+"t": "시진핑 \"AI, 부유국 전유물 돼선 안돼…美와 AI 대화채널 구축\"(종합)",
+"u": "https://stock.mk.co.kr/news/view/1218063",
+"s": "매일경제 마켓",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQGBAF47zOiz7MV2hhM3aE74xyW8xc8iVb0s_Tbcv3gbPohApMFS03gqutCZQ"
+}
+]
+},
+{
+"kw": "김하성",
+"best": 2,
+"first": "10:16",
+"last": "10:16",
+"sec": "스포츠",
+"why": "멕시코리그와 관련된 메이저리그 선수 이야기래요.",
+"ev": "",
+"topic": "김하성 관련 메이저리그 기사",
+"story": "미국 직장폐쇄 여파로 멕시코리그가 빅리거 영입을 승인했어요. 김하성과 관련된 이적설과 마이너 계약 가능성이 언급되고 있어요. 향후 거취와 계약 문제가 어떻게 될지 관심이 쏠려요.",
+"news": [
+{
+"t": "'파격' 이제는 최강 리그는 멕시코입니다?…ML 선수 120명 품는다, \"어느 팀에 가야돼?\"",
+"u": "https://www.chosun.com/sports/world-baseball/2026/12/15/MZQTANTBMJSWKNLCHA2WMMLBMI/",
+"s": "조선일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2IViOqf-AlOjN-blBQkmpRbeWfzSUOjMj0xBuGG8sq_gexfPUA7eS58SusuE"
+},
+{
+"t": "\"돈 못 벌어도 멕시코가 좋아\" KBO행 포기! 류현진한테 또 연락할 일 없다…42세에도 '터너 타임' 계속된다",
+"u": "https://www.mt.co.kr/sports/2026/12/16/202612151103771590O",
+"s": "머니투데이",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu90aVcqJzZG3zeLboPTwbQ8FEkPvA5TbFceGgf-wPy7s6Hmaf6mpZfZDzXTA"
+},
+{
+"t": "‘터너 타임’ 터너, 은퇴는 아직 이르다→‘내년에도 멕시코리그 뛴다’",
+"u": "https://sports.donga.com/sports/article/all/20261215/135202547/1",
+"s": "스포츠동아",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYVMkFJbnX2rcSho1B5GYwbJrOLzZTPP8M0Rxr88ogUdeSgsMQieKK51CyJrg"
 }
 ]
 },
@@ -941,7 +991,7 @@
 "kw": "네이버 버드",
 "best": 3,
 "first": "09:46",
-"last": "10:01",
+"last": "10:16",
 "sec": "IT",
 "why": "네이버가 검색부터 예약과 구매까지 가능한 AI에이전트 버드를 공식 출시했대요.",
 "ev": "신상",
@@ -953,6 +1003,37 @@
 "u": "https://www.yna.co.kr/view/AKR20261216034900017",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbcvMAV1SDwrEkHrgysOQkDv9kyjXTXVHDPnWR31NTu15adD5vhQqSE28LA04"
+}
+]
+},
+{
+"kw": "저축",
+"best": 3,
+"first": "10:16",
+"last": "10:16",
+"sec": "경제",
+"why": "저축은행 레버리지 투자 규제가 강화됐대요.",
+"ev": "",
+"topic": "저축은행 투자 규제 강화",
+"story": "금융당국이 저축은행의 레버리지 상품 투자 규제를 강화했어요. 반면 자산 5조원 이상 대형 저축은행의 주식 보유한도는 2배로 확대됐어요. 이번 조치로 지역 및 생산적 금융이 확대될지 지켜봐야 해요.",
+"news": [
+{
+"t": "저축은행 레버리지 투자 규제 강화…서민·지역금융 확대",
+"u": "https://www.yna.co.kr/view/AKR20261215178800002",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8QAvyknVQoe6zwkbMWfHpsLIV98JYtJNDYxNg6H_-IcUZQGjgT4OmQjq5Wow"
+},
+{
+"t": "대형 저축은행 주식 투자한도 2배로…비수도권 기업 대출한도 상향",
+"u": "https://view.asiae.co.kr/article/2026121601390901155",
+"s": "아시아경제",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTA0NYsPIoosAdnNDQ4oD7DBXBLDkdiqYpxPbtKiS1Zj1TWscTr9F34MA9FqDQ"
+},
+{
+"t": "채무조정 후 6개월 갚으면 정상여신…저축은행 채무조정 요건 완화",
+"u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01272646645679176",
+"s": "마켓인",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTVX8fmUpHtlwBQbxNeoGRS4PtsExbbZWD26vVRPGm3_Ckr476_cMU6Gv9NFxw"
 }
 ]
 },
@@ -1060,7 +1141,7 @@
 "kw": "농산물",
 "best": 4,
 "first": "10:01",
-"last": "10:01",
+"last": "10:16",
 "sec": "생활",
 "why": "부여군이 농산물 안전 중점관리로 장관표창을 받았대요.",
 "ev": "",
@@ -1078,6 +1159,37 @@
 "u": "https://www.ggilbo.com/news/articleView.html?idxno=1199597",
 "s": "금강일보",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQo6FMSh4rEAJzQ1SMrYmPST10EPbvNVLxb6jSInoIQze6DzZ2goFE8xlK37iE"
+}
+]
+},
+{
+"kw": "정형식",
+"best": 4,
+"first": "10:16",
+"last": "10:16",
+"sec": "사회",
+"why": "헌법재판소 전원재판부 평의 개최를 앞두고 있대요.",
+"ev": "",
+"topic": "정형식 관련 헌재 재판",
+"story": "헌법재판소가 전원재판부 평의를 개최해 조희대 대법원장 탄핵심판을 논의해요. 정계선 재판관이 주심을 맡았고, 정형식 재판관이 수명재판관으로 합류했어요. 오는 29일 첫 변론준비기일이 열릴 예정이에요.",
+"news": [
+{
+"t": "\"한덕수 파면\" 홀로 인용했던 정계선 무작위 추첨에 '주심'",
+"u": "https://imnews.imbc.com/news/2026/society/article/10000770_36918.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPGhG7td-RewP80y_B_VWmrABUwh8djJFIpsWXDxA36yP7n2CHgjnrpS8NOJY"
+},
+{
+"t": "헌법재판소, 내일 전원재판부 평의 개최…조희대 탄핵심판 논의 전망",
+"u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740057",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFMSUCBYiuAS1JXIi8Oer4wIV8BVG1AVSA0wpYHAXkFi-vpJHvA6FOQ0Xnzs"
+},
+{
+"t": "曺측 이종석 “평생 사법부 있었지만 이건 선넘어”",
+"u": "https://www.donga.com/news/Society/article/all/20261216/135207453/2",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx0CTvTRfA_BO79C_GN0l5Tl3I77bpkF6F11aMvgkZA6JJ2hoQalo9soJ_XUo"
 }
 ]
 },
