@@ -386,14 +386,41 @@ body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B
 .sv .pn::before{content:"";display:block;width:40px;height:4px;border-radius:9px;background:#D4D2E0;margin:-8px auto 10px}
 .sfe{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;padding:20px}
 .sfe button{background:#fff;border:0;border-radius:99px;padding:11px 18px;font:inherit;font-weight:800;cursor:pointer}
+/* 12/17 사장님 "A,B 시안중 저부분들을 조합" → D 시안: 흰 위 칸(아이콘 '뚜'+노란 점), 글자 탭+분홍 밑줄, 회색 알약 분류, 반투명 원 선 아이콘, 분홍 '이게 뭔 뜻?' */
+.logo{transform:none;font-size:24px;letter-spacing:0}
+.logo::after{right:6px;top:6px;width:7px;height:7px;border:0;border-radius:50%;background:var(--hl)}
+.top .home:active .logo{transform:scale(.95)}
+.sv .rb button{font-size:12px;gap:5px}
+.sv .rb button span{width:50px;height:50px;background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.sv .rb button span svg{display:block}
+.sv .pill{background:rgba(14,13,26,.45);border:1.5px solid var(--ddeum);padding:3px 10px}
+.sv .mean{background:#D92B57;color:#fff;padding:12px 18px;font-size:16px}
+@media(max-width:560px){
+body.sf .wrap{background:#fff}
+body.sf .top{margin:4px 0 2px;gap:10px}
+body.sf .logo{width:38px;height:38px;border-radius:12px;font-size:21px;transform:none}
+body.sf .logo::after{display:block;right:5px;top:5px;width:6px;height:6px}
+body.sf .brand{font-family:var(--display);font-weight:400;font-size:21px;letter-spacing:0}
+body.sf .tag{display:block;font-size:12px;margin-top:2px;color:#5f5f6b}
+.mtab{gap:22px;justify-content:flex-start;border-bottom:1px solid var(--line);margin:0 -18px 14px;padding:0 18px}
+.mtab button,.mtab button[aria-selected="true"]{flex:none;border:0;background:transparent;border-radius:0;font-size:16px;padding:11px 0 9px;box-shadow:none}
+.mtab button{color:#6b6b76}.mtab button[aria-selected="true"]{color:var(--ink);font-weight:900;box-shadow:inset 0 -3px 0 var(--ddeum)}
+body.sf .mtab{background:#fff;border-radius:0;padding:0;gap:22px;justify-content:flex-start;border-bottom:1px solid var(--line);margin:0 -18px 8px;padding:0 18px}
+body.sf .mtab button{flex:none;background:transparent;color:#6b6b76;font-size:16px;font-weight:800;padding:11px 0 9px;border-radius:0;box-shadow:none}
+body.sf .mtab button[aria-selected="true"]{background:transparent;color:var(--ink);font-weight:900;box-shadow:inset 0 -3px 0 var(--ddeum)}
+body.sf .sfc{gap:6px;margin:0 0 8px}
+body.sf .sfc button{background:#f1f1f4;color:#3c3c46;border:0;border-radius:99px;padding:6px 13px;font-size:13px;font-weight:700}
+body.sf .sfc button[aria-selected=true]{background:var(--ink);color:#fff;box-shadow:none;border-radius:99px}
+body.sf .sfc button.ls{background:#fff;border:1.5px dashed #C9C7D6;padding:5px 11px}
+}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
-    <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면 (새로고침)"><div class="logo" aria-hidden="true">뚜둥</div>
-    <div><div class="brand">요즘 뭐 뜸? 넘겨보면 앎</div><div class="tag">요즘 말·실검, 뜻까지 알려주는 뚜둥</div></div></a>
+    <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면 (새로고침)"><div class="logo" aria-hidden="true">뚜</div>
+    <div><div class="brand">뚜둥</div><div class="tag">요즘 뭐 뜸? 넘겨보면 앎</div></div></a>
     <div class="when" id="when"></div>
   </div>
 
@@ -402,7 +429,7 @@ body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B
     <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
-  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="sf" aria-selected="true"><span class="tl"><i aria-hidden="true">🎬</i>쇼츠</span></button><button role="tab" data-t="live" aria-selected="false"><span class="tl"><i aria-hidden="true">🔥</i>실검</span></button><button role="tab" data-t="word" aria-selected="false"><span class="tl"><i aria-hidden="true">💬</i>이게 뭔 말</span></button><button role="tab" data-t="dict" aria-selected="false"><span class="tl"><i aria-hidden="true">👀</i>이게 뭔데</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl"><i aria-hidden="true">🏆</i>결산</span></button></nav>
+  <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="sf" aria-selected="true"><span class="tl">최신</span></button><button role="tab" data-t="live" aria-selected="false"><span class="tl">실검</span></button><button role="tab" data-t="rank" aria-selected="false"><span class="tl">랭킹</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl">결산</span></button></nav>
 
   <div class="pane" data-p="sf"><div class="sfc" id="sfc" role="tablist" aria-label="쇼츠 분류"></div><div class="sfp" id="sfp"><img alt=""></div><div class="feed" id="feed" aria-label="요즘 말 영상, 위로 넘기기"></div></div>
 
@@ -423,7 +450,7 @@ body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B
 
   <div class="pane" data-p="dict" hidden>
   <section aria-labelledby="dh">
-    <div class="dict-h"><h2 id="dh">요즘 뜨는 것</h2><button class="lsb" id="toSf" type="button">🎬 쇼츠로 보기</button><div class="sort" role="group" aria-label="정렬"><button data-m="new" aria-pressed="true">인기순</button><button data-m="fresh" aria-pressed="false">새로 뜬 것</button></div></div>
+    <div class="dict-h"><h2 id="dh">요즘 랭킹</h2><button class="lsb" id="toSf" type="button">🎬 쇼츠로 보기</button><div class="sort" role="group" aria-label="정렬"><button data-m="new" aria-pressed="true">인기순</button><button data-m="fresh" aria-pressed="false">새로 뜬 것</button></div></div>
     <div class="tabs" id="tabs" role="toolbar" aria-label="분류"></div>
     <div class="vb dv" id="dvid" hidden><div class="ysc" id="dvsc"></div></div>
     <ul class="rows" id="rows"></ul>
@@ -455,8 +482,7 @@ body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B
       <a href="#t=live" onclick="goTab('live');scrollTo(0,0);return false">지금 실검</a>
       <a href="log/">실검 기록장</a>
       <a href="year/">올해의 키워드</a>
-      <a href="#t=word" onclick="goTab('word');scrollTo(0,0);return false">이게 뭔 말</a>
-      <a href="#t=dict" onclick="goTab('dict');scrollTo(0,0);return false">이게 뭔데</a>
+      <a href="#t=rank" onclick="goTab('rank');scrollTo(0,0);return false">랭킹</a>
       <a href="#" onclick="document.getElementById('fab').click();return false">제보·의견</a>
       <a href="#" onclick="ideaForm('제휴');return false">광고·제휴 문의</a>
       <a href="privacy/">개인정보 처리방침</a>
@@ -471,14 +497,16 @@ body.sf .sfc button.ls{border:1.5px solid #C9C7D6;border-radius:99px;color:#5D5B
 
 <script>
 /* 12/10 사장님 "요즘 용어는 별도로 관리되야하지 않을까?" → 탭 4개(실검·신조어·요즘·결산). 신조어 = 말·키워드·말로 쓰는 밈(word=1), 요즘 = 먹거리·장소·볼거리·물건·SNS 유행 */
-let SET="dict";
+let SET="rank";
 /* 12/15 사장님 "저런 챌린지 나 이런거도 넣고싶어" → 이름에 '챌린지'가 들어간 건 요즘 탭 '챌린지' 분류로 */
 const ISCH=i=>!!i.ch||/챌린지/.test(i.name);
 /* 12/15 사장님 "신조어랑 요즘에 카테고리들이 약간 섞인 느낌" → 기준 하나: 입으로 따라 말하면 '이게 뭔 말'(word), 먹고·가고·사고·보고·따라 하면 '이게 뭔데'(dict) */
 const ISW=i=>!ISCH(i)&&(i.cat==="말"||i.cat==="키워드"||!!i.word);
-const LBL=i=>ISW(i)?(i.cat==="말"?"유행어":i.cat==="키워드"?"트렌드 용어":"밈"):(ISCH(i)||i.cat==="온라인"?"SNS·챌린지":i.cat);
-const CATSET={word:["전체","유행어","밈","트렌드 용어"],dict:["전체","SNS·챌린지","먹거리","장소","볼거리","물건"]};
-const inSet=i=>SET==="word"?ISW(i):!ISW(i);
+/* 12/17 사장님 "이게뭔말 이게 뭔데를 합해서 랭킹", "쇼츠에는 통합해서 넣어줘 합집합으로" → 탭 최신·실검·랭킹·결산, 분류는 두 탭 합친 하나(최신·랭킹 같이 씀). 옛 #t=word·#t=dict 주소도 그대로 열림 */
+const LBL=i=>ISW(i)?(i.cat==="키워드"?"키워드":"유행어·밈"):(ISCH(i)||i.cat==="온라인"?"챌린지":({"장소":"핫플","물건":"템"}[i.cat]||i.cat));
+const CATSET={rank:["전체","유행어·밈","키워드","챌린지","먹거리","핫플","볼거리","템"],word:["전체","유행어·밈","키워드"],dict:["전체","챌린지","먹거리","핫플","볼거리","템"]};
+const inSet=i=>SET==="rank"?true:SET==="word"?ISW(i):!ISW(i);
+const RKNM=t=>t==="word"?"요즘 쓰는 말":t==="dict"?"요즘 뜨는 것":"요즘 랭킹";
 const ST={hot:"요즘 대세",rising:"떠오르는 중",steady:"꾸준히 씀",fading:"지난 유행"};
 const ORD={hot:0,rising:1,steady:2,fading:3};
 const GDESC={hot:"요즘 제일 많이 보이는 것",rising:"이제 막 보이기 시작한 것",steady:"유행 지나도 계속 쓰는 말",fading:"지나갔지만 알아두면 좋은 것"};
@@ -1111,7 +1139,7 @@ async function buildFeed(L){const box=$("#feed");if(!box)return;SFMODE="all";
   if(SFIO)SFIO.disconnect();SFCUR=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
   const nNew=SF.filter(x=>!x.seen).length,fs=SF.findIndex(x=>x.seen);
-  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`:"")+sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 순서가 새로 섞여요</small><button onclick="goTab('word')">💬 요즘 쓰는 말 전체 보기</button></div></div>`;
+  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`:"")+sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 순서가 새로 섞여요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`;
   box.scrollTop=0;
   if(!buildFeed.told&&nNew&&Object.keys(sfSeenM()).length){buildFeed.told=1;setTimeout(()=>toast(`안 본 영상 ${nNew}개`),800)}
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
@@ -1121,6 +1149,9 @@ let SFWAIT=false,SFBUSY=false,SFMODE="all",LISTV=false,RKCAT="전체";
    → 두 탭도 같은 쇼츠 화면(같은 플레이어 하나)을 씀. 순서는 목록 TOP 과 같은 대세 점수순, 위 50개.
    영상(세로 쇼츠) 있는 말 = 영상 카드, 없는 말 = 글자 카드. '📋 목록'으로 예전 글자 목록(새로 뜬 것·월별·검색)도 그대로 */
 const RKN=50;
+/* 12/17 오른쪽 버튼: 이모지 대신 흰 선 아이콘 */
+const SVGI=d=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const IC={on:SVGI('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>'),off:SVGI('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M22 9l-6 6"/><path d="M16 9l6 6"/>'),share:SVGI('<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>'),no:SVGI('<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>')};
 async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   if(SFIO)SFIO.disconnect();SFCUR=-1;rkChips();
   if(!D.length){SF=[];box.innerHTML=`<div class="sc"><div class="sfe"><b>불러오는 중…</b></div></div>`;SFWAIT=true;return}
@@ -1128,7 +1159,7 @@ async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
   const L=D.filter(i=>inSet(i)&&eff(i)!=="fading"&&(RKCAT==="전체"||LBL(i)===RKCAT)).sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||"")).slice(0,RKN);
   SF=L.map((it,j)=>{const v=pickR(FV[it.id]||[]);return {it:{...it,e:eff(it)},v:v.filter(x=>!m[x.v]).concat(v.filter(x=>m[x.v])),rk:j+1}});
-  const nm=SET==="word"?"요즘 쓰는 말":"요즘 뜨는 것";
+  const nm=RKNM(SET);
   box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>${esc(nm)} TOP ${SF.length}까지 봤어요 👏</b><small>새로 뜬 것·월별·전체 목록은 목록에서 볼 수 있어요</small><button onclick="sfList()">📋 목록으로 보기</button><button onclick="goTab('sf')">🎬 쇼츠 섞어 보기</button></div></div>`;
   box.scrollTop=0;
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
@@ -1164,9 +1195,9 @@ function sfPTR(){const f=$("#feed");if(!f||f._ptr)return;f._ptr=1;const ind=docu
   f.addEventListener("touchend",()=>{if(y0!==null&&dy>80)sfRefresh();else{ind.style.opacity="";ind.style.transform=""}y0=null;dy=0},{passive:true});
   /* PC: 맨 위에서 휠을 위로 세게 굴리면 */
   let wsum=0,wt=0;f.addEventListener("wheel",e=>{if(f.scrollTop>2||e.deltaY>=0){wsum=0;return}const n=Date.now();if(n-wt>600)wsum=0;wt=n;wsum-=e.deltaY;if(wsum>500){wsum=0;sfRefresh()}},{passive:true})}
-const SFCATS=[["전체","전체"],["말","💬 유행어·밈"],["sns","📱 SNS·챌린지"],["먹거리","🍰 먹거리"],["장소","📍 장소"],["볼거리","🎬 볼거리"],["물건","🛍 물건"]];
+const SFCATS=CATSET.rank.map(k=>[k,k]);
 let SFCAT="전체",SFALL=[];
-function sfCatOf(it){if(ISW(it))return "말";if(ISCH(it)||it.cat==="온라인")return "sns";return it.cat}
+function sfCatOf(it){return LBL(it)}
 function sfCatOk(it){return SFCAT==="전체"||sfCatOf(it)===SFCAT}
 function sfChips(){const box=$("#sfc");if(!box)return;const n={};SFALL.forEach(x=>{const c=sfCatOf(x.it);n[c]=(n[c]||0)+1});
   box.innerHTML=SFCATS.filter(([k])=>k==="전체"||n[k]).map(([k,l])=>`<button role="tab" aria-selected="${k===SFCAT}" data-k="${k}">${l}</button>`).join("");
@@ -1197,7 +1228,7 @@ function sfCard(x,i){const it=x.it,v=x.v[0];if(!v)return sfCardTx(x,i);const tal
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
   <div class="hd">${pill}${sfTitle(it.name)}<p class="bait">${esc(bait(it))}</p></div>
-  <div class="rb"><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?"🔊":"🔇"}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>📤</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>🙅</span>안 맞음</button></div>
+  <div class="rb"><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button><p class="vt" id="vt${i}">▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener">${esc(v.ch)}</a> · ${esc(v.t)}</p></div>
   ${sfPanel(it,i)}
   </div></section>`}
@@ -1210,7 +1241,7 @@ function sfCardTx(x,i){const it=x.it;
   <div class="tap" onclick="sfMean(${i},1)"></div>
   <div class="hd">${x.rk?`<span class="pill">🏆 ${x.rk}위</span>`:""}${sfTitle(it.name)}<p class="bait">${esc(bait(it))}</p></div>
   <p class="txn">🎬 영상은 곧 붙어요 · 뜻부터 볼래요?</p>
-  <div class="rb"><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>📤</span>공유</button></div>
+  <div class="rb"><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button></div>
   ${sfPanel(it,i)}</div></section>`}
 function sfSize(){const f=$("#feed");if(!f||f.closest(".pane").hidden)return;const y=f.getBoundingClientRect().top+scrollY;document.documentElement.style.setProperty("--sft",Math.round(y+(innerWidth<=560?0:16))+"px")}
@@ -1232,7 +1263,7 @@ function sfGate(){document.body.classList.remove("sfgate")}/* 12/16 23:00 꺼둠
 /* 유튜브 창을 직접 누르면 우리 창이 blur 되고 그 창이 activeElement 가 됨 → 그 창이 소리 허락을 받음(같은 창이라 다음 영상도 소리) */
 addEventListener("blur",()=>setTimeout(()=>{if(!SFP||document.activeElement!==SFP||!document.body.classList.contains("sf"))return;
   SNDOK=true;SNDBLK=false;try{sessionStorage.removeItem("ddeum_sndblk")}catch(e){}
-  SND=true;SNDOFF=false;SFUM=Date.now()+1e9;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent="🔊");
+  SND=true;SNDOFF=false;SFUM=Date.now()+1e9;document.querySelectorAll(".sv .snd").forEach(e=>e.innerHTML=IC.on);
   const sv=$("#sv"+SFCUR);if(sv){sv.dataset.mb="";sv.dataset.up=""}
   if(SFCUR>=0){sfMsg(SFCUR,"unMute");sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo");setTimeout(()=>{sfMsg(SFCUR,"playVideo")},400)}
   sfGate();sfHint();setTimeout(()=>{try{SFP.blur();window.focus()}catch(e){}},600)},0));
@@ -1299,7 +1330,7 @@ function sfShow(i){const n=SF[i].v[0],sv=$("#sv"+i);sv.classList.toggle("tall",T
   $("#vt"+i).innerHTML=`▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(n.v)}" target="_blank" rel="noopener">${esc(n.ch)}</a> · ${esc(n.t)}`}
 function sfTap(i){const sv=$("#sv"+i);if(sv.classList.contains("op")){sfMean(i,0);return}if(Date.now()-SNDT<500)return;
   if(!SND||sv.dataset.mb){sv.dataset.mb="";sfSound(true);return}if(sv.dataset.p==="1"){sfMsg(i,"pauseVideo");sv.dataset.p="0";sv.dataset.up="1";toast("⏸ 멈춤")}else{sv.dataset.up="";sfMsg(i,"playVideo");sv.dataset.p="1"}}
-function sfSound(on){SND=on===undefined?!SND:!!on;document.querySelectorAll(".sv .snd").forEach(e=>e.textContent=SND?"🔊":"🔇");
+function sfSound(on){SND=on===undefined?!SND:!!on;document.querySelectorAll(".sv .snd").forEach(e=>e.innerHTML=SND?IC.on:IC.off);
   if(SFCUR>=0){const v=$("#sv"+SFCUR);if(v){v.dataset.mb="";v.dataset.up=""}SFUM=SND?Date.now():0;if(SND){SNDBLK=false;try{sessionStorage.removeItem("ddeum_sndblk")}catch(e){}}sfMsg(SFCUR,SND?"unMute":"mute");if(SND)sfMsg(SFCUR,"setVolume",[80]);if(SF[SFCUR]&&SF[SFCUR].v.length)sfMsg(SFCUR,"playVideo")}
   sfHint();if(on===undefined)toast(SND?"🔊 소리 켰어요":"🔇 소리 껐어요")}
 /* 소리는 브라우저 규칙상 사람이 한 번 눌러야 켤 수 있음 → 쇼츠 화면 어디든 첫 터치(넘기기 말고 누르기) 한 번이면 켬 */
@@ -1330,7 +1361,7 @@ function goHome(){try{if($("#bg")&&$("#bg").classList.contains("on"))closeS(true
   const q=$("#q");if(q&&q.value){q.value="";kw="";}SEC="전체";
   SFCAT="전체";goTab("sf");history.replaceState(null,"",location.pathname);try{drawBoard()}catch(e){}scrollTo({top:0,behavior:"instant"});sfRefresh()}
 function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.setAttribute("aria-selected",b.dataset.t===t));
-  const RK=t==="word"||t==="dict";if(RK&&SET!==t){SET=t;cat="전체";RKCAT="전체";OPEN={};$("#dh").textContent=t==="word"?"요즘 쓰는 말":"요즘 뜨는 것";if(D.length){tabs();rows()}}
+  const RK=t==="word"||t==="dict"||t==="rank";if(RK){document.querySelectorAll("#mtab button").forEach(b=>{if(b.dataset.t==="rank")b.setAttribute("aria-selected","true")})}if(RK&&SET!==t){SET=t;cat="전체";RKCAT="전체";OPEN={};$("#dh").textContent=RKNM(t);if(D.length){tabs();rows()}}
   if(!RK)LISTV=false;const SV=t==="sf"||(RK&&!LISTV&&!kw);
   document.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==(SV?"sf":RK?"dict":t));
   document.body.classList.toggle("sf",SV);
