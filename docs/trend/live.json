@@ -1777,7 +1777,7 @@
   {
    "kw": "제네시스 g80",
    "first": "11:16",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
     {
@@ -1807,7 +1807,7 @@
   {
    "kw": "포항시",
    "first": "11:16",
-   "last": "11:31",
+   "last": "11:46",
    "best": 2,
    "news": [
     {
@@ -1863,15 +1863,9 @@
   {
    "kw": "택시",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
-    {
-     "t": "\"오오! 잡혔다 대박\" 국내 최초 '무인택시' 직접 타 봤더니‥",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001109_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzOk2ABJr90Z-5nuzvcXLx49OBKZXSz1ZPw8fCTx-Cp98JkGJpqiySIr7M00Y"
-    },
     {
      "t": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척",
      "u": "https://www.yonhapnewstv.co.kr/news/MYH20261216143500gQI",
@@ -1883,6 +1877,12 @@
      "u": "https://www.mk.co.kr/news/business/12235914",
      "s": "매일경제",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN5MWEVWXBlgLpRF4z6KlHZdsUMzm3ZZaxeF8n9s8VFKubJtk56V2DcSO2wHY"
+    },
+    {
+     "t": "비보호 좌회전·과속방지턱도 척척…상암에 뜬 ‘기사 없는 택시’ [르포]",
+     "u": "https://www.joongang.co.kr/article/25487956",
+     "s": "중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBNMEegJa5GVIUNaP_kIwBxfpnG4PFVcixx02KZ-TX_y0NBZZViPDaZQjBf_I"
     }
    ],
    "sec": "IT",
@@ -1893,7 +1893,7 @@
   {
    "kw": "최저임금",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 2,
    "news": [
     {
@@ -1923,7 +1923,7 @@
   {
    "kw": "영일만",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 3,
    "news": [
     {
@@ -1953,7 +1953,7 @@
   {
    "kw": "제프 베이조스",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 4,
    "news": [
     {
@@ -1977,43 +1977,70 @@
    ],
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "mbk 파트너스",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
+     "u": "https://www.kyeonggi.com/article/20261217580156",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUM9H9SiUNaaaWbZt3MHpY_wL_FGTpfrLuDbTmFaxX8Mbh4E1Ub_bljG28-g0"
+    },
+    {
+     "t": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+     "u": "https://www.yna.co.kr/view/AKR20261216106200008",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHccwzmcKc-k61B1Ii7aP87meXgAC7gSioPzDkrBf6x3_zIr9Q-nGRmtrd1l0"
+    },
+    {
+     "t": "'홈플러스 사태' 공소청 사건심의위…김병주 회장 기소 적정성 따진다",
+     "u": "https://www.news1.kr/society/court-prosecution/6389360",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRUB4aHPLzrouUaqi52-Sr4UwqEaDB9KhhvdGMCHD4TKDJNCsFtn5KCzOCBU4"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "지방이전",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
+    },
+    {
+     "t": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261217067500002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTumiHHiR0VeGh5tXptGVFAMDMwRl-tkC2fRVZ9XUTfzDeafLDEB4OcHfc0y84"
+    },
+    {
+     "t": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQruWTmLlCv7U1Xb9D0U57itvRH290YMbxWZ3OfD4xfE6thkviNLizIqHYSfl4"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "정치",
+    "사회"
+   ]
   }
  ],
  "why": {
-  "슈화": {
-   "why": "겨드랑이 체모 합성 사진을 박제하고 악성 계정에 일침을 가했대요.",
-   "topic": "슈화 악의적 합성 사진 분노",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "사회"
-   ],
-   "img": "https://images.khan.co.kr/article/2026/12/10/news-p.v1.20261210.a2675a34d684491ba33247c02f11b6b7_P1.jpg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612102137003",
-   "story": "겨드랑이 체모 합성 사진을 박제하고 악성 계정에 일침을 가했대요. 뉴욕 지하철 참변 셰프 추모에도 동참했어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKS9BrTnMx8dJ56O1n122Wr4uMgl1UTJziN_xXX6_Ml-WR7ZokhNINz13bz0c"
-  },
-  "손태진": {
-   "why": "트롯뮤직어워즈 2026의 단독 MC로 확정되어 라인업이 공개되었대요.",
-   "topic": "손태진 트롯뮤직어워즈 MC",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1210/202612101134243930_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_ln/0117_202612101134243930",
-   "story": "트롯뮤직어워즈 2026의 단독 MC로 확정되어 라인업이 공개되었대요. 시상식은 오는 16일 생방송으로 열려요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReWPCl7d3eWsRG0iAH7Q_0rWlSGq-zyl0f1kz71nPv9SvAnsRRju8onpMNB08"
-  },
   "보그": {
    "why": "유행을 타지 않는 겨울 클래식 스타일로 입는 법을 소개했대요.",
    "topic": "케이트 미들턴 겨울 패션",
@@ -14993,66 +15020,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm6wm-PuWwBKpbKo_5Rw3ziyPdlPIa_kLyiXc1_SJeZzx-ycgw8pDzIgqVwMs"
   },
-  "제네시스 g80": {
-   "why": "한 번 주유로 1029km를 달릴 수 있는 G80 하이브리드가 출시되었대요.",
-   "topic": "제네시스 G80 하이브리드 출시",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury hybrid sedan"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261217.d16faf46ed1d427090c87124b5bfaca7_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612170916011",
-   "story": "제네시스가 하이브리드 세단인 G80 하이브리드를 출시했어요. 기존 가솔린 모델보다 연비를 34% 높여 한 번 주유로 1029km를 달릴 수 있어요. 가격은 6880만원부터 시작해요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/180/423407477_273a0c46e5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/4c26a4e8-f66c-46be-8f7c-811603f4145f/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/423407477"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-hhRn3xkuao0gURr85wgwkrH644ZniN80mJMY6OHKOWUKXnnXA6vlx-q1Wd0"
-  },
-  "포항시": {
-   "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
-   "topic": "포항시 지방자치경쟁력지수 1위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "city hall building"
-   },
-   "img": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217055800061",
-   "story": "포항시가 2026년 한국지방자치경쟁력지수 평가에서 도시기반 부문 전국 시 단위 1위를 차지했어요. 종합순위도 12위로 상승했어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
-    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
-    "by": "TheCatalyst31",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
-  },
   "한국은행": {
    "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
    "topic": "한국은행 지방 이전설 반발",
@@ -15082,67 +15049,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
   },
-  "최저임금": {
-   "why": "최저임금 턱걸이와 임금피크제 문제로 도로공사 현장직이 단식에 들어갔대요.",
-   "topic": "도로공사 현장직 단식",
+  "지방이전": {
+   "why": "한국은행의 지방 이전 논의를 두고 노조와 갈등이 격화되었대요.",
+   "topic": "한국은행 지방 이전 갈등",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "경제",
    "sec2": [
-    "경제"
+    "정치",
+    "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "labor protest strike"
+    "q": "bank headquarters building"
    },
-   "img": "https://cdn.labortoday.co.kr/news/thumbnail/202612/238266_116571_0152_v150.jpg",
-   "imgs": "매일노동뉴스",
-   "imgu": "https://www.labortoday.co.kr/news/articleView.html?idxno=238266",
-   "story": "한국도로공사 현장지원직들이 임금피크제 폐지와 최저임금 수준의 임금을 개선해 달라고 요구하며 단식 농성에 돌입했어요. 임금피크제 적용으로 월 고정급이 최저임금보다 불과 120원 많은 수준으로 떨어졌대요.",
+   "img": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/17/muyeon5556_20261217_104627_deb00d77.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
+   "story": "정부가 오는 23일 2차 공공기관 지방 이전 계획을 발표할 예정이에요. 한국은행 노조는 본부 지방 이전에 반발하며 파업 찬반 투표를 추진하고 있어요. 한은 부서장들도 지방 이전 논의의 즉각 중단을 요구하며 성명을 냈어요.",
    "sd": "2026-12-17",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7657/16541271694_0a2802cd6f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ffc8851c-06d0-41bc-ba86-8eecc2ffe68e/thumb/?format=json",
-    "by": "Fibonacci Blue",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44550450@N04/16541271694"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
+    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2IF-YFL9FzOSou8nSVUUU-z33n7bYuuEIypCdmWOQZQYo18z-bRjFYjjsC3w"
-  },
-  "영일만": {
-   "why": "18년 동안 표류하던 포항 영일만대교 노선이 국토부 안에 합의되었대요.",
-   "topic": "포항 영일만대교 합의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "suspension bridge ocean"
-   },
-   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500809.jpg",
-   "imgs": "경북매일",
-   "imgu": "https://www.kbmaeil.com/article/20261216500811",
-   "story": "18년 동안 노선 갈등으로 표류하던 포항 영일만대교 건설 사업이 국토교통부 절충안에 합의했어요. 경북도와 포항시는 일부 해상교량을 설치하는 국토부 안을 수용해 2조7000억 원 절충안에 뜻을 모았대요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/157/402618628_fd2a492d05_b.jpg",
-    "s": "https://api.openverse.org/v1/images/61ef7ad0-dcfd-487d-8fe3-02b7bc3acc1d/thumb/?format=json",
-    "by": "Salim Virji",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/44124427152@N01/402618628"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ0zV6mzunYFpLVtLVxwzqepHTuZvp8TY5jntxxktnjGIBvE8_BfLsrw56bU"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
   },
   "제프 베이조스": {
    "why": "아마존 창업자 제프 베이조스의 전 부인이 또다시 1조원대를 기부했대요.",
@@ -15196,6 +15133,159 @@
    "st": 0,
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzOk2ABJr90Z-5nuzvcXLx49OBKZXSz1ZPw8fCTx-Cp98JkGJpqiySIr7M00Y"
+  },
+  "최저임금": {
+   "why": "최저임금 턱걸이와 임금피크제 문제로 도로공사 현장직이 단식에 들어갔대요.",
+   "topic": "도로공사 현장직 단식",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "labor protest strike"
+   },
+   "img": "https://cdn.labortoday.co.kr/news/thumbnail/202612/238266_116571_0152_v150.jpg",
+   "imgs": "매일노동뉴스",
+   "imgu": "https://www.labortoday.co.kr/news/articleView.html?idxno=238266",
+   "story": "한국도로공사 현장지원직들이 임금피크제 폐지와 최저임금 수준의 임금을 개선해 달라고 요구하며 단식 농성에 돌입했어요. 임금피크제 적용으로 월 고정급이 최저임금보다 불과 120원 많은 수준으로 떨어졌대요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7657/16541271694_0a2802cd6f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ffc8851c-06d0-41bc-ba86-8eecc2ffe68e/thumb/?format=json",
+    "by": "Fibonacci Blue",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44550450@N04/16541271694"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2IF-YFL9FzOSou8nSVUUU-z33n7bYuuEIypCdmWOQZQYo18z-bRjFYjjsC3w"
+  },
+  "제네시스 g80": {
+   "why": "한 번 주유로 1029km를 달릴 수 있는 G80 하이브리드가 출시되었대요.",
+   "topic": "제네시스 G80 하이브리드 출시",
+   "tag": "",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "luxury hybrid sedan"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261217.d16faf46ed1d427090c87124b5bfaca7_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612170916011",
+   "story": "제네시스가 하이브리드 세단인 G80 하이브리드를 출시했어요. 기존 가솔린 모델보다 연비를 34% 높여 한 번 주유로 1029km를 달릴 수 있어요. 가격은 6880만원부터 시작해요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/180/423407477_273a0c46e5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/4c26a4e8-f66c-46be-8f7c-811603f4145f/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/423407477"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-hhRn3xkuao0gURr85wgwkrH644ZniN80mJMY6OHKOWUKXnnXA6vlx-q1Wd0"
+  },
+  "영일만": {
+   "why": "18년 동안 표류하던 포항 영일만대교 노선이 국토부 안에 합의되었대요.",
+   "topic": "포항 영일만대교 합의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "suspension bridge ocean"
+   },
+   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500809.jpg",
+   "imgs": "경북매일",
+   "imgu": "https://www.kbmaeil.com/article/20261216500811",
+   "story": "18년 동안 노선 갈등으로 표류하던 포항 영일만대교 건설 사업이 국토교통부 절충안에 합의했어요. 경북도와 포항시는 일부 해상교량을 설치하는 국토부 안을 수용해 2조7000억 원 절충안에 뜻을 모았대요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/157/402618628_fd2a492d05_b.jpg",
+    "s": "https://api.openverse.org/v1/images/61ef7ad0-dcfd-487d-8fe3-02b7bc3acc1d/thumb/?format=json",
+    "by": "Salim Virji",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/44124427152@N01/402618628"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ0zV6mzunYFpLVtLVxwzqepHTuZvp8TY5jntxxktnjGIBvE8_BfLsrw56bU"
+  },
+  "포항시": {
+   "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
+   "topic": "포항시 지방자치경쟁력지수 1위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217055800061",
+   "story": "포항시가 2026년 한국지방자치경쟁력지수 평가에서 도시기반 부문 전국 시 단위 1위를 차지했어요. 종합순위도 12위로 상승했어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
+  },
+  "mbk 파트너스": {
+   "why": "홈플러스 노조가 공소청 사건심의위를 앞두고 기소를 촉구했대요.",
+   "topic": "MBK 김병주 회장 기소 촉구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "corporate office building"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580157.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261217580156",
+   "story": "홈플러스 노조가 공소청 사건심의위를 앞두고 김병주 MBK 회장 기소를 촉구했어요. 공소청은 17일 MBK파트너스의 홈플러스 전자단기사채 사기 의혹 사건을 두고 첫 사건심의위원회를 열어요. 이번 심의 결과에 따라 MBK 김병주 회장의 기소 여부가 갈릴 전망이에요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
+    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
+    "by": "Harrison Keely",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUM9H9SiUNaaaWbZt3MHpY_wL_FGTpfrLuDbTmFaxX8Mbh4E1Ub_bljG28-g0"
   }
  },
  "recent": [
@@ -15491,32 +15581,6 @@
     "경제",
     "IT"
    ]
-  },
-  {
-   "kw": "해군사관학교",
-   "news": [
-    {
-     "t": "육군 대 해군, 사생결단의 대결… 미군이 합동성을 높이는 방법",
-     "u": "https://www.chosun.com/international/us/2026/12/14/6YDASGARFRCKPKOJZSXX6CF6UA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNrqx835LcqPpT68Ntsaon8zYS5FFTeW9MpPRnjE0nGJwwy9oIoq_br0U3_RE"
-    },
-    {
-     "t": "미 육사-해사 미식축구 경기장 입장하는 해사 생도들",
-     "u": "https://www.newsis.com/view/NISI20261213_0002318177",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8jEgToWDM1OiCX2TloHAd2qkD6Ll7_tVr76bIOtIHOsTzJo80NnjTlgcnwcI"
-    },
-    {
-     "t": "제127회 ‘육사 vs 해사’ 격돌…에어포스원 출격",
-     "u": "https://ichannela.com/news/detail/000000564322.do",
-     "s": "채널A",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjn-vGH3OSU0GjyDxNawWd4gG99cFtBweCetL0DvWeBqtkFH9tx7H6EeVtsAQ"
-    }
-   ],
-   "at": "2026-12-14 11:31",
-   "sec": "사회",
-   "sec2": []
   },
   {
    "kw": "상속세",
@@ -25859,7 +25923,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSlvDjNNQePSGdi1jf7tWeDVbVMp3N5QSCoQJY2vmVm7lqOHn1DDoC3W2hhek"
     }
    ],
-   "at": "2026-12-17 11:31",
+   "at": "2026-12-17 11:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -25887,19 +25951,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxXu5hmX1c8tSG-DAgiO8FAlBWw5GHN3y2Q5LIn6W83ZPRGnzVswaRIJgeEvs"
     }
    ],
-   "at": "2026-12-17 11:31",
+   "at": "2026-12-17 11:46",
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "택시",
    "news": [
-    {
-     "t": "\"오오! 잡혔다 대박\" 국내 최초 '무인택시' 직접 타 봤더니‥",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001109_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzOk2ABJr90Z-5nuzvcXLx49OBKZXSz1ZPw8fCTx-Cp98JkGJpqiySIr7M00Y"
-    },
     {
      "t": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척",
      "u": "https://www.yonhapnewstv.co.kr/news/MYH20261216143500gQI",
@@ -25911,9 +25969,15 @@
      "u": "https://www.mk.co.kr/news/business/12235914",
      "s": "매일경제",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN5MWEVWXBlgLpRF4z6KlHZdsUMzm3ZZaxeF8n9s8VFKubJtk56V2DcSO2wHY"
+    },
+    {
+     "t": "비보호 좌회전·과속방지턱도 척척…상암에 뜬 ‘기사 없는 택시’ [르포]",
+     "u": "https://www.joongang.co.kr/article/25487956",
+     "s": "중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBNMEegJa5GVIUNaP_kIwBxfpnG4PFVcixx02KZ-TX_y0NBZZViPDaZQjBf_I"
     }
    ],
-   "at": "2026-12-17 11:31",
+   "at": "2026-12-17 11:46",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -25941,7 +26005,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpSzzl0GoJsAva0Ji_UNpHEoUoQwAAkt4yH-xESwQuBXKv1Gc8IaxnGsguCcY"
     }
    ],
-   "at": "2026-12-17 11:31",
+   "at": "2026-12-17 11:46",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -25969,7 +26033,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXTZPIBVB3q6UTLiAyMKks-sXJ74W2eTjx9EJokNGtf9I3CeTxBPn4DRalvis"
     }
    ],
-   "at": "2026-12-17 11:31",
+   "at": "2026-12-17 11:46",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -25997,28 +26061,140 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-lUSwV7Swsu8_mYXVEwS8s7UKaAmK6fjl_hx4UJLWtDNmA93K9ZkOOjz6HiI"
     }
    ],
-   "at": "2026-12-17 11:31",
+   "at": "2026-12-17 11:46",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "mbk 파트너스",
+   "news": [
+    {
+     "t": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
+     "u": "https://www.kyeonggi.com/article/20261217580156",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUM9H9SiUNaaaWbZt3MHpY_wL_FGTpfrLuDbTmFaxX8Mbh4E1Ub_bljG28-g0"
+    },
+    {
+     "t": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+     "u": "https://www.yna.co.kr/view/AKR20261216106200008",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHccwzmcKc-k61B1Ii7aP87meXgAC7gSioPzDkrBf6x3_zIr9Q-nGRmtrd1l0"
+    },
+    {
+     "t": "'홈플러스 사태' 공소청 사건심의위…김병주 회장 기소 적정성 따진다",
+     "u": "https://www.news1.kr/society/court-prosecution/6389360",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRUB4aHPLzrouUaqi52-Sr4UwqEaDB9KhhvdGMCHD4TKDJNCsFtn5KCzOCBU4"
+    }
+   ],
+   "at": "2026-12-17 11:46",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "지방이전",
+   "news": [
+    {
+     "t": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
+    },
+    {
+     "t": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261217067500002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTumiHHiR0VeGh5tXptGVFAMDMwRl-tkC2fRVZ9XUTfzDeafLDEB4OcHfc0y84"
+    },
+    {
+     "t": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQruWTmLlCv7U1Xb9D0U57itvRH290YMbxWZ3OfD4xfE6thkviNLizIqHYSfl4"
+    }
+   ],
+   "at": "2026-12-17 11:46",
+   "sec": "경제",
+   "sec2": [
+    "정치",
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-17 11:31",
+ "updated": "2026-12-17 11:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "택시",
-   "traffic": "500+",
+   "kw": "mbk 파트너스",
+   "traffic": "200+",
    "news": [
     {
-     "t": "\"오오! 잡혔다 대박\" 국내 최초 '무인택시' 직접 타 봤더니‥",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001109_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzOk2ABJr90Z-5nuzvcXLx49OBKZXSz1ZPw8fCTx-Cp98JkGJpqiySIr7M00Y"
+     "t": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
+     "u": "https://www.kyeonggi.com/article/20261217580156",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUM9H9SiUNaaaWbZt3MHpY_wL_FGTpfrLuDbTmFaxX8Mbh4E1Ub_bljG28-g0"
     },
+    {
+     "t": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+     "u": "https://www.yna.co.kr/view/AKR20261216106200008",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHccwzmcKc-k61B1Ii7aP87meXgAC7gSioPzDkrBf6x3_zIr9Q-nGRmtrd1l0"
+    },
+    {
+     "t": "'홈플러스 사태' 공소청 사건심의위…김병주 회장 기소 적정성 따진다",
+     "u": "https://www.news1.kr/society/court-prosecution/6389360",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRUB4aHPLzrouUaqi52-Sr4UwqEaDB9KhhvdGMCHD4TKDJNCsFtn5KCzOCBU4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "지방이전",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
+    },
+    {
+     "t": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261217067500002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTumiHHiR0VeGh5tXptGVFAMDMwRl-tkC2fRVZ9XUTfzDeafLDEB4OcHfc0y84"
+    },
+    {
+     "t": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQruWTmLlCv7U1Xb9D0U57itvRH290YMbxWZ3OfD4xfE6thkviNLizIqHYSfl4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "정치",
+    "사회"
+   ]
+  },
+  {
+   "kw": "택시",
+   "traffic": "1000+",
+   "news": [
     {
      "t": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척",
      "u": "https://www.yonhapnewstv.co.kr/news/MYH20261216143500gQI",
@@ -26030,10 +26206,16 @@
      "u": "https://www.mk.co.kr/news/business/12235914",
      "s": "매일경제",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTN5MWEVWXBlgLpRF4z6KlHZdsUMzm3ZZaxeF8n9s8VFKubJtk56V2DcSO2wHY"
+    },
+    {
+     "t": "비보호 좌회전·과속방지턱도 척척…상암에 뜬 ‘기사 없는 택시’ [르포]",
+     "u": "https://www.joongang.co.kr/article/25487956",
+     "s": "중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBNMEegJa5GVIUNaP_kIwBxfpnG4PFVcixx02KZ-TX_y0NBZZViPDaZQjBf_I"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "IT",
    "sec2": [
     "사회"
@@ -26062,8 +26244,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpSzzl0GoJsAva0Ji_UNpHEoUoQwAAkt4yH-xESwQuBXKv1Gc8IaxnGsguCcY"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -26092,8 +26274,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXTZPIBVB3q6UTLiAyMKks-sXJ74W2eTjx9EJokNGtf9I3CeTxBPn4DRalvis"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -26122,8 +26304,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-lUSwV7Swsu8_mYXVEwS8s7UKaAmK6fjl_hx4UJLWtDNmA93K9ZkOOjz6HiI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
@@ -26151,7 +26333,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -26179,43 +26361,15 @@
     }
    ],
    "mark": "down",
-   "d": -5,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
   },
   {
-   "kw": "한국은행",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
-     "u": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQruWTmLlCv7U1Xb9D0U57itvRH290YMbxWZ3OfD4xfE6thkviNLizIqHYSfl4"
-    },
-    {
-     "t": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
-    },
-    {
-     "t": "한국은행에서 열린 지방 이전 반대 집회",
-     "u": "https://www.yna.co.kr/view/PYH20261217041000013",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJw0Q6sUliQxryBPwPL3dVkB9WeMR7_mocz_6PdYouwQShB8Gm0Tuh4xQD1Rk"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "순찰",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "474억 투입해 민간순찰대 운영…현장선 \"경찰 인력부터 늘려라\"",
@@ -26237,66 +26391,36 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
   {
-   "kw": "한국경제",
+   "kw": "한국은행",
    "traffic": "",
    "news": [
     {
-     "t": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2211120",
-     "s": "Investing.com 한국어",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYRXQZccZ4fakE248HzE_EUZQ1h5ewpPSG7xr__LwvzmsUhPsz-B75xUUDmoM"
+     "t": "與권칠승, 韓銀 이전 반발에 총재·노조 비판 \"선 넘었다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/17/6SOYBLFVEBBCZICD6MBGET4QYI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQruWTmLlCv7U1Xb9D0U57itvRH290YMbxWZ3OfD4xfE6thkviNLizIqHYSfl4"
     },
     {
-     "t": "트럼프 “시진핑과 ‘북한’ 짧게 논의…첨단 칩 아니면 협력 의향”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741127",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2O7nFfKsONju3vftaLDf6nvMNU0NAsNNGlQ-G6ssubv6QymDVL6zjT_qw9Gs"
+     "t": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
     },
     {
-     "t": "베선트 \"美기업, 中에 저사양 반도체 팔아 재투자하면 좋은 일\"(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217015251071",
+     "t": "한국은행에서 열린 지방 이전 반대 집회",
+     "u": "https://www.yna.co.kr/view/PYH20261217041000013",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrZseNKs9HLrDq-ciVi0QSbGO85y1uU0vkXqSgv3y_sWnX1RA_Xvc7_LqXlSM"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJw0Q6sUliQxryBPwPL3dVkB9WeMR7_mocz_6PdYouwQShB8Gm0Tuh4xQD1Rk"
     }
    ],
    "mark": "down",
    "d": -3,
    "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "채무",
-   "traffic": "",
-   "news": [
-    {
-     "t": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236040",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVLyItQjomJkyA_Bl0pztJebrowUiGsUMXiMrPcrYv50jYZpDENwOqYlzHocs"
-    },
-    {
-     "t": "이혜영·이상민, 이혼 21년 만의 ’40억 빚 공방’…일단락에도 불씨 남아",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261217100955MyG",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxqc1DZ1-l6KhuDy3t_2uKdiP4mOeO7MwiF41pXldVe7jRhed3IDWq_CjO8jM"
-    },
-    {
-     "t": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912480",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzsOa7P-y49rHLNhirQqej35Aq65upwIczDsC2kW0oRHI4HjF7PfXeC9B7Kuc"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "연예",
    "sec2": []
   }
  ]

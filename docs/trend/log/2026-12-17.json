@@ -680,7 +680,7 @@
 "kw": "제네시스 g80",
 "best": 1,
 "first": "11:16",
-"last": "11:31",
+"last": "11:46",
 "sec": "경제",
 "why": "한 번 주유로 1029km를 달릴 수 있는 G80 하이브리드가 출시되었대요.",
 "ev": "신상",
@@ -711,7 +711,7 @@
 "kw": "택시",
 "best": 1,
 "first": "11:31",
-"last": "11:31",
+"last": "11:46",
 "sec": "IT",
 "why": "운전자가 없는 자율주행 택시가 처음으로 선보였대요.",
 "ev": "",
@@ -719,16 +719,41 @@
 "story": "운전자가 없는 자율주행 택시가 서울에서 처음 운행을 시작했어요. 전 세계에서 세 번째 사례로 레벨 4 수준의 자율주행이에요. 내후년까지 점차 확대해 나갈 계획이래요.",
 "news": [
 {
-"t": "\"오오! 잡혔다 대박\" 국내 최초 '무인택시' 직접 타 봤더니‥",
-"u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001109_37004.html",
-"s": "MBC 뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzOk2ABJr90Z-5nuzvcXLx49OBKZXSz1ZPw8fCTx-Cp98JkGJpqiySIr7M00Y"
-},
-{
 "t": "’운전자 없는’ 자율주행 택시 첫 선…돌발상황도 대응 척척",
 "u": "https://www.yonhapnewstv.co.kr/news/MYH20261216143500gQI",
 "s": "연합뉴스TV",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTHe-ikPt2-dOqxIkZXngvZNvxoOkehzdwV-rEUWI-HzRuTtUbWSowQ9DNGds"
+},
+{
+"t": "비보호 좌회전·과속방지턱도 척척…상암에 뜬 ‘기사 없는 택시’ [르포]",
+"u": "https://www.joongang.co.kr/article/25487956",
+"s": "중앙일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBNMEegJa5GVIUNaP_kIwBxfpnG4PFVcixx02KZ-TX_y0NBZZViPDaZQjBf_I"
+}
+]
+},
+{
+"kw": "mbk 파트너스",
+"best": 1,
+"first": "11:46",
+"last": "11:46",
+"sec": "경제",
+"why": "홈플러스 노조가 공소청 사건심의위를 앞두고 기소를 촉구했대요.",
+"ev": "",
+"topic": "MBK 김병주 회장 기소 촉구",
+"story": "홈플러스 노조가 공소청 사건심의위를 앞두고 김병주 MBK 회장 기소를 촉구했어요. 공소청은 17일 MBK파트너스의 홈플러스 전자단기사채 사기 의혹 사건을 두고 첫 사건심의위원회를 열어요. 이번 심의 결과에 따라 MBK 김병주 회장의 기소 여부가 갈릴 전망이에요.",
+"news": [
+{
+"t": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
+"u": "https://www.kyeonggi.com/article/20261217580156",
+"s": "경기일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUM9H9SiUNaaaWbZt3MHpY_wL_FGTpfrLuDbTmFaxX8Mbh4E1Ub_bljG28-g0"
+},
+{
+"t": "'홈플 사태' MBK 제재 연내 불발…마지막 금융위 안건서 빠져",
+"u": "https://www.yna.co.kr/view/AKR20261216106200008",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHccwzmcKc-k61B1Ii7aP87meXgAC7gSioPzDkrBf6x3_zIr9Q-nGRmtrd1l0"
 }
 ]
 },
@@ -973,7 +998,7 @@
 "kw": "포항시",
 "best": 2,
 "first": "11:16",
-"last": "11:31",
+"last": "11:46",
 "sec": "사회",
 "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
 "ev": "",
@@ -1004,7 +1029,7 @@
 "kw": "최저임금",
 "best": 2,
 "first": "11:31",
-"last": "11:31",
+"last": "11:46",
 "sec": "사회",
 "why": "최저임금 턱걸이와 임금피크제 문제로 도로공사 현장직이 단식에 들어갔대요.",
 "ev": "",
@@ -1016,6 +1041,31 @@
 "u": "https://www.labortoday.co.kr/news/articleView.html?idxno=238294",
 "s": "매일노동뉴스",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpSzzl0GoJsAva0Ji_UNpHEoUoQwAAkt4yH-xESwQuBXKv1Gc8IaxnGsguCcY"
+}
+]
+},
+{
+"kw": "지방이전",
+"best": 2,
+"first": "11:46",
+"last": "11:46",
+"sec": "경제",
+"why": "한국은행의 지방 이전 논의를 두고 노조와 갈등이 격화되었대요.",
+"ev": "",
+"topic": "한국은행 지방 이전 갈등",
+"story": "정부가 오는 23일 2차 공공기관 지방 이전 계획을 발표할 예정이에요. 한국은행 노조는 본부 지방 이전에 반발하며 파업 찬반 투표를 추진하고 있어요. 한은 부서장들도 지방 이전 논의의 즉각 중단을 요구하며 성명을 냈어요.",
+"news": [
+{
+"t": "한은 지방 이전 갈등 격화‥노조, 파업 찬반 투표 추진",
+"u": "https://imnews.imbc.com/news/2026/econo/article/10001247_36932.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmRcnPUX-nXtcNEe1PvdqTVumZOjor9G2WzE26sBHcUT4-ICfF-QD-KWPcoUI"
+},
+{
+"t": "[속보] 한국은행 부서장들 \"지방 이전 논의 즉각 중단해야\"",
+"u": "https://www.yna.co.kr/view/AKR20261217067500002",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTumiHHiR0VeGh5tXptGVFAMDMwRl-tkC2fRVZ9XUTfzDeafLDEB4OcHfc0y84"
 }
 ]
 },
@@ -1303,7 +1353,7 @@
 "kw": "영일만",
 "best": 3,
 "first": "11:31",
-"last": "11:31",
+"last": "11:46",
 "sec": "사회",
 "why": "18년 동안 표류하던 포항 영일만대교 노선이 국토부 안에 합의되었대요.",
 "ev": "",
@@ -1503,7 +1553,7 @@
 "kw": "제프 베이조스",
 "best": 4,
 "first": "11:31",
-"last": "11:31",
+"last": "11:46",
 "sec": "경제",
 "why": "아마존 창업자 제프 베이조스의 전 부인이 또다시 1조원대를 기부했대요.",
 "ev": "큰돈",
