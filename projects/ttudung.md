@@ -29,7 +29,8 @@
 - 저절로 식음: until 지남·seen 60일 넘음 → 지난 유행, hot 인데 seen 21일 넘음 → 떠오르는 중.
 - 흔한 낱말과 겹치는 말(산사·푸른길 등)은 amb:1 → 영상 고를 때 설명 낱말도 같이 있어야 맞음.
 - 사건·참사·사망·정치 갈등 말은 넣지 않음. 별거 아닌 일회성 언급(우영우 등)도 안 넣음.
-- 정기 작업 '뚜둥 트렌드 업데이트'가 candidates.json·auto:1·못 찾은 검색어·제보를 확인.
+- 제보: 로봇 trend_words.py 가 하루 2번 직접 읽어 뉴스·유튜브 근거 있으면 바로 넣음(처리한 말 candidates.json tips_done). Claude 작업 공간에선 제보 주소가 안 열림(막힘) — 열려고 하지 말 것. 사람 이름도 밈·화제 영상이면 '이름 (무슨 밈)' 꼴로.
+- 정기 작업 '뚜둥 트렌드 업데이트'(월·목)가 candidates.json·auto:1·못 찾은 검색어 확인 + 새 말 검색.
 
 ## 뚜둥 SNS (예열)
 - 쓰레드 @ttudung.official·인스타 — 토큰 THREADS_TOKEN_TTUDUNG·INSTAGRAM_TOKEN_TTUDUNG. 자동 글(ttudung_gen.py·ig_post.py)은 posts/ttudung/ON 있을 때만 — 기획 문(손글 3개+댓글 달린 글 1개) 통과 전엔 켜지 말 것. 기획 문서 https://claude.ai/artifact/VXATUweJPF8W5aaQffnWxD
