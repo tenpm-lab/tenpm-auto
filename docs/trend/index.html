@@ -413,6 +413,59 @@ body.sf .sfc button{background:#f1f1f4;color:#3c3c46;border:0;border-radius:99px
 body.sf .sfc button[aria-selected=true]{background:var(--ink);color:#fff;box-shadow:none;border-radius:99px}
 body.sf .sfc button.ls{background:#fff;border:1.5px dashed #C9C7D6;padding:5px 11px}
 }
+/* 12/17 사장님 "pc 로 보니까 너무 없어보인다" → PC(1024px 이상) 최신 탭만 3단: 왼쪽 분류·요즘력 테스트 / 가운데 쇼츠+위아래 버튼 / 오른쪽 '이게 뭔 뜻?' 펼침+지금 실검. 폰은 그대로 */
+@media(min-width:1024px){
+body.sf{background:linear-gradient(#fff 0 76px,#E9E8F0 76px 77px,#F4F4F7 77px)}
+body.sf .wrap{max-width:1440px;padding:0 32px;display:grid;grid-template-columns:240px minmax(0,1fr) 360px;column-gap:32px;align-items:center}
+body.sf .wrap>*{grid-column:1/-1}
+body.sf #mtop{display:none}
+body.sf .top{grid-column:1;grid-row:1;height:76px;margin:0;gap:12px}
+body.sf .logo{width:42px;height:42px;border-radius:12px;font-size:24px;transform:none}
+body.sf .logo::after{right:6px;top:6px;width:7px;height:7px;border:0;border-radius:50%;background:var(--hl)}
+body.sf .brand{font-size:23px}body.sf .tag{font-size:12.5px;color:#5f5f6b}body.sf .top .when{display:none}
+body.sf .mtab{grid-column:2;grid-row:1;justify-self:center;position:static;background:transparent;margin:0;padding:0;gap:40px;height:76px;border:0}
+body.sf .mtab button{flex:none;border:0;background:transparent;color:#6b6b76;border-radius:0;font-size:17px;font-weight:800;padding:0;height:76px;box-shadow:none}
+body.sf .mtab button:hover{color:var(--ink)}
+body.sf .mtab button[aria-selected="true"]{background:transparent;color:var(--ink);font-weight:900;box-shadow:inset 0 -3px 0 #D92B57}
+body.sf .search{display:flex!important;grid-column:3;grid-row:1;margin:0;height:44px;border:0;border-radius:999px;background:#F1F1F4;padding:0 18px}
+body.sf .search svg{width:18px;height:18px;opacity:.55}body.sf .search input{font-size:14.5px;padding:0}
+body.sf .search:focus-within{background:#fff;box-shadow:0 0 0 2px var(--ink)}
+body.sf .pane[data-p=sf]{grid-row:2;display:grid;grid-template-columns:240px 1fr auto 76px 1fr 360px;align-items:start;padding-top:28px}
+body.sf .pane[data-p=sf][hidden]{display:none}
+.pane[data-p=sf] .sfc{grid-column:1;grid-row:1;flex-direction:column;gap:2px;overflow:visible;margin:0}
+.pane[data-p=sf] .sfc button{text-align:left;border:0;background:transparent;color:#3c3c46;border-radius:12px;padding:11px 16px;font-size:15px;font-weight:700;transition:background .15s}
+.pane[data-p=sf] .sfc button:hover{background:#E9E8F0}
+.pane[data-p=sf] .sfc button[aria-selected=true]{background:var(--ink);color:#fff}
+.pane[data-p=sf] .sfc button.ls{margin:10px 0 0;border:1.5px dashed #C9C7D6;background:transparent;color:#5D5B73;font-size:14px}
+#sfq{grid-column:1;grid-row:1;align-self:end;background:#FFF1C2;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:6px}
+#sfq b{font-size:16px;font-weight:900;color:#4A3600}#sfq p{margin:0 0 8px;font-size:13.5px;line-height:1.5;color:#6E5400}
+#sfq button{align-self:flex-start;border:0;border-radius:999px;background:var(--ink);color:#fff;font:inherit;font-size:13.5px;font-weight:800;padding:9px 16px;cursor:pointer}
+.pane[data-p=sf] .feed{grid-column:3;grid-row:1;width:calc((100dvh - var(--sft,190px))*.5625);border-radius:22px;box-shadow:0 18px 50px rgba(27,26,51,.22)}
+.pane[data-p=sf] .sv .bt .mean{display:none}
+.pane[data-p=sf] .sv .tap{background:linear-gradient(180deg,rgba(0,0,0,.6) 0,transparent 24%,transparent 60%,rgba(0,0,0,.85) 100%)}
+#sfnav{grid-column:4;grid-row:1;height:calc(100dvh - var(--sft,190px));display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:6px 0}
+#sfnav button{width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(27,26,51,.1);transition:transform .15s}
+#sfnav button:hover{transform:scale(1.06)}#sfnav .dn{background:var(--ink);color:#fff}
+#sfside{grid-column:6;grid-row:1;height:calc(100dvh - var(--sft,190px));overflow-y:auto;scrollbar-width:none;display:flex;flex-direction:column;gap:16px}
+#sfside::-webkit-scrollbar{display:none}
+#sfside .cd{background:#fff;border-radius:22px;padding:24px}
+#sfside .bdg{display:inline-block;background:#D92B57;color:#fff;font-size:13px;font-weight:900;padding:5px 12px;border-radius:999px}
+#sfside h2{margin:14px 0 4px;font:400 32px/1.15 var(--display);word-break:keep-all}
+#sfside .org{margin:0 0 10px;font-size:12.5px;color:#8A8AA3}
+#sfside .one{margin:0 0 12px;font-size:18px;font-weight:900;color:#D92B57;line-height:1.4;word-break:keep-all}
+#sfside .bd{margin:0 0 16px;font-size:14.5px;line-height:1.75;color:#3c3c46;word-break:keep-all}
+#sfside .ex{background:#F4F4F7;border-radius:16px;padding:14px 16px}
+#sfside .ex span{display:block;font-size:12px;font-weight:800;color:#8A8AA3;margin-bottom:4px}#sfside .ex q{font-size:15px;font-weight:800;line-height:1.5}
+#sfside .src{margin:14px 0 0;font-size:12px;color:#8A8AA3}
+#sfside .acts{display:flex;gap:8px;margin-top:16px}
+#sfside .acts button{flex:1;border:0;border-radius:999px;padding:11px 0;font:inherit;font-size:14px;font-weight:800;cursor:pointer;background:#F1F1F4;color:var(--ink)}#sfside .acts .p{background:var(--ink);color:#fff}
+#sfside .lh{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+#sfside .lh b{font-size:16px;font-weight:900}#sfside .lh button{all:unset;cursor:pointer;font-size:13px;color:#6b6b76;font-weight:700}
+#sfside ol{list-style:none;margin:0;padding:0}
+#sfside li button{all:unset;cursor:pointer;display:flex;gap:14px;width:100%;box-sizing:border-box;padding:9px 6px;border-radius:10px;font-size:15px;font-weight:700}
+#sfside li button:hover{background:#F4F4F7}#sfside li i{font-style:normal;width:18px;font-weight:900;color:#8A8AA3}#sfside li:nth-child(-n+3) i{color:#D92B57}
+}
+@media(max-width:1023px){#sfq,#sfnav,#sfside{display:none}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -1282,7 +1335,7 @@ function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const bo
   const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
   Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
   const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));
-  {/* 세로 영상은 칸을 꽉 채우게 9:16 크기로 키우고 가운데 맞춤(넘치는 위아래·양옆은 잘림) */const fr2=SFP;if(fr2){if(TALL(n)){const W=sr.width,H=f.clientHeight;let w=W,h=W*16/9;if(h<H){h=H;w=H*9/16}
+  {/* 세로 영상은 칸을 꽉 채우게 9:16 크기로 키우고 가운데 맞춤(넘치는 위아래·양옆은 잘림) */const fr2=SFP;if(fr2){if(TALL(n)){const W=sr.width,H=f.clientHeight;let w=W,h=W*16/9;if(h<H){h=H;w=H*9/16}if(innerWidth>=1024){w*=1.2;h*=1.2}/* 12/17 PC는 유튜브 자체 제목·좋아요가 우리 버튼과 겹쳐 보여 가장자리를 살짝 잘라냄 */
     Object.assign(fr2.style,{width:w+"px",height:h+"px",left:((W-w)/2)+"px",top:((H-h)/2)+"px",transform:"none",aspectRatio:"auto"})}else Object.assign(fr2.style,{width:"",height:"",left:"",top:"",transform:"",aspectRatio:""})}}const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
 function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);
     /* 12/16 사장님 "영상 없는데서 아래로 내려서 영상 있는데로 오면 멈추는 현상" → 플레이어를 숨기지 않고(숨기면 폰이 재생을 막음) 멈추기만.
@@ -1403,5 +1456,25 @@ Promise.all([
 <script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\]'"’”][.?!])\s+(?=\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){var ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName))return;m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>
 <!-- 12/11 방문자 수 세기(GoatCounter, 쿠키·개인정보 없음) -->
 <script data-goatcounter="https://ttudung.goatcounter.com/count" async src="/gc.js"></script>
+<script>
+/* 12/17 PC 3단 (1024px 이상, 최신 탭): 왼쪽 요즘력 테스트 칸, 가운데 위아래 버튼, 오른쪽 지금 영상 말 뜻 + 지금 실검 */
+(function(){const pane=document.querySelector('.pane[data-p=sf]');if(!pane)return;
+const ar=d=>`<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+pane.insertAdjacentHTML('beforeend',`<div id="sfq"><b>요즘력 테스트</b><p>요즘 말 몇 개나 아는지 10문제로 확인해요.</p><button type="button" onclick="quiz()">해보기</button></div>
+<div id="sfnav"><button type="button" class="up" aria-label="이전 영상" title="이전 영상 (↑ 키)">${ar('M6 15l6-6 6 6')}</button><button type="button" class="dn" aria-label="다음 영상" title="다음 영상 (↓ 키)">${ar('M6 9l6 6 6-6')}</button></div>
+<aside id="sfside" aria-live="polite"></aside>`);
+const mv=d=>{const f=document.getElementById('feed');if(f)f.scrollBy({top:d*f.clientHeight,behavior:'smooth'})};
+pane.querySelector('#sfnav .up').onclick=()=>mv(-1);pane.querySelector('#sfnav .dn').onclick=()=>mv(1);
+const side=document.getElementById('sfside');let cur=null;
+function liveTop(){if(!LIVE||!LIVE.items||!LIVE.items.length)return '';const L=LIVE.items.filter(x=>{const w=W(x.kw);return !(w.by!=="AI"&&(w.ai||0)>=1)}).slice(0,5);
+ return `<section class="cd"><div class="lh"><b>지금 실검</b><button type="button" onclick="goTab('live')">전체 보기</button></div><ol>${L.map((x,i)=>`<li><button type="button" onclick="goTab('live')"><i>${i+1}</i>${esc(x.kw)}</button></li>`).join('')}</ol></section>`}
+function draw(i){if(innerWidth<1024)return;const x=SF[i];if(!x||!x.it)return;const it=x.it;if(cur===it.id&&side.innerHTML&&(!LIVE||side.querySelector('ol')))return;cur=it.id;
+ const src=(it.src||[]).map(s=>s.t).filter(Boolean).slice(0,3).join(', ');
+ side.innerHTML=`<section class="cd"><span class="bdg">이게 뭔 뜻?</span><h2>${esc(it.name)}</h2>${it.org?`<p class="org">${esc(it.org)}</p>`:''}<p class="one">${esc(it.one||'')}</p>${it.body?`<p class="bd">${esc(it.body)}</p>`:it.why?`<p class="bd">${esc(it.why)}</p>`:''}${it.example?`<div class="ex"><span>이렇게 써요</span><q>${esc(it.example)}</q></div>`:''}${src?`<p class="src">출처 · ${esc(src)}</p>`:''}<div class="acts"><button type="button" class="p" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button type="button" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></section>${liveTop()}`;
+ side.scrollTop=0;if(!LIVE)setTimeout(()=>{if(SFCUR>=0){cur=null;draw(SFCUR)}},800)}
+const _p=sfPlay;sfPlay=function(i){_p(i);try{draw(i)}catch(e){}};
+addEventListener('resize',()=>{if(innerWidth>=1024&&SFCUR>=0){cur=null;draw(SFCUR)}});
+})();
+</script>
 </body>
 </html>
