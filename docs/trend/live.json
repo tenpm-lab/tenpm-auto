@@ -348,7 +348,7 @@
   {
    "kw": "김우석",
    "first": "00:46",
-   "last": "05:46",
+   "last": "05:58",
    "best": 1,
    "news": [
     {
@@ -376,7 +376,7 @@
   {
    "kw": "마이크론 실적발표",
    "first": "00:46",
-   "last": "05:46",
+   "last": "05:58",
    "best": 2,
    "news": [
     {
@@ -406,7 +406,7 @@
   {
    "kw": "혼인",
    "first": "01:01",
-   "last": "05:46",
+   "last": "05:58",
    "best": 1,
    "news": [
     {
@@ -436,7 +436,7 @@
   {
    "kw": "설운도",
    "first": "01:16",
-   "last": "05:46",
+   "last": "05:58",
    "best": 1,
    "news": [
     {
@@ -552,7 +552,7 @@
   {
    "kw": "대진연",
    "first": "02:46",
-   "last": "05:46",
+   "last": "05:58",
    "best": 1,
    "news": [
     {
@@ -612,7 +612,7 @@
   {
    "kw": "스팀 겨울할인",
    "first": "03:16",
-   "last": "05:46",
+   "last": "05:58",
    "best": 2,
    "news": [
     {
@@ -642,7 +642,7 @@
   {
    "kw": "토마스 프랑크",
    "first": "03:31",
-   "last": "05:46",
+   "last": "05:58",
    "best": 1,
    "news": [
     {
@@ -700,7 +700,7 @@
   {
    "kw": "플리트우드 대 에버턴",
    "first": "05:46",
-   "last": "05:46",
+   "last": "05:58",
    "best": 1,
    "news": [
     {
@@ -712,25 +712,39 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "앤트로픽 주가",
+   "first": "05:58",
+   "last": "05:58",
+   "best": 1,
+   "news": [
+    {
+     "t": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
+     "u": "https://www.hankyung.com/article/202612176657i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRak9_IDcq7RdeFOb8jQvjvoeG89cFIj2nSRmP1IfxIj4-Sutnxfz_OO_yjnvs"
+    },
+    {
+     "t": "앤스로픽, 암홀딩스, 마이크로소프트",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "t": "더 세진 순환금융 들고 돌아온 젠슨 황... 외상 거래에 직접 대출까지",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/17/R2RRNU4DU5FTRKXDLHLVUV4THU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRE4khPDgjhmMiYNIyrhn5VWzrEfA7XIXyzEFTWm5Ut2fpH-YQd6ILc_jmyx4"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "차승원": {
-   "why": "차승원의 밥차에 오픈런 사태가 벌어졌고 엔믹스도 다녀갔대요.",
-   "topic": "차승원 밥차 오픈런 사태",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135182757.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261211/135182756/1",
-   "story": "배우 차승원이 여의도에서 닭곰탕 밥차를 열어 시민들에게 점심을 대접했어요. 차승원의 밥차에 오픈런 사태가 벌어졌고 엔믹스도 다녀갔대요. 제베원 성한빈도 밥차를 방문해 일손을 보탰어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0Sa32oLOAGleiuSdLe8bPbTfqUIj_vytmNUKVlaF5r0qMMjrn7ZZ_8ZW8ARg"
-  },
   "천천히 강렬하게": {
    "why": "노희경 작가의 신작에서 첫 호흡을 맞추며 활기찬 시간이었다고 소감을 전했어요.",
    "topic": "송혜교 공유 천천히 강렬하게",
@@ -14894,79 +14908,96 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
   },
-  "토마스 프랑크": {
-   "why": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요.",
-   "topic": "토마스 프랑크 팰리스 4강",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "Thomas Frank (football manager)"
-   },
-   "img": "https://assets.goal.com/images/v3/blt7b72ff8a756ee05d/crop/MM5DIOBTGI5DENZRHA5G433XMU5DAORQ/GettyImages-2310219208%20(1).jpg",
-   "imgs": "Goal.com",
-   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
-   "story": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요. 하지만 프랑크 감독은 컵대회 4강전의 홈 앤드 어웨이 방식을 공개적으로 비판했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm9dCPW1Dc8cUx7NpcWssLQlbLkKnw6Fd7cUruHhde-1ljGJLLk05tgK6c0AQ"
-  },
-  "플리트우드 대 에버턴": {
-   "why": "4부 리그 팀이 또 한 번의 이변을 일으킬 수 있을지 기대된대요.",
-   "topic": "플리트우드 에버턴 경기 예측",
+  "연구": {
+   "why": "ETRI가 국가연구개발 우수 성과에 8년 연속으로 가장 많이 선정되었대요.",
+   "topic": "국가연구개발 우수성과 선정",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/17/1797488440720_fleetwood-town-vs-everton-jpg.webp",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-fleetwood-vs-everton-ngay-18-12-doi-hang-tu-lai-tao-dia-chan",
-   "story": "2026/27 카라바오컵 8강전 플리트우드 대 에버튼 경기가 12월 18일 새벽 3시에 열려요. 에버튼이 우세할 것으로 예상되지만 아스널을 탈락시킨 플리트우드를 경계해야 한대요. 4부 리그 팀이 또 한 번의 이변을 일으킬 수 있을지 기대를 모으고 있어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX8gatt800-x1A8JUcB-rSkTrMe2laBBP05g_fLmOOhf8kaRHCYp-HruH7mD8"
-  },
-  "대진연": {
-   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
-   "topic": "대진연 조희대 탄핵 촉구",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
+   "sec": "IT",
    "sec2": [
-    "사회"
+    "경제"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "protest sign"
+    "q": "scientific research laboratory"
    },
-   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-   "story": "대진연의 조희대 탄핵 찬성 시국선언에 동일 인물이 계속 등장해 논란이 일었어요. 진보 성향 시민단체들은 조희대 대법원장 탄핵을 촉구하며 기자회견을 열었어요. 대학가 시국선언과 관련해 대진연의 정체와 토론 방해를 지적하는 목소리가 나왔어요.",
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217140100063_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217140100063",
+   "story": "과학기술정보통신부가 발표한 2026년 국가연구개발 우수성과 100선에서 정보 분야 성과 등이 선정됐어요. 누리호 4차 발사 성공과 항암제 피하주사 제형변경 기술 등이 포함됐어요. 앞으로 정부주도 임상연구 현장 점검 등이 진행될 예정이에요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
-    "by": "Beyond Coal and Gas",
+    "u": "https://live.staticflickr.com/7208/6946913449_e8ac6ff7d7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f1643914-5cfb-4742-ba74-dd7d4934643b/thumb/?format=json",
+    "by": "umseas",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
+    "src": "https://www.flickr.com/photos/26835854@N07/6946913449"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2gglXsbyfkjfKheFJ3hQNkl65B36SA27f3PeBTMOe31TM93SZQcj8htIEYVY"
+  },
+  "스팀 겨울할인": {
+   "why": "씨에프케이가 스팀과 스위치 플랫폼에서 최대 80% 할인 프로모션을 시작했대요.",
+   "topic": "CFK 스팀 겨울 할인 시작",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "video game sale"
+   },
+   "img": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/16/1639329817161928135_f9cea437-f428-41fa-85bf-5a6021dc517c_tmp_434380_thumb.jpg",
+   "imgs": "디스이즈게임",
+   "imgu": "https://www.thisisgame.com/articles/434380",
+   "story": "씨에프케이가 스팀과 닌텐도 스위치 플랫폼에서 최대 80% 할인하는 겨울 프로모션을 시작했어요. 스위치 행사는 12월 17일부터, 스팀 행사는 12월 18일부터 진행돼요. 정령의 기사단과 식혼도 등 다양한 게임을 합리적인 가격에 만날 수 있어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/VIDEO_GAMES_SALES.svg",
+    "s": "https://api.openverse.org/v1/images/c5142917-f33a-485f-8dad-66100e0e7d0a/thumb/?format=json",
+    "by": "Impro Studio, Snipers Design, sketchify",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=141114897"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkL0zPCFGl_ctsdCdjIJ4Enkh6quyFICr7D7bWQySd0eITtKQb2FD3S0d-KeU"
+  },
+  "설운도": {
+   "why": "설운도의 아들 이승현이 아버지의 혹평을 딛고 미스터트롯4에 도전했대요.",
+   "topic": "설운도 아들 미트4 도전",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trot singer stage"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002094800219901.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+   "story": "설운도의 아들 이승현이 미스터트롯4에 도전했어요. 아버지의 혹평을 딛고 나와 올하트를 받고 눈물을 흘렸대요. 미스터트롯4는 17일에 첫 방송되었어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5056/5503411757_fcfdb34bac_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e78c5f49-fd9e-4d1d-80a1-3f18f78ee596/thumb/?format=json",
+    "by": "Gn!pGnop",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/59079676@N05/5503411757"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
   },
   "김우석": {
    "why": "배우 김우석과 강나언이 공개 열애 2년 만에 결별했다고 해요.",
@@ -15028,34 +15059,56 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
   },
-  "설운도": {
-   "why": "설운도의 아들 이승현이 아버지의 혹평을 딛고 미스터트롯4에 도전했대요.",
-   "topic": "설운도 아들 미트4 도전",
+  "플리트우드 대 에버턴": {
+   "why": "4부 리그 팀이 또 한 번의 이변을 일으킬 수 있을지 기대된대요.",
+   "topic": "플리트우드 에버턴 경기 예측",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "trot singer stage"
+    "q": "football stadium match"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002094800219901.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
-   "story": "설운도의 아들 이승현이 미스터트롯4에 도전했어요. 아버지의 혹평을 딛고 나와 올하트를 받고 눈물을 흘렸대요. 미스터트롯4는 17일에 첫 방송되었어요.",
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/17/1797488440720_fleetwood-town-vs-everton-jpg.webp",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-fleetwood-vs-everton-ngay-18-12-doi-hang-tu-lai-tao-dia-chan",
+   "story": "2026/27 카라바오컵 8강전 플리트우드 대 에버튼 경기가 12월 18일 새벽 3시에 열려요. 에버튼이 우세할 것으로 예상되지만 아스널을 탈락시킨 플리트우드를 경계해야 한대요. 4부 리그 팀이 또 한 번의 이변을 일으킬 수 있을지 기대를 모으고 있어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX8gatt800-x1A8JUcB-rSkTrMe2laBBP05g_fLmOOhf8kaRHCYp-HruH7mD8",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   }
+  },
+  "토마스 프랑크": {
+   "why": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요.",
+   "topic": "토마스 프랑크 팰리스 4강",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Thomas Frank (football manager)"
+   },
+   "img": "https://assets.goal.com/images/v3/blt7b72ff8a756ee05d/crop/MM5DIOBTGI5DENZRHA5G433XMU5DAORQ/GettyImages-2310219208%20(1).jpg",
+   "imgs": "Goal.com",
+   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
+   "story": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요. 하지만 프랑크 감독은 컵대회 4강전의 홈 앤드 어웨이 방식을 공개적으로 비판했어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5056/5503411757_fcfdb34bac_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e78c5f49-fd9e-4d1d-80a1-3f18f78ee596/thumb/?format=json",
-    "by": "Gn!pGnop",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/59079676@N05/5503411757"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm9dCPW1Dc8cUx7NpcWssLQlbLkKnw6Fd7cUruHhde-1ljGJLLk05tgK6c0AQ"
   },
   "혼인": {
    "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
@@ -15088,67 +15141,67 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
   },
-  "스팀 겨울할인": {
-   "why": "씨에프케이가 스팀과 스위치 플랫폼에서 최대 80% 할인 프로모션을 시작했대요.",
-   "topic": "CFK 스팀 겨울 할인 시작",
+  "앤트로픽 주가": {
+   "why": "오라클의 대출자 정체와 관련해 앤스로픽이 언급되었대요.",
+   "topic": "앤스로픽 대출자 미스터리",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
+   "sec": "경제",
    "sec2": [
-    "생활"
+    "IT"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "video game sale"
+    "q": "corporate finance graph"
    },
-   "img": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/16/1639329817161928135_f9cea437-f428-41fa-85bf-5a6021dc517c_tmp_434380_thumb.jpg",
-   "imgs": "디스이즈게임",
-   "imgu": "https://www.thisisgame.com/articles/434380",
-   "story": "씨에프케이가 스팀과 닌텐도 스위치 플랫폼에서 최대 80% 할인하는 겨울 프로모션을 시작했어요. 스위치 행사는 12월 17일부터, 스팀 행사는 12월 18일부터 진행돼요. 정령의 기사단과 식혼도 등 다양한 게임을 합리적인 가격에 만날 수 있어요.",
+   "img": "https://img.hankyung.com/photo/202612/01.46777280.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612176657i",
+   "story": "앤트로픽 주가가 개발 중단 소송과 첫 대규모 락업 해제 속에서도 상장 후 최고가를 경신했어요. 대규모 AI 인프라 투자 자금 조달을 추진 중인 소식이 전해지면서 강세를 보였어요. 향후 클로드 성장성과 투자비 부담에 시장의 관심이 쏠리고 있어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/VIDEO_GAMES_SALES.svg",
-    "s": "https://api.openverse.org/v1/images/c5142917-f33a-485f-8dad-66100e0e7d0a/thumb/?format=json",
-    "by": "Impro Studio, Snipers Design, sketchify",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=141114897"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkL0zPCFGl_ctsdCdjIJ4Enkh6quyFICr7D7bWQySd0eITtKQb2FD3S0d-KeU"
-  },
-  "연구": {
-   "why": "ETRI가 국가연구개발 우수 성과에 8년 연속으로 가장 많이 선정되었대요.",
-   "topic": "국가연구개발 우수성과 선정",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "scientific research laboratory"
-   },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217140100063_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217140100063",
-   "story": "과학기술정보통신부가 발표한 2026년 국가연구개발 우수성과 100선에서 정보 분야 성과 등이 선정됐어요. 누리호 4차 발사 성공과 항암제 피하주사 제형변경 기술 등이 포함됐어요. 앞으로 정부주도 임상연구 현장 점검 등이 진행될 예정이에요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7208/6946913449_e8ac6ff7d7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f1643914-5cfb-4742-ba74-dd7d4934643b/thumb/?format=json",
-    "by": "umseas",
+    "u": "https://live.staticflickr.com/2015/2078518804_6b5e035269_b.jpg",
+    "s": "https://api.openverse.org/v1/images/eafc70e9-c896-4a48-97e8-20037b7c2f7c/thumb/?format=json",
+    "by": "Manitoba Historical Maps",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/26835854@N07/6946913449"
+    "src": "https://www.flickr.com/photos/11496488@N07/2078518804"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2gglXsbyfkjfKheFJ3hQNkl65B36SA27f3PeBTMOe31TM93SZQcj8htIEYVY"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRak9_IDcq7RdeFOb8jQvjvoeG89cFIj2nSRmP1IfxIj4-Sutnxfz_OO_yjnvs"
+  },
+  "대진연": {
+   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
+   "topic": "대진연 조희대 탄핵 촉구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "protest sign"
+   },
+   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
+   "story": "대진연의 조희대 탄핵 찬성 시국선언에 동일 인물이 계속 등장해 논란이 일었어요. 진보 성향 시민단체들은 조희대 대법원장 탄핵을 촉구하며 기자회견을 열었어요. 대학가 시국선언과 관련해 대진연의 정체와 토론 방해를 지적하는 목소리가 나왔어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
+    "by": "Beyond Coal and Gas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
   }
  },
  "recent": [
@@ -15552,34 +15605,6 @@
    "at": "2026-12-15 06:01",
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "조현아",
-   "news": [
-    {
-     "t": "\"조현아 맞아?\" 위고비 요요 후 17㎏ 감량, 긴생머리까지 '청순'",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/14/2026121410480845694",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzaE2Ib7whxDhgNRgolgk4E_noPQp0nKgxM0RJbiC3mla6PPIBPgZD9naRRcw"
-    },
-    {
-     "t": "'위고비 요요 극복' 조현아, 17kg 빼고 리즈 경신…긴 머리 휘날리며 '물오른 미모'",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/14/G42GEZRVGE4DCMTBMU2WINBQGA/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-GMWQuURpUM-XhJYAlSd-zeOLOOKJeonVxB23NW0WNuFqMgrPXEsajL--teo"
-    },
-    {
-     "t": "조현아, 맞아?…17㎏ 감량 후 확 달라진 얼굴",
-     "u": "https://www.newsis.com/view/NISX20261214_0003907171",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjTL8uBRlWG5EkLZKkPJwhPsC2kfS6D4Hdk2KUDn7XWJAYFuwXA4-7Gc0y9nI"
-    }
-   ],
-   "at": "2026-12-15 05:46",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ]
   },
   {
    "kw": "기예르모 에레디 아",
@@ -25861,7 +25886,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAlj3RQqj_yRbgBoWTKXpiuU2Pvddv5qSQsUkP_zy-iBzgTB8BIDg0NrdeDck"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "연예",
    "sec2": []
   },
@@ -25887,7 +25912,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ-PAQXBOhrcgiLAw3ccnWfZwuF9NSEHguVduofhpDTG7aJf8CKDu_h-wOFk"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -25915,7 +25940,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKEyvV8e-S3KTI_gMPmZI8jntDXqW6xoJIWpQ-bmfCRWZyFVVSckeGuKK-xs"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -25943,7 +25968,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpP8OIQJNWwAX6kpTmpCUZAtl2XIjhysCxmWkfUNfO8AUGe_RzZULWrkUUeV8"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "연예",
    "sec2": []
   },
@@ -26051,7 +26076,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGu0hZKE412-Hy0l5ZUS6JI95UeEjGU6je_7rJfrgbCcv_QGDpBJrA_embJfI"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -26107,7 +26132,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWI8kYphycZ1n8t1eCoGd4BBcPW6-ex4DQPgiEyMrQdpHQ4TW9df8n-V5Z0ZE"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -26135,7 +26160,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBX0iGlXW8l1GC2KoAd0ksysYNcL5zx0OdwFW5fF0rww_gPa_ctWr0rzofiMc"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "스포츠",
    "sec2": []
   },
@@ -26177,18 +26202,76 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX8gatt800-x1A8JUcB-rSkTrMe2laBBP05g_fLmOOhf8kaRHCYp-HruH7mD8"
     }
    ],
-   "at": "2026-12-18 05:46",
+   "at": "2026-12-18 05:58",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "앤트로픽 주가",
+   "news": [
+    {
+     "t": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
+     "u": "https://www.hankyung.com/article/202612176657i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRak9_IDcq7RdeFOb8jQvjvoeG89cFIj2nSRmP1IfxIj4-Sutnxfz_OO_yjnvs"
+    },
+    {
+     "t": "앤스로픽, 암홀딩스, 마이크로소프트",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "t": "더 세진 순환금융 들고 돌아온 젠슨 황... 외상 거래에 직접 대출까지",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/17/R2RRNU4DU5FTRKXDLHLVUV4THU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRE4khPDgjhmMiYNIyrhn5VWzrEfA7XIXyzEFTWm5Ut2fpH-YQd6ILc_jmyx4"
+    }
+   ],
+   "at": "2026-12-18 05:58",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-18 05:46",
+ "updated": "2026-12-18 05:58",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "앤트로픽 주가",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
+     "u": "https://www.hankyung.com/article/202612176657i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRak9_IDcq7RdeFOb8jQvjvoeG89cFIj2nSRmP1IfxIj4-Sutnxfz_OO_yjnvs"
+    },
+    {
+     "t": "앤스로픽, 암홀딩스, 마이크로소프트",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "t": "더 세진 순환금융 들고 돌아온 젠슨 황... 외상 거래에 직접 대출까지",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/17/R2RRNU4DU5FTRKXDLHLVUV4THU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRE4khPDgjhmMiYNIyrhn5VWzrEfA7XIXyzEFTWm5Ut2fpH-YQd6ILc_jmyx4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
   {
    "kw": "플리트우드 대 에버턴",
    "traffic": "500+",
@@ -26200,8 +26283,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX8gatt800-x1A8JUcB-rSkTrMe2laBBP05g_fLmOOhf8kaRHCYp-HruH7mD8"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -26235,7 +26318,7 @@
   },
   {
    "kw": "대진연",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "시민단체들, 조희대 탄핵 촉구‥\"무너진 사법 신뢰에 성찰 없어\"",
@@ -26316,8 +26399,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpP8OIQJNWwAX6kpTmpCUZAtl2XIjhysCxmWkfUNfO8AUGe_RzZULWrkUUeV8"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -26345,7 +26428,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -26375,7 +26458,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -26403,7 +26486,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -26411,7 +26494,7 @@
   },
   {
    "kw": "연구",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
@@ -26433,39 +26516,11 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "경제"
    ]
-  },
-  {
-   "kw": "노무현",
-   "traffic": "",
-   "news": [
-    {
-     "t": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
-     "u": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
-     "s": "뉴스토마토",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
-    },
-    {
-     "t": "천주교정의평화연대,\"노무현 계승은 오늘의 책임으로 입증해야\"",
-     "u": "http://www.todaysn.com/458319",
-     "s": "뉴스팟",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmLl3peayqQaAKP5guW4vmrsMVLTgE_Z_lHHxP3f291hZCi0OHTbuQfJzjZak"
-    },
-    {
-     "t": "【白雲漫評】 칼을 들기 전에 거울부터 보라",
-     "u": "https://www.c1news.kr/news/articleView.html?idxno=205991",
-     "s": "씨원뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3oTjr7Q7Nv3HzCMke7EvjrzEE-prKd1r6NFKZQFC-WGoIWJLU0AobPDwHj1k"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": []
   }
  ]
 }
