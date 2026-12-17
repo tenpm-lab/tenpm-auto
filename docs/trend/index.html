@@ -466,6 +466,12 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 #sfside li button:hover{background:#F4F4F7}#sfside li i{font-style:normal;width:18px;font-weight:900;color:#8A8AA3}#sfside li:nth-child(-n+3) i{color:#D92B57}
 }
 @media(max-width:1023px){#sfq,#sfnav,#sfside{display:none}}
+/* 12/17 사장님 "오른쪽에서 왼쪽으로 드래그하면 … 유행어 밈에서 보다가 키워드 열리게" → 쇼츠를 옆으로 밀면 옆 분류로 */
+#sfsw{position:fixed;left:50%;top:45%;z-index:60;transform:translate(-50%,-50%) scale(.9);opacity:0;background:rgba(14,13,26,.82);color:#fff;font-size:17px;font-weight:900;padding:12px 22px;border-radius:999px;pointer-events:none;transition:opacity .2s,transform .2s;white-space:nowrap}
+#sfsw.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.feed.swl{animation:sfswl .28s ease-out}.feed.swr{animation:sfswr .28s ease-out}
+@keyframes sfswl{from{transform:translateX(40px);opacity:.3}}@keyframes sfswr{from{transform:translateX(-40px);opacity:.3}}
+@media (prefers-reduced-motion:reduce){.feed.swl,.feed.swr{animation:none}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -1474,6 +1480,20 @@ function draw(i){if(innerWidth<1024)return;const x=SF[i];if(!x||!x.it)return;con
  side.scrollTop=0;if(!LIVE)setTimeout(()=>{if(SFCUR>=0){cur=null;draw(SFCUR)}},800)}
 const _p=sfPlay;sfPlay=function(i){_p(i);try{draw(i)}catch(e){}};
 addEventListener('resize',()=>{if(innerWidth>=1024&&SFCUR>=0){cur=null;draw(SFCUR)}});
+})();
+</script>
+<script>
+(function(){const f=document.getElementById('feed');if(!f)return;let x0=null,y0=0,t0=0;
+const tip=document.createElement('div');tip.id='sfsw';document.body.appendChild(tip);let tt=0;
+f.addEventListener('touchstart',e=>{if(e.touches.length!==1||f.classList.contains('lock')||e.target.closest('.pn')){x0=null;return}x0=e.touches[0].clientX;y0=e.touches[0].clientY;t0=Date.now()},{passive:true});
+f.addEventListener('touchend',e=>{if(x0===null)return;const t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+ if(Math.abs(dx)<60||Math.abs(dx)<Math.abs(dy)*1.5||Date.now()-t0>800)return;
+ const bs=[...document.querySelectorAll('#sfc button[data-k]')];const i=bs.findIndex(b=>b.getAttribute('aria-selected')==='true');if(i<0)return;
+ const j=dx<0?i+1:i-1;if(j<0||j>=bs.length)return;
+ bs[j].click();bs[j].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+ const ff=document.getElementById('feed');if(ff){ff.classList.remove('swl','swr');void ff.offsetWidth;ff.classList.add(dx<0?'swl':'swr')}
+ tip.textContent=(dx<0?'':'← ')+bs[j].textContent+(dx<0?' →':'');tip.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>tip.classList.remove('on'),900);
+ try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'shorts-swipe',title:'쇼츠 옆으로 밀기',event:true})}catch(e){}},{passive:true});
 })();
 </script>
 </body>
