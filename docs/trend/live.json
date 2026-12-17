@@ -4,7 +4,7 @@
   {
    "kw": "노무현",
    "first": "00:01",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -258,7 +258,7 @@
   {
    "kw": "연구",
    "first": "00:16",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -288,7 +288,7 @@
   {
    "kw": "압구정동",
    "first": "00:16",
-   "last": "01:01",
+   "last": "01:16",
    "best": 2,
    "news": [
     {
@@ -318,7 +318,7 @@
   {
    "kw": "편의점",
    "first": "00:16",
-   "last": "01:01",
+   "last": "01:16",
    "best": 3,
    "news": [
     {
@@ -348,7 +348,7 @@
   {
    "kw": "김우석",
    "first": "00:46",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -376,26 +376,26 @@
   {
    "kw": "마이크론 실적발표",
    "first": "00:46",
-   "last": "01:01",
+   "last": "01:16",
    "best": 2,
    "news": [
     {
-     "t": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04933126645679504",
+     "t": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852619",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt3xKwtlP4yvrrbFWFAJQeziGG6umyuH8V7TAzmyvfGAgpbK4IwB8Y1-xGylk"
+    },
+    {
+     "t": "마이크론, 모더나, 머크, 엔비디아,",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
      "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     },
     {
      "t": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
      "u": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
      "s": "네이버 프리미엄콘텐츠",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ-PAQXBOhrcgiLAw3ccnWfZwuF9NSEHguVduofhpDTG7aJf8CKDu_h-wOFk"
-    },
-    {
-     "t": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대",
-     "u": "https://www.news1.kr/industry/general-industry/6388963",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfkWbUykr1kWb7gFTfoHWavRXZ4N-CYFaxy3RKWOXI-_6f0iNWvnOAKBVIVAo"
     }
    ],
    "sec": "경제",
@@ -406,7 +406,7 @@
   {
    "kw": "혼인",
    "first": "01:01",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -432,41 +432,67 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "설운도",
+   "first": "01:16",
+   "last": "01:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "제2의 임영웅 찾기 다시 시작…'미스터트롯4' 론칭에 트롯계 촉각",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
+    },
+    {
+     "t": "'설운도子' 이승현, 아버지 혹평 딛고 올하트 눈물…'미트4' 도전",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6390820",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXNbcAJVJy-hcO8sXE7kQjLg3j-6Lw1YN--_Q3nmoqUIpjWHSMmrj2qmuWWME"
+    },
+    {
+     "t": "\"삼촌이 응원해\" 장성규, '미스터트롯4' 7살 박차오름 출연에 아빠 마음",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/G4ZTMNJXMVSDENRYME3TAOBSGQ/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "모더나 주가",
+   "first": "01:16",
+   "last": "01:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "t": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+     "u": "https://kr.investing.com/news/stock-market-news/article-2213273",
+     "s": "Investing.com 한국어",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLwrZMqZWUlmBrIs9i_YYdzzoy03NgEVav4611iWbx_aukORtyvLOn5HRk0Hk"
+    },
+    {
+     "t": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
+     "u": "https://www.sedaily.com/article/20128214",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbHq0sOJPatkpVLiqVn4M9wlvJb71ZDENNfrXhKaEbJUU8PK_Yat6T6GSYv4"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "제레미 비슬리": {
-   "why": "롯데가 10승 듀오 비슬리와 로드리게스 재계약을 확정해 내년 시즌 외국인 구성을 완료했대요.",
-   "topic": "제레미 비슬리 롯데 재계약",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211104500007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261211104500007",
-   "story": "프로야구 롯데 자이언츠가 엘빈 로드리게스, 제레미 비슬리와 재계약했어요. 두 선수는 올 시즌 20승을 합작하며 팀의 원투펀치로 활약했어요. 이번 재계약으로 롯데는 2027시즌 외국인 선수 구성을 모두 마쳤어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBuO9vFZ-iU0qRGwA9OJaDILdrklcuN6iNgfUzSrWbTDkKpbQ-Q5krVwUYi9U"
-  },
-  "경기남부경찰청": {
-   "why": "경기남부경찰청이 연말연시를 맞아 유흥업소 불법영업 특별단속에 나섰대요.",
-   "topic": "경기남부청 유흥업소 단속",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://img.khan.co.kr/news/2026/12/11/news-p.v1.20260908.f8b7f93560254c9f97b34b0c1337898c_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612111057001",
-   "story": "경기남부경찰청이 연말연시를 맞아 유흥업소 밀집 지역을 대상으로 불법영업 특별단속에 나섰어요. 이번 단속은 각종 모임과 송년회 등으로 불법행위 발생 가능성이 커짐에 따라 추진되었어요. 단속 기간은 내년 1월 31일까지 약 2개월간 이어질 예정이에요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEaBlAeA1HTS9ulWYWRosFw7jLcuShWhJzazxrYHRhFip24k3i5HKcKdS66m0"
-  },
   "약수역": {
    "why": "서울 약수역 인근에서 승용차 돌진 사고가 발생해 2명이 사망하고 1명이 부상당했대요.",
    "topic": "약수역 승용차 돌진 사고",
@@ -14468,35 +14494,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdWqTUygrujZmPvUrtU8FajDB3lmCM7KxzUoIlWB7wV1eU_G97FLnUf60p0NY"
   },
-  "김우석": {
-   "why": "배우 김우석과 강나언이 공개 열애 2년 만에 결별했다고 해요.",
-   "topic": "김우석 강나언 결별",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "broken heart sad couple"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.27186b6dd5c04cd8934d4b1f24efbf90_R.jpeg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/hot-issues/12236580",
-   "story": "가수 겸 배우 김우석과 배우 강나언이 공개 열애 2년 만에 연인 관계를 정리했어요. 17일 김우석의 소속사는 두 사람이 최근 결별한 것이 맞다고 밝혔어요. 두 사람은 서로를 응원하는 좋은 동료로 남기로 했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8384/28512360073_f17f80f386_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7dba51b9-8594-44d3-ae7c-54718fb55cb7/thumb/?format=json",
-    "by": "Jangra Works",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/46488122@N05/28512360073"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkPaBBk86yf6Nl0O9ApRpABagvpRDFhETfCqY1NcijuOmGvpa5HzYbmf84prY"
-  },
   "정동원": {
    "why": "군 복무 중인 정동원이 팬들을 위한 크리스마스 선물로 영화를 특별 상영한대요.",
    "topic": "정동원 영화 성탄총동원 상영",
@@ -14525,159 +14522,6 @@
     "src": "https://www.rawpixel.com/image/5925275/photo-image-light-public-domain-red"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR8xg-KlA9IUVz_Ld-HuwuLUxlNLTC_CjuxRzOW4Jov4Lr1eaLZOPFH6-1fCY"
-  },
-  "편의점": {
-   "why": "방한객 2천만 명을 넘으며 외국인 고객의 편의점 매출이 50% 이상 증가했대요.",
-   "topic": "외국인 한국 편의점 이용",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "convenience store interior"
-   },
-   "img": "https://img4.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112204610001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261214047700030",
-   "story": "방한 외국인 관광객이 증가하면서 올해 편의점 CU의 외국인 매출이 전년 대비 50.3% 늘어났어요. 외국인 결제 건수는 4000만 건을 돌파하며 역대 최대를 기록했어요. 국가별 매출 비중은 중국이 27.2%로 가장 높았어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Donegal_Town_-_The_Diamond_-_Foody%27s_Delicatessen_-_Convenience_Store_Interior_-_geograph.org.uk_-_3740512.jpg",
-    "s": "https://api.openverse.org/v1/images/257c3ccb-946b-4abb-92f5-7672f6142fa2/thumb/?format=json",
-    "by": "Joseph Mischyshyn",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=122451266"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBkotxsER_W82s_bR_ZcnSPQRO7tig1VtIidWFZ2e2jSAV0iiWT-1NXash1U"
-  },
-  "연구": {
-   "why": "ETRI가 국가연구개발 우수 성과에 8년 연속으로 가장 많이 선정되었대요.",
-   "topic": "국가연구개발 우수성과 선정",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "scientific research laboratory"
-   },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217140100063_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217140100063",
-   "story": "과학기술정보통신부가 발표한 2026년 국가연구개발 우수성과 100선에서 정보 분야 성과 등이 선정됐어요. 누리호 4차 발사 성공과 항암제 피하주사 제형변경 기술 등이 포함됐어요. 앞으로 정부주도 임상연구 현장 점검 등이 진행될 예정이에요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7208/6946913449_e8ac6ff7d7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f1643914-5cfb-4742-ba74-dd7d4934643b/thumb/?format=json",
-    "by": "umseas",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/26835854@N07/6946913449"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2gglXsbyfkjfKheFJ3hQNkl65B36SA27f3PeBTMOe31TM93SZQcj8htIEYVY"
-  },
-  "압구정동": {
-   "why": "112억 원이 넘던 압구정 아파트 가격이 떨어지며 5개월 만에 변화가 생겼대요.",
-   "topic": "압구정 아파트 하락세",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury apartment building"
-   },
-   "img": "https://img.hankyung.com/photo/202612/01.41579739.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121770241",
-   "story": "112억 원이 넘던 압구정 아파트 가격 등이 떨어지며 5개월 만에 변화가 나타났어요. 압구정동 한양4는 84억 원에 거래되었어요. 강남발 집값 하락세가 어디까지 이어질지 주목돼요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/25/Moscow_-_2025_-_Luxury_apartments%2C_Building_on_Kotelnicheskaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/4f9b5f7d-be25-4863-8533-f19523fc89a3/thumb/?format=json",
-    "by": "Юрий Д.К.",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=180879929"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjl41NpNaPNOMQIyZ8NEpQ4ZTXy24izqGH3YtrAe9HWXbUKUBitHjN3mnI5Tc"
-  },
-  "혼인": {
-   "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
-   "topic": "혼인지원금 최대 100만원 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding license certificate"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580514.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261217580518",
-   "story": "내년부터 혼인신고를 한 부부는 연령과 소득, 과거 혼인 이력에 관계없이 최대 100만 원의 혼인지원금을 받게 돼요. 전남광주통합특별시는 결혼 초기 경제적 부담을 완화하기 위해 이 사업을 도입한다고 밝혔어요. 신랑과 신부에게 각각 50만 원씩 지급될 예정이에요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ethel_Mary_Urquhart_%281887-1916%29_with_bridesmaids_-_Flickr_-_Blue_Mountains_Library%2C_Local_Studies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/a6ecb067-3914-4516-ae4c-71b6eedaa064/thumb/?format=json",
-    "by": "Blue Mountains Library, Local Studies fr",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=201826591"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
-  },
-  "노무현": {
-   "why": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했대요.",
-   "topic": "정동영 노무현 탈당 고백",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "political conference podium"
-   },
-   "img": "https://image.newstomato.com/newsimg/2026/12/17/1324552/attach.jpg?v=202612171702",
-   "imgs": "뉴스토마토",
-   "imgu": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
-   "story": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했어요. 곽상언 의원은 조희대 대법원장 탄핵에 찬성한 의원들이 정치적 책임을 져야 한다고 밝혔어요. 20년 이어진 악연 끝에 중수청법이 국회 본회의를 통과했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7229/7403735392_f347ceebf8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3b252937-c638-4424-8741-e7e80af55b75/thumb/?format=json",
-    "by": "www.audio-luci-store.it",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65304769@N05/7403735392"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
   },
   "스타필드 빌리지 청주": {
    "why": "충청권 첫 스타필드인 스타필드 빌리지 청주가 오는 18일에 개점한대요.",
@@ -14710,6 +14554,188 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYCzpCPsIHTtYnNG2RRuBwekRauswd6uWLrcPuvF5sY8asSeqPaRZ9UMHSOXE"
   },
+  "모더나 주가": {
+   "why": "모더나가 맞춤형 mRNA 암 백신 방광암 임상 2상에서 성과를 내어 주가가 급등했대요.",
+   "topic": "모더나 주가 급등",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://marketin.edaily.co.kr/_next/static/media/marketin02_thumb_400x226.c6833b9d.png",
+   "imgs": "마켓인",
+   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
+   "story": "모더나가 맞춤형 mRNA 암 백신 방광암 임상 2상에서 성과를 냈어요. 이 소식에 힘입어 개장 전 거래에서 주가가 급등했어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+  },
+  "편의점": {
+   "why": "방한객 2천만 명을 넘으며 외국인 고객의 편의점 매출이 50% 이상 증가했대요.",
+   "topic": "외국인 한국 편의점 이용",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "convenience store interior"
+   },
+   "img": "https://img4.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112204610001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261214047700030",
+   "story": "방한 외국인 관광객이 증가하면서 올해 편의점 CU의 외국인 매출이 전년 대비 50.3% 늘어났어요. 외국인 결제 건수는 4000만 건을 돌파하며 역대 최대를 기록했어요. 국가별 매출 비중은 중국이 27.2%로 가장 높았어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Donegal_Town_-_The_Diamond_-_Foody%27s_Delicatessen_-_Convenience_Store_Interior_-_geograph.org.uk_-_3740512.jpg",
+    "s": "https://api.openverse.org/v1/images/257c3ccb-946b-4abb-92f5-7672f6142fa2/thumb/?format=json",
+    "by": "Joseph Mischyshyn",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=122451266"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBkotxsER_W82s_bR_ZcnSPQRO7tig1VtIidWFZ2e2jSAV0iiWT-1NXash1U"
+  },
+  "혼인": {
+   "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
+   "topic": "혼인지원금 최대 100만원 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding license certificate"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580514.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261217580518",
+   "story": "내년부터 혼인신고를 한 부부는 연령과 소득, 과거 혼인 이력에 관계없이 최대 100만 원의 혼인지원금을 받게 돼요. 전남광주통합특별시는 결혼 초기 경제적 부담을 완화하기 위해 이 사업을 도입한다고 밝혔어요. 신랑과 신부에게 각각 50만 원씩 지급될 예정이에요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ethel_Mary_Urquhart_%281887-1916%29_with_bridesmaids_-_Flickr_-_Blue_Mountains_Library%2C_Local_Studies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/a6ecb067-3914-4516-ae4c-71b6eedaa064/thumb/?format=json",
+    "by": "Blue Mountains Library, Local Studies fr",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=201826591"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
+  },
+  "설운도": {
+   "why": "설운도의 아들 이승현이 아버지의 혹평을 딛고 미스터트롯4에 도전했대요.",
+   "topic": "설운도 아들 미트4 도전",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trot singer stage"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002094800219901.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+   "story": "설운도의 아들 이승현이 미스터트롯4에 도전했어요. 아버지의 혹평을 딛고 나와 올하트를 받고 눈물을 흘렸대요. 미스터트롯4는 17일에 첫 방송되었어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5056/5503411757_fcfdb34bac_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e78c5f49-fd9e-4d1d-80a1-3f18f78ee596/thumb/?format=json",
+    "by": "Gn!pGnop",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/59079676@N05/5503411757"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
+  },
+  "연구": {
+   "why": "ETRI가 국가연구개발 우수 성과에 8년 연속으로 가장 많이 선정되었대요.",
+   "topic": "국가연구개발 우수성과 선정",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "scientific research laboratory"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217140100063_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217140100063",
+   "story": "과학기술정보통신부가 발표한 2026년 국가연구개발 우수성과 100선에서 정보 분야 성과 등이 선정됐어요. 누리호 4차 발사 성공과 항암제 피하주사 제형변경 기술 등이 포함됐어요. 앞으로 정부주도 임상연구 현장 점검 등이 진행될 예정이에요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7208/6946913449_e8ac6ff7d7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f1643914-5cfb-4742-ba74-dd7d4934643b/thumb/?format=json",
+    "by": "umseas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/26835854@N07/6946913449"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2gglXsbyfkjfKheFJ3hQNkl65B36SA27f3PeBTMOe31TM93SZQcj8htIEYVY"
+  },
+  "김우석": {
+   "why": "배우 김우석과 강나언이 공개 열애 2년 만에 결별했다고 해요.",
+   "topic": "김우석 강나언 결별",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "broken heart sad couple"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.27186b6dd5c04cd8934d4b1f24efbf90_R.jpeg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/hot-issues/12236580",
+   "story": "가수 겸 배우 김우석과 배우 강나언이 공개 열애 2년 만에 연인 관계를 정리했어요. 17일 김우석의 소속사는 두 사람이 최근 결별한 것이 맞다고 밝혔어요. 두 사람은 서로를 응원하는 좋은 동료로 남기로 했어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8384/28512360073_f17f80f386_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7dba51b9-8594-44d3-ae7c-54718fb55cb7/thumb/?format=json",
+    "by": "Jangra Works",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/46488122@N05/28512360073"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkPaBBk86yf6Nl0O9ApRpABagvpRDFhETfCqY1NcijuOmGvpa5HzYbmf84prY"
+  },
   "마이크론 실적발표": {
    "why": "메모리 풍향계인 마이크론의 실적 발표를 앞두고 고점론 시험대에 올랐대요.",
    "topic": "마이크론 실적발표 앞둬",
@@ -14740,6 +14766,66 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+  },
+  "노무현": {
+   "why": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했대요.",
+   "topic": "정동영 노무현 탈당 고백",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "political conference podium"
+   },
+   "img": "https://image.newstomato.com/newsimg/2026/12/17/1324552/attach.jpg?v=202612171702",
+   "imgs": "뉴스토마토",
+   "imgu": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
+   "story": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했어요. 곽상언 의원은 조희대 대법원장 탄핵에 찬성한 의원들이 정치적 책임을 져야 한다고 밝혔어요. 20년 이어진 악연 끝에 중수청법이 국회 본회의를 통과했어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7229/7403735392_f347ceebf8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3b252937-c638-4424-8741-e7e80af55b75/thumb/?format=json",
+    "by": "www.audio-luci-store.it",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65304769@N05/7403735392"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
+  },
+  "압구정동": {
+   "why": "112억 원이 넘던 압구정 아파트 가격이 떨어지며 5개월 만에 변화가 생겼대요.",
+   "topic": "압구정 아파트 하락세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "luxury apartment building"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.41579739.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121770241",
+   "story": "112억 원이 넘던 압구정 아파트 가격 등이 떨어지며 5개월 만에 변화가 나타났어요. 압구정동 한양4는 84억 원에 거래되었어요. 강남발 집값 하락세가 어디까지 이어질지 주목돼요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/25/Moscow_-_2025_-_Luxury_apartments%2C_Building_on_Kotelnicheskaya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/4f9b5f7d-be25-4863-8533-f19523fc89a3/thumb/?format=json",
+    "by": "Юрий Д.К.",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=180879929"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjl41NpNaPNOMQIyZ8NEpQ4ZTXy24izqGH3YtrAe9HWXbUKUBitHjN3mnI5Tc"
   }
  },
  "recent": [
@@ -25474,7 +25560,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3oTjr7Q7Nv3HzCMke7EvjrzEE-prKd1r6NFKZQFC-WGoIWJLU0AobPDwHj1k"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "정치",
    "sec2": []
   },
@@ -25500,7 +25586,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7hFkgs-zLxH4eAKDaOrAbzfb79K5Guim30Ne_AxA-3wfAh78CqlgxYzAbwiI"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -25528,7 +25614,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXZplWEicPlxiddHHx_ruf0A5dvHjLMHHfI7KomSrl8M1JWrxBCB7wrm8_iw"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -25556,7 +25642,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBvNqlcDSPlpV-jhazbDnBjy322Rik3tyULz3caPUQm_9APCF_iIgxoeMor4g"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -25584,7 +25670,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAlj3RQqj_yRbgBoWTKXpiuU2Pvddv5qSQsUkP_zy-iBzgTB8BIDg0NrdeDck"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "연예",
    "sec2": []
   },
@@ -25592,25 +25678,25 @@
    "kw": "마이크론 실적발표",
    "news": [
     {
-     "t": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04933126645679504",
+     "t": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852619",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt3xKwtlP4yvrrbFWFAJQeziGG6umyuH8V7TAzmyvfGAgpbK4IwB8Y1-xGylk"
+    },
+    {
+     "t": "마이크론, 모더나, 머크, 엔비디아,",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
      "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     },
     {
      "t": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
      "u": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
      "s": "네이버 프리미엄콘텐츠",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ-PAQXBOhrcgiLAw3ccnWfZwuF9NSEHguVduofhpDTG7aJf8CKDu_h-wOFk"
-    },
-    {
-     "t": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대",
-     "u": "https://www.news1.kr/industry/general-industry/6388963",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfkWbUykr1kWb7gFTfoHWavRXZ4N-CYFaxy3RKWOXI-_6f0iNWvnOAKBVIVAo"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -25638,20 +25724,132 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjYiDZcfMJhg9b9LnOxguESQKbcL2u_IPa-2xkX5HIeZuVidBiulg-5qte9P4"
     }
    ],
-   "at": "2026-12-18 01:01",
+   "at": "2026-12-18 01:16",
    "sec": "사회",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "설운도",
+   "news": [
+    {
+     "t": "제2의 임영웅 찾기 다시 시작…'미스터트롯4' 론칭에 트롯계 촉각",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
+    },
+    {
+     "t": "'설운도子' 이승현, 아버지 혹평 딛고 올하트 눈물…'미트4' 도전",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6390820",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXNbcAJVJy-hcO8sXE7kQjLg3j-6Lw1YN--_Q3nmoqUIpjWHSMmrj2qmuWWME"
+    },
+    {
+     "t": "\"삼촌이 응원해\" 장성규, '미스터트롯4' 7살 박차오름 출연에 아빠 마음",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/G4ZTMNJXMVSDENRYME3TAOBSGQ/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    }
+   ],
+   "at": "2026-12-18 01:16",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "모더나 주가",
+   "news": [
+    {
+     "t": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "t": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+     "u": "https://kr.investing.com/news/stock-market-news/article-2213273",
+     "s": "Investing.com 한국어",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLwrZMqZWUlmBrIs9i_YYdzzoy03NgEVav4611iWbx_aukORtyvLOn5HRk0Hk"
+    },
+    {
+     "t": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
+     "u": "https://www.sedaily.com/article/20128214",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbHq0sOJPatkpVLiqVn4M9wlvJb71ZDENNfrXhKaEbJUU8PK_Yat6T6GSYv4"
+    }
+   ],
+   "at": "2026-12-18 01:16",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-18 01:01",
+ "updated": "2026-12-18 01:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "설운도",
+   "traffic": "10000+",
+   "news": [
+    {
+     "t": "제2의 임영웅 찾기 다시 시작…'미스터트롯4' 론칭에 트롯계 촉각",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
+    },
+    {
+     "t": "'설운도子' 이승현, 아버지 혹평 딛고 올하트 눈물…'미트4' 도전",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6390820",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXNbcAJVJy-hcO8sXE7kQjLg3j-6Lw1YN--_Q3nmoqUIpjWHSMmrj2qmuWWME"
+    },
+    {
+     "t": "\"삼촌이 응원해\" 장성규, '미스터트롯4' 7살 박차오름 출연에 아빠 마음",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/G4ZTMNJXMVSDENRYME3TAOBSGQ/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "모더나 주가",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+    },
+    {
+     "t": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+     "u": "https://kr.investing.com/news/stock-market-news/article-2213273",
+     "s": "Investing.com 한국어",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLwrZMqZWUlmBrIs9i_YYdzzoy03NgEVav4611iWbx_aukORtyvLOn5HRk0Hk"
+    },
+    {
+     "t": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
+     "u": "https://www.sedaily.com/article/20128214",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbHq0sOJPatkpVLiqVn4M9wlvJb71ZDENNfrXhKaEbJUU8PK_Yat6T6GSYv4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
   {
    "kw": "혼인",
    "traffic": "100+",
@@ -25675,8 +25873,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjYiDZcfMJhg9b9LnOxguESQKbcL2u_IPa-2xkX5HIeZuVidBiulg-5qte9P4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -25706,7 +25904,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -25715,26 +25913,26 @@
    "traffic": "100+",
    "news": [
     {
-     "t": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04933126645679504",
+     "t": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852619",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt3xKwtlP4yvrrbFWFAJQeziGG6umyuH8V7TAzmyvfGAgpbK4IwB8Y1-xGylk"
+    },
+    {
+     "t": "마이크론, 모더나, 머크, 엔비디아,",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
      "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     },
     {
      "t": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
      "u": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
      "s": "네이버 프리미엄콘텐츠",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ-PAQXBOhrcgiLAw3ccnWfZwuF9NSEHguVduofhpDTG7aJf8CKDu_h-wOFk"
-    },
-    {
-     "t": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대",
-     "u": "https://www.news1.kr/industry/general-industry/6388963",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfkWbUykr1kWb7gFTfoHWavRXZ4N-CYFaxy3RKWOXI-_6f0iNWvnOAKBVIVAo"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -25764,7 +25962,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -25794,7 +25992,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -25802,7 +26000,7 @@
   },
   {
    "kw": "편의점",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
@@ -25824,7 +26022,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -25854,13 +26052,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "정치",
    "sec2": []
   },
   {
    "kw": "스타필드 빌리지 청주",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "충청권 첫 스타필드, 18일 청주 엔포드호텔서 개장",
@@ -25882,69 +26080,10 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "생활"
-   ]
-  },
-  {
-   "kw": "정동원",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "정동원 극장가로… 군 복무 공백 달랜다",
-     "u": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087274",
-     "s": "뉴스클레임",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR8xg-KlA9IUVz_Ld-HuwuLUxlNLTC_CjuxRzOW4Jov4Lr1eaLZOPFH6-1fCY"
-    },
-    {
-     "t": "'정동원 성탄총동원 더 무비' 우주총동원과 2년 만의 재회! 12월 24일 크리스마스 이브 특별 상영",
-     "u": "https://www.newsinstar.com/news/article.html?no=84605",
-     "s": "뉴스인스타",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUo5J16W7CIrkloF6ZOIbXKXIkITtxEVSs1ba1S5IcxNVZDflp7P9I1eDcX6M"
-    },
-    {
-     "t": "영화사그램, 정동원 성탄총동원 더 무비 24일 특별 상영",
-     "u": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895075",
-     "s": "한스경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwIF7wO50nJOVs5Jz_DXnR8ULyj35Al-irHHtCfUswP2IBj38c_CVXSIrhOMo"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "수익률",
-   "traffic": "",
-   "news": [
-    {
-     "t": "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A - 전체 | 카드/한컷 | 멀티미디어",
-     "u": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978174&pWise=sub&pWiseSub=R3",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdWqTUygrujZmPvUrtU8FajDB3lmCM7KxzUoIlWB7wV1eU_G97FLnUf60p0NY"
-    },
-    {
-     "t": "201조 미래대응기금 출범…여유자금 65% 국내 투자",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912894",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNQLBSztYSIvPIR1gZvs-1_oX6q4rffkjliyi0okX_eS3F5fMCXLnDuaHlOFk"
-    },
-    {
-     "t": "반도체 세수 호황에 201조원 미래대응기금 출범…129조원 금융시장 운용",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852495",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2uB7ZQnYoveveK8m0gRMoiqxYaV9fzgqA5rxZOV3Z1gvC9stS_mOv2byyV9Q"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "사회"
    ]
   }
  ]

@@ -5,7 +5,7 @@
 "kw": "노무현",
 "best": 1,
 "first": "00:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "정치",
 "why": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했대요.",
 "ev": "",
@@ -30,7 +30,7 @@
 "kw": "연구",
 "best": 1,
 "first": "00:16",
-"last": "01:01",
+"last": "01:16",
 "sec": "IT",
 "why": "ETRI가 국가연구개발 우수 성과에 8년 연속으로 가장 많이 선정되었대요.",
 "ev": "",
@@ -49,7 +49,7 @@
 "kw": "김우석",
 "best": 1,
 "first": "00:46",
-"last": "01:01",
+"last": "01:16",
 "sec": "연예",
 "why": "배우 김우석과 강나언이 공개 열애 2년 만에 결별했다고 해요.",
 "ev": "",
@@ -74,7 +74,7 @@
 "kw": "혼인",
 "best": 1,
 "first": "01:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "사회",
 "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
 "ev": "발표",
@@ -92,6 +92,25 @@
 "u": "https://www.yna.co.kr/view/RPR20261216001400353",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKEyvV8e-S3KTI_gMPmZI8jntDXqW6xoJIWpQ-bmfCRWZyFVVSckeGuKK-xs"
+}
+]
+},
+{
+"kw": "설운도",
+"best": 1,
+"first": "01:16",
+"last": "01:16",
+"sec": "연예",
+"why": "설운도의 아들 이승현이 아버지의 혹평을 딛고 미스터트롯4에 도전했대요.",
+"ev": "",
+"topic": "설운도 아들 미트4 도전",
+"story": "설운도의 아들 이승현이 미스터트롯4에 도전했어요. 아버지의 혹평을 딛고 나와 올하트를 받고 눈물을 흘렸대요. 미스터트롯4는 17일에 첫 방송되었어요.",
+"news": [
+{
+"t": "'설운도子' 이승현, 아버지 혹평 딛고 올하트 눈물…'미트4' 도전",
+"u": "https://www.news1.kr/entertain/broadcast-tv/6390820",
+"s": "뉴스1",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXNbcAJVJy-hcO8sXE7kQjLg3j-6Lw1YN--_Q3nmoqUIpjWHSMmrj2qmuWWME"
 }
 ]
 },
@@ -130,7 +149,7 @@
 "kw": "압구정동",
 "best": 2,
 "first": "00:16",
-"last": "01:01",
+"last": "01:16",
 "sec": "경제",
 "why": "112억 원이 넘던 압구정 아파트 가격이 떨어지며 5개월 만에 변화가 생겼대요.",
 "ev": "",
@@ -161,7 +180,7 @@
 "kw": "마이크론 실적발표",
 "best": 2,
 "first": "00:46",
-"last": "01:01",
+"last": "01:16",
 "sec": "경제",
 "why": "메모리 풍향계인 마이크론의 실적 발표를 앞두고 고점론 시험대에 올랐대요.",
 "ev": "발표",
@@ -169,22 +188,53 @@
 "story": "미국 메모리 반도체 기업 마이크론 테크놀로지가 실적을 발표해요. 사상 최대 실적이 예상되면서 메모리 호황이 이어질지 관심이 쏠리고 있어요. 이번 실적은 반도체주 향방의 핵심 분수령이 될 것으로 보여요.",
 "news": [
 {
-"t": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
-"u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04933126645679504",
+"t": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+"u": "https://www.jemin.com/news/articleView.html?idxno=852619",
+"s": "제민일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQt3xKwtlP4yvrrbFWFAJQeziGG6umyuH8V7TAzmyvfGAgpbK4IwB8Y1-xGylk"
+},
+{
+"t": "마이크론, 모더나, 머크, 엔비디아,",
+"u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04828166645679504",
 "s": "마켓인",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
 },
 {
 "t": "마이크론 D-1, 먼저 볼 숫자는 다음 분기 674억 달러… 시나리오 세 칸과 하이닉스 반응 12번",
 "u": "https://contents.premium.naver.com/answerindata/answerindatalab/contents/261216190902124jz",
 "s": "네이버 프리미엄콘텐츠",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ-PAQXBOhrcgiLAw3ccnWfZwuF9NSEHguVduofhpDTG7aJf8CKDu_h-wOFk"
+}
+]
 },
 {
-"t": "마이크론 17일 실적 발표…사상 최대 실적 예고에 '고점론' 시험대",
-"u": "https://www.news1.kr/industry/general-industry/6388963",
-"s": "뉴스1",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfkWbUykr1kWb7gFTfoHWavRXZ4N-CYFaxy3RKWOXI-_6f0iNWvnOAKBVIVAo"
+"kw": "모더나 주가",
+"best": 2,
+"first": "01:16",
+"last": "01:16",
+"sec": "경제",
+"why": "모더나가 맞춤형 mRNA 암 백신 방광암 임상 2상에서 성과를 내어 주가가 급등했대요.",
+"ev": "큰돈",
+"topic": "모더나 주가 급등",
+"story": "모더나가 맞춤형 mRNA 암 백신 방광암 임상 2상에서 성과를 냈어요. 이 소식에 힘입어 개장 전 거래에서 주가가 급등했어요.",
+"news": [
+{
+"t": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
+"u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
+"s": "마켓인",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+},
+{
+"t": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
+"u": "https://kr.investing.com/news/stock-market-news/article-2213273",
+"s": "Investing.com 한국어",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLwrZMqZWUlmBrIs9i_YYdzzoy03NgEVav4611iWbx_aukORtyvLOn5HRk0Hk"
+},
+{
+"t": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
+"u": "https://www.sedaily.com/article/20128214",
+"s": "서울경제",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbHq0sOJPatkpVLiqVn4M9wlvJb71ZDENNfrXhKaEbJUU8PK_Yat6T6GSYv4"
 }
 ]
 },
@@ -223,7 +273,7 @@
 "kw": "편의점",
 "best": 3,
 "first": "00:16",
-"last": "01:01",
+"last": "01:16",
 "sec": "생활",
 "why": "방한객 2천만 명을 넘으며 외국인 고객의 편의점 매출이 50% 이상 증가했대요.",
 "ev": "",
