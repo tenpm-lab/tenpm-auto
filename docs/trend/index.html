@@ -498,6 +498,19 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 @media(max-width:1023px){
 body.sf .sfc button.ls{position:sticky;right:0;z-index:2;flex-shrink:0;margin-left:auto;display:inline-flex;align-items:center;gap:5px;background:var(--ink);color:#fff;border:0;border-style:solid;padding:6px 13px;font-size:14px;font-weight:800;box-shadow:-14px 0 12px -2px #fff}
 }
+/* 12/18 최신 목록·영상 사이 테스트 카드·소리 안내 1.6초 뒤 사라짐("시청에 방해돼") */
+.sv .mu.gone{opacity:0!important}
+.sfl2{list-style:none;margin:8px 0 0;padding:0}.sfl2 li button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;align-items:center;gap:12px;padding:11px 4px;border-bottom:1px solid #EFEFF4}
+.sfl2 i{font-style:normal;font-weight:900;color:#8A8AA3;width:22px;text-align:center;flex-shrink:0}.sfl2 span{flex:1;min-width:0}.sfl2 b{display:block;font-size:16px;font-weight:900}
+.sfl2 small{display:block;font-size:13px;color:#6b6b76;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}.sfl2 em{font-style:normal;font-size:12px;font-weight:800;color:#8A8AA3;background:#F1F1F4;border-radius:99px;padding:3px 8px;flex-shrink:0}
+.sfqz{align-items:center;background:#0E0D1A!important}
+.qzc{width:min(100%,calc((100dvh - var(--sft,190px))*.5625));height:100%;box-sizing:border-box;background:#FFE45C;color:#1B1A33;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:10px;padding:32px 26px}
+.qzc .qzb{background:#1B1A33;color:#FFE45C;font-size:13px;font-weight:900;padding:5px 12px;border-radius:99px}
+.qzc h2{margin:6px 0 0;font:400 44px/1.1 var(--display)}.qzc p{margin:0 0 14px;font-size:18px;font-weight:800}
+.qzc button{border:0;border-radius:99px;font:inherit;font-size:17px;font-weight:900;padding:15px 22px;cursor:pointer;width:100%}
+.qzc .y{background:#1B1A33;color:#fff}.qzc .n{background:#fff;color:#1B1A33;border:2px solid #1B1A33}
+.qzc small{margin-top:14px;font-size:13px;color:#5C4A00;font-weight:700;align-self:center}
+@media(min-width:1024px){.qzc{border-radius:22px}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -1243,7 +1256,7 @@ async function buildFeed(L){const box=$("#feed");if(!box)return;SFMODE="all";
   if(SFIO)SFIO.disconnect();SFCUR=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
   const nNew=SF.filter(x=>!x.seen).length,fs=SF.findIndex(x=>x.seen);
-  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`:"")+sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 순서가 새로 섞여요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`;
+  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`:"")+sfCard(x,i)+(i===5||(i>5&&(i-5)%14===0)?SFQZ():"")).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 순서가 새로 섞여요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`;
   box.scrollTop=0;
   if(!buildFeed.told&&nNew&&Object.keys(sfSeenM()).length){buildFeed.told=1;setTimeout(()=>toast(`안 본 영상 ${nNew}개`),800)}
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
@@ -1269,7 +1282,7 @@ async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
   box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize();requestAnimationFrame(sfFitAll)}
 function rkChips(){const box=$("#sfc");if(!box)return;const L=CATSET[SET]||["전체"],n={};D.forEach(i=>{if(inSet(i)&&eff(i)!=="fading"){const c=LBL(i);n[c]=(n[c]||0)+1}});
-  box.innerHTML=L.filter(k=>k==="전체"||n[k]||!D.length).map(k=>`<button role="tab" aria-selected="${k===RKCAT}" data-k="${esc(k)}">${esc(k)}</button>`).join("")+`<button class="ls" type="button" aria-label="목록으로 보기"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>목록</button>`;
+  box.innerHTML=L.filter(k=>k==="전체"||n[k]||!D.length).map(k=>`<button role="tab" aria-selected="${k===RKCAT}" data-k="${esc(k)}">${esc(k)}</button>`).join("")+LSB;
   box.querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{if(RKCAT===b.dataset.k)return;RKCAT=b.dataset.k;buildRank();sfSize();
     try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"rank-cat/"+SET+"/"+RKCAT,title:"순위 쇼츠 분류",event:true})}catch(e){}});
   box.querySelector(".ls").onclick=sfList}
@@ -1303,9 +1316,18 @@ const SFCATS=CATSET.rank.map(k=>[k,k]);
 let SFCAT="전체",SFALL=[];
 function sfCatOf(it){return LBL(it)}
 function sfCatOk(it){return SFCAT==="전체"||sfCatOf(it)===SFCAT}
+/* 12/18 사장님 "랭킹에만 목록으로 보는게 있는게 맞나? 최신탭은 필요 없으려나?" → 최신에도 '목록' (지금 분류 영상들을 한눈에, 누르면 그 영상으로) */
+const LSB=`<button class="ls" type="button" aria-label="목록으로 보기"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>목록</button>`;
+function sfList2(){const m=sfSeenM();const cat=(SFCATS.find(([k])=>k===SFCAT)||[,"전체"])[1];
+  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">최신 · ${esc(cat)} · ${SF.length}개</div><h3>목록으로 보기</h3><ol class="sfl2">${SF.map((x,i)=>`<li><button type="button" onclick="sfGo(${i})"><i>${i+1}</i><span><b>${esc(x.it.name)}</b><small>${esc(x.it.one||"")}</small></span>${m[x.it.id]?'<em>봤음</em>':''}</button></li>`).join("")}</ol>`);
+  try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-list",title:"최신 목록 열기",event:true})}catch(e){}}
+function sfGo(i){closeS();setTimeout(()=>{const el=document.querySelector(`#feed .sc[data-i="${i}"]`);if(el)el.scrollIntoView({block:"start"})},80)}
+/* 12/18 사장님 "요즘력 테스트는 요즘거 보다가 바로 풀어볼수 있는 위치에 있는게 좋을것 같은데" → 최신 영상 6개째 뒤, 그다음 14개마다 테스트 카드 */
+function SFQZ(){return `<div class="sc sfqz"><div class="qzc"><span class="qzb">잠깐!</span><h2>요즘력 테스트</h2><p>방금 넘긴 말들, 진짜 알아?</p><button type="button" class="y" onclick="sfQz('day')">오늘의 5문제 풀기</button><button type="button" class="n" onclick="sfQz('ten')">10문제 도전</button><small>아래로 넘기면 계속 영상</small></div></div>`}
+function sfQz(k){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-quiz/"+k,title:"쇼츠 중간 테스트",event:true})}catch(e){}k==="day"?dailyQuiz():quiz()}
 function sfChips(){const box=$("#sfc");if(!box)return;const n={};SFALL.forEach(x=>{const c=sfCatOf(x.it);n[c]=(n[c]||0)+1});
-  box.innerHTML=SFCATS.filter(([k])=>k==="전체"||n[k]).map(([k,l])=>`<button role="tab" aria-selected="${k===SFCAT}" data-k="${k}">${l}</button>`).join("");
-  box.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(SFCAT===b.dataset.k)return;SFCAT=b.dataset.k;buildFeed(SFALL);sfSize();
+  box.innerHTML=SFCATS.filter(([k])=>k==="전체"||n[k]).map(([k,l])=>`<button role="tab" aria-selected="${k===SFCAT}" data-k="${k}">${l}</button>`).join("")+LSB;
+  box.querySelector(".ls").onclick=sfList2;box.querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{if(SFCAT===b.dataset.k)return;SFCAT=b.dataset.k;buildFeed(SFALL);sfSize();
     try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-cat/"+SFCAT,title:"쇼츠 분류 "+SFCAT,event:true})}catch(e){}})}
 /* 12/16 사장님 "제목 부분이 몇줄씩 되면 약간 좀 그렇지 않을까" → 괄호 설명은 작은 줄로 빼고, 길이에 따라 글자 크기 줄임(최대 2줄) */
 function sfTitle(name){const m=name.match(/^(.*?)\s*\((.+)\)\s*$/);const main=(m?m[1]:name).trim()||name,sub=m?m[2]:"";
@@ -1523,7 +1545,7 @@ function draw(i){if(innerWidth<1024)return;const x=SF[i];if(!x||!x.it)return;con
  const src=(it.src||[]).map(s=>s.t).filter(Boolean).slice(0,3).join(', ');
  side.innerHTML=`<section class="cd"><span class="bdg">이게 뭔 뜻?</span><h2>${esc(it.name)}</h2>${it.org?`<p class="org">${esc(it.org)}</p>`:''}<p class="one">${esc(it.one||'')}</p>${it.body?`<p class="bd">${esc(it.body)}</p>`:it.why?`<p class="bd">${esc(it.why)}</p>`:''}${it.example?`<div class="ex"><span>이렇게 써요</span><q>${esc(it.example)}</q></div>`:''}${src?`<p class="src">출처 · ${esc(src)}</p>`:''}<div class="acts"><button type="button" class="p" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button type="button" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></section>${liveTop()}`;
  side.scrollTop=0;if(!LIVE)setTimeout(()=>{if(SFCUR>=0){cur=null;draw(SFCUR)}},800)}
-const _p=sfPlay;sfPlay=function(i){_p(i);try{dispatchEvent(new Event('ttd:sfplay'))}catch(e){}try{draw(i)}catch(e){}};
+const _p=sfPlay;sfPlay=function(i){_p(i);try{const m=document.getElementById('mu'+i);if(m&&!m.classList.contains('gone'))setTimeout(()=>m.classList.add('gone'),1600)}catch(e){}try{dispatchEvent(new Event('ttd:sfplay'))}catch(e){}try{draw(i)}catch(e){}};
 addEventListener('resize',()=>{if(innerWidth>=1024&&SFCUR>=0){cur=null;draw(SFCUR)}});
 })();
 </script>
