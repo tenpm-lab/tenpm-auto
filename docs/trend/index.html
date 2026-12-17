@@ -187,7 +187,7 @@ body:has(.bg.on) .fab{display:none}
 .tip button{margin-left:auto;border:2px solid var(--ink);background:#fff;border-radius:12px;padding:9px 14px;font-weight:800;cursor:pointer;flex:none}
 .ft{margin:44px 0 0;padding:26px 22px 24px;background:var(--ink);color:#fff;border-radius:22px}
 .ft-top{display:flex;align-items:center;gap:12px}.ft-top b{display:block;font-family:var(--display);font-size:22px;letter-spacing:-.5px}.ft-top span{font-size:13px;color:#b9b7cc}
-.ft-logo{width:40px;height:40px;font-size:14px;border-radius:12px}
+.ft-logo{width:40px;height:40px;font-size:22px;border-radius:12px;flex-shrink:0}
 .ft-nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 18px}.ft-nav a{color:#fff;text-decoration:none;font-size:13.5px;font-weight:700;border:1.5px solid #3a3955;border-radius:999px;padding:7px 13px}.ft-nav a:hover{border-color:var(--ddeum)}
 .ft-sm{margin:0;font-size:12px;line-height:1.8;color:#8f8da6;word-break:keep-all}.ft-sm a{color:#cfcde0}
 .bg{position:fixed;inset:0;background:rgba(27,26,51,.45);display:none;align-items:flex-end;justify-content:center;z-index:50}
@@ -494,6 +494,10 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 .sv .rb button{font-size:12.5px}.sv .rb button span{background:rgba(12,11,22,.62)}
 .sfc button{font-size:14px}
 .sv .mu{background:rgba(12,11,22,.8);font-size:15px}
+/* 12/18 사장님 "목록으로 보는게 위치가 이상해 위쪽에 따로 있어야 보여서 누를듯" → 폰에서 분류 줄 오른쪽 끝에 늘 붙어 있게(옆으로 밀어도 안 사라짐) */
+@media(max-width:1023px){
+body.sf .sfc button.ls{position:sticky;right:0;z-index:2;flex-shrink:0;margin-left:auto;display:inline-flex;align-items:center;gap:5px;background:var(--ink);color:#fff;border:0;border-style:solid;padding:6px 13px;font-size:14px;font-weight:800;box-shadow:-14px 0 12px -2px #fff}
+}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -557,7 +561,7 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 
   <footer class="ft">
     <div class="ft-top">
-      <div class="logo ft-logo" aria-hidden="true">뚜둥</div>
+      <div class="logo ft-logo" aria-hidden="true">뚜</div>
       <div><b>뚜둥</b><span>뜻까지 알려주는 요즘 쇼츠</span></div>
     </div>
     <nav class="ft-nav">
@@ -1265,7 +1269,7 @@ async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
   box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize();requestAnimationFrame(sfFitAll)}
 function rkChips(){const box=$("#sfc");if(!box)return;const L=CATSET[SET]||["전체"],n={};D.forEach(i=>{if(inSet(i)&&eff(i)!=="fading"){const c=LBL(i);n[c]=(n[c]||0)+1}});
-  box.innerHTML=L.filter(k=>k==="전체"||n[k]||!D.length).map(k=>`<button role="tab" aria-selected="${k===RKCAT}" data-k="${esc(k)}">${esc(k)}</button>`).join("")+`<button class="ls" type="button">📋 목록</button>`;
+  box.innerHTML=L.filter(k=>k==="전체"||n[k]||!D.length).map(k=>`<button role="tab" aria-selected="${k===RKCAT}" data-k="${esc(k)}">${esc(k)}</button>`).join("")+`<button class="ls" type="button" aria-label="목록으로 보기"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>목록</button>`;
   box.querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{if(RKCAT===b.dataset.k)return;RKCAT=b.dataset.k;buildRank();sfSize();
     try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"rank-cat/"+SET+"/"+RKCAT,title:"순위 쇼츠 분류",event:true})}catch(e){}});
   box.querySelector(".ls").onclick=sfList}
