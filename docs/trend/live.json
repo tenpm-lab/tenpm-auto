@@ -3044,7 +3044,7 @@
   {
    "kw": "퇴직금",
    "first": "15:46",
-   "last": "16:31",
+   "last": "16:46",
    "best": 1,
    "news": [
     {
@@ -3160,7 +3160,7 @@
   {
    "kw": "전 청조",
    "first": "16:16",
-   "last": "16:31",
+   "last": "16:46",
    "best": 1,
    "news": [
     {
@@ -3188,7 +3188,7 @@
   {
    "kw": "김도영",
    "first": "16:16",
-   "last": "16:31",
+   "last": "16:46",
    "best": 2,
    "news": [
     {
@@ -3215,7 +3215,7 @@
   {
    "kw": "ai 버블",
    "first": "16:16",
-   "last": "16:31",
+   "last": "16:46",
    "best": 3,
    "news": [
     {
@@ -3225,16 +3225,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPAsisfAFxGE-yoo4pCeC2wnICoK73OOeOENZbkdJx_VaHDo1qJyQSIDOh9-Y"
     },
     {
+     "t": "반도체 담보로 306조 빚잔치…빌린 곳도 빌려준 곳도 '비상'",
+     "u": "https://www.hankyung.com/article/2026121492731",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_kE3HFpgdZH0v6rk1aOtJy-IiqqALLlvrTZowaF4CyMP9muF6OSr7vxO6Fus"
+    },
+    {
      "t": "[경제직필]현금부자 빅테크, 빚쟁이 되다",
      "u": "https://www.khan.co.kr/article/202612151957005",
      "s": "경향신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAaT_vAlqfPb-FSb6mgNwDQuEVOCIJVtSZ1-OGh-dOQzjez1afxm4ZgqI0DkQ"
-    },
-    {
-     "t": "블룸버그 \"AI 거품 꺼지면 한국·타이완 최대 피해\"",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151103132839",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRddZphSvLQwHLHY_PvK3OkXqvGodqslNg9xLMJGDfr3gH1DE8cZmHJskX2DKM"
     }
    ],
    "sec": "경제",
@@ -3245,7 +3245,7 @@
   {
    "kw": "박근형",
    "first": "16:16",
-   "last": "16:31",
+   "last": "16:46",
    "best": 4,
    "news": [
     {
@@ -3273,15 +3273,9 @@
   {
    "kw": "우리 은행 해킹",
    "first": "16:31",
-   "last": "16:31",
+   "last": "16:46",
    "best": 1,
    "news": [
-    {
-     "t": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217100151002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIXkdwf4NCV6sWHQhlYuTFiK5megIJku8RLNf1UhWlnNB3UqdR_RCwMGhAKc"
-    },
     {
      "t": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
      "u": "https://www.khan.co.kr/article/202612171416001",
@@ -3289,10 +3283,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScgnKuvMWjWEqS_O2TVMHTOqwQz2WKb_gMGbsRQqNVq0XRCW02Yi0TNTHxOUI"
     },
     {
-     "t": "SC제일은행 해킹으로 고객 236명 개인정보 유출‥계좌번호 포함",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10001296_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIt-_ipwJLd25HJoGRBTrgGBloov5s4OjiW92JbLGKWbBKyyx-qJEkmHq7KS4"
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261217117600011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHY2hp55YApDN19pTJ3Jp1dqo9sYvkxdcpE0CSZeGoG3c9BkbNQV9xEzjG0w"
+    },
+    {
+     "t": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
+     "u": "https://www.mk.co.kr/news/economy/12236638",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc"
     }
    ],
    "sec": "경제",
@@ -3304,7 +3304,7 @@
   {
    "kw": "비행기",
    "first": "16:31",
-   "last": "16:31",
+   "last": "16:46",
    "best": 2,
    "news": [
     {
@@ -3334,7 +3334,7 @@
   {
    "kw": "쿠키 영상",
    "first": "16:31",
-   "last": "16:31",
+   "last": "16:46",
    "best": 3,
    "news": [
     {
@@ -3360,27 +3360,37 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "종정",
+   "first": "16:46",
+   "last": "16:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261217097751005",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlCo48aQCAFLQQge3bEjjmwOgPCs_MxNXjSELW4akk0zDsmWiICZFJVLEVJtQ"
+    },
+    {
+     "t": "조계종 16대 종정에 대원 대종사 추대",
+     "u": "https://www.donga.com/news/Culture/article/all/20261217/135217770/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQehPhA3roU1PMGKLNV76KFReyE6J63B5zV-8zEJYbIGpiRECI8NAe5FW4Bho"
+    },
+    {
+     "t": "조계종 최고지도자 종정으로 해인사 대원스님‥대표적 선승",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10001291_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHP5tj-VTDhiNhvAxdTxXCkfQzDYoIbUv6ZWx9AykUR9vl_8TQ9fV7ULk6zU4"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "엔키화이트햇": {
-   "why": "엔키화이트햇이 코스닥 입성 첫날 180%대 급등했대요.",
-   "topic": "엔키화이트햇 코스닥 상장",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/11/AKR20261211042100008_03_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261211042100008",
-   "story": "사이버 보안업체 엔키화이트햇이 코스닥 시장 상장 첫날인 11일 장 초반 180% 넘게 급등했어요. 공모가인 1만6500원 대비 크게 오르며 보안주 흥행을 이끌고 있어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0BB2uVXW09T5Gd4FUvdRN1Wj19g_6wrN3GzugeQT4XnSDltuyx2s3pYChzwE"
-  },
   "위성락": {
    "why": "핵잠 등 협의 신속 재개에 합의했대요.",
    "topic": "위성락 한미 안보 협의",
@@ -16936,6 +16946,126 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7yzcyi8HB9SAfW6z_qF1NIOpiTbvDqzSFKhu2S2Z7PcHH1zJwO9frKys57Ag"
   },
+  "헌법소원심판": {
+   "why": "박상용 등 조작기소 특검 대상 검사들이 헌법소원을 제기했대요.",
+   "topic": "특검 대상 검사들 헌법소원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "constitutional court building"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261217.0cedcded639e4728a9f442081924bef8_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612171200011",
+   "story": "쌍방울 대북송금 사건을 수사했던 박상용 전 검사를 비롯한 조작기소 특별검사 수사 대상인 전·현직 검사들이 17일 헌법소원을 청구했어요. 이들은 특검법 때문에 공정한 재판을 받을 권리와 평등권 등 기본권을 침해당했다고 주장하고 있어요. 대통령이 직접 특검을 임명해 이해충돌이 발생한다는 취지의 주장도 담겼어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
+    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
+    "by": "Bobbyshabangu",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1uDfjMr9sQYZLu4xaZyWy60g3SWwGBfZz7spSxFPaQbXxKRNBwa0PgSVNNTQ"
+  },
+  "쿠키 영상": {
+   "why": "어벤져스 관객 차별 논란으로 쿠키 영상을 보려면 웃돈을 내야 한대요.",
+   "topic": "어벤져스 쿠키 영상 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "movie theater screen"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261216.564a28398f194f5c9a0139841f0e68cb_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612170600091",
+   "story": "영화 '어벤져스: 둠스데이'가 상영관에 따라 쿠키 영상 개수를 다르게 배치해 관객 차별 논란이 불거졌어요. 일반관에서는 쿠키 영상이 나오지 않거나 적어서 관객들 사이에 혼선과 아쉬움이 이어지고 있어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tengis_Movie_Theater_-_Screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c564ed29-ecff-44b0-bb8e-785b7a58679a/thumb/?format=json",
+    "by": "Fred Cherrygarden",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192989172"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-YMkNqtVeVW3LqVFX7z5rPGQnpaUGkEb2sIo22FdB9DcGu6BhUOLzUDW_V6A"
+  },
+  "종정": {
+   "why": "조계종 최고지도자 종정으로 대원스님이 추대되었대요.",
+   "topic": "조계종 종정 대원스님 추대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "buddhist temple korea"
+   },
+   "img": "https://img2.yna.co.kr/photo/cms/2026/12/17/20/PCM20261217000020990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217097751005",
+   "story": "대한불교조계종 제16대 종정으로 해인사 방장 대원스님이 추대되었대요. 조계종은 17일 서울 종로구 한국불교역사문화기념관에서 종정추대위원회를 열고 만장일치로 추대했다고 밝혔어요. 대표적인 선승으로 꼽히는 대원스님이 조계종 최고 어른으로서 임기를 시작하게 되었어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHUyMzMyNTAwLWltYWdlLWt3eXJxNDZ6LmpwZw.jpg",
+    "s": "https://api.openverse.org/v1/images/36813bc4-303d-4c95-bdca-d074662ea9e0/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/5965585/the-building-buddhist-temple-korea"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlCo48aQCAFLQQge3bEjjmwOgPCs_MxNXjSELW4akk0zDsmWiICZFJVLEVJtQ"
+  },
+  "김도영": {
+   "why": "김도영의 오키나와 캠프에 메이저리그 핵심 인사들이 집결할 예정이래요.",
+   "topic": "김도영 오키나와 빅리그",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball spring training"
+   },
+   "img": "https://www.chosun.com/resizer/v2/ME4TCNRTG44WMMRRGY3GMZDEMM.jpg?auth=aaf5c42bb33eb0d141ceb14dbe4d4eb637ccacb98ceec10c4cc2cf4c92402a93&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/baseball/2026/12/17/MU4WIZJSGIZTCZRUMQZDMYRSMM/",
+   "story": "내년 2월 오키나와 캠프에 메이저리그 핵심 인사들이 대거 방문할 예정이에요. 현지에서 훈련 예정인 김도영 등 KBO리그 유망주들에게 좋은 쇼케이스 기회가 될 것으로 보여요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7326/9403687804_aa91ce6f61_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6772db8b-a392-4144-b09f-06224ccf2ad8/thumb/?format=json",
+    "by": "Boston Public Library",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24029425@N06/9403687804"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbDln6Qjn75sS6cT5Z5vke7tvgCQJ40uJ8b4uo6zPzMyPqDR-suLzRBFIGT78"
+  },
   "ai 버블": {
    "why": "오라클의 클라우드 매출이 증가하며 AI 인프라 사업이 실적을 바꾸고 있대요.",
    "topic": "오라클 AI 인프라 실적",
@@ -16995,37 +17125,6 @@
     "src": "https://www.flickr.com/photos/24226200@N00/1125019024"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGGtNGpaRcXisiGNP3MFe3Cp61e8D0uADKEgJaewoQL22ZnOQqrxXmakD1h7Y"
-  },
-  "쿠키 영상": {
-   "why": "어벤져스 관객 차별 논란으로 쿠키 영상을 보려면 웃돈을 내야 한대요.",
-   "topic": "어벤져스 쿠키 영상 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie theater screen"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261216.564a28398f194f5c9a0139841f0e68cb_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612170600091",
-   "story": "영화 '어벤져스: 둠스데이'가 상영관에 따라 쿠키 영상 개수를 다르게 배치해 관객 차별 논란이 불거졌어요. 일반관에서는 쿠키 영상이 나오지 않거나 적어서 관객들 사이에 혼선과 아쉬움이 이어지고 있어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tengis_Movie_Theater_-_Screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/c564ed29-ecff-44b0-bb8e-785b7a58679a/thumb/?format=json",
-    "by": "Fred Cherrygarden",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192989172"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-YMkNqtVeVW3LqVFX7z5rPGQnpaUGkEb2sIo22FdB9DcGu6BhUOLzUDW_V6A"
   },
   "비행기": {
    "why": "통합 진에어 출범을 앞두고 LCC들이 몸집 키우기와 서비스 차별화 경쟁을 한대요.",
@@ -17089,66 +17188,6 @@
     "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIXkdwf4NCV6sWHQhlYuTFiK5megIJku8RLNf1UhWlnNB3UqdR_RCwMGhAKc"
-  },
-  "헌법소원심판": {
-   "why": "박상용 등 조작기소 특검 대상 검사들이 헌법소원을 제기했대요.",
-   "topic": "특검 대상 검사들 헌법소원",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "constitutional court building"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/17/news-p.v1.20261217.0cedcded639e4728a9f442081924bef8_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612171200011",
-   "story": "쌍방울 대북송금 사건을 수사했던 박상용 전 검사를 비롯한 조작기소 특별검사 수사 대상인 전·현직 검사들이 17일 헌법소원을 청구했어요. 이들은 특검법 때문에 공정한 재판을 받을 권리와 평등권 등 기본권을 침해당했다고 주장하고 있어요. 대통령이 직접 특검을 임명해 이해충돌이 발생한다는 취지의 주장도 담겼어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
-    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
-    "by": "Bobbyshabangu",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1uDfjMr9sQYZLu4xaZyWy60g3SWwGBfZz7spSxFPaQbXxKRNBwa0PgSVNNTQ"
-  },
-  "김도영": {
-   "why": "김도영의 오키나와 캠프에 메이저리그 핵심 인사들이 집결할 예정이래요.",
-   "topic": "김도영 오키나와 빅리그",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball spring training"
-   },
-   "img": "https://www.chosun.com/resizer/v2/ME4TCNRTG44WMMRRGY3GMZDEMM.jpg?auth=aaf5c42bb33eb0d141ceb14dbe4d4eb637ccacb98ceec10c4cc2cf4c92402a93&width=700&height=367&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/17/MU4WIZJSGIZTCZRUMQZDMYRSMM/",
-   "story": "내년 2월 오키나와 캠프에 메이저리그 핵심 인사들이 대거 방문할 예정이에요. 현지에서 훈련 예정인 김도영 등 KBO리그 유망주들에게 좋은 쇼케이스 기회가 될 것으로 보여요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7326/9403687804_aa91ce6f61_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6772db8b-a392-4144-b09f-06224ccf2ad8/thumb/?format=json",
-    "by": "Boston Public Library",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24029425@N06/9403687804"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbDln6Qjn75sS6cT5Z5vke7tvgCQJ40uJ8b4uo6zPzMyPqDR-suLzRBFIGT78"
   },
   "퇴직금": {
    "why": "쿠팡CFS 전현직 대표의 퇴직금 미지급 1심 재판에서 무죄가 선고되었대요.",
@@ -17534,32 +17573,6 @@
    ]
   },
   {
-   "kw": "한준호 임명",
-   "news": [
-    {
-     "t": "[속보]이 대통령, 한준호 행안장관 임명…순방 중 재가",
-     "u": "https://www.khan.co.kr/article/202612141418001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXaLLIaqfgeatktrYW-QUB0ZyQdQKwnSUNp4pwlFX7YUSCaXCh3jttgQiNo3Q"
-    },
-    {
-     "t": "이 대통령, 미국서 한준호 행안장관·강유정 문체장관 임명…청문보고서 채택 당일",
-     "u": "https://news.jtbc.co.kr/article/NB12332877",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_J9ngtXfYB9kNW_hHw9AWVJE1kFkHvZTF1OYtcDHpjx3WoDZo_xBfgBS45A0"
-    },
-    {
-     "t": "이 대통령, 한준호 행안장관·강유정 문체장관 후보자 임명 재가",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261214144740LLj",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpIDULEh7icSp9TwDZ2wFHSNf0JVXXZKbr6wP3SgyGFNwhSif0YKszo_psXhU"
-    }
-   ],
-   "at": "2026-12-14 16:31",
-   "sec": "정치",
-   "sec2": []
-  },
-  {
    "kw": "신민아",
    "news": [
     {
@@ -17686,58 +17699,6 @@
     }
    ],
    "at": "2026-12-14 17:01",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "농작물",
-   "news": [
-    {
-     "t": "\"올겨울 기온 변동 커\"…제천시, 농작물 관리 주의 당부",
-     "u": "https://www.news1.kr/local/sejong-chungbuk/6385601",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJeVpqKiM_wE45EidNTtlCiDibgyDk57yoTOaycAMmAfaJ1rb-qWu1IEPc-GI"
-    },
-    {
-     "t": "강한 엘니뇨에 과수 동해·과습 우려…경북농기원, “가온 (加溫) 1월 중순 이후로”",
-     "u": "https://www.seoul.co.kr/news/society/2026/12/13/20261213500007",
-     "s": "서울신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQq5YBdmAPqiS_jb4GY7MZ92J3dTnXFJd6uU22gfbPaCzDxsVELMyJoSMAtZEA"
-    },
-    {
-     "t": "겨울철 이상기후 농작물 생육 관리 철저히",
-     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117381",
-     "s": "충청매일",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBcvzd_CE7t3IPpUHJrqI9X9UBaI23Xq1148lqfTVssyDfXx1P8evhKkg5TKs"
-    }
-   ],
-   "at": "2026-12-14 16:31",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "사회복무요원",
-   "news": [
-    {
-     "t": "인천 미추홀구, 모범사회복무요원 10명 표창…소양교육도 실시",
-     "u": "https://www.m-i.kr/news/articleView.html?idxno=2030756",
-     "s": "매일일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1Zw-R-J-RTI_krAjZgj4wrq5PvH3UpMN34zNVTI35I361jvnl4w6i6h6ZjZo"
-    },
-    {
-     "t": "미추홀구, 모범사회복무요원 표창 및 소양 교육 실시",
-     "u": "https://www.sejungfocus.com/news/articleView.html?idxno=24497",
-     "s": "세정포커스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1Zw-R-J-RTI_krAjZgj4wrq5PvH3UpMN34zNVTI35I361jvnl4w6i6h6ZjZo"
-    },
-    {
-     "t": "미추홀구, 모범사회복무요원 표창 및 소양 교육 실시",
-     "u": "https://www.kchannel.kr/news/articleView.html?idxno=214413",
-     "s": "K채널",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZTxTERA-HMirGD5IBvmgQoxfJcAkshqF-_Lad4vbI6Ke5Zny6v1ZWzRoY8IM"
-    }
-   ],
-   "at": "2026-12-14 16:31",
    "sec": "사회",
    "sec2": []
   },
@@ -18650,19 +18611,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPAsisfAFxGE-yoo4pCeC2wnICoK73OOeOENZbkdJx_VaHDo1qJyQSIDOh9-Y"
     },
     {
+     "t": "반도체 담보로 306조 빚잔치…빌린 곳도 빌려준 곳도 '비상'",
+     "u": "https://www.hankyung.com/article/2026121492731",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_kE3HFpgdZH0v6rk1aOtJy-IiqqALLlvrTZowaF4CyMP9muF6OSr7vxO6Fus"
+    },
+    {
      "t": "[경제직필]현금부자 빅테크, 빚쟁이 되다",
      "u": "https://www.khan.co.kr/article/202612151957005",
      "s": "경향신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAaT_vAlqfPb-FSb6mgNwDQuEVOCIJVtSZ1-OGh-dOQzjez1afxm4ZgqI0DkQ"
-    },
-    {
-     "t": "블룸버그 \"AI 거품 꺼지면 한국·타이완 최대 피해\"",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151103132839",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRddZphSvLQwHLHY_PvK3OkXqvGodqslNg9xLMJGDfr3gH1DE8cZmHJskX2DKM"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27957,7 +27918,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgyQpo6fAgHZ6V3tMyhOafLPJ-8MauxcFiHAddY-tYHp_VGXs3oPIyJRWC6p4"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28065,7 +28026,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqnzIoxJmpFgaoJhOn8q7SM8KXYPc5RDhVUzK-sOLBLCQEknPuEO_bTzuKjQo"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28090,7 +28051,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpCmpYhHywek0Qg3g7tDQxx8QkKq6JjwHO5jXjT3vle8WZYODq68iHJUcPAWY"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28116,7 +28077,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTzoUu1i8spn9Ts--y6KYOOdDOCxzO0ihmza_Q3KFTQOO7Ijv8krbWL3uoLCU"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28124,25 +28085,25 @@
    "kw": "우리 은행 해킹",
    "news": [
     {
-     "t": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217100151002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIXkdwf4NCV6sWHQhlYuTFiK5megIJku8RLNf1UhWlnNB3UqdR_RCwMGhAKc"
-    },
-    {
      "t": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
      "u": "https://www.khan.co.kr/article/202612171416001",
      "s": "경향신문",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScgnKuvMWjWEqS_O2TVMHTOqwQz2WKb_gMGbsRQqNVq0XRCW02Yi0TNTHxOUI"
     },
     {
-     "t": "SC제일은행 해킹으로 고객 236명 개인정보 유출‥계좌번호 포함",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10001296_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIt-_ipwJLd25HJoGRBTrgGBloov5s4OjiW92JbLGKWbBKyyx-qJEkmHq7KS4"
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261217117600011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHY2hp55YApDN19pTJ3Jp1dqo9sYvkxdcpE0CSZeGoG3c9BkbNQV9xEzjG0w"
+    },
+    {
+     "t": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
+     "u": "https://www.mk.co.kr/news/economy/12236638",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "경제",
    "sec2": [
     "IT",
@@ -28171,7 +28132,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRft-5v2bYm6GraGkbXLv9tUt3Wy2dMEW6gk8tSRRPxWBdC2dPTGcOPf0LPz9M"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28199,30 +28160,78 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0E4QNYDYlgwzBTKRSIT3uxIjoUtJ995DXHurzjHvtltsPTITgjg23s-ZMmFo"
     }
    ],
-   "at": "2026-12-17 16:31",
+   "at": "2026-12-17 16:46",
    "sec": "연예",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "종정",
+   "news": [
+    {
+     "t": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261217097751005",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlCo48aQCAFLQQge3bEjjmwOgPCs_MxNXjSELW4akk0zDsmWiICZFJVLEVJtQ"
+    },
+    {
+     "t": "조계종 16대 종정에 대원 대종사 추대",
+     "u": "https://www.donga.com/news/Culture/article/all/20261217/135217770/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQehPhA3roU1PMGKLNV76KFReyE6J63B5zV-8zEJYbIGpiRECI8NAe5FW4Bho"
+    },
+    {
+     "t": "조계종 최고지도자 종정으로 해인사 대원스님‥대표적 선승",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10001291_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHP5tj-VTDhiNhvAxdTxXCkfQzDYoIbUv6ZWx9AykUR9vl_8TQ9fV7ULk6zU4"
+    }
+   ],
+   "at": "2026-12-17 16:46",
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-17 16:31",
+ "updated": "2026-12-17 16:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "우리 은행 해킹",
-   "traffic": "1000+",
+   "kw": "종정",
+   "traffic": "500+",
    "news": [
     {
-     "t": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217100151002",
+     "t": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261217097751005",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIXkdwf4NCV6sWHQhlYuTFiK5megIJku8RLNf1UhWlnNB3UqdR_RCwMGhAKc"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlCo48aQCAFLQQge3bEjjmwOgPCs_MxNXjSELW4akk0zDsmWiICZFJVLEVJtQ"
     },
+    {
+     "t": "조계종 16대 종정에 대원 대종사 추대",
+     "u": "https://www.donga.com/news/Culture/article/all/20261217/135217770/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQehPhA3roU1PMGKLNV76KFReyE6J63B5zV-8zEJYbIGpiRECI8NAe5FW4Bho"
+    },
+    {
+     "t": "조계종 최고지도자 종정으로 해인사 대원스님‥대표적 선승",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10001291_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHP5tj-VTDhiNhvAxdTxXCkfQzDYoIbUv6ZWx9AykUR9vl_8TQ9fV7ULk6zU4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "우리 은행 해킹",
+   "traffic": "2000+",
+   "news": [
     {
      "t": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
      "u": "https://www.khan.co.kr/article/202612171416001",
@@ -28230,18 +28239,54 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScgnKuvMWjWEqS_O2TVMHTOqwQz2WKb_gMGbsRQqNVq0XRCW02Yi0TNTHxOUI"
     },
     {
-     "t": "SC제일은행 해킹으로 고객 236명 개인정보 유출‥계좌번호 포함",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10001296_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIt-_ipwJLd25HJoGRBTrgGBloov5s4OjiW92JbLGKWbBKyyx-qJEkmHq7KS4"
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261217117600011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHY2hp55YApDN19pTJ3Jp1dqo9sYvkxdcpE0CSZeGoG3c9BkbNQV9xEzjG0w"
+    },
+    {
+     "t": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
+     "u": "https://www.mk.co.kr/news/economy/12236638",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT",
     "사회"
+   ]
+  },
+  {
+   "kw": "쿠키 영상",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
+     "u": "https://www.khan.co.kr/article/202612170600091",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-YMkNqtVeVW3LqVFX7z5rPGQnpaUGkEb2sIo22FdB9DcGu6BhUOLzUDW_V6A"
+    },
+    {
+     "t": "[단독]‘어벤져스’ 관객 차별 논란…“쿠키 영상 보려면 웃돈내라?”",
+     "u": "https://www.munhwa.com/article/11639346",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl4ruSkR54LQu-geMOkskfThhy66NU_k_7sffwZxPA_dtfJHqdcvD_lL5Mql0"
+    },
+    {
+     "t": "'듄스데이'에 극장 들썩...\"평일인데 주말 같네\"",
+     "u": "https://www.ytn.co.kr/_cs/_ln_0106_202612170326550753_005.html",
+     "s": "YTN",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0E4QNYDYlgwzBTKRSIT3uxIjoUtJ995DXHurzjHvtltsPTITgjg23s-ZMmFo"
+    }
+   ],
+   "mark": "same",
+   "d": 0,
+   "sec": "연예",
+   "sec2": [
+    "생활"
    ]
   },
   {
@@ -28267,39 +28312,9 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRft-5v2bYm6GraGkbXLv9tUt3Wy2dMEW6gk8tSRRPxWBdC2dPTGcOPf0LPz9M"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
-   "kw": "쿠키 영상",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
-     "u": "https://www.khan.co.kr/article/202612170600091",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-YMkNqtVeVW3LqVFX7z5rPGQnpaUGkEb2sIo22FdB9DcGu6BhUOLzUDW_V6A"
-    },
-    {
-     "t": "[단독]‘어벤져스’ 관객 차별 논란…“쿠키 영상 보려면 웃돈내라?”",
-     "u": "https://www.munhwa.com/article/11639346",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRl4ruSkR54LQu-geMOkskfThhy66NU_k_7sffwZxPA_dtfJHqdcvD_lL5Mql0"
-    },
-    {
-     "t": "'듄스데이'에 극장 들썩...\"평일인데 주말 같네\"",
-     "u": "https://www.ytn.co.kr/_cs/_ln_0106_202612170326550753_005.html",
-     "s": "YTN",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0E4QNYDYlgwzBTKRSIT3uxIjoUtJ995DXHurzjHvtltsPTITgjg23s-ZMmFo"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "연예",
    "sec2": [
     "생활"
    ]
@@ -28328,7 +28343,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28355,13 +28370,13 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "ai 버블",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "그 많은 AI채권, 누구한테 얼마나 갔을까…\"생보사가 약한 고리\"",
@@ -28370,20 +28385,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPAsisfAFxGE-yoo4pCeC2wnICoK73OOeOENZbkdJx_VaHDo1qJyQSIDOh9-Y"
     },
     {
+     "t": "반도체 담보로 306조 빚잔치…빌린 곳도 빌려준 곳도 '비상'",
+     "u": "https://www.hankyung.com/article/2026121492731",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_kE3HFpgdZH0v6rk1aOtJy-IiqqALLlvrTZowaF4CyMP9muF6OSr7vxO6Fus"
+    },
+    {
      "t": "[경제직필]현금부자 빅테크, 빚쟁이 되다",
      "u": "https://www.khan.co.kr/article/202612151957005",
      "s": "경향신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAaT_vAlqfPb-FSb6mgNwDQuEVOCIJVtSZ1-OGh-dOQzjez1afxm4ZgqI0DkQ"
-    },
-    {
-     "t": "블룸버그 \"AI 거품 꺼지면 한국·타이완 최대 피해\"",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151103132839",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRddZphSvLQwHLHY_PvK3OkXqvGodqslNg9xLMJGDfr3gH1DE8cZmHJskX2DKM"
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28413,13 +28428,13 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "퇴직금",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "'퇴직금 미지급' 쿠팡CFS 전현직 대표 1심서 무죄",
@@ -28441,7 +28456,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28449,7 +28464,7 @@
   },
   {
    "kw": "헌법소원심판",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "[속보]박상용 등 조작기소 특검 대상 검사들 헌법소원…“살아있는 권력이 죽은 권력 수사”",
@@ -28471,40 +28486,10 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
-   ]
-  },
-  {
-   "kw": "우리은행",
-   "traffic": "",
-   "news": [
-    {
-     "t": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217100151002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIXkdwf4NCV6sWHQhlYuTFiK5megIJku8RLNf1UhWlnNB3UqdR_RCwMGhAKc"
-    },
-    {
-     "t": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
-     "u": "https://www.mk.co.kr/news/economy/12236638",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc"
-    },
-    {
-     "t": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
-     "u": "https://www.khan.co.kr/article/202612171416001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScgnKuvMWjWEqS_O2TVMHTOqwQz2WKb_gMGbsRQqNVq0XRCW02Yi0TNTHxOUI"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "사회"
    ]
   }
  ]
