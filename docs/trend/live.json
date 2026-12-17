@@ -4,7 +4,7 @@
   {
    "kw": "노무현",
    "first": "00:01",
-   "last": "04:31",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -258,7 +258,7 @@
   {
    "kw": "연구",
    "first": "00:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -288,7 +288,7 @@
   {
    "kw": "압구정동",
    "first": "00:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -318,7 +318,7 @@
   {
    "kw": "편의점",
    "first": "00:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 3,
    "news": [
     {
@@ -348,7 +348,7 @@
   {
    "kw": "김우석",
    "first": "00:46",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -376,7 +376,7 @@
   {
    "kw": "마이크론 실적발표",
    "first": "00:46",
-   "last": "05:16",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -406,7 +406,7 @@
   {
    "kw": "혼인",
    "first": "01:01",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -552,7 +552,7 @@
   {
    "kw": "대진연",
    "first": "02:46",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -612,7 +612,7 @@
   {
    "kw": "스팀 겨울할인",
    "first": "03:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -642,7 +642,7 @@
   {
    "kw": "토마스 프랑크",
    "first": "03:31",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -14770,35 +14770,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRR8xg-KlA9IUVz_Ld-HuwuLUxlNLTC_CjuxRzOW4Jov4Lr1eaLZOPFH6-1fCY"
   },
-  "노무현": {
-   "why": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했대요.",
-   "topic": "정동영 노무현 탈당 고백",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "political conference podium"
-   },
-   "img": "https://image.newstomato.com/newsimg/2026/12/17/1324552/attach.jpg?v=202612171702",
-   "imgs": "뉴스토마토",
-   "imgu": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
-   "story": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했어요. 곽상언 의원은 조희대 대법원장 탄핵에 찬성한 의원들이 정치적 책임을 져야 한다고 밝혔어요. 20년 이어진 악연 끝에 중수청법이 국회 본회의를 통과했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7229/7403735392_f347ceebf8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3b252937-c638-4424-8741-e7e80af55b75/thumb/?format=json",
-    "by": "www.audio-luci-store.it",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65304769@N05/7403735392"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
-  },
   "연합뉴스": {
    "why": "마이크론이 이끌고 기술주가 강세를 보이면서 뉴욕증시 3대 지수가 일제히 상승했대요.",
    "topic": "뉴욕증시 마이크론 반등",
@@ -14830,58 +14801,36 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIvPWo0i95FTtXB29CRestA_KPwDC0sDoX_AJq17_qazGKFWRmWv8MmqWIKao"
   },
-  "대진연": {
-   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
-   "topic": "대진연 조희대 탄핵 촉구",
+  "이창용": {
+   "why": "지방 이전 추진에 반발해 파업 투표를 추진한대요.",
+   "topic": "한국은행 서울 본점 이전",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
+   "sec": "경제",
    "sec2": [
     "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "protest sign"
+    "q": "bank building exterior"
    },
-   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-   "story": "대진연의 조희대 탄핵 찬성 시국선언에 동일 인물이 계속 등장해 논란이 일었어요. 진보 성향 시민단체들은 조희대 대법원장 탄핵을 촉구하며 기자회견을 열었어요. 대학가 시국선언과 관련해 대진연의 정체와 토론 방해를 지적하는 목소리가 나왔어요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135217418.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261217/135220401/1",
+   "story": "정부가 한국은행 본점을 지방으로 이전하려는 움직임을 보이자 한은 내부와 이창용 전 총재가 강하게 반발했어요. 금융 기능이 서울에 집중되어 있어 지방 이전은 중앙은행에 대한 이해가 부족한 조치라고 지적했대요. 한은 노조는 파업 찬반투표를 예고하며 강력하게 반발하고 있어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
-    "by": "Beyond Coal and Gas",
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
-  },
-  "토마스 프랑크": {
-   "why": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요.",
-   "topic": "토마스 프랑크 팰리스 4강",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "Thomas Frank (football manager)"
-   },
-   "img": "https://assets.goal.com/images/v3/blt7b72ff8a756ee05d/crop/MM5DIOBTGI5DENZRHA5G433XMU5DAORQ/GettyImages-2310219208%20(1).jpg",
-   "imgs": "Goal.com",
-   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
-   "story": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요. 하지만 프랑크 감독은 컵대회 4강전의 홈 앤드 어웨이 방식을 공개적으로 비판했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm9dCPW1Dc8cUx7NpcWssLQlbLkKnw6Fd7cUruHhde-1ljGJLLk05tgK6c0AQ"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmhxVVODgnHxDHyQlS7MY7I2AC36Q54qc0Dz0NSD9M1kC76GcrQC9RZVDFYZ8"
   },
   "연구": {
    "why": "ETRI가 국가연구개발 우수 성과에 8년 연속으로 가장 많이 선정되었대요.",
@@ -14943,6 +14892,59 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkPaBBk86yf6Nl0O9ApRpABagvpRDFhETfCqY1NcijuOmGvpa5HzYbmf84prY"
   },
+  "스팀 겨울할인": {
+   "why": "씨에프케이가 스팀과 스위치 플랫폼에서 최대 80% 할인 프로모션을 시작했대요.",
+   "topic": "CFK 스팀 겨울 할인 시작",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "video game sale"
+   },
+   "img": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/16/1639329817161928135_f9cea437-f428-41fa-85bf-5a6021dc517c_tmp_434380_thumb.jpg",
+   "imgs": "디스이즈게임",
+   "imgu": "https://www.thisisgame.com/articles/434380",
+   "story": "씨에프케이가 스팀과 닌텐도 스위치 플랫폼에서 최대 80% 할인하는 겨울 프로모션을 시작했어요. 스위치 행사는 12월 17일부터, 스팀 행사는 12월 18일부터 진행돼요. 정령의 기사단과 식혼도 등 다양한 게임을 합리적인 가격에 만날 수 있어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/VIDEO_GAMES_SALES.svg",
+    "s": "https://api.openverse.org/v1/images/c5142917-f33a-485f-8dad-66100e0e7d0a/thumb/?format=json",
+    "by": "Impro Studio, Snipers Design, sketchify",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=141114897"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkL0zPCFGl_ctsdCdjIJ4Enkh6quyFICr7D7bWQySd0eITtKQb2FD3S0d-KeU"
+  },
+  "토마스 프랑크": {
+   "why": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요.",
+   "topic": "토마스 프랑크 팰리스 4강",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Thomas Frank (football manager)"
+   },
+   "img": "https://assets.goal.com/images/v3/blt7b72ff8a756ee05d/crop/MM5DIOBTGI5DENZRHA5G433XMU5DAORQ/GettyImages-2310219208%20(1).jpg",
+   "imgs": "Goal.com",
+   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
+   "story": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요. 하지만 프랑크 감독은 컵대회 4강전의 홈 앤드 어웨이 방식을 공개적으로 비판했어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm9dCPW1Dc8cUx7NpcWssLQlbLkKnw6Fd7cUruHhde-1ljGJLLk05tgK6c0AQ"
+  },
   "혼인": {
    "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
    "topic": "혼인지원금 최대 100만원 지원",
@@ -14973,6 +14975,37 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=201826591"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
+  },
+  "마이크론 실적발표": {
+   "why": "메모리 풍향계인 마이크론의 실적 발표를 앞두고 고점론 시험대에 올랐대요.",
+   "topic": "마이크론 실적발표 앞둬",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002164600227681.jpg",
+   "imgs": "마켓인",
+   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=04933126645679504",
+   "story": "미국 메모리 반도체 기업 마이크론 테크놀로지가 실적을 발표해요. 사상 최대 실적이 예상되면서 메모리 호황이 이어질지 관심이 쏠리고 있어요. 이번 실적은 반도체주 향방의 핵심 분수령이 될 것으로 보여요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
   },
   "압구정동": {
    "why": "112억 원이 넘던 압구정 아파트 가격이 떨어지며 5개월 만에 변화가 생겼대요.",
@@ -15005,37 +15038,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjl41NpNaPNOMQIyZ8NEpQ4ZTXy24izqGH3YtrAe9HWXbUKUBitHjN3mnI5Tc"
   },
-  "이창용": {
-   "why": "지방 이전 추진에 반발해 파업 투표를 추진한대요.",
-   "topic": "한국은행 서울 본점 이전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank building exterior"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135217418.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261217/135220401/1",
-   "story": "정부가 한국은행 본점을 지방으로 이전하려는 움직임을 보이자 한은 내부와 이창용 전 총재가 강하게 반발했어요. 금융 기능이 서울에 집중되어 있어 지방 이전은 중앙은행에 대한 이해가 부족한 조치라고 지적했대요. 한은 노조는 파업 찬반투표를 예고하며 강력하게 반발하고 있어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
-    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
-    "by": "dbking",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmhxVVODgnHxDHyQlS7MY7I2AC36Q54qc0Dz0NSD9M1kC76GcrQC9RZVDFYZ8"
-  },
   "편의점": {
    "why": "방한객 2천만 명을 넘으며 외국인 고객의 편의점 매출이 50% 이상 증가했대요.",
    "topic": "외국인 한국 편의점 이용",
@@ -15067,67 +15069,65 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBkotxsER_W82s_bR_ZcnSPQRO7tig1VtIidWFZ2e2jSAV0iiWT-1NXash1U"
   },
-  "스팀 겨울할인": {
-   "why": "씨에프케이가 스팀과 스위치 플랫폼에서 최대 80% 할인 프로모션을 시작했대요.",
-   "topic": "CFK 스팀 겨울 할인 시작",
+  "노무현": {
+   "why": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했대요.",
+   "topic": "정동영 노무현 탈당 고백",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "정치",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "video game sale"
+    "q": "political conference podium"
    },
-   "img": "https://file.thisisgame.com/next-upload/cm5xowzdf0000qv014t4popu8/2026/12/16/1639329817161928135_f9cea437-f428-41fa-85bf-5a6021dc517c_tmp_434380_thumb.jpg",
-   "imgs": "디스이즈게임",
-   "imgu": "https://www.thisisgame.com/articles/434380",
-   "story": "씨에프케이가 스팀과 닌텐도 스위치 플랫폼에서 최대 80% 할인하는 겨울 프로모션을 시작했어요. 스위치 행사는 12월 17일부터, 스팀 행사는 12월 18일부터 진행돼요. 정령의 기사단과 식혼도 등 다양한 게임을 합리적인 가격에 만날 수 있어요.",
+   "img": "https://image.newstomato.com/newsimg/2026/12/17/1324552/attach.jpg?v=202612171702",
+   "imgs": "뉴스토마토",
+   "imgu": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
+   "story": "정동영이 2007년 탈당을 회고하며 원칙을 버린 우리가 바보였다고 말했어요. 곽상언 의원은 조희대 대법원장 탄핵에 찬성한 의원들이 정치적 책임을 져야 한다고 밝혔어요. 20년 이어진 악연 끝에 중수청법이 국회 본회의를 통과했어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/VIDEO_GAMES_SALES.svg",
-    "s": "https://api.openverse.org/v1/images/c5142917-f33a-485f-8dad-66100e0e7d0a/thumb/?format=json",
-    "by": "Impro Studio, Snipers Design, sketchify",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=141114897"
+    "u": "https://live.staticflickr.com/7229/7403735392_f347ceebf8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3b252937-c638-4424-8741-e7e80af55b75/thumb/?format=json",
+    "by": "www.audio-luci-store.it",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65304769@N05/7403735392"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkL0zPCFGl_ctsdCdjIJ4Enkh6quyFICr7D7bWQySd0eITtKQb2FD3S0d-KeU"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
   },
-  "마이크론 실적발표": {
-   "why": "메모리 풍향계인 마이크론의 실적 발표를 앞두고 고점론 시험대에 올랐대요.",
-   "topic": "마이크론 실적발표 앞둬",
+  "대진연": {
+   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
+   "topic": "대진연 조희대 탄핵 촉구",
    "tag": "",
    "by": "AI",
-   "ev": "발표",
-   "sec": "경제",
+   "ev": "",
+   "sec": "정치",
    "sec2": [
-    "IT"
+    "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "stock market chart"
+    "q": "protest sign"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002164600227681.jpg",
-   "imgs": "마켓인",
-   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=04933126645679504",
-   "story": "미국 메모리 반도체 기업 마이크론 테크놀로지가 실적을 발표해요. 사상 최대 실적이 예상되면서 메모리 호황이 이어질지 관심이 쏠리고 있어요. 이번 실적은 반도체주 향방의 핵심 분수령이 될 것으로 보여요.",
+   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
+   "story": "대진연의 조희대 탄핵 찬성 시국선언에 동일 인물이 계속 등장해 논란이 일었어요. 진보 성향 시민단체들은 조희대 대법원장 탄핵을 촉구하며 기자회견을 열었어요. 대학가 시국선언과 관련해 대진연의 정체와 토론 방해를 지적하는 목소리가 나왔어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
+    "by": "Beyond Coal and Gas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
   }
  },
  "recent": [
@@ -15610,32 +15610,6 @@
    ],
    "at": "2026-12-15 06:16",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "경상북도교육청",
-   "news": [
-    {
-     "t": "옹진군의회, 청렴·폭력 예방교육으로 의정 책임성 강화",
-     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=725485",
-     "s": "뉴스타운",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfQSvF6Cz2nU3vOBOxGpb6LqtMO_uWUrnZKkAwpaRNGFMcsnAY4whQZ8oJtVM"
-    },
-    {
-     "t": "성남도시개발공사, 고위직 대상 폭력예방 통합교육 실시",
-     "u": "https://www.dtoday.co.kr/news/articleView.html?idxno=810276",
-     "s": "일간투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNuePu-Qfe_w1zELeAcBJIPaLyejiQxmow3tZIs0WCMlq02HYa4HMDMZ9FwOY"
-    },
-    {
-     "t": "영양군 폭력예방 교육서 고위직 역할 강조…상호 존중 조직문화 조성",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3781275",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREpl7r6AFy6FzcY39TWXdH90zXUWOduWXNUu12aovsSndf5iVuFqsKdJUEqzM"
-    }
-   ],
-   "at": "2026-12-15 05:16",
-   "sec": "사회",
    "sec2": []
   },
   {
@@ -25756,7 +25730,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3oTjr7Q7Nv3HzCMke7EvjrzEE-prKd1r6NFKZQFC-WGoIWJLU0AobPDwHj1k"
     }
    ],
-   "at": "2026-12-18 04:31",
+   "at": "2026-12-18 05:31",
    "sec": "정치",
    "sec2": []
   },
@@ -25782,7 +25756,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7hFkgs-zLxH4eAKDaOrAbzfb79K5Guim30Ne_AxA-3wfAh78CqlgxYzAbwiI"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -25810,7 +25784,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXZplWEicPlxiddHHx_ruf0A5dvHjLMHHfI7KomSrl8M1JWrxBCB7wrm8_iw"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -25838,7 +25812,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ-3OEDPf9gNVBJG2EtG450GAIij-UbQBUyu6R-QAMyT6zvlYjY00Pqc9gP9w"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -25866,7 +25840,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAlj3RQqj_yRbgBoWTKXpiuU2Pvddv5qSQsUkP_zy-iBzgTB8BIDg0NrdeDck"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "연예",
    "sec2": []
   },
@@ -25892,7 +25866,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToQ-PAQXBOhrcgiLAw3ccnWfZwuF9NSEHguVduofhpDTG7aJf8CKDu_h-wOFk"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -25920,7 +25894,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKEyvV8e-S3KTI_gMPmZI8jntDXqW6xoJIWpQ-bmfCRWZyFVVSckeGuKK-xs"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -26056,7 +26030,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPRgQo-65zYkKMZZAmbjbJ3SdACOUWnmRaybMoZruQcAgL7uExS26_uns9YRQ"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -26112,7 +26086,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWI8kYphycZ1n8t1eCoGd4BBcPW6-ex4DQPgiEyMrQdpHQ4TW9df8n-V5Z0ZE"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -26140,7 +26114,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBX0iGlXW8l1GC2KoAd0ksysYNcL5zx0OdwFW5fF0rww_gPa_ctWr0rzofiMc"
     }
    ],
-   "at": "2026-12-18 05:16",
+   "at": "2026-12-18 05:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -26174,7 +26148,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-18 05:16",
+ "updated": "2026-12-18 05:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -26269,36 +26243,6 @@
    ]
   },
   {
-   "kw": "이창용",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217062051001",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9tSIwG9_U7PvXucuB7ps1APJanQNfJ76LBWfwHwzHhpJB-EC2OCCHnDxV5hw"
-    },
-    {
-     "t": "한은 노조 “지방 이전 중단하라” 파업 예고… 與 “전쟁 거론, 선 넘어”",
-     "u": "https://www.donga.com/news/Economy/article/all/20261218/135222371/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcYA3_vDuQDGPMaRpfELMLn4ZiAcay4onW3zPfoxbHtbJFwUVelChOT1SCsPI"
-    },
-    {
-     "t": "76년간 파업 없었던 한국은행…“서울 떠나라” 말에 파업 투표 추진",
-     "u": "https://stock.mk.co.kr/news/view/1219509",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmARQF9Zp7lUmPxXxyN7k0I6YmVNXTEihM1ZD4XZ-RFIBxEt82OkgUK5AjvrM"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
    "kw": "혼인",
    "traffic": "200+",
    "news": [
@@ -26321,8 +26265,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKEyvV8e-S3KTI_gMPmZI8jntDXqW6xoJIWpQ-bmfCRWZyFVVSckeGuKK-xs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -26351,8 +26295,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAlj3RQqj_yRbgBoWTKXpiuU2Pvddv5qSQsUkP_zy-iBzgTB8BIDg0NrdeDck"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
    "sec2": []
   },
@@ -26469,12 +26413,40 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ-3OEDPf9gNVBJG2EtG450GAIij-UbQBUyu6R-QAMyT6zvlYjY00Pqc9gP9w"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "생활",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "노무현",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
+     "u": "https://www.newstomato.com/ReadNews.aspx?no=1324552",
+     "s": "뉴스토마토",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPDwzwXKONFOUdhbPYnsDpEF89sP1WgUwbp7nFNZfHjHAZYigo4C-Hu_meDWM"
+    },
+    {
+     "t": "천주교정의평화연대,\"노무현 계승은 오늘의 책임으로 입증해야\"",
+     "u": "http://www.todaysn.com/458319",
+     "s": "뉴스팟",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmLl3peayqQaAKP5guW4vmrsMVLTgE_Z_lHHxP3f291hZCi0OHTbuQfJzjZak"
+    },
+    {
+     "t": "【白雲漫評】 칼을 들기 전에 거울부터 보라",
+     "u": "https://www.c1news.kr/news/articleView.html?idxno=205991",
+     "s": "씨원뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3oTjr7Q7Nv3HzCMke7EvjrzEE-prKd1r6NFKZQFC-WGoIWJLU0AobPDwHj1k"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
   }
  ]
 }
