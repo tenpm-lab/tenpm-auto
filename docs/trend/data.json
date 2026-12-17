@@ -381,11 +381,20 @@
     {
      "t": "한국경제TV · 반차 쓰고 오픈런 하던 그 디저트…반값에 편의점 뜬다",
      "u": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130013"
+    },
+    {
+     "t": "한국경제 · '모찌' 뜬 지 얼마나 됐다고 '머랭롤'",
+     "u": "https://www.hankyung.com/article/2026112476411"
     }
    ],
-   "seen": "2026-12-15",
+   "seen": "2026-12-17",
    "added": "2026-12-08",
-   "why": "딸기 철과 겹치면서 연말 디저트로 줄 서는 메뉴가 됐어요."
+   "why": "딸기 철과 겹치면서 연말 디저트로 줄 서는 메뉴가 됐어요.",
+   "aka": [
+    "머랭롤",
+    "파블로바",
+    "머랭 롤케이크"
+   ]
   },
   {
    "id": "dujjonku",
@@ -17206,37 +17215,6 @@
    "first": ""
   },
   {
-   "id": "a3c92cffa",
-   "name": "머랭롤",
-   "cat": "먹거리",
-   "status": "rising",
-   "since": "2026년 11월",
-   "one": "입안에서 사르르 녹는 폭신한 식감의 SNS 화제 디저트예요",
-   "why": "소셜미디어를 통해 입소문이 퍼지면서 편의점 업계까지 발 빠르게 출시했대요.",
-   "body": "부드럽고 달콤한 머랭의 맛을 살린 롤케이크 형태로, 최근 디저트 유행을 선도하고 있어요. 편의점들이 잇따라 선보이며 젊은 소비자의 입맛을 사로잡고 있어요.",
-   "org": "",
-   "example": "편의점에 머랭롤 들어왔다는데 너도 먹어봤어?",
-   "src": [
-    {
-     "t": "디지털데일리 · 디저트 유행에 진심인 CU…SNS 달군 머랭롤 출시",
-     "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DT1ltblNYR05qVjVzd1Fjck1LQmF3bU8xWGV1SHBfZk90MGtKWndnNjZJVjhla1JUTkJ4RjdUbjZudlUwemR2bDNCSm92elZQQ29qMW5pRktWSExFZVI5aUFnaWs?oc=5"
-    },
-    {
-     "t": "동행일보 · CU, 유행 디저트 '머랭롤' 출시…골목 베이커리 유행 수명 짧아져",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95WWU2VUg3N1dZMURSa3dIUlFtQVRnY3F1Q1AybnotdVJlSWhRdW9pbGp3R1FWOWVybWV2RmpOMDRXVXphX01iV0ZnRUN6QnVmcUQwUHQ4RnlzTEFTMmd3MU1icGlOS3JH?oc=5"
-    },
-    {
-     "t": "한국일보 · '편디족' 공략... 머랭롤 내놓은 CU, 세븐일레븐 日 디저트 할인",
-     "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOQ2ZCU1NkM3drS19kcnFmQXExSFpMLThSS1dfS2NJYkQySU9FQzNpTnRzcUV1cTdGeFpFNFlsSzlpX3VjV2lETndjZk9vSkstTjNOS0hJVG9NdWxac3NzVUpQdTB4UGVoMUNPQXB30gFzQVVfeXFMT0RJaXF2X0tqaG81QlFfU1VncFNVeE1LblRHOHN5dVdQWmt4RUwxRDlua0JWTjVTVWtPWGdQUS1USm9sT09hYk1fTjFXVzRvOU1udWRXQVpEVEptVnJxMnVpRkRiUUl5RXI3bFBTSU1qNlQ2SQ?oc=5"
-    }
-   ],
-   "seen": "2026-12-17",
-   "added": "2026-12-14",
-   "auto": 1,
-   "first": "2026-11-25",
-   "fresh": 1
-  },
-  {
    "id": "a01ac0b02",
    "name": "늙크크",
    "cat": "말",
@@ -19523,7 +19501,7 @@
    "name": "닷생본부",
    "cat": "장소",
    "status": "rising",
-   "since": "2026년 12월",
+   "since": "2026년 12월 17일 ~ 20일",
    "one": "오픈AI가 성수에 연 챗GPT 신년 팝업",
    "why": "챗GPT 닷츠와 새해 갓생 계획을 세우는 팝업이 성수에 열렸대요",
    "body": "오픈AI가 성수동에 오픈한 체험형 팝업스토어예요. 챗GPT 기능인 '닷츠'와 함께 새해 목표와 실천 계획을 세워보는 공간으로 꾸며졌어요.",
@@ -19541,13 +19519,18 @@
     {
      "t": "파이낸셜리뷰 · 성수에서 만나는 ‘닷생본부’…챗GPT 닷츠와 신년계획 세워볼까",
      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wOFZRbTJCdUpwT083UVhWelVHR3pSUDBST3ByLW4xOG52bnJMeXN3WERjOHdnZm9VbERPNlZIOEY5V2lDQXM3N2ROYjJ4azJvR296Rkh4WFU5NW14OGJ0RFVIalVlcDF4NmR5QjYxamI0cjRSQ1E?oc=5"
+    },
+    {
+     "t": "한국센터 · 17∼20일 운영…에이전트 플랫폼 '닷츠' 체험 가능",
+     "u": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1450318"
     }
    ],
    "seen": "2026-12-17",
    "added": "2026-12-16",
    "auto": 1,
    "first": "2026-12-07",
-   "fresh": 1
+   "fresh": 1,
+   "until": "2026-12-20"
   },
   {
    "id": "a601a2036",
@@ -19555,8 +19538,8 @@
    "cat": "볼거리",
    "status": "rising",
    "since": "2026년 12월",
-   "one": "투어스의 커버 무대로 다시 뜬 역주행곡",
-   "why": "보이그룹 투어스가 수트핏 무대로 커버해 반년째 역주행 중이래요",
+   "one": "2013년 베스티 노래가 숏폼을 타고 다시 뜬 역주행곡",
+   "why": "팬 영상과 숏폼 챌린지로 퍼지더니 투어스 무대까지 화제가 됐대요",
    "body": "걸그룹 베스티의 과거 곡을 투어스가 개사와 오피스룩 콘셉트로 선보인 커버 무대예요. 숏폼 챌린지와 무대 클립이 큰 화제를 모으며 원곡까지 함께 음원 차트에서 주목받고 있어요.",
    "org": "",
    "example": "투어스 연애의 조건 무대 안경 퍼포먼스 봤어?",
@@ -19572,43 +19555,16 @@
     {
      "t": "entersia.net · 투어스,‘연애의 조건’ 제작기…경민 안경 퍼포먼스·오피스룩 비하인드",
      "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CUnFEbWhRdzFMSk5adGhlYTk3QVR4OE5XSzF6QWxjUmRnV2J3amdib0daY0FEUWNHMnRXOFVrV3UwMWp3elZyQmc3dzJ5d3V6OFdz?oc=5"
+    },
+    {
+     "t": "일간스포츠 · 줌인 '연애의 조건' 역주행",
+     "u": "https://isplus.com/article/view/isp202612090054"
     }
    ],
    "seen": "2026-12-17",
    "added": "2026-12-16",
    "auto": 1,
    "first": "2026-12-16"
-  },
-  {
-   "id": "a562e6b4b",
-   "name": "크로스젠",
-   "cat": "키워드",
-   "status": "rising",
-   "since": "2026년 12월",
-   "one": "세대와 취향 경계를 허문 패션 트렌드",
-   "why": "지그재그가 내년 패션 핵심 키워드로 크로스젠을 꼽았대요",
-   "body": "패션 플랫폼 지그재그가 제시한 2027년 소비 트렌드 키워드예요. 나이나 성별, 고정된 스타일에 얽매이지 않고 세대와 취향을 넘나드는 소비를 뜻해요.",
-   "org": "",
-   "example": "요즘은 나이 상관없이 크로스젠 스타일로 입는 게 대세래",
-   "src": [
-    {
-     "t": "연합뉴스 · 지그재그, 내년 트렌드 키워드로 '크로스젠' 선정",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMY180dXIzaUJTbFh4WE5RNWpGUTRtR3luNnZEOWo3azV4RzRsRS0tNUY4ZHFyS0tCaGljWk9lZUU1WXNubWFCT3pWRFVLRXdKYWJuRWItdmZMT0XSAWBBVV95cUxOcGsyZzBnNTlJZHpvZVB5TmRuWmljWjAtS09MazNqc0twYmVOQi0wMlpCeG1jRzJOTmZYaGN1aGNYYmRTR2RFRmMxcEdKRVdIX3MzUTR4MUhWUWJ1MjN5Zlk?oc=5"
-    },
-    {
-     "t": "뉴스1 · \"세대 넘나드는 취향\"…지그재그, 내년 트렌드 키워드 '크로스젠' 제시",
-     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oRUFCNkpCeTl5Z3VKdFdpYWlOcTJxcjFJdU1DUnVVQ3kyVXFTREdLVnV1d2pIWS1Rb2ZTUzNtTlZwSERZWWhzaGlkeE03WWNZM25NS2pIVW9hazJfVDdB?oc=5"
-    },
-    {
-     "t": "뉴시스 · 지그재그 \"내년 패션 키워드 크로스젠\"…소비 경계 허물어진다",
-     "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jTE1TYzU0X2Q3WXBlMDM3c3RsTnhkdW5tNHp4ZlpldkwwTGMtbFIzUzNDNjA4SUJ6MFBoVndENWxYZng0TXdrdnlkczBDQ1p5UGZCQ2hrVEZrTzh5eWZVNmJUR2FxTjctOVJaVExiLVhhTWlDTDM1S9IBeEFVX3lxTE1jTE1TYzU0X2Q3WXBlMDM3c3RsTnhkdW5tNHp4ZlpldkwwTGMtbFIzUzNDNjA4SUJ6MFBoVndENWxYZng0TXdrdnlkczBDQ1p5UGZCQ2hrVEZrTzh5eWZVNmJUR2FxTjctOVJaVExiLVhhTWlDTDM1Sw?oc=5"
-    }
-   ],
-   "seen": "2026-12-17",
-   "added": "2026-12-16",
-   "auto": 1,
-   "first": "2026-12-16",
-   "fresh": 1
   },
   {
    "id": "a62a2473b",
@@ -19881,32 +19837,6 @@
    "first": "2026-12-03"
   },
   {
-   "id": "ac662c8cd",
-   "name": "뎁스",
-   "cat": "키워드",
-   "status": "rising",
-   "since": "2026년 12월",
-   "one": "수면의 질과 본질적 가치에 집중하는 깊이 있는 침구 소비 트렌드",
-   "why": "수면 산업에서 본질적인 숙면과 기술력에 집중하는 경향이 커져서래요",
-   "body": "침구 및 수면 시장에서 거론된 트렌드 키워드로, 좋은 잠을 위한 깊이(Depth)와 본질적인 가치에 집중하는 소비를 뜻해요. 슬립맥싱 등의 유행에 이어 기능성과 숙면 환경을 진정성 있게 챙기려는 흐름을 반영하고 있어요.",
-   "org": "",
-   "example": "",
-   "src": [
-    {
-     "t": "한스경제 · 이브자리, 2027년 침구 트렌드 키워드 ‘뎁스’ 제시",
-     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNblZyTUtha3lVdGdicEZQNXR3Y01DUURob2ZSWjFDWlB4U3huNTBVSVNGeGpxUWZNYzBzOHdoMzZEMlZrVTVJOGRfTzFIaWhyUHNZZDAyNGhpQmRYMFlCcDlHZnJxRHhUN21R0gFvQVVfeXFMTkpiN0xNWk0yU09SQ3ZwUmp3eUE3RFJQeDlIMEVMd1hNSi14NkY0aXZhUjI4UWZ4d2xxM19CMWQxTlUzeXVhMkd2akJvUzNVNFQzbUlENXBLTjAyWUV2NkRSN3dJaUQxc241dmZQWjRj?oc=5"
-    },
-    {
-     "t": "프라임경제 · [카드] 슬립맥싱 다음은?…침구업계가 주목한 '뎁스'",
-     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rYXVrMDlHbFRJSjU1OEZ5OFVsbk1lQ3ctc1A3VFVOQ3FkSlp1TFJGVzlkX3ZrT0hMblVpaDhLMEptZFh1dzhINFNBalRKOTJ6ZldoejBkb3F6LUZaZk9oUi02b3AzUQ?oc=5"
-    }
-   ],
-   "seen": "2026-12-17",
-   "added": "2026-12-17",
-   "auto": 1,
-   "first": "2026-12-17"
-  },
-  {
    "id": "a725af4ec",
    "name": "샤갈",
    "cat": "말",
@@ -19997,6 +19927,134 @@
    "auto": 1,
    "first": "2026-11-10",
    "fresh": 1
+  },
+  {
+   "id": "godiva-mochi",
+   "name": "고디바 모찌",
+   "aka": [
+    "고디바 찹쌀떡"
+   ],
+   "cat": "먹거리",
+   "status": "hot",
+   "since": "2026년 9월",
+   "one": "초콜릿 브랜드 고디바가 잠실에서만 파는 초코 찹쌀떡",
+   "why": "한 곳에서만 팔아 오픈런 줄이 생기더니 예약제로 바뀌었대요.",
+   "body": "팥 대신 초콜릿 가나슈, 프랄린, 생과일, 젤라또를 넣은 찹쌀떡이에요. 잠실 롯데월드몰 매장에서만 팔고, 새벽 줄이 길어지자 앱 예약으로 하루 판매분을 나눠 팔아요.",
+   "org": "고디바 롯데월드몰점",
+   "example": "고디바 모찌 예약 오전 10시에 열린대, 알람 맞춰",
+   "src": [
+    {
+     "t": "한국경제 · 새벽 4시부터 줄 섰어요…찹쌀떡 하나에 '오픈런 대란'",
+     "u": "https://www.hankyung.com/article/202610139278g"
+    },
+    {
+     "t": "지금 여기는 · 서울 유행 디저트 정리: 한정선·고디바 모찌",
+     "u": "https://nowyeogi.com/posts/seoul-trending-desserts-2026-11/"
+    }
+   ],
+   "seen": "2026-12-17",
+   "added": "2026-12-17",
+   "hot": 1
+  },
+  {
+   "id": "stranger-things-popup",
+   "name": "기묘한 이야기 10주년 팝업 (성수)",
+   "aka": [
+    "기묘한 이야기 팝업",
+    "업사이드 다운 팝업"
+   ],
+   "cat": "장소",
+   "status": "rising",
+   "since": "2026년 12월 4일 ~ 2027년 2월 1일",
+   "one": "넷플릭스 '기묘한 이야기' 10주년 기념 공식 팝업",
+   "why": "시리즈 10주년이라 뒤집힌 세계를 꾸민 공간이 성수에 열렸대요.",
+   "body": "성수동 렉트 커먼즈에서 여는 넷플릭스 공식 팝업이에요. 드라마 속 '업사이드 다운'을 꾸민 공간을 돌아보고 공식 굿즈도 살 수 있어요.",
+   "org": "넷플릭스",
+   "example": "기묘한 이야기 팝업 사진 찍기 좋대, 주말에 성수 가자",
+   "src": [
+    {
+     "t": "팝가 매거진 · 26년 12월 성수 팝업스토어 가볼만한곳",
+     "u": "https://popga.co.kr/content/magazine/606"
+    }
+   ],
+   "seen": "2026-12-17",
+   "added": "2026-12-17",
+   "until": "2027-02-01"
+  },
+  {
+   "id": "seed-vault-26",
+   "name": "기억 저장소 SEED VAULT 26 (성수)",
+   "aka": [
+    "2026 기억 저장소",
+    "시드볼트 26"
+   ],
+   "cat": "장소",
+   "status": "rising",
+   "since": "2026년 11월 21일 ~ 2027년 1월 24일",
+   "one": "질문에 답하며 올 한 해를 카드에 담아 보는 연말 결산 전시",
+   "why": "연말이라 한 해 돌아보기 전시가 성수에 열렸대요.",
+   "body": "성수동 T 팩토리에서 여는 연말 전시예요. 몇 가지 질문에 답하면서 올해 기억을 메모리 카드에 담아 보는 체험이 중심이에요.",
+   "org": "T 팩토리 성수",
+   "example": "올해 정리하러 기억 저장소 전시 가볼래?",
+   "src": [
+    {
+     "t": "위픽레터 · 이번 주 성수! 2026년 12월 둘째 주",
+     "u": "https://letter.wepick.kr/post/26916"
+    },
+    {
+     "t": "팝가 매거진 · 26년 12월 성수 팝업스토어",
+     "u": "https://popga.co.kr/content/magazine/606"
+    }
+   ],
+   "seen": "2026-12-17",
+   "added": "2026-12-17",
+   "until": "2027-01-24"
+  },
+  {
+   "id": "gangnam-remix-dance",
+   "name": "강남스타일 리믹스 칼군무",
+   "aka": [
+    "강남스타일 리믹스 챌린지"
+   ],
+   "cat": "온라인",
+   "status": "rising",
+   "since": "2026년 12월",
+   "one": "리믹스한 '강남스타일'에 맞춰 칼같이 맞춘 단체 춤 릴스",
+   "why": "익숙한 노래를 새 박자로 바꿔 칼군무를 맞추는 영상이 릴스에 퍼졌대요.",
+   "body": "싸이 '강남스타일'을 리믹스한 음원에 맞춰 여럿이 동작을 딱딱 맞춰 추는 릴스예요. 다들 아는 노래라 보는 사람도 따라 하기 쉬워요.",
+   "org": "",
+   "example": "우리 동아리도 강남스타일 리믹스 칼군무 찍자",
+   "src": [
+    {
+     "t": "고구마팜 · 유행 이제 곶감~ 지나가기 전에 탑승해야 할 인기 릴스 모음 (12/1)",
+     "u": "https://gogumafarm.kr/%ec%9c%a0%ed%96%89-%ec%9d%b4%ec%a0%9c-%ea%b3%b6%ea%b0%90-%ec%a7%80%eb%82%98%ea%b0%80%ea%b8%b0-%ec%a0%84%ec%97%90-%ed%83%91%ec%8a%b9%ed%95%b4%ec%95%bc-%ed%95%a0-%ec%9d%b8%ea%b8%b0-%eb%a6%b4%ec%8a%a4/"
+    }
+   ],
+   "seen": "2026-12-17",
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mochi-cream-munchkin",
+   "name": "모찌 크림 먼치킨",
+   "aka": [
+    "던킨 모찌 먼치킨"
+   ],
+   "cat": "먹거리",
+   "status": "rising",
+   "since": "2026년 12월",
+   "one": "찹쌀 도넛에 요거트 크림과 과일을 넣은 던킨 신메뉴",
+   "why": "찹쌀떡 디저트 유행을 타고 특화 매장에서 잘 팔려 전국으로 늘었대요.",
+   "body": "쫀득한 찹쌀 도넛 안에 요거트 크림과 과일을 채운 먼치킨이에요. 과일 찹쌀떡 유행과 비슷한 맛이라 도넛 가게에서 먼저 반응이 왔어요.",
+   "org": "던킨",
+   "example": "과일 찹쌀떡 대신 모찌 크림 먼치킨 사 갈까?",
+   "src": [
+    {
+     "t": "세계일보 · 당 줄인 케이크부터 두유 도넛까지…유통업계 연말 신제품 경쟁",
+     "u": "https://www.segye.com/newsView/20261212502534"
+    }
+   ],
+   "seen": "2026-12-17",
+   "added": "2026-12-17"
   }
  ]
 }
