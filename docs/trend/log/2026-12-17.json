@@ -518,7 +518,7 @@
 "kw": "윤성한",
 "best": 1,
 "first": "09:16",
-"last": "10:16",
+"last": "10:32",
 "sec": "경제",
 "why": "주식 단타 매매로 1억 넘게 날렸대요.",
 "ev": "",
@@ -543,7 +543,7 @@
 "kw": "카트라이더 cbt",
 "best": 1,
 "first": "10:01",
-"last": "10:16",
+"last": "10:32",
 "sec": "IT",
 "why": "넥슨이 서비스 종료 3년 만에 카트라이더 재출시를 위한 CBT 모집을 시작한대요.",
 "ev": "신상",
@@ -574,7 +574,7 @@
 "kw": "한국경제",
 "best": 1,
 "first": "10:16",
-"last": "10:16",
+"last": "10:32",
 "sec": "경제",
 "why": "미국의 차세대 칩 기술 수출통제에서 한국은 면제되었대요.",
 "ev": "",
@@ -582,22 +582,47 @@
 "story": "미국의 차세대 칩 핵심 BSPD 기술 수출통제에서 한국은 면제되었대요. 최태원 회장은 반도체 편중이 심각하다며 한국 경제의 남은 시간은 5년이라고 경고했어요. AI 중심 성장 모델로의 전환이 제안되었어요.",
 "news": [
 {
-"t": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru",
-"u": "https://kr.investing.com/news/stock-market-news/article-2211120",
-"s": "Investing.com 한국어",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYRXQZccZ4fakE248HzE_EUZQ1h5ewpPSG7xr__LwvzmsUhPsz-B75xUUDmoM"
+"t": "예탁원, 8년 만에 '자본시장 인프라의 이해' 전면개정판 발간",
+"u": "https://www.newsis.com/view/NISX20261217_0003912575",
+"s": "뉴시스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn0qGOKLP5wLGBFGkhXOsPlqEMoVjhbqB9EAIZUe8OJAiVUHGpwCGnHMo1LQ8"
 },
 {
-"t": "미 재무, 저사양 반도체 중국 판매에 긍정적…“재투자하면 좋은 일”",
-"u": "https://news.kbs.co.kr/news/view.do?ncd=8741197",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQeQW9GPZYRbRjOHMf5axI-6qGrSAs1qr1fvuOpE612TGG6h6oHQovQXg8Ms4"
-},
-{
-"t": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합)",
-"u": "https://www.yna.co.kr/view/AKR20261217023551071",
+"t": "예탁원, '자본시장 인프라의 이해' 발간…\"8년만 전면개정판\"",
+"u": "https://www.yna.co.kr/view/AKR20261217039900008",
 "s": "연합뉴스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReuzyA1cUqLxD9yeHaib5lvb1rHT1mvVc1Gi2L4qW4RF_qSNmEEPOsbtu7PpI"
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXQJT3LXfnZuPGrVdDh7vJCCrBjPuxB8HS-QnN2X5ifKj4Rva915-QYuC75qw"
+},
+{
+"t": "예탁결제원, 자본시장 인프라 안내서 8년 만에 개정…전자책 무료 공개",
+"u": "https://www.viva100.com/article/20261217500232",
+"s": "브릿지경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEadk-MJrL4aeM8_0QF5eW2hSb9xOBF4gsTVWOEnKgF898siRuAGE1hm3O3sw"
+}
+]
+},
+{
+"kw": "채무",
+"best": 1,
+"first": "10:16",
+"last": "10:32",
+"sec": "연예",
+"why": "이혜영이 이상민의 사과를 받아들이며 채무 공방이 마무리되었대요.",
+"ev": "",
+"topic": "이혜영 이상민 40억 빚 공방",
+"story": "배우 이혜영이 전 남편 가수 이상민과의 40억 원 채무 대위 변제 논쟁에서 사과를 받아들였대요. 이혜영 측은 더는 서로 상처를 주지 않고 갈등을 마무리하고 싶다는 뜻을 밝혔어요.",
+"news": [
+{
+"t": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+"u": "https://www.mk.co.kr/news/hot-issues/12236040",
+"s": "매일경제",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVLyItQjomJkyA_Bl0pztJebrowUiGsUMXiMrPcrYv50jYZpDENwOqYlzHocs"
+},
+{
+"t": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
+"u": "https://www.newsis.com/view/NISX20261217_0003912480",
+"s": "뉴시스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzsOa7P-y49rHLNhirQqej35Aq65upwIczDsC2kW0oRHI4HjF7PfXeC9B7Kuc"
 }
 ]
 },
@@ -786,7 +811,7 @@
 "kw": "스페이스 엑스 스타링크",
 "best": 2,
 "first": "09:16",
-"last": "10:16",
+"last": "10:32",
 "sec": "IT",
 "why": "궤도에서 스타링크 위성 1000기를 내린대요.",
 "ev": "",
@@ -804,25 +829,6 @@
 "u": "https://zdnet.co.kr/view/?no=20261215153758",
 "s": "지디넷코리아",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqgESPtWRc6k_yM6sQVcam-WUHvXF2HDgpS06v-dcioOY-sz51EOzpyLTcP3k"
-}
-]
-},
-{
-"kw": "채무",
-"best": 2,
-"first": "10:16",
-"last": "10:16",
-"sec": "연예",
-"why": "이혜영이 이상민의 사과를 받아들이며 채무 공방이 마무리되었대요.",
-"ev": "",
-"topic": "이혜영 이상민 40억 빚 공방",
-"story": "배우 이혜영이 전 남편 가수 이상민과의 40억 원 채무 대위 변제 논쟁에서 사과를 받아들였대요. 이혜영 측은 더는 서로 상처를 주지 않고 갈등을 마무리하고 싶다는 뜻을 밝혔어요.",
-"news": [
-{
-"t": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
-"u": "https://www.newsis.com/view/NISX20261217_0003912480",
-"s": "뉴시스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzsOa7P-y49rHLNhirQqej35Aq65upwIczDsC2kW0oRHI4HjF7PfXeC9B7Kuc"
 }
 ]
 },
@@ -998,7 +1004,7 @@
 "kw": "제32보병사단",
 "best": 3,
 "first": "09:16",
-"last": "10:16",
+"last": "10:32",
 "sec": "사회",
 "why": "훈련 중 부상 전우를 돕다 큰 부상을 입었대요.",
 "ev": "",
@@ -1029,13 +1035,19 @@
 "kw": "정청래",
 "best": 3,
 "first": "10:16",
-"last": "10:16",
+"last": "10:32",
 "sec": "정치",
 "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
 "ev": "",
 "topic": "정청래 탄핵 발언 공방",
 "story": "조희대 대법원장 탄핵이 당 분위기 일신에 도움이 될 것이라는 정청래 전 대표의 발언을 두고 논란이 일었어요. 더불어민주당 김민석 대표는 정무적 의미를 담아 탄핵하는 경우는 없다고 선을 그었어요. 국민의힘도 헌정질서를 무너뜨렸다고 비판했어요.",
 "news": [
+{
+"t": "정청래 \"조희대 탄핵, 인용 안돼도 당 분위기 일신하는데 좋아\"",
+"u": "https://www.chosun.com/politics/politics_general/2026/12/17/DXEKSAEVKRH5VL4B5G62VW2JEM/",
+"s": "조선일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB9r6blwmJOh9R6o-DOlId95r3ZruWMV84SeoI6q0KD4xCd8g_o5MIJaW5Qp0"
+},
 {
 "t": "‘분위기 일신용 탄핵’ 정청래 발언에…김민석 “그런 경우는 없다”",
 "u": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
@@ -1047,12 +1059,37 @@
 "u": "https://www.yna.co.kr/view/AKR20261217049600001",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQMqC2M8_Gp6gYOX45XZk-vvUQcw1IDU0K4SPcDWM9yTbp1A4kfdxuFkFqumzM"
+}
+]
 },
 {
-"t": "국힘, 정청래에 “내부 분열 수습하겠다고 헌정질서 무너뜨렸나”",
-"u": "https://weekly.khan.co.kr/article/202612162024001",
-"s": "주간경향",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYaBape-m3G9SpaAWGAZEjKjUxFcurPz8ev9EYIBNW5F7YG21rTRGqwBOiM-k"
+"kw": "나는솔로 35기",
+"best": 3,
+"first": "10:32",
+"last": "10:32",
+"sec": "연예",
+"why": "나는솔로 35기 솔로남녀들이 첫인상 선택에서 서로 엇갈렸대요.",
+"ev": "발표",
+"topic": "나는솔로 35기 첫인상 선택",
+"story": "나는솔로 35기 솔로남녀들이 첫인상 선택에서 서로 엇갈렸대요. 솔로남들은 입소 첫날부터 신경전을 벌이기도 했어요. 몰표녀로 꼽힌 정숙도 마음이 바뀌었다고 해요.",
+"news": [
+{
+"t": "여자들의 첫인상 선택! 근데 이제 엇갈려버린.. #나는솔로 EP.284ㅣSBS PLUS X ENAㅣ수요일 밤 10시 30분",
+"u": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641354",
+"s": "programs.sbs.co.kr",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR65OwskORMm1SSAVPURxsCR49dytAPna6dSG5kGK4YWOxjbFt52Hzj3qxYZDs"
+},
+{
+"t": "‘나는 솔로’ 35기, 첫날부터 혼돈⋯‘몰표녀’ 정숙도 마음 바뀌었다",
+"u": "https://www.etoday.co.kr/news/view/2661955",
+"s": "이투데이",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDzb3cxmVQdA1wwTBUFzB4vnU-JdK-_Oree3O5i0XyaBNmRVtlgNTHL2ISzJE"
+},
+{
+"t": "'나는솔로' 35기 솔로남들, 입소 첫날부터 신경전…\"기분 안좋아, 확 짜증\"",
+"u": "https://www.news1.kr/entertain/broadcast-tv/6388404",
+"s": "뉴스1",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoPQpDZ8VCjMJbvha8h_wkbixBcysRN90nE5dBb0Dn_S37F4tWqC-m2dVKgOE"
 }
 ]
 },
@@ -1253,6 +1290,31 @@
 "u": "https://www.news1.kr/local/jeonbuk/6388824",
 "s": "뉴스1",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIMqdsuzBN0RUloYYPYbTxNn5X51fE6rl8XC26nj0tAmd-daA3Wuf0VZ7_HRg"
+}
+]
+},
+{
+"kw": "당진시",
+"best": 5,
+"first": "10:32",
+"last": "10:32",
+"sec": "사회",
+"why": "당진시에 한국폴리텍대학 직업훈련센터 개설이 추진된대요.",
+"ev": "",
+"topic": "당진시 폴리텍대 센터 추진",
+"story": "당진시에 한국폴리텍대학 직업훈련센터 개설이 추진된대요. 당진시는 지역 산업현장에 필요한 인력을 양성하기 위해 업무 협약을 체결했어요. 센터는 내년 2개 과정부터 운영될 예정이에요.",
+"news": [
+{
+"t": "김기재 당진시장 “전통시장 재건축에 아케이드도 함께”…박수현 지사 “도비 20억으론 부족”",
+"u": "https://www.greened.kr/news/articleView.html?idxno=357730",
+"s": "녹색경제신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnf4D3nbqBcCyQBs-A-Qn3_a6OdQw0IqfMRfysvEEKcTrGi-KnfOztWGspLDI"
+},
+{
+"t": "당진시, 한국폴리텍대학 직업훈련센터 개설 추진 업무 협약 체결",
+"u": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1078477",
+"s": "내외뉴스통신",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdZzRYHWygcraEl46sgy_8gnqnUO7ng9OD5neQgXzrrquwW1C3HizlMFGcH9o"
 }
 ]
 },
