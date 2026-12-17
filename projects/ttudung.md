@@ -1,0 +1,44 @@
+# 뚜둥 (ttudung.com) — 무료 실검·요즘 말 사이트
+
+지금 가장 힘주는 프로젝트. 첫 화면은 유튜브 쇼츠처럼 넘기는 영상. 돈은 사람 모인 뒤 애드센스·제휴.
+지난 결정·버그 이야기 전부: projects/history/ttudung.md (필요할 때만 grep).
+
+## 구조
+- 파일: tenpm-auto/docs/trend/ (index.html 한 파일 + data.json 말 사전 + live.json 실검 + rel.json 말별 영상 + feed.json 쇼츠용 + w/·s/·log/·year/ 페이지)
+- 배포: 공개 저장소 tenpm-lab/ttudung 의 deploy.yml 이 4분마다 이어달리기로 tenpm-auto/docs/trend 를 Pages 에 올림. 이 세션은 ttudung 에 push 못 함(고칠 땐 크롬 깃허브 웹 편집).
+- 고친 뒤 '반영됐다'고 말하기 전에 `gh run list -R tenpm-lab/ttudung` 성공 확인. 폰은 ttudung.com/?v=숫자 로 열면 새로 받음.
+- 로봇(Claude 토큰 0): trend_live.yml 15분마다(post.yml 이 깨움) = trend_live.py 실검 + 제미나이 설명(Secrets GEMINI_KEYS) + trend_yt.py live 영상 + 07·19시 trend_words.py 새 말 찾기 + 매시 tools/gc_stats.py 방문자.
+- 유튜브 하루 한도 장부 docs/trend/ytq.json (CAP 9,000, 한국 17시 초기화). 키는 Secrets YOUTUBE_KEY 하나만.
+- 방문자: GoatCounter(ttudung) → stats/ttudung/report.md (못 찾은 검색어 칸도). 애드센스 ca-pub-2551767470418669 가입·연결 완료, 지급 정보 입력 → 승인 대기.
+- 의견·제보·반응·아는말: Apps Script "뚜둥 사이트 연결 (사용 중)" → 구글 시트 + 디스코드 알림. 고칠 땐 배포 관리 → 연필 → 새 버전(새 배포 금지). 코드 tools/trend_sheet.gs.
+- 도메인 ttudung.com 가비아(2027-12 연장).
+
+## 화면 (index.html)
+- 탭: 🎬쇼츠(sf, 첫 화면) · 🔥실검(#t=live) · 💬이게 뭔 말(word) · 👀이게 뭔데(dict) · 🏆결산. 이게 뭔 말/이게 뭔데도 기본은 순위 쇼츠(buildRank, TOP 50), '📋 목록'으로 글자 목록.
+- 기준: 입으로 따라 말하면 '이게 뭔 말', 먹고·가고·사고·보고·따라 하면 '이게 뭔데'.
+- 쇼츠 플레이어: 유튜브 iframe 하나(SFP)를 계속 쓰고 loadVideoById 로 바꿈(그래야 소리가 이어짐). sfWatch 가 멈춤 감지(사파리 3초·그 외 1.5초) → 재생 다시. 소리 문(sfGate)은 아이폰에서 스크롤이 막혀서 꺼둠 — 다시 켜지 말 것.
+- 카톡 안 브라우저면 kakaotalk://web/openExternal 로 바깥 브라우저로 넘김.
+- 폰(560px 이하): 영상 칸 가로 꽉, 위 칸 납작(회색 알약 탭·분홍 밑줄 분류).
+- 영상 기준 = 세로 영상(is_tall: embed 비율 o=v). 2초 넘게 본 영상은 ddeum_sfseen 에 남겨 뒤로 미룸.
+- 슬로건 "요즘 뭐 뜸? 넘겨보면 앎" (title·og·manifest·trend_build TAG). og 그림 og/site2.jpg.
+- 지켜야 할 것: 목록은 map(it=>rowHTML(it)) (map(rowHTML) 금지), .th·.ex·.lv·.more 이름 겹침 주의, 숫자 강조·꼬리표 꾸밈 다시 넣지 말 것, 같은 모양 색 상자 줄줄이 금지, 노란 칸 이름 '요즘력 테스트' 유지.
+
+## 데이터 규칙 (data.json)
+- 필드: id·name·cat·status(hot/rising/steady/fading)·since·one·body·why·org·example·src·seen·added·word/hot/ch·until·aka·amb.
+- 출처 1곳 이상(가능하면 2곳), 내 말로, 지어낸 숫자 금지. 지난 유행은 지우지 말고 fading. 다시 화제면 seen 만 오늘로.
+- 저절로 식음: until 지남·seen 60일 넘음 → 지난 유행, hot 인데 seen 21일 넘음 → 떠오르는 중.
+- 흔한 낱말과 겹치는 말(산사·푸른길 등)은 amb:1 → 영상 고를 때 설명 낱말도 같이 있어야 맞음.
+- 사건·참사·사망·정치 갈등 말은 넣지 않음. 별거 아닌 일회성 언급(우영우 등)도 안 넣음.
+- 정기 작업 '뚜둥 트렌드 업데이트'가 candidates.json·auto:1·못 찾은 검색어·제보를 확인.
+
+## 뚜둥 SNS (예열)
+- 쓰레드 @ttudung.official·인스타 — 토큰 THREADS_TOKEN_TTUDUNG·INSTAGRAM_TOKEN_TTUDUNG. 자동 글(ttudung_gen.py·ig_post.py)은 posts/ttudung/ON 있을 때만 — 기획 문(손글 3개+댓글 달린 글 1개) 통과 전엔 켜지 말 것. 기획 문서 https://claude.ai/artifact/VXATUweJPF8W5aaQffnWxD
+- 팔로우는 Claude가 자동으로 하지 말 것(12/14 18곳 연달아 팔로우 → 24시간 잠김). 뚜둥 쓰레드는 SMS 과다로 잠긴 적 있음.
+
+## 남은 것·아이디어
+- 순위 TOP 50 세로 영상 채우기(trend_yt related 가 TOP 안 빈 말 먼저, 진행 중).
+- 로고 시안 → 아이콘 교체 → 서치콘솔 색인 요청(급하지 않음). 네이버 서치어드바이저 RSS 제출됨.
+- 아이디어: 하루 판(아침판·저녁판), '끝물' 단계, 말의 뿌리(어원 이야기, 나중에), 오답 노트.
+
+## 뚜둥 예열 링크 ("뭐할까?" 때)
+  - 뚜둥 예열 링크도 같이 (12/14 사장님 "앞으로 뭐할까 할때 저거도 너가 링크 줘. 좋아요 댓글 할.."): 크롬(뚜둥 계정)으로 밈·신조어·트렌드 글 중 하루 안팎·반응 많은 것 3개 링크 + 짧은 댓글 초안(그 글 말투). 좋아요·댓글은 사장님 손으로. 뚜둥 홍보 댓글(12/14 사장님 "신조어 글에 댓글로 뚜둥 홍보해도 거부감 없을거 같은데"): 신조어·밈 글이면 3개 중 1개 정도만, 글이 묻는 것에 답이 될 때만 '프로필에 있어' + 필요하면 사이트 캡처 사진. 링크 직접은 상대가 되물을 때만(첫 글 12/17 뒤엔 조금 늘려도 됨). 뚜둥이 팔로우한 곳: 쓰레드 11(mim_mim_kr·for_you_tip·writer_aoi·bupilkim·mimi_zip58·alkong._.i·sikhu.zzal·dyno.kr·goojeon.insight·j_eunchoi·oldphotokorea), 인스타 7(mim_mim_kr·for_you_tip·dyno.kr·goojeon.insight·sikhu.zzal·oldphotokorea·writer_aoi). 새 계정이라 하루 10곳 안팎만 더 팔로우 — 단, 12/14 Claude가 크롬으로 18곳 연달아 팔로우한 직후 쓰레드가 '로봇 아님'·폰 인증을 걸었고 문자가 안 와 24시간 잠김 → 팔로우는 Claude가 자동으로 하지 말고 사장님 손으로만.

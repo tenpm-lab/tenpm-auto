@@ -42,7 +42,36 @@ def qload():
         q = json.loads(QF.read_text(encoding="utf-8"))
     except Exception:
         q = {}
-    return q if q.get("d") == qday() else {"d": qday(), "used": 0, "live": 0}
+    if q.get("d") == qday():
+        return q
+    if q.get("d"):
+        PREV.update(q)   # 하루가 넘어감 → 어제 숫자로 폰 알림(맨 아래 daily_note)
+    return {"d": qday(), "used": 0, "live": 0, "got": 0}
+
+
+PREV = {}
+
+
+def daily_note():
+    """12/17 사장님 "될때마다 그거도 알림 못받으려나?" → 하루 한 번(한도 초기화되는 한국 17시쯤) 묶어서 ntfy."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not PREV or not topic:
+        return
+    try:
+        d = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
+        items = d["items"] if isinstance(d, dict) else d
+        rel = json.loads((ROOT / "rel.json").read_text(encoding="utf-8"))
+        rk = rank_top(items, 50)
+        top = sorted(rk, key=lambda i: rk[i]) if isinstance(rk, dict) else list(rk)
+        miss = lambda n: sum(1 for i in top[:n] if not any(is_tall(v) for v in (rel.get(i) or {}).get("v", [])))
+        msg = (f"어제 영상 붙은 말 {PREV.get('got', 0)}개 · 한도 {PREV.get('used', 0):,}/{CAP:,}\n"
+               f"아직 세로 영상 없는 말: TOP10 중 {miss(10)}개 · TOP50 중 {miss(50)}개 · TOP100 중 {miss(100)}개")
+        req = urllib.request.Request("https://ntfy.sh/" + topic, data=msg.encode("utf-8"),
+                                     headers={"Title": "뚜둥 영상 하루 정리".encode("utf-8").decode("latin-1"), "Tags": "movie_camera"})
+        urllib.request.urlopen(req, timeout=15)
+        print("하루 알림 보냄")
+    except Exception as e:
+        print("하루 알림 실패", type(e).__name__, e)
 
 
 def qsave(q):
@@ -224,6 +253,9 @@ def related():
         allv.sort(key=lambda v: (not is_tall(v), -(v.get("n") or 0)))
         rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 3, "v": allv[:6]}
         done += 1
+        if any(is_tall(v) for v in allv[:6]):
+            Q["got"] = Q.get("got", 0) + 1
+            qsave(Q)
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     have = sum(1 for x in rel.values() if x.get("v"))
     print(f"관련 영상 이번 {done}개 찾음 · 영상 있는 말 {have}/{len(d)} · 남은 말 {max(0, len(todo) - done)}")
@@ -374,6 +406,9 @@ def feed():
 if __name__ == "__main__":
     if not KEY:
         sys.exit("YOUTUBE_KEY 없음")
+    if PREV:   # 하루 넘어간 첫 실행: 어제 정리 알림 한 번 + 새 장부 저장(다음 실행에서 또 안 보내게)
+        daily_note()
+        qsave(Q)
     if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
         for f in (recheck, related, orient_fill, feed):   # 12/16 실검 영상(live_rel) 끔
             try:

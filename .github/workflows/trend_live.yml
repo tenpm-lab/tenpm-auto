@@ -43,11 +43,13 @@ jobs:
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: 실검 영상 + 남는 한도로 말 영상 (실패해도 계속)
         continue-on-error: true
         run: python trend_yt.py live
         env:
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       - name: 뚜둥 방문자 숫자 (매시 한 번, 실패해도 계속)
         continue-on-error: true
         run: |
