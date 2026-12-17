@@ -483,6 +483,17 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 @keyframes appnag{from{transform:translateY(30px);opacity:0}}@media (prefers-reduced-motion:reduce){#appnag{animation:none}}
 .hsteps{margin:6px 0 4px;padding:0;list-style:none;counter-reset:h}.hsteps li{counter-increment:h;display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;line-height:1.5}
 .hsteps li::before{content:counter(h);flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--ddeum);color:#fff;font-size:13px;font-weight:900;display:grid;place-items:center;margin-top:1px}
+/* 12/17 피드백 "글자가 눈에 안들어온대 전체적으로" → 영상 위 제목이 영상 속 자막·배경과 겹쳐 안 읽힘. 제목 칸에 어두운 띠를 깔고, 작은 글씨들 키우고 진하게 */
+.sv .hd{left:0;right:0;top:0;padding:14px 16px 16px;background:rgba(12,11,22,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.sv .hd::after{content:"";position:absolute;left:0;right:0;top:100%;height:28px;background:linear-gradient(rgba(12,11,22,.55),transparent);pointer-events:none}
+.sv .nm2{text-shadow:none;letter-spacing:.2px}
+.sv .nsub{color:#E4E3EE!important;opacity:1!important;font-size:14px!important}
+.sv .bait{font-size:17px;margin-top:9px;text-shadow:none}
+.sv .tap{background:linear-gradient(180deg,transparent 0,transparent 55%,rgba(0,0,0,.88) 100%)}
+.sv .vt{font-size:13.5px;font-weight:700;opacity:1;text-shadow:0 1px 4px rgba(0,0,0,.9)}
+.sv .rb button{font-size:12.5px}.sv .rb button span{background:rgba(12,11,22,.62)}
+.sfc button{font-size:14px}
+.sv .mu{background:rgba(12,11,22,.8);font-size:15px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
