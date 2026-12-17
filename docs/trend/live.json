@@ -436,7 +436,7 @@
   {
    "kw": "설운도",
    "first": "01:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -552,7 +552,7 @@
   {
    "kw": "대진연",
    "first": "02:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -612,7 +612,7 @@
   {
    "kw": "스팀 겨울할인",
    "first": "03:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 2,
    "news": [
     {
@@ -642,7 +642,7 @@
   {
    "kw": "토마스 프랑크",
    "first": "03:31",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -700,7 +700,7 @@
   {
    "kw": "플리트우드 대 에버턴",
    "first": "05:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -746,7 +746,7 @@
   {
    "kw": "이다현",
    "first": "06:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -774,7 +774,7 @@
   {
    "kw": "카를로스 알카라스",
    "first": "06:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 2,
    "news": [
     {
@@ -798,23 +798,53 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "이준영",
+   "first": "06:31",
+   "last": "06:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버지",
+     "u": "https://www.mk.co.kr/news/hot-issues/12236947",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf92crIGgF5hTkrYBdyfLOBd0CHL99fx8SCa2P8-h0zlskqHKaQcw_rp1IC6k"
+    },
+    {
+     "t": "이준호는 쉴 틈이 없다…또 트로피 들고 차기작까지 접수 [투데이픽]",
+     "u": "https://m.imbc.com/enews/view/528391",
+     "s": "MBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpu0pQawJDzgjExUxZinadc_zgLYHcolzvEk-umxlcHfy9k3g_EoSVaSnoMFQ"
+    },
+    {
+     "t": "이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxW_pU-KHARfE7P8Cob4r5WQWI8t2zEjtHxawCBQWg_l2dhPUNYy5v8UrvtL4"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "울산광역시",
+   "first": "06:31",
+   "last": "06:31",
+   "best": 3,
+   "news": [
+    {
+     "t": "\"작은 온정이 모여 이웃들에 큰 희망으로\"",
+     "u": "http://www.ujeil.com/news/articleView.html?idxno=396887",
+     "s": "울산제일일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkACUc2scgTPOH3BElvaPd3M-6i6Ad6_Y9sk4kQqsXcIekumTFxQSTolzSBms"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "이순채": {
-   "why": "1700만 조회수 이삭토스트 알바생 이순채, 두 번째 영상 공개",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "이삭토스트 알바생 이순채",
-   "n": 1,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/11/desk_20261211_201346_1_11_Large.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872818_37004.html"
-  },
   "펀치": {
    "why": "오랑우탄 인형으로 화제였던 일본의 아기 원숭이 펀치가 생후 16개월 만에 숨졌대요.",
    "topic": "인형 품던 아기원숭이 펀치 사망",
@@ -15025,6 +15055,66 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
   },
+  "혼인": {
+   "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
+   "topic": "혼인지원금 최대 100만원 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding license certificate"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580514.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261217580518",
+   "story": "내년부터 혼인신고를 한 부부는 연령과 소득, 과거 혼인 이력에 관계없이 최대 100만 원의 혼인지원금을 받게 돼요. 전남광주통합특별시는 결혼 초기 경제적 부담을 완화하기 위해 이 사업을 도입한다고 밝혔어요. 신랑과 신부에게 각각 50만 원씩 지급될 예정이에요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ethel_Mary_Urquhart_%281887-1916%29_with_bridesmaids_-_Flickr_-_Blue_Mountains_Library%2C_Local_Studies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/a6ecb067-3914-4516-ae4c-71b6eedaa064/thumb/?format=json",
+    "by": "Blue Mountains Library, Local Studies fr",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=201826591"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
+  },
+  "이준영": {
+   "why": "이준영이 펀덱스 어워드 2026 화제성 주연상을 받았대요.",
+   "topic": "이준영 펀덱스 주연상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award ceremony"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.45d34e9b952a4dd6a6d05a35a2d15eaa_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/hot-issues/12236947",
+   "story": "군 복무 중인 이준영이 펀덱스어워드 2026에서 대상과 남자 주연상을 받았대요. 화제성 주연상과 대상을 거머쥐며 2관왕을 차지했어요. 시상식에는 아버지가 대신 참석해 자리를 빛냈어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf92crIGgF5hTkrYBdyfLOBd0CHL99fx8SCa2P8-h0zlskqHKaQcw_rp1IC6k"
+  },
   "토마스 프랑크": {
    "why": "토마스 프랑크 감독이 이끄는 크리스털 팰리스가 선덜랜드에 이겨 리그컵 4강에 올랐대요.",
    "topic": "토마스 프랑크 팰리스 4강",
@@ -15047,65 +15137,32 @@
    "ft": 1,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm9dCPW1Dc8cUx7NpcWssLQlbLkKnw6Fd7cUruHhde-1ljGJLLk05tgK6c0AQ"
   },
-  "대진연": {
-   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
-   "topic": "대진연 조희대 탄핵 촉구",
+  "울산광역시": {
+   "why": "작은 온정이 모여 울산 이웃들에게 큰 희망이 되었대요.",
+   "topic": "울산 이웃돕기 온정 손길",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "protest sign"
-   },
-   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-   "story": "대진연의 조희대 탄핵 찬성 시국선언에 동일 인물이 계속 등장해 논란이 일었어요. 진보 성향 시민단체들은 조희대 대법원장 탄핵을 촉구하며 기자회견을 열었어요. 대학가 시국선언과 관련해 대진연의 정체와 토론 방해를 지적하는 목소리가 나왔어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
-    "by": "Beyond Coal and Gas",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
-  },
-  "설운도": {
-   "why": "설운도의 아들 이승현이 아버지의 혹평을 딛고 미스터트롯4에 도전했대요.",
-   "topic": "설운도 아들 미트4 도전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "trot singer stage"
+    "q": "donation sharing charity"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002094800219901.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
-   "story": "설운도의 아들 이승현이 미스터트롯4에 도전했어요. 아버지의 혹평을 딛고 나와 올하트를 받고 눈물을 흘렸대요. 미스터트롯4는 17일에 첫 방송되었어요.",
+   "story": "울산시의회가 희망2027나눔캠페인의 일환으로 7천원 기부릴레이에 동참했어요. 지역사회에 소액 기부문화를 확산하기 위해 마련된 행사예요. 작은 온정이 모여 이웃들에게 큰 희망을 전하고 있어요.",
    "sd": "2026-12-18",
    "st": 0,
+   "imgt": 1,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5056/5503411757_fcfdb34bac_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e78c5f49-fd9e-4d1d-80a1-3f18f78ee596/thumb/?format=json",
-    "by": "Gn!pGnop",
+    "u": "https://live.staticflickr.com/1195/1483207515_89ae47b9a4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/896eb11b-9a6f-4013-8c43-cad5275a8e15/thumb/?format=json",
+    "by": "deneyterrio",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/59079676@N05/5503411757"
+    "src": "https://www.flickr.com/photos/99565773@N00/1483207515"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkACUc2scgTPOH3BElvaPd3M-6i6Ad6_Y9sk4kQqsXcIekumTFxQSTolzSBms"
   },
   "카를로스 알카라스": {
    "why": "시너보다 알카라스와 경기하는 게 낫다며 백핸드 높은 쪽이 공략 포인트로 꼽혔대요.",
@@ -15135,6 +15192,35 @@
     "src": "https://www.flickr.com/photos/50203533@N00/2419630939"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0Ph8ejzrKrBNU9rph9w9Gg-TCtElxhqkfJxqNEaVNK5hKUsXsHghYecaaEPY"
+  },
+  "이다현": {
+   "why": "편한 환경을 벗어나 강해지려고 일본 배구 도전을 결심했대요.",
+   "topic": "배구선수 이다현 일본 진출",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "female volleyball player"
+   },
+   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025687_2055063_7979.jpg",
+   "imgs": "SPOTV NEWS",
+   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025687",
+   "story": "한국 배구 국가대표 이다현이 일본 여자배구 무대에 도전장을 내밀었어요. 편한 환경을 벗어나 강해지려고 일본행을 결심했다고 밝혔어요. 수려한 외모와 소탈한 매력으로 현지 팬들의 시선도 사로잡고 있어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/57/A_volley_ball_match_between_male_and_female_Volleyball_players.jpg",
+    "s": "https://api.openverse.org/v1/images/71824065-6fed-4d2f-9eca-78b6873aba57/thumb/?format=json",
+    "by": "Mayor Daniel",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=183409274"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuglVRJBRdcbCE4OfduilEulQ5tgwJRqOymxfpXYUy42qlWyb2IPoAvRu07Tc"
   },
   "스팀 겨울할인": {
    "why": "씨에프케이가 스팀과 스위치 플랫폼에서 최대 80% 할인 프로모션을 시작했대요.",
@@ -15167,65 +15253,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkL0zPCFGl_ctsdCdjIJ4Enkh6quyFICr7D7bWQySd0eITtKQb2FD3S0d-KeU"
   },
-  "이다현": {
-   "why": "편한 환경을 벗어나 강해지려고 일본 배구 도전을 결심했대요.",
-   "topic": "배구선수 이다현 일본 진출",
-   "tag": "스포츠",
+  "설운도": {
+   "why": "설운도의 아들 이승현이 아버지의 혹평을 딛고 미스터트롯4에 도전했대요.",
+   "topic": "설운도 아들 미트4 도전",
+   "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "female volleyball player"
+    "q": "trot singer stage"
    },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025687_2055063_7979.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025687",
-   "story": "한국 배구 국가대표 이다현이 일본 여자배구 무대에 도전장을 내밀었어요. 편한 환경을 벗어나 강해지려고 일본행을 결심했다고 밝혔어요. 수려한 외모와 소탈한 매력으로 현지 팬들의 시선도 사로잡고 있어요.",
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002094800219901.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03430886645679504&mediaCodeNo=257",
+   "story": "설운도의 아들 이승현이 미스터트롯4에 도전했어요. 아버지의 혹평을 딛고 나와 올하트를 받고 눈물을 흘렸대요. 미스터트롯4는 17일에 첫 방송되었어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/5/57/A_volley_ball_match_between_male_and_female_Volleyball_players.jpg",
-    "s": "https://api.openverse.org/v1/images/71824065-6fed-4d2f-9eca-78b6873aba57/thumb/?format=json",
-    "by": "Mayor Daniel",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=183409274"
+    "u": "https://live.staticflickr.com/5056/5503411757_fcfdb34bac_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e78c5f49-fd9e-4d1d-80a1-3f18f78ee596/thumb/?format=json",
+    "by": "Gn!pGnop",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/59079676@N05/5503411757"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuglVRJBRdcbCE4OfduilEulQ5tgwJRqOymxfpXYUy42qlWyb2IPoAvRu07Tc"
-  },
-  "혼인": {
-   "why": "정부와 지자체에서 혼인신고를 하면 부부당 최대 100만 원의 지원금을 준대요.",
-   "topic": "혼인지원금 최대 100만원 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding license certificate"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580514.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261217580518",
-   "story": "내년부터 혼인신고를 한 부부는 연령과 소득, 과거 혼인 이력에 관계없이 최대 100만 원의 혼인지원금을 받게 돼요. 전남광주통합특별시는 결혼 초기 경제적 부담을 완화하기 위해 이 사업을 도입한다고 밝혔어요. 신랑과 신부에게 각각 50만 원씩 지급될 예정이에요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Ethel_Mary_Urquhart_%281887-1916%29_with_bridesmaids_-_Flickr_-_Blue_Mountains_Library%2C_Local_Studies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/a6ecb067-3914-4516-ae4c-71b6eedaa064/thumb/?format=json",
-    "by": "Blue Mountains Library, Local Studies fr",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=201826591"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNyLHYpuw0M_jFQgGHLn4Nfk54VnGvDpwKZBddS66W4XQwrofT7PI_0tXtXfM"
   },
   "플리트우드 대 에버턴": {
    "why": "4부 리그 팀이 또 한 번의 이변을 일으킬 수 있을지 기대된대요.",
@@ -15255,6 +15310,37 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
    }
+  },
+  "대진연": {
+   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
+   "topic": "대진연 조희대 탄핵 촉구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "protest sign"
+   },
+   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
+   "story": "대진연의 조희대 탄핵 찬성 시국선언에 동일 인물이 계속 등장해 논란이 일었어요. 진보 성향 시민단체들은 조희대 대법원장 탄핵을 촉구하며 기자회견을 열었어요. 대학가 시국선언과 관련해 대진연의 정체와 토론 방해를 지적하는 목소리가 나왔어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
+    "by": "Beyond Coal and Gas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
   }
  },
  "recent": [
@@ -15656,32 +15742,6 @@
     }
    ],
    "at": "2026-12-15 06:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "알렉시스 디아즈",
-   "news": [
-    {
-     "t": "‘통산 75SV’ 올스타 출신 알렉시스 디아즈, 보스턴과 마이너 계약",
-     "u": "https://www.mk.co.kr/news/sports/12233255",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgMaScir_8cdtcs-aoTJBI_AUtjiWJiZhZEq4rcu2-zALJ2CxveGHl0Jo_v10"
-    },
-    {
-     "t": "'ML 올스타' 선정됐던 다저스 911억 마무리 동생 대굴욕…콜업도 안 되더니, 급기야 마이너 계약이라니",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025124",
-     "s": "SPOTV NEWS",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkPrdkFPpfmNt0kYJ2LbkdBhrC2PD9QhwtsS5dYO1KB8QujI1Q4a3j-EW51OA"
-    },
-    {
-     "t": "보스턴, 알렉시스 디아즈와 마이너리그 계약…스프링캠프 초청권 포함 재기 도전",
-     "u": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436676",
-     "s": "데일리스포츠한국",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPu15O6ROnCFFwqp9D1h4SUCjYH3BR058vG94CrCEub9NJB38FxS6r__QAwU8"
-    }
-   ],
-   "at": "2026-12-15 06:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -17844,7 +17904,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpFR42H9rkrj5em6IhFsyICXjQgHHKZ2-1QxVisfzW1wnWk0X5jJJ9OMUFrWo"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -25969,7 +26029,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpP8OIQJNWwAX6kpTmpCUZAtl2XIjhysCxmWkfUNfO8AUGe_RzZULWrkUUeV8"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "연예",
    "sec2": []
   },
@@ -26077,7 +26137,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGu0hZKE412-Hy0l5ZUS6JI95UeEjGU6je_7rJfrgbCcv_QGDpBJrA_embJfI"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -26133,7 +26193,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWI8kYphycZ1n8t1eCoGd4BBcPW6-ex4DQPgiEyMrQdpHQ4TW9df8n-V5Z0ZE"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -26161,7 +26221,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBX0iGlXW8l1GC2KoAd0ksysYNcL5zx0OdwFW5fF0rww_gPa_ctWr0rzofiMc"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -26203,7 +26263,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSX8gatt800-x1A8JUcB-rSkTrMe2laBBP05g_fLmOOhf8kaRHCYp-HruH7mD8"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -26257,21 +26317,89 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1nmFFH02L3GP8CILFueAj_Nz3LJytmXpOPok1wxyh3Q8bbdbsbv_Ym1zOSNE"
     }
    ],
-   "at": "2026-12-18 06:16",
+   "at": "2026-12-18 06:31",
    "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "이준영",
+   "news": [
+    {
+     "t": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버지",
+     "u": "https://www.mk.co.kr/news/hot-issues/12236947",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf92crIGgF5hTkrYBdyfLOBd0CHL99fx8SCa2P8-h0zlskqHKaQcw_rp1IC6k"
+    },
+    {
+     "t": "이준호는 쉴 틈이 없다…또 트로피 들고 차기작까지 접수 [투데이픽]",
+     "u": "https://m.imbc.com/enews/view/528391",
+     "s": "MBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpu0pQawJDzgjExUxZinadc_zgLYHcolzvEk-umxlcHfy9k3g_EoSVaSnoMFQ"
+    },
+    {
+     "t": "이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxW_pU-KHARfE7P8Cob4r5WQWI8t2zEjtHxawCBQWg_l2dhPUNYy5v8UrvtL4"
+    }
+   ],
+   "at": "2026-12-18 06:31",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "울산광역시",
+   "news": [
+    {
+     "t": "\"작은 온정이 모여 이웃들에 큰 희망으로\"",
+     "u": "http://www.ujeil.com/news/articleView.html?idxno=396887",
+     "s": "울산제일일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkACUc2scgTPOH3BElvaPd3M-6i6Ad6_Y9sk4kQqsXcIekumTFxQSTolzSBms"
+    }
+   ],
+   "at": "2026-12-18 06:31",
+   "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-18 06:16",
+ "updated": "2026-12-18 06:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "이준영",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버지",
+     "u": "https://www.mk.co.kr/news/hot-issues/12236947",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf92crIGgF5hTkrYBdyfLOBd0CHL99fx8SCa2P8-h0zlskqHKaQcw_rp1IC6k"
+    },
+    {
+     "t": "이준호는 쉴 틈이 없다…또 트로피 들고 차기작까지 접수 [투데이픽]",
+     "u": "https://m.imbc.com/enews/view/528391",
+     "s": "MBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpu0pQawJDzgjExUxZinadc_zgLYHcolzvEk-umxlcHfy9k3g_EoSVaSnoMFQ"
+    },
+    {
+     "t": "이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxW_pU-KHARfE7P8Cob4r5WQWI8t2zEjtHxawCBQWg_l2dhPUNYy5v8UrvtL4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "이다현",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "\"여배우 같아, 이영애 닮았네\" 韓 여자배구 국대에 일본 열도 푹 빠졌다!…새하얀 피부 비결 공개→가장 좋아하는 일본어는 \"피곤하다\"",
@@ -26292,9 +26420,25 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1nmFFH02L3GP8CILFueAj_Nz3LJytmXpOPok1wxyh3Q8bbdbsbv_Ym1zOSNE"
     }
    ],
+   "mark": "down",
+   "d": -1,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "울산광역시",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "\"작은 온정이 모여 이웃들에 큰 희망으로\"",
+     "u": "http://www.ujeil.com/news/articleView.html?idxno=396887",
+     "s": "울산제일일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkACUc2scgTPOH3BElvaPd3M-6i6Ad6_Y9sk4kQqsXcIekumTFxQSTolzSBms"
+    }
+   ],
    "mark": "new",
    "d": 0,
-   "sec": "스포츠",
+   "sec": "사회",
    "sec2": []
   },
   {
@@ -26320,8 +26464,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpFR42H9rkrj5em6IhFsyICXjQgHHKZ2-1QxVisfzW1wnWk0X5jJJ9OMUFrWo"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -26337,7 +26481,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -26365,7 +26509,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -26393,7 +26537,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -26423,7 +26567,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "IT",
    "sec2": [
     "생활"
@@ -26453,13 +26597,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "혼인",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
@@ -26481,68 +26625,10 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
-   ]
-  },
-  {
-   "kw": "김우석",
-   "traffic": "",
-   "news": [
-    {
-     "t": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236580",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkPaBBk86yf6Nl0O9ApRpABagvpRDFhETfCqY1NcijuOmGvpa5HzYbmf84prY"
-    },
-    {
-     "t": "군 복무도 버텼는데…김우석X강나언, 공개 열애 2년 만에 결별",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898061",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxkdEleX-9BLS-j-uw7pf_FnK5tb9mZsUCKtg97xD1zCpXaK5treAkyc99HqQ"
-    },
-    {
-     "t": "21개월 기다린 임지연·18개월 기다린 강나언, 꽃신 꺾였다..군대 기다렸더니 '이별' 엔딩 [Oh!쎈 이슈]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/17/GI2WIOLDGJSTSOBYGFRDOMRZGI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAlj3RQqj_yRbgBoWTKXpiuU2Pvddv5qSQsUkP_zy-iBzgTB8BIDg0NrdeDck"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "앤트로픽 주가",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'엔비디아'가 아니라고?…오라클 157억달러 대출자 미스터리 [김주완의 글로벌머니 X파일]",
-     "u": "https://www.hankyung.com/article/202612176657i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRak9_IDcq7RdeFOb8jQvjvoeG89cFIj2nSRmP1IfxIj4-Sutnxfz_OO_yjnvs"
-    },
-    {
-     "t": "앤스로픽, 암홀딩스, 마이크로소프트",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
-    },
-    {
-     "t": "더 세진 순환금융 들고 돌아온 젠슨 황... 외상 거래에 직접 대출까지",
-     "u": "https://www.chosun.com/economy/tech_it/2026/12/17/R2RRNU4DU5FTRKXDLHLVUV4THU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRE4khPDgjhmMiYNIyrhn5VWzrEfA7XIXyzEFTWm5Ut2fpH-YQd6ILc_jmyx4"
-    }
-   ],
-   "mark": "down",
-   "d": -9,
-   "sec": "경제",
-   "sec2": [
-    "IT"
    ]
   }
  ]
