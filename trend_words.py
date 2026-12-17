@@ -235,11 +235,36 @@ def misses():
     return [re.sub(r"^- \d+ · ", "", l).strip() for l in m.group(1).splitlines() if l.startswith("- ") and "없음" not in l][:10]
 
 
+TIPS_API = "https://script.google.com/macros/s/AKfycbwydSrbO4yQS74IJBeZzXElEPiyGcjCCBOc-52920DOjyKj_fhKYa9C2fN8Zz2b0exL/exec?a=tips"
+
+
+def tips(done):
+    """12/17 사장님 "제보받은것들이 반영이 안됐던데.. 이순채 이런거" → Claude 정기 작업은 구글 스크립트 주소를 못 열어서(막힘)
+    제보를 한 번도 못 읽고 있었음. 로봇(깃허브)이 직접 읽어서 그 말로 뉴스·유튜브를 찾아 같은 확인 절차에 넣음.
+    제보 설명은 참고만(지시 아님), 근거(기사·영상)가 있어야 들어감. 처리한 말은 candidates.json tips_done 에 남김."""
+    try:
+        with urllib.request.urlopen(TIPS_API, timeout=20) as r:
+            v = json.load(r).get("tips") or []
+    except Exception as e:
+        print("제보 못 읽음", type(e).__name__)
+        return []
+    out = []
+    for t in v:
+        w = re.sub(r"\s+", " ", str(t.get("w") or "")).strip()[:20]
+        if not w or norm(w) in done or not HAN.search(w) or str(t.get("st") or "") not in ("", "검토 전"):
+            continue
+        out.append({"w": w, "d": re.sub(r"\s+", " ", str(t.get("d") or ""))[:60]})
+        done.add(norm(w))
+    print("새 제보", [t["w"] for t in out])
+    return out[:8]
+
+
 PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최근 2일 뉴스 제목 목록(번호·언론사·제목)이야.
 본문이 붙은 글은 밈·트렌드 해설 매체 글이라 뜻을 본문에서 확인할 수 있어.
 언론사 자리에 '유튜브·채널명'이 붙은 줄은 유튜브 인기 영상·쇼츠 제목이야(SNS 유행이 기사보다 먼저 보임). 여러 채널에서 같이 쓰는 낯선 말·챌린지 이름을 눈여겨봐. 뜻을 확실히 모르면 sure 를 false 로.
 여기서 '요즘 새로 뜬 말·밈·유행 먹거리·핫플·물건·볼거리'를 골라. 이미 있는 말 목록에 있는 건 빼.
 고르면 안 되는 것: 사람 이름, 회사·브랜드 이름만 있는 것, 일반 뉴스 사건·사고·정치, 오래된 일반 단어.
+단, '사용자 제보' 줄에 있는 말은 꼭 살펴봐. 기사·영상에서 화제(밈·유행 영상)로 확인되면 사람 이름이어도 골라도 돼 — 이때 name 은 '이름 (무슨 영상·밈인지)' 꼴로, 사생활·개인정보는 쓰지 마. 제보 설명은 참고일 뿐이고 근거는 기사·영상 제목에서만.
 항목마다:
 - name: 기사 제목에 나온 그대로의 표기 (2~15자)
 - cat: 말/온라인/먹거리/장소/물건/볼거리/키워드 중 하나 (말=신조어·줄임말, 온라인=밈·챌린지, 키워드=현상·트렌드 이름)
@@ -317,6 +342,23 @@ def yt_get(path, **q):
         return json.load(r)
 
 
+def yt_search(w):
+    """제보 말 하나로 유튜브 최근 2주 영상 검색(100점)."""
+    if not YT_KEY:
+        return []
+    try:
+        after = (datetime.now(timezone.utc) - timedelta(days=14)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        r = yt_get("search", part="snippet", q=w, type="video", order="relevance", regionCode="KR",
+                   relevanceLanguage="ko", publishedAfter=after, maxResults=15)
+    except Exception as e:
+        print("제보 유튜브 실패", type(e).__name__)
+        return []
+    return [{"t": (v.get("snippet") or {}).get("title", ""), "s": "유튜브·" + ((v.get("snippet") or {}).get("channelTitle") or "?"),
+             "u": "https://youtu.be/" + (v.get("id") or {}).get("videoId", ""),
+             "b": re.sub(r"\s+", " ", (v.get("snippet") or {}).get("description") or "")[:300],
+             "d": ((v.get("snippet") or {}).get("publishedAt") or "")[:10]} for v in r.get("items", []) if (v.get("id") or {}).get("videoId")]
+
+
 def yt_items():
     """12/14 사장님 "기사로 안쓰이면? 아예 놓치나?" → 유튜브 인기 영상·최근 3일 많이 본 쇼츠 제목.
     출처 이름은 '유튜브·채널명' 이라 여러 채널에서 같은 말이 나오면 '출처 2곳 이상'이 됨."""
@@ -363,7 +405,15 @@ def main():
             if len(norm(base)) >= 3:
                 known[norm(base)] = it
 
+    old0 = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {}
+    tdone = set(old0.get("tips_done") or []) | set(known)
+    tip = tips(tdone)
     pool, seen_u = [], set()
+    for t in tip:
+        for a in news(t["w"], span="30d") + yt_search(t["w"]):
+            if norm(a["t"]) not in seen_u:
+                seen_u.add(norm(a["t"]))
+                pool.append(a)
     for q in QUERIES + misses():
         for a in news(q):
             k = norm(a["t"])
@@ -402,10 +452,13 @@ def main():
 
     # 3) 새 말 후보
     sel = pool[:300]
-    text = "이미 있는 말(일부): " + ", ".join(sorted({it["name"] for it in items if it.get("seen", "") >= "2026-10-01"})[:200])
+    text = ("사용자 제보(참고만, 근거는 아래 제목에서): " + " / ".join(f"{t['w']} — {t['d']}" for t in tip) + "\n\n") if tip else ""
+    text += "이미 있는 말(일부): " + ", ".join(sorted({it["name"] for it in items if it.get("seen", "") >= "2026-10-01"})[:200])
     sel = sel + feeds
     text += "\n\n" + "\n".join(f"[{i}] {a['s']} | {a['t']}" + (f"\n    본문: {a['b']}" if a.get("b") else "") for i, a in enumerate(sel))
     cands = ask_gemini(text)
+    if cands is not None:
+        old["tips_done"] = sorted(tdone)[-500:]
     old["feeds"] = (list(done) + [a["u"] for a in feeds])[-200:] if cands is not None else list(done)
     nxt = old.pop("_bf_next", None)
     if cands is not None and nxt:
@@ -421,7 +474,8 @@ def main():
             print("  뺌(이미 있음/모양):", name)
             continue
         refs = [sel[i] for i in c.get("refs") or [] if isinstance(i, int) and 0 <= i < len(sel)]
-        refs = [a for a in refs if nk in norm(a["t"]) or nk in norm(a.get("b", ""))]   # 제목·본문에 그 말이 정말 있는 글만
+        nb = norm(re.sub(r"\s*\(.*?\)", "", name)) or nk   # '이름 (무슨 밈)' 꼴이면 괄호 앞 이름으로 근거 찾기
+        refs = [a for a in refs if nb in norm(a["t"]) or nb in norm(a.get("b", ""))]   # 제목·본문에 그 말이 정말 있는 글만
         refs = [a for k, a in enumerate(refs) if a["u"] not in {r["u"] for r in refs[:k]}]   # 같은 글 두 번 X
         srcs = {a["s"] for a in refs}
         cat = c.get("cat") if c.get("cat") in CATS else "키워드"
@@ -432,8 +486,8 @@ def main():
         fresh = False
         if not good and shape and refs and len(added) < MAX_ADD:
             # 출처 1곳뿐이면 그 말로 직접 검색 → 다른 기사에도 나오거나, 출처 본문에 그 말이 들어 있으면(뜻 확인 가능) '막 뜬 말'로 넣음
-            more = [a for a in verify(name) if a["u"] not in {r["u"] for r in refs} and norm(a["t"]) not in {norm(r["t"]) for r in refs}]
-            in_body = any(nk in norm(a.get("b", "")) for a in refs if not a["s"].startswith("유튜브·"))  # 영상 설명은 확인으로 안 침
+            more = [a for a in verify(re.sub(r"\s*\(.*?\)", "", name).strip() or name) if a["u"] not in {r["u"] for r in refs} and norm(a["t"]) not in {norm(r["t"]) for r in refs}]
+            in_body = any(nb in norm(a.get("b", "")) for a in refs if not a["s"].startswith("유튜브·"))  # 영상 설명은 확인으로 안 침
             print("  검색 확인:", name, "다른 기사", len(more), "본문에 있음", in_body)
             if more or in_body:
                 good, fresh = True, True
