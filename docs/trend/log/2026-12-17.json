@@ -867,7 +867,7 @@
 "kw": "듄: 파트 3",
 "best": 1,
 "first": "13:01",
-"last": "14:01",
+"last": "14:16",
 "sec": "연예",
 "why": "연말을 겨냥한 수작인 듄스데이 개막이 알려졌대요.",
 "ev": "",
@@ -898,7 +898,7 @@
 "kw": "부부",
 "best": 1,
 "first": "13:16",
-"last": "14:01",
+"last": "14:16",
 "sec": "사회",
 "why": "기억부부 남편이 아내 폭행은 부인했지만 멱살은 잡았다고 인정했대요.",
 "ev": "",
@@ -917,7 +917,7 @@
 "kw": "조진웅",
 "best": 1,
 "first": "13:46",
-"last": "14:01",
+"last": "14:16",
 "sec": "연예",
 "why": "조진웅이 출연하는 드라마 두번째 시그널이 화제성 1위를 찍었대요.",
 "ev": "",
@@ -935,6 +935,31 @@
 "u": "https://www.mk.co.kr/news/broadcasting-service/12235523",
 "s": "매일경제",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaXQ-NHgE8N6tc-ZAzydehlZzls8hdtAzgP7gPwRQuA6fi-UfXfc1tSRPtbAs"
+}
+]
+},
+{
+"kw": "나경원",
+"best": 1,
+"first": "14:16",
+"last": "14:16",
+"sec": "정치",
+"why": "윤석열 체포방해 혐의 첫 공판에 출석해 내란몰이가 지긋지긋하다고 밝혔대요.",
+"ev": "",
+"topic": "나경원 윤체포 방해 공판",
+"story": "나경원 국민의힘 의원이 윤석열 전 대통령 체포방해 혐의 첫 공판에 출석했어요. 지지자들과 함께 관저 앞에서 영장 집행을 방해한 혐의로 재판에 넘겨졌는데요. 나 의원은 끝없는 내란몰이가 정말 지긋지긋하다고 밝혔어요.",
+"news": [
+{
+"t": "[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",
+"u": "https://www.khan.co.kr/article/202612171019001",
+"s": "경향신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSin66STcbtIsHQC5mi6pLwTQKo8WYe74aBahPU7WpDFoo4EPz9zF-OqYYBe2c"
+},
+{
+"t": "나경원·김기현·윤상현 등 ‘尹체포 방해 혐의’ 공판 시작",
+"u": "https://www.donga.com/news/Politics/article/all/20261217/135215536/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvjgd_G1nYEijwVx9ghoXlQWm3GDxqlCWjIKSiud1C__6wEzXCKL-LQJzG7gM"
 }
 ]
 },
@@ -1329,7 +1354,7 @@
 "kw": "lg그룹",
 "best": 2,
 "first": "13:16",
-"last": "14:01",
+"last": "14:16",
 "sec": "IT",
 "why": "LG전자가 피지컬 AI 기술 글로벌 안전 인증을 취득했대요.",
 "ev": "",
@@ -1337,22 +1362,41 @@
 "story": "LG전자가 랜섬웨어 감염 정황과 백업 체제 유지 소식으로 주목받았어요. LG이노텍은 베트남에 1조 2천억을 투입해 반도체 기판 거점으로 키운대요. LG 올레드 TV는 화면 끊김 테스트 조작 논란에 휩싸였어요.",
 "news": [
 {
-"t": "NVIDIA, 한국 대표 3개 컨소시엄과 협력해 전 국민 AI 서비스 ‘모두의 AI’ 혁신 가속",
-"u": "https://blogs.nvidia.co.kr/blog/modu-ai-korea-sovereign-ai-inference/",
-"s": "NVIDIA",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTouf7BLD-SIug69TVF1xZAhW9KNadCSf903BfuRrM2qKEKIJL2g-VQ1WvUQrU"
+"t": "[단독]LG 4개 계열사 임직원 포털 ID 유출…개인정보위 신고",
+"u": "https://www.donga.com/news/Economy/article/all/20261217/135216214/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsgtpWTwDhMgSPKD-WbDjj2HznrUclK6xxpInDkPnfJ7V2_-vzL6J3V5fj9i0"
 },
 {
-"t": "2500억 투입하는 ‘모두의 AI’… 출시 첫날부터 피클과 연동 모색",
-"u": "https://www.chosun.com/economy/tech_it/2026/12/17/B4XUGSHFHFBGTKLO2RPZEBSXLA/",
-"s": "조선일보",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlRj4u2iY4Co53RTKGsYpafIfeXtVtMNzJFo_NpQE7GXKtkSoDo6qw1nfRaPY"
+"t": "LG, 4개 계열사 임직원 포털 ID 유출 정황…관계기관 신고",
+"u": "https://www.yonhapnewstv.co.kr/news/AKR20261217105946N3K",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2IMCp2Lhd8DgaBlfcjHKRWBxBtqyLztF3svMysdHInSAzxZICNEQbfbIo6Lk"
 },
 {
-"t": "‘AI 비서’ 시장을 잡아라…“모두의 AI에 피클 연동 검토”",
-"u": "https://news.kbs.co.kr/news/view.do?ncd=8740774",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrRmTDD-jKhFFFnVLxWztkI0WOTkjXc9RAzNbAU7TQru8O8I4Pd5Eybdn-MDU"
+"t": "해킹에 뒤집어진 LG…LG엔솔은 김앤장·세종, CNS는 광장 선임",
+"u": "https://www.investchosun.com/site/data/html_dir/2026/12/11/2026121180105.html",
+"s": "인베스트조선",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbDG5FBMAdlujT-P_8odNH-aZR0dfKGAsCZJ_0FtP_N868AY0unQmb7Z8sg-4"
+}
+]
+},
+{
+"kw": "국가장학금",
+"best": 2,
+"first": "14:16",
+"last": "14:16",
+"sec": "사회",
+"why": "비수도권 국립대 30곳 등에서 신입생 등록금을 전액 지원한대요.",
+"ev": "",
+"topic": "국가장학금 신입생 지원",
+"story": "2027학년도부터 대학생 국가장학금 제도가 개편돼요. 비수도권 국립대 30곳 등에서 신입생 등록금을 전액 지원한다고 해요. 경상국립대 등의 합격 신입생이 혜택을 받을 수 있어요.",
+"news": [
+{
+"t": "국가장학금 Ⅰ유형, 성적 높아도 지원액은 그대로",
+"u": "https://www.vegannews.co.kr/news/article.html?no=423674",
+"s": "비건뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsDhlWEPECKsUUBpiPId4UnGim7WOl2OtdAIuM8hX5WKA0s7U7smQcTxk9ppA"
 }
 ]
 },
@@ -1733,7 +1777,7 @@
 "kw": "자화전자",
 "best": 3,
 "first": "13:16",
-"last": "14:01",
+"last": "14:16",
 "sec": "경제",
 "why": "교보증권은 자화전자가 글로벌 휴머노이드 3사 공급망에 진입할 것으로 기대했대요.",
 "ev": "",
@@ -1745,6 +1789,31 @@
 "u": "https://m.newsprime.co.kr/section_view.html?no=759601&menu=1",
 "s": "프라임경제",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-S9N7_EGsINHiRlKud8UAkrKyIfgOlnrTAnYHYymFTJgg9BjZt-jcgWeky-A"
+}
+]
+},
+{
+"kw": "이자",
+"best": 3,
+"first": "14:16",
+"last": "14:16",
+"sec": "경제",
+"why": "온라인으로 1억 VND를 예치하면 3년 만기 연 4.7%의 이자를 받는데요.",
+"ev": "",
+"topic": "베트남 은행 예금 이자",
+"story": "온라인으로 1억 VND를 36개월 만기로 예치하면 연 4.7%의 이자를 받을 수 있어요. 만기 시 약 1,410만 VND의 이자가 지급된다고 해요. 수출입은행 등의 은행 금리 기준이에요.",
+"news": [
+{
+"t": "오늘(12월 17일) 은행 금리: 1억 VND를 예금하면 3년 후 1410만 VND의 이자를 받습니다.",
+"u": "https://www.vietnam.vn/ko/lai-suat-ngan-hang-hom-nay-17-12-gui-100-trieu-sau-3-nam-nhan-14-1-trieu-lai",
+"s": "Vietnam.vn",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWG-1usixKbFB9d-5cyUHc0rfyB6pNBKfnJdcO2CJ6diD6NHYgTTt8Eriq344"
+},
+{
+"t": "온라인으로 1억 VND를 36개월 만기, 연 4.7% 이자율로 예치하면 1,410만 VND의 이자를 받으실 수 있습니다.",
+"u": "https://www.vietnam.vn/ko/gui-tiet-kiem-truc-tuyen-100-trieu-dong-ky-han-36-thang-muc-4-7-nam-nhan-14-1-trieu-dong-lai",
+"s": "Vietnam.vn",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHgq8bc9qu8RbT85PTmcNz0wNWA9CXgPPis86CJNfwSKV25c2HhE-uAfq0G-g"
 }
 ]
 },
@@ -1996,7 +2065,7 @@
 "kw": "신진서",
 "best": 4,
 "first": "13:16",
-"last": "14:01",
+"last": "14:16",
 "sec": "사회",
 "why": "신진서가 15년 만에 명인전 2연패를 달성하고 통산 5회 우승에 도전한다고 밝혔대요.",
 "ev": "우승",
@@ -2016,10 +2085,41 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlnNv8tMW9cSgb4x8XEQWjfWOOmhIWuIDXPbmKa7NN1Om5yOhOEIjKZYwbZLQ"
 },
 {
-"t": "‘명인전 2연패’ 신진서 시상식…“내년에도 기록 도전 이어가겠다”",
-"u": "https://www.hani.co.kr/arti/sports/baduk/1291940.html",
-"s": "한겨레",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThw4oOPp5CAacULXwDnxhYPZ049uZ6kUuUndCTlpyE8Ns2mguTFzWC92Ihsp8"
+"t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
+"u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
+}
+]
+},
+{
+"kw": "권도형",
+"best": 4,
+"first": "14:16",
+"last": "14:16",
+"sec": "사회",
+"why": "미국 교도소에서 스마트폰을 사용하며 코딩과 투자 활동을 한다는 의혹이 제기되었대요.",
+"ev": "",
+"topic": "권도형 미국 교도소 의혹",
+"story": "테라·루나 폭락 사태로 미국에서 징역 15년을 선고받고 복역 중인 권도형 테라폼랩스 공동창업자가 교도소에서 스마트폰을 사용한다는 의혹이 제기됐어요. 수감 중에도 2인실에서 스마트폰을 쓰며 코딩과 투자 활동을 한다는 내용이에요.",
+"news": [
+{
+"t": "\"권도형, 美 교도소서 스마트폰 사용·투자 활동 의혹\"",
+"u": "https://www.digitalasset.works/news/articleView.html?idxno=45019",
+"s": "디지털애셋",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYm5LwpwywPxWUl02PKxMHmMZrPbT8brHkwykNYJ_Xa2881qVsFDoR8yhQKQ0"
+},
+{
+"t": "권도형, 감옥서 뭐하나 봤더니…스마트폰 쥐고 '코딩·투자'",
+"u": "https://bloomingbit.io/feed/news/126783",
+"s": "블루밍비트",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR43_tjgDw6w4jbQngAmLSGK9p-q4WiJTr6ehQSkw9_-F4zEerz70mPk1phj8Y"
+},
+{
+"t": "권도형 판결문 형량 오기, 법원 15년형 재확인",
+"u": "https://www.tokenpost.kr/news/policy/456846",
+"s": "토큰포스트",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTjI0vf4hnAh2G9Vcdj3YO_76Wy25yx1wghl0p5vM4aoKSitI_PWF5FEDChBE"
 }
 ]
 },
