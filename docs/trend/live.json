@@ -2764,15 +2764,9 @@
   {
    "kw": "신진 서",
    "first": "14:31",
-   "last": "15:01",
+   "last": "15:16",
    "best": 1,
    "news": [
-    {
-     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
-     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
-    },
     {
      "t": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
      "u": "https://www.hankookilbo.com/news/article/A2026121404310005163",
@@ -2784,6 +2778,12 @@
      "u": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&num=533030",
      "s": "사이버오로",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlnNv8tMW9cSgb4x8XEQWjfWOOmhIWuIDXPbmKa7NN1Om5yOhOEIjKZYwbZLQ"
+    },
+    {
+     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
+     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
     }
    ],
    "sec": "스포츠",
@@ -2868,14 +2868,14 @@
   {
    "kw": "아리엘 후라도",
    "first": "14:46",
-   "last": "15:01",
+   "last": "15:16",
    "best": 2,
    "news": [
     {
      "t": "후라도 동결·디아즈 삭감…프로야구 삼성, 외국인 선수 재계약",
-     "u": "https://www.yna.co.kr/view/AKR20261217090400007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741477",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJV_u6gEoGVV6Iv0UMb7Z4KpvHFszCZGIn9lbVGKX-zCJpW7WwEvNHOFjMIl0"
     },
     {
      "t": "후라도 동결-디아즈 삭감인데, 삼성 '우승 청부사'는 떠나야 했다…외인 샐러리캡 한계에 눈물",
@@ -2896,7 +2896,7 @@
   {
    "kw": "여객선",
    "first": "14:46",
-   "last": "15:01",
+   "last": "15:16",
    "best": 3,
    "news": [
     {
@@ -2920,93 +2920,99 @@
    ],
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "우리은행",
+   "first": "15:16",
+   "last": "15:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148067",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWbwYMIBstf6xLJBpAqAE5Pud206s4SYQ2SWT9HpXWXLNyqRJ4rRPYF4WagGg"
+    },
+    {
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261217117600011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHY2hp55YApDN19pTJ3Jp1dqo9sYvkxdcpE0CSZeGoG3c9BkbNQV9xEzjG0w"
+    },
+    {
+     "t": "우리은행·SC제일은행도 해킹 피해…고객 개인정보 유출",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741531",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ZEENvrWLE9SlVNN2lQTy3oGgUngdflwrZaGnjjcYOviioo7Vsf9sPoS21rM"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "한국장기조직기증원",
+   "first": "15:16",
+   "last": "15:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "\"엄마 좋아해요\" 먼저 안아주던 지적장애 청년, 6명에 새 삶 선물...어머니 \"너는 나의 전부였어\" [살맛나는 세상]",
+     "u": "https://www.ikbc.co.kr/article/view/kbc202612170031",
+     "s": "KBC광주방송",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7yzcyi8HB9SAfW6z_qF1NIOpiTbvDqzSFKhu2S2Z7PcHH1zJwO9frKys57Ag"
+    },
+    {
+     "t": "“엄마 좋아해요” 안기던 29세 아들, 6명에 새 삶 주고 하늘의 별 되다",
+     "u": "https://www.kyeonggi.com/article/20261217580069",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFrcSmOiTy_TbFnYyJdWoRYQ70XbM0vNUtHFCT63Vle0V0PLhKvRdjbXECMtQ"
+    },
+    {
+     "t": "\"나의 전부\" 사랑 많던 아들의 뇌사…6명에 새 삶",
+     "u": "https://www.newsis.com/view/NISX20261217_0003912597",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrNHfJhS5vkzWh-4IKgKUxeDJwUBJlr4CEDnQQFC1hF31Rl2L2kKt4_AuW-dY"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "경상남도",
+   "first": "15:16",
+   "last": "15:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
+     "u": "https://view.asiae.co.kr/article/2026121614595230137",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT6W60Mh79nJ6f2PBZ1JyhWp4tB5_Kw03GRI0okqitdmsQeqKQbZflHXTt3rs"
+    },
+    {
+     "t": "경남대, AI 활용 ‘경남형 통합돌봄’ 연구 발표",
+     "u": "https://www.metroseoul.co.kr/article/20261215501209",
+     "s": "메트로신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD0d6iwVh2s21JDje0SSBeD0VXpOsX-uKEo8TG_Une_h1QqLIef-WqeftaeHk"
+    },
+    {
+     "t": "경남형 통합돌봄 주목…찾아가는 돌봄버스와 AI 복지플랫폼 운영",
+     "u": "https://www.elderlypress.co.kr/news/articleView.html?idxno=56472",
+     "s": "고령자주택신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStMeANpMhvCAZ1T-UmSawcmQ-Ljy2k1Xq4fGpAmXeGQqbwQxZySF2duTN0npg"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "why": {
-  "나스닥 100": {
-   "why": "미국 5개주에서 앤트로픽의 지수 편입 연기를 요청하며 연금 변동성을 경고했대요.",
-   "topic": "앤트로픽 지수 편입 연기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/10/rcv.YNA.20261208.PAF20261208004701009_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20124952",
-   "story": "미국 5개 주의 재정 당국이 앤트로픽의 지수 편입을 연기해달라고 요구했대요. 초대형 종목이 충분한 거래 이력 없이 지수에 조기 편입되면 연금 자산이 급격한 주가 변동성에 노출될 수 있다는 이유에서예요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwCYHJenGTFpXVbgQVuWsR5Vo6lLQg3TTzEc27Gpk2hdp5ZE0JdJhlgdwo64Y"
-  },
-  "오늘 날씨": {
-   "why": "전국에 내리던 겨울비가 대부분 그치고 눈·비 뒤 기온이 뚝 떨어졌대요.",
-   "topic": "전국 겨울비 그치고 기온 뚝",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121017221357535_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/11/2026121017221357535",
-   "story": "전국에 내리던 긴 겨울비와 눈이 대부분 그쳤어요. 눈과 비가 그친 뒤 기온이 뚝 떨어졌어요. 출근길 빙판길과 도로 살얼음에 주의해야 해요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsIiEiDd_wQOcYmkqwDEvmDKWTEvuvlw3dognGVAJ65RXm4ilblSDQW-OapA"
-  },
-  "엔스케일": {
-   "why": "데이터센터 업체 엔스케일이 자금 조달에 난항을 겪으며 부지 매각을 검토하고 있대요.",
-   "topic": "엔스케일 자금 조달 난항",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4449063_362858_73_v150.jpg",
-   "imgs": "연합인포맥스",
-   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449063",
-   "story": "영국 데이터센터 업체 엔스케일이 자금 조달에 난항을 겪고 있어요. AI 데이터센터 공사가 중단되면서 부지 매각도 검토 중이래요. 이 여파로 뉴욕증시와 반도체 주가가 급락했어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTI5hX-QO6aGID2a2n-nxCYgDzxTo5DGDMobOJXHZL08C9IAqUtbpwy3OxWVaY"
-  },
-  "코요태": {
-   "why": "지간신경종을 앓고 있는 코요태 신지가 치료를 받으며 링거로 손목에 멍이 든 근황을 전했대요.",
-   "topic": "코요태 신지 치료 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1210/202612101545486206_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_sn/0117_202612101545486206",
-   "story": "코요태 신지가 지간신경종 악화로 치료를 받았어요. 링거를 맞다가 혈관이 터져 팔목과 발등에 멍이 들었다고 근황을 전했어요. 젊을 때부터 건강 관리를 잘해야 한다고 강조했어요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvpwerRDEuGoHzKe0pyy-J2MN7dtGKD3ZvGN5oUjn5BR6B31gohh3_vsvpdpU"
-  },
-  "휴머노이드": {
-   "why": "삼성의 휴머노이드 예고 소식에 로봇주들이 들썩였대요.",
-   "topic": "삼성 휴머노이드 예고 로봇주 급등",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121100265.jpg",
-   "imgs": "마켓인",
-   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01758086645677536",
-   "story": "삼성전자의 휴머노이드 로봇 공개 예고 소식에 로봇주들이 들썩였대요. 전문가들은 이미 급등한 로봇주 추격 매수를 자제하라고 조언했어요. 변동성 완화와 기업 가치 제고 흐름을 짚으며 선별 대응해야 한다고 해요.",
-   "sd": "2026-12-11",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnVTwM8Gp3v_fEfxo9hwoRovQMvvfgLQlugJN0ArKg81ZTQSioVNVFCUXl4Qw"
-  },
   "정명훈": {
    "why": "지휘자 정명훈이 이끄는 라스칼라 합창단·관현악단이 내년 9월 한국 공연을 한대요.",
    "topic": "정명훈 라스칼라 내년 한국 공연",
@@ -16371,34 +16377,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmx5BuePNVrSn70CupTMNm50YC2D-MhbZg8pvP5vgi6wtNx-dCLKH5mKLC_tA"
   },
-  "신진 서": {
-   "why": "신진서가 15년 만에 명인전 2연패를 달성하며 통산 5회 우승에 도전한대요.",
-   "topic": "신진서 명인전 2연패",
-   "tag": "",
-   "by": "AI",
-   "ev": "우승",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baduk board game"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/16/135213600.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
-   "st": 2,
-   "sd": "2026-12-17",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Stone_Pieces_for_Baduk_%28Board_Game%29_%2817173187033%29.jpg",
-    "s": "https://api.openverse.org/v1/images/f3ecc8b9-4c24-434e-901e-2a63669930f8/thumb/?format=json",
-    "by": "Gary Todd from Xinzheng, China",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=118205059"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
-  },
   "정부": {
    "why": "완만하게 개선되던 소비가 다소 주춤해졌다고 발표했대요.",
    "topic": "정부 소비 주춤 발표",
@@ -16429,64 +16407,6 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/46151146@N04/8014301850"
    }
-  },
-  "아리엘 후라도": {
-   "why": "프로야구 삼성 라이온즈가 후라도와 재계약을 맺었대요.",
-   "topic": "아리엘 후라도 삼성 재계약",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player pitching"
-   },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110618090005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217090400007",
-   "story": "프로야구 삼성 라이온즈가 아리엘 후라도, 르윈 디아즈와 재계약을 맺었어요. 후라도는 연봉 동결인 170만 달러, 디아즈는 삭감된 140만 달러에 도장을 찍었대요. 두 선수의 잔류로 삼성이 두 시즌 연속 정상에 도전할 수 있을지 주목돼요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/158/416097877_81840daa39_b.jpg",
-    "s": "https://api.openverse.org/v1/images/72d51f69-1543-4531-93b8-c03f9686b38e/thumb/?format=json",
-    "by": "pingnews.com",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/39735679@N00/416097877"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
-  },
-  "여객선": {
-   "why": "여수와 연도를 잇는 신규 여객선이 내년 1월 1일 취항한대요.",
-   "topic": "여수 연도 신규 여객선 취항",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "passenger ferry ship"
-   },
-   "img": "https://cdn.jnilbo.com/news/photo/202612/90000091276_628773_2324.png",
-   "imgs": "전남일보|진일보",
-   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000091276",
-   "story": "전남 여수와 연도를 잇는 신규 여객선 명가카페리호가 내년 1월 1일에 취항해요. 기존 선사의 경영난으로 운항 중단 위기에 놓였던 항로에 새로운 여객선이 투입되는 거래요. 섬 지역 주민들의 해상교통 이용 여건이 어떻게 개선될지 기대돼요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3374/4575570906_524a8db96d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cb8084fd-7878-41bf-881b-559b97a31a30/thumb/?format=json",
-    "by": "Mike Cattell",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27406286@N05/4575570906"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMHUyqhiQfpJzJgXcycFA7Z3j3DnX4sL-ZDiWBazg0ev42Lt3x1N21LqHoqjk"
   },
   "이자": {
    "why": "온라인으로 1억 VND를 예치하면 3년 만기 연 4.7%의 이자를 받는데요.",
@@ -16547,6 +16467,185 @@
     "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSin66STcbtIsHQC5mi6pLwTQKo8WYe74aBahPU7WpDFoo4EPz9zF-OqYYBe2c"
+  },
+  "신진 서": {
+   "why": "신진서가 15년 만에 명인전 2연패를 달성하며 통산 5회 우승에 도전한대요.",
+   "topic": "신진서 명인전 2연패",
+   "tag": "",
+   "by": "AI",
+   "ev": "우승",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baduk board game"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/16/135213600.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
+   "st": 2,
+   "sd": "2026-12-17",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Stone_Pieces_for_Baduk_%28Board_Game%29_%2817173187033%29.jpg",
+    "s": "https://api.openverse.org/v1/images/f3ecc8b9-4c24-434e-901e-2a63669930f8/thumb/?format=json",
+    "by": "Gary Todd from Xinzheng, China",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=118205059"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
+  },
+  "우리은행": {
+   "why": "제휴서비스 신청 시스템 해킹으로 개인정보가 유출되었대요.",
+   "topic": "우리은행 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank building exterior"
+   },
+   "img": "https://cdn.boannews.com/news/photo/202612/148067_131085_3733.jpg",
+   "imgs": "보안뉴스",
+   "imgu": "https://www.boannews.com/news/articleView.html?idxno=148067",
+   "story": "우리은행의 제휴서비스 신청 시스템이 해킹을 당했어요. 이번 일로 개인정보 1만4000건이 유출된 것으로 파악됐어요. 금융권에서 해킹 사고가 잇따라 발생해 보안에 비상이 걸렸어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWbwYMIBstf6xLJBpAqAE5Pud206s4SYQ2SWT9HpXWXLNyqRJ4rRPYF4WagGg"
+  },
+  "경상남도": {
+   "why": "AI를 활용한 찾아가는 돌봄버스와 복지플랫폼을 운영하고 있대요.",
+   "topic": "경남형 통합돌봄 주목",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "community care center"
+   },
+   "img": "https://cphoto.asiae.co.kr/listimglink/1/2026121614581748623_1797400697.jpg",
+   "imgs": "아시아경제",
+   "imgu": "https://view.asiae.co.kr/article/2026121614595230137",
+   "story": "경상남도가 AI를 활용한 찾아가는 돌봄버스와 복지플랫폼을 운영하고 있어요. 2025년부터 모든 시군에서 통합돌봄서비스를 시행하고 있어요. 이러한 지역사회 중심 통합돌봄 정책이 정부 우수사례로 소개됐어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Chateau_De_Notre_Dame_Community_Care_Center%2C_Fontainebleau%2C_New_Orleans.jpg",
+    "s": "https://api.openverse.org/v1/images/6ab8380d-c2ea-4a62-bd11-b29177da4e33/thumb/?format=json",
+    "by": "Infrogmation",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=150271095"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT6W60Mh79nJ6f2PBZ1JyhWp4tB5_Kw03GRI0okqitdmsQeqKQbZflHXTt3rs"
+  },
+  "한국장기조직기증원": {
+   "why": "뇌사 상태에 빠진 29세 아들이 6명에게 새 삶을 주고 떠났대요.",
+   "topic": "지적장애 청년 장기기증",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "hospital medical symbol"
+   },
+   "img": "https://www.ikbc.co.kr/data/kbc/image/2026/12/17/kbc202612170063.jpg",
+   "imgs": "KBC광주방송",
+   "imgu": "https://www.ikbc.co.kr/article/view/kbc202612170031",
+   "story": "29세 청년 목승원 씨가 뇌사 상태에 빠졌어요. 목승원 씨는 장기기증을 통해 환자 6명에게 새 삶을 선물하고 세상을 떠났어요. 어머니는 아들이 마지막까지 남들에게 희망을 주었다고 전했어요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8115/8677835416_d0040cb073_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ce53350a-6bf9-45ad-b170-48ee923ea48f/thumb/?format=json",
+    "by": "Free Grunge Textures - www.freestock.ca",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/80497449@N04/8677835416"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7yzcyi8HB9SAfW6z_qF1NIOpiTbvDqzSFKhu2S2Z7PcHH1zJwO9frKys57Ag"
+  },
+  "아리엘 후라도": {
+   "why": "프로야구 삼성 라이온즈가 후라도와 재계약을 맺었대요.",
+   "topic": "아리엘 후라도 삼성 재계약",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player pitching"
+   },
+   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110618090005300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217090400007",
+   "story": "프로야구 삼성 라이온즈가 아리엘 후라도, 르윈 디아즈와 재계약을 맺었어요. 후라도는 연봉 동결인 170만 달러, 디아즈는 삭감된 140만 달러에 도장을 찍었대요. 두 선수의 잔류로 삼성이 두 시즌 연속 정상에 도전할 수 있을지 주목돼요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/158/416097877_81840daa39_b.jpg",
+    "s": "https://api.openverse.org/v1/images/72d51f69-1543-4531-93b8-c03f9686b38e/thumb/?format=json",
+    "by": "pingnews.com",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/39735679@N00/416097877"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
+  },
+  "여객선": {
+   "why": "여수와 연도를 잇는 신규 여객선이 내년 1월 1일 취항한대요.",
+   "topic": "여수 연도 신규 여객선 취항",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "passenger ferry ship"
+   },
+   "img": "https://cdn.jnilbo.com/news/photo/202612/90000091276_628773_2324.png",
+   "imgs": "전남일보|진일보",
+   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000091276",
+   "story": "전남 여수와 연도를 잇는 신규 여객선 명가카페리호가 내년 1월 1일에 취항해요. 기존 선사의 경영난으로 운항 중단 위기에 놓였던 항로에 새로운 여객선이 투입되는 거래요. 섬 지역 주민들의 해상교통 이용 여건이 어떻게 개선될지 기대돼요.",
+   "sd": "2026-12-17",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3374/4575570906_524a8db96d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cb8084fd-7878-41bf-881b-559b97a31a30/thumb/?format=json",
+    "by": "Mike Cattell",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/27406286@N05/4575570906"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMHUyqhiQfpJzJgXcycFA7Z3j3DnX4sL-ZDiWBazg0ev42Lt3x1N21LqHoqjk"
   }
  },
  "recent": [
@@ -16944,32 +17043,6 @@
    "sec2": []
   },
   {
-   "kw": "연금 개혁",
-   "news": [
-    {
-     "t": "국민연금 203만원 내고 5400만원 받았다…초창기 가입자 대박",
-     "u": "https://www.donga.com/news/Economy/article/all/20261214/135194672/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDfIbv7sqhCTj_59DujLGLOi2Di3MrCamYOrz7mkv5aIR-Ys4ZScezqBjt9HE"
-    },
-    {
-     "t": "'내 월급 40% 떼간다'…국민연금 기금 소진 뒤 닥칠 '현실'",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01918806645678520",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP7FzEPbuylpEuvspe9qiYYDsVtp7xYW8oOaXtsWaDj93e7gOtFRt0GK8JOoE"
-    },
-    {
-     "t": "'나도 받을 수 있을까'…평균 300개월 이상 연금 수급자 15만명",
-     "u": "https://www.newsis.com/view/NISX20261211_0003905962",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSexTDJnR25oI7H1-n-zYgvpLQntCcA2BPbYoLUkrZ9WVH1eAE6u93aiVyIeE"
-    }
-   ],
-   "at": "2026-12-14 15:01",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "인스타 오류",
    "news": [
     {
@@ -17071,32 +17144,6 @@
    ],
    "at": "2026-12-14 15:31",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "함덕 주",
-   "news": [
-    {
-     "t": "프로야구 키움, 자유계약선수 함덕주와 2년 총액 12억원 계약",
-     "u": "https://imnews.imbc.com/news/2026/sports/article/10000346_36946.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS838yj7UwyQvSP7ay5X5aBdOkIeRWTNzTGyV4dQ_UGVVxsz3s0Tp6pFBwN1DE"
-    },
-    {
-     "t": "키움, 자유계약선수 함덕주 2년 총액 12억원에 영입",
-     "u": "https://www.yna.co.kr/view/AKR20261214073600007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJJdvTi7Vjzyvl-r1MN4dodIYhikY2Pa5dqKjWQdvFSeJo5SGMgUh3SzNWW7c"
-    },
-    {
-     "t": "LG 떠난 함덕주, 키움과 2년 최대 12억원 계약",
-     "u": "https://www.hani.co.kr/arti/sports/baseball/1291902.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4ONIDTYwVyZYfK09m7ZKhwo1KAtUrHLVx07sJGU4_pfCWG5rWR2qRafWFWgo"
-    }
-   ],
-   "at": "2026-12-14 15:01",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -27297,12 +27344,6 @@
    "kw": "신진 서",
    "news": [
     {
-     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
-     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
-    },
-    {
      "t": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
      "u": "https://www.hankookilbo.com/news/article/A2026121404310005163",
      "s": "한국일보",
@@ -27313,9 +27354,15 @@
      "u": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&num=533030",
      "s": "사이버오로",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlnNv8tMW9cSgb4x8XEQWjfWOOmhIWuIDXPbmKa7NN1Om5yOhOEIjKZYwbZLQ"
+    },
+    {
+     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
+     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
     }
    ],
-   "at": "2026-12-17 15:01",
+   "at": "2026-12-17 15:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27394,9 +27441,9 @@
    "news": [
     {
      "t": "후라도 동결·디아즈 삭감…프로야구 삼성, 외국인 선수 재계약",
-     "u": "https://www.yna.co.kr/view/AKR20261217090400007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741477",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJV_u6gEoGVV6Iv0UMb7Z4KpvHFszCZGIn9lbVGKX-zCJpW7WwEvNHOFjMIl0"
     },
     {
      "t": "후라도 동결-디아즈 삭감인데, 삼성 '우승 청부사'는 떠나야 했다…외인 샐러리캡 한계에 눈물",
@@ -27411,7 +27458,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-Ut4XlwjUaeui2o1hJrqdBrjuk4nM9ycc_SV57wKB7TWr2eYs0mlceiJq2o"
     }
    ],
-   "at": "2026-12-17 15:01",
+   "at": "2026-12-17 15:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27437,32 +27484,218 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmYjR38gqb43I5NlnWkaG5RUqGiC1YGiVhkqAXt-dyhhZ1pLxpTllaFjzZ48s"
     }
    ],
-   "at": "2026-12-17 15:01",
+   "at": "2026-12-17 15:16",
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "우리은행",
+   "news": [
+    {
+     "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148067",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWbwYMIBstf6xLJBpAqAE5Pud206s4SYQ2SWT9HpXWXLNyqRJ4rRPYF4WagGg"
+    },
+    {
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261217117600011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHY2hp55YApDN19pTJ3Jp1dqo9sYvkxdcpE0CSZeGoG3c9BkbNQV9xEzjG0w"
+    },
+    {
+     "t": "우리은행·SC제일은행도 해킹 피해…고객 개인정보 유출",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741531",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ZEENvrWLE9SlVNN2lQTy3oGgUngdflwrZaGnjjcYOviioo7Vsf9sPoS21rM"
+    }
+   ],
+   "at": "2026-12-17 15:16",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "한국장기조직기증원",
+   "news": [
+    {
+     "t": "\"엄마 좋아해요\" 먼저 안아주던 지적장애 청년, 6명에 새 삶 선물...어머니 \"너는 나의 전부였어\" [살맛나는 세상]",
+     "u": "https://www.ikbc.co.kr/article/view/kbc202612170031",
+     "s": "KBC광주방송",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7yzcyi8HB9SAfW6z_qF1NIOpiTbvDqzSFKhu2S2Z7PcHH1zJwO9frKys57Ag"
+    },
+    {
+     "t": "“엄마 좋아해요” 안기던 29세 아들, 6명에 새 삶 주고 하늘의 별 되다",
+     "u": "https://www.kyeonggi.com/article/20261217580069",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFrcSmOiTy_TbFnYyJdWoRYQ70XbM0vNUtHFCT63Vle0V0PLhKvRdjbXECMtQ"
+    },
+    {
+     "t": "\"나의 전부\" 사랑 많던 아들의 뇌사…6명에 새 삶",
+     "u": "https://www.newsis.com/view/NISX20261217_0003912597",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrNHfJhS5vkzWh-4IKgKUxeDJwUBJlr4CEDnQQFC1hF31Rl2L2kKt4_AuW-dY"
+    }
+   ],
+   "at": "2026-12-17 15:16",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "경상남도",
+   "news": [
+    {
+     "t": "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
+     "u": "https://view.asiae.co.kr/article/2026121614595230137",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT6W60Mh79nJ6f2PBZ1JyhWp4tB5_Kw03GRI0okqitdmsQeqKQbZflHXTt3rs"
+    },
+    {
+     "t": "경남대, AI 활용 ‘경남형 통합돌봄’ 연구 발표",
+     "u": "https://www.metroseoul.co.kr/article/20261215501209",
+     "s": "메트로신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD0d6iwVh2s21JDje0SSBeD0VXpOsX-uKEo8TG_Une_h1QqLIef-WqeftaeHk"
+    },
+    {
+     "t": "경남형 통합돌봄 주목…찾아가는 돌봄버스와 AI 복지플랫폼 운영",
+     "u": "https://www.elderlypress.co.kr/news/articleView.html?idxno=56472",
+     "s": "고령자주택신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStMeANpMhvCAZ1T-UmSawcmQ-Ljy2k1Xq4fGpAmXeGQqbwQxZySF2duTN0npg"
+    }
+   ],
+   "at": "2026-12-17 15:16",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-17 15:01",
+ "updated": "2026-12-17 15:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "자영업",
+   "kw": "우리은행",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148067",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWbwYMIBstf6xLJBpAqAE5Pud206s4SYQ2SWT9HpXWXLNyqRJ4rRPYF4WagGg"
+    },
+    {
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261217117600011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHY2hp55YApDN19pTJ3Jp1dqo9sYvkxdcpE0CSZeGoG3c9BkbNQV9xEzjG0w"
+    },
+    {
+     "t": "우리은행·SC제일은행도 해킹 피해…고객 개인정보 유출",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741531",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ZEENvrWLE9SlVNN2lQTy3oGgUngdflwrZaGnjjcYOviioo7Vsf9sPoS21rM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "한국장기조직기증원",
    "traffic": "500+",
    "news": [
     {
-     "t": "신한은행, 고금리 대출 이자환급 프로그램 확대 시행",
-     "u": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821942",
-     "s": "오늘경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8qONAk8aFPiIZ5hKkyL52gA3gbn60JEGqS-3OSn7Lf3GX4T6XmNKKP4a8t-s"
+     "t": "\"엄마 좋아해요\" 먼저 안아주던 지적장애 청년, 6명에 새 삶 선물...어머니 \"너는 나의 전부였어\" [살맛나는 세상]",
+     "u": "https://www.ikbc.co.kr/article/view/kbc202612170031",
+     "s": "KBC광주방송",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7yzcyi8HB9SAfW6z_qF1NIOpiTbvDqzSFKhu2S2Z7PcHH1zJwO9frKys57Ag"
+    },
+    {
+     "t": "“엄마 좋아해요” 안기던 29세 아들, 6명에 새 삶 주고 하늘의 별 되다",
+     "u": "https://www.kyeonggi.com/article/20261217580069",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFrcSmOiTy_TbFnYyJdWoRYQ70XbM0vNUtHFCT63Vle0V0PLhKvRdjbXECMtQ"
+    },
+    {
+     "t": "\"나의 전부\" 사랑 많던 아들의 뇌사…6명에 새 삶",
+     "u": "https://www.newsis.com/view/NISX20261217_0003912597",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrNHfJhS5vkzWh-4IKgKUxeDJwUBJlr4CEDnQQFC1hF31Rl2L2kKt4_AuW-dY"
     }
    ],
-   "mark": "same",
+   "mark": "new",
    "d": 0,
-   "sec": "경제",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "경상남도",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "외국인 근로자 순환 배치…화순군의회, 농촌 인력난 해법 모색",
+     "u": "https://view.asiae.co.kr/article/2026121614595230137",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRT6W60Mh79nJ6f2PBZ1JyhWp4tB5_Kw03GRI0okqitdmsQeqKQbZflHXTt3rs"
+    },
+    {
+     "t": "경남대, AI 활용 ‘경남형 통합돌봄’ 연구 발표",
+     "u": "https://www.metroseoul.co.kr/article/20261215501209",
+     "s": "메트로신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD0d6iwVh2s21JDje0SSBeD0VXpOsX-uKEo8TG_Une_h1QqLIef-WqeftaeHk"
+    },
+    {
+     "t": "경남형 통합돌봄 주목…찾아가는 돌봄버스와 AI 복지플랫폼 운영",
+     "u": "https://www.elderlypress.co.kr/news/articleView.html?idxno=56472",
+     "s": "고령자주택신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStMeANpMhvCAZ1T-UmSawcmQ-Ljy2k1Xq4fGpAmXeGQqbwQxZySF2duTN0npg"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "여객선",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "인천 소연평항 내년 준설…여객선 정상기항 여건 조성",
+     "u": "https://www.yna.co.kr/view/AKR20261217019100065",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNfnr1uB-gyMzAQOAcheADxgYaQscrphjzfytLbW2l4bMsfIPZjdugINB2bPU"
+    },
+    {
+     "t": "수심 부족에 발 묶인 옹진군 소연평항…내년 준설로 뱃길 정상화 추진",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044437",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJCL880oDTEIZ7Nc-ZD43XPkFBET_vAJMuX6Xxs197wIPAt6HRc0yJDXPc188"
+    },
+    {
+     "t": "“소연평항 뱃길 다시 넓힌다”…인천시, 3만7757㎥ 규모 준설공사 착수",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007073",
+     "s": "아시아투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmYjR38gqb43I5NlnWkaG5RUqGiC1YGiVhkqAXt-dyhhZ1pLxpTllaFjzZ48s"
+    }
+   ],
+   "mark": "down",
+   "d": -1,
+   "sec": "생활",
    "sec2": []
   },
   {
@@ -27471,9 +27704,9 @@
    "news": [
     {
      "t": "후라도 동결·디아즈 삭감…프로야구 삼성, 외국인 선수 재계약",
-     "u": "https://www.yna.co.kr/view/AKR20261217090400007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741477",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJV_u6gEoGVV6Iv0UMb7Z4KpvHFszCZGIn9lbVGKX-zCJpW7WwEvNHOFjMIl0"
     },
     {
      "t": "후라도 동결-디아즈 삭감인데, 삼성 '우승 청부사'는 떠나야 했다…외인 샐러리캡 한계에 눈물",
@@ -27488,49 +27721,15 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK-Ut4XlwjUaeui2o1hJrqdBrjuk4nM9ycc_SV57wKB7TWr2eYs0mlceiJq2o"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "여객선",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "인천 소연평항 내년 준설…여객선 정상기항 여건 조성",
-     "u": "https://www.yna.co.kr/view/AKR20261217019100065",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNfnr1uB-gyMzAQOAcheADxgYaQscrphjzfytLbW2l4bMsfIPZjdugINB2bPU"
-    },
-    {
-     "t": "수심 부족에 발 묶인 옹진군 소연평항…내년 준설로 뱃길 정상화 추진",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044437",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJCL880oDTEIZ7Nc-ZD43XPkFBET_vAJMuX6Xxs197wIPAt6HRc0yJDXPc188"
-    },
-    {
-     "t": "“소연평항 뱃길 다시 넓힌다”…인천시, 3만7757㎥ 규모 준설공사 착수",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007073",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmYjR38gqb43I5NlnWkaG5RUqGiC1YGiVhkqAXt-dyhhZ1pLxpTllaFjzZ48s"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
    "sec2": []
   },
   {
    "kw": "신진 서",
    "traffic": "2000+",
    "news": [
-    {
-     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
-     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
-    },
     {
      "t": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
      "u": "https://www.hankookilbo.com/news/article/A2026121404310005163",
@@ -27542,46 +27741,22 @@
      "u": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&num=533030",
      "s": "사이버오로",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlnNv8tMW9cSgb4x8XEQWjfWOOmhIWuIDXPbmKa7NN1Om5yOhOEIjKZYwbZLQ"
+    },
+    {
+     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
+     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "정부",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "정부, 소비 판단 '완만한 개선'→'주춤'‥성장세는 견조",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10001303_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSelfAI89mXu4fV8pYu8vCKffbNWOrQoL8XhGOzCelP8u4RdM3vSXu7GYWhW7w"
-    },
-    {
-     "t": "26년 12월 최근 경제동향 발표",
-     "u": "https://mobile.newsis.com/photo/NISI20261217_0021571493",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkV_d1q9h4axUUV9FVBSVQr_R3RRlqlst45VN32Da1x3OQ5M5Hd-8llTzftBc"
-    },
-    {
-     "t": "정부 “수출·투자 견조한 성장세…소비는 주춤”",
-     "u": "https://www.etnews.com/20261217000205",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUfGKHmyHR4Hr-BZlvqiEtVPg6IabusL4LgNRTIgcX4gcli7gpVIhC14eek7Y"
-    }
-   ],
-   "mark": "up",
-   "d": 1,
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
    "kw": "나경원",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",
@@ -27602,16 +27777,32 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeFgnz7IiCZat0wyXGZqoFNw5LiYNGdFT7iNqY_NgQ4rSMA352biGSKFkfro4"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "사회"
    ]
   },
   {
+   "kw": "자영업",
+   "traffic": "",
+   "news": [
+    {
+     "t": "신한은행, 고금리 대출 이자환급 프로그램 확대 시행",
+     "u": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821942",
+     "s": "오늘경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8qONAk8aFPiIZ5hKkyL52gA3gbn60JEGqS-3OSn7Lf3GX4T6XmNKKP4a8t-s"
+    }
+   ],
+   "mark": "down",
+   "d": -7,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
    "kw": "국가장학금",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "[김투PICK] 신입생 등록금 전액 지원…비수도권 국립대 30곳은 어디? : 네이버 블로그",
@@ -27632,8 +27823,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsDhlWEPECKsUUBpiPId4UnGim7WOl2OtdAIuM8hX5WKA0s7U7smQcTxk9ppA"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -27641,7 +27832,7 @@
   },
   {
    "kw": "이자",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "주담대 금리 7% 뚫을까? 2년 11개월 만에 최고치 찍은 코픽스",
@@ -27662,70 +27853,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTu_-0HUvipNhOWIXFwVdtAprTpC2DwV_7o9cAfOqPxW9MA7PKJixjNJYGWsQY"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "손 새은",
-   "traffic": "",
-   "news": [
-    {
-     "t": "임찬규♥손새은, 5년 열애 끝 19일 결혼…손나은 제부 된다",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236432",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3aaVrXNKUTkys_2ByeASQnAMp6Rl6ql_FrmGsu6GlcDj4DAq2lKAIyuqm1WM"
-    },
-    {
-     "t": "손나은이 시집 가는 줄..임찬규♥손새은 웨딩화보, 얼굴 똑같은 손자매",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MFRGGNTBMFTGMMLCGU4TKNTEHA/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGVmmi4UOpAHE2fWEGAUshFooM8cQv6Evq9PgvxaZtu_8PMleMG48smrdEupI"
-    },
-    {
-     "t": "손나은, 부케 들고 ‘임찬규♥’ 동생 손새은 웨딩화보도 함께 ‘찰칵’",
-     "u": "https://www.sedaily.com/article/20126841",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4BQH2UpxDDAyYpVGQQP7QMXAQ5j_VWQvQ-QEscNeoSOkHwefhW52Dc-dfGy8"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "연예",
-   "sec2": [
-    "스포츠"
-   ]
-  },
-  {
-   "kw": "부부",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[사설] 신혼부부 늘었으나 주거·육아 부담 여전",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044324",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwKt1m_JVzjNTT3MmzMxPWzgLoIySPEkiw8-SPuzOC_cIyPr2J9yJvBcyaAlg"
-    },
-    {
-     "t": "[사설] 소득은 꼴찌, 대출 부담은 큰 제주 신혼부부",
-     "u": "https://app.ihalla.com/article.php?aid=1797346800794042043",
-     "s": "한라일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIUtdZBRayxR2LtDovoRY94Cy9DOUyyEoBtbzyjnz0MtSErijsKwkvSuaBGK0"
-    },
-    {
-     "t": "10년 만에 늘어난 울산 신혼부부, 주거·돌봄 지원으로 증가세 굳혀야",
-     "u": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065573528967075",
-     "s": "울산종합일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMsbDxFL9YnAoVCfYKyNqiYYvHraYBz5FL-SIDopTHSBPFob5-9OioINKHMtk"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ]
   }
  ]
 }
