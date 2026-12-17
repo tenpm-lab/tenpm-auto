@@ -1106,7 +1106,7 @@
   {
    "kw": "축구",
    "first": "07:46",
-   "last": "08:01",
+   "last": "08:16",
    "best": 1,
    "news": [
     {
@@ -1134,7 +1134,7 @@
   {
    "kw": "정상빈",
    "first": "07:46",
-   "last": "08:01",
+   "last": "08:16",
    "best": 2,
    "news": [
     {
@@ -1186,38 +1186,157 @@
    ],
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "영일만",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "포항 영일만대교 2조7000억 ‘절충안’ 합의",
+     "u": "https://www.kbmaeil.com/article/20261217500003",
+     "s": "경북매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoVBLyFnyGR-UDpKAGAKnta6yyC5J-_lxTFKxNrpaAl9kQw6BJ3DglBEKFwFI"
+    },
+    {
+     "t": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+     "u": "https://www.yna.co.kr/view/AKR20261216175800053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqI5XEj4UgoiQG_pko596iOiMTWGPBgRRygk_BSb5_NYBPouW8pWr0QMsjhbo"
+    },
+    {
+     "t": "18년 표류 영일만대교, 해상교량 줄인 ‘국토부 절충안’ 청신호",
+     "u": "https://www.hidomin.com/news/articleView.html?idxno=734212",
+     "s": "경북도민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoJon36cS3H_YDCYKbG-_1C76-ckVr2K56NDWfczm0lIJY__rhLofnkDPu8E"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261218011951072",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrGW_zPjziBwnHYm0q0vdjF9PnwJ_zEfgydfY_Ygx_4Af2Vmxe1r8XjWEbMXY"
+    },
+    {
+     "t": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
+     "u": "https://zdnet.co.kr/view/?no=20261217074948",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kn3bW_OYIP8XE-V6el0dPTqBNz_h8AyazaHMDN4wzvAMlic_NlcoYeqOFaM"
+    },
+    {
+     "t": "엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환",
+     "u": "https://stock.mk.co.kr/news/view/1219748",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTlYIuM_O43v4C8IKxHRWuCrc12QVXVa2M8P5_4HqmCxjLszMg6Hkerua49bI"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "나스닥 100",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "AI '묻지마 투자' 끝났다...엔비디아 추락 속 엇갈린 운명",
+     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161103046424",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcFu4_C4S-2Ae-7LjIZO2QxIrEpgciNRBN4vbW1SzblOi6yQE2m0W2gTqME8g"
+    },
+    {
+     "t": "[GAM] 반 토막 난 엔비디아, 저가매수 기회? 월가가 손사래치는 이유",
+     "u": "https://www.newspim.com/news/view/20261217001220",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Yb5vJavXnJTu0NNnETmTjmL9cj2VmDnnbB7ZKo0GpwNiqbHS2XJNQspmfE8"
+    },
+    {
+     "t": "물가 부담에 뉴욕증시 하락, 유가는 4개월 만의 최저",
+     "u": "https://story.pay.naver.com/content/4230_2_C1",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQoP61yn3SdQhPXlEWWvOcNicAZ6SYvbJOeCzWO7ShZDA9nQIWxkhUFoaqVOY"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "대한민국 축구 국가대표팀",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 4,
+   "news": [
+    {
+     "t": "‘한국 축구 사령탑’ 모레노 감독 입국…18일 취임 기자회견 준비",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8740433",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZcOt3RtU3aSQ3oa76R8xihWdIEOAsj2ReWYsBRg4736vVsLzdrBOW-HBcr9A"
+    },
+    {
+     "t": "'아시안컵까지 1년' 정식 감독 선임된 모레노는 어떤 장기 플랜이 있을까?",
+     "u": "https://www.mt.co.kr/sports/2026/12/18/202612172309770855O",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSahv87mgTf6OXQz1jRK_utCZ3XR8MnLpAkIJ_SffwOwSX8d7Ku7HVUanqkpbs"
+    },
+    {
+     "t": "모레노 축구대표팀 감독 입국…18일 취임 기자회견",
+     "u": "https://www.yna.co.kr/view/MYH20261216021100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQlVR8qe8GG77blspxgqAlk3qPp0597hDdTQiQq723cNgUeu8TyALDU0MWRQ"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "건설업",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 5,
+   "news": [
+    {
+     "t": "건설 일자리 작년 16만개 줄어… 26년새 최대 감소",
+     "u": "https://www.donga.com/news/Economy/article/all/20261217/135221475/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpneSTn1fdiNWiR3etB5AJRPhbysHW2OaNndnRCdmD5ox4vkPYG8HyjFkQWoQ"
+    },
+    {
+     "t": "지난해 건설업 매출 49조 원 급감‥종사자 감소 70%가 임시·일용직",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001289_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6LLFsJ_rEljCmqHIctqwhB_ggdLZJjZrgzmQmNsj6Yj4o94Tp0LKEptp_BYA"
+    },
+    {
+     "t": "“건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발",
+     "u": "https://stock.mk.co.kr/news/view/1219537",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD0trL0R9m2sZAoOnpA4TM142TsS8TlgFE_uBgzZPzQRTNaxPgvoq1LQSs5YU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "한국경제신문": {
-   "why": "한국경제신문은 점점 낮아지는 상장사 실적 눈높이와 싸늘해진 증권가 전망을 보도했대요.",
-   "topic": "한국경제신문 상장사 실적 전망",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "imgt": 1,
-   "img": "https://image.chosun.com/thumb_meta.png",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/obituary-personnel/2026/12/12/ZED6VTHAQJES7OZLTQGD47UJ54/"
-  },
-  "바타": {
-   "why": "결혼을 앞둔 지예은과 바타의 달달한 미공개 웨딩화보가 풀렸대요.",
-   "topic": "지예은 바타 웨딩화보 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://image.chosun.com/thumb_meta.png",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/12/MU2DQNRQGQ4DQN3CGRSGIYJSME/",
-   "story": "배우 지예은과 댄서 바타가 결혼식을 올려요. 두 사람의 추가 웨딩화보가 공개되었어요. 이번 결혼식은 유재석이 사회를 맡고 김종국이 축가를 부른대요.",
-   "sd": "2026-12-12",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSatYrNN2CIi_PBQDfRb1rSQTmipVXeKiwQ_plRVdw76au5r8_R2kgcDSOr49Q"
-  },
   "임금": {
    "why": "국민 70%가 정년을 65세로 올려야 한다는 입장에 찬성했대요.",
    "topic": "정년 65세 연장 국민 여론",
@@ -11652,37 +11771,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=56078832"
    }
   },
-  "필라델피아 반도체 지수": {
-   "why": "AI 반도체주 강세에 힘입어 지수가 6% 급등했대요.",
-   "topic": "필라델피아 반도체 지수 급등",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121507102424119_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/world/2026/12/15/2026121507102424119",
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZnQm_kN4-ZoZqlPmrAaBIsyKLz2aZu6Vfr1Ukdj_AlhspqOy6zwLP3hNYA4",
-   "iqt": 1,
-   "story": "AI 반도체주가 강세를 보이면서 뉴욕증시 3대 지수가 일제히 상승했어요. 특히 필라델피아 반도체지수는 6% 급등하며 시장의 이목을 끌었답니다. 향후 코스피 시장의 반등 이어갈지 주목되네요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   }
-  },
   "경찰관": {
    "why": "한 경찰관이 최선을 다하는 현장 리더십과 순찰 노하우를 밝혔대요.",
    "topic": "27년 차 경찰관 인터뷰",
@@ -12370,37 +12458,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-hhRn3xkuao0gURr85wgwkrH644ZniN80mJMY6OHKOWUKXnnXA6vlx-q1Wd0"
   },
-  "영일만": {
-   "why": "18년 동안 표류하던 포항 영일만대교 노선이 국토부 안에 합의되었대요.",
-   "topic": "포항 영일만대교 합의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "suspension bridge ocean"
-   },
-   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500809.jpg",
-   "imgs": "경북매일",
-   "imgu": "https://www.kbmaeil.com/article/20261216500811",
-   "story": "18년 동안 노선 갈등으로 표류하던 포항 영일만대교 건설 사업이 국토교통부 절충안에 합의했어요. 경북도와 포항시는 일부 해상교량을 설치하는 국토부 안을 수용해 2조7000억 원 절충안에 뜻을 모았대요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/157/402618628_fd2a492d05_b.jpg",
-    "s": "https://api.openverse.org/v1/images/61ef7ad0-dcfd-487d-8fe3-02b7bc3acc1d/thumb/?format=json",
-    "by": "Salim Virji",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/44124427152@N01/402618628"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ0zV6mzunYFpLVtLVxwzqepHTuZvp8TY5jntxxktnjGIBvE8_BfLsrw56bU"
-  },
   "포항시": {
    "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
    "topic": "포항시 지방자치경쟁력지수 1위",
@@ -12780,37 +12837,6 @@
     "src": "https://www.flickr.com/photos/61056459@N05/6380704877"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUbFAF5hyZ6sY6sPNiuWEyJ3bFk5gcCwV-f-aPhRAxd9ifgtZB4MBVT7SNIHg"
-  },
-  "건설업": {
-   "why": "지난해 건설업 매출이 전년 대비 10% 감소해 외환 위기 이후 최대 낙폭을 기록했대요.",
-   "topic": "작년 건설업 매출 최대 낙폭",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "construction site building"
-   },
-   "img": "https://img9.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120708240001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261216186100002",
-   "story": "지난해 건설업 매출이 전년 대비 10% 감소해 외환 위기 이후 최대 낙폭을 기록했대요. 신규채용 일자리도 3년 연속 줄어들며 2016년 관련 통계 작성 이래 최소치를 기록했어요. 종사자 수도 16만 명 줄어드는 등 고용과 실적 모두 부진한 모습을 보였어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Construction_site%2C_building_material_and_the_shop_S._Salzfass%2C_NINO_F_Scholten_Tel_Aviv_09_61.tiff",
-    "s": "https://api.openverse.org/v1/images/b34582f7-3b1c-40f3-a057-00afa2968983/thumb/?format=json",
-    "by": "Frank Scholten",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=130197022"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8B4NwAJzlJzyiv8MRFFLVhCt55KIs9uV4fz8VleQWiR3BabeJZnnU7d0z42k"
   },
   "안랩": {
    "why": "보안 수요 확대 기대에 힘입어 안랩 주가가 13%대 급등했대요.",
@@ -15628,35 +15654,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
   },
-  "정상빈": {
-   "why": "세인트루이스가 정상빈과 본격적인 재계약 협상에 돌입했다고 밝혔대요.",
-   "topic": "정상빈 소속팀 재계약 협상",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer player running"
-   },
-   "img": "https://images.khan.co.kr/article/2026/12/18/news-p.v1.20261218.56003695e7504eab9106dc461b75230f_P1.png",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612180606003",
-   "story": "한국 축구 국가대표 출신 정상빈이 소속팀 세인트루이스와 계약이 만료됐대요. 구단은 대대적인 선수단 개편 속에서도 정상빈과의 잔류를 위해 재계약 협상에 돌입했어요. 새로운 도전을 노리던 중 구단과 동행을 이어갈지 주목돼요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://pd.w.org/2025/01/644679a7b36bb3495.78506315-2048x1365.jpg",
-    "s": "https://api.openverse.org/v1/images/cf88ec50-f8fd-46b8-bbea-8fb7c804e5c5/thumb/?format=json",
-    "by": "Pablo Moratinos",
-    "lic": "CC0 1.0",
-    "src": "https://wordpress.org/photos/photo/644679a7b3/"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ_W8uN7qGwvJLbTA-eZrZNPVTg9ero5eu0voiaAbsfBDqRkfuBucy6Gthmcw"
-  },
   "경찰": {
    "why": "배달 오토바이 출입을 거부한 아파트가 경찰에 집회 제한 민원을 제기했대요.",
    "topic": "청담동 아파트 배달 갈등",
@@ -15717,35 +15714,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0agTs0c2r8xoSL675URKJ0tdooalwx2cFhb56YqdmaKQ2PilGiOqibJrszEc"
   },
-  "축구": {
-   "why": "한국 U-18 축구대표팀이 SBS컵 1차전 한일전에서 3-1로 완승을 거뒀대요.",
-   "topic": "U-18 축구 한일전 승리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer match stadium"
-   },
-   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217189000007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217189000007",
-   "story": "한국 U-18 축구대표팀이 SBS컵 1차전 한일전에서 3-1로 완승을 거뒀대요. 김정수 감독이 이끄는 대표팀은 일본 안방에서 산뜻한 출발을 알렸어요. 아우들이 형님들의 완패를 갚아주며 한국 축구의 자존심을 지켰어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdrum9eMvGXS4j2j1-kmV_fJKWjCCOmg2nU3o8wCpeJOIKuKVSIKoRheXootA"
-  },
   "모병제": {
    "why": "의무복무 3년에 2700만 원 지원하는 구체안을 검토 중이래요.",
    "topic": "선택적 모병제 도입 검토",
@@ -15776,6 +15744,201 @@
     "src": "https://www.flickr.com/photos/31687107@N07/10829797403"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAx4yDfJWOmS0EuQY5Zu6K-Y7nXXhF-7njjcvJqg7BC8Odt2-4C4UJ4p1QSfk"
+  },
+  "건설업": {
+   "why": "지난해 건설업 매출이 전년 대비 10% 감소해 외환 위기 이후 최대 낙폭을 기록했대요.",
+   "topic": "작년 건설업 매출 최대 낙폭",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "construction site building"
+   },
+   "img": "https://img9.yna.co.kr/photo/yna/YH/2026/12/07/PYH2026120708240001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261216186100002",
+   "story": "부동산 경기 침체 여파로 지난해 건설업 매출이 49조 원 줄어들었어요. 건설업 종사자도 16만 명 줄어들며 26년 만에 최대 감소를 기록했대요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Construction_site%2C_building_material_and_the_shop_S._Salzfass%2C_NINO_F_Scholten_Tel_Aviv_09_61.tiff",
+    "s": "https://api.openverse.org/v1/images/b34582f7-3b1c-40f3-a057-00afa2968983/thumb/?format=json",
+    "by": "Frank Scholten",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=130197022"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8B4NwAJzlJzyiv8MRFFLVhCt55KIs9uV4fz8VleQWiR3BabeJZnnU7d0z42k"
+  },
+  "정상빈": {
+   "why": "세인트루이스가 정상빈과 본격적인 재계약 협상에 돌입했다고 밝혔대요.",
+   "topic": "정상빈 소속팀 재계약 협상",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer player running"
+   },
+   "img": "https://images.khan.co.kr/article/2026/12/18/news-p.v1.20261218.56003695e7504eab9106dc461b75230f_P1.png",
+   "imgs": "스포츠경향",
+   "imgu": "https://sports.khan.co.kr/article/202612180606003",
+   "story": "한국 축구 국가대표 출신 정상빈이 소속팀 세인트루이스와 계약이 만료됐대요. 구단은 대대적인 선수단 개편 속에서도 정상빈과의 잔류를 위해 재계약 협상에 돌입했어요. 새로운 도전을 노리던 중 구단과 동행을 이어갈지 주목돼요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://pd.w.org/2025/01/644679a7b36bb3495.78506315-2048x1365.jpg",
+    "s": "https://api.openverse.org/v1/images/cf88ec50-f8fd-46b8-bbea-8fb7c804e5c5/thumb/?format=json",
+    "by": "Pablo Moratinos",
+    "lic": "CC0 1.0",
+    "src": "https://wordpress.org/photos/photo/644679a7b3/"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ_W8uN7qGwvJLbTA-eZrZNPVTg9ero5eu0voiaAbsfBDqRkfuBucy6Gthmcw"
+  },
+  "필라델피아 반도체 지수": {
+   "why": "AI 반도체주 강세에 힘입어 지수가 6% 급등했대요.",
+   "topic": "필라델피아 반도체 지수 급등",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121507102424119_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/world/2026/12/15/2026121507102424119",
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZnQm_kN4-ZoZqlPmrAaBIsyKLz2aZu6Vfr1Ukdj_AlhspqOy6zwLP3hNYA4",
+   "iqt": 1,
+   "story": "AI 반도체주가 강세를 보이면서 뉴욕증시 3대 지수와 함께 필라델피아 반도체 지수가 급등했어요. 애플과 마이크론의 11조 원대 협력 소식도 투자심리 회복에 힘을 보탰대요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   }
+  },
+  "대한민국 축구 국가대표팀": {
+   "why": "한국 축구 사령탑인 모레노 감독이 입국해 18일 취임 기자회견을 준비한대요.",
+   "topic": "모레노 축구대표팀 감독 입국",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium korea"
+   },
+   "img": "https://menu.mt.co.kr/cdn-cgi/image/w=1200,h=748,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/mobile/osen/data/2026/12/17/202612172309770855_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/sports/2026/12/18/202612172309770855O",
+   "story": "한국 축구 대표팀의 정식 사령탑으로 선임된 로베르트 모레노 감독이 입국했어요. 모레노 감독은 코칭스태프와 함께 18일 취임 기자회견을 준비하고 있대요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6025/6206053114_d17f8e68fc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c64f782e-de2a-4c1d-8d7a-d8f962af64b9/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/6206053114"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZcOt3RtU3aSQ3oa76R8xihWdIEOAsj2ReWYsBRg4736vVsLzdrBOW-HBcr9A"
+  },
+  "영일만": {
+   "why": "18년 동안 표류하던 포항 영일만대교 노선이 국토부 안에 합의되었대요.",
+   "topic": "포항 영일만대교 합의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "suspension bridge ocean"
+   },
+   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500809.jpg",
+   "imgs": "경북매일",
+   "imgu": "https://www.kbmaeil.com/article/20261216500811",
+   "story": "18년 동안 표류하던 포항 영일만대교 건설 사업이 국토교통부 절충안에 합의했어요. 경북도와 포항시가 해상교량을 줄인 국토부 안을 수용해 사업에 속도를 낼 예정이래요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/157/402618628_fd2a492d05_b.jpg",
+    "s": "https://api.openverse.org/v1/images/61ef7ad0-dcfd-487d-8fe3-02b7bc3acc1d/thumb/?format=json",
+    "by": "Salim Virji",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/44124427152@N01/402618628"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ0zV6mzunYFpLVtLVxwzqepHTuZvp8TY5jntxxktnjGIBvE8_BfLsrw56bU"
+  },
+  "축구": {
+   "why": "한국 U-18 축구대표팀이 SBS컵 1차전 한일전에서 3-1로 완승을 거뒀대요.",
+   "topic": "U-18 축구 한일전 승리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer match stadium"
+   },
+   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217189000007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217189000007",
+   "story": "한국 U-18 축구대표팀이 SBS컵 1차전 한일전에서 3-1로 완승을 거뒀대요. 김정수 감독이 이끄는 대표팀은 일본 안방에서 산뜻한 출발을 알렸어요. 아우들이 형님들의 완패를 갚아주며 한국 축구의 자존심을 지켰어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdrum9eMvGXS4j2j1-kmV_fJKWjCCOmg2nU3o8wCpeJOIKuKVSIKoRheXootA"
+  },
+  "나스닥 100": {
+   "why": "앤트로픽, 나스닥100 편입 예정",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612161103046424_h.jpg",
+   "imgs": "YTN 사이언스",
+   "imgu": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161103046424"
   }
  },
  "recent": [
@@ -16075,32 +16238,6 @@
    ]
   },
   {
-   "kw": "신민아",
-   "news": [
-    {
-     "t": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
-     "u": "https://imnews.imbc.com/news/2026/world/article/10000371_36925.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZK4CzLktEoue-RH2_eY5OtpxZLU_VXunbSQpQJLJiQIQg4QB3mXgYziuPaYg"
-    },
-    {
-     "t": "역시 신민아, 美 시상식 휘잡은 드레스룩의 정석 '고혹의 블랙 드레스+레드립'",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025233",
-     "s": "SPOTV NEWS",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuSJUKrGNo2f974Ul_pVj63S6JsIHX3XTkua3xqz1Q92nm0HpXTrXEPyN1TdQ"
-    },
-    {
-     "t": "한국계 미국인 영화인 단체, 이창동·신민아·이성진 시상",
-     "u": "https://www.yna.co.kr/view/AKR20261214090900075",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRran2NSWsQA28UeANoaO5LOj16FbaVPShZ8LYIFlc0aCmZLL182-tFzdQm42U"
-    }
-   ],
-   "at": "2026-12-15 08:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "ai 버블",
    "news": [
     {
@@ -16204,58 +16341,6 @@
    ],
    "at": "2026-12-17 07:01",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "주식",
-   "news": [
-    {
-     "t": "이 대통령 \"韓증시 여전히 저평가…지금이 가장 싸게 살 시점\"",
-     "u": "https://www.hankyung.com/article/202612147435i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKI83W6t-nQwuzFbdYCFjGGLUsa-cuOOOBhWankUvPzrLYIiPsTSGCQDoE568"
-    },
-    {
-     "t": "이 대통령 \"한국 주식시장 여전히 저평가…지금이 가장 저렴”",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH202612150607034Q2",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI_Hcpwo8GQ2-GW8IUp0d5ikv-f3nSu2ydgRT9rp3u_d2DOcTDjnZWmP8yA2c"
-    },
-    {
-     "t": "유승민 “조희대 탄핵, 노무현 탄핵과는 비교할 수 없는 도발”",
-     "u": "https://www.munhwa.com/article/11638657",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF5ew2sHFo0Tm3abfjgSulL9EgBiBc75y59L3yIU12spPB5-ckeahRIIK-y4k"
-    }
-   ],
-   "at": "2026-12-15 08:01",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "부산일보",
-   "news": [
-    {
-     "t": "문청 3000명이 쏟아낸 ‘인고의 글’… 5명 중 1명은 ‘AI 활용’",
-     "u": "https://www.seoul.co.kr/news/life/publication-literature/2026/12/15/20261215014002",
-     "s": "서울신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT03ZSraGxz1Rg_eWVKWFXQNv7TNaz_oUNLXxm-mjbpoplRzPNz-ztrfyvgMwc"
-    },
-    {
-     "t": "반짝이는 문장 속 인간의 마음을 담았다!",
-     "u": "https://www.busan.com/view/busan/view.php?code=2026121416243308763",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_33vp2Cx7OB2CVBA8L7wC_1-S3stnHix9-yHndC2rUL1BPSIl3xQ87-GGE0k"
-    },
-    {
-     "t": "2027년 영남일보 신춘문예 3천790편 응모 ‘역대 최다’",
-     "u": "https://www.yeongnam.com/web/view.php?key=20261213021306391",
-     "s": "영남일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQKIpl_RV-b6QikHQuRxCz73txZVKkeWGle-UJtT05otDh5PHK3vL8OFiz9FE"
-    }
-   ],
-   "at": "2026-12-15 08:01",
-   "sec": "사회",
    "sec2": []
   },
   {
@@ -16612,25 +16697,25 @@
    "kw": "필라델피아 반도체 지수",
    "news": [
     {
-     "t": "애플·마이크론 85억달러 계약에 반도체주 반등… 나스닥 1.5% 올라",
-     "u": "https://www.chosun.com/economy/int_economy/2026/12/17/DWHWDXPUOZCZRP2K2OQKZ6MTK4/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK6kjSu6MdkvTWrmMjZKEhGVw4EJc09Q6MDVDS2BNsXYmzRyWjrHTdjo3l9HY"
-    },
-    {
-     "t": "필라델피아 반도체 6% 급등‥국제유가는 3% 안팎 올라",
-     "u": "https://imnews.imbc.com/news/2026/world/article/10001191_36925.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTJztmGMXXJd979gIKUCOcZd55zwH5uyxjQK_q2Z4H0oxMAXfEWc96N83inyb0"
-    },
-    {
-     "t": "뉴욕증시, AI 반도체주 강세에 일제히 상승…나스닥 1.5%↑",
-     "u": "https://www.yna.co.kr/view/AKR20261217010100072",
+     "t": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261218011951072",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRF4b34An4sCVgfXV51d4LKWDfS0zTeo_8Ni0ZHBqeoDR_Bbx9WSuAENKKIuYU"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrGW_zPjziBwnHYm0q0vdjF9PnwJ_zEfgydfY_Ygx_4Af2Vmxe1r8XjWEbMXY"
+    },
+    {
+     "t": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
+     "u": "https://zdnet.co.kr/view/?no=20261217074948",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kn3bW_OYIP8XE-V6el0dPTqBNz_h8AyazaHMDN4wzvAMlic_NlcoYeqOFaM"
+    },
+    {
+     "t": "엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환",
+     "u": "https://stock.mk.co.kr/news/view/1219748",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTlYIuM_O43v4C8IKxHRWuCrc12QVXVa2M8P5_4HqmCxjLszMg6Hkerua49bI"
     }
    ],
-   "at": "2026-12-17 09:01",
+   "at": "2026-12-18 08:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -23715,10 +23800,10 @@
    "kw": "영일만",
    "news": [
     {
-     "t": "18년 표류 포항 영일만대교 마침표…2조7000억 절충안 합의",
-     "u": "https://www.kbmaeil.com/article/20261216500811",
+     "t": "포항 영일만대교 2조7000억 ‘절충안’ 합의",
+     "u": "https://www.kbmaeil.com/article/20261217500003",
      "s": "경북매일",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ0zV6mzunYFpLVtLVxwzqepHTuZvp8TY5jntxxktnjGIBvE8_BfLsrw56bU"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoVBLyFnyGR-UDpKAGAKnta6yyC5J-_lxTFKxNrpaAl9kQw6BJ3DglBEKFwFI"
     },
     {
      "t": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
@@ -23727,13 +23812,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqI5XEj4UgoiQG_pko596iOiMTWGPBgRRygk_BSb5_NYBPouW8pWr0QMsjhbo"
     },
     {
-     "t": "경북도, 포항시 영일만대교 국토부 제시안 합의…국토부에 통보",
-     "u": "https://www.news1.kr/local/daegu-gyeongbuk/6389431",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXTZPIBVB3q6UTLiAyMKks-sXJ74W2eTjx9EJokNGtf9I3CeTxBPn4DRalvis"
+     "t": "18년 표류 영일만대교, 해상교량 줄인 ‘국토부 절충안’ 청신호",
+     "u": "https://www.hidomin.com/news/articleView.html?idxno=734212",
+     "s": "경북도민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoJon36cS3H_YDCYKbG-_1C76-ckVr2K56NDWfczm0lIJY__rhLofnkDPu8E"
     }
    ],
-   "at": "2026-12-17 11:46",
+   "at": "2026-12-18 08:16",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -23990,25 +24075,25 @@
    "kw": "건설업",
    "news": [
     {
-     "t": "작년 건설업 매출 49조원 급감…외환위기 이후 최대 감소율",
-     "u": "https://www.yna.co.kr/view/AKR20261217087800002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyWMDcvnVVGWuo7wQ2tBROWC30eKC3LGGNRE07rzbRhfI835b75X6C1iJqsdg"
+     "t": "건설 일자리 작년 16만개 줄어… 26년새 최대 감소",
+     "u": "https://www.donga.com/news/Economy/article/all/20261217/135221475/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpneSTn1fdiNWiR3etB5AJRPhbysHW2OaNndnRCdmD5ox4vkPYG8HyjFkQWoQ"
     },
     {
-     "t": "신입도 경력도 갈 곳 없다…3년 새 신규채용 일자리 70만개 감소",
-     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60812",
-     "s": "주간조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI7tfbD35pRurBdhKr30bJhs_5VlPrjc-ebSO_KTTiR0CndxgN8wtjM-c3MzE"
+     "t": "지난해 건설업 매출 49조 원 급감‥종사자 감소 70%가 임시·일용직",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001289_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6LLFsJ_rEljCmqHIctqwhB_ggdLZJjZrgzmQmNsj6Yj4o94Tp0LKEptp_BYA"
     },
     {
-     "t": "“중소기업도 대기업도 사람을 안뽑네요”…신규 일자리 3년 새 70만개 줄어",
-     "u": "https://www.mk.co.kr/news/society/12236299",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzASNOen-gltrVhYb4_aKfCY3ldpc-VpxLF8NVPC5EVEtT6HIgZ-6u16AhiA4"
+     "t": "“건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발",
+     "u": "https://stock.mk.co.kr/news/view/1219537",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD0trL0R9m2sZAoOnpA4TM142TsS8TlgFE_uBgzZPzQRTNaxPgvoq1LQSs5YU"
     }
    ],
-   "at": "2026-12-17 13:01",
+   "at": "2026-12-18 08:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -26417,7 +26502,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr3mXdT8ZVGI2pmbO19Wp--fkmigK-BfcmyuMWsjxty1rVxsvZWNUYOcK1fDs"
     }
    ],
-   "at": "2026-12-18 08:01",
+   "at": "2026-12-18 08:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -26443,7 +26528,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2RbD_lv1nh6cJtlOS8uiMTWV_mTFek3r2X_6Xrfja8z-vBX-pKyAnDM4gslU"
     }
    ],
-   "at": "2026-12-18 08:01",
+   "at": "2026-12-18 08:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -26472,18 +26557,190 @@
    "at": "2026-12-18 08:01",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "나스닥 100",
+   "news": [
+    {
+     "t": "AI '묻지마 투자' 끝났다...엔비디아 추락 속 엇갈린 운명",
+     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612161103046424",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcFu4_C4S-2Ae-7LjIZO2QxIrEpgciNRBN4vbW1SzblOi6yQE2m0W2gTqME8g"
+    },
+    {
+     "t": "[GAM] 반 토막 난 엔비디아, 저가매수 기회? 월가가 손사래치는 이유",
+     "u": "https://www.newspim.com/news/view/20261217001220",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Yb5vJavXnJTu0NNnETmTjmL9cj2VmDnnbB7ZKo0GpwNiqbHS2XJNQspmfE8"
+    },
+    {
+     "t": "물가 부담에 뉴욕증시 하락, 유가는 4개월 만의 최저",
+     "u": "https://story.pay.naver.com/content/4230_2_C1",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQoP61yn3SdQhPXlEWWvOcNicAZ6SYvbJOeCzWO7ShZDA9nQIWxkhUFoaqVOY"
+    }
+   ],
+   "at": "2026-12-18 08:16",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "대한민국 축구 국가대표팀",
+   "news": [
+    {
+     "t": "‘한국 축구 사령탑’ 모레노 감독 입국…18일 취임 기자회견 준비",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8740433",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZcOt3RtU3aSQ3oa76R8xihWdIEOAsj2ReWYsBRg4736vVsLzdrBOW-HBcr9A"
+    },
+    {
+     "t": "'아시안컵까지 1년' 정식 감독 선임된 모레노는 어떤 장기 플랜이 있을까?",
+     "u": "https://www.mt.co.kr/sports/2026/12/18/202612172309770855O",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSahv87mgTf6OXQz1jRK_utCZ3XR8MnLpAkIJ_SffwOwSX8d7Ku7HVUanqkpbs"
+    },
+    {
+     "t": "모레노 축구대표팀 감독 입국…18일 취임 기자회견",
+     "u": "https://www.yna.co.kr/view/MYH20261216021100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQlVR8qe8GG77blspxgqAlk3qPp0597hDdTQiQq723cNgUeu8TyALDU0MWRQ"
+    }
+   ],
+   "at": "2026-12-18 08:16",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-18 08:01",
+ "updated": "2026-12-18 08:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "축구",
+   "kw": "영일만",
    "traffic": "500+",
+   "news": [
+    {
+     "t": "포항 영일만대교 2조7000억 ‘절충안’ 합의",
+     "u": "https://www.kbmaeil.com/article/20261217500003",
+     "s": "경북매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoVBLyFnyGR-UDpKAGAKnta6yyC5J-_lxTFKxNrpaAl9kQw6BJ3DglBEKFwFI"
+    },
+    {
+     "t": "경북도·포항시, 영일만대교 노선 국토부 안에 합의",
+     "u": "https://www.yna.co.kr/view/AKR20261216175800053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqI5XEj4UgoiQG_pko596iOiMTWGPBgRRygk_BSb5_NYBPouW8pWr0QMsjhbo"
+    },
+    {
+     "t": "18년 표류 영일만대교, 해상교량 줄인 ‘국토부 절충안’ 청신호",
+     "u": "https://www.hidomin.com/news/articleView.html?idxno=734212",
+     "s": "경북도민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMoJon36cS3H_YDCYKbG-_1C76-ckVr2K56NDWfczm0lIJY__rhLofnkDPu8E"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "뉴욕증시, AI 반도체주 급등에 이틀째 랠리…나스닥 4.1%↑(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261218011951072",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrGW_zPjziBwnHYm0q0vdjF9PnwJ_zEfgydfY_Ygx_4Af2Vmxe1r8XjWEbMXY"
+    },
+    {
+     "t": "애플·마이크론, 11조원 규모 협력…美서 첨단 D램 양산",
+     "u": "https://zdnet.co.kr/view/?no=20261217074948",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3kn3bW_OYIP8XE-V6el0dPTqBNz_h8AyazaHMDN4wzvAMlic_NlcoYeqOFaM"
+    },
+    {
+     "t": "엔비디아 11.9% 급등…시총 MS 제치고 3위 탈환",
+     "u": "https://stock.mk.co.kr/news/view/1219748",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTlYIuM_O43v4C8IKxHRWuCrc12QVXVa2M8P5_4HqmCxjLszMg6Hkerua49bI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "대한민국 축구 국가대표팀",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "‘한국 축구 사령탑’ 모레노 감독 입국…18일 취임 기자회견 준비",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8740433",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZcOt3RtU3aSQ3oa76R8xihWdIEOAsj2ReWYsBRg4736vVsLzdrBOW-HBcr9A"
+    },
+    {
+     "t": "'아시안컵까지 1년' 정식 감독 선임된 모레노는 어떤 장기 플랜이 있을까?",
+     "u": "https://www.mt.co.kr/sports/2026/12/18/202612172309770855O",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSahv87mgTf6OXQz1jRK_utCZ3XR8MnLpAkIJ_SffwOwSX8d7Ku7HVUanqkpbs"
+    },
+    {
+     "t": "모레노 축구대표팀 감독 입국…18일 취임 기자회견",
+     "u": "https://www.yna.co.kr/view/MYH20261216021100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQlVR8qe8GG77blspxgqAlk3qPp0597hDdTQiQq723cNgUeu8TyALDU0MWRQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "건설업",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "건설 일자리 작년 16만개 줄어… 26년새 최대 감소",
+     "u": "https://www.donga.com/news/Economy/article/all/20261217/135221475/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpneSTn1fdiNWiR3etB5AJRPhbysHW2OaNndnRCdmD5ox4vkPYG8HyjFkQWoQ"
+    },
+    {
+     "t": "지난해 건설업 매출 49조 원 급감‥종사자 감소 70%가 임시·일용직",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10001289_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6LLFsJ_rEljCmqHIctqwhB_ggdLZJjZrgzmQmNsj6Yj4o94Tp0LKEptp_BYA"
+    },
+    {
+     "t": "“건설사 다니는 사위, 괜찮을까요”…매출 49조·종사자 16만명 증발",
+     "u": "https://stock.mk.co.kr/news/view/1219537",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD0trL0R9m2sZAoOnpA4TM142TsS8TlgFE_uBgzZPzQRTNaxPgvoq1LQSs5YU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "축구",
+   "traffic": "1000+",
    "news": [
     {
      "t": "한국 U-18 축구, SBS컵 1차전 한일전 3-1 완승…산뜻한 출발",
@@ -26504,8 +26761,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr3mXdT8ZVGI2pmbO19Wp--fkmigK-BfcmyuMWsjxty1rVxsvZWNUYOcK1fDs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "스포츠",
    "sec2": []
   },
@@ -26532,72 +26789,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2RbD_lv1nh6cJtlOS8uiMTWV_mTFek3r2X_6Xrfja8z-vBX-pKyAnDM4gslU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "모병제",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "‘선택적 모병제’ 부사관 3년 복무땐 2700만 원 지급 검토",
-     "u": "https://www.donga.com/news/Politics/article/all/20261217/135222053/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAx4yDfJWOmS0EuQY5Zu6K-Y7nXXhF-7njjcvJqg7BC8Odt2-4C4UJ4p1QSfk"
-    },
-    {
-     "t": "[단독]‘선택적 모병제’ 구체안 보니…의무복무 3년에 2700만 원 지원 검토",
-     "u": "https://ichannela.com/news/detail/000000564934.do",
-     "s": "채널A",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ6lPq_fTyiXa63C2OYDfvJfRnhtzBAhTi33f9-tp8oANnhzPQtyxBWwRh25s"
-    },
-    {
-     "t": "당장 2027년 도입 추진...군대 가면 월급 합해 1억 받을까?",
-     "u": "https://www.wikitree.co.kr/articles/1184214",
-     "s": "위키트리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_zS1t9xthko-JKxSc9-z3y5LMZu_e5EZC9l-hSDThTvD6oExv1Vjt1HzZupw"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "경찰",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그",
-     "u": "https://blog.naver.com/PostView.naver?blogId=cbe_news&logNo=224520361081&redirect=Dlog",
-     "s": "Naver Blog",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8OZ2C2r7gHbJfjmjhMzBLJSwUZJmBfNrGDn_qqP-TPemVhzefld5yM8GYBXI"
-    },
-    {
-     "t": "서울경찰, 성탄절·해넘이·해맞이 인파 밀집 11곳 경찰력 집중 투입",
-     "u": "https://www.newsis.com/view/NISX20261217_0003913837",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeI0o7vn3diL58sLf0KLfbBN_YPHefDBTIOmbMo4b1LjxXsDAR1pFcvMsuIcc"
-    },
-    {
-     "t": "강원경찰, 겨울방학 전까지 '하굣길 안전 하이웨이' 순찰",
-     "u": "https://www.yna.co.kr/view/AKR20261216149900062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO99b9SPwgr2ZckZFIr90QimP6AjsdUb1SAScS51MnGJDlE3usw5xh83yJM-E"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
    "kw": "배추",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략",
@@ -26618,16 +26817,46 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNAks8V3cbHIDkBG0fFUNAHw68zpAMSkyjnqGD01jgp3DnS1PC1GNWhenJ1Kk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
   },
   {
+   "kw": "모병제",
+   "traffic": "",
+   "news": [
+    {
+     "t": "‘선택적 모병제’ 부사관 3년 복무땐 2700만 원 지급 검토",
+     "u": "https://www.donga.com/news/Politics/article/all/20261217/135222053/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAx4yDfJWOmS0EuQY5Zu6K-Y7nXXhF-7njjcvJqg7BC8Odt2-4C4UJ4p1QSfk"
+    },
+    {
+     "t": "[단독]‘선택적 모병제’ 구체안 보니…의무복무 3년에 2700만 원 지원 검토",
+     "u": "https://ichannela.com/news/detail/000000564934.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ6lPq_fTyiXa63C2OYDfvJfRnhtzBAhTi33f9-tp8oANnhzPQtyxBWwRh25s"
+    },
+    {
+     "t": "당장 2027년 도입 추진...군대 가면 월급 합해 1억 받을까?",
+     "u": "https://www.wikitree.co.kr/articles/1184214",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_zS1t9xthko-JKxSc9-z3y5LMZu_e5EZC9l-hSDThTvD6oExv1Vjt1HzZupw"
+    }
+   ],
+   "mark": "down",
+   "d": -6,
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
    "kw": "경기도교육청 조원청사",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "경기도교육청, '드림 온 콘서트' 개최",
@@ -26648,124 +26877,37 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrBc6tcMgf-Q0_pxw7SIZwICnOe-itR2YCWXFJo6lABX6DKbct6Fcy6I5QclE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": []
   },
   {
-   "kw": "마이크론 주가",
-   "traffic": "1000+",
+   "kw": "경찰",
+   "traffic": "",
    "news": [
     {
-     "t": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=04933126645679504&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30"
+     "t": "충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그",
+     "u": "https://blog.naver.com/PostView.naver?blogId=cbe_news&logNo=224520361081&redirect=Dlog",
+     "s": "Naver Blog",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8OZ2C2r7gHbJfjmjhMzBLJSwUZJmBfNrGDn_qqP-TPemVhzefld5yM8GYBXI"
     },
     {
-     "t": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
-     "u": "https://www.yna.co.kr/view/AKR20261218016700009",
+     "t": "서울경찰, 성탄절·해넘이·해맞이 인파 밀집 11곳 경찰력 집중 투입",
+     "u": "https://www.newsis.com/view/NISX20261217_0003913837",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeI0o7vn3diL58sLf0KLfbBN_YPHefDBTIOmbMo4b1LjxXsDAR1pFcvMsuIcc"
+    },
+    {
+     "t": "강원경찰, 겨울방학 전까지 '하굣길 안전 하이웨이' 순찰",
+     "u": "https://www.yna.co.kr/view/AKR20261216149900062",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwWjIwFElth92Jws-TUpcfRcISIJCsTySvk7XRl57g6BPmDXUK1sXLKbUx698"
-    },
-    {
-     "t": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450214",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTocGUpdhtLmDIK7AYKDXbCBhJT9wBfIXPQECUaLyVq2d3b6dn3AcNxfI-eGc"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO99b9SPwgr2ZckZFIr90QimP6AjsdUb1SAScS51MnGJDlE3usw5xh83yJM-E"
     }
    ],
-   "mark": "same",
+   "mark": "down",
    "d": 0,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "xrp 레저",
-   "traffic": "",
-   "news": [
-    {
-     "t": "리플 XRP 레저 양자내성 비교…UOV는 공개키 대신 21바이트 참조값",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=851637",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSE9Q_F8ToVxTxx2C9s0wq9wmBIX6vZxaZolOAnmFWRdeHtVgj_dBgudwwnP5Q"
-    },
-    {
-     "t": "“체인 멈추지 않고 키 교체 성공”… XRP레저 양자내성 전환 시험대",
-     "u": "https://www.bonmedia.kr/news/articleView.html?idxno=9273",
-     "s": "비온미디어",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs5srVZaweXFo3CyVxtuP7-tOb0yzYF1DEXkCfIxTOZuf4KeIRP0c717x-ado"
-    },
-    {
-     "t": "XRP 레저 재단, 양자내성 시험 102건 중 101건 통과",
-     "u": "https://www.tokenpost.kr/news/blockchain/457017",
-     "s": "토큰포스트",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ARNntHzDC5ai9bfoR3dL_ZSIDBEuL3QDVXbRFNn_Nm3rZq6TYM0DzCx8iSs"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "이준영",
-   "traffic": "",
-   "news": [
-    {
-     "t": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버지",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236947",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf92crIGgF5hTkrYBdyfLOBd0CHL99fx8SCa2P8-h0zlskqHKaQcw_rp1IC6k"
-    },
-    {
-     "t": "이준호는 쉴 틈이 없다…또 트로피 들고 차기작까지 접수 [투데이픽]",
-     "u": "https://m.imbc.com/enews/view/528391",
-     "s": "MBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpu0pQawJDzgjExUxZinadc_zgLYHcolzvEk-umxlcHfy9k3g_EoSVaSnoMFQ"
-    },
-    {
-     "t": "이준영·임지연·박지훈·고윤정, '펀덱스 어워드 2026' 화제성 주연상 영예",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MQ4DKZRUG5TGGMTBGVRDCMTCG4/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxW_pU-KHARfE7P8Cob4r5WQWI8t2zEjtHxawCBQWg_l2dhPUNYy5v8UrvtL4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "드라마",
-   "traffic": "",
-   "news": [
-    {
-     "t": "‘엄마 대 엄마’, 배두나X조민수 ‘가족계획2’서 독극물 케미 예고",
-     "u": "https://sports.donga.com/ent/article/all/20261217/135220447/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQf2wejfGP0mFhXyBiLovHZPDefb4bYh1FPM3mg2Re5aNuyJBWswjaysKmdnWA"
-    },
-    {
-     "t": "[OTT톡] 브레인 해킹부터 거침없는 응징까지…'가족계획2'의 기묘한 매력",
-     "u": "https://www.newspim.com/news/view/20261217001235",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSW77nQjN8FwL-wQv7atzg0vD3yA70Nc1v3l_QlnfOKonU0SH_I5Uqen6hreA8"
-    },
-    {
-     "t": "여전히 잔혹하고 유쾌하다…돌아온 ‘가족계획2’ [양추리]",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236962",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIcb1JtxepeXplLieHWYy-JyQYxcRaHu3vd6l2Q6yhUYT2shYNIsB1HFackRA"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
+   "sec": "사회"
   }
  ]
 }
