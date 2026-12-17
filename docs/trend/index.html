@@ -472,6 +472,17 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 .feed.swl{animation:sfswl .28s ease-out}.feed.swr{animation:sfswr .28s ease-out}
 @keyframes sfswl{from{transform:translateX(40px);opacity:.3}}@keyframes sfswr{from{transform:translateX(-40px);opacity:.3}}
 @media (prefers-reduced-motion:reduce){.feed.swl,.feed.swr{animation:none}}
+/* 12/17 사장님 "앱처럼 하려면 홈화면에 추가… 웹 내에서 구현 가능할까?" → 폰 위 칸 오른쪽에 '앱 설치' 버튼, 영상 6개째에 한 번 안내 */
+.appb{margin-left:auto;flex-shrink:0;display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--ddeum);background:#fff;color:var(--ddeum);font:inherit;font-size:13px;font-weight:900;padding:7px 12px;border-radius:999px;cursor:pointer}
+.appb[hidden]{display:none}.appb:active{transform:scale(.96)}
+#appnag{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:70;background:#fff;color:var(--ink);border-radius:18px;padding:14px 14px 14px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 30px rgba(14,13,26,.3);animation:appnag .3s ease-out}
+#appnag .lg{width:40px;height:40px;border-radius:11px;background:var(--ddeum);color:#fff;font:400 22px/40px var(--display);text-align:center;flex-shrink:0}
+#appnag p{margin:0;flex:1;font-size:13.5px;line-height:1.4;font-weight:700}#appnag p small{display:block;font-weight:500;color:#6b6b76;font-size:12px}
+#appnag .y{border:0;border-radius:999px;background:var(--ink);color:#fff;font:inherit;font-size:13px;font-weight:900;padding:9px 13px;cursor:pointer;flex-shrink:0}
+#appnag .n{border:0;background:none;color:#8A8AA3;font-size:20px;padding:0 4px;cursor:pointer}
+@keyframes appnag{from{transform:translateY(30px);opacity:0}}@media (prefers-reduced-motion:reduce){#appnag{animation:none}}
+.hsteps{margin:6px 0 4px;padding:0;list-style:none;counter-reset:h}.hsteps li{counter-increment:h;display:flex;gap:10px;align-items:flex-start;padding:7px 0;font-size:15px;line-height:1.5}
+.hsteps li::before{content:counter(h);flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--ddeum);color:#fff;font-size:13px;font-weight:900;display:grid;place-items:center;margin-top:1px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -481,6 +492,7 @@ body.sf .pane[data-p=sf][hidden]{display:none}
     <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면 (새로고침)"><div class="logo" aria-hidden="true">뚜</div>
     <div><div class="brand">뚜둥</div><div class="tag">요즘 뭐 뜸? 넘겨보면 앎</div></div></a>
     <div class="when" id="when"></div>
+    <button type="button" class="appb" id="appb" hidden onclick="addHome('top')"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>앱 설치</button>
   </div>
 
   <label class="search">
@@ -1074,9 +1086,20 @@ function tipForm(){
 // 12/10 홈 화면에 추가 (안드로이드 크롬은 바로 창, 아이폰은 방법 안내)
 let DIP=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e});
 const APP=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
-async function addHome(){if(DIP){DIP.prompt();try{await DIP.userChoice}catch(e){}DIP=null;return}
-  if(/iPhone|iPad/.test(navigator.userAgent))return openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가</div><h3>앱처럼 바로 열기</h3><p class="txt">1. 사파리 아래쪽 <b>공유 버튼(□↑)</b>을 눌러요<br>2. 목록을 내려 <b>'홈 화면에 추가'</b>를 눌러요<br>3. 오른쪽 위 <b>추가</b>를 누르면 끝</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
-  toast("브라우저 메뉴(⋮)에서 '홈 화면에 추가'를 눌러주세요")}
+async function addHome(from){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"app-install/"+(from||"quiz"),title:"앱 설치 누름",event:true})}catch(e){}
+  if(DIP){DIP.prompt();try{const r=await DIP.userChoice;if(r&&r.outcome==="accepted"){const b=$("#appb");if(b)b.hidden=true;toast("홈 화면에 뚜둥이 생겼어요")}}catch(e){}DIP=null;return}
+  const u=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(u),INAPP=/NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|everytimeApp|KAKAOTALK/i.test(u);
+  const sh=(t,steps)=>openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가</div><h3>${t}</h3><ol class="hsteps">${steps.map(x=>`<li><span>${x}</span></li>`).join("")}</ol><p class="txt" style="font-size:13px;color:#6b6b76">그다음부터는 홈 화면 뚜둥 아이콘을 누르면 주소창 없이 앱처럼 열려요.</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
+  if(INAPP)return sh("여기선 설치가 안 돼요",[IOS?"오른쪽 아래나 위의 <b>⋯</b> 또는 <b>공유</b>를 눌러요":"오른쪽 위 <b>⋮</b>를 눌러요","<b>"+(IOS?"Safari로 열기":"다른 브라우저로 열기")+"</b>를 눌러요","열린 화면에서 위쪽 <b>앱 설치</b>를 한 번 더 눌러요"]);
+  if(IOS)return sh("앱처럼 바로 열기",[/CriOS/.test(u)?"주소창 오른쪽 <b>공유 버튼(□↑)</b>을 눌러요":"아래쪽 <b>공유 버튼(□↑)</b>을 눌러요","목록을 내려 <b>홈 화면에 추가</b>를 눌러요","오른쪽 위 <b>추가</b>를 누르면 끝"]);
+  if(/SamsungBrowser/.test(u))return sh("앱처럼 바로 열기",["아래쪽 <b>≡ 메뉴</b>를 눌러요","<b>현재 페이지 추가</b> → <b>홈 화면</b>을 눌러요","<b>추가</b>를 누르면 끝"]);
+  sh("앱처럼 바로 열기",["오른쪽 위 <b>⋮ 메뉴</b>를 눌러요","<b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 눌러요","<b>설치</b>를 누르면 끝"])}
+(function(){const b=document.getElementById("appb");if(!b||APP())return;const ph=()=>innerWidth<=560;b.hidden=!ph();addEventListener("resize",()=>{b.hidden=APP()||!ph()});
+  window.addEventListener("appinstalled",()=>{b.hidden=true;const n=$("#appnag");if(n)n.remove()});
+  let seen=0;try{if(localStorage.getItem("ttd_appnag"))return}catch(e){return}
+  window.addEventListener("ttd:sfplay",()=>{if(++seen!==6||!ph()||APP())return;try{localStorage.setItem("ttd_appnag","1")}catch(e){}
+    document.body.insertAdjacentHTML("beforeend",`<div id="appnag" role="dialog" aria-label="앱 설치 안내"><div class="lg" aria-hidden="true">뚜</div><p>홈 화면에 뚜둥 추가<small>아이콘 한 번에 바로 열려요</small></p><button type="button" class="y">추가</button><button type="button" class="n" aria-label="닫기">×</button></div>`);
+    const n=$("#appnag");n.querySelector(".y").onclick=()=>{n.remove();addHome("nag")};n.querySelector(".n").onclick=()=>n.remove();setTimeout(()=>{if(n.isConnected)n.remove()},12000)})})();
 // 12/10 오늘 반응 순위: 반응 버튼이 쌓이면 '오늘 제일 놀란·웃긴·화난 실검'
 /* 12/10 사장님 "아침 실검 요약 카드… 출근길에 보는 습관" → 최근 12시간 실검 중 높이 오른 5개를 한 줄씩 */
 let BRIEF=[];
@@ -1478,7 +1501,7 @@ function draw(i){if(innerWidth<1024)return;const x=SF[i];if(!x||!x.it)return;con
  const src=(it.src||[]).map(s=>s.t).filter(Boolean).slice(0,3).join(', ');
  side.innerHTML=`<section class="cd"><span class="bdg">이게 뭔 뜻?</span><h2>${esc(it.name)}</h2>${it.org?`<p class="org">${esc(it.org)}</p>`:''}<p class="one">${esc(it.one||'')}</p>${it.body?`<p class="bd">${esc(it.body)}</p>`:it.why?`<p class="bd">${esc(it.why)}</p>`:''}${it.example?`<div class="ex"><span>이렇게 써요</span><q>${esc(it.example)}</q></div>`:''}${src?`<p class="src">출처 · ${esc(src)}</p>`:''}<div class="acts"><button type="button" class="p" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button type="button" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></section>${liveTop()}`;
  side.scrollTop=0;if(!LIVE)setTimeout(()=>{if(SFCUR>=0){cur=null;draw(SFCUR)}},800)}
-const _p=sfPlay;sfPlay=function(i){_p(i);try{draw(i)}catch(e){}};
+const _p=sfPlay;sfPlay=function(i){_p(i);try{dispatchEvent(new Event('ttd:sfplay'))}catch(e){}try{draw(i)}catch(e){}};
 addEventListener('resize',()=>{if(innerWidth>=1024&&SFCUR>=0){cur=null;draw(SFCUR)}});
 })();
 </script>
