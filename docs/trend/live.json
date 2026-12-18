@@ -2708,26 +2708,26 @@
   {
    "kw": "해든이",
    "first": "13:46",
-   "last": "14:45",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
-     "t": "[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정",
-     "u": "https://www.news1.kr/society/court-prosecution/6391323",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCi1-cF9B7bCr6qiGVXDU_xTYkoAJdJSUciUZpJqsGnWys0zDMAaPDnzBU1vM"
+     "t": "학대 끝에 숨진 4개월 ‘해든이’…친모 징역 35년 확정",
+     "u": "https://news.jtbc.co.kr/article/NB12333638",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQHc8Bv1oBJM9fltLvH-LcziBfg7vaFtYruXGllzkXAoPNeI-tfZN_1mkOXhs"
+    },
+    {
+     "t": "생후 4개월 영아 학대살해 ’해든이 사건’ 친모 징역 35년 확정",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261218142528MFc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyouHWX7G124mCg_GuPxxfpfrW-ut_McyvavzIrsm4D8OamxhUtX4gOvs6LjU"
     },
     {
      "t": "[속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정",
      "u": "https://www.ytn.co.kr/_cs/_ln_0103_202612181043263981_005.html",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmuucpgwk4imKDC69P5gGlkgxSsm6wTX3nppH8TbdGoyke4ovnjkjqTpU5qDo"
-    },
-    {
-     "t": "‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정",
-     "u": "https://www.donga.com/news/Society/article/all/20261218/135224562/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwsys0lnCRkNHPKObvtublLsiTtSKS8t8opvgvCep9YsIwWOjQjiPQNC46KcQ"
     }
    ],
    "sec": "사회",
@@ -2766,7 +2766,7 @@
   {
    "kw": "이재명",
    "first": "14:16",
-   "last": "14:45",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2794,7 +2794,7 @@
   {
    "kw": "차정원",
    "first": "14:16",
-   "last": "14:45",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2822,7 +2822,7 @@
   {
    "kw": "인천광역시",
    "first": "14:16",
-   "last": "14:45",
+   "last": "14:46",
    "best": 3,
    "news": [
     {
@@ -2882,7 +2882,7 @@
   {
    "kw": "농협은행",
    "first": "14:31",
-   "last": "14:45",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2912,7 +2912,7 @@
   {
    "kw": "이규한",
    "first": "14:45",
-   "last": "14:45",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2940,7 +2940,7 @@
   {
    "kw": "중동신도시",
    "first": "14:45",
-   "last": "14:45",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2970,7 +2970,7 @@
   {
    "kw": "오늘의 운세",
    "first": "14:45",
-   "last": "14:45",
+   "last": "14:46",
    "best": 7,
    "news": [
     {
@@ -18032,9 +18032,9 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUO5YcafeJ3mNEl6IOpwBkXb2JteP_m4OaHuuZkygUIZQWqAeHEQZ5rLJhG9E"
   },
-  "농협은행": {
-   "why": "취약계층을 돕기 위해 성금 5000만 원을 기탁했대요.",
-   "topic": "농협은행 취약계층 성금 기탁",
+  "중동신도시": {
+   "why": "중동신도시는 내년 초까지 특별구역이 지정되고 재건축이 추진된대요.",
+   "topic": "부천 중동신도시 재건축",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18045,23 +18045,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "donation check charity"
+    "q": "modern apartment complex"
    },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.9c764769b73b43239f6cafebf78109e9_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20128348",
-   "story": "NH농협은행 대전본부가 취약계층 지원을 위해 성금 5000만 원을 기탁했어요. 대전시와 대전시자원봉사연합회는 18일 기탁식을 열고 성금을 받았대요. 기탁금은 지역 내 어려운 이웃들을 위해 쓰일 예정이에요.",
+   "img": "https://s.bizhankook.com/attachments_og/2026/12/137817_og_056d98dc.jpg",
+   "imgs": "비즈한국",
+   "imgu": "https://bizhankook.com/articles/bucheon-new-apartments-future.html",
+   "story": "경기 부천시 중동신อล시가 내년 초까지 총 6곳을 특별정비구역으로 지정하고 노후계획도시정비를 본격화해요. 부천 원미구 상동 한아름마을 3개 단지는 통합재건축을 위한 예비사업시행자 지정 신청 단계에 들어갔어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3643/3454384982_83b9577ebc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/90c293d6-f7ff-4809-b840-37c64213d20b/thumb/?format=json",
-    "by": "Alan Stanton",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/53921762@N00/3454384982"
+    "u": "https://live.staticflickr.com/1384/1092862034_a7386321e4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3f612817-94e6-44fc-9aff-56b69bf4fc9b/thumb/?format=json",
+    "by": "kevin dooley",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12836528@N00/1092862034"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxQpXJHz-h5ZzDL3I8hKtmElFkJv4TqHuio9gwdh3v36A5k7fEg32lV-8yhUc"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu7cf8hmyzbykF1_G3RlhGJKirvFnNjDsgB2ctEb-yvN7EEGsuhPjzPK0zTBI"
+  },
+  "오늘의 운세": {
+   "why": "날짜별 띠별 운세 정보가 공개되었대요.",
+   "topic": "띠별 오늘의 운세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "astrology zodiac calendar"
+   },
+   "img": "https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.67dd45abce5947eabc0e5ef3f97ce2ce_R.jpg",
+   "imgs": "경인일보",
+   "imgu": "https://www.kyeongin.com/article/1776988",
+   "story": "12월 18일 금요일을 비롯한 날짜별 띠별·별자리 운세 정보가 공개되었어요. 백운산 선생의 안목을 통해 일상의 흐름과 운의 변화를 분석한 내용이 전해졌어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2310/2176833400_11affa9771_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1023e013-c823-4984-b3c7-cc3e316b56af/thumb/?format=json",
+    "by": "theilr",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/90863480@N00/2176833400"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA"
   },
   "차정원": {
    "why": "하정우와 결혼 나흘 만에 많이 속상하고 아쉬운 소감을 전했대요.",
@@ -18092,34 +18121,27 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCXzfya9V0b8qgjEh8uTVAQOaIFbsa8zoIwhgyfS7WbPn4JNnbvTt1Ow3X77Y"
   },
-  "해든이": {
-   "why": "대법원이 생후 4개월 해든이를 학대해 살해한 친모에게 징역 35년을 확정했대요.",
-   "topic": "해든이 학대 살해 친모 징역",
+  "이재명": {
+   "why": "트럼프가 마러라고로 이재명을 초청했대요.",
+   "topic": "이재명 트럼프 초청",
    "tag": "",
    "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
+   "ev": "",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "courtroom gavel"
+    "q": "diplomatic handshake summit"
    },
-   "img": "https://i3n.news1.kr/system/photos/2024/4/19/6606305/high.jpg",
-   "imgs": "뉴스1",
-   "imgu": "https://www.news1.kr/society/court-prosecution/6391323",
-   "story": "대법원이 생후 4개월 된 아들 해든이를 학대하고 숨지게 한 친모에게 징역 35년을 확정했어요. 친모는 지난해 10월 전남 여수의 집에서 아들을 폭행하고 욕조에 방치해 숨지게 한 혐의로 재판에 넘겨졌어요. 대법원은 친모의 상고를 기각하고 2심에서 감형된 징역 35년을 그대로 확정했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
+   "img": "https://www.korea.kr/admin2011/upload/photo/2026/12/16/86936064eb25c7be552da4e1a4944df9_THUMB_1.jpg",
+   "imgs": "정책브리핑",
+   "imgu": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839",
    "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/51958051241_84722ecb68_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a29a3f48-d72a-487a-a0de-13e344efe053/thumb/?format=json",
-    "by": "advokatsmart.no",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/195273280@N04/51958051241"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCi1-cF9B7bCr6qiGVXDU_xTYkoAJdJSUciUZpJqsGnWys0zDMAaPDnzBU1vM"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeghdVZvb9KSt_ys6-t5lOBe9NU_If4_tAmm_LTLpqtAAkI5dViSRrOLzvxbU",
+   "story": "이재명 대통령의 국정 지지율이 31%를 기록했어요. 지난주보다 4%포인트 하락한 수치예요. 조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 인사 논란이 겹치면서 부정 평가는 61%로 올랐어요.",
+   "sd": "2026-12-18",
+   "st": 0
   },
   "인천광역시": {
    "why": "침수와 보행안전부터 헬스케어까지 스마트도시를 실증한대요.",
@@ -18152,6 +18174,35 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzKb4WEiPczneJvoz5328yiKY0LarC-sqR_VIL1XsI3fDYhTx9TbObgrly2Ac"
   },
+  "해든이": {
+   "why": "대법원이 생후 4개월 해든이를 학대해 살해한 친모에게 징역 35년을 확정했대요.",
+   "topic": "해든이 학대 살해 친모 징역",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom gavel"
+   },
+   "img": "https://i3n.news1.kr/system/photos/2024/4/19/6606305/high.jpg",
+   "imgs": "뉴스1",
+   "imgu": "https://www.news1.kr/society/court-prosecution/6391323",
+   "story": "대법원이 생후 4개월 된 아들 해든이를 학대하고 숨지게 한 친모에게 징역 35년을 확정했어요. 친모는 지난해 10월 전남 여수의 집에서 아들을 폭행하고 욕조에 방치해 숨지게 한 혐의로 재판에 넘겨졌어요. 대법원은 친모의 상고를 기각하고 2심에서 감형된 징역 35년을 그대로 확정했어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/51958051241_84722ecb68_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a29a3f48-d72a-487a-a0de-13e344efe053/thumb/?format=json",
+    "by": "advokatsmart.no",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/195273280@N04/51958051241"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCi1-cF9B7bCr6qiGVXDU_xTYkoAJdJSUciUZpJqsGnWys0zDMAaPDnzBU1vM"
+  },
   "이규한": {
    "why": "내년 4월에 결혼하는 솔비와 이규한이 솔비 어머니를 처음 만났대요.",
    "topic": "이규한 솔비 결혼 발표",
@@ -18181,38 +18232,9 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH7hrtxfjHx962HDrPBEoEDbk1qMEh1Nsl51sBhaqEr810Inq_PnGxKJWzmds"
   },
-  "오늘의 운세": {
-   "why": "날짜별 띠별 운세 정보가 공개되었대요.",
-   "topic": "띠별 오늘의 운세",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "astrology zodiac calendar"
-   },
-   "img": "https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.67dd45abce5947eabc0e5ef3f97ce2ce_R.jpg",
-   "imgs": "경인일보",
-   "imgu": "https://www.kyeongin.com/article/1776988",
-   "story": "12월 18일 금요일을 비롯한 날짜별 띠별·별자리 운세 정보가 공개되었어요. 백운산 선생의 안목을 통해 일상의 흐름과 운의 변화를 분석한 내용이 전해졌어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2310/2176833400_11affa9771_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1023e013-c823-4984-b3c7-cc3e316b56af/thumb/?format=json",
-    "by": "theilr",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/90863480@N00/2176833400"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA"
-  },
-  "중동신도시": {
-   "why": "중동신도시는 내년 초까지 특별구역이 지정되고 재건축이 추진된대요.",
-   "topic": "부천 중동신도시 재건축",
+  "농협은행": {
+   "why": "취약계층을 돕기 위해 성금 5000만 원을 기탁했대요.",
+   "topic": "농협은행 취약계층 성금 기탁",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18223,45 +18245,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "modern apartment complex"
+    "q": "donation check charity"
    },
-   "img": "https://s.bizhankook.com/attachments_og/2026/12/137817_og_056d98dc.jpg",
-   "imgs": "비즈한국",
-   "imgu": "https://bizhankook.com/articles/bucheon-new-apartments-future.html",
-   "story": "경기 부천시 중동신อล시가 내년 초까지 총 6곳을 특별정비구역으로 지정하고 노후계획도시정비를 본격화해요. 부천 원미구 상동 한아름마을 3개 단지는 통합재건축을 위한 예비사업시행자 지정 신청 단계에 들어갔어요.",
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.9c764769b73b43239f6cafebf78109e9_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20128348",
+   "story": "NH농협은행 대전본부가 취약계층 지원을 위해 성금 5000만 원을 기탁했어요. 대전시와 대전시자원봉사연합회는 18일 기탁식을 열고 성금을 받았대요. 기탁금은 지역 내 어려운 이웃들을 위해 쓰일 예정이에요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/1384/1092862034_a7386321e4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3f612817-94e6-44fc-9aff-56b69bf4fc9b/thumb/?format=json",
-    "by": "kevin dooley",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12836528@N00/1092862034"
+    "u": "https://live.staticflickr.com/3643/3454384982_83b9577ebc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/90c293d6-f7ff-4809-b840-37c64213d20b/thumb/?format=json",
+    "by": "Alan Stanton",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/53921762@N00/3454384982"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu7cf8hmyzbykF1_G3RlhGJKirvFnNjDsgB2ctEb-yvN7EEGsuhPjzPK0zTBI"
-  },
-  "이재명": {
-   "why": "트럼프가 마러라고로 이재명을 초청했대요.",
-   "topic": "이재명 트럼프 초청",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "diplomatic handshake summit"
-   },
-   "img": "https://www.korea.kr/admin2011/upload/photo/2026/12/16/86936064eb25c7be552da4e1a4944df9_THUMB_1.jpg",
-   "imgs": "정책브리핑",
-   "imgu": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74839",
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTeghdVZvb9KSt_ys6-t5lOBe9NU_If4_tAmm_LTLpqtAAkI5dViSRrOLzvxbU",
-   "story": "이재명 대통령의 국정 지지율이 31%를 기록했어요. 지난주보다 4%포인트 하락한 수치예요. 조희대 대법원장 탄핵소추와 한준호 행정안전부 장관 인사 논란이 겹치면서 부정 평가는 61%로 올랐어요.",
-   "sd": "2026-12-18",
-   "st": 0
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxQpXJHz-h5ZzDL3I8hKtmElFkJv4TqHuio9gwdh3v36A5k7fEg32lV-8yhUc"
   }
  },
  "recent": [
@@ -23589,7 +23589,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8OwGYCVo0wr6dETigJpWDPsbfP1CoOwnmmwg-TEVhpi0Mw5qbMjwRZX6OPW8"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "정치",
    "sec2": []
   },
@@ -28714,25 +28714,25 @@
    "kw": "해든이",
    "news": [
     {
-     "t": "[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정",
-     "u": "https://www.news1.kr/society/court-prosecution/6391323",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCi1-cF9B7bCr6qiGVXDU_xTYkoAJdJSUciUZpJqsGnWys0zDMAaPDnzBU1vM"
+     "t": "학대 끝에 숨진 4개월 ‘해든이’…친모 징역 35년 확정",
+     "u": "https://news.jtbc.co.kr/article/NB12333638",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQHc8Bv1oBJM9fltLvH-LcziBfg7vaFtYruXGllzkXAoPNeI-tfZN_1mkOXhs"
+    },
+    {
+     "t": "생후 4개월 영아 학대살해 ’해든이 사건’ 친모 징역 35년 확정",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261218142528MFc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyouHWX7G124mCg_GuPxxfpfrW-ut_McyvavzIrsm4D8OamxhUtX4gOvs6LjU"
     },
     {
      "t": "[속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정",
      "u": "https://www.ytn.co.kr/_cs/_ln_0103_202612181043263981_005.html",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmuucpgwk4imKDC69P5gGlkgxSsm6wTX3nppH8TbdGoyke4ovnjkjqTpU5qDo"
-    },
-    {
-     "t": "‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정",
-     "u": "https://www.donga.com/news/Society/article/all/20261218/135224562/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwsys0lnCRkNHPKObvtublLsiTtSKS8t8opvgvCep9YsIwWOjQjiPQNC46KcQ"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28786,7 +28786,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8rLiWHiPx2RhCdK3-Pt55GmNIeAKiwH6LQgX2sTSirXJ6ZfghjvbsgJSXRvI"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28812,7 +28812,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-nn5FDK_JWqwl8oiCbeVGqsxbK8F4daJ05OF1K_fRZ3pfx3oqaB_yuHX2VJo"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28868,7 +28868,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqpUYOSI81kPVzOBR4T-B9dqd1vxyYr8t4zsmqATYzUFQvHBMo6KVVnln-vD0"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28896,7 +28896,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQzcAhfyDxo0uEd-cXPrY9Ia6cR5l0v4kmr43ejElFmshJfc_5jlI0n6kUcF4"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28922,7 +28922,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWPZU5O105gwb5SIFtAZhHVyMMjg9mbhSA6Uep0unNsDAPkhScW7MmPLXDjrM"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28950,7 +28950,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScD-9J0s_fajTYaR6jq4B3QwvCNiMM1gQds0qseIATO9M8joMhax_NhkJesKI"
     }
    ],
-   "at": "2026-12-18 14:45",
+   "at": "2026-12-18 14:46",
    "sec": "생활",
    "sec2": []
   }
@@ -28958,7 +28958,7 @@
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2026-12-18 14:45",
+ "updated": "2026-12-18 14:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28987,7 +28987,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQzcAhfyDxo0uEd-cXPrY9Ia6cR5l0v4kmr43ejElFmshJfc_5jlI0n6kUcF4"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -29015,7 +29015,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWPZU5O105gwb5SIFtAZhHVyMMjg9mbhSA6Uep0unNsDAPkhScW7MmPLXDjrM"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -29045,8 +29045,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqpUYOSI81kPVzOBR4T-B9dqd1vxyYr8t4zsmqATYzUFQvHBMo6KVVnln-vD0"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29075,8 +29075,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8OwGYCVo0wr6dETigJpWDPsbfP1CoOwnmmwg-TEVhpi0Mw5qbMjwRZX6OPW8"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -29103,8 +29103,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-nn5FDK_JWqwl8oiCbeVGqsxbK8F4daJ05OF1K_fRZ3pfx3oqaB_yuHX2VJo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -29133,8 +29133,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8rLiWHiPx2RhCdK3-Pt55GmNIeAKiwH6LQgX2sTSirXJ6ZfghjvbsgJSXRvI"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -29161,7 +29161,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScD-9J0s_fajTYaR6jq4B3QwvCNiMM1gQds0qseIATO9M8joMhax_NhkJesKI"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": []
@@ -29171,26 +29171,26 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정",
-     "u": "https://www.news1.kr/society/court-prosecution/6391323",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCi1-cF9B7bCr6qiGVXDU_xTYkoAJdJSUciUZpJqsGnWys0zDMAaPDnzBU1vM"
+     "t": "학대 끝에 숨진 4개월 ‘해든이’…친모 징역 35년 확정",
+     "u": "https://news.jtbc.co.kr/article/NB12333638",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQHc8Bv1oBJM9fltLvH-LcziBfg7vaFtYruXGllzkXAoPNeI-tfZN_1mkOXhs"
+    },
+    {
+     "t": "생후 4개월 영아 학대살해 ’해든이 사건’ 친모 징역 35년 확정",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261218142528MFc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyouHWX7G124mCg_GuPxxfpfrW-ut_McyvavzIrsm4D8OamxhUtX4gOvs6LjU"
     },
     {
      "t": "[속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정",
      "u": "https://www.ytn.co.kr/_cs/_ln_0103_202612181043263981_005.html",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmuucpgwk4imKDC69P5gGlkgxSsm6wTX3nppH8TbdGoyke4ovnjkjqTpU5qDo"
-    },
-    {
-     "t": "‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정",
-     "u": "https://www.donga.com/news/Society/article/all/20261218/135224562/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwsys0lnCRkNHPKObvtublLsiTtSKS8t8opvgvCep9YsIwWOjQjiPQNC46KcQ"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29217,8 +29217,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW7mjAdNq0RjGlqWp-7r8HgFMeGbHqiCjjvbyOOWgoBDCm26LnSzKgKwirUbo"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -29245,8 +29245,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZklPFDLhTEYcskbeUS7z-l7ATllS2VZOCzJjluMfWvCfrQSQpCxei_pTy3Vo"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "경제"
