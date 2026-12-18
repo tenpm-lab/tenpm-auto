@@ -4,7 +4,7 @@
   {
    "kw": "일본 지진",
    "first": "00:01",
-   "last": "00:46",
+   "last": "01:01",
    "best": 1,
    "news": [
     {
@@ -14,16 +14,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
     },
     {
-     "t": "일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없어",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852991",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9k1wDBfhQIX7-3lOGpQ1hUK1bXUSPkphUcwmXeJ4nnWWqPmU92_Vvk9oeQP4"
-    },
-    {
      "t": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
      "u": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
+    },
+    {
+     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
     }
    ],
    "sec": "사회",
@@ -32,7 +32,7 @@
   {
    "kw": "해병대 교육훈련단",
    "first": "00:01",
-   "last": "00:46",
+   "last": "01:01",
    "best": 1,
    "news": [
     {
@@ -82,7 +82,7 @@
   {
    "kw": "보그",
    "first": "00:01",
-   "last": "00:46",
+   "last": "01:01",
    "best": 4,
    "news": [
     {
@@ -110,7 +110,7 @@
   {
    "kw": "나영희",
    "first": "00:01",
-   "last": "00:46",
+   "last": "01:01",
    "best": 5,
    "news": [
     {
@@ -126,10 +126,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdli-LX3YMdtJy41XiNdHKdSVtSl8I2-MVf8h1XXMDBszcH9NH8MW6g2toono"
     },
     {
-     "t": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
+     "t": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "u": "https://www.hankyung.com/article/202612175605H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3lIzjdWj2EiDu_BEkWIRn1wke-NJJvSsTGAxMRDgPaiEaBKTQnLjC19TVPjk"
     }
    ],
    "sec": "연예",
@@ -138,7 +138,7 @@
   {
    "kw": "스타필드 하남",
    "first": "00:01",
-   "last": "00:46",
+   "last": "01:01",
    "best": 6,
    "news": [
     {
@@ -168,7 +168,7 @@
   {
    "kw": "기성용",
    "first": "00:01",
-   "last": "00:46",
+   "last": "01:01",
    "best": 7,
    "news": [
     {
@@ -198,7 +198,7 @@
   {
    "kw": "포항시",
    "first": "00:01",
-   "last": "00:31",
+   "last": "01:01",
    "best": 8,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "이하늬",
    "first": "00:16",
-   "last": "00:46",
+   "last": "01:01",
    "best": 3,
    "news": [
     {
@@ -15877,9 +15877,38 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPW4UxrEK9w2No-OMl9D8eyWijQH0qWMF0m5J7cLtCK0h-2Vxk2p-0aPoAFk"
   },
-  "포항시": {
-   "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
-   "topic": "포항시 지방자치경쟁력지수 1위",
+  "경상북도": {
+   "why": "경상북도가 올해 13조 원에 달하는 투자유치를 달성해 7개사를 시상했대요.",
+   "topic": "경북도 올해 투자유치 13조 달성",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "business investment meeting"
+   },
+   "img": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324267_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261218_0003914236",
+   "story": "경상북도가 올해 12조9656억 원의 투자유치 실적을 기록했어요. 18일 도청에서 2026 경상북도 투자유치대상 시상식을 열고 7개사를 시상했대요. 반도체와 방산 등 미래산업 중심의 투자유치 성과를 이어갈 예정이에요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2745/4418263942_a12fe066d8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0e0af5bf-2578-48a9-85d5-0f48d28ff9aa/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/4418263942"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4"
+  },
+  "해병대 교육훈련단": {
+   "why": "포항문화재단과 장병 문화예술 향유를 위해 손을 잡았대요.",
+   "topic": "해병대 교육훈련단 교류",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -15888,45 +15917,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "city hall building"
+    "q": "military training camp"
    },
-   "img": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217055800061",
-   "story": "포항시가 포항철길숲광장 조성사업 도시숲을 온실가스 배출권거래제 외부사업으로 추가 승인받았어요. 이에 따라 총 7개 도시숲의 외부사업 승인을 완료하며 전국 지자체 중 최다 기록을 세웠대요.",
+   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500404.jpg",
+   "imgs": "경북매일",
+   "imgu": "https://www.kbmaeil.com/article/20261216500492",
+   "story": "포항문화재단이 해병대 교육훈련단과 장병들의 문화예술 향유를 위한 업무협약을 체결했어요. 문화가 있는 병영 조성을 위해 장병들의 정서 함양을 지원할 예정이래요. 또한 해병대 교육훈련단은 필리핀 해병대 장병들을 대상으로 4주간 한국형상륙돌격장갑차 수탁 교육을 실시했다고 밝혔어요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
-    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
-    "by": "TheCatalyst31",
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2xvYzIwMTY4MzMzMDQtaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/f3ae7eac-86e2-4bfc-84c3-18c10d7ce35b/thumb/?format=json",
+    "by": "libraryofcongress",
     "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+    "src": "https://www.rawpixel.com/image/6893870/citizens-military-training-camp-camp-meade-82122"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
-  },
-  "나영희": {
-   "why": "한지일이 나영희 모친상 빈소를 SNS에 올려 논란이 되었대요.",
-   "topic": "나영희 모친상 빈소 사진 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "funeral hall chrysanthemum"
-   },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217103058xvW_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
-   "story": "배우 나영희가 모친상을 당한 가운데, 빈소를 찾은 배우 한지일이 상주인 나영희의 모습을 SNS에 올려 논란이 되었어요. 한지일은 물의를 일으켜 죄송하다며 사과하고 게시물을 삭제했대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE"
   },
   "보그": {
    "why": "보그에서 비 오는 겨울 날 청바지와 어울리는 신발과 코트 스타일링을 제안했대요.",
@@ -15956,6 +15963,115 @@
     "src": "https://www.flickr.com/photos/66239816@N08/16130472948"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_e98w3q_ENvY7wEBhTI0oWO6-03XlsENA5mPt3mEiZc5tARhoE-S-Oo8S1Wg"
+  },
+  "포항시": {
+   "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
+   "topic": "포항시 지방자치경쟁력지수 1위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217055800061",
+   "story": "포항시가 포항철길숲광장 조성사업 도시숲을 온실가스 배출권거래제 외부사업으로 추가 승인받았어요. 이에 따라 총 7개 도시숲의 외부사업 승인을 완료하며 전국 지자체 중 최다 기록을 세웠대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
+  },
+  "이하늬": {
+   "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
+   "topic": "이하늬 둘째 임신 D라인",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "pregnant woman silhouette"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135222262.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
+   "story": "배우 이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했어요. 넷플릭스 시리즈 '천천히 강렬하게'에서 아역 배우들과 함께 찍은 사진이 공개됐어요. 파트2는 오늘 공개돼요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/138/323286272_9e6cadd0f6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/290305bc-d1b4-4de7-9635-1f5c7e55e82c/thumb/?format=json",
+    "by": "dizznbonn",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/46275835@N00/323286272"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8"
+  },
+  "일본 지진": {
+   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
+   "topic": "일본 홋카이도 규모 7.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "earthquake damage ruins"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121897947",
+   "story": "일본 홋카이도 동쪽 해역에서 규모 7.2의 강진이 발생했어요. 일본 기상청과 외신들은 쓰나미 위험은 없다고 전했어요. 우리 기상청도 국내 영향은 없다고 밝혔어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
+    "by": "Bernard Spragg",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
+  },
+  "나영희": {
+   "why": "한지일이 나영희 모친상 빈소를 SNS에 올려 논란이 되었대요.",
+   "topic": "나영희 모친상 빈소 사진 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral hall chrysanthemum"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217103058xvW_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
+   "story": "배우 나영희가 모친상을 당한 가운데, 빈소를 찾은 배우 한지일이 상주인 나영희의 모습을 SNS에 올려 논란이 되었어요. 한지일은 물의를 일으켜 죄송하다며 사과하고 게시물을 삭제했대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
   },
   "기성용": {
    "why": "한혜진이 결혼 14년 차인데도 남편 기성용을 따라 축구를 아직도 잘 모른다고 밝혔대요.",
@@ -15988,64 +16104,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiTvpY8f6w25D61ixs0ymzR5pFyTdCJgS7AUYNNcExWpUDHdBva2o0fwyD6w0"
   },
-  "해병대 교육훈련단": {
-   "why": "포항문화재단과 장병 문화예술 향유를 위해 손을 잡았대요.",
-   "topic": "해병대 교육훈련단 교류",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military training camp"
-   },
-   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500404.jpg",
-   "imgs": "경북매일",
-   "imgu": "https://www.kbmaeil.com/article/20261216500492",
-   "story": "포항문화재단이 해병대 교육훈련단과 장병들의 문화예술 향유를 위한 업무협약을 체결했어요. 문화가 있는 병영 조성을 위해 장병들의 정서 함양을 지원할 예정이래요. 또한 해병대 교육훈련단은 필리핀 해병대 장병들을 대상으로 4주간 한국형상륙돌격장갑차 수탁 교육을 실시했다고 밝혔어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2xvYzIwMTY4MzMzMDQtaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/f3ae7eac-86e2-4bfc-84c3-18c10d7ce35b/thumb/?format=json",
-    "by": "libraryofcongress",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/6893870/citizens-military-training-camp-camp-meade-82122"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE"
-  },
-  "이하늬": {
-   "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
-   "topic": "이하늬 둘째 임신 D라인",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "pregnant woman silhouette"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135222262.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
-   "story": "배우 이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했어요. 넷플릭스 시리즈 '천천히 강렬하게'에서 아역 배우들과 함께 찍은 사진이 공개됐어요. 파트2는 오늘 공개돼요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/138/323286272_9e6cadd0f6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/290305bc-d1b4-4de7-9635-1f5c7e55e82c/thumb/?format=json",
-    "by": "dizznbonn",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/46275835@N00/323286272"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8"
-  },
   "스타필드 하남": {
    "why": "비와이디코리아가 스타필드 하남에서 크리스마스 빌리지 팝업을 운영한대요.",
    "topic": "스타필드 하남 크리스마스 팝업",
@@ -16076,64 +16134,6 @@
     "src": "https://www.flickr.com/photos/23408922@N07/31126406077"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa9RmSwBsq7itRqUH1MGXUgA2kbIsEo8cPh2hpbQ0P9tlpYLV8e2CQHIoRq5w"
-  },
-  "일본 지진": {
-   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
-   "topic": "일본 홋카이도 규모 7.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "earthquake damage ruins"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121897947",
-   "story": "일본 홋카이도 동쪽 해역에서 규모 7.2의 강진이 발생했어요. 일본 기상청과 외신들은 쓰나미 위험은 없다고 전했어요. 우리 기상청도 국내 영향은 없다고 밝혔어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
-    "by": "Bernard Spragg",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
-  },
-  "경상북도": {
-   "why": "경상북도가 올해 13조 원에 달하는 투자유치를 달성해 7개사를 시상했대요.",
-   "topic": "경북도 올해 투자유치 13조 달성",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "business investment meeting"
-   },
-   "img": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324267_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261218_0003914236",
-   "story": "경상북도가 올해 12조9656억 원의 투자유치 실적을 기록했어요. 18일 도청에서 2026 경상북도 투자유치대상 시상식을 열고 7개사를 시상했대요. 반도체와 방산 등 미래산업 중심의 투자유치 성과를 이어갈 예정이에요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2745/4418263942_a12fe066d8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0e0af5bf-2578-48a9-85d5-0f48d28ff9aa/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/4418263942"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4"
   }
  },
  "recent": [
@@ -16733,34 +16733,6 @@
    ]
   },
   {
-   "kw": "내일 날씨",
-   "news": [
-    {
-     "t": "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612151603368407",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUqPvcS__RQZOfC557VqapRCzy5HRiNgOAm2B9-QkE5b3wPeub_aZ5b2ZgRcY"
-    },
-    {
-     "t": "[오늘날씨] “출근길 우산 챙기세요”…수도권부터 전국 비, 경기내륙엔 눈까지",
-     "u": "https://www.kyeonggi.com/article/20261215580533",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsbPDg_1cdaADNy4xoe99ZfeaKrevsotskTlxVv2SIcgdDqYTmYmryfpJupcw"
-    },
-    {
-     "t": "동해안 다시 폭설…이번 주도 잦은 눈비",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8738723",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ94G8DEfE6m3oYuMO0qXTLYIp4W4Bygv5iup6ikKYWuA10jIMp2hKKI4ZhLTc"
-    }
-   ],
-   "at": "2026-12-16 00:46",
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
    "kw": "유럽",
    "news": [
     {
@@ -16783,34 +16755,6 @@
     }
    ],
    "at": "2026-12-16 02:01",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
-   "kw": "이마트 트레이더스",
-   "news": [
-    {
-     "t": "트레이더스 의정부점, 나흘간 10만명 방문…외부고객 비중 44%",
-     "u": "https://www.yna.co.kr/view/AKR20261215112000030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK32vQup9EQAimEg3i1UUXa1QBI2cBZWmQClehPS0L06Bvpw73c1tnL4CceSA"
-    },
-    {
-     "t": "딸기 9톤·위스키 3300병 팔렸다…트레이더스 의정부점, 나흘간 10만명 발길",
-     "u": "https://www.mt.co.kr/living/2026/12/15/2026121515533667668",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQux2Pku5y0Rk6MTwT4VBxMnaco9PRns2M3jrqMmId4kkY5uDOP1jseQlY0Bis"
-    },
-    {
-     "t": "트레이더스 거침없는 확장, 코스트코 텃밭까지 흔든다",
-     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=317769",
-     "s": "스트레이트뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP3Q1hNlBEY-0IceqVrEidBXquXZbU65IZ2vS2Fiucn8VsXdkPGnSckCO_LZQ"
-    }
-   ],
-   "at": "2026-12-16 00:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -21406,7 +21350,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYxsCa9rgHLnq8izpFkit-9lInWT-7iAOFsla4odCLPH5TojlQYl01oZKcN5Q"
     }
    ],
-   "at": "2026-12-19 00:31",
+   "at": "2026-12-19 01:01",
    "sec": "사회",
    "sec2": []
   },
@@ -26510,7 +26454,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2EjILoUMPO5teosfVZcHDdwiv2deUk5OHPtfohtSLPqBASIePjUqo0DTD9OM"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -26538,7 +26482,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIxh_ChJ8hid_xdDzesXi4o6rUxs7_HfjQE-h0NlnDWbmVJfVFrTv9vEkZzBA"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -26560,13 +26504,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdli-LX3YMdtJy41XiNdHKdSVtSl8I2-MVf8h1XXMDBszcH9NH8MW6g2toono"
     },
     {
-     "t": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
+     "t": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "u": "https://www.hankyung.com/article/202612175605H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3lIzjdWj2EiDu_BEkWIRn1wke-NJJvSsTGAxMRDgPaiEaBKTQnLjC19TVPjk"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "연예",
    "sec2": []
   },
@@ -26618,7 +26562,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8jupQiQbAflRbgtMmXYFehvfEMrmtWLGGnCNVVkbc14mk-CIOEP1xCFCh3kg"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "생활",
    "sec2": []
   },
@@ -26632,19 +26576,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
     },
     {
-     "t": "일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없어",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852991",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9k1wDBfhQIX7-3lOGpQ1hUK1bXUSPkphUcwmXeJ4nnWWqPmU92_Vvk9oeQP4"
-    },
-    {
      "t": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
      "u": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
+    },
+    {
+     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "사회",
    "sec2": []
   },
@@ -26664,7 +26608,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvC9-qECfrcFS4aGF2_uGkoD8duN7gIACyHJUpsHoEkpycpUg4koTc_m8I_ms"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "사회",
    "sec2": []
   },
@@ -26690,13 +26634,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyK6zRJc52ZQEVLjM9qsQH_a5eAYoytwbagB8mexlaychoHRbx_LejRlyKis4"
     }
    ],
-   "at": "2026-12-19 00:46",
+   "at": "2026-12-19 01:01",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 00:46",
+ "updated": "2026-12-19 01:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -26735,16 +26679,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
     },
     {
-     "t": "일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없어",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852991",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9k1wDBfhQIX7-3lOGpQ1hUK1bXUSPkphUcwmXeJ4nnWWqPmU92_Vvk9oeQP4"
-    },
-    {
      "t": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
      "u": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
+    },
+    {
+     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
     }
    ],
    "mark": "same",
@@ -26781,34 +26725,6 @@
    "sec2": []
   },
   {
-   "kw": "경상북도",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "의령군, 농촌진흥사업 우수기관 선정 경남도지사 표창 수상",
-     "u": "https://www.viva100.com/article/20261218500557",
-     "s": "브릿지경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlGhiGdPaASZ-uoWp5kK0MzqgFW9C0BWctVec7uL6ogA_gotIZvE-KRNQcDxk"
-    },
-    {
-     "t": "[패트롤]영천시-대구시의회-대구환경청-대구경북병무청",
-     "u": "https://m.ekn.kr/view.php?key=20261217027055025",
-     "s": "에너지경제신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsAUtfWyUIL3wBvw5VX_dGDvhB6w45Lfwrf9rZvp4pgXrKowEp0Tk553gHxM0"
-    },
-    {
-     "t": "영천시, 농업기술·사회연대경제 성과 잇단 수상",
-     "u": "https://www.dtnews24.com/news/articleView.html?idxno=818657",
-     "s": "디트NEWS24",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr1xwkTdWGNZM3NG29WLjD-pax8HHIpplsSe40DkG-OnvNqoOtksrBX1B4d9Q"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "보그",
    "traffic": "100+",
    "news": [
@@ -26831,8 +26747,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8jupQiQbAflRbgtMmXYFehvfEMrmtWLGGnCNVVkbc14mk-CIOEP1xCFCh3kg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "생활",
    "sec2": []
   },
@@ -26853,14 +26769,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdli-LX3YMdtJy41XiNdHKdSVtSl8I2-MVf8h1XXMDBszcH9NH8MW6g2toono"
     },
     {
-     "t": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
+     "t": "나영희 모친상 빈소 영상 올렸다가…한지일 결국 사과",
+     "u": "https://www.hankyung.com/article/202612175605H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3lIzjdWj2EiDu_BEkWIRn1wke-NJJvSsTGAxMRDgPaiEaBKTQnLjC19TVPjk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
    "sec2": []
   },
@@ -26887,8 +26803,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIxh_ChJ8hid_xdDzesXi4o6rUxs7_HfjQE-h0NlnDWbmVJfVFrTv9vEkZzBA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -26917,8 +26833,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2EjILoUMPO5teosfVZcHDdwiv2deUk5OHPtfohtSLPqBASIePjUqo0DTD9OM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -26926,7 +26842,7 @@
   },
   {
    "kw": "포항시",
-   "traffic": "",
+   "traffic": "100+",
    "news": [
     {
      "t": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
@@ -26947,9 +26863,37 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYxsCa9rgHLnq8izpFkit-9lInWT-7iAOFsla4odCLPH5TojlQYl01oZKcN5Q"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "경상북도",
+   "traffic": "",
+   "news": [
+    {
+     "t": "의령군, 농촌진흥사업 우수기관 선정 경남도지사 표창 수상",
+     "u": "https://www.viva100.com/article/20261218500557",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlGhiGdPaASZ-uoWp5kK0MzqgFW9C0BWctVec7uL6ogA_gotIZvE-KRNQcDxk"
+    },
+    {
+     "t": "[패트롤]영천시-대구시의회-대구환경청-대구경북병무청",
+     "u": "https://m.ekn.kr/view.php?key=20261217027055025",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsAUtfWyUIL3wBvw5VX_dGDvhB6w45Lfwrf9rZvp4pgXrKowEp0Tk553gHxM0"
+    },
+    {
+     "t": "영천시, 농업기술·사회연대경제 성과 잇단 수상",
+     "u": "https://www.dtnews24.com/news/articleView.html?idxno=818657",
+     "s": "디트NEWS24",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr1xwkTdWGNZM3NG29WLjD-pax8HHIpplsSe40DkG-OnvNqoOtksrBX1B4d9Q"
+    }
+   ],
+   "mark": "down",
+   "d": -5,
+   "sec": "경제",
    "sec2": []
   },
   {
