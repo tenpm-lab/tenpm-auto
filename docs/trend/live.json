@@ -4,7 +4,7 @@
   {
    "kw": "일본 지진",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -14,16 +14,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
     },
     {
-     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
-    },
-    {
      "t": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
      "u": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
+    },
+    {
+     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
     }
    ],
    "sec": "사회",
@@ -32,7 +32,7 @@
   {
    "kw": "해병대 교육훈련단",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -54,7 +54,7 @@
   {
    "kw": "경상북도",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 3,
    "news": [
     {
@@ -82,7 +82,7 @@
   {
    "kw": "보그",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 4,
    "news": [
     {
@@ -110,7 +110,7 @@
   {
    "kw": "나영희",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 5,
    "news": [
     {
@@ -138,7 +138,7 @@
   {
    "kw": "스타필드 하남",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 6,
    "news": [
     {
@@ -168,7 +168,7 @@
   {
    "kw": "기성용",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 7,
    "news": [
     {
@@ -198,7 +198,7 @@
   {
    "kw": "포항시",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 8,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "이하늬",
    "first": "00:16",
-   "last": "00:16",
+   "last": "00:31",
    "best": 3,
    "news": [
     {
@@ -15893,6 +15893,146 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPW4UxrEK9w2No-OMl9D8eyWijQH0qWMF0m5J7cLtCK0h-2Vxk2p-0aPoAFk"
   },
+  "스타필드 하남": {
+   "why": "비와이디코리아가 스타필드 하남에서 크리스마스 빌리지 팝업을 운영한대요.",
+   "topic": "스타필드 하남 크리스마스 팝업",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "christmas village pop up"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.0ddb9cda498c4c0d9c49a2685e82bece_P1.jpg",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261218000428",
+   "story": "젠틀몬스터가 스타필드 하남점을 새롭게 단장하고 AI 기능이 탑재된 인텔리전트 아이웨어 체험 공간을 선보였어요. BYD코리아도 스타필드 하남에서 크리스마스 빌리지 팝업을 운영하며 전기차 등을 전시한대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4895/31126406077_15ccf9c663_b.jpg",
+    "s": "https://api.openverse.org/v1/images/285ba55c-609e-4581-9922-b24c47cb9b11/thumb/?format=json",
+    "by": "comedy_nose",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/23408922@N07/31126406077"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa9RmSwBsq7itRqUH1MGXUgA2kbIsEo8cPh2hpbQ0P9tlpYLV8e2CQHIoRq5w"
+  },
+  "이하늬": {
+   "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
+   "topic": "이하늬 둘째 임신 D라인",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "pregnant woman silhouette"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135222262.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
+   "story": "배우 이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했어요. 넷플릭스 시리즈 '천천히 강렬하게'에서 아역 배우들과 함께 찍은 사진이 공개됐어요. 파트2는 오늘 공개돼요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/138/323286272_9e6cadd0f6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/290305bc-d1b4-4de7-9635-1f5c7e55e82c/thumb/?format=json",
+    "by": "dizznbonn",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/46275835@N00/323286272"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8"
+  },
+  "나영희": {
+   "why": "한지일이 나영희 모친상 빈소를 SNS에 올려 논란이 되었대요.",
+   "topic": "나영희 모친상 빈소 사진 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral hall chrysanthemum"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217103058xvW_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
+   "story": "배우 나영희가 모친상을 당한 가운데, 빈소를 찾은 배우 한지일이 상주인 나영희의 모습을 SNS에 올려 논란이 되었어요. 한지일은 물의를 일으켜 죄송하다며 사과하고 게시물을 삭제했대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
+  },
+  "일본 지진": {
+   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
+   "topic": "일본 홋카이도 규모 7.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "earthquake damage ruins"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121897947",
+   "story": "일본 홋카이도 동쪽 해역에서 규모 7.2의 강진이 발생했어요. 일본 기상청과 외신들은 쓰나미 위험은 없다고 전했어요. 우리 기상청도 국내 영향은 없다고 밝혔어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
+    "by": "Bernard Spragg",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
+  },
+  "보그": {
+   "why": "보그에서 비 오는 겨울 날 청바지와 어울리는 신발과 코트 스타일링을 제안했대요.",
+   "topic": "보그 추천 겨울 코트와 청바지",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "winter fashion coat"
+   },
+   "img": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b24a5ca112f7-1920x1080.jpg?x=1601&y=1227&ver=1.1.99",
+   "imgs": "Vogue korea",
+   "imgu": "https://www.vogue.co.kr/2026/12/18/%EC%A0%9C%EB%8B%88%ED%8D%BC-%EB%A1%9C%EB%A0%8C%EC%8A%A4%EA%B0%80-%EB%B9%84-%EC%98%A4%EB%8A%94-%EB%82%A0-%EC%B2%AD%EB%B0%94%EC%A7%80%EC%97%90-%EC%8B%A0%EC%9D%80-%EC%9D%98%EC%99%B8%EC%9D%98-%EC%8B%A0/",
+   "story": "보그에서 비 오는 겨울날 청바지와 어울리는 신발 스타일링을 제안했어요. 롱 코트와 카멜 코트 등 겨울철 패션 아이템도 함께 소개했대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8677/16130472948_1378de4ed1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d2202c8f-cef8-41c9-aa83-4f68b1edd15d/thumb/?format=json",
+    "by": "^Joe",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/66239816@N08/16130472948"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_e98w3q_ENvY7wEBhTI0oWO6-03XlsENA5mPt3mEiZc5tARhoE-S-Oo8S1Wg"
+  },
   "경상북도": {
    "why": "경상북도가 올해 13조 원에 달하는 투자유치를 달성해 7개사를 시상했대요.",
    "topic": "경북도 올해 투자유치 13조 달성",
@@ -15921,6 +16061,35 @@
     "src": "https://www.flickr.com/photos/44124348109@N01/4418263942"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4"
+  },
+  "해병대 교육훈련단": {
+   "why": "포항문화재단과 장병 문화예술 향유를 위해 손을 잡았대요.",
+   "topic": "해병대 교육훈련단 교류",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military training camp"
+   },
+   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500404.jpg",
+   "imgs": "경북매일",
+   "imgu": "https://www.kbmaeil.com/article/20261216500492",
+   "story": "포항문화재단이 해병대 교육훈련단과 장병들의 문화예술 향유를 위한 업무협약을 체결했어요. 문화가 있는 병영 조성을 위해 장병들의 정서 함양을 지원할 예정이래요. 또한 해병대 교육훈련단은 필리핀 해병대 장병들을 대상으로 4주간 한국형상륙돌격장갑차 수탁 교육을 실시했다고 밝혔어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2xvYzIwMTY4MzMzMDQtaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/f3ae7eac-86e2-4bfc-84c3-18c10d7ce35b/thumb/?format=json",
+    "by": "libraryofcongress",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/6893870/citizens-military-training-camp-camp-meade-82122"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE"
   },
   "기성용": {
    "why": "한혜진이 결혼 14년 차인데도 남편 기성용을 따라 축구를 아직도 잘 모른다고 밝혔대요.",
@@ -15981,161 +16150,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
-  },
-  "일본 지진": {
-   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
-   "topic": "일본 홋카이도 규모 7.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "earthquake damage ruins"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121897947",
-   "story": "일본 홋카이도 동쪽 해역에서 규모 7.2의 강진이 발생했어요. 일본 기상청과 외신들은 쓰나미 위험은 없다고 전했어요. 우리 기상청도 국내 영향은 없다고 밝혔어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
-    "by": "Bernard Spragg",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
-  },
-  "해병대 교육훈련단": {
-   "why": "해병대 교육훈련단과 장병 문화예술 향유 맞손",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 2,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://umq1gm7a8386.edge.naverncp.com/data2/content/image/2026/12/16/.cache/512/20261216500404.jpg",
-   "imgs": "경북매일",
-   "imgu": "https://www.kbmaeil.com/article/20261216500492"
-  },
-  "보그": {
-   "why": "보그에서 비 오는 겨울 날 청바지와 어울리는 신발과 코트 스타일링을 제안했대요.",
-   "topic": "보그 추천 겨울 코트와 청바지",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "winter fashion coat"
-   },
-   "img": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b24a5ca112f7-1920x1080.jpg?x=1601&y=1227&ver=1.1.99",
-   "imgs": "Vogue korea",
-   "imgu": "https://www.vogue.co.kr/2026/12/18/%EC%A0%9C%EB%8B%88%ED%8D%BC-%EB%A1%9C%EB%A0%8C%EC%8A%A4%EA%B0%80-%EB%B9%84-%EC%98%A4%EB%8A%94-%EB%82%A0-%EC%B2%AD%EB%B0%94%EC%A7%80%EC%97%90-%EC%8B%A0%EC%9D%80-%EC%9D%98%EC%99%B8%EC%9D%98-%EC%8B%A0/",
-   "story": "보그에서 비 오는 겨울날 청바지와 어울리는 신발 스타일링을 제안했어요. 롱 코트와 카멜 코트 등 겨울철 패션 아이템도 함께 소개했대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8677/16130472948_1378de4ed1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d2202c8f-cef8-41c9-aa83-4f68b1edd15d/thumb/?format=json",
-    "by": "^Joe",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/66239816@N08/16130472948"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_e98w3q_ENvY7wEBhTI0oWO6-03XlsENA5mPt3mEiZc5tARhoE-S-Oo8S1Wg"
-  },
-  "이하늬": {
-   "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
-   "topic": "이하늬 둘째 임신 D라인",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "pregnant woman silhouette"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135222262.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1",
-   "story": "배우 이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했어요. 넷플릭스 시리즈 '천천히 강렬하게'에서 아역 배우들과 함께 찍은 사진이 공개됐어요. 파트2는 오늘 공개돼요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/138/323286272_9e6cadd0f6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/290305bc-d1b4-4de7-9635-1f5c7e55e82c/thumb/?format=json",
-    "by": "dizznbonn",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/46275835@N00/323286272"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrvLSWADXzDcGoNiUGEg57O7A4bMPtHnRMiw_kKWw6MTFqQGffZZ6lAG50TQ8"
-  },
-  "나영희": {
-   "why": "한지일이 나영희 모친상 빈소를 SNS에 올려 논란이 되었대요.",
-   "topic": "나영희 모친상 빈소 사진 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "funeral hall chrysanthemum"
-   },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261217/AKR20261217103058xvW_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261217103058xvW",
-   "story": "배우 나영희가 모친상을 당한 가운데, 빈소를 찾은 배우 한지일이 상주인 나영희의 모습을 SNS에 올려 논란이 되었어요. 한지일은 물의를 일으켜 죄송하다며 사과하고 게시물을 삭제했대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
-  },
-  "스타필드 하남": {
-   "why": "비와이디코리아가 스타필드 하남에서 크리스마스 빌리지 팝업을 운영한대요.",
-   "topic": "스타필드 하남 크리스마스 팝업",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas village pop up"
-   },
-   "img": "https://img.etnews.com/news/article/2026/12/18/news-p.v1.20261218.0ddb9cda498c4c0d9c49a2685e82bece_P1.jpg",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261218000428",
-   "story": "젠틀몬스터가 스타필드 하남점을 새롭게 단장하고 AI 기능이 탑재된 인텔리전트 아이웨어 체험 공간을 선보였어요. BYD코리아도 스타필드 하남에서 크리스마스 빌리지 팝업을 운영하며 전기차 등을 전시한대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4895/31126406077_15ccf9c663_b.jpg",
-    "s": "https://api.openverse.org/v1/images/285ba55c-609e-4581-9922-b24c47cb9b11/thumb/?format=json",
-    "by": "comedy_nose",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/23408922@N07/31126406077"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa9RmSwBsq7itRqUH1MGXUgA2kbIsEo8cPh2hpbQ0P9tlpYLV8e2CQHIoRq5w"
   }
  },
  "recent": [
@@ -21436,7 +21450,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYxsCa9rgHLnq8izpFkit-9lInWT-7iAOFsla4odCLPH5TojlQYl01oZKcN5Q"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "사회",
    "sec2": []
   },
@@ -26540,7 +26554,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrVbv4OXDfpeHy51ZmN0dQ0g8Cb6LdOQuJPyPu-FkDvUWEB_fgvn657-78ml8"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -26568,7 +26582,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIxh_ChJ8hid_xdDzesXi4o6rUxs7_HfjQE-h0NlnDWbmVJfVFrTv9vEkZzBA"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -26596,7 +26610,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA6QjVb3JumEtECeBVAuIWOPk5q1-C3br7DCY9ipGO8uKHaXoTDLm0feREE88"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "연예",
    "sec2": []
   },
@@ -26622,7 +26636,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVtvruacARPawUmqOl30E5HrHKfy25xwsee8YXQjigO17lNNdOky0TUY43OJk"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "경제",
    "sec2": []
   },
@@ -26648,7 +26662,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0A22zARFRfbcHXXlMGU9grnQj3E6MG-wFTTH4bJehEtwJmlnzWCYtNrzjyhE"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "생활",
    "sec2": []
   },
@@ -26662,19 +26676,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
     },
     {
-     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
-    },
-    {
      "t": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
      "u": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
+    },
+    {
+     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "사회",
    "sec2": []
   },
@@ -26694,7 +26708,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvC9-qECfrcFS4aGF2_uGkoD8duN7gIACyHJUpsHoEkpycpUg4koTc_m8I_ms"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "사회",
    "sec2": []
   },
@@ -26720,18 +26734,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyK6zRJc52ZQEVLjM9qsQH_a5eAYoytwbagB8mexlaychoHRbx_LejRlyKis4"
     }
    ],
-   "at": "2026-12-19 00:16",
+   "at": "2026-12-19 00:31",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 00:16",
+ "updated": "2026-12-19 00:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "해병대 교육훈련단",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
+     "u": "https://www.kbmaeil.com/article/20261216500492",
+     "s": "경북매일",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVg0rj0Sb2Khm1e22szjfSk4cyIJ4BnPutsx-_9dqsbCZ_1xbnZahABS7TdWE"
+    },
+    {
+     "t": "필리핀 해병, 포항 해병대교육훈련단서 4주간 한국형장갑차 교육",
+     "u": "https://www.news1.kr/local/daegu-gyeongbuk/6391813",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvC9-qECfrcFS4aGF2_uGkoD8duN7gIACyHJUpsHoEkpycpUg4koTc_m8I_ms"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
   {
    "kw": "일본 지진",
    "traffic": "200+",
@@ -26743,16 +26779,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
     },
     {
-     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
-    },
-    {
      "t": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
      "u": "https://www.ytn.co.kr/_ln/0104_202612182224263394",
      "s": "YTN",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
+    },
+    {
+     "t": "日 홋카이도 동쪽 해역서 규모 7.2 강진…피해 미확인",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218235421JQc",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCD2C1D6gVjSIQIG0zbgZkDQscHcfXMQXmG_oJOai3y8t26pL7PNvSwW4Htg"
     }
    ],
    "mark": "down",
@@ -26783,8 +26819,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyK6zRJc52ZQEVLjM9qsQH_a5eAYoytwbagB8mexlaychoHRbx_LejRlyKis4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -26989,33 +27025,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "도박",
-   "traffic": "",
-   "news": [
-    {
-     "t": "“AI가 도박 부추겨 빚더미…해결책 묻자 극단선택 조언” 유족 소송",
-     "u": "https://www.donga.com/news/Inter/article/all/20261218/135225527/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPW4UxrEK9w2No-OMl9D8eyWijQH0qWMF0m5J7cLtCK0h-2Vxk2p-0aPoAFk"
-    },
-    {
-     "t": "\"AI 챗봇 '그록'이 도박 부추겨\"‥이용자 사망에 머스크 피소",
-     "u": "https://imnews.imbc.com/news/2026/world/article/10001503_36925.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqkab-yCWjyDYBGPDU_tN80S9ewfj9XEqbA8t9GUJ7oijMZYLdQdPum7eB8nY"
-    },
-    {
-     "t": "’그록’ 조언받아 도박에 빠진 배관공의 비극…유족, 머스크에 손배소",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218112707yjd",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNWaamX0mq8YO7szYPQloB3Ewhj1QNUzH-uViXs93fm6-2ZQ21E2q87-HS5sw"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "IT"
   }
  ]
 }
