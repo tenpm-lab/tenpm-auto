@@ -517,6 +517,9 @@ body.sf .sfc button.ls{position:sticky;right:0;z-index:2;flex-shrink:0;margin-le
 .mtab .lsb.on:active{transform:translateY(1px);box-shadow:0 1px 0 var(--ink)!important}
 .mtab .lsb::after{display:none!important}.mtab .lsb[hidden]{display:none!important}}
 @media(min-width:1024px){.mtab .lsb{display:none!important}}
+/* 12/18 사장님 "목록으로 보기 랑 x표 있는 저기는 고정되야할거 갘은데" → 목록 시트 머리 칸 위에 붙어 있게 */
+.sheet .shd{position:sticky;top:-22px;z-index:3;background:#fff;margin:-22px -20px 0;padding:22px 20px 10px;border-bottom:1px solid #EFEFF4}
+.sheet .shd h3{margin-bottom:0}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
@@ -1326,7 +1329,7 @@ function sfCatOk(it){return SFCAT==="전체"||sfCatOf(it)===SFCAT}
 /* 12/18 사장님 "랭킹에만 목록으로 보는게 있는게 맞나? 최신탭은 필요 없으려나?" → 최신에도 '목록' (지금 분류 영상들을 한눈에, 누르면 그 영상으로) */
 const LSB=`<button class="ls" type="button" aria-label="목록으로 보기"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>목록</button>`;
 function sfList2(){const m=sfSeenM();const cat=(SFCATS.find(([k])=>k===SFCAT)||[,"전체"])[1];
-  openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">최신 · ${esc(cat)} · ${SF.length}개</div><h3>목록으로 보기</h3><ol class="sfl2">${SF.map((x,i)=>`<li><button type="button" onclick="sfGo(${i})"><i>${i+1}</i><span><b>${esc(x.it.name)}</b><small>${esc(x.it.one||"")}</small></span>${m[x.it.id]?'<em>봤음</em>':''}</button></li>`).join("")}</ol>`);
+  openS(`<div class="shd"><button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">최신 · ${esc(cat)} · ${SF.length}개</div><h3>목록으로 보기</h3></div><ol class="sfl2">${SF.map((x,i)=>`<li><button type="button" onclick="sfGo(${i})"><i>${i+1}</i><span><b>${esc(x.it.name)}</b><small>${esc(x.it.one||"")}</small></span>${m[x.it.id]?'<em>봤음</em>':''}</button></li>`).join("")}</ol>`);
   try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-list",title:"최신 목록 열기",event:true})}catch(e){}}
 function sfGo(i){closeS();setTimeout(()=>{const el=document.querySelector(`#feed .sc[data-i="${i}"]`);if(el)el.scrollIntoView({block:"start"})},80)}
 /* 12/18 사장님 "요즘력 테스트는 요즘거 보다가 바로 풀어볼수 있는 위치에 있는게 좋을것 같은데"·"랭킹에도 있어야하지 않을까" → 최신·랭킹 영상 6개째 뒤, 그다음 14개마다 테스트 카드 */
