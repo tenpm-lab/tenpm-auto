@@ -2040,7 +2040,7 @@
   {
    "kw": "감사",
    "first": "10:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -2124,7 +2124,7 @@
   {
    "kw": "오늘의운세",
    "first": "11:01",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -2152,7 +2152,7 @@
   {
    "kw": "쵸비",
    "first": "11:01",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -2180,7 +2180,7 @@
   {
    "kw": "래미안원베일리",
    "first": "11:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -2210,7 +2210,7 @@
   {
    "kw": "병무청",
    "first": "11:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -2240,7 +2240,7 @@
   {
    "kw": "분리 수거",
    "first": "11:31",
-   "last": "12:16",
+   "last": "12:31",
    "best": 5,
    "news": [
     {
@@ -2270,7 +2270,7 @@
   {
    "kw": "이동진",
    "first": "11:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -2298,7 +2298,7 @@
   {
    "kw": "자산",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -2328,7 +2328,7 @@
   {
    "kw": "화순군",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -2355,25 +2355,39 @@
     "경제",
     "정치"
    ]
+  },
+  {
+   "kw": "빅테크",
+   "first": "12:31",
+   "last": "12:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
+     "u": "https://www.yna.co.kr/view/AKR20261218040800009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9S_WmBhoBj4BibEq114n0j0ROfeWf_9YLMpMNu6-p2bNioAJUKwm5fB2ViLg"
+    },
+    {
+     "t": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구",
+     "u": "https://www.kpinews.kr/newsView/1065557901888237",
+     "s": "KPI뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2HNkWvEZb8Zgpat8KHMkzAoFxTbcC7ROHnqnoaaEUuKAtuG5QUnJz74S6VJs"
+    },
+    {
+     "t": "“중국 추격에 낸드 플래시 시장 이미 끝났다고?”…절반만 진실인 이유 [반도체 플러스]",
+     "u": "https://www.mk.co.kr/news/business/12237044",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM_iZZJ8Gzs9cANdXEXXpKDshWN_edcAYgu8iOG5EcLs7SKp31Z9QDKhvNzFQ"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "기온": {
-   "why": "비가 온 뒤 찬 바람이 불면서 아침 최저 영하 5도를 기록하는 등 쌀쌀해졌대요.",
-   "topic": "비 온 뒤 찬 바람 기온 뚝",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121117231032978_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/12/2026121117231032978",
-   "story": "비가 온 뒤 찬 바람이 불면서 날씨가 쌀쌀해졌대요. 아침 최저기온이 영하 5도를 기록하는 등 영하권 추위가 나타났어요. 남부와 제주에는 비나 눈 소식이 있다고 해요.",
-   "sd": "2026-12-13",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIcokzDFnEiyfuXWhQU5pEm9he0DnbOryN53HyY0PLeAdumQiX27TNmVuMnoE"
-  },
   "하루": {
    "why": "입사 1년 미만의 금호타이어 직원이 직장 내 괴롭힘을 호소하며 사망했대요.",
    "topic": "금호타이어 직원 사망",
@@ -17097,125 +17111,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb0PaDkbv7atkrlLcZTNXwMy2U8l5DnvQmU39vDKAxDhJr1eQOAGs-B2IMyaw"
   },
-  "화순군": {
-   "why": "기초단체들이 농어촌 기본소득을 도입하면서 살림이 휘청이고 있대요.",
-   "topic": "농어촌 기본소득 확대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제",
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "local government office korea"
-   },
-   "img": "https://img9.yna.co.kr/photo/cms/2026/07/23/20/PCM20260723000120990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217133500052",
-   "story": "해남·장성·영암·화순군이 농어촌 기본소득 재원 분담 구조 개선을 촉구했어요. 농어촌 기본소득이 확대되면서 기초단체 살림이 휘청이고 있다는 분석이에요. 앞으로 재원 분담 구조에 변화가 생길지 주목돼요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7179/6855369599_12f4c5fe1c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6426e946-81f1-4e07-bdfe-04d96cdb4c26/thumb/?format=json",
-    "by": "NATO Training Mission-Afghanistan",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/44825691@N08/6855369599"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpP7F7kScraG6QXOW80QiE7drH2lQjSoq4jOkJ5dQP3GssJkf6DqdS615yhKc"
-  },
-  "이동진": {
-   "why": "이동진 평론가가 2026년 최고의 한국 및 외국 영화 10편을 골랐대요.",
-   "topic": "이동진 2026 최고의 영화 선정",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie review film festival"
-   },
-   "img": "https://www.esquirekorea.co.kr/resources/online/thumbnail/hf/2026/12/17/207c78bc-dc01-4a97-8bcc-e09f66b3442c.jpg",
-   "imgs": "에스콰이어 코리아",
-   "imgu": "https://www.esquirekorea.co.kr/article/1914992",
-   "story": "이동진 평론가가 직접 2026년 최고의 한국 영화와 외국 영화 10편을 각각 골라 공개했어요. 유튜브 채널 등을 통해 10위부터 1위까지의 순위를 발표하며 화제가 되었어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sorry_for_Your_Loss_at_Toronto_International_Film_Festival_on_ColliderVideo.webp",
-    "s": "https://api.openverse.org/v1/images/0ca767c8-95e4-4fd7-8222-9bc2e3d809d1/thumb/?format=json",
-    "by": "ColliderVideo",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=78089845"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1g-_wM8UyF3qyYz7GMQmz5vu_KXbKfiRZqc3MIXKakbeFHa7oFkbR2NOTvA4"
-  },
-  "쵸비": {
-   "why": "쵸비 정지훈이 2026 LCK 어워드에서 올해의 선수를 수상했대요.",
-   "topic": "쵸비 정지훈 올해의 선수",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121621460001700_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/PYH20261216214600017",
-   "story": "젠지e스포츠 소속 쵸비 정지훈이 2026 LCK 어워드에서 올해의 선수상을 받았대요. 데뷔 8년 만에 처음으로 올해의 선수를 수상하며 5관왕을 달성했어요. 서울 종로구 치지직 롤파크에서 열린 행사에서 젠지가 4개 포지션을 휩쓸었어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnhDudr5rdFjsgxAVt-5c-1XyVD5CPsZqfwZ6ikWrhGvcRHZQQcGyQs9kTuf8"
-  },
-  "감사": {
-   "why": "국정감사 우수의원으로 선정되어 집중 점검을 벌였대요.",
-   "topic": "전현희 등 국정감사 우수의원",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly building"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121716171088546_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/politics/2026/12/17/2026121716171088546",
-   "story": "전현희 의원과 차지호 의원이 3년 연속 국정감사 우수의원으로 선정됐대요. 민주당의 종합 평가 결과에 따른 거래요. 앞으로도 민생 현안을 집중 점검할 예정이래요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nigeria%27s_National_Assembly_Building_with_the_Mace.jpg",
-    "s": "https://api.openverse.org/v1/images/c65a0d12-1c7a-4ba7-b1a2-08841bcc94fa/thumb/?format=json",
-    "by": "Kabusa16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRypb57gaa9P-775H-4vNXDEwy7BrzxtV2S9fnPdwR8jWaDZmoQjWh1HEV4kcY"
-  },
   "산타": {
    "why": "학부모 10명 중 7명이 산타클로스의 비밀을 알게 되는 시기가 초등학교 3학년이라고 답했대요.",
    "topic": "초등학생 산타 존재 여부",
@@ -17308,6 +17203,38 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC6nQWpV7-vQsnP1bqFuegEI_qX2FPUAiHwipmsrEvhBMu9NlQH05xMJ10kRU"
   },
+  "화순군": {
+   "why": "기초단체들이 농어촌 기본소득을 도입하면서 살림이 휘청이고 있대요.",
+   "topic": "농어촌 기본소득 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제",
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "local government office korea"
+   },
+   "img": "https://img9.yna.co.kr/photo/cms/2026/07/23/20/PCM20260723000120990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217133500052",
+   "story": "해남·장성·영암·화순군이 농어촌 기본소득 재원 분담 구조 개선을 촉구했어요. 농어촌 기본소득이 확대되면서 기초단체 살림이 휘청이고 있다는 분석이에요. 앞으로 재원 분담 구조에 변화가 생길지 주목돼요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7179/6855369599_12f4c5fe1c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6426e946-81f1-4e07-bdfe-04d96cdb4c26/thumb/?format=json",
+    "by": "NATO Training Mission-Afghanistan",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/44825691@N08/6855369599"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQpP7F7kScraG6QXOW80QiE7drH2lQjSoq4jOkJ5dQP3GssJkf6DqdS615yhKc"
+  },
   "병무청": {
    "why": "2027년 병역판정검사 일자와 장소를 직접 선택할 수 있고 제주는 입영판정검사가 확대된대요.",
    "topic": "병무청 병역판정검사 개편",
@@ -17338,6 +17265,64 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz73iMLSBWkmkCJ6Z0mqUskKN-UjUg2Gq1T3DrN0vssjryXVNko1_OjsWHzGM"
+  },
+  "감사": {
+   "why": "국정감사 우수의원으로 선정되어 집중 점검을 벌였대요.",
+   "topic": "전현희 등 국정감사 우수의원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly building"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121716171088546_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/politics/2026/12/17/2026121716171088546",
+   "story": "전현희 의원과 차지호 의원이 3년 연속 국정감사 우수의원으로 선정됐대요. 민주당의 종합 평가 결과에 따른 거래요. 앞으로도 민생 현안을 집중 점검할 예정이래요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nigeria%27s_National_Assembly_Building_with_the_Mace.jpg",
+    "s": "https://api.openverse.org/v1/images/c65a0d12-1c7a-4ba7-b1a2-08841bcc94fa/thumb/?format=json",
+    "by": "Kabusa16",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRypb57gaa9P-775H-4vNXDEwy7BrzxtV2S9fnPdwR8jWaDZmoQjWh1HEV4kcY"
+  },
+  "오늘의운세": {
+   "why": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요.",
+   "topic": "오늘의 운세 및 별자리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "zodiac constellation horoscope"
+   },
+   "img": "https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.67dd45abce5947eabc0e5ef3f97ce2ce_R.jpg",
+   "imgs": "경인일보",
+   "imgu": "https://www.kyeongin.com/article/1776988",
+   "story": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요. 띠별 운세와 별자리 운세가 함께 전해졌어요. 앞으로의 운세 변화를 참고해 보세요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3297/3586229708_4590f8ff4f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5b693835-52b1-4e6a-ab50-a88b342f97a7/thumb/?format=json",
+    "by": "jay8085",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/89649959@N00/3586229708"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA"
   },
   "분리 수거": {
    "why": "돈을 주고 쓰레기 배출을 맡기는 1인 가구가 늘고 있대요.",
@@ -17370,10 +17355,70 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOHPOhFONeBn8MFEw09xkR_Nw6-AdzchSiMQw_JdISN8bxLbEzPIvGV7aSm1M"
   },
-  "오늘의운세": {
-   "why": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요.",
-   "topic": "오늘의 운세 및 별자리",
+  "빅테크": {
+   "why": "중국 빅테크 기업들이 삼성과 SK에 메모리 장기계약 물량 축소를 추진한대요.",
+   "topic": "중국 빅테크 메모리 계약 축소",
    "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "computer memory chip"
+   },
+   "img": "https://img2.yna.co.kr/photo/cms/2026/10/29/29/PCM20261029000029990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218040800009",
+   "story": "중국의 대표적 빅테크 기업들이 삼성전자와 SK하이닉스에 메모리 반도체 장기계약 물량 축소를 추진하고 있어요. 미국의 대중국 인공지능 반도체 규제로 인해 중국 내 메모리 수요가 위축되었기 때문이에요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7594/28799579322_f9e3ce8511_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b52e7dfb-5b36-417b-8387-f8d7fd8c07e3/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/28799579322"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9S_WmBhoBj4BibEq114n0j0ROfeWf_9YLMpMNu6-p2bNioAJUKwm5fB2ViLg"
+  },
+  "쵸비": {
+   "why": "쵸비 정지훈이 2026 LCK 어워드에서 올해의 선수를 수상했대요.",
+   "topic": "쵸비 정지훈 올해의 선수",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award ceremony"
+   },
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/16/PYH2026121621460001700_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/PYH20261216214600017",
+   "story": "젠지e스포츠 소속 쵸비 정지훈이 2026 LCK 어워드에서 올해의 선수상을 받았대요. 데뷔 8년 만에 처음으로 올해의 선수를 수상하며 5관왕을 달성했어요. 서울 종로구 치지직 롤파크에서 열린 행사에서 젠지가 4개 포지션을 휩쓸었어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnhDudr5rdFjsgxAVt-5c-1XyVD5CPsZqfwZ6ikWrhGvcRHZQQcGyQs9kTuf8"
+  },
+  "이동진": {
+   "why": "이동진 평론가가 2026년 최고의 한국 및 외국 영화 10편을 골랐대요.",
+   "topic": "이동진 2026 최고의 영화 선정",
+   "tag": "연예",
    "by": "AI",
    "ev": "",
    "sec": "생활",
@@ -17381,23 +17426,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "zodiac constellation horoscope"
+    "q": "movie review film festival"
    },
-   "img": "https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.67dd45abce5947eabc0e5ef3f97ce2ce_R.jpg",
-   "imgs": "경인일보",
-   "imgu": "https://www.kyeongin.com/article/1776988",
-   "story": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요. 띠별 운세와 별자리 운세가 함께 전해졌어요. 앞으로의 운세 변화를 참고해 보세요.",
+   "img": "https://www.esquirekorea.co.kr/resources/online/thumbnail/hf/2026/12/17/207c78bc-dc01-4a97-8bcc-e09f66b3442c.jpg",
+   "imgs": "에스콰이어 코리아",
+   "imgu": "https://www.esquirekorea.co.kr/article/1914992",
+   "story": "이동진 평론가가 직접 2026년 최고의 한국 영화와 외국 영화 10편을 각각 골라 공개했어요. 유튜브 채널 등을 통해 10위부터 1위까지의 순위를 발표하며 화제가 되었어요.",
    "sd": "2026-12-18",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3297/3586229708_4590f8ff4f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5b693835-52b1-4e6a-ab50-a88b342f97a7/thumb/?format=json",
-    "by": "jay8085",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/89649959@N00/3586229708"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sorry_for_Your_Loss_at_Toronto_International_Film_Festival_on_ColliderVideo.webp",
+    "s": "https://api.openverse.org/v1/images/0ca767c8-95e4-4fd7-8222-9bc2e3d809d1/thumb/?format=json",
+    "by": "ColliderVideo",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=78089845"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1g-_wM8UyF3qyYz7GMQmz5vu_KXbKfiRZqc3MIXKakbeFHa7oFkbR2NOTvA4"
   }
  },
  "recent": [
@@ -17990,34 +18035,6 @@
    "at": "2026-12-15 12:31",
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "의약품",
-   "news": [
-    {
-     "t": "검역본부, 동물용의약품 전문심사관 15명 채용…인허가 신속화",
-     "u": "https://www.yna.co.kr/view/AKR20261215050100030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQINxmozIoacDtOhSWjldvCOUoswzeneMWeZovsyw9EXM4yCHzumkLjge-QmtI"
-    },
-    {
-     "t": "수수료 623배 올리고 허가 120일 앞당긴다…검역본부, 규제혁신 승부수",
-     "u": "https://www.mt.co.kr/economy/2026/12/15/2026121507265653971",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHE_qPtjFlABVOScy30AuFZ6H48l1l98y051Vm9UnrmjQsIzEmVgVhCyTMsGg"
-    },
-    {
-     "t": "동물용 신약 허가 심사 120일 단축 추진…전문심사관 15명 채용",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02673206645678848",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuguV_X6btuSvEu0CQvre6DIQKJ1WfBDmcEgDOXSDNCQLb1RXxHXtSJRAFO-E"
-    }
-   ],
-   "at": "2026-12-15 12:16",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
   },
   {
    "kw": "소송",
@@ -27781,7 +27798,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYN_oE4YhZ27ZhYiiuj8gE1TFKOGRNpVoGv0LJxCFRhoYlcHz-JBZuEE-jvoE"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "정치",
    "sec2": []
   },
@@ -27833,7 +27850,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcEb45eFceTesLSkrU7AQ5iUJ0qnn8v9LTWkTPjCLDRe6itnvKSiFHl2Ty1xs"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "생활",
    "sec2": []
   },
@@ -27859,7 +27876,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqlGpRbDRZ64s2jpsdhfUiupc7daf5wszqSgZnw3o4luI1pMiWlcYWsPOR9w4"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27885,7 +27902,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF8NDdQikg33or6xN5e_aRRIPDKDdSxwmgeo2yMQfVDlTGvVbp2MCG8pcyKp8"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27913,7 +27930,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9l9DwO2bzBq55bJBuxqfVDf5HwIjlWeRkZCuCl2nBewZcuXmxULzwA-vYduM"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -27941,7 +27958,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xPm1MIgQFp87LuzTsIKFXaCBlVfqEdFoLsb1GHuZifvIl2kf2OGPfV0OZjU"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -27969,7 +27986,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5BfhAhUGk1hTpSmcde2pEdckQkbvJ5g9z7v4bQqn9YJ0X1wV2S5E368NgD_4"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "생활",
    "sec2": []
   },
@@ -27995,7 +28012,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFFVVQ9gnyUfvJcKwxA9WFU10wQfoo_xIewgCizkjYhZGntcCeWy5OPJ1DtKk"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28023,21 +28040,79 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0c6elROQSPJbk-PO9H-QFi6e6YKap7SBBUYpdRuxmMq-AQujh_AxRSoloZ-M"
     }
    ],
-   "at": "2026-12-18 12:16",
+   "at": "2026-12-18 12:31",
    "sec": "사회",
    "sec2": [
     "경제",
     "정치"
    ]
+  },
+  {
+   "kw": "빅테크",
+   "news": [
+    {
+     "t": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
+     "u": "https://www.yna.co.kr/view/AKR20261218040800009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9S_WmBhoBj4BibEq114n0j0ROfeWf_9YLMpMNu6-p2bNioAJUKwm5fB2ViLg"
+    },
+    {
+     "t": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구",
+     "u": "https://www.kpinews.kr/newsView/1065557901888237",
+     "s": "KPI뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2HNkWvEZb8Zgpat8KHMkzAoFxTbcC7ROHnqnoaaEUuKAtuG5QUnJz74S6VJs"
+    },
+    {
+     "t": "“중국 추격에 낸드 플래시 시장 이미 끝났다고?”…절반만 진실인 이유 [반도체 플러스]",
+     "u": "https://www.mk.co.kr/news/business/12237044",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM_iZZJ8Gzs9cANdXEXXpKDshWN_edcAYgu8iOG5EcLs7SKp31Z9QDKhvNzFQ"
+    }
+   ],
+   "at": "2026-12-18 12:31",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-18 12:16",
+ "updated": "2026-12-18 12:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "빅테크",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
+     "u": "https://www.yna.co.kr/view/AKR20261218040800009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9S_WmBhoBj4BibEq114n0j0ROfeWf_9YLMpMNu6-p2bNioAJUKwm5fB2ViLg"
+    },
+    {
+     "t": "中빅테크 3사, 삼성전자·SK하이닉스에 메모리 구매 축소 요구",
+     "u": "https://www.kpinews.kr/newsView/1065557901888237",
+     "s": "KPI뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2HNkWvEZb8Zgpat8KHMkzAoFxTbcC7ROHnqnoaaEUuKAtuG5QUnJz74S6VJs"
+    },
+    {
+     "t": "“중국 추격에 낸드 플래시 시장 이미 끝났다고?”…절반만 진실인 이유 [반도체 플러스]",
+     "u": "https://www.mk.co.kr/news/business/12237044",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM_iZZJ8Gzs9cANdXEXXpKDshWN_edcAYgu8iOG5EcLs7SKp31Z9QDKhvNzFQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
   {
    "kw": "자산",
    "traffic": "200+",
@@ -28061,8 +28136,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFFVVQ9gnyUfvJcKwxA9WFU10wQfoo_xIewgCizkjYhZGntcCeWy5OPJ1DtKk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28091,8 +28166,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0c6elROQSPJbk-PO9H-QFi6e6YKap7SBBUYpdRuxmMq-AQujh_AxRSoloZ-M"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제",
@@ -28123,7 +28198,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28151,7 +28226,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28181,7 +28256,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28211,7 +28286,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28239,7 +28314,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28267,7 +28342,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -28297,36 +28372,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "산타",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "산타 만나러 봉화 가볼까…분천산타마을 19일 개장",
-     "u": "https://www.yna.co.kr/view/AKR20261218077300053",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOneQOexGhaEMQAow1u-CTzWC2uOTLAAFRJn0-eP8lIHxV7r6UMdp9EUfXNlA"
-    },
-    {
-     "t": "핀란드 산타 만나고 썰매 타고···봉화 분천산타마을 19일 개장",
-     "u": "https://www.khan.co.kr/article/202612181150001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlI90ibK-yEh_kiwQE-wPtgj5dpibmyBcAaynYVMB64MZsQHHeUdNZHaqgpac"
-    },
-    {
-     "t": "봉화 분천산타마을 개장...58일간 겨울 동화 속으로",
-     "u": "https://www.hankookilbo.com/news/article/A2026121809390003565",
-     "s": "한국일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0-Dj7KNan3U5wV4QKflmPDFwKWEnQeWLVl5QBwkC-fl5VVsKman9zZrqhD-g"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "생활",
    "sec2": []
   }
  ]
