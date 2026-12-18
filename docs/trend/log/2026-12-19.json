@@ -5,7 +5,7 @@
 "kw": "일본 지진",
 "best": 1,
 "first": "00:01",
-"last": "01:16",
+"last": "01:46",
 "sec": "사회",
 "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
 "ev": "",
@@ -25,10 +25,10 @@
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc9FWr2JI1NiL_U2FrVQzkv7ZC0ZgBdhzdZ9wv8WuISD8ER2n1fYcA31tK2Zo"
 },
 {
-"t": "일본 홋카이도 아사히카와시 동쪽 372km 해역 규모 7.2 지진",
-"u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743092",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBANnOjLBoxG1XNf6sDmuJKkOl8NLYrBpGjzOpkfI3vsce6mtpTA9iKWxejcM"
+"t": "\"쓰나미 위험\"…일본 홋카이도 앞바다서 규모 7.2 강진",
+"u": "https://www.mt.co.kr/world/2026/12/18/2026121822394648903",
+"s": "머니투데이",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4mEtOVYhRtaZddrFLST40fEC2FJk_XhEaXM-S_mIexPeSXkmoSPUaBu8j7iY"
 }
 ]
 },
@@ -36,7 +36,7 @@
 "kw": "해병대 교육훈련단",
 "best": 1,
 "first": "00:01",
-"last": "01:31",
+"last": "01:46",
 "sec": "사회",
 "why": "포항문화재단과 장병 문화예술 향유를 위해 손을 잡았대요.",
 "ev": "",
@@ -61,7 +61,7 @@
 "kw": "아들",
 "best": 1,
 "first": "01:31",
-"last": "01:31",
+"last": "01:46",
 "sec": "연예",
 "why": "전인화와 유동근의 아들이 부모에게 손 벌리지 않고 알바를 했다고 밝혔대요.",
 "ev": "",
@@ -83,10 +83,60 @@
 ]
 },
 {
+"kw": "앤트로픽 주가",
+"best": 1,
+"first": "01:46",
+"last": "01:46",
+"sec": "경제",
+"why": "오라클의 대출자 정체와 관련해 앤스로픽이 언급되었대요.",
+"ev": "",
+"topic": "앤스로픽 대출자 미스터리",
+"story": "인공지능 개발업체 앤트로픽이 대규모 인프라 투자 자금 조달 추진 소식에 강세를 보였어요. 앤트로픽은 170억달러 규모의 부채 조달을 논의 중인 것으로 나타났어요. 조달된 자금은 엔비디아의 반도체 구매에 쓰일 예정이래요.",
+"news": [
+{
+"t": "엔비디아, 해외 클라우드에 '칩 임대·수익공유' 제시...시간당 5달러",
+"u": "https://www.ytn.co.kr/_ln/0104_202612180817250997",
+"s": "YTN",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEJtGOoEqcqaEQGObajngBnoKFys_D6I4AXhXRJ9ZTVR5aQ6e-Nb-ixiGA__A"
+},
+{
+"t": "Nvidia, AI 칩 판매보다 임대로 더 큰 수익 낼 수도—번스타인",
+"u": "https://kr.investing.com/news/stock-market-news/article-2214695",
+"s": "Investing.com 한국어",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_tUhieciKvBYy8RUGcyXr-pRSMTovF0_bcGDkE7ukjFY0sP8hwjJIxlA-25s"
+},
+{
+"t": "앤스로픽, 암홀딩스, 마이크로소프트",
+"u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01325126645679832",
+"s": "마켓인",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+}
+]
+},
+{
+"kw": "소방서",
+"best": 2,
+"first": "01:46",
+"last": "01:46",
+"sec": "사회",
+"why": "소방본부와 각 소방서에서 의용소방대 성과와 비전을 발표했대요.",
+"ev": "발표",
+"topic": "의용소방대 성과 보고",
+"story": "소방본부와 각 소방서에서 의용소방대 성과와 비전을 발표했어요. 인천소방본부와 울산소방본부 등은 의용소방대 활동성과 보고회와 발표회를 개최했어요. 논산소방서는 신규 의용소방대원 13명에 대한 임명장 수여식을 열었어요.",
+"news": [
+{
+"t": "논산소방서, 신규 의용소방대원 13명 임명",
+"u": "http://m.joongdo.co.kr/view.php?key=20261217010006097",
+"s": "중도일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ1zeotWgvVkwzu2pwrWm-SyPm4iBHK7MvqjVNE_PhRFwh4rKOpCS8UYreWq4"
+}
+]
+},
+{
 "kw": "경상북도",
 "best": 3,
 "first": "00:01",
-"last": "01:31",
+"last": "01:46",
 "sec": "경제",
 "why": "경상북도가 올해 13조 원에 달하는 투자유치를 달성해 7개사를 시상했대요.",
 "ev": "",
@@ -117,7 +167,7 @@
 "kw": "이하늬",
 "best": 3,
 "first": "00:16",
-"last": "01:31",
+"last": "01:46",
 "sec": "연예",
 "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
 "ev": "",
