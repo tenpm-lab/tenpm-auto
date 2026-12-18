@@ -511,10 +511,11 @@ body.sf .sfc button.ls{position:sticky;right:0;z-index:2;flex-shrink:0;margin-le
 .qzc .y{background:#1B1A33;color:#fff}.qzc .n{background:#fff;color:#1B1A33;border:2px solid #1B1A33}
 .qzc small{margin-top:14px;font-size:13px;color:#5C4A00;font-weight:700;align-self:center}
 @media(min-width:1024px){.qzc{border-radius:22px}}
-@media(max-width:1023px){body.sf .sfc button.ls{display:none!important}
+@media(max-width:1023px){body.sf .sfc button.ls{display:none!important}#toSf{display:none!important}
 .mtab .lsb{display:none}
-body.sf .mtab .lsb{display:inline-flex;align-items:center;gap:5px;margin-left:auto;align-self:center;flex:none!important;border:0!important;background:#F1F1F4!important;color:var(--ink)!important;border-radius:99px!important;padding:7px 12px!important;font:800 13.5px/1 var(--body)!important;box-shadow:none!important;height:auto!important}
-body.sf .mtab .lsb::after{display:none!important}}
+.mtab .lsb.on{display:inline-flex;align-items:center;gap:6px;margin-left:auto;align-self:center;flex:none!important;border:1.5px solid var(--ink)!important;background:#FFE45C!important;color:var(--ink)!important;border-radius:99px!important;padding:7px 13px!important;font:900 13.5px/1 var(--body)!important;box-shadow:0 2px 0 var(--ink)!important;height:auto!important}
+.mtab .lsb.on:active{transform:translateY(1px);box-shadow:0 1px 0 var(--ink)!important}
+.mtab .lsb::after{display:none!important}.mtab .lsb[hidden]{display:none!important}}
 @media(min-width:1024px){.mtab .lsb{display:none!important}}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
@@ -1128,7 +1129,7 @@ async function addHome(from){try{if(window.goatcounter&&goatcounter.count)goatco
   const T="뚜둥 아이콘 만들기";
   if(INAPP)return sh("여기선 추가가 안 돼요",[IOS?`화면 아래나 위의 ${DOT} 또는 ${SH}를 눌러요`:`오른쪽 위 ${VD}를 눌러요`,"<b>"+(IOS?"Safari로 열기":"다른 브라우저로 열기")+"</b>를 눌러요","열린 화면 위쪽 <b>홈 화면 추가</b>를 다시 눌러요"],"인스타·네이버 같은 앱 안에서는 홈 화면 추가 메뉴가 없어요.");
   if(IOS&&/GSA\/|YaBrowser|DuckDuckGo/.test(u))return sh(T,[`위쪽 주소창 옆 ${SH} <b>공유</b>를 눌러요`,"목록에 <b>홈 화면에 추가</b>가 있으면 누르고 <b>추가</b> — 끝",`없으면 오른쪽 위 ${DOT} → <b>Safari에서 열기</b> 후 <b>홈 화면 추가</b>를 다시 눌러요`],"구글 앱 안에서 열었어요. 여기선 안 될 수 있어서 Safari에서 하는 게 확실해요.","구글 앱");
-  if(IOS&&/CriOS/.test(u))return sh(T,[`주소창 오른쪽 ${SH} <b>공유</b>를 눌러요`,"목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요","오른쪽 위 <b>추가</b>를 누르면 끝"],0,"아이폰 크롬");
+  if(IOS&&/CriOS/.test(u))return sh(T,[`주소창 옆 ${SH} <b>공유</b>를 눌러요 (보통 왼쪽 끝, 버전에 따라 오른쪽)`,"목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요","오른쪽 위 <b>추가</b>를 누르면 끝"],0,"아이폰 크롬");
   if(IOS&&/FxiOS|EdgiOS|Whale/i.test(u))return sh(T,[`메뉴(${DOT} 또는 ${MN})에서 ${SH} <b>공유</b>를 눌러요`,"목록을 내려 <b>홈 화면에 추가</b>를 눌러요","<b>추가</b>를 누르면 끝"],"안 보이면 Safari에서 열어 같은 방법으로 해주세요.");
   if(IOS){const v=+((u.match(/Version\/(\d+)/)||[])[1]||0);
     if(v>=26)return sh(T,[`주소창 왼쪽 ${MN} 버튼(또는 ${DOT})을 눌러요`,`${SH} <b>공유</b>를 눌러요`,"목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요 (안 보이면 <b>더 보기</b>)","<b>웹 앱으로 열기</b>가 켜진 채로 오른쪽 위 <b>추가</b>"],0,"사파리");
@@ -1283,7 +1284,7 @@ async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   const L=D.filter(i=>inSet(i)&&eff(i)!=="fading"&&(RKCAT==="전체"||LBL(i)===RKCAT)).sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||"")).slice(0,RKN);
   SF=L.map((it,j)=>{const v=pickR(FV[it.id]||[]);return {it:{...it,e:eff(it)},v:v.filter(x=>!m[x.v]).concat(v.filter(x=>m[x.v])),rk:j+1}});
   const nm=RKNM(SET);
-  box.innerHTML=SF.map((x,i)=>sfCard(x,i)).join("")+`<div class="sc"><div class="sfe"><b>${esc(nm)} TOP ${SF.length}까지 봤어요 👏</b><small>새로 뜬 것·월별·전체 목록은 목록에서 볼 수 있어요</small><button onclick="sfList()">📋 목록으로 보기</button><button onclick="goTab('sf')">🎬 쇼츠 섞어 보기</button></div></div>`;
+  box.innerHTML=SF.map((x,i)=>sfCard(x,i)+(i===5||(i>5&&(i-5)%14===0)?SFQZ():"")).join("")+`<div class="sc"><div class="sfe"><b>${esc(nm)} TOP ${SF.length}까지 봤어요 👏</b><small>새로 뜬 것·월별·전체 목록은 목록에서 볼 수 있어요</small><button onclick="sfList()">📋 목록으로 보기</button><button onclick="goTab('sf')">🎬 쇼츠 섞어 보기</button></div></div>`;
   box.scrollTop=0;
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
   box.querySelectorAll(".sc[data-i]").forEach(el=>SFIO.observe(el));sfSize();requestAnimationFrame(sfFitAll)}
@@ -1328,7 +1329,7 @@ function sfList2(){const m=sfSeenM();const cat=(SFCATS.find(([k])=>k===SFCAT)||[
   openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">최신 · ${esc(cat)} · ${SF.length}개</div><h3>목록으로 보기</h3><ol class="sfl2">${SF.map((x,i)=>`<li><button type="button" onclick="sfGo(${i})"><i>${i+1}</i><span><b>${esc(x.it.name)}</b><small>${esc(x.it.one||"")}</small></span>${m[x.it.id]?'<em>봤음</em>':''}</button></li>`).join("")}</ol>`);
   try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-list",title:"최신 목록 열기",event:true})}catch(e){}}
 function sfGo(i){closeS();setTimeout(()=>{const el=document.querySelector(`#feed .sc[data-i="${i}"]`);if(el)el.scrollIntoView({block:"start"})},80)}
-/* 12/18 사장님 "요즘력 테스트는 요즘거 보다가 바로 풀어볼수 있는 위치에 있는게 좋을것 같은데" → 최신 영상 6개째 뒤, 그다음 14개마다 테스트 카드 */
+/* 12/18 사장님 "요즘력 테스트는 요즘거 보다가 바로 풀어볼수 있는 위치에 있는게 좋을것 같은데"·"랭킹에도 있어야하지 않을까" → 최신·랭킹 영상 6개째 뒤, 그다음 14개마다 테스트 카드 */
 function SFQZ(){return `<div class="sc sfqz"><div class="qzc"><span class="qzb">잠깐!</span><h2>요즘력 테스트</h2><p>방금 넘긴 말들, 진짜 알아?</p><button type="button" class="y" onclick="sfQz('day')">오늘의 5문제 풀기</button><button type="button" class="n" onclick="sfQz('ten')">10문제 도전</button><small>아래로 넘기면 계속 영상</small></div></div>`}
 function sfQz(k){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-quiz/"+k,title:"쇼츠 중간 테스트",event:true})}catch(e){}k==="day"?dailyQuiz():quiz()}
 function sfChips(){const box=$("#sfc");if(!box)return;const n={};SFALL.forEach(x=>{const c=sfCatOf(x.it);n[c]=(n[c]||0)+1});
@@ -1570,10 +1571,17 @@ f.addEventListener('touchend',e=>{if(x0===null)return;const t=e.changedTouches[0
 })();
 </script>
 <script>
-/* 12/18 사장님 "목록 버튼 위치가 약간 아쉽긴하네" → 폰에선 분류 줄 끝 대신 탭 줄(최신 실검 랭킹 결산) 오른쪽 빈자리에 '목록' (최신·랭킹에서만) */
-(function(){const nav=document.getElementById('mtab');if(!nav)return;const b=document.createElement('button');b.type='button';b.className='lsb';b.setAttribute('aria-label','목록으로 보기');
-b.innerHTML='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>목록';
-b.onclick=()=>{try{SFMODE==="all"?sfList2():sfList()}catch(e){}};nav.appendChild(b)})();
+/* 12/18 사장님 "목록 버튼 위치가 약간 아쉽긴하네" → 탭 줄 오른쪽 빈자리.
+   12/18 "목록 위치가 쇼츠로보기 위치랑 동일하게 하고 눈에 띄게… 깔끔하게" → 폰에선 탭 줄 오른쪽 한 자리에서 쇼츠 화면이면 '목록', 랭킹 목록 화면이면 '쇼츠로 보기'(노란 알약, 같은 모양) */
+(function(){const nav=document.getElementById('mtab');if(!nav)return;const b=document.createElement('button');b.type='button';b.className='lsb';nav.appendChild(b);
+const LI='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>';
+const PL='<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>';
+let mode='';
+function upd(){const sf=document.body.classList.contains('sf');const rk=!!document.querySelector('#mtab button[data-t="rank"][aria-selected="true"]');
+  mode=sf?'list':(rk?'sf':'');b.hidden=!mode;b.classList.toggle('on',!!mode);
+  if(mode==='list'){b.innerHTML=LI+'목록';b.setAttribute('aria-label','목록으로 보기')}else if(mode==='sf'){b.innerHTML=PL+'쇼츠로 보기';b.setAttribute('aria-label','쇼츠로 보기')}}
+b.onclick=()=>{try{if(mode==='list')SFMODE==="all"?sfList2():sfList();else if(mode==='sf'){const t=document.getElementById('toSf');if(t)t.click()}}catch(e){}setTimeout(upd,50)};
+const _g=goTab;goTab=function(){const r=_g.apply(this,arguments);try{upd()}catch(e){}return r};upd();})();
 </script>
 </body>
 </html>
