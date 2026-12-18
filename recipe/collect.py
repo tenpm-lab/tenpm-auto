@@ -122,7 +122,13 @@ def model():
     ok.sort(key=lambda m: (("flash-lite" in m) * 2 + ("flash" in m), "preview" not in m,
                            float((re.search(r"gemini-(\d+(?:\.\d+)?)", m) or [0, 0])[1])), reverse=True)
     _model[0] = ok[0]
+    _model.append(ok)
     return ok[0]
+
+
+def _alts():
+    model()
+    return _model[1] if len(_model) > 1 else []
 
 
 PROMPT = """너는 레시피 정리 담당이야. 유튜브 요리 영상의 제목과 설명란을 보고 재료와 만드는 순서를 뽑아.
@@ -167,15 +173,16 @@ STEP_PROMPT = """이 요리 영상을 보고 정리해.
 2) qty: 아래 재료 중 양이 빈 것만, 영상에서 말하거나 화면에 나온 양(예: 1큰술, 200g, 반 개). 안 나오면 넣지 마.
 재료: {ing}
 JSON으로만 답해: {{"steps":["..."],"qty":{{"재료이름":"양"}}}}"""
-VIDEO_MAX = int(os.environ.get("VIDEO_MAX", "40"))   # 제미나이 무료 영상 한도(하루 몇 시간) 안에서
+VIDEO_MAX = int(os.environ.get("VIDEO_MAX", "400"))   # 12/18 사장님 "제미나이 한도도 다 맞춰 자료 모으도록" → 고정 40개 대신 한도(429)가 날 때까지
+VIDEO_MIN = int(os.environ.get("VIDEO_MIN", "100"))   # 영상 보기에 쓰는 최대 시간(분) — 작업 시간 제한(200분) 안 넘게
 
 
-def video_steps(vid, ing):
+def video_steps(vid, ing, mdl=None):
     """12/15 사장님 "만드는 순서가 중요할것 같긴한데" → 설명란에 순서가 없으면 제미나이가 영상을 직접 보고 순서 정리(구글 공식 기능)."""
     body = {"contents": [{"parts": [{"file_data": {"file_uri": f"https://www.youtube.com/watch?v={vid}"}},
                                     {"text": STEP_PROMPT.format(ing=", ".join(x["n"] for x in ing))}]}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json", "mediaResolution": "MEDIA_RESOLUTION_LOW"}}
-    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent?key={GEM}",
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{mdl or model()}:generateContent?key={GEM}",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
@@ -208,16 +215,27 @@ def fill_steps():
             if not r.get("vt") and (not r.get("steps") or any(not x.get("q") for x in r["ing"])):
                 rows.append((r["score"], p, r["id"]))
     rows.sort(key=lambda x: -x[0])
-    done = 0
+    done = tried = busy = 0
+    t0 = time.time()
+    alt = [m for m in _alts() if m != model()][:1]   # 503(구글 쪽 붐빔)일 때 바꿔 쓸 다른 모델 1개
     for _, p, vid in rows[:VIDEO_MAX]:
+        if time.time() - t0 > VIDEO_MIN * 60:
+            print(f"영상 보기 {VIDEO_MIN}분 다 씀 → 내일 이어서")
+            break
         d = json.loads(p.read_text(encoding="utf-8"))
         r = next(x for x in d["recipes"] if x["id"] == vid)
-        st = video_steps(vid, r["ing"])
+        st = None
+        for k, mdl in enumerate([None, None, None] + alt):   # 붐비면 20·40초 쉬고 다시, 그래도 안 되면 다른 모델
+            st = video_steps(vid, r["ing"], mdl)
+            if st != "retry":
+                break
+            busy += 1
+            time.sleep(20 * (k + 1))
         if st is False:
-            print("영상 한도 → 내일 이어서")
+            print("제미나이 영상 하루 한도 다 씀 → 내일 이어서")
             break
-        if st == "retry":   # 구글 쪽 일시 과부하 → 표시 안 하고 다음에 다시
-            time.sleep(10)
+        tried += 1
+        if st == "retry":   # 끝까지 붐빔 → 표시 안 하고 다음에 다시
             continue
         r["vt"] = 1   # 한 번 시도함
         if st and not r.get("steps"):
@@ -225,7 +243,8 @@ def fill_steps():
             done += 1
         p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         time.sleep(6)
-    print(f"영상 보고 순서 채움 {done}/{min(len(rows), VIDEO_MAX)} (남은 빈 순서 {max(0, len(rows) - VIDEO_MAX)})")
+    print(f"붐빔 다시 시도 {busy}번, 시도 {tried}개, {int((time.time() - t0) / 60)}분")
+    print(f"영상 보고 순서 채움 {done}개 (남은 빈 순서 {max(0, len(rows) - tried)})")
     return done
 
 
