@@ -2012,7 +2012,7 @@
   {
    "kw": "항공대",
    "first": "10:31",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -2040,7 +2040,7 @@
   {
    "kw": "감사",
    "first": "10:46",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -2068,9 +2068,15 @@
   {
    "kw": "산타",
    "first": "10:46",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
+    {
+     "t": "‘핀란드 공인 산타온다’…봉화 분천산타마을 19일 개장",
+     "u": "https://www.munhwa.com/article/11639637",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlvbyDhNhUhJlMeaypfPQxdrWWaKXsGURx1dXMfesLMgs2Van7vhIdpZOSasw"
+    },
     {
      "t": "핀란드 공인 산타는 경북 봉화에서",
      "u": "https://www.fnnews.com/news/202612180934408433",
@@ -2082,12 +2088,6 @@
      "u": "https://www.hankookilbo.com/news/article/A2026121809390003565",
      "s": "한국일보",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0-Dj7KNan3U5wV4QKflmPDFwKWEnQeWLVl5QBwkC-fl5VVsKman9zZrqhD-g"
-    },
-    {
-     "t": "\"한겨울 봉화 '분천 산타 마을'로 오세요\"…핀란드 산타클로스 초청",
-     "u": "https://www.asiae.co.kr/article/2026121810040400492",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaTLebcJFPoSAK5lbJBsIrdAQ98G_gh-lxXxd7s_-dRgpdRBL0hCGnSeZLA6E"
     }
    ],
    "sec": "생활",
@@ -2096,7 +2096,7 @@
   {
    "kw": "현대차",
    "first": "10:46",
-   "last": "11:16",
+   "last": "11:31",
    "best": 4,
    "news": [
     {
@@ -2124,7 +2124,7 @@
   {
    "kw": "오늘의운세",
    "first": "11:01",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -2152,7 +2152,7 @@
   {
    "kw": "쵸비",
    "first": "11:01",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -2180,7 +2180,7 @@
   {
    "kw": "래미안원베일리",
    "first": "11:16",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -2210,7 +2210,7 @@
   {
    "kw": "병무청",
    "first": "11:16",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -2236,25 +2236,39 @@
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "분리 수거",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 5,
+   "news": [
+    {
+     "t": "\"월 4만원 내고 분리수거 안 해요\"…MZ들 지갑 여는 이유",
+     "u": "https://www.hankyung.com/article/2026121771891",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOHPOhFONeBn8MFEw09xkR_Nw6-AdzchSiMQw_JdISN8bxLbEzPIvGV7aSm1M"
+    },
+    {
+     "t": "쓰레기 대신 버려주는 어플…'편리미엄' 확산",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898689",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQewZmpAlIG9NQHl4KnmhQ8zY9aGQbmUzZxNZ47k6YR6g6UdvkadBwWZaLNPVI"
+    },
+    {
+     "t": "“돈 내고 시간 산다”…쓰레기 배출 돈 주고 맡기는 1인 가구",
+     "u": "https://www.kfm.co.kr/news/2026121874818",
+     "s": "AI경기방송",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xPm1MIgQFp87LuzTsIKFXaCBlVfqEdFoLsb1GHuZifvIl2kf2OGPfV0OZjU"
+    }
+   ],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "박현호": {
-   "why": "딸 서원이가 태어날 때부터 혈관종이 있어 마음고생했다고 고백했대요.",
-   "topic": "박현호 딸 혈관종 고백",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://biz.chosun.com/resizer/v2/ME2TIYRVG43DOYRZGRSDOYLBGQ.jpg?auth=a69adab456d1638f14bf6e92dc2155cc74078feb0262096f61c5b691de9a6930&width=900&height=472&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/tv/2026/12/12/ME4DAY3EMEYGMYJXG5RWKNBTMQ/",
-   "story": "가수 박현호가 딸 서원이가 태어날 때부터 혈관종을 앓았다고 고백했어요. 홀로 육아를 하던 중 어머니와 갈등을 빚어 눈길을 끌었어요.",
-   "sd": "2026-12-12",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-  },
   "넥슨": {
    "why": "마비노기 모바일 시즌3에서 레이드 4종과 오프라인 육성 등을 선보인대요.",
    "topic": "넥슨 마비노기 모바일 시즌3",
@@ -16939,93 +16953,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOHPOhFONeBn8MFEw09xkR_Nw6-AdzchSiMQw_JdISN8bxLbEzPIvGV7aSm1M"
   },
-  "오늘의운세": {
-   "why": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요.",
-   "topic": "오늘의 운세 및 별자리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "zodiac constellation horoscope"
-   },
-   "img": "https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.67dd45abce5947eabc0e5ef3f97ce2ce_R.jpg",
-   "imgs": "경인일보",
-   "imgu": "https://www.kyeongin.com/article/1776988",
-   "story": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요. 띠별 운세와 별자리 운세가 함께 전해졌어요. 앞으로의 운세 변화를 참고해 보세요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3297/3586229708_4590f8ff4f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5b693835-52b1-4e6a-ab50-a88b342f97a7/thumb/?format=json",
-    "by": "jay8085",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/89649959@N00/3586229708"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA"
-  },
-  "산타": {
-   "why": "학부모 10명 중 7명이 산타클로스의 비밀을 알게 되는 시기가 초등학교 3학년이라고 답했대요.",
-   "topic": "초등학생 산타 존재 여부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "santa claus gift"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580036.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261217580032",
-   "story": "경북 봉화 분천산타마을이 19일에 개장한대요. 핀란드 공인 산타를 만나고 58일간 겨울 축제를 즐길 수 있대요. 새로운 썰매장과 미니열차도 새로 들어선대요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5502/31241700331_cabbfffbcd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/43bdfdb1-ebda-4ff5-9015-439f9c000ee6/thumb/?format=json",
-    "by": "homethods",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/146625745@N08/31241700331"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiwvyewA78nOFQF7a4pD5Oqjpy2G9nDAWDyGIs5UwgT_QJ3g2RMwLA-GAT6mc"
-  },
-  "항공대": {
-   "why": "대학일자리플러스센터에서 쎄트렉아이 런치 채용설명회를 개최했대요.",
-   "topic": "한국항공대 채용설명회 개최",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university job fair"
-   },
-   "img": "https://cdn.news.unn.net/news/thumbnail/202612/602793_431727_5746_v150.jpg",
-   "imgs": "한국대학신문",
-   "imgu": "https://news.unn.net/news/articleView.html?idxno=602793",
-   "story": "한국항공대학교 대학일자리플러스센터에서 쎄트렉아이 런치 채용설명회를 개최했어요. 이번 설명회는 쎄트렉아이의 12월 신입사원 모집 기간에 맞춰 채용정보를 제공하기 위해 마련됐어요. 점심시간을 활용해 학생들이 부담 없이 참여할 수 있도록 진행됐어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2861/12439324954_bf1438a4c6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/310a5930-03ee-44f3-879e-d9d612bd6ee6/thumb/?format=json",
-    "by": "COD Newsroom",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/41431665@N07/12439324954"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb0PaDkbv7atkrlLcZTNXwMy2U8l5DnvQmU39vDKAxDhJr1eQOAGs-B2IMyaw"
-  },
   "해약환급금": {
    "why": "금융위가 보험사 해약환급금준비금 완화를 추진한대요.",
    "topic": "보험사 해약환급금준비금 완화",
@@ -17054,6 +16981,37 @@
     "src": "https://www.flickr.com/photos/11598937@N08/3079547064"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTg6s1yan019tL9DyMu-9KHnvfUj35Aa3IBxtSu1swoYQqdvPyZWLFCIRaZG3E"
+  },
+  "병무청": {
+   "why": "2027년 병역판정검사 일자와 장소를 직접 선택할 수 있고 제주는 입영판정검사가 확대된대요.",
+   "topic": "병무청 병역판정검사 개편",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "government office building"
+   },
+   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/17/5582787c5ed138900433d4726cddfc27.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978189",
+   "story": "2027년 병역판정검사 일자와 장소를 직접 선택할 수 있게 된대요. 제주지역 입영판정검사 횟수와 일수도 확대돼요. 서울과 부산에서도 검사를 받을 수 있게 된다고 해요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
+    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz73iMLSBWkmkCJ6Z0mqUskKN-UjUg2Gq1T3DrN0vssjryXVNko1_OjsWHzGM"
   },
   "현대차": {
    "why": "판매 부진에도 불구하고 임원 승진을 늘렸대요.",
@@ -17113,6 +17071,64 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnhDudr5rdFjsgxAVt-5c-1XyVD5CPsZqfwZ6ikWrhGvcRHZQQcGyQs9kTuf8"
   },
+  "오늘의운세": {
+   "why": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요.",
+   "topic": "오늘의 운세 및 별자리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "zodiac constellation horoscope"
+   },
+   "img": "https://wimg.kyeongin.com/news/cms/2026/12/17/news-p.v1.20261217.67dd45abce5947eabc0e5ef3f97ce2ce_R.jpg",
+   "imgs": "경인일보",
+   "imgu": "https://www.kyeongin.com/article/1776988",
+   "story": "12월 18일 오늘의 운세와 별자리 정보가 공개되었대요. 띠별 운세와 별자리 운세가 함께 전해졌어요. 앞으로의 운세 변화를 참고해 보세요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3297/3586229708_4590f8ff4f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5b693835-52b1-4e6a-ab50-a88b342f97a7/thumb/?format=json",
+    "by": "jay8085",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/89649959@N00/3586229708"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEdaDVAygwZ99w7_5gZVCYalQXBa5pdOvHwqs-HpDryUAExt1R0zk-sHWX3LA"
+  },
+  "산타": {
+   "why": "학부모 10명 중 7명이 산타클로스의 비밀을 알게 되는 시기가 초등학교 3학년이라고 답했대요.",
+   "topic": "초등학생 산타 존재 여부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "santa claus gift"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580036.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261217580032",
+   "story": "경북 봉화 분천산타마을이 19일에 개장한대요. 핀란드 공인 산타를 만나고 58일간 겨울 축제를 즐길 수 있대요. 새로운 썰매장과 미니열차도 새로 들어선대요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5502/31241700331_cabbfffbcd_b.jpg",
+    "s": "https://api.openverse.org/v1/images/43bdfdb1-ebda-4ff5-9015-439f9c000ee6/thumb/?format=json",
+    "by": "homethods",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/146625745@N08/31241700331"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiwvyewA78nOFQF7a4pD5Oqjpy2G9nDAWDyGIs5UwgT_QJ3g2RMwLA-GAT6mc"
+  },
   "감사": {
    "why": "국정감사 우수의원으로 선정되어 집중 점검을 벌였대요.",
    "topic": "전현희 등 국정감사 우수의원",
@@ -17141,37 +17157,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRypb57gaa9P-775H-4vNXDEwy7BrzxtV2S9fnPdwR8jWaDZmoQjWh1HEV4kcY"
-  },
-  "병무청": {
-   "why": "2027년 병역판정검사 일자와 장소를 직접 선택할 수 있고 제주는 입영판정검사가 확대된대요.",
-   "topic": "병무청 병역판정검사 개편",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "government office building"
-   },
-   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/17/5582787c5ed138900433d4726cddfc27.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978189",
-   "story": "2027년 병역판정검사 일자와 장소를 직접 선택할 수 있게 된대요. 제주지역 입영판정검사 횟수와 일수도 확대돼요. 서울과 부산에서도 검사를 받을 수 있게 된다고 해요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
-    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTz73iMLSBWkmkCJ6Z0mqUskKN-UjUg2Gq1T3DrN0vssjryXVNko1_OjsWHzGM"
   },
   "래미안원베일리": {
    "why": "아리팍과 원베일리 등 강남 아파트 매물이 쌓이고 가격이 하락세를 보이고 있대요.",
@@ -17204,6 +17189,66 @@
     "lic": "CC BY-SA 4.0",
     "src": "https://commons.wikimedia.org/w/index.php?curid=154549551"
    }
+  },
+  "분리 수거": {
+   "why": "돈을 주고 쓰레기 배출을 맡기는 1인 가구가 늘고 있대요.",
+   "topic": "분리수거 대행 서비스 인기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "household recycling trash"
+   },
+   "img": "https://img.hankyung.com/photo/202612/02.46780078.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121771891",
+   "story": "돈을 주고 쓰레기 배출을 맡기는 1인 가구가 늘고 있대요. 월 4만 원을 내고 분리수거를 안 하는 서비스가 MZ세대 사이에서 인기를 끌고 있어요. 집 앞에 쓰레기를 내놓으면 앱을 통해 알아서 가져가는 편리미엄 소비 트렌드가 확산하고 있답니다.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/56/172690560_98ae354df2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/60353214-c3d8-42dc-921f-d5901a542d1f/thumb/?format=json",
+    "by": "Editor B",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11018968@N00/172690560"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOHPOhFONeBn8MFEw09xkR_Nw6-AdzchSiMQw_JdISN8bxLbEzPIvGV7aSm1M"
+  },
+  "항공대": {
+   "why": "대학일자리플러스센터에서 쎄트렉아이 런치 채용설명회를 개최했대요.",
+   "topic": "한국항공대 채용설명회 개최",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university job fair"
+   },
+   "img": "https://cdn.news.unn.net/news/thumbnail/202612/602793_431727_5746_v150.jpg",
+   "imgs": "한국대학신문",
+   "imgu": "https://news.unn.net/news/articleView.html?idxno=602793",
+   "story": "한국항공대학교 대학일자리플러스센터에서 쎄트렉아이 런치 채용설명회를 개최했어요. 이번 설명회는 쎄트렉아이의 12월 신입사원 모집 기간에 맞춰 채용정보를 제공하기 위해 마련됐어요. 점심시간을 활용해 학생들이 부담 없이 참여할 수 있도록 진행됐어요.",
+   "sd": "2026-12-18",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2861/12439324954_bf1438a4c6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/310a5930-03ee-44f3-879e-d9d612bd6ee6/thumb/?format=json",
+    "by": "COD Newsroom",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/41431665@N07/12439324954"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRb0PaDkbv7atkrlLcZTNXwMy2U8l5DnvQmU39vDKAxDhJr1eQOAGs-B2IMyaw"
   }
  },
  "recent": [
@@ -17717,58 +17762,6 @@
    "sec2": [
     "연예"
    ]
-  },
-  {
-   "kw": "윤태화",
-   "news": [
-    {
-     "t": "\"결혼 1년 만에 파경\" 윤태화 전남편 이혼 솔직하게 고백",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3782103",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiq4-KVZO8t7m2FmUDJnOLckoNUoL6QgI72BlvfdPFgWuYzsDecYFFi6qioeg"
-    },
-    {
-     "t": "'결혼 1년만 이혼' 윤태화 \"누군가 만나는 게 조심스러워\" (아침마당)",
-     "u": "https://www.xportsnews.com/article/2229049",
-     "s": "www.xportsnews.com",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFvyTgh75XsVHnB8pD2RBczNhhq4nrEWm01MJMu8uASaYYk4fXbxzx7vvpVfc"
-    },
-    {
-     "t": "'아침마당' 윤태화, 이혼 후 근황",
-     "u": "https://www.topstarnews.net/news/articleView.html?idxno=16301099",
-     "s": "톱스타뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxoEO46NkVNkCCq-KfPAdVR_wBeONaOq2l5LY82gGmXx0JdmfP3ptsS00WY2M"
-    }
-   ],
-   "at": "2026-12-15 11:16",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "지상파",
-   "news": [
-    {
-     "t": "100년만 처음? KBS 첫 女보도국장…지상파 모두 女수장",
-     "u": "https://www.munhwa.com/article/11638646",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9n2DOXwxiHTUzWi1ydnfuLyFSCUsd7kupN0ddvc9CeuC5angEZYWZ5CW_XcQ"
-    },
-    {
-     "t": "KBS·MBC·SBS…지상파 3사 모두 ‘여성 보도국장’ 시대 [플랫]",
-     "u": "https://www.khan.co.kr/article/202612151103001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6JKx2vlyEVu9pDsKq6pjIMBFv7UIDWo4qKUzM89YbAivWykOzKCG4cq2H_5I"
-    },
-    {
-     "t": "KBS, 첫 여성 보도국장에 송현정…지상파 3사 모두 '女 보도수장'",
-     "u": "https://www.newsis.com/view/NISX20261214_0003908593",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM1bj8d2hDks_Ai9pV-CR2F3vlFNkdZ0l-Eg94W0PFs4ewzB-ZZaPIXBuPx8E"
-    }
-   ],
-   "at": "2026-12-15 11:16",
-   "sec": "사회",
-   "sec2": []
   },
   {
    "kw": "정형식",
@@ -24884,6 +24877,12 @@
    "kw": "산타",
    "news": [
     {
+     "t": "‘핀란드 공인 산타온다’…봉화 분천산타마을 19일 개장",
+     "u": "https://www.munhwa.com/article/11639637",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlvbyDhNhUhJlMeaypfPQxdrWWaKXsGURx1dXMfesLMgs2Van7vhIdpZOSasw"
+    },
+    {
      "t": "핀란드 공인 산타는 경북 봉화에서",
      "u": "https://www.fnnews.com/news/202612180934408433",
      "s": "파이낸셜뉴스",
@@ -24894,15 +24893,9 @@
      "u": "https://www.hankookilbo.com/news/article/A2026121809390003565",
      "s": "한국일보",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0-Dj7KNan3U5wV4QKflmPDFwKWEnQeWLVl5QBwkC-fl5VVsKman9zZrqhD-g"
-    },
-    {
-     "t": "\"한겨울 봉화 '분천 산타 마을'로 오세요\"…핀란드 산타클로스 초청",
-     "u": "https://www.asiae.co.kr/article/2026121810040400492",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaTLebcJFPoSAK5lbJBsIrdAQ98G_gh-lxXxd7s_-dRgpdRBL0hCGnSeZLA6E"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "생활",
    "sec2": []
   },
@@ -27771,7 +27764,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4CfaLsUx9hZ1TQfl4tDpAvUvVLx5vfQ0JK_0lQwSAk07JUWrVqxwIIU0aI0M"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "사회",
    "sec2": []
   },
@@ -27797,7 +27790,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-DeB5RZ5lDTJ4BRCaLcfEuMRw7i8guzW9WLDndRg6Ki4JTkPOB98zGjLXeVU"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "정치",
    "sec2": []
   },
@@ -27823,7 +27816,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU_HuIagMDkWNnHNwyDoS-XXmM4-eEYwVFEg8S2p1MHOI33Vg2tZE-mwMo3MU"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "경제",
    "sec2": []
   },
@@ -27849,7 +27842,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcEb45eFceTesLSkrU7AQ5iUJ0qnn8v9LTWkTPjCLDRe6itnvKSiFHl2Ty1xs"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "생활",
    "sec2": []
   },
@@ -27875,7 +27868,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqlGpRbDRZ64s2jpsdhfUiupc7daf5wszqSgZnw3o4luI1pMiWlcYWsPOR9w4"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27901,7 +27894,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF8NDdQikg33or6xN5e_aRRIPDKDdSxwmgeo2yMQfVDlTGvVbp2MCG8pcyKp8"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27929,15 +27922,43 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9l9DwO2bzBq55bJBuxqfVDf5HwIjlWeRkZCuCl2nBewZcuXmxULzwA-vYduM"
     }
    ],
-   "at": "2026-12-18 11:16",
+   "at": "2026-12-18 11:31",
    "sec": "사회",
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "분리 수거",
+   "news": [
+    {
+     "t": "\"월 4만원 내고 분리수거 안 해요\"…MZ들 지갑 여는 이유",
+     "u": "https://www.hankyung.com/article/2026121771891",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOHPOhFONeBn8MFEw09xkR_Nw6-AdzchSiMQw_JdISN8bxLbEzPIvGV7aSm1M"
+    },
+    {
+     "t": "쓰레기 대신 버려주는 어플…'편리미엄' 확산",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898689",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQewZmpAlIG9NQHl4KnmhQ8zY9aGQbmUzZxNZ47k6YR6g6UdvkadBwWZaLNPVI"
+    },
+    {
+     "t": "“돈 내고 시간 산다”…쓰레기 배출 돈 주고 맡기는 1인 가구",
+     "u": "https://www.kfm.co.kr/news/2026121874818",
+     "s": "AI경기방송",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xPm1MIgQFp87LuzTsIKFXaCBlVfqEdFoLsb1GHuZifvIl2kf2OGPfV0OZjU"
+    }
+   ],
+   "at": "2026-12-18 11:31",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-18 11:16",
+ "updated": "2026-12-18 11:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -27966,7 +27987,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQF8NDdQikg33or6xN5e_aRRIPDKDdSxwmgeo2yMQfVDlTGvVbp2MCG8pcyKp8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -27996,7 +28017,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9l9DwO2bzBq55bJBuxqfVDf5HwIjlWeRkZCuCl2nBewZcuXmxULzwA-vYduM"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -28026,8 +28047,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcEb45eFceTesLSkrU7AQ5iUJ0qnn8v9LTWkTPjCLDRe6itnvKSiFHl2Ty1xs"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -28054,10 +28075,40 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqlGpRbDRZ64s2jpsdhfUiupc7daf5wszqSgZnw3o4luI1pMiWlcYWsPOR9w4"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "분리 수거",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "\"월 4만원 내고 분리수거 안 해요\"…MZ들 지갑 여는 이유",
+     "u": "https://www.hankyung.com/article/2026121771891",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOHPOhFONeBn8MFEw09xkR_Nw6-AdzchSiMQw_JdISN8bxLbEzPIvGV7aSm1M"
+    },
+    {
+     "t": "쓰레기 대신 버려주는 어플…'편리미엄' 확산",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898689",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQewZmpAlIG9NQHl4KnmhQ8zY9aGQbmUzZxNZ47k6YR6g6UdvkadBwWZaLNPVI"
+    },
+    {
+     "t": "“돈 내고 시간 산다”…쓰레기 배출 돈 주고 맡기는 1인 가구",
+     "u": "https://www.kfm.co.kr/news/2026121874818",
+     "s": "AI경기방송",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5xPm1MIgQFp87LuzTsIKFXaCBlVfqEdFoLsb1GHuZifvIl2kf2OGPfV0OZjU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "감사",
@@ -28083,7 +28134,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28091,6 +28142,12 @@
    "kw": "산타",
    "traffic": "200+",
    "news": [
+    {
+     "t": "‘핀란드 공인 산타온다’…봉화 분천산타마을 19일 개장",
+     "u": "https://www.munhwa.com/article/11639637",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlvbyDhNhUhJlMeaypfPQxdrWWaKXsGURx1dXMfesLMgs2Van7vhIdpZOSasw"
+    },
     {
      "t": "핀란드 공인 산타는 경북 봉화에서",
      "u": "https://www.fnnews.com/news/202612180934408433",
@@ -28102,16 +28159,10 @@
      "u": "https://www.hankookilbo.com/news/article/A2026121809390003565",
      "s": "한국일보",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0-Dj7KNan3U5wV4QKflmPDFwKWEnQeWLVl5QBwkC-fl5VVsKman9zZrqhD-g"
-    },
-    {
-     "t": "\"한겨울 봉화 '분천 산타 마을'로 오세요\"…핀란드 산타클로스 초청",
-     "u": "https://www.asiae.co.kr/article/2026121810040400492",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaTLebcJFPoSAK5lbJBsIrdAQ98G_gh-lxXxd7s_-dRgpdRBL0hCGnSeZLA6E"
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28139,7 +28190,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28167,13 +28218,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "해약환급금",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "\"배당 못한 53조 풀린다\"…'하루새 15% 급등' 개미 환호 [종목+]",
@@ -28195,39 +28246,9 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "분리수거",
-   "traffic": "",
-   "news": [
-    {
-     "t": "군포시, 기후에너지환경부 '폐기물 매립량 저감' 최우수기관 선정",
-     "u": "https://www.yna.co.kr/view/RPR20261217002900353",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQURG2RW-7voq51gEYqYY3ZyCo4rWzh8quU1kDZ0zCyhGy-CONM9pK32kFnFYg"
-    },
-    {
-     "t": "함양, 재활용 가능자원 분리배출 공모 '전국 최우수'",
-     "u": "https://www.gnmaeil.com/news/articleView.html?idxno=601253",
-     "s": "경남매일",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX1DElVvxrjRSgpI6pWHYNgwtn1rPUgbQJKgKQaezrYMAdvE71gnnl9Yqrtvk"
-    },
-    {
-     "t": "행정 경계 허문 ‘상생소각’이 해법…군포시, 폐기물 매립량 저감 최우수",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339639",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQIfDWUym9Msa462KW2q7z_a4G_TT5XLg0SNai0dvn2vTbwbpVPPlfdkqAJJA4"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "생활",
-   "sec2": [
-    "IT"
-   ]
   }
  ]
 }
