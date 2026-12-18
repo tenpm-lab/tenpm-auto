@@ -30,7 +30,7 @@ jobs:
         env:
           RECIPE_YOUTUBE_KEY: ${{ secrets.RECIPE_YOUTUBE_KEY }}
           RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
-          MAX_MENUS: ${{ inputs.max || '70' }}
+          MAX_MENUS: ${{ inputs.max || '85' }}   # 12/18 사장님 "유튜브 영상 다 풀로 받아오고 있는거지? 토큰 남기지말고" → 70개(7,770점)는 22% 남아서 85개(약 9,435점)로
       - name: 저장
         if: always()
         run: |

@@ -8,3 +8,4 @@
 - 시험판 앱: recipe/app/template.html + build.py → 비공개 아티팩트 slug 35f78f26-6922-499d-8b0c-aeda0f3b0eef. 시안 https://claude.ai/artifact/WYQ9CwEgFfJ1Bdn2ZJX2Js
 - 이름 후보 한끼픽(hankkipick.com·.kr 비어 있음 12/15, 상표 확인 전). 공개는 데이터 쌓인 뒤.
 - 아이디어: 요리 모드(화면 안 꺼짐·단계별 타이머 + 기다리는 동안 뚜둥 카드).
+- 12/18 유튜브 한도 점검: 하루 70개(약 7,770점)는 22% 남아 MAX_MENUS 85개(약 9,435점)로 올림. 뚜둥 키(YOUTUBE_KEY)와 레시피 키(RECIPE_YOUTUBE_KEY)는 따로라 서로 안 뺏음.

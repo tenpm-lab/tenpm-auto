@@ -26,7 +26,7 @@ STATE = ROOT / "state.json"
 KST = timezone(timedelta(hours=9))
 YT = os.environ.get("RECIPE_YOUTUBE_KEY", "")
 GEM = os.environ.get("RECIPE_GEMINI_KEY", "")
-MAX_MENUS = int(os.environ.get("MAX_MENUS", "70"))
+MAX_MENUS = int(os.environ.get("MAX_MENUS", "85"))
 PER_MENU = 10
 GOOD = re.compile(r"맛있|존맛|대박|성공|최고|따라\s*했|해\s*먹었|해먹었|만들어\s*봤|만들어봤|맛나|감사합니다|강추|인생")
 BAD = re.compile(r"실패|별로|맛없|짜요|짰어|싱거|비려|망했")
