@@ -230,7 +230,7 @@
   {
    "kw": "이영애",
    "first": "00:31",
-   "last": "04:31",
+   "last": "05:01",
    "best": 1,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "엄지성",
    "first": "00:46",
-   "last": "04:46",
+   "last": "05:01",
    "best": 1,
    "news": [
     {
@@ -314,7 +314,7 @@
   {
    "kw": "남현희",
    "first": "00:46",
-   "last": "04:46",
+   "last": "05:01",
    "best": 1,
    "news": [
     {
@@ -344,15 +344,9 @@
   {
    "kw": "리버풀 대 토트넘",
    "first": "02:46",
-   "last": "04:46",
+   "last": "05:01",
    "best": 1,
    "news": [
-    {
-     "t": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853334",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
-    },
     {
      "t": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
      "u": "https://www.jemin.com/news/articleView.html?idxno=853358",
@@ -360,10 +354,16 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
     },
     {
-     "t": "12월 19일 유럽 축구 경기 일정: 리버풀 vs 토트넘, 바르셀로나 경기.",
-     "u": "https://www.vietnam.vn/ko/lich-truc-tiep-bong-da-chau-au-ngay-19-12-liverpool-gap-tottenham-barca-ra-san",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFJybm_PVPIWI1tOxn5AxkFKQqt__yZBgYRYPdKCU72w0ITBGc0JYtVBzEwhg"
+     "t": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853334",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
+    },
+    {
+     "t": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+     "u": "https://mhnse.com/news/articleView.html?idxno=1742842",
+     "s": "MHN스포츠",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScKYtD3Vxkl7FANVcQxztX0ot1RfWL9dlzu1eRsAOsC7P0TId7ttJDaq8az5Q"
     }
    ],
    "sec": "스포츠",
@@ -372,7 +372,7 @@
   {
    "kw": "리즈 유나이티드 대 풀럼",
    "first": "02:46",
-   "last": "04:31",
+   "last": "05:01",
    "best": 4,
    "news": [
     {
@@ -400,7 +400,7 @@
   {
    "kw": "티비",
    "first": "03:16",
-   "last": "04:46",
+   "last": "05:01",
    "best": 1,
    "news": [
     {
@@ -474,8 +474,8 @@
   {
    "kw": "밀란 대 코모",
    "first": "04:46",
-   "last": "04:46",
-   "best": 5,
+   "last": "05:01",
+   "best": 3,
    "news": [
     {
      "t": "AC밀란-코모&AS로마-유벤투스, 세리에A 16라운드 연속 생중계",
@@ -17521,10 +17521,10 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-YMkNqtVeVW3LqVFX7z5rPGQnpaUGkEb2sIo22FdB9DcGu6BhUOLzUDW_V6A"
   },
-  "리즈 유나이티드 대 풀럼": {
-   "why": "리즈 유나이티드가 풀럼을 3대 0으로 완파하며 홈 강세를 이어갔대요.",
-   "topic": "리즈 유나이티드 풀럼 완파",
-   "tag": "",
+  "리버풀 토트넘": {
+   "why": "리버풀과 토트넘의 경기가 20일 오전 2시 30분에 열린대요.",
+   "topic": "리버풀 토트넘 경기",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
@@ -17532,23 +17532,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "football team celebration"
+    "q": "soccer stadium match"
    },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/19/1797675156308_match_thumb_1557522_4cc0f0a4.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
-   "story": "리즈 유나이티드가 홈에서 풀럼을 상대로 3대 0 완승을 거뒀대요. 리즈는 이번 승리로 승점 24점을 기록하며 7위에 올랐어요. 최근 5경기 승리가 없던 풀럼은 리즈 원정에서 패배를 안았어요.",
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853358_441156_426_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853358",
+   "story": "리버풀과 토트넘이 잉글랜드 프리미어리그 16라운드에서 맞붙었어요. 리버풀은 코디 각포의 멀티골에 힘입어 토트넘을 2-1로 제압했어요. 이번 승리로 리버풀은 리그 무승을 끊어냈대요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sweden_national_under-21_football_team_celebrates_in_Kungstr%C3%A4dg%C3%A5rden_2015-3.jpg",
-    "s": "https://api.openverse.org/v1/images/715a741d-3a26-49f3-a892-e52a0b4eb032/thumb/?format=json",
-    "by": "Frankie Fouganthin",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=41319085"
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
+  },
+  "토트넘": {
+   "why": "토트넘이 다른 공격수 영입을 추진하면서 오현규의 이적에 먹구름이 꼈대요.",
+   "topic": "오현규 토트넘 이적 불발",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium pitch"
+   },
+   "img": "https://assets.goal.com/images/v3/blteda4539c47292109/crop/MM5DEMBUHA5DCMJVGI5G433XMU5DIMB2HE2Q====/GettyImages-2303729940%20(1).jpg",
+   "imgs": "Goal.com",
+   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%89%E1%85%A9%E1%86%AB%E1%84%92%E1%85%B3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%B3%E1%86%AF-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%A8%E2%86%92pl-%E1%84%86%E1%85%AE%E1%84%83%E1%85%A2-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC-%E1%84%81%E1%85%B3%E1%87%80%E1%84%82%E1%85%A2-%E1%84%87%E1%85%AE%E1%86%AF%E1%84%87%E1%85%A1%E1%86%AF%E1%84%83%E1%85%AC%E1%84%82%E1%85%A1--%E1%84%8B%E1%85%A1%E1%84%80%E1%85%A6%E1%84%92%E1%85%A9%E1%84%8B%E1%85%AA-%E1%84%91%E1%85%A1%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%84%83%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%8E%E1%85%AE%E1%84%8C%E1%85%B5%E1%86%AB/blt244671eb6171645f",
+   "story": "토트넘이 다른 공격수 영입을 추진하면서 오현규의 이적에 먹구름이 꼈대요. 토트넘이 새로운 대형 공격수를 영입 후보로 점찍었다고 해요. 앞으로 오현규의 이적 여부가 주목돼요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7380/16333115187_e56dd59309_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9ff83ea8-4886-4595-ad0a-af25d008d6f8/thumb/?format=json",
+    "by": "Gareth1953 All Right Now",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/40837632@N05/16333115187"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUd_JdBycpWj_7GcplVTekCTfiZdU3-Dc2YPUz8Oy3lTSRdPzapT-mXnkK0Q8"
   },
   "이영애": {
    "why": "배우 이영애가 구찌의 새로운 브랜드 앰버서더로 발탁되었대요.",
@@ -17579,35 +17608,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTB8_29nxSGUQf1qQ1jkjNxIaMjd-Si5lQAjBMwWnfL2WpxR_Qk1boMca0tr4"
   },
-  "리버풀 토트넘": {
-   "why": "리버풀과 토트넘의 경기가 20일 오전 2시 30분에 열린대요.",
-   "topic": "리버풀 토트넘 경기",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853358_441156_426_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853358",
-   "story": "리버풀과 토트넘이 잉글랜드 프리미어리그 16라운드에서 맞붙었어요. 리버풀은 코디 각포의 멀티골에 힘입어 토트넘을 2-1로 제압했어요. 이번 승리로 리버풀은 리그 무승을 끊어냈대요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
-  },
   "밀란 대 코모": {
    "why": "AC밀란이 코모와 1-1 무승부를 거뒀대요.",
    "topic": "AC밀란 코모 무승부",
@@ -17636,6 +17636,66 @@
     "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdlQiCpG5Fobc7B2Q3v1EvackeMW867JV4nRwwlNhmU3CsN5O2wd0HoJqS3BU"
+  },
+  "남현희": {
+   "why": "남현희 집 앞에서 애원했던 전청조의 발언들이 다시 조명되고 있대요.",
+   "topic": "남현희 언급 전청조 사기 재조명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police investigation"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=686,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121708190852210_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
+   "story": "사기 혐의로 징역 13년을 선고받은 전청조의 과거 발언과 체포 순간이 다시 조명되고 있어요. 재벌가 혼외자 사칭 등 부녀의 사기극 수법이 회자되고 있대요. 남현희는 딸의 우승 트로피 소식도 전해졌어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
+    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
+    "by": "KOMUnews",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrOWgibtJXP70P75SaSS758WMqkvFu4U-O1qAS3uM9Crrv0kxfpAyQKvxNaMc"
+  },
+  "리즈 유나이티드 대 풀럼": {
+   "why": "리즈 유나이티드가 풀럼을 3대 0으로 완파하며 홈 강세를 이어갔대요.",
+   "topic": "리즈 유나이티드 풀럼 완파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football team celebration"
+   },
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/19/1797675156308_match_thumb_1557522_4cc0f0a4.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
+   "story": "리즈 유나이티드가 홈에서 풀럼을 상대로 3대 0 완승을 거뒀대요. 리즈는 이번 승리로 승점 24점을 기록하며 7위에 올랐어요. 최근 5경기 승리가 없던 풀럼은 리즈 원정에서 패배를 안았어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Sweden_national_under-21_football_team_celebrates_in_Kungstr%C3%A4dg%C3%A5rden_2015-3.jpg",
+    "s": "https://api.openverse.org/v1/images/715a741d-3a26-49f3-a892-e52a0b4eb032/thumb/?format=json",
+    "by": "Frankie Fouganthin",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=41319085"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw"
   },
   "티비": {
    "why": "2026년형 가성비 TV로 가격별 최적의 선택지 가이드를 소개했대요.",
@@ -17694,66 +17754,6 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/40837632@N05/3852456762"
    }
-  },
-  "토트넘": {
-   "why": "토트넘이 다른 공격수 영입을 추진하면서 오현규의 이적에 먹구름이 꼈대요.",
-   "topic": "오현규 토트넘 이적 불발",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium pitch"
-   },
-   "img": "https://assets.goal.com/images/v3/blteda4539c47292109/crop/MM5DEMBUHA5DCMJVGI5G433XMU5DIMB2HE2Q====/GettyImages-2303729940%20(1).jpg",
-   "imgs": "Goal.com",
-   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%89%E1%85%A9%E1%86%AB%E1%84%92%E1%85%B3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB-%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%B3%E1%86%AF-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%A8%E2%86%92pl-%E1%84%86%E1%85%AE%E1%84%83%E1%85%A2-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC-%E1%84%81%E1%85%B3%E1%87%80%E1%84%82%E1%85%A2-%E1%84%87%E1%85%AE%E1%86%AF%E1%84%87%E1%85%A1%E1%86%AF%E1%84%83%E1%85%AC%E1%84%82%E1%85%A1--%E1%84%8B%E1%85%A1%E1%84%80%E1%85%A6%E1%84%92%E1%85%A9%E1%84%8B%E1%85%AA-%E1%84%91%E1%85%A1%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%84%83%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%8E%E1%85%AE%E1%84%8C%E1%85%B5%E1%86%AB/blt244671eb6171645f",
-   "story": "토트넘이 다른 공격수 영입을 추진하면서 오현규의 이적에 먹구름이 꼈대요. 토트넘이 새로운 대형 공격수를 영입 후보로 점찍었다고 해요. 앞으로 오현규의 이적 여부가 주목돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7380/16333115187_e56dd59309_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9ff83ea8-4886-4595-ad0a-af25d008d6f8/thumb/?format=json",
-    "by": "Gareth1953 All Right Now",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/40837632@N05/16333115187"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUd_JdBycpWj_7GcplVTekCTfiZdU3-Dc2YPUz8Oy3lTSRdPzapT-mXnkK0Q8"
-  },
-  "남현희": {
-   "why": "남현희 집 앞에서 애원했던 전청조의 발언들이 다시 조명되고 있대요.",
-   "topic": "남현희 언급 전청조 사기 재조명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police investigation"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=686,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121708190852210_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
-   "story": "사기 혐의로 징역 13년을 선고받은 전청조의 과거 발언과 체포 순간이 다시 조명되고 있어요. 재벌가 혼외자 사칭 등 부녀의 사기극 수법이 회자되고 있대요. 남현희는 딸의 우승 트로피 소식도 전해졌어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
-    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
-    "by": "KOMUnews",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrOWgibtJXP70P75SaSS758WMqkvFu4U-O1qAS3uM9Crrv0kxfpAyQKvxNaMc"
   },
   "리버풀 대 토트넘": {
    "why": "리버풀과 토트넘이 20일 새벽 안필드에서 맞대결을 펼친대요.",
@@ -20934,7 +20934,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHjPLU6EdYKjC9uWZ5bu5fVo1M5WQbMuU3fxG6LuxS550sT_pHbkU2t0hDVtM"
     }
    ],
-   "at": "2026-12-20 04:46",
+   "at": "2026-12-20 05:01",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -28120,7 +28120,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw"
     }
    ],
-   "at": "2026-12-20 04:31",
+   "at": "2026-12-20 05:01",
    "sec": "연예",
    "sec2": []
   },
@@ -28146,7 +28146,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjcMFBJalWYShPvxgy_vd1rxs3aRVpo6oWlU9nLJ89CxFTFt_QjFARdGecfWc"
     }
    ],
-   "at": "2026-12-20 04:46",
+   "at": "2026-12-20 05:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28154,25 +28154,25 @@
    "kw": "리버풀 대 토트넘",
    "news": [
     {
-     "t": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853334",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
-    },
-    {
      "t": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
      "u": "https://www.jemin.com/news/articleView.html?idxno=853358",
      "s": "제민일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
     },
     {
-     "t": "12월 19일 유럽 축구 경기 일정: 리버풀 vs 토트넘, 바르셀로나 경기.",
-     "u": "https://www.vietnam.vn/ko/lich-truc-tiep-bong-da-chau-au-ngay-19-12-liverpool-gap-tottenham-barca-ra-san",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFJybm_PVPIWI1tOxn5AxkFKQqt__yZBgYRYPdKCU72w0ITBGc0JYtVBzEwhg"
+     "t": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853334",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
+    },
+    {
+     "t": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+     "u": "https://mhnse.com/news/articleView.html?idxno=1742842",
+     "s": "MHN스포츠",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScKYtD3Vxkl7FANVcQxztX0ot1RfWL9dlzu1eRsAOsC7P0TId7ttJDaq8az5Q"
     }
    ],
-   "at": "2026-12-20 04:46",
+   "at": "2026-12-20 05:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28198,7 +28198,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPAcq0mXHrKVc9KQWCjPKbnur51eZiwEVuvg1Zu-jXpKzH3OdSn28sQZ26yeg"
     }
    ],
-   "at": "2026-12-20 04:31",
+   "at": "2026-12-20 05:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28212,7 +28212,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
     }
    ],
-   "at": "2026-12-20 04:46",
+   "at": "2026-12-20 05:01",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -28292,74 +28292,18 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl_eQNywitHixM62e6jWh37ZZyFrRZMtGUsaXJX4r8GriLC4DhGhMm70Jq-ck"
     }
    ],
-   "at": "2026-12-20 04:46",
+   "at": "2026-12-20 05:01",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 04:46",
+ "updated": "2026-12-20 05:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
-  {
-   "kw": "토트넘",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "“손흥민은 진정한 전설이다” 외친 19살 토트넘 유망주, 독일에서 ‘잠재력 폭발’→바이에른 뮌헨 관심 “올리세 ...",
-     "u": "https://sports.khan.co.kr/article/202612190808003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGysPuyDJPhTTJvL75hnlorxbCD7mo3aWDWVRWr3yv-Xd46qQMPfIK6fC1lO0"
-    },
-    {
-     "t": "“손흥민 세리머니가 행운의 부적이라고 생각” 토트넘 팬들도 뿌듯한 시선, “어렸을 때 종종 하던 동작...진정한 전설”",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%89%E1%85%A9%E1%86%AB%E1%84%92%E1%85%B3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A6%E1%84%85%E1%85%B5%E1%84%86%E1%85%A5%E1%84%82%E1%85%B5%E1%84%80%E1%85%A1-%E1%84%92%E1%85%A2%E1%86%BC%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%AE%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A1%E1%84%80%E1%85%A9-%E1%84%89%E1%85%A2%E1%86%BC%E1%84%80%E1%85%A1%E1%86%A8-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%91%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%83%E1%85%A9-%E1%84%88%E1%85%AE%E1%84%83%E1%85%B3%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%89%E1%85%A5%E1%86%AB--%E1%84%8B%E1%85%A5%E1%84%85%E1%85%A7%E1%86%BB%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%84%E1%85%A2-%E1%84%8C%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A9%E1%86%BC-%E1%84%92%E1%85%A1%E1%84%83%E1%85%A5%E1%86%AB-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%A8--%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A5%E1%86%AF/blta817846f41962b79",
-     "s": "Goal.com",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWVBRp-GNHdtA2zEeVzH2v-zWWiLlZRRoQIVaXLkrQEvNeQw6lLEfb4cS7sYM"
-    },
-    {
-     "t": "\"손흥민이 경고\" 양민혁 희소식 찾아오나...'SON 후계자 1순위' 토트넘 유망주 이적 시그널, '김민재 소속팀' 뮌헨 영입 추진 가능성 점화",
-     "u": "https://www.sportschosun.com/football/2026-12-17/202612170100099730007673",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSCHn50Cq0tJoC4uv7DpmETRvOpK4VYqPmd4VZFQpw_DqQey4btHOqFaha12Y"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "리버풀 토트넘",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853358",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
-    },
-    {
-     "t": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513",
-     "s": "포포투",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7wQeHEMl3dD93OJeAopoYiyScp21yOB9o2iJ0GQso4lelDBZp2yhT87xZkKc"
-    },
-    {
-     "t": "손흥민이 골 넣어준 그날 딱 한 번 이겼다… ‘꼴찌 추락 위기’ 포체티노 맨유 감독, 하필 악몽의 에미레이츠 원정",
-     "u": "https://www.besteleven.com/news/articleView.html?idxno=314990",
-     "s": "베스트일레븐",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShKWCs3fpfJfwZsWghq2HQS8j0-KGzSRy1XF75uWEoOWp8rmFlI7twmfaf9oU"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
   {
    "kw": "티비",
    "traffic": "100+",
@@ -28371,8 +28315,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "up",
+   "d": 2,
    "sec": "IT",
    "sec2": [
     "생활"
@@ -28383,26 +28327,26 @@
    "traffic": "20000+",
    "news": [
     {
-     "t": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853334",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
-    },
-    {
      "t": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
      "u": "https://www.jemin.com/news/articleView.html?idxno=853358",
      "s": "제민일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
     },
     {
-     "t": "12월 19일 유럽 축구 경기 일정: 리버풀 vs 토트넘, 바르셀로나 경기.",
-     "u": "https://www.vietnam.vn/ko/lich-truc-tiep-bong-da-chau-au-ngay-19-12-liverpool-gap-tottenham-barca-ra-san",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFJybm_PVPIWI1tOxn5AxkFKQqt__yZBgYRYPdKCU72w0ITBGc0JYtVBzEwhg"
+     "t": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853334",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
+    },
+    {
+     "t": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+     "u": "https://mhnse.com/news/articleView.html?idxno=1742842",
+     "s": "MHN스포츠",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScKYtD3Vxkl7FANVcQxztX0ot1RfWL9dlzu1eRsAOsC7P0TId7ttJDaq8az5Q"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "up",
+   "d": 2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28429,8 +28373,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTl_eQNywitHixM62e6jWh37ZZyFrRZMtGUsaXJX4r8GriLC4DhGhMm70Jq-ck"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "up",
+   "d": 2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28457,8 +28401,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHjPLU6EdYKjC9uWZ5bu5fVo1M5WQbMuU3fxG6LuxS550sT_pHbkU2t0hDVtM"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "up",
+   "d": 2,
    "sec": "사회",
    "sec2": [
     "연예"
@@ -28487,42 +28431,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjcMFBJalWYShPvxgy_vd1rxs3aRVpo6oWlU9nLJ89CxFTFt_QjFARdGecfWc"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "up",
+   "d": 2,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "이영애",
-   "traffic": "",
-   "news": [
-    {
-     "t": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNYI5Esq8jVfjEGZoTPLowFRfgaHln0ob9hem9lIp0uvL3d4nep1ahvDqD2s"
-    },
-    {
-     "t": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
-     "u": "https://www.newsis.com/view/NISX20261219_0003915881",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTlqiy9Hi42OU5a9u6cWFHI1RJdsIJB3evTlzBPd6cZbmFXkC2ICwg3Jupiyc"
-    },
-    {
-     "t": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "리즈 유나이티드 대 풀럼",
-   "traffic": "",
+   "traffic": "1000+",
    "news": [
     {
      "t": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
@@ -28543,8 +28459,92 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPAcq0mXHrKVc9KQWCjPKbnur51eZiwEVuvg1Zu-jXpKzH3OdSn28sQZ26yeg"
     }
    ],
+   "mark": "up",
+   "d": 3,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "이영애",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNYI5Esq8jVfjEGZoTPLowFRfgaHln0ob9hem9lIp0uvL3d4nep1ahvDqD2s"
+    },
+    {
+     "t": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915881",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTlqiy9Hi42OU5a9u6cWFHI1RJdsIJB3evTlzBPd6cZbmFXkC2ICwg3Jupiyc"
+    },
+    {
+     "t": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw"
+    }
+   ],
+   "mark": "up",
+   "d": 1,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "토트넘",
+   "traffic": "",
+   "news": [
+    {
+     "t": "“손흥민은 진정한 전설이다” 외친 19살 토트넘 유망주, 독일에서 ‘잠재력 폭발’→바이에른 뮌헨 관심 “올리세 ...",
+     "u": "https://sports.khan.co.kr/article/202612190808003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGysPuyDJPhTTJvL75hnlorxbCD7mo3aWDWVRWr3yv-Xd46qQMPfIK6fC1lO0"
+    },
+    {
+     "t": "“손흥민 세리머니가 행운의 부적이라고 생각” 토트넘 팬들도 뿌듯한 시선, “어렸을 때 종종 하던 동작...진정한 전설”",
+     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%89%E1%85%A9%E1%86%AB%E1%84%92%E1%85%B3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A6%E1%84%85%E1%85%B5%E1%84%86%E1%85%A5%E1%84%82%E1%85%B5%E1%84%80%E1%85%A1-%E1%84%92%E1%85%A2%E1%86%BC%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%AE%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A1%E1%84%80%E1%85%A9-%E1%84%89%E1%85%A2%E1%86%BC%E1%84%80%E1%85%A1%E1%86%A8-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%91%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%83%E1%85%A9-%E1%84%88%E1%85%AE%E1%84%83%E1%85%B3%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%89%E1%85%A5%E1%86%AB--%E1%84%8B%E1%85%A5%E1%84%85%E1%85%A7%E1%86%BB%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%84%E1%85%A2-%E1%84%8C%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A9%E1%86%BC-%E1%84%92%E1%85%A1%E1%84%83%E1%85%A5%E1%86%AB-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%A8--%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A5%E1%86%AF/blta817846f41962b79",
+     "s": "Goal.com",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWVBRp-GNHdtA2zEeVzH2v-zWWiLlZRRoQIVaXLkrQEvNeQw6lLEfb4cS7sYM"
+    },
+    {
+     "t": "\"손흥민이 경고\" 양민혁 희소식 찾아오나...'SON 후계자 1순위' 토트넘 유망주 이적 시그널, '김민재 소속팀' 뮌헨 영입 추진 가능성 점화",
+     "u": "https://www.sportschosun.com/football/2026-12-17/202612170100099730007673",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSCHn50Cq0tJoC4uv7DpmETRvOpK4VYqPmd4VZFQpw_DqQey4btHOqFaha12Y"
+    }
+   ],
    "mark": "down",
-   "d": -3,
+   "d": -7,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "리버풀 토트넘",
+   "traffic": "",
+   "news": [
+    {
+     "t": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853358",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
+    },
+    {
+     "t": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
+     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513",
+     "s": "포포투",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7wQeHEMl3dD93OJeAopoYiyScp21yOB9o2iJ0GQso4lelDBZp2yhT87xZkKc"
+    },
+    {
+     "t": "손흥민이 골 넣어준 그날 딱 한 번 이겼다… ‘꼴찌 추락 위기’ 포체티노 맨유 감독, 하필 악몽의 에미레이츠 원정",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=314990",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShKWCs3fpfJfwZsWghq2HQS8j0-KGzSRy1XF75uWEoOWp8rmFlI7twmfaf9oU"
+    }
+   ],
+   "mark": "down",
+   "d": -7,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28571,8 +28571,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbm5LbnoaQ_lL-AoxOJQvnaLrYiLSTQGeskrx6edEq1vqj2CdWAba3XXaUk-g"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
