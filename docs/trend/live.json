@@ -3153,7 +3153,7 @@
   {
    "kw": "수원 kt 대 창원 lg",
    "first": "17:46",
-   "last": "20:01",
+   "last": "20:16",
    "best": 1,
    "news": [
     {
@@ -3181,7 +3181,7 @@
   {
    "kw": "메르스",
    "first": "17:46",
-   "last": "20:01",
+   "last": "20:16",
    "best": 3,
    "news": [
     {
@@ -3209,7 +3209,7 @@
   {
    "kw": "구성환",
    "first": "19:01",
-   "last": "20:01",
+   "last": "20:16",
    "best": 1,
    "news": [
     {
@@ -3237,7 +3237,7 @@
   {
    "kw": "민혜연",
    "first": "19:32",
-   "last": "20:01",
+   "last": "20:16",
    "best": 2,
    "news": [
     {
@@ -3265,7 +3265,7 @@
   {
    "kw": "리센느",
    "first": "19:46",
-   "last": "20:01",
+   "last": "20:16",
    "best": 3,
    "news": [
     {
@@ -3293,7 +3293,7 @@
   {
    "kw": "장재인",
    "first": "20:01",
-   "last": "20:01",
+   "last": "20:16",
    "best": 1,
    "news": [
     {
@@ -3321,7 +3321,7 @@
   {
    "kw": "김정현 아나운서",
    "first": "20:01",
-   "last": "20:01",
+   "last": "20:16",
    "best": 2,
    "news": [
     {
@@ -3347,25 +3347,37 @@
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "이선민",
+   "first": "20:16",
+   "last": "20:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "이선민, 투어스 도훈·유노윤호 칭찬하는 母에 울컥 “댄스곡에 무슨 감동을”",
+     "u": "https://www.slist.kr/news/articleView.html?idxno=791064",
+     "s": "싱글리스트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4CpLM7SihaJILklHOfGRUNN6A0kuL1UaH5j-2G5itGVZYg22WQ3ARs3BYCYE"
+    },
+    {
+     "t": "거짓말 못하는 이선민 모친, 김희선 울린 아들 두고 “김민석 도훈 유노윤호 무대 감동”(놀뭐)",
+     "u": "https://www.newsen.com/news_view.php?uid=202612191937316110&code=100100",
+     "s": "뉴스엔",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4I5W1LjJGzSJCQwn-mUDn8U563PkLQoB0DxPDw7_ABU-2Nqrtbg-u7j_g52o"
+    },
+    {
+     "t": "[문화연예 플러스] 2026년 연예계 빛낸 스타‥유재석·박보검 나란히 1위",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001182_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYkiyIn8C1tzZUQ7KEiMkryX2JJvaq1AFz3CZ9e4OAyBRT1wX9fv8xqRFb0pA"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "뉴스": {
-   "why": "이스라엘과 하마스 기습 사태에 대한 국가조사위가 설치되었대요.",
-   "topic": "네타냐후 책임 조사",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/14/hyemi131_20261214_202902_89c3683e.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/world/article/10000502_36925.html",
-   "story": "영국 환경청이 새로운 홍수 대응계획을 발표했어요. 이상민 전 장관에 대해 징역 9년이 확정되었어요. 계엄 741일 만에 대법원에서 12·3이 내란으로 확정되었대요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVONgdAMc6pujETy-NRmxzL8V9eHZpQv5W5r3wTu-fcP3S_ToIrhaDv-Atadc"
-  },
   "군대": {
    "why": "이기혁이 금메달을 획득한 후 두 달 만에 병역특례 체육요원 편입 서류를 제출했대요.",
    "topic": "이기혁 병역특례 서류 제출",
@@ -20092,35 +20104,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHSRYhvEmA-iCMg-oKVLmAgIuNL2iUPfORSFdxS0WoWr5x-SZ89k2-gcTKNg"
   },
-  "메르스": {
-   "why": "중국에서 11년 만에 메르스가 발생해 확진자 3명 중 1명이 사망했대요.",
-   "topic": "중국서 메르스 발생",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "medical quarantine sign"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/19/muyeon5556_20261219_110918_586c2f33.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html",
-   "story": "중국 신장위구르자치구 우루무치에서 11년 만에 메르스 확진자가 발생했어요. 원인불명 폐렴으로 입원한 환자 3명 중 기저질환을 앓던 70대 여성 1명이 숨졌대요. 감염 경로는 아직 공개되지 않았어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/49371515558_7bb07561a2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/adc1d99c-9337-42ec-9d3d-80054584ec9c/thumb/?format=json",
-    "by": "Aussie~mobs",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/70994841@N07/49371515558"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCeI59XRFhe-5YkJOndblMN11Y-GtOYQTMl0UB881gQ4dUXffgczPJJ89nQ4"
-  },
   "대구 도시철도 1호선": {
    "why": "대구 도시철도 1호선 영천 연장 노선이 예타안에 가깝게 조정됐대요.",
    "topic": "대구 1호선 영천 연장",
@@ -20150,10 +20133,10 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdXGYaSZneR1nYq2XMEMEZUbcH39F-5ZOu2pLQlXRfdq2CYW1Y0FK2a9rTw_A"
   },
-  "구성환": {
-   "why": "구성환이 13살 차이 나는 노재원과 친구가 되었대요.",
-   "topic": "구성환 노재원 친구",
-   "tag": "",
+  "이선민": {
+   "why": "어머니가 투어스 도훈과 유노윤호의 무대를 칭찬하며 감동을 줬대요.",
+   "topic": "이선민 모친 방송 칭찬",
+   "tag": "연예",
    "by": "AI",
    "ev": "",
    "sec": "연예",
@@ -20161,73 +20144,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "television studio"
+    "q": "television studio broadcast"
    },
-   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
-   "imgs": "MBC",
-   "imgu": "https://m.imbc.com/enews/view/528611",
-   "story": "배우 구성환이 '나 혼자 산다'에서 13살 차이 나는 노재원과 나이를 초월한 친구가 되었대요. 고흥 촬영장에서 아침부터 혈압약과 식도염약을 챙겨 먹고 피부 관리를 하는 일상을 공개했어요. 늘 텀블러로 알았던 물건이 노재원이 준 도시락통이었다는 사실도 밝혀져 화제를 모았어요.",
+   "img": "https://cdn.slist.kr/news/thumbnail/202612/791064_1206618_3824_v150.jpg",
+   "imgs": "싱글리스트",
+   "imgu": "https://www.slist.kr/news/articleView.html?idxno=791064",
+   "story": "코미디언 이선민이 어머니의 투표와 칭찬 때문에 울컥하는 모습을 보였어요. 19일 방송된 MBC 예능 '놀면 뭐하니?'에서 어머니가 투어스 도훈과 유노윤호의 무대를 칭찬했기 때문이에요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5330/7432171056_48b21b5bc9_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f38c942f-1c87-49f3-89a9-41060d4893fd/thumb/?format=json",
-    "by": "futureshape",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/55231259@N00/7432171056"
+    "u": "https://live.staticflickr.com/3471/3940321637_52dcfc5701_b.jpg",
+    "s": "https://api.openverse.org/v1/images/de365d89-64d9-4e79-8f92-c2339ecffbd8/thumb/?format=json",
+    "by": "schoschie",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/87569910@N00/3940321637"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCqO9N2zB_vnS5awTL95cQGyAR1TIP6LWF4q10xYqZF4Q7GELFkieob7KY9gk"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4CpLM7SihaJILklHOfGRUNN6A0kuL1UaH5j-2G5itGVZYg22WQ3ARs3BYCYE"
   },
-  "장재인": {
-   "why": "하석진과 안희연이 주연인 드라마 '사랑이 온다'의 OST인 '눈빛'을 부르며 가창에 참여했대요.",
-   "topic": "장재인 드라마 OST 발매",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sheet music microphone"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121901002327900244091.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
-   "story": "싱어송라이터 장재인이 KBS 2TV 주말드라마 '사랑이 온다'의 OST '눈빛'을 발매했어요. 이번 곡은 담백한 피아노와 따뜻한 기타 사운드를 바탕으로 상대의 슬픔을 위로하는 진심을 담았대요. 장재인과 유용호가 공동으로 작사에 참여해 곡의 서정적인 감성을 극대화했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcbwm1SgbpGXaxK-PxRPBLt7cyLMFJW-nRLizB1c2lUaBXt3bknjZ1RWbJK6c"
-  },
-  "수원 kt 대 창원 lg": {
-   "why": "배스의 슛 감각과 마레이의 골밑 대결이 펼쳐진대요.",
-   "topic": "KT와 LG 프로농구 맞대결",
+  "메르스": {
+   "why": "중국에서 11년 만에 메르스가 발생해 확진자 3명 중 1명이 사망했대요.",
+   "topic": "중국서 메르스 발생",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "basketball game match"
+    "q": "medical quarantine sign"
    },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853217_440974_3631_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853217",
-   "story": "수원 KT와 창원 LG가 19일 수원 KT 소닉붐 아레나에서 정규리그 3라운드 맞대결을 펼쳐요. 배스의 슛 감각과 마레이의 골밑 대결이 펼쳐진대요. 올 시즌 상대 전적은 1승 1패예요.",
+   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/19/muyeon5556_20261219_110918_586c2f33.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/world/article/10001757_36925.html",
+   "story": "중국 신장위구르자치구 우루무치에서 11년 만에 메르스 확진자가 발생했어요. 원인불명 폐렴으로 입원한 환자 3명 중 기저질환을 앓던 70대 여성 1명이 숨졌대요. 감염 경로는 아직 공개되지 않았어요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
-    "by": "Marianne O'Leary",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
+    "u": "https://live.staticflickr.com/65535/49371515558_7bb07561a2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/adc1d99c-9337-42ec-9d3d-80054584ec9c/thumb/?format=json",
+    "by": "Aussie~mobs",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/70994841@N07/49371515558"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRblAzhLpO1JljvZLld4AzSTKYKO5H0gPC5bGK8oGMd3BkGaB9FNALbpMQKlzQ"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCeI59XRFhe-5YkJOndblMN11Y-GtOYQTMl0UB881gQ4dUXffgczPJJ89nQ4"
   },
   "민혜연": {
    "why": "주진모와 민혜연 부부가 결혼 7년 만에 자연 임신 소식을 전했대요.",
@@ -20258,6 +20220,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB0SW5CvT_gA40Pir6TEsmHW5pc8KcEMeI5KULTgGe7QoTclP-O8Vsq7Eh3xU"
   },
+  "장재인": {
+   "why": "하석진과 안희연이 주연인 드라마 '사랑이 온다'의 OST인 '눈빛'을 부르며 가창에 참여했대요.",
+   "topic": "장재인 드라마 OST 발매",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sheet music microphone"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121901002327900244091.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
+   "story": "싱어송라이터 장재인이 KBS 2TV 주말드라마 '사랑이 온다'의 OST '눈빛'을 발매했어요. 이번 곡은 담백한 피아노와 따뜻한 기타 사운드를 바탕으로 상대의 슬픔을 위로하는 진심을 담았대요. 장재인과 유용호가 공동으로 작사에 참여해 곡의 서정적인 감성을 극대화했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcbwm1SgbpGXaxK-PxRPBLt7cyLMFJW-nRLizB1c2lUaBXt3bknjZ1RWbJK6c",
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTEyL2xyL21vbnoxNzI1NTktaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/339213b5-ba37-48c0-9631-3c1cbf298120/thumb/?format=json",
+    "by": "museumofnewzealand",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/13029643/senior-orchestra-group-1930-william-oakley"
+   }
+  },
   "김정현 아나운서": {
    "why": "고려대 탄핵 규탄 보도를 언급하며 MBC 보도를 향해 소신 있는 작심 발언을 했대요.",
    "topic": "김정현 아나운서 소신 발언",
@@ -20279,7 +20270,44 @@
    "story": "김정현 MBC 아나운서가 고려대학교 학생총회와 관련된 자사 보도를 공개적으로 비판했어요. 대학가의 탄핵 규탄 결의안을 다룬 타 방송사의 뉴스 클로징 멘트를 공유하며 소신 발언을 남겼대요. 뉴스 보도 순서와 논조의 차이를 지적하며 쓴소리를 냈어요.",
    "sd": "2026-12-19",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi3YGzxd9MX3ZC_dgpRVTVhKodEvujORa5Bz2S1lyT0O9an2nqQNczez3qegs"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi3YGzxd9MX3ZC_dgpRVTVhKodEvujORa5Bz2S1lyT0O9an2nqQNczez3qegs",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/176/438246229_1d9f041344_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a4bf70f1-f903-43e4-a49a-462a6e699047/thumb/?format=json",
+    "by": "AMagill",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/85473033@N00/438246229"
+   }
+  },
+  "수원 kt 대 창원 lg": {
+   "why": "배스의 슛 감각과 마레이의 골밑 대결이 펼쳐진대요.",
+   "topic": "KT와 LG 프로농구 맞대결",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball game match"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853217_440974_3631_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853217",
+   "story": "수원 KT와 창원 LG가 19일 수원 KT 소닉붐 아레나에서 정규리그 3라운드 맞대결을 펼쳐요. 배스의 슛 감각과 마레이의 골밑 대결이 펼쳐진대요. 올 시즌 상대 전적은 1승 1패예요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
+    "by": "Marianne O'Leary",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRblAzhLpO1JljvZLld4AzSTKYKO5H0gPC5bGK8oGMd3BkGaB9FNALbpMQKlzQ"
   },
   "리센느": {
    "why": "원이가 감기와 발열로 팬사인회 등 스케줄에 불참했대요.",
@@ -20309,6 +20337,35 @@
     "src": "https://www.flickr.com/photos/84856173@N00/3735171010"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJkdrf4NdKiP2YLue9Zbn-_mHgKOYRUeYY9wpBScXc_WlMmqEGLepkSH0DLiM"
+  },
+  "구성환": {
+   "why": "구성환이 13살 차이 나는 노재원과 친구가 되었대요.",
+   "topic": "구성환 노재원 친구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "television studio"
+   },
+   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
+   "imgs": "MBC",
+   "imgu": "https://m.imbc.com/enews/view/528611",
+   "story": "배우 구성환이 '나 혼자 산다'에서 13살 차이 나는 노재원과 나이를 초월한 친구가 되었대요. 고흥 촬영장에서 아침부터 혈압약과 식도염약을 챙겨 먹고 피부 관리를 하는 일상을 공개했어요. 늘 텀블러로 알았던 물건이 노재원이 준 도시락통이었다는 사실도 밝혀져 화제를 모았어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5330/7432171056_48b21b5bc9_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f38c942f-1c87-49f3-89a9-41060d4893fd/thumb/?format=json",
+    "by": "futureshape",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/55231259@N00/7432171056"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCqO9N2zB_vnS5awTL95cQGyAR1TIP6LWF4q10xYqZF4Q7GELFkieob7KY9gk"
   }
  },
  "recent": [
@@ -21094,58 +21151,6 @@
    ],
    "at": "2026-12-17 11:31",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "김영옥",
-   "news": [
-    {
-     "t": "김영옥, 촬영장 민폐 배우에 일침 \"그만해라, 미친 X야\"",
-     "u": "https://www.newsis.com/view/NISX20261215_0003910404",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgX3mo5QnorVuvLGIhcK9sEZG6foNbj7uyEu1bi4wPCxPedXmPR7KG6bP3Z9w"
-    },
-    {
-     "t": "김나운, 촬영장 민폐 배우 폭로…\"그만해라 미친 X야\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/15/2026121516534419176",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRc58f_grlyv8GwIGiL0oXbAv87Q3ch0MHioorA9RZYE6A7ASeiLn6d91No-D4"
-    },
-    {
-     "t": "“우리도 네 대사 다 외우겠다”…김영옥, 민폐 배우에 사이다 일침",
-     "u": "https://www.mk.co.kr/news/culture/12235260",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvTJQPe1DM6VBA10fpSZGoW4pZYCE4QNOYpjdoUzJDZJLw5F273OxBzF8ynhY"
-    }
-   ],
-   "at": "2026-12-16 20:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "외국인",
-   "news": [
-    {
-     "t": "김천시·성주군, 경북 외국인정책 평가 최우수",
-     "u": "https://www.imaeil.com/page/view/2026121614523255519",
-     "s": "매일신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjuphwMrk9GBgkGH46oxHlbLFL3TJWhMh780OQKBMRtsySIz_VJgTOO7ObM78"
-    },
-    {
-     "t": "경산시, 연말 시상식 싹쓸이…행정·복지·환경 분야 연말 성과 잇따라",
-     "u": "https://www.kukinews.com/article/view/kuk202612160212",
-     "s": "쿠키뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqIQL-QOFrdBTuxsGY-Vj-VTaKWpiJSFcZlRY60Zkhe4PE3dbqwNOGehwo_o0"
-    },
-    {
-     "t": "경산시, 외국인정책 우수시군 평가 장려상 수상",
-     "u": "https://m.joongdo.co.kr/view.php?key=20261216010005795",
-     "s": "중도일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx8mJvuQcZf_am8I7bIIXSpHoUUpwaufz8ERCu-40kQ61TKxZOC_Urm4UDaP0"
-    }
-   ],
-   "at": "2026-12-16 20:01",
-   "sec": "사회",
    "sec2": []
   },
   {
@@ -30682,7 +30687,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVzndPsscvBLCOUj-VdC58XBlLk47LOlpqIyITHVAGEBtPtJ3MdQBPKZBNgYU"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30708,7 +30713,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp8XNNiq6BycIEl5pjphD_R6R2padQqfTYxYwk4PuP5JuqdrmeoD1np_u5XH0"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "사회",
    "sec2": []
   },
@@ -30734,7 +30739,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ401FIf9eOjr0QFhzy957YXSpSlfJp7iu9BXT9NnHucRi2TgvdBqJRIrxOwzo"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30760,7 +30765,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiaAueYPG7hJ3R2bhYnjz9h020FQbiZuTpFK4zFbOlSuL0B5yErp1YyJ8lYO4"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30786,7 +30791,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFkZ9ruXfpIOp1cYT1o9lUKMTtZeEWeoMftrEfQkOJCj1EJNr9U30lV0TxJsI"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30812,7 +30817,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHCgrhVci_np1QTxaGr76bfOj2wnStqRFz-NLLSnRy9tS9tn2azBUtuv66q0U"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30838,21 +30843,75 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_BbD8r_Si7wwjLQd8QTyyU2PUJPLhzGgOGexnPIuahGHuKAy-yXWE7psafBc"
     }
    ],
-   "at": "2026-12-19 20:01",
+   "at": "2026-12-19 20:16",
    "sec": "사회",
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "이선민",
+   "news": [
+    {
+     "t": "이선민, 투어스 도훈·유노윤호 칭찬하는 母에 울컥 “댄스곡에 무슨 감동을”",
+     "u": "https://www.slist.kr/news/articleView.html?idxno=791064",
+     "s": "싱글리스트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4CpLM7SihaJILklHOfGRUNN6A0kuL1UaH5j-2G5itGVZYg22WQ3ARs3BYCYE"
+    },
+    {
+     "t": "거짓말 못하는 이선민 모친, 김희선 울린 아들 두고 “김민석 도훈 유노윤호 무대 감동”(놀뭐)",
+     "u": "https://www.newsen.com/news_view.php?uid=202612191937316110&code=100100",
+     "s": "뉴스엔",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4I5W1LjJGzSJCQwn-mUDn8U563PkLQoB0DxPDw7_ABU-2Nqrtbg-u7j_g52o"
+    },
+    {
+     "t": "[문화연예 플러스] 2026년 연예계 빛낸 스타‥유재석·박보검 나란히 1위",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001182_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYkiyIn8C1tzZUQ7KEiMkryX2JJvaq1AFz3CZ9e4OAyBRT1wX9fv8xqRFb0pA"
+    }
+   ],
+   "at": "2026-12-19 20:16",
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 20:01",
+ "updated": "2026-12-19 20:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "이선민",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "이선민, 투어스 도훈·유노윤호 칭찬하는 母에 울컥 “댄스곡에 무슨 감동을”",
+     "u": "https://www.slist.kr/news/articleView.html?idxno=791064",
+     "s": "싱글리스트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4CpLM7SihaJILklHOfGRUNN6A0kuL1UaH5j-2G5itGVZYg22WQ3ARs3BYCYE"
+    },
+    {
+     "t": "거짓말 못하는 이선민 모친, 김희선 울린 아들 두고 “김민석 도훈 유노윤호 무대 감동”(놀뭐)",
+     "u": "https://www.newsen.com/news_view.php?uid=202612191937316110&code=100100",
+     "s": "뉴스엔",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4I5W1LjJGzSJCQwn-mUDn8U563PkLQoB0DxPDw7_ABU-2Nqrtbg-u7j_g52o"
+    },
+    {
+     "t": "[문화연예 플러스] 2026년 연예계 빛낸 스타‥유재석·박보검 나란히 1위",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001182_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYkiyIn8C1tzZUQ7KEiMkryX2JJvaq1AFz3CZ9e4OAyBRT1wX9fv8xqRFb0pA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "장재인",
    "traffic": "100+",
    "news": [
@@ -30875,8 +30934,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHCgrhVci_np1QTxaGr76bfOj2wnStqRFz-NLLSnRy9tS9tn2azBUtuv66q0U"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30903,8 +30962,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_BbD8r_Si7wwjLQd8QTyyU2PUJPLhzGgOGexnPIuahGHuKAy-yXWE7psafBc"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30934,7 +30993,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30962,13 +31021,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "리센느",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
@@ -30990,7 +31049,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -31018,7 +31077,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31046,13 +31105,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "대구 도시철도 1호선",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?",
@@ -31074,7 +31133,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -31104,36 +31163,6 @@
    "mark": "down",
    "d": -1,
    "sec": "연예",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "태양광 발전",
-   "traffic": "",
-   "news": [
-    {
-     "t": "\"충남도유지서 전력 생산해 1천억대 수익 올리고 주민에도 분배\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218110255qvq",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgkYTQbgikoFOYMk__KaWe235lFwC0UDnJ8obbtd_cRQAOEw1U_B1hBpM5W58"
-    },
-    {
-     "t": "충남도, 도유지에 태양광 발전단지…20년간 360억원 수입 기대",
-     "u": "https://www.yna.co.kr/view/AKR20261218076100063",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrwJyWurRtx19_bq3NDWtIGdMFhv1pC2uetHXz3sGQEVjQnNHg55ZIn3l67v4"
-    },
-    {
-     "t": "농지에 태양광 깔아 수입 10배로···충남도, 주민에겐 ‘햇빛연금’",
-     "u": "https://www.khan.co.kr/article/202612181041001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvuAvDPfei4JS6PYEFcu-uvimwG4VDSyZXnNGTJGdfsjnDrcoNS4vMXriOhaA"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
    "sec2": [
     "사회"
    ]
