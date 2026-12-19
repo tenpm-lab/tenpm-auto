@@ -2981,7 +2981,7 @@
   {
    "kw": "방어진",
    "first": "16:46",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3009,7 +3009,7 @@
   {
    "kw": "서든어택",
    "first": "16:46",
-   "last": "19:01",
+   "last": "19:16",
    "best": 2,
    "news": [
     {
@@ -3065,7 +3065,7 @@
   {
    "kw": "치지직",
    "first": "17:01",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3095,7 +3095,7 @@
   {
    "kw": "태양광 발전",
    "first": "17:16",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3125,7 +3125,7 @@
   {
    "kw": "대구 도시철도 1호선",
    "first": "17:31",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3153,7 +3153,7 @@
   {
    "kw": "수원 kt 대 창원 lg",
    "first": "17:46",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -3181,7 +3181,7 @@
   {
    "kw": "메르스",
    "first": "17:46",
-   "last": "19:01",
+   "last": "19:16",
    "best": 3,
    "news": [
     {
@@ -3209,7 +3209,7 @@
   {
    "kw": "구성환",
    "first": "19:01",
-   "last": "19:01",
+   "last": "19:16",
    "best": 1,
    "news": [
     {
@@ -19924,34 +19924,36 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTeLv0LgfvF6Z-FAk7BF-INVqrCfpTz4du5qcPh1krQHCGgmUw8w3yZ5Oiu6g"
   },
-  "서든어택": {
-   "why": "넥슨이 서든어택 챔피언십 시즌2 결승과 쇼케이스를 19일에 개최한대요.",
-   "topic": "서든어택 챔피언십 시즌2 결승",
+  "치지직": {
+   "why": "로스트아크 산악회 멤버 전원이 복귀해 19일 윈터 쇼케이스를 시청한대요.",
+   "topic": "로스트아크 산악회 복귀",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
-   "sec2": [],
+   "sec": "연예",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "esports gaming tournament"
+    "q": "game showcase stage"
    },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.4d0058baba8441c8bb147013aa555dbb_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20128635",
-   "story": "넥슨이 2026 서든어택 챔피언십 시즌2 결승전과 쇼케이스를 19일에 개최한대요. 나이트와 블랙 팀이 상금 4,000만 원을 걸고 첫 우승을 두고 맞대결을 펼친대요. 이번 행사를 통해 새해 게임 서비스 방향도 공개될 예정이래요.",
+   "img": "https://www.youthdaily.co.kr/data/photos/20261251/art_1797647004792_9d76db.jpg",
+   "imgs": "청년일보",
+   "imgu": "https://www.youthdaily.co.kr/mobile/article.html?no=231285",
+   "story": "치지직 대표 스트리머 한동숙이 산악회 멤버 전원의 복귀 소식을 알렸어요. 산악회 멤버들은 오는 19일에 윈터 쇼케이스를 시청할 예정이래요. 이번 복귀 소식으로 많은 시청자들의 관심을 모으고 있어요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7525/15944098146_336d8af563_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d8cec886-8867-453e-bf90-3c45b817e975/thumb/?format=json",
-    "by": "artubr",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/48006568@N05/15944098146"
+    "u": "https://live.staticflickr.com/2413/2253857715_c71baa28a8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d0f09aab-6965-4946-9b15-b9e27f61d9d1/thumb/?format=json",
+    "by": "włodi",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/19716902@N00/2253857715"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRm2n6aiqDgfMdFgB4T1iKxNmUFEnSLv8zybz9FM_8UtbKNTZdgsL0DkE1TzGE"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXJrodxN1VJ-zN2CaJTjUSAF-qJrGjE1lY7AWEw8ULebiDqx7a9tkMZsymsL0"
   },
   "수원 kt 대 창원 lg": {
    "why": "배스의 슛 감각과 마레이의 골밑 대결이 펼쳐진대요.",
@@ -19981,6 +19983,35 @@
     "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRblAzhLpO1JljvZLld4AzSTKYKO5H0gPC5bGK8oGMd3BkGaB9FNALbpMQKlzQ"
+  },
+  "구성환": {
+   "why": "구성환이 13살 차이 나는 노재원과 친구가 되었대요.",
+   "topic": "구성환 노재원 친구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "television studio"
+   },
+   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
+   "imgs": "MBC",
+   "imgu": "https://m.imbc.com/enews/view/528611",
+   "story": "배우 구성환이 '나 혼자 산다'에서 13살 차이 나는 노재원과 나이를 초월한 친구가 되었대요. 고흥 촬영장에서 아침부터 혈압약과 식도염약을 챙겨 먹고 피부 관리를 하는 일상을 공개했어요. 늘 텀블러로 알았던 물건이 노재원이 준 도시락통이었다는 사실도 밝혀져 화제를 모았어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5330/7432171056_48b21b5bc9_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f38c942f-1c87-49f3-89a9-41060d4893fd/thumb/?format=json",
+    "by": "futureshape",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/55231259@N00/7432171056"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCqO9N2zB_vnS5awTL95cQGyAR1TIP6LWF4q10xYqZF4Q7GELFkieob7KY9gk"
   },
   "메르스": {
    "why": "중국에서 11년 만에 메르스가 발생해 확진자 3명 중 1명이 사망했대요.",
@@ -20040,65 +20071,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdXGYaSZneR1nYq2XMEMEZUbcH39F-5ZOu2pLQlXRfdq2CYW1Y0FK2a9rTw_A"
   },
-  "구성환": {
-   "why": "구성환이 13살 차이 나는 노재원과 친구가 되었대요.",
-   "topic": "구성환 노재원 친구",
+  "방어진": {
+   "why": "울산 방어진 앞바다에서 북한으로 추정되는 목선이 발견됐대요.",
+   "topic": "울산 방어진 북한 목선 발견",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "television studio"
+    "q": "wooden boat ocean"
    },
-   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
-   "imgs": "MBC",
-   "imgu": "https://m.imbc.com/enews/view/528611",
-   "story": "배우 구성환이 '나 혼자 산다'에서 13살 차이 나는 노재원과 나이를 초월한 친구가 되었대요. 고흥 촬영장에서 아침부터 혈압약과 식도염약을 챙겨 먹고 피부 관리를 하는 일상을 공개했어요. 늘 텀블러로 알았던 물건이 노재원이 준 도시락통이었다는 사실도 밝혀져 화제를 모았어요.",
+   "img": "https://i3n.news1.kr/system/photos/2024/7/8/6747680/high.jpg",
+   "imgs": "뉴스1",
+   "imgu": "https://www.news1.kr/local/ulsan/6391191",
+   "story": "울산 방어진 앞바다에서 북한 선박으로 추정되는 목선이 발견됐대요. 지난 15일 오전 9시쯤 표류하던 목선이 발견돼 해경이 인양했어요. 관계 당국은 대공 용의점이 낮다고 보고 조사하고 있대요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5330/7432171056_48b21b5bc9_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f38c942f-1c87-49f3-89a9-41060d4893fd/thumb/?format=json",
-    "by": "futureshape",
+    "u": "https://live.staticflickr.com/5012/5547921507_bc91dbf924_b.jpg",
+    "s": "https://api.openverse.org/v1/images/55a8375f-8b4f-41d3-8de9-52348c58e0c4/thumb/?format=json",
+    "by": "Gareth1953 All Right Now",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/55231259@N00/7432171056"
+    "src": "https://www.flickr.com/photos/40837632@N05/5547921507"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCqO9N2zB_vnS5awTL95cQGyAR1TIP6LWF4q10xYqZF4Q7GELFkieob7KY9gk"
-  },
-  "치지직": {
-   "why": "로스트아크 산악회 멤버 전원이 복귀해 19일 윈터 쇼케이스를 시청한대요.",
-   "topic": "로스트아크 산악회 복귀",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "game showcase stage"
-   },
-   "img": "https://www.youthdaily.co.kr/data/photos/20261251/art_1797647004792_9d76db.jpg",
-   "imgs": "청년일보",
-   "imgu": "https://www.youthdaily.co.kr/mobile/article.html?no=231285",
-   "story": "치지직 대표 스트리머 한동숙이 산악회 멤버 전원의 복귀 소식을 알렸어요. 산악회 멤버들은 오는 19일에 윈터 쇼케이스를 시청할 예정이래요. 이번 복귀 소식으로 많은 시청자들의 관심을 모으고 있어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2413/2253857715_c71baa28a8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d0f09aab-6965-4946-9b15-b9e27f61d9d1/thumb/?format=json",
-    "by": "włodi",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/19716902@N00/2253857715"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXJrodxN1VJ-zN2CaJTjUSAF-qJrGjE1lY7AWEw8ULebiDqx7a9tkMZsymsL0"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdxqp16LoIa7tQ_zBgpZybcSfPVetr5fZ33n1B68OiBMjwtwsKd8jnij9xl-M"
   },
   "태양광 발전": {
    "why": "농사를 지으며 태양광 발전으로 추가 소득을 얻을 수 있대요.",
@@ -20131,34 +20131,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHSRYhvEmA-iCMg-oKVLmAgIuNL2iUPfORSFdxS0WoWr5x-SZ89k2-gcTKNg"
   },
-  "방어진": {
-   "why": "울산 방어진 앞바다에서 북한으로 추정되는 목선이 발견됐대요.",
-   "topic": "울산 방어진 북한 목선 발견",
+  "서든어택": {
+   "why": "넥슨이 서든어택 챔피언십 시즌2 결승과 쇼케이스를 19일에 개최한대요.",
+   "topic": "서든어택 챔피언십 시즌2 결승",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "IT",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "wooden boat ocean"
+    "q": "esports gaming tournament"
    },
-   "img": "https://i3n.news1.kr/system/photos/2024/7/8/6747680/high.jpg",
-   "imgs": "뉴스1",
-   "imgu": "https://www.news1.kr/local/ulsan/6391191",
-   "story": "울산 방어진 앞바다에서 북한 선박으로 추정되는 목선이 발견됐대요. 지난 15일 오전 9시쯤 표류하던 목선이 발견돼 해경이 인양했어요. 관계 당국은 대공 용의점이 낮다고 보고 조사하고 있대요.",
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/18/news-p.v1.20261218.4d0058baba8441c8bb147013aa555dbb_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20128635",
+   "story": "넥슨이 2026 서든어택 챔피언십 시즌2 결승전과 쇼케이스를 19일에 개최한대요. 나이트와 블랙 팀이 상금 4,000만 원을 걸고 첫 우승을 두고 맞대결을 펼친대요. 이번 행사를 통해 새해 게임 서비스 방향도 공개될 예정이래요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5012/5547921507_bc91dbf924_b.jpg",
-    "s": "https://api.openverse.org/v1/images/55a8375f-8b4f-41d3-8de9-52348c58e0c4/thumb/?format=json",
-    "by": "Gareth1953 All Right Now",
+    "u": "https://live.staticflickr.com/7525/15944098146_336d8af563_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d8cec886-8867-453e-bf90-3c45b817e975/thumb/?format=json",
+    "by": "artubr",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/40837632@N05/5547921507"
+    "src": "https://www.flickr.com/photos/48006568@N05/15944098146"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdxqp16LoIa7tQ_zBgpZybcSfPVetr5fZ33n1B68OiBMjwtwsKd8jnij9xl-M"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRm2n6aiqDgfMdFgB4T1iKxNmUFEnSLv8zybz9FM_8UtbKNTZdgsL0DkE1TzGE"
   }
  },
  "recent": [
@@ -20944,32 +20944,6 @@
    ],
    "at": "2026-12-17 11:31",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "강예원",
-   "news": [
-    {
-     "t": "‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★]",
-     "u": "https://sports.donga.com/ent/article/all/20261216/135210640/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST_2zf4NPMMzoJql2hRk9tl9FJMIr4lxiD8otmnmjcHDqWINvI4w6iEHZpK_Q"
-    },
-    {
-     "t": "강예원, 1일1식 하더니 뼈말라됐다..맥주 마셔도 청바지가 헐렁할 지경 [핫피플]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GUYDAZDFGQ2GEYTEGA4TOZTDHA/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdHM7a5U_3BQExKqeRzS_Fw-7f8mNaoOgiSBdhqvIwAlhX5EXveKGADflImQA"
-    },
-    {
-     "t": "‘화장품 CEO’ 강예원, 얼마나 관리하길래?..청바지가 헐렁 “1일 1식”",
-     "u": "https://www.koreadaily.com/article/20261215062317011",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqA7MMyNPmEQKnLuKkOahkkrK2R9hpOReT_EXRAnj0jhMmJNBbTbiQ5CK6_Gc"
-    }
-   ],
-   "at": "2026-12-16 19:01",
-   "sec": "연예",
    "sec2": []
   },
   {
@@ -30426,7 +30400,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0a0Sk-6LyYB32htveRWvaHN6Ak9Z3dfX9_ZshWa4BC-lHKFtGERCUR5mD-VM"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "사회",
    "sec2": []
   },
@@ -30452,7 +30426,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0cI2Ns8rgZDDrUFQwyQP9rBuFvcDnLqZwxnTzLWAmE0J0NJB7VkWe73ScHcE"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "IT",
    "sec2": []
   },
@@ -30504,7 +30478,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3spr0CwJczujraUYP8QxFJ_R9BgiK3t7Iqz9xsr1yZOGVCSYPoSRbXnekiAI"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "연예",
    "sec2": [
     "사회"
@@ -30532,7 +30506,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvuAvDPfei4JS6PYEFcu-uvimwG4VDSyZXnNGTJGdfsjnDrcoNS4vMXriOhaA"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30560,7 +30534,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD_JeZpyH4YANdvG5V9nfcazP-yIsXRiBVuXtaoBDDS1fy9TyZCyAwgRPV_Gc"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "사회",
    "sec2": []
   },
@@ -30586,7 +30560,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEPq0mJsKbU58GaD7KvXKYHv35KhIbDcKTE-OGf3ODoejF0SIyYB7olQhBY_Y"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30612,7 +30586,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmE2cfA0P0QgvlJDD3LSWI3QEghF9eVZhSDBIwiLDanNbQK4f3Mf4GVqQw5LU"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "사회",
    "sec2": []
   },
@@ -30638,13 +30612,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ401FIf9eOjr0QFhzy957YXSpSlfJp7iu9BXT9NnHucRi2TgvdBqJRIrxOwzo"
     }
    ],
-   "at": "2026-12-19 19:01",
+   "at": "2026-12-19 19:16",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 19:01",
+ "updated": "2026-12-19 19:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30673,7 +30647,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ401FIf9eOjr0QFhzy957YXSpSlfJp7iu9BXT9NnHucRi2TgvdBqJRIrxOwzo"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -30701,8 +30675,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEPq0mJsKbU58GaD7KvXKYHv35KhIbDcKTE-OGf3ODoejF0SIyYB7olQhBY_Y"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30729,8 +30703,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD_JeZpyH4YANdvG5V9nfcazP-yIsXRiBVuXtaoBDDS1fy9TyZCyAwgRPV_Gc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30757,8 +30731,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmE2cfA0P0QgvlJDD3LSWI3QEghF9eVZhSDBIwiLDanNbQK4f3Mf4GVqQw5LU"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30785,8 +30759,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvuAvDPfei4JS6PYEFcu-uvimwG4VDSyZXnNGTJGdfsjnDrcoNS4vMXriOhaA"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30815,8 +30789,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3spr0CwJczujraUYP8QxFJ_R9BgiK3t7Iqz9xsr1yZOGVCSYPoSRbXnekiAI"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "사회"
@@ -30845,8 +30819,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0a0Sk-6LyYB32htveRWvaHN6Ak9Z3dfX9_ZshWa4BC-lHKFtGERCUR5mD-VM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30873,8 +30847,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0cI2Ns8rgZDDrUFQwyQP9rBuFvcDnLqZwxnTzLWAmE0J0NJB7VkWe73ScHcE"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": []
   },
@@ -30901,8 +30875,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9Wjb7dMJTx0IVN1BId1lypxwOrt7jrGbEER49fREeY6qPBtrlrDpSl2VG0ac"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30929,8 +30903,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1qYEFb_yoYOdDfpFxIRfem_LoEq9QNVMcDxuOA0VGOf2Ta6AjxB3lp07J2PM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": [
     "연예"
