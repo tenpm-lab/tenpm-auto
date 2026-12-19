@@ -2693,7 +2693,7 @@
   {
    "kw": "부산 kcc 대 울산 현대모비스",
    "first": "15:01",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2749,7 +2749,7 @@
   {
    "kw": "오은영",
    "first": "15:16",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2777,7 +2777,7 @@
   {
    "kw": "다크 웹",
    "first": "15:16",
-   "last": "16:01",
+   "last": "16:16",
    "best": 3,
    "news": [
     {
@@ -2807,7 +2807,7 @@
   {
    "kw": "헌법재판소",
    "first": "15:47",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2835,7 +2835,7 @@
   {
    "kw": "양산 도시철도",
    "first": "15:47",
-   "last": "16:01",
+   "last": "16:16",
    "best": 2,
    "news": [
     {
@@ -2865,7 +2865,7 @@
   {
    "kw": "두산 베어스",
    "first": "15:47",
-   "last": "16:01",
+   "last": "16:16",
    "best": 3,
    "news": [
     {
@@ -2893,7 +2893,7 @@
   {
    "kw": "정년",
    "first": "16:01",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2919,25 +2919,37 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "부고",
+   "first": "16:16",
+   "last": "16:16",
+   "best": 8,
+   "news": [
+    {
+     "t": "[부음]김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.etnews.com/20261219000045",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYyWP7yz1LPN41kWwMFDWa5B9ZB-NqorgsgU1S6cuGSg1MlcVTIrUkn-rQIY4"
+    },
+    {
+     "t": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.mt.co.kr/society/2026/12/19/2026121914485025920",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2O2gk9MMnDXSxJeyWyw7lQPHxuAtzqKmu8MICRpMbxkfd2qJuSomX4FRX3U"
+    },
+    {
+     "t": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.ksw-news.com/news/articleView.html?idxno=3078119",
+     "s": "한국사회복지저널",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOQNV_R3BX01OwZ4-K3HY7jwAe18Cs5Lfz_m3LQxW9LOJMJ7k59ktNJzTAiGM"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "쿠바": {
-   "why": "트럼프 미국 대통령이 쿠바 정권교체 작전의 카운트다운에 들어갔대요.",
-   "topic": "트럼프 쿠바 정권교체 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "img": "https://www.chosun.com/resizer/v2/RBZYJY2EA5C2FGOYOVPVHWA5EU.JPG?auth=5eff7bb9caef7947c356aa0e40ce1552333019333bdcc898f41f7752726bc492&width=1200&height=630&focal=3307,1299",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/international/mideast-africa-latin/2026/12/14/ZRFVXWCABBCJBFFMY4VMZOPG6E/",
-   "story": "트럼프 미국 행정부가 쿠바 공산정권 축출을 위한 군사작전 계획을 마련했어요. 쿠바 지도부의 해외 망명을 권고하고 거부 시 군사행동 가능성을 경고했어요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUyj3lQ8K1tXi0fLj-g4Lg1loQdDFHaAPVVYsFZ8UbRv3ecV0ymya8vGRhKHg"
-  },
   "전기": {
    "why": "정부가 전기차 충전기와 영농형 태양광 등의 안전기준을 손본대요.",
    "topic": "전기설비 안전기준 개정",
@@ -19477,93 +19489,6 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC82PlC3K_2v9nKgswjVA1AfhtuIxJNLEGOYGO8xJrCFtcUGHWlDHCI8R6hlk"
   },
-  "헌법재판소": {
-   "why": "김상환 헌재소장이 고교생의 탄핵소추 방지책 질문에 답변할 수 없다고 했대요.",
-   "topic": "김상환 헌재소장 학생 질문 답변",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "constitutional court building"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121903640001300_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612191410001",
-   "story": "김상환 헌법재판소장이 고교생들의 무분별한 탄핵소추 방지책 관련 질문에 답변을 피했어요. 19일 헌재에서 열린 청소년 토크콘서트에서 학생들의 질문을 받았으나 즉답을 하지 않았어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
-    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
-    "by": "Bobbyshabangu",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4iK1jlrFBThGCKAyiSrF5FgMQlz_2b1NxyXnMRd2y4uMRHILU5JW3BQPew2Y"
-  },
-  "두산 베어스": {
-   "why": "내부 FA 잔류를 매듭짓기 위해 이번 주 내로 만나 타결을 노력하고 있대요.",
-   "topic": "두산 베어스 FA 잔류 과제",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball stadium kbo league"
-   },
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/09/23/134728007.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/sports/article/all/20261215/135202884/1",
-   "story": "프로야구 두산 베어스가 프랜차이즈 외야수 정수빈과 자유계약선수 계약을 맺었어요. 정수빈은 4년 최대 44억 원에 재계약하며 팀에 잔류했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Semi_play_off_match%2C_NC_Dinos_versus_LG_Twins_in_2014.jpg",
-    "s": "https://api.openverse.org/v1/images/bda5092b-0435-46d6-8a7d-bc9b7ee6875f/thumb/?format=json",
-    "by": "Choi2451",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=52873594"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDD7K21qHWBJ9s_SR2wD5raAqM8mIT73cpywSPchn5gyRz4UbI_O8TyMTwJU"
-  },
-  "오은영": {
-   "why": "운동을 싫어하는데도 19kg을 감량하고 확 달라진 비주얼을 보여줬대요.",
-   "topic": "오은영 19kg 감량 성공",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "diet weight loss success"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121911141689578_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578",
-   "story": "정신건강의학과 전문의 오은영 박사가 19kg 감량에 성공해 눈길을 끌었어요. 유튜브 채널 '오은영의 버킷리스트' 영상에서 확 달라진 비주얼이 공개됐어요. 배우 김성은이 오 박사와 만나 크게 감탄하기도 했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8020/7105779617_9338302015_b.jpg",
-    "s": "https://api.openverse.org/v1/images/32ad3a0b-1896-401a-8e45-8581e47ccfc4/thumb/?format=json",
-    "by": "Eva Rinaldi Celebrity Photographer",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/58820009@N05/7105779617"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0kRhgMwMZUzMwW2yMdUKANChd4gTWNm8EI5SkRkJogH6QBpt2w6z4uW79cZE"
-  },
   "임영웅": {
    "why": "임영웅의 팬클럽들이 후원금과 성금을 기부하며 취약계층을 지원했대요.",
    "topic": "임영웅 팬클럽 기부 행렬",
@@ -19595,36 +19520,87 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp4lvTrby20FtfRzCf-6vJTw_UwTUByGtRYQ7UcTM5EpjKNmh8AC018JS9P08"
   },
-  "양산 도시철도": {
-   "why": "양산시가 도시철도 개통에 맞춰 사송신도시 시내버스 노선을 개편한다고 밝혔대요.",
-   "topic": "양산 도시철도 개통 시내버스 개편",
-   "tag": "",
+  "오은영": {
+   "why": "운동을 싫어하는데도 19kg을 감량하고 확 달라진 비주얼을 보여줬대요.",
+   "topic": "오은영 19kg 감량 성공",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "diet weight loss success"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121911141689578_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578",
+   "story": "정신건강의학과 전문의 오은영 박사가 19kg 감량에 성공해 눈길을 끌었어요. 유튜브 채널 '오은영의 버킷리스트' 영상에서 확 달라진 비주얼이 공개됐어요. 배우 김성은이 오 박사와 만나 크게 감탄하기도 했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8020/7105779617_9338302015_b.jpg",
+    "s": "https://api.openverse.org/v1/images/32ad3a0b-1896-401a-8e45-8581e47ccfc4/thumb/?format=json",
+    "by": "Eva Rinaldi Celebrity Photographer",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/58820009@N05/7105779617"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0kRhgMwMZUzMwW2yMdUKANChd4gTWNm8EI5SkRkJogH6QBpt2w6z4uW79cZE"
+  },
+  "다크 웹": {
+   "why": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물이 올라왔대요.",
+   "topic": "다크웹 개인정보 판매",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
    "sec2": [
     "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "subway station platform"
+    "q": "dark web data leak"
    },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218100700052_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218100700052",
-   "story": "경남 양산시가 오는 31일 양산도시철도 개통에 맞춰 시내버스 노선을 개편해요. 사송신도시를 지나는 시내버스 5개 노선이 사송 1·2·3차와 내송역·사송역을 모두 경유한대요. 이번 개편으로 대중교통 이용 불편을 해소하고 환승체계를 구축할 예정이래요.",
+   "img": "https://cdn.dailysecu.com/news/photo/202612/210333_211455_2633.jpg",
+   "imgs": "데일리시큐",
+   "imgu": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
+   "story": "다크웹 해킹 포럼에 국내 대형 이커머스 S사의 고객 정보와 주문·결제 내역 등 대량의 데이터가 올라왔대요. 롯데글로벌로지스 배송정보가 판매된다는 주장도 나왔어요. 회사는 자체 조사 결과 허위 자료라고 밝혔지만 진위 확인이 필요해요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2OvW0bo4EGF5wsj3oxXm_1cBgKxf5D2qV_yKEq_cQ5UbydBvVczKw3g-RNs8"
+  },
+  "헌법재판소": {
+   "why": "김상환 헌재소장이 고교생의 탄핵소추 방지책 질문에 답변할 수 없다고 했대요.",
+   "topic": "김상환 헌재소장 학생 질문 답변",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "constitutional court building"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121903640001300_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612191410001",
+   "story": "김상환 헌법재판소장이 고교생들의 무분별한 탄핵소추 방지책 관련 질문에 답변을 피했어요. 19일 헌재에서 열린 청소년 토크콘서트에서 학생들의 질문을 받았으나 즉답을 하지 않았어요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sheppard-Yonge_Subway_station_Platform_for_Line_4%2C_April_8_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/e96c95b7-c523-4906-ac22-476e24afcaf5/thumb/?format=json",
-    "by": "Dillan Payne",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
+    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
+    "by": "Bobbyshabangu",
     "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=188600391"
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvnWFUXHwd04zItDEkpdsSdmZXJ-8e6_i0YeRUl39ryVLbzFX5Hzl7ISts10Q"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4iK1jlrFBThGCKAyiSrF5FgMQlz_2b1NxyXnMRd2y4uMRHILU5JW3BQPew2Y"
   },
   "부산 kcc 대 울산 현대모비스": {
    "why": "KCC와 현대모비스의 농구 경기가 열렸대요.",
@@ -19655,6 +19631,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0PfJu6OEHeo4nqc4A9YZGQZA93sLL_uCgFFna9gICulfasmlg2pjwi7-uvY0"
   },
+  "부고": {
+   "why": "김기원 씨의 부친께서 별세하셨대요.",
+   "topic": "김기원 씨 부친상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral wreath"
+   },
+   "img": "https://menu.mt.co.kr/cdn-cgi/image/f=auto/common/meta/meta_mt_sns.webp",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/19/2026121914485025920",
+   "story": "김기원 씨의 부친께서 별세하셨대요. 빈소는 부산보훈병원 장례식장에 마련되었어요. 발인은 2026년 12월 21일 오전 7시에 진행돼요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA3ZDI1LWltYWdlLmpwZw.jpg",
+    "s": "https://api.openverse.org/v1/images/c216cdcf-267e-4130-82be-92243ee1af94/thumb/?format=json",
+    "by": "thegetty",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/14256246/funeral-wreath"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYyWP7yz1LPN41kWwMFDWa5B9ZB-NqorgsgU1S6cuGSg1MlcVTIrUkn-rQIY4"
+  },
   "정년": {
    "why": "더 일하고 싶은 부모와 취업이 걱정되는 자녀의 입장에서 정년 연장의 딜레마를 다뤘대요.",
    "topic": "정년 연장 딜레마",
@@ -19679,29 +19684,65 @@
    "ft": 1,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3HiE_V1iwt2x1xb15nw647WGTlJg_MwGjSk30PbdTxRGaSw6bSyhUfYDfWVk"
   },
-  "다크 웹": {
-   "why": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물이 올라왔대요.",
-   "topic": "다크웹 개인정보 판매",
+  "두산 베어스": {
+   "why": "내부 FA 잔류를 매듭짓기 위해 이번 주 내로 만나 타결을 노력하고 있대요.",
+   "topic": "두산 베어스 FA 잔류 과제",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium kbo league"
+   },
+   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/09/23/134728007.1.jpg",
+   "imgs": "스포츠동아",
+   "imgu": "https://sports.donga.com/sports/article/all/20261215/135202884/1",
+   "story": "프로야구 두산 베어스가 프랜차이즈 외야수 정수빈과 자유계약선수 계약을 맺었어요. 정수빈은 4년 최대 44억 원에 재계약하며 팀에 잔류했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Semi_play_off_match%2C_NC_Dinos_versus_LG_Twins_in_2014.jpg",
+    "s": "https://api.openverse.org/v1/images/bda5092b-0435-46d6-8a7d-bc9b7ee6875f/thumb/?format=json",
+    "by": "Choi2451",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=52873594"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDD7K21qHWBJ9s_SR2wD5raAqM8mIT73cpywSPchn5gyRz4UbI_O8TyMTwJU"
+  },
+  "양산 도시철도": {
+   "why": "양산시가 도시철도 개통에 맞춰 사송신도시 시내버스 노선을 개편한다고 밝혔대요.",
+   "topic": "양산 도시철도 개통 시내버스 개편",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
+   "sec": "생활",
    "sec2": [
     "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "dark web data leak"
+    "q": "subway station platform"
    },
-   "img": "https://cdn.dailysecu.com/news/photo/202612/210333_211455_2633.jpg",
-   "imgs": "데일리시큐",
-   "imgu": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
-   "story": "다크웹 해킹 포럼에 국내 대형 이커머스 S사의 고객 정보와 주문·결제 내역 등 대량의 데이터가 올라왔대요. 롯데글로벌로지스 배송정보가 판매된다는 주장도 나왔어요. 회사는 자체 조사 결과 허위 자료라고 밝혔지만 진위 확인이 필요해요.",
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218100700052_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218100700052",
+   "story": "경남 양산시가 오는 31일 양산도시철도 개통에 맞춰 시내버스 노선을 개편해요. 사송신도시를 지나는 시내버스 5개 노선이 사송 1·2·3차와 내송역·사송역을 모두 경유한대요. 이번 개편으로 대중교통 이용 불편을 해소하고 환승체계를 구축할 예정이래요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2OvW0bo4EGF5wsj3oxXm_1cBgKxf5D2qV_yKEq_cQ5UbydBvVczKw3g-RNs8"
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sheppard-Yonge_Subway_station_Platform_for_Line_4%2C_April_8_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/e96c95b7-c523-4906-ac22-476e24afcaf5/thumb/?format=json",
+    "by": "Dillan Payne",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=188600391"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvnWFUXHwd04zItDEkpdsSdmZXJ-8e6_i0YeRUl39ryVLbzFX5Hzl7ISts10Q"
   }
  },
  "recent": [
@@ -20459,7 +20500,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUiBl2DmSZhVq-xoeHtR8y9X2WpFmy58NRk8Gl2uxVWMV0cakXAFt_MiuvZPk"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30017,7 +30058,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEPq0mJsKbU58GaD7KvXKYHv35KhIbDcKTE-OGf3ODoejF0SIyYB7olQhBY_Y"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30069,7 +30110,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7tZJfW-vdP-_9Q6qdVsOQCAKZXmG9eW3mo-tOkqnImb0KKs8EmsBRj-MV8TM"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "생활",
    "sec2": []
   },
@@ -30095,7 +30136,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-rpqkYup-_4bu5O-bznuBrzSbBRTQ4w4lc0oO7bCRCFeOyrHose6D24FAt9I"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -30123,7 +30164,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRdst7kI3dX0HBZU1BBYsNEiuewaKjLSLgWj8GKipGWf5aaoL_TsGDah9IpnI"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "정치",
    "sec2": []
   },
@@ -30149,7 +30190,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7hjhvJt6Xnn6sIadASPmoa-T-nkAwkP83V4xOYk21-tJgjdpFwzxgeW5Psto"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -30177,15 +30218,41 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRScf5MC_BA4tvMSUPFTJAiScTbjoKzx5t_IijeM7Op11b7w3kbdnGeY9fLmY"
     }
    ],
-   "at": "2026-12-19 16:01",
+   "at": "2026-12-19 16:16",
    "sec": "경제",
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "부고",
+   "news": [
+    {
+     "t": "[부음]김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.etnews.com/20261219000045",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYyWP7yz1LPN41kWwMFDWa5B9ZB-NqorgsgU1S6cuGSg1MlcVTIrUkn-rQIY4"
+    },
+    {
+     "t": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.mt.co.kr/society/2026/12/19/2026121914485025920",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2O2gk9MMnDXSxJeyWyw7lQPHxuAtzqKmu8MICRpMbxkfd2qJuSomX4FRX3U"
+    },
+    {
+     "t": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.ksw-news.com/news/articleView.html?idxno=3078119",
+     "s": "한국사회복지저널",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOQNV_R3BX01OwZ4-K3HY7jwAe18Cs5Lfz_m3LQxW9LOJMJ7k59ktNJzTAiGM"
+    }
+   ],
+   "at": "2026-12-19 16:16",
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 16:01",
+ "updated": "2026-12-19 16:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30193,7 +30260,7 @@
  "items": [
   {
    "kw": "정년",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
@@ -30214,7 +30281,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRScf5MC_BA4tvMSUPFTJAiScTbjoKzx5t_IijeM7Op11b7w3kbdnGeY9fLmY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -30244,8 +30311,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRdst7kI3dX0HBZU1BBYsNEiuewaKjLSLgWj8GKipGWf5aaoL_TsGDah9IpnI"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -30272,8 +30339,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7hjhvJt6Xnn6sIadASPmoa-T-nkAwkP83V4xOYk21-tJgjdpFwzxgeW5Psto"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -30302,8 +30369,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUiBl2DmSZhVq-xoeHtR8y9X2WpFmy58NRk8Gl2uxVWMV0cakXAFt_MiuvZPk"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30330,8 +30397,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7tZJfW-vdP-_9Q6qdVsOQCAKZXmG9eW3mo-tOkqnImb0KKs8EmsBRj-MV8TM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -30358,8 +30425,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEPq0mJsKbU58GaD7KvXKYHv35KhIbDcKTE-OGf3ODoejF0SIyYB7olQhBY_Y"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30386,16 +30453,44 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-rpqkYup-_4bu5O-bznuBrzSbBRTQ4w4lc0oO7bCRCFeOyrHose6D24FAt9I"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": [
     "사회"
    ]
   },
   {
+   "kw": "부고",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[부음]김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.etnews.com/20261219000045",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYyWP7yz1LPN41kWwMFDWa5B9ZB-NqorgsgU1S6cuGSg1MlcVTIrUkn-rQIY4"
+    },
+    {
+     "t": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.mt.co.kr/society/2026/12/19/2026121914485025920",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2O2gk9MMnDXSxJeyWyw7lQPHxuAtzqKmu8MICRpMbxkfd2qJuSomX4FRX3U"
+    },
+    {
+     "t": "[부고] 김기원(HLB오션테크 대표이사)씨 부친상",
+     "u": "https://www.ksw-news.com/news/articleView.html?idxno=3078119",
+     "s": "한국사회복지저널",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOQNV_R3BX01OwZ4-K3HY7jwAe18Cs5Lfz_m3LQxW9LOJMJ7k59ktNJzTAiGM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
    "kw": "임영웅",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "'사랑은 늘 도망가'로 문 연다…임영웅, '킬링보이스' 예고",
@@ -30416,8 +30511,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9yLUIWXSIwlmHewb057JbuJHDtVqiDEAMe2jzf8qAkjNwmW1lo6JPPklQJnY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -30447,39 +30542,9 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "테라 노스",
-   "traffic": "",
-   "news": [
-    {
-     "t": "\"테라노스 사기 아녔다\" 엘리자베스 홈스, 유죄판결 취소 신청",
-     "u": "https://www.yna.co.kr/view/AKR20261219013100075",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7MgetHsm1sX5JWQ7ZWewT2gRvvxrqCMRqUg9LjohhYAauexdlM3AGqS2Rb1c"
-    },
-    {
-     "t": "다큐로 돌아온 '피 몇 방울' 사기극...왜 속았을까?",
-     "u": "https://www.ytn.co.kr/_ln/0105_202612191312118611",
-     "s": "YTN",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYCsOHorKBK17GdvexqLFKb5nEF3ZtgRq-MTHf0g3PdqvtigMGYPiiYcSrpPs"
-    },
-    {
-     "t": "‘피 몇 방울로 질병 진단’ 사기극…수감 3년 만에 무죄 주장한 홈스",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01820406645680160",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8nCpk1_SylUbn68a2b969Jh0BFuh2RqudsHaU47MsZn2hNt3pv1FLqyThiKY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
   }
  ]
 }
