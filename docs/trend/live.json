@@ -344,7 +344,7 @@
   {
    "kw": "리버풀 대 토트넘",
    "first": "02:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -400,7 +400,7 @@
   {
    "kw": "티비",
    "first": "03:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -502,7 +502,7 @@
   {
    "kw": "바르셀로나 대 레알 소시에다드",
    "first": "05:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -558,7 +558,7 @@
   {
    "kw": "프리미어리그 순위",
    "first": "05:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -586,7 +586,7 @@
   {
    "kw": "맨시티 대 헐 시티",
    "first": "05:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 2,
    "news": [
     {
@@ -602,10 +602,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAS1kl7gl9fs2B5HNF6fhzQzRqF6eacJmQf7PklTA0J4jPILe91q54eykwBjA"
     },
     {
-     "t": "[PL STAR] '팀 득점의 46%를 혼자 책임졌다!' 최근 5경기 6골 '미친 괴물' 홀란드, 헐 시티전 멀티골로 전 구단 상대 득점 대기록 작성",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701055",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVMc-jnogNNxwxd_Yto3XoVDSA9qDh-gEFKhc9DfL7FbaZEdxejfGzLrLOCU"
+     "t": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
+     "u": "https://m.dongqiudi.com/ko/lineups/54483778",
+     "s": "懂球帝",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2HzMib7QxR2QXziWw6Qk9GauGi2snNzyEI_O6-GSmS3A80EcEpzPORQ0yJ2g"
     }
    ],
    "sec": "스포츠",
@@ -614,7 +614,7 @@
   {
    "kw": "김연경",
    "first": "05:56",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -17779,35 +17779,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdlQiCpG5Fobc7B2Q3v1EvackeMW867JV4nRwwlNhmU3CsN5O2wd0HoJqS3BU"
   },
-  "티비": {
-   "why": "2026년형 가성비 TV로 가격별 최적의 선택지 가이드를 소개했대요.",
-   "topic": "2026년형 가성비 TV 추천",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern flat screen tv"
-   },
-   "story": "2026년형 가성비 TV 추천과 가격별 최적의 선택지 가이드가 소개됐어요. 다양한 가전 정보와 함께 관련 내용이 관심을 끌고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "imgt": 1,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5202/5378333486_d97bc41ecb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3ce1c28-342a-4f50-bcd6-52c67485a2f7/thumb/?format=json",
-    "by": "David Wellbeloved",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35339157@N00/5378333486"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
-  },
   "바르셀로나 대 레알 소시에다드": {
    "why": "52경기 연속 무승부가 없어서 유럽 5대 리그 신기록을 경신했대요.",
    "topic": "바르셀로나 무승부 신기록",
@@ -17866,6 +17837,64 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ"
   },
+  "프리미어리그 순위": {
+   "why": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요.",
+   "topic": "프리미어리그 순위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league trophy"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/16/rcv.YNA.20261205.PRU20261205177001009_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612161548011",
+   "story": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요. 맨시티가 선두 아스널을 바짝 추격하고 있고 리버풀은 3위권에 진입했어요. 아스널과 맨체스터 유나이티드의 빅매치 등 16라운드 경기가 이어질 예정이에요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/105/262764558_86b520177e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/02f929ac-fde2-4741-9bf8-a1871a56d9cb/thumb/?format=json",
+    "by": "edwin.11",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/97681386@N00/262764558"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQfB5jWKRMXyLFvEduEJpsGK7cSzvQTNWsZmRoxBcnPP0h8cA6fE1DAvyXdug"
+  },
+  "티비": {
+   "why": "2026년형 가성비 TV로 가격별 최적의 선택지 가이드를 소개했대요.",
+   "topic": "2026년형 가성비 TV 추천",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern flat screen tv"
+   },
+   "story": "2026년형 가성비 TV 추천과 가격별 최적의 선택지 가이드가 소개됐어요. 다양한 가전 정보와 함께 관련 내용이 관심을 끌고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "imgt": 1,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5202/5378333486_d97bc41ecb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3ce1c28-342a-4f50-bcd6-52c67485a2f7/thumb/?format=json",
+    "by": "David Wellbeloved",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35339157@N00/5378333486"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
+  },
   "김연경": {
    "why": "여자배구 샐러리캡 축소에 쓴소리를 남겼대요.",
    "topic": "김연경 여자배구 샐러리캡 쓴소리",
@@ -17923,35 +17952,6 @@
     "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
-  },
-  "프리미어리그 순위": {
-   "why": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요.",
-   "topic": "프리미어리그 순위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english premier league trophy"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/16/rcv.YNA.20261205.PRU20261205177001009_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612161548011",
-   "story": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요. 맨시티가 선두 아스널을 바짝 추격하고 있고 리버풀은 3위권에 진입했어요. 아스널과 맨체스터 유나이티드의 빅매치 등 16라운드 경기가 이어질 예정이에요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/105/262764558_86b520177e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/02f929ac-fde2-4741-9bf8-a1871a56d9cb/thumb/?format=json",
-    "by": "edwin.11",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/97681386@N00/262764558"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQfB5jWKRMXyLFvEduEJpsGK7cSzvQTNWsZmRoxBcnPP0h8cA6fE1DAvyXdug"
   }
  },
  "recent": [
@@ -23062,7 +23062,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmpQGsRz0c480E2at5cyrTC_6NS7Uc7-emyr8monkaSlpY6llzif6qp2bUSpk"
     }
    ],
-   "at": "2026-12-20 06:16",
+   "at": "2026-12-20 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28149,7 +28149,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFJybm_PVPIWI1tOxn5AxkFKQqt__yZBgYRYPdKCU72w0ITBGc0JYtVBzEwhg"
     }
    ],
-   "at": "2026-12-20 06:16",
+   "at": "2026-12-20 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28189,7 +28189,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
     }
    ],
-   "at": "2026-12-20 06:16",
+   "at": "2026-12-20 06:31",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -28295,7 +28295,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE8FrMu_1G44lXDbr_k4YP9IF_N_hpifs0-KuqzXbgtjmKClp_QEWkM6hKGTU"
     }
    ],
-   "at": "2026-12-20 06:16",
+   "at": "2026-12-20 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28347,7 +28347,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb6FiW-jjKtDbDKfOKwJtXDhOan30iFgNFBPhBKldVhoBRcZ9Z-vZqZfqF19Q"
     }
    ],
-   "at": "2026-12-20 06:16",
+   "at": "2026-12-20 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28367,19 +28367,19 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAS1kl7gl9fs2B5HNF6fhzQzRqF6eacJmQf7PklTA0J4jPILe91q54eykwBjA"
     },
     {
-     "t": "[PL STAR] '팀 득점의 46%를 혼자 책임졌다!' 최근 5경기 6골 '미친 괴물' 홀란드, 헐 시티전 멀티골로 전 구단 상대 득점 대기록 작성",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701055",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVMc-jnogNNxwxd_Yto3XoVDSA9qDh-gEFKhc9DfL7FbaZEdxejfGzLrLOCU"
+     "t": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
+     "u": "https://m.dongqiudi.com/ko/lineups/54483778",
+     "s": "懂球帝",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2HzMib7QxR2QXziWw6Qk9GauGi2snNzyEI_O6-GSmS3A80EcEpzPORQ0yJ2g"
     }
    ],
-   "at": "2026-12-20 06:16",
+   "at": "2026-12-20 06:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 06:16",
+ "updated": "2026-12-20 06:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28458,10 +28458,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAS1kl7gl9fs2B5HNF6fhzQzRqF6eacJmQf7PklTA0J4jPILe91q54eykwBjA"
     },
     {
-     "t": "[PL STAR] '팀 득점의 46%를 혼자 책임졌다!' 최근 5경기 6골 '미친 괴물' 홀란드, 헐 시티전 멀티골로 전 구단 상대 득점 대기록 작성",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701055",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVMc-jnogNNxwxd_Yto3XoVDSA9qDh-gEFKhc9DfL7FbaZEdxejfGzLrLOCU"
+     "t": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
+     "u": "https://m.dongqiudi.com/ko/lineups/54483778",
+     "s": "懂球帝",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2HzMib7QxR2QXziWw6Qk9GauGi2snNzyEI_O6-GSmS3A80EcEpzPORQ0yJ2g"
     }
    ],
    "mark": "same",
