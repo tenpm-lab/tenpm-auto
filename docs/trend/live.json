@@ -2549,7 +2549,7 @@
   {
    "kw": "칼 루이스",
    "first": "14:46",
-   "last": "15:46",
+   "last": "15:47",
    "best": 1,
    "news": [
     {
@@ -2577,7 +2577,7 @@
   {
    "kw": "테라 노스",
    "first": "14:46",
-   "last": "15:46",
+   "last": "15:47",
    "best": 2,
    "news": [
     {
@@ -2607,7 +2607,7 @@
   {
    "kw": "임영웅",
    "first": "14:46",
-   "last": "15:46",
+   "last": "15:47",
    "best": 3,
    "news": [
     {
@@ -2693,7 +2693,7 @@
   {
    "kw": "부산 kcc 대 울산 현대모비스",
    "first": "15:01",
-   "last": "15:46",
+   "last": "15:47",
    "best": 1,
    "news": [
     {
@@ -2749,7 +2749,7 @@
   {
    "kw": "오은영",
    "first": "15:16",
-   "last": "15:46",
+   "last": "15:47",
    "best": 1,
    "news": [
     {
@@ -2777,7 +2777,7 @@
   {
    "kw": "다크 웹",
    "first": "15:16",
-   "last": "15:46",
+   "last": "15:47",
    "best": 3,
    "news": [
     {
@@ -2806,8 +2806,8 @@
   },
   {
    "kw": "헌법재판소",
-   "first": "15:46",
-   "last": "15:46",
+   "first": "15:47",
+   "last": "15:47",
    "best": 1,
    "news": [
     {
@@ -2829,15 +2829,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRdst7kI3dX0HBZU1BBYsNEiuewaKjLSLgWj8GKipGWf5aaoL_TsGDah9IpnI"
     }
    ],
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
+   "sec": "정치",
+   "sec2": []
   },
   {
    "kw": "양산 도시철도",
-   "first": "15:46",
-   "last": "15:46",
+   "first": "15:47",
+   "last": "15:47",
    "best": 2,
    "news": [
     {
@@ -2859,15 +2857,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7hjhvJt6Xnn6sIadASPmoa-T-nkAwkP83V4xOYk21-tJgjdpFwzxgeW5Psto"
     }
    ],
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ]
+   "sec": "사회",
+   "sec2": []
   },
   {
    "kw": "두산 베어스",
-   "first": "15:46",
-   "last": "15:46",
+   "first": "15:47",
+   "last": "15:47",
    "best": 3,
    "news": [
     {
@@ -19428,6 +19424,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIcEhJYDy2xZBSQd82NK_nJNAWmDjoqE4z_GADl9AMc5IK7HQsTscvjcXfuxk"
   },
+  "부산 kcc 대 울산 현대모비스": {
+   "why": "KCC와 현대모비스의 농구 경기가 열렸대요.",
+   "topic": "KCC 현대모비스 농구 경기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball game match"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/MYYTAOJWGA4WGNZTHAZDEYTFMY.jpg?auth=ada9c32b21946f482d4c9cf6279ce4c83c77acf78b95ec620302cfe5952a46a5&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/sports/sports_photo/2026/12/19/GIYTSYRTGFRTAZLEHAYTCNJUGE/",
+   "story": "2026년 12월 19일 부산 사직체육관에서 부산 KCC와 울산 현대모비스의 2026-2027 프로농구 정규리그 경기가 열렸대요. 베즐리가 합류한 현대모비스와 롱, 킹이 활약하는 KCC의 경기가 화제가 되었어요. 서명진의 부드러운 플레이와 김승우의 돌파 장면이 전해졌어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
+    "by": "Marianne O'Leary",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0PfJu6OEHeo4nqc4A9YZGQZA93sLL_uCgFFna9gICulfasmlg2pjwi7-uvY0"
+  },
   "두산 베어스": {
    "why": "내부 FA 잔류를 매듭짓기 위해 이번 주 내로 만나 타결을 노력하고 있대요.",
    "topic": "두산 베어스 FA 잔류 과제",
@@ -19444,7 +19469,7 @@
    "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/09/23/134728007.1.jpg",
    "imgs": "스포츠동아",
    "imgu": "https://sports.donga.com/sports/article/all/20261215/135202884/1",
-   "story": "프로야구 두산 베어스가 프랜차이즈 외야수 정수빈과 FA 계약을 맺었어요. 계약 기간 4년에 최대 44억 원 규모예요. 정수빈은 은퇴까지 팀에 남겠다는 의지를 밝혔대요.",
+   "story": "프로야구 두산 베어스가 프랜차이즈 외야수 정수빈과 자유계약선수 계약을 맺었어요. 정수빈은 4년 최대 44억 원에 재계약하며 팀에 잔류했어요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
@@ -19457,27 +19482,26 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRMDD7K21qHWBJ9s_SR2wD5raAqM8mIT73cpywSPchn5gyRz4UbI_O8TyMTwJU"
   },
-  "칼 루이스": {
-   "why": "육상 전설 칼 루이스가 IOC의 올림픽 무상금 원칙은 한심하고 시대착오적이라고 지적했대요.",
-   "topic": "칼 루이스 올림픽 상금 비판",
+  "양산 도시철도": {
+   "why": "양산시가 도시철도 개통에 맞춰 사송신도시 시내버스 노선을 개편한대요.",
+   "topic": "양산 도시철도 개통 버스 개편",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "Carl Lewis"
+    "t": "thing",
+    "q": "city bus station"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121901002319700243271.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01918806645680160&mediaCodeNo=257",
-   "story": "올림픽 금메달 9개를 딴 육상 전설 칼 루이스가 국제올림픽위원회의 무상금 원칙을 비판했어요. 메달리스트에게 상금을 주지 않는 조치는 한심하고 시대착오적이라고 지적했답니다.",
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218100700052_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218100700052",
+   "story": "양산시가 오는 31일 양산도시철도 개통에 맞춰 사송신도시 시내버스 노선을 개편해요. 사송신도시를 지나는 5개 노선이 사송 1·2·3차와 내송역·사송역을 모두 경유하도록 바뀔 예정이에요.",
    "sd": "2026-12-19",
    "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC82PlC3K_2v9nKgswjVA1AfhtuIxJNLEGOYGO8xJrCFtcUGHWlDHCI8R6hlk"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvnWFUXHwd04zItDEkpdsSdmZXJ-8e6_i0YeRUl39ryVLbzFX5Hzl7ISts10Q"
   },
   "양산 도시철도": {
    "why": "양산시가 도시철도 개통에 맞춰 사송신도시 시내버스 노선을 개편한다고 밝혔대요.",
@@ -19623,37 +19647,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp4lvTrby20FtfRzCf-6vJTw_UwTUByGtRYQ7UcTM5EpjKNmh8AC018JS9P08"
   },
-  "헌법재판소": {
-   "why": "김상환 헌재소장이 탄핵소추 방지책을 묻는 고교생에게 답변할 수 없는 상황이라고 말했대요.",
-   "topic": "김상환 헌재소장 고교생 질문 답변",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "constitutional court building"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121903640001300_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612191410001",
-   "story": "김상환 헌법재판소장이 19일 중·고등학생들과 만났어요. 무분별한 탄핵소추 방지책을 묻는 고교생의 질문에 답변할 수 없는 상황이라고 말했대요. 다수결 원칙의 한계에 관한 질문에는 헌법이 기본권 침해를 막을 장치를 마련해놓고 있다고 설명했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
-    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
-    "by": "Bobbyshabangu",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4iK1jlrFBThGCKAyiSrF5FgMQlz_2b1NxyXnMRd2y4uMRHILU5JW3BQPew2Y"
-  },
   "테라 노스": {
    "why": "엘리자베스 홈스가 유죄판결 취소를 신청했대요.",
    "topic": "테라노스 홈스 유죄 취소 신청",
@@ -19684,6 +19677,110 @@
     "src": "https://www.flickr.com/photos/141290938@N03/26682691294"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7MgetHsm1sX5JWQ7ZWewT2gRvvxrqCMRqUg9LjohhYAauexdlM3AGqS2Rb1c"
+  },
+  "다크 웹": {
+   "why": "다크웹에 국내 대형 이커머스 S사 관련 대량 개인정보 판매 게시물이 올라왔대요.",
+   "topic": "다크웹 개인정보 판매",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "dark web data leak"
+   },
+   "img": "https://cdn.dailysecu.com/news/photo/202612/210333_211455_2633.jpg",
+   "imgs": "데일리시큐",
+   "imgu": "https://www.dailysecu.com/news/articleView.html?idxno=210333",
+   "story": "다크웹 해킹 포럼에 국내 대형 이커머스 S사의 고객 정보와 주문·결제 내역 등 대량의 데이터가 올라왔대요. 롯데글로벌로지스 배송정보가 판매된다는 주장도 나왔어요. 회사는 자체 조사 결과 허위 자료라고 밝혔지만 진위 확인이 필요해요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2OvW0bo4EGF5wsj3oxXm_1cBgKxf5D2qV_yKEq_cQ5UbydBvVczKw3g-RNs8"
+  },
+  "오은영": {
+   "why": "운동을 싫어하는데도 19kg을 감량하고 확 달라진 비주얼을 보여줬대요.",
+   "topic": "오은영 19kg 감량 성공",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "diet weight loss success"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121911141689578_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578",
+   "story": "정신건강의학과 전문의 오은영 박사가 19kg 감량에 성공해 눈길을 끌었어요. 유튜브 채널 '오은영의 버킷리스트' 영상에서 확 달라진 비주얼이 공개됐어요. 배우 김성은이 오 박사와 만나 크게 감탄하기도 했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8020/7105779617_9338302015_b.jpg",
+    "s": "https://api.openverse.org/v1/images/32ad3a0b-1896-401a-8e45-8581e47ccfc4/thumb/?format=json",
+    "by": "Eva Rinaldi Celebrity Photographer",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/58820009@N05/7105779617"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0kRhgMwMZUzMwW2yMdUKANChd4gTWNm8EI5SkRkJogH6QBpt2w6z4uW79cZE"
+  },
+  "칼 루이스": {
+   "why": "육상 전설 칼 루이스가 IOC의 올림픽 무상금 원칙은 한심하고 시대착오적이라고 지적했대요.",
+   "topic": "칼 루이스 올림픽 상금 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Carl Lewis"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121901002319700243271.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01918806645680160&mediaCodeNo=257",
+   "story": "올림픽 금메달 9개를 딴 육상 전설 칼 루이스가 국제올림픽위원회의 무상금 원칙을 비판했어요. 메달리스트에게 상금을 주지 않는 조치는 한심하고 시대착오적이라고 지적했답니다.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC82PlC3K_2v9nKgswjVA1AfhtuIxJNLEGOYGO8xJrCFtcUGHWlDHCI8R6hlk"
+  },
+  "헌법재판소": {
+   "why": "김상환 헌재소장이 고교생의 탄핵소추 방지책 질문에 답변할 수 없다고 했대요.",
+   "topic": "김상환 헌재소장 학생 질문 답변",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "constitutional court building"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261219.PYH2026121903640001300_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612191410001",
+   "story": "김상환 헌법재판소장이 고교생들의 무분별한 탄핵소추 방지책 관련 질문에 답변을 피했어요. 19일 헌재에서 열린 청소년 토크콘서트에서 학생들의 질문을 받았으나 즉답을 하지 않았어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
+    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
+    "by": "Bobbyshabangu",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4iK1jlrFBThGCKAyiSrF5FgMQlz_2b1NxyXnMRd2y4uMRHILU5JW3BQPew2Y"
   }
  },
  "recent": [
@@ -20413,7 +20510,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9yLUIWXSIwlmHewb057JbuJHDtVqiDEAMe2jzf8qAkjNwmW1lo6JPPklQJnY"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -20441,7 +20538,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUiBl2DmSZhVq-xoeHtR8y9X2WpFmy58NRk8Gl2uxVWMV0cakXAFt_MiuvZPk"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29893,7 +29990,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSg2btKFBt6r7saOQYRcv33h0mNWBUnEZkoBSgCMpnSZXY8PqyvrbfQYNWPg4"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29919,7 +30016,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8nCpk1_SylUbn68a2b969Jh0BFuh2RqudsHaU47MsZn2hNt3pv1FLqyThiKY"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29999,7 +30096,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn3JWGrczK_QqW0JVcztY3yf1-WXU3n_gMYXwq4d5PGHlyoFcC1Si3iGLSC6E"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30051,7 +30148,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7tZJfW-vdP-_9Q6qdVsOQCAKZXmG9eW3mo-tOkqnImb0KKs8EmsBRj-MV8TM"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "생활",
    "sec2": []
   },
@@ -30077,7 +30174,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-rpqkYup-_4bu5O-bznuBrzSbBRTQ4w4lc0oO7bCRCFeOyrHose6D24FAt9I"
     }
    ],
-   "at": "2026-12-19 15:46",
+   "at": "2026-12-19 15:47",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -30105,11 +30202,9 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRdst7kI3dX0HBZU1BBYsNEiuewaKjLSLgWj8GKipGWf5aaoL_TsGDah9IpnI"
     }
    ],
-   "at": "2026-12-19 15:46",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
+   "at": "2026-12-19 15:47",
+   "sec": "정치",
+   "sec2": []
   },
   {
    "kw": "양산 도시철도",
@@ -30133,15 +30228,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7hjhvJt6Xnn6sIadASPmoa-T-nkAwkP83V4xOYk21-tJgjdpFwzxgeW5Psto"
     }
    ],
-   "at": "2026-12-19 15:46",
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ]
+   "at": "2026-12-19 15:47",
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 15:46",
+ "updated": "2026-12-19 15:47",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30172,10 +30265,8 @@
    ],
    "mark": "new",
    "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
+   "sec": "정치",
+   "sec2": []
   },
   {
    "kw": "양산 도시철도",
@@ -30202,10 +30293,8 @@
    ],
    "mark": "new",
    "d": 0,
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ]
+   "sec": "사회",
+   "sec2": []
   },
   {
    "kw": "두산 베어스",
