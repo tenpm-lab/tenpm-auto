@@ -3523,7 +3523,7 @@
   {
    "kw": "브렌트퍼드 대 뉴캐슬",
    "first": "21:46",
-   "last": "21:58",
+   "last": "22:01",
    "best": 1,
    "news": [
     {
@@ -3539,10 +3539,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfaCon_IUVoMfX2J4AjLZ_e6r6V96a0DeXo8OV7ttPq7JFpLwwsXvsUrwpZyg"
     },
     {
-     "t": "[오피셜] 韓 축구 희소식! ‘유일한 프리미어리거’ 김지수, 뉴캐슬전 교체 명단 포함",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102526",
-     "s": "포포투",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwOmvCeiM7tiVmFgA6ty1flDkLgFvpf0jPsKJYOcfHO8krLiLwMfolk0ROv2Y"
+     "t": "프리미어 리그 브렌트포드 대 뉴캐슬 경기 예측",
+     "u": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-brentford-vs-newcastle-tai-premier-league-1819632.ldo",
+     "s": "Laodong.vn",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSDsbDs9I6E1-nuJQEbpLpOQtnjsCOd9_HEZlZnVmIQzeNR6Q4XZDB_O_b9Eg"
     }
    ],
    "sec": "스포츠",
@@ -3551,7 +3551,7 @@
   {
    "kw": "띠",
    "first": "21:46",
-   "last": "21:58",
+   "last": "22:01",
    "best": 2,
    "news": [
     {
@@ -3579,7 +3579,7 @@
   {
    "kw": "내일 날씨",
    "first": "21:58",
-   "last": "21:58",
+   "last": "22:01",
    "best": 1,
    "news": [
     {
@@ -3609,7 +3609,7 @@
   {
    "kw": "소득세",
    "first": "21:58",
-   "last": "21:58",
+   "last": "22:01",
    "best": 2,
    "news": [
     {
@@ -3639,7 +3639,7 @@
   {
    "kw": "중동호흡기증후군",
    "first": "21:58",
-   "last": "21:58",
+   "last": "22:01",
    "best": 5,
    "news": [
     {
@@ -20667,37 +20667,6 @@
    "sd": "2026-12-19",
    "st": 0
   },
-  "소득세": {
-   "why": "프리랜서와 노인 등을 위한 종합소득세 예약신고가 도입된대요.",
-   "topic": "종합소득세 사전예약 도입",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tax return document"
-   },
-   "img": "https://webzine.kacta.or.kr/image/logo/snslogo_20240325041541.png",
-   "imgs": "세무사신문",
-   "imgu": "https://webzine.kacta.or.kr/news/articleView.html?idxno=26593",
-   "story": "내년 5월부터 프리랜서와 65세 이상 연금소득자 등을 위한 종합소득세 예약신고 제도가 도입된대요. 사전에 신고를 예약해 두면 변동 사항이 없을 경우 법정 신고 기간에 추가로 신고하는 불편이 없어진대요. 이 제도를 통해 150만 명 이상이 혜택을 받을 전망이래요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8069/8194658323_44342ddc6b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/58a08357-f7e0-4a96-bfed-5da5443765d6/thumb/?format=json",
-    "by": "ccPixs.com",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGqLLVBQU0CAS6AwOl4NV-INRgR5OLsJWb_u7Mh6UNDA0ixCIm7VSBWU8KbJg"
-  },
   "중동호흡기증후군": {
    "why": "중국에서 11년 만에 메르스가 발생해 확진자 중 1명이 사망했대요.",
    "topic": "중국 메르스 발생",
@@ -20728,6 +20697,37 @@
     "src": "https://www.flickr.com/photos/70994841@N07/49371515558"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCeI59XRFhe-5YkJOndblMN11Y-GtOYQTMl0UB881gQ4dUXffgczPJJ89nQ4"
+  },
+  "소득세": {
+   "why": "프리랜서와 노인 등을 위한 종합소득세 예약신고가 도입된대요.",
+   "topic": "종합소득세 사전예약 도입",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tax return document"
+   },
+   "img": "https://webzine.kacta.or.kr/image/logo/snslogo_20240325041541.png",
+   "imgs": "세무사신문",
+   "imgu": "https://webzine.kacta.or.kr/news/articleView.html?idxno=26593",
+   "story": "내년 5월부터 프리랜서와 65세 이상 연금소득자 등을 위한 종합소득세 예약신고 제도가 도입된대요. 사전에 신고를 예약해 두면 변동 사항이 없을 경우 법정 신고 기간에 추가로 신고하는 불편이 없어진대요. 이 제도를 통해 150만 명 이상이 혜택을 받을 전망이래요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8069/8194658323_44342ddc6b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/58a08357-f7e0-4a96-bfed-5da5443765d6/thumb/?format=json",
+    "by": "ccPixs.com",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGqLLVBQU0CAS6AwOl4NV-INRgR5OLsJWb_u7Mh6UNDA0ixCIm7VSBWU8KbJg"
   }
  },
  "recent": [
@@ -31146,13 +31146,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfaCon_IUVoMfX2J4AjLZ_e6r6V96a0DeXo8OV7ttPq7JFpLwwsXvsUrwpZyg"
     },
     {
-     "t": "[오피셜] 韓 축구 희소식! ‘유일한 프리미어리거’ 김지수, 뉴캐슬전 교체 명단 포함",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102526",
-     "s": "포포투",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwOmvCeiM7tiVmFgA6ty1flDkLgFvpf0jPsKJYOcfHO8krLiLwMfolk0ROv2Y"
+     "t": "프리미어 리그 브렌트포드 대 뉴캐슬 경기 예측",
+     "u": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-brentford-vs-newcastle-tai-premier-league-1819632.ldo",
+     "s": "Laodong.vn",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSDsbDs9I6E1-nuJQEbpLpOQtnjsCOd9_HEZlZnVmIQzeNR6Q4XZDB_O_b9Eg"
     }
    ],
-   "at": "2026-12-19 21:58",
+   "at": "2026-12-19 22:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31178,7 +31178,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM8vI0mcSyMm4sHEqxtR6C1LLs45a7FJLoN1RF_CjX59iwW7a262QDZ5hfxxQ"
     }
    ],
-   "at": "2026-12-19 21:58",
+   "at": "2026-12-19 22:01",
    "sec": "생활",
    "sec2": []
   },
@@ -31204,7 +31204,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYtuwtpjV86WeNSxim5M20BM1uG_wghEQ9tadWWMYbM_8Vz7_ND_MgHZ6naXY"
     }
    ],
-   "at": "2026-12-19 21:58",
+   "at": "2026-12-19 22:01",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31232,7 +31232,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLSr6f2266nSp1H36Xf_eMtTxCNUnOz0WzAhMYWBvY8651uYEPgtwnAraEmRM"
     }
    ],
-   "at": "2026-12-19 21:58",
+   "at": "2026-12-19 22:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -31260,7 +31260,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp8XNNiq6BycIEl5pjphD_R6R2padQqfTYxYwk4PuP5JuqdrmeoD1np_u5XH0"
     }
    ],
-   "at": "2026-12-19 21:58",
+   "at": "2026-12-19 22:01",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -31268,7 +31268,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-19 21:58",
+ "updated": "2026-12-19 22:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31297,7 +31297,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYtuwtpjV86WeNSxim5M20BM1uG_wghEQ9tadWWMYbM_8Vz7_ND_MgHZ6naXY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": [
@@ -31327,7 +31327,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLSr6f2266nSp1H36Xf_eMtTxCNUnOz0WzAhMYWBvY8651uYEPgtwnAraEmRM"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -31351,14 +31351,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfaCon_IUVoMfX2J4AjLZ_e6r6V96a0DeXo8OV7ttPq7JFpLwwsXvsUrwpZyg"
     },
     {
-     "t": "[오피셜] 韓 축구 희소식! ‘유일한 프리미어리거’ 김지수, 뉴캐슬전 교체 명단 포함",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102526",
-     "s": "포포투",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwOmvCeiM7tiVmFgA6ty1flDkLgFvpf0jPsKJYOcfHO8krLiLwMfolk0ROv2Y"
+     "t": "프리미어 리그 브렌트포드 대 뉴캐슬 경기 예측",
+     "u": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-tran-brentford-vs-newcastle-tai-premier-league-1819632.ldo",
+     "s": "Laodong.vn",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSDsbDs9I6E1-nuJQEbpLpOQtnjsCOd9_HEZlZnVmIQzeNR6Q4XZDB_O_b9Eg"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31385,8 +31385,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM8vI0mcSyMm4sHEqxtR6C1LLs45a7FJLoN1RF_CjX59iwW7a262QDZ5hfxxQ"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -31413,7 +31413,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp8XNNiq6BycIEl5pjphD_R6R2padQqfTYxYwk4PuP5JuqdrmeoD1np_u5XH0"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -31443,8 +31443,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2wTY7gcdBteHydaNeGBxYbLtybOOB83KVATP_8E8yP4ZCUWz7d43nu5g-Uck"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -31471,8 +31471,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIEMOuc3aX82A65EH2YhwSIskwJIRL8Ui2ENtwAua1L0NJUkzXSRnQin5kWjI"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -31501,8 +31501,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCcJkHojETuxmBFtjTHgOo-0ou8UNCf9H9btaJ6c9CkXooktut9JAmeg3Eipc"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31531,8 +31531,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ401FIf9eOjr0QFhzy957YXSpSlfJp7iu9BXT9NnHucRi2TgvdBqJRIrxOwzo"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31559,8 +31559,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtXECLLJ75x3PpIJNPLfFGpuyW1H_dwuDiv28nT_iufQPJ6b5zvdwMukqKmF8"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
