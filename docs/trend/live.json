@@ -4,7 +4,7 @@
   {
    "kw": "국가교육위원회",
    "first": "00:01",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "아옳이",
    "first": "00:01",
-   "last": "02:01",
+   "last": "02:16",
    "best": 2,
    "news": [
     {
@@ -230,7 +230,7 @@
   {
    "kw": "이영애",
    "first": "00:31",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -258,7 +258,7 @@
   {
    "kw": "듄: 파트 3",
    "first": "00:31",
-   "last": "02:01",
+   "last": "02:16",
    "best": 2,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "엄지성",
    "first": "00:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -314,7 +314,7 @@
   {
    "kw": "남현희",
    "first": "00:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -17367,37 +17367,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=73775554"
    }
   },
-  "남현희": {
-   "why": "남현희 집 앞에서 애원했던 전청조의 발언들이 다시 조명되고 있대요.",
-   "topic": "남현희 언급 전청조 사기 재조명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police investigation"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=686,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121708190852210_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
-   "story": "사기 혐의로 징역 13년을 선고받은 전청조의 과거 발언과 체포 순간이 다시 조명되고 있어요. 재벌가 혼외자 사칭 등 부녀의 사기극 수법이 회자되고 있대요. 남현희는 딸의 우승 트로피 소식도 전해졌어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
-    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
-    "by": "KOMUnews",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrOWgibtJXP70P75SaSS758WMqkvFu4U-O1qAS3uM9Crrv0kxfpAyQKvxNaMc"
-  },
   "듄: 파트 3": {
    "why": "연말을 겨냥한 수작인 듄스데이 개막이 알려졌대요.",
    "topic": "듄스데이 개막",
@@ -17485,6 +17454,59 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpVOmwFsOQU_xgrXLld_GR5j_cWLgff7ihN60e7EbNOn-AEOfgKC2OOThFihM"
   },
+  "국가교육위원회": {
+   "why": "국가교육발전계획 시안서에서 한자 병기를 배제하는 것으로 가닥을 잡았대요.",
+   "topic": "국가교육위원회 한자 병기 배제",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "textbook chinese characters"
+   },
+   "img": "https://ojsfile.ohmynews.com/BIG_IMG_FILE/2026/1021/IE003687486_BIG.jpg",
+   "imgs": "OhmyNews",
+   "imgu": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295576",
+   "story": "국가교육위원회가 2028~2037 국가교육발전계획 시안에서 초등 교과서 한자 병기와 교원 정치기본권 보장 등을 담지 않기로 잠정 결정했어요. 사교육 논란 등을 의식해 쟁점을 대거 제외한 것으로 전해졌어요. 앞으로 최종 시안 확정 과정에서 어떤 보완책이 나올지 주목돼요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6wilmcRc_SObQcAMQbgqsIIWDZa5zd92av7r_mquUm7RK5Wh3RRuakbCzN88",
+   "ft": 1
+  },
+  "남현희": {
+   "why": "남현희 집 앞에서 애원했던 전청조의 발언들이 다시 조명되고 있대요.",
+   "topic": "남현희 언급 전청조 사기 재조명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police investigation"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=686,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121708190852210_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
+   "story": "사기 혐의로 징역 13년을 선고받은 전청조의 과거 발언과 체포 순간이 다시 조명되고 있어요. 재벌가 혼외자 사칭 등 부녀의 사기극 수법이 회자되고 있대요. 남현희는 딸의 우승 트로피 소식도 전해졌어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
+    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
+    "by": "KOMUnews",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrOWgibtJXP70P75SaSS758WMqkvFu4U-O1qAS3uM9Crrv0kxfpAyQKvxNaMc"
+  },
   "엄지성": {
    "why": "스완지시티 엄지성 선수가 2경기 연속으로 득점포를 가동하며 시즌 6호골을 신고했대요.",
    "topic": "엄지성 시즌 6호골",
@@ -17513,28 +17535,6 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/40837632@N05/3852456762"
    }
-  },
-  "국가교육위원회": {
-   "why": "국가교육발전계획 시안서에서 한자 병기를 배제하는 것으로 가닥을 잡았대요.",
-   "topic": "국가교육위원회 한자 병기 배제",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "textbook chinese characters"
-   },
-   "img": "https://ojsfile.ohmynews.com/BIG_IMG_FILE/2026/1021/IE003687486_BIG.jpg",
-   "imgs": "OhmyNews",
-   "imgu": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295576",
-   "story": "국가교육위원회가 2028~2037 국가교육발전계획 시안에서 초등 교과서 한자 병기와 교원 정치기본권 보장 등을 담지 않기로 잠정 결정했어요. 사교육 논란 등을 의식해 쟁점을 대거 제외한 것으로 전해졌어요. 앞으로 최종 시안 확정 과정에서 어떤 보완책이 나올지 주목돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS6wilmcRc_SObQcAMQbgqsIIWDZa5zd92av7r_mquUm7RK5Wh3RRuakbCzN88",
-   "ft": 1
   }
  },
  "recent": [
@@ -20102,7 +20102,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbm5LbnoaQ_lL-AoxOJQvnaLrYiLSTQGeskrx6edEq1vqj2CdWAba3XXaUk-g"
     }
    ],
-   "at": "2026-12-20 02:01",
+   "at": "2026-12-20 02:16",
    "sec": "연예",
    "sec2": []
   },
@@ -20686,7 +20686,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHjPLU6EdYKjC9uWZ5bu5fVo1M5WQbMuU3fxG6LuxS550sT_pHbkU2t0hDVtM"
     }
    ],
-   "at": "2026-12-20 02:01",
+   "at": "2026-12-20 02:16",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -27794,7 +27794,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBXmvg2xzwo4ZCxeo-W2S_q4Vg5GvLfziEy3OvclLSSCUbefLY2UAk52XXyBk"
     }
    ],
-   "at": "2026-12-20 02:01",
+   "at": "2026-12-20 02:16",
    "sec": "생활",
    "sec2": []
   },
@@ -27820,7 +27820,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCvt_l0XyKK3LPC3WCQvv2XUTe9R1Zi6L9y5OfsmPzMY1w2rza-sMu8KCz2Lk"
     }
    ],
-   "at": "2026-12-20 02:01",
+   "at": "2026-12-20 02:16",
    "sec": "사회",
    "sec2": []
   },
@@ -27872,7 +27872,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTlqiy9Hi42OU5a9u6cWFHI1RJdsIJB3evTlzBPd6cZbmFXkC2ICwg3Jupiyc"
     }
    ],
-   "at": "2026-12-20 02:01",
+   "at": "2026-12-20 02:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27898,13 +27898,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjcMFBJalWYShPvxgy_vd1rxs3aRVpo6oWlU9nLJ89CxFTFt_QjFARdGecfWc"
     }
    ],
-   "at": "2026-12-20 02:01",
+   "at": "2026-12-20 02:16",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 02:01",
+ "updated": "2026-12-20 02:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -27912,7 +27912,7 @@
  "items": [
   {
    "kw": "남현희",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
@@ -27933,8 +27933,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHjPLU6EdYKjC9uWZ5bu5fVo1M5WQbMuU3fxG6LuxS550sT_pHbkU2t0hDVtM"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "연예"
@@ -27963,8 +27963,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjcMFBJalWYShPvxgy_vd1rxs3aRVpo6oWlU9nLJ89CxFTFt_QjFARdGecfWc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
