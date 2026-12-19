@@ -1523,7 +1523,7 @@
   {
    "kw": "김영란",
    "first": "10:47",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -1551,7 +1551,7 @@
   {
    "kw": "오타니 쇼헤이",
    "first": "10:47",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -1579,7 +1579,7 @@
   {
    "kw": "굿파트너",
    "first": "11:01",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -1607,7 +1607,7 @@
   {
    "kw": "강성형",
    "first": "11:01",
-   "last": "11:16",
+   "last": "11:31",
    "best": 4,
    "news": [
     {
@@ -1635,7 +1635,7 @@
   {
    "kw": "도널드 j. 트럼프",
    "first": "11:16",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -1657,13 +1657,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMzUrqO_kvombsTPYm3t7chHBh3H7-UzZGf76kQEzTRJ_jg1IRrGOQLwNljnE"
     }
    ],
-   "sec": "사회",
+   "sec": "정치",
    "sec2": []
   },
   {
    "kw": "영일만",
    "first": "11:16",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -1689,57 +1689,93 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "정하원",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\"",
+     "u": "https://www.newsis.com/view/NISX20261218_0003915702",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyXWw1zWpWdlC0q7Vcu2tAyjTg_J29YQCpWx2VrcuoUBxLhOOserxNmX-1DKc"
+    },
+    {
+     "t": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
+     "u": "https://www.chosun.com/sports/football/2026/12/18/MU4TANZYGMZTSY3FHBRTOYLGGU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9G8ckHlpszaRsi2ugVj93IicO5tWkijaCeTVcddVXuaVSkwB5_Gb95NDT5A"
+    },
+    {
+     "t": "'현지 단독' 韓 축구 또 일냈다! 2009년생 유망주 유럽 진출 가능성 제기...U-17 WC 주장 정하원, 미트윌란과 합의 도달",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025748",
+     "s": "SPOTV NEWS",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyeu3kwznTi0dxcQEe5I-WHzs6803vtDG4t0Q8jMGgZGx41m6QFVJHEZyNFp4"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "주한 미군",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "이 대통령, 트럼프 면전서 \"국방비 증액 중‥우리 스스로 방어\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10001741_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpdmldFGrLV04b1t636-iJkF_jyUcXBdLNXdJOfxNMNqgKarYM77F23U010fQ"
+    },
+    {
+     "t": "미 언론 “1기 때보다 노골적인 주한미군 철수 위협···북·미 회담 협상 카드 될 수도”",
+     "u": "https://www.khan.co.kr/article/202612191100011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTes4vBpMDMBJV4OnJtX-Kf0RdMUhzmXgJm-yjl25YZfKkRJCwBN5LMNzJbQFc"
+    },
+    {
+     "t": "트럼프 \"한국에 군사적으로 퍼주기…시정되지 않으면 미군 떠날 수도\"",
+     "u": "https://news.jtbc.co.kr/article/NB12333801",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNTunqOo_KGcxenGAwN0WszKLWGzEd5i1JYIyzx6neKvb6_B5jf6bqwAbATxs"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "이명박",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 3,
+   "news": [
+    {
+     "t": "MB, 국힘 전·현직 의원과 만찬 “대한민국 위기···이재명 정부 맞서 총공격 나서야”",
+     "u": "https://www.khan.co.kr/article/202612190752001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSajf3tSJjQ0EvdySh7RFzSMYJoBN9aTh2cOk1fEAfIGG3EDyryZ4msou6meMY"
+    },
+    {
+     "t": "MB, 오늘 오세훈·친이계 의원들과 만찬‥보수 통합 강조할 듯",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10001550_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpxDhzoVCaxBZMFc26QQW43-XQRhYHKhb0d9Y44tLVdmyNUtGX-TqUhEAA6Fk"
+    },
+    {
+     "t": "이명박, 장동혁 지도부에 “혼자 가면 안 돼…보수 다 단합해야”",
+     "u": "https://www.hani.co.kr/arti/politics/assembly/1292451.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-9NLldaWHvbj_7qySuTcvCJGf2c6-j1xT7o2oPb8cvzZ2S8XpdBDRhyr1cUI"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
   }
  ],
  "why": {
-  "뉴스1": {
-   "why": "AI 비서 각축장이 된 한국에서 업계 합의가 숙제로 떠올랐대요.",
-   "topic": "사람과 통화할 권리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "img": "https://flexible.img.hani.co.kr/flexible/normal/800/463/imgdb/original/2026/1213/20261213501338.webp",
-   "imgs": "한겨레",
-   "imgu": "https://www.hani.co.kr/arti/opinion/column/1291778.html",
-   "story": "AI 비서 경쟁이 치열해지면서 정부가 내년 1분기까지 AI 에이전트 종합대책을 마련하기로 했어요. 사업자별 이해관계와 보안 책임 조율이 숙제로 떠올랐대요. 앞으로 공통 기준이 어떻게 만들어질지 주목돼요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJQmDDnXX3HuH7YdJqKv2Sy15jljocxztVk-anQT6iyn8EwsdBgeggjPVRzGQ"
-  },
-  "12 월 14 일": {
-   "why": "캐시닥과 캐시워크에서 12월 14일 정답을 공개했대요.",
-   "topic": "12월 14일 용돈퀴즈 정답",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://cdn.gametoc.co.kr/news/photo/202612/113994_330219_21.jpg",
-   "imgs": "게임톡",
-   "imgu": "https://www.gametoc.co.kr/news/articleView.html?idxno=113994",
-   "story": "캐시닥과 캐시워크에서 12월 14일 용돈퀴즈와 돈버는퀴즈 정답을 공개했어요. 앱테크 이벤트 참여자들에게 정답 확인을 제공하고 있대요. 자세한 퀴즈 내용은 앱에서 확인할 수 있어요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRS5qielt9ySkqTAjxqilUAvp94lYkdYKRQLulLUmsuV5LX4wOsiEneGY5nlig"
-  },
-  "나솔사계": {
-   "why": "20기 영철부터 30기 상철까지 나솔사계에 출격했대요.",
-   "topic": "나솔사계 20기 출연",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121400139.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02056566645677864&mediaCodeNo=257",
-   "story": "20기 영호와 30기 상철 등 출연자들이 나솔사계에 새롭게 등장했어요. 오는 17일 방송되는 ENA·SBS플러스 프로그램에서는 충남 태안의 민박을 배경으로 이야기가 펼쳐질 예정이에요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtLA-uhAJK19d_S8jVvz2NROgVRVgJGKaPH01jIu1uDLMs0ORMLBk32iKcVUk"
-  },
   "서울주택도시개발공사": {
    "why": "SH 공공관리 첫 성과로 쌍문동 모아타운 2-5구역 조합이 출범했대요.",
    "topic": "SH 쌍문동 모아타운 조합 출범",
@@ -17744,108 +17780,6 @@
     "src": "https://www.flickr.com/photos/8363028@N08/3308190994"
    }
   },
-  "굿파트너": {
-   "why": "장나라가 권해효와 과거 악연을 드러냈대요.",
-   "topic": "굿파트너2 장나라 과거 악연",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://image.cine21.com/resize/cine21/article/2026/1211/111475_6b1b9215afa19[S1000,1000].jpg",
-   "imgs": "씨네21",
-   "imgu": "https://cine21.com/news/view/?mag_id=111475",
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyiGVH-rY9J_XX7Z5TQH2qHWmzXUMNrrwMNzuCE-DWu9iFC_kKG8O7HG_wciY",
-   "iqt": 1,
-   "story": "드라마 '굿파트너2'에서 장나라가 권해효와 15년 전 과거 악연을 드러냈어요. 420장의 증거를 무시당하며 권해효와 팽팽한 신경전을 벌였대요. 이날 방송은 시청률 14.2%를 기록했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "tv drama broadcast studio"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1967/43507476110_c292a34fa0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/df26c15d-5520-486d-90fb-4a67fb8a3863/thumb/?format=json",
-    "by": "Ken Lund",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/75683070@N00/43507476110"
-   }
-  },
-  "김영란": {
-   "why": "배우 김영란이 한 방송에서 남자 배우의 실명을 거론하며 험담해 갑론을박이 벌어졌대요.",
-   "topic": "김영란 남배우 저격 발언",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "television studio microphone"
-   },
-   "img": "https://img.seoul.co.kr//img/upload/2026/12/17/SSC_20261217141525.png.webp",
-   "imgs": "TWIG",
-   "imgu": "https://www.twig24.com/news/entertainments/2026/12/17/20261217500184",
-   "story": "배우 김영란이 유튜브 영상에서 한 남자 배우의 실명을 거론하며 험담해 갑론을박이 벌어졌대요. 김영란은 해당 배우를 향해 재수 없고 매력이 없다고 발언했어요. 이 방송에서 함께 출연한 이경진은 다른 반응을 보이기도 했대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2123/2322445722_5e09a21c4a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/97d2035e-1dfd-4d64-aa83-5f295768aa4c/thumb/?format=json",
-    "by": "William Hook",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/83542829@N00/2322445722"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4yxcUjWws0DuC4mlQ51-WdO5Tru6bDRg1dHaS8P8uiU6LqMBEvQhy8lNIEvs"
-  },
-  "강성형": {
-   "why": "사령탑이 충격의 셧아웃 패배에 냉정한 혹평을 남겼대요.",
-   "topic": "현대건설 강성형 감독 패배 혹평",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball coach match"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135229297.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261219/135229296/1",
-   "story": "현대건설이 IBK기업은행과의 경기에서 0대3으로 완패하며 2연패에 빠졌어요. 공격진의 부진과 범실이 이어졌대요. 강성형 감독은 역대급 경기력이라며 냉정한 혹평을 남겼어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2390/2058331576_4610dce3f2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1bd76de0-0daf-4687-a305-3a9e1c12e2c5/thumb/?format=json",
-    "by": "terren in Virginia",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8136496@N05/2058331576"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROXw-Fav-PiKVs1kwkVtPo5n-NzI2kLesN4KCFfjwfunIf3P0gKvI9XU7NxJk"
-  },
-  "도널드 j. 트럼프": {
-   "why": "트럼프 충성파 보강",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218039300009_03_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218039300009"
-  },
   "조갑제": {
    "why": "대법원장 탄핵을 규탄하는 대학생들의 공동 행동이 확산되고 있대요.",
    "topic": "대학가 대법원장 탄핵 규탄",
@@ -17908,6 +17842,180 @@
     "src": "https://www.flickr.com/photos/65193799@N00/215151711"
    }
   },
+  "설인아": {
+   "why": "무쇠소녀단3에서 독한 훈련 끝에 첫 쇼트트랙 계주를 완주했대요.",
+   "topic": "설인아 쇼트트랙 계주 완주",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "short track speed skating"
+   },
+   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/18/.cache/512/20261218500312.jpg?v=20261219101644",
+   "imgs": "브릿지경제",
+   "imgu": "https://www.viva100.com/article/20261218500315",
+   "story": "배우 설인아가 예능 프로그램에서 독한 훈련을 거쳐 첫 쇼트트랙 계주를 완주했어요. 훈련 중 코너링 난관에 눈물을 보이기도 했고, 멤버들과 함께 첫 2,000m 계주를 마쳤어요. 이번 방송에서는 첫 대회를 치른 멤버들의 모습이 공개됐어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Krylatskoe_Sport_Palace_during_2015_World_Short_Track_Speed_Skating_Championships.jpg",
+    "s": "https://api.openverse.org/v1/images/cec98fa8-9536-4636-be8f-e017ac4d4075/thumb/?format=json",
+    "by": "Oleg Bkhambri (Voltmetro)",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=38908093"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR18AZwusQBcJciEkGeOZ5SRuXnOIfb_rN8qhitKGflVZjgfUE9r43YpTxuEZU"
+  },
+  "도널드 j. 트럼프": {
+   "why": "도널드 트럼프 대통령이 백악관에 충성파 참모진을 보강했대요.",
+   "topic": "트럼프 충성파 참모 보강",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Donald Trump"
+   },
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218039300009_03_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218039300009",
+   "story": "도널드 트럼프 미국 대통령이 백악관 참모진을 충성파로 보강했어요. 마가 진영의 강성 인사로 꼽히는 정치 컨설턴트 캐럴라인 렌이 백악관 대통령 대외협력 보좌관으로 영입됐어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Daniel Torok",
+    "lic": "Public domain",
+    "src": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6v68Ep5xU9Ti2Lx8lllGJOGD911RnkZ-tuePYVJSyfd5I8j8YY8sTOVmoWSM"
+  },
+  "굿파트너": {
+   "why": "장나라가 권해효와 과거 악연을 드러냈대요.",
+   "topic": "굿파트너2 장나라 과거 악연",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "img": "https://image.cine21.com/resize/cine21/article/2026/1211/111475_6b1b9215afa19[S1000,1000].jpg",
+   "imgs": "씨네21",
+   "imgu": "https://cine21.com/news/view/?mag_id=111475",
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyiGVH-rY9J_XX7Z5TQH2qHWmzXUMNrrwMNzuCE-DWu9iFC_kKG8O7HG_wciY",
+   "iqt": 1,
+   "story": "드라마 '굿파트너2'에서 장나라가 권해효와 15년 전 과거 악연을 드러냈어요. 420장의 증거를 무시당하며 권해효와 팽팽한 신경전을 벌였대요. 이날 방송은 시청률 14.2%를 기록했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama broadcast studio"
+   },
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1967/43507476110_c292a34fa0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/df26c15d-5520-486d-90fb-4a67fb8a3863/thumb/?format=json",
+    "by": "Ken Lund",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/75683070@N00/43507476110"
+   }
+  },
+  "오타니 쇼헤이": {
+   "why": "베츠가 오타니 쇼헤이와 관련된 외로움에 대한 일화를 전했대요.",
+   "topic": "오타니 쇼헤이 베츠 일화",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium dugout"
+   },
+   "img": "https://img.mydaily.co.kr/photos/2026/10/17/2026101717554442371_x.jpg",
+   "imgs": "마이데일리",
+   "imgu": "https://www.mydaily.co.kr/page/view/2026121910184552488",
+   "story": "다저스 동료 무키 베츠가 오타니 쇼헤이와 관련된 외로움에 대한 일화를 전했대요. 세계적인 슈퍼스타인 오타니가 침묵할 때 먼저 다가간 사람이 거의 없었다고 해요. 한편 오타니의 일본 시절 유니폼이 경매에서 2억원에 낙찰되기도 했대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/231487081_f2950d7172_b.jpg",
+    "s": "https://api.openverse.org/v1/images/649aa0ec-d88c-401f-af38-94491fdf7d84/thumb/?format=json",
+    "by": "Paul L Dineen",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/21983356@N00/231487081"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeVe0DziKPhA4M-8eUNAloxhFczkAEBIq6yAMQgwpf7CaaTiGQTXyXzUOEneQ"
+  },
+  "김영란": {
+   "why": "배우 김영란이 한 방송에서 남자 배우의 실명을 거론하며 험담해 갑론을박이 벌어졌대요.",
+   "topic": "김영란 남배우 저격 발언",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "television studio microphone"
+   },
+   "img": "https://img.seoul.co.kr//img/upload/2026/12/17/SSC_20261217141525.png.webp",
+   "imgs": "TWIG",
+   "imgu": "https://www.twig24.com/news/entertainments/2026/12/17/20261217500184",
+   "story": "배우 김영란이 유튜브 영상에서 한 남자 배우의 실명을 거론하며 험담해 갑론을박이 벌어졌대요. 김영란은 해당 배우를 향해 재수 없고 매력이 없다고 발언했어요. 이 방송에서 함께 출연한 이경진은 다른 반응을 보이기도 했대요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2123/2322445722_5e09a21c4a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/97d2035e-1dfd-4d64-aa83-5f295768aa4c/thumb/?format=json",
+    "by": "William Hook",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/83542829@N00/2322445722"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4yxcUjWws0DuC4mlQ51-WdO5Tru6bDRg1dHaS8P8uiU6LqMBEvQhy8lNIEvs"
+  },
+  "강성형": {
+   "why": "사령탑이 충격의 셧아웃 패배에 냉정한 혹평을 남겼대요.",
+   "topic": "현대건설 강성형 감독 패배 혹평",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball coach match"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135229297.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20261219/135229296/1",
+   "story": "현대건설이 IBK기업은행과의 경기에서 0대3으로 완패하며 2연패에 빠졌어요. 공격진의 부진과 범실이 이어졌대요. 강성형 감독은 역대급 경기력이라며 냉정한 혹평을 남겼어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2390/2058331576_4610dce3f2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1bd76de0-0daf-4687-a305-3a9e1c12e2c5/thumb/?format=json",
+    "by": "terren in Virginia",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8136496@N05/2058331576"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROXw-Fav-PiKVs1kwkVtPo5n-NzI2kLesN4KCFfjwfunIf3P0gKvI9XU7NxJk"
+  },
   "영일만": {
    "why": "18년 동안 표류하던 포항 영일만대교 노선이 국토부 안에 합의되었대요.",
    "topic": "포항 영일만대교 합의",
@@ -17939,63 +18047,85 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeZ0zV6mzunYFpLVtLVxwzqepHTuZvp8TY5jntxxktnjGIBvE8_BfLsrw56bU"
   },
-  "설인아": {
-   "why": "무쇠소녀단3에서 독한 훈련 끝에 첫 쇼트트랙 계주를 완주했대요.",
-   "topic": "설인아 쇼트트랙 계주 완주",
+  "이명박": {
+   "why": "이명박 전 대통령이 여당 의원들과의 만찬에서 보수 통합을 강조했대요.",
+   "topic": "이명박 보수 단합 강조",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "short track speed skating"
+    "t": "person",
+    "q": "Lee Myung-bak"
    },
-   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/18/.cache/512/20261218500312.jpg?v=20261219101644",
-   "imgs": "브릿지경제",
-   "imgu": "https://www.viva100.com/article/20261218500315",
-   "story": "배우 설인아가 예능 프로그램에서 독한 훈련을 거쳐 첫 쇼트트랙 계주를 완주했어요. 훈련 중 코너링 난관에 눈물을 보이기도 했고, 멤버들과 함께 첫 2,000m 계주를 마쳤어요. 이번 방송에서는 첫 대회를 치른 멤버들의 모습이 공개됐어요.",
+   "img": "https://img.khan.co.kr/news/2026/12/19/rcv.YNA.20261218.PYH2026121817200001300_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612190752001",
+   "story": "이명박 전 대통령이 옛 친이계 인사 및 국민의힘 전·현직 의원들과 만찬을 가졌어요. 이 자리에서 보수 다 단합해야 한다며 보수 통합을 강조했어요. 이재명 정부를 향한 투쟁도 당부했어요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Krylatskoe_Sport_Palace_during_2015_World_Short_Track_Speed_Skating_Championships.jpg",
-    "s": "https://api.openverse.org/v1/images/cec98fa8-9536-4636-be8f-e017ac4d4075/thumb/?format=json",
-    "by": "Oleg Bkhambri (Voltmetro)",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=38908093"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR18AZwusQBcJciEkGeOZ5SRuXnOIfb_rN8qhitKGflVZjgfUE9r43YpTxuEZU"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSajf3tSJjQ0EvdySh7RFzSMYJoBN9aTh2cOk1fEAfIGG3EDyryZ4msou6meMY"
   },
-  "오타니 쇼헤이": {
-   "why": "베츠가 오타니 쇼헤이와 관련된 외로움에 대한 일화를 전했대요.",
-   "topic": "오타니 쇼헤이 베츠 일화",
+  "정하원": {
+   "why": "U-17 캡틴 정하원 선수의 덴마크 미트윌란 이적이 임박했대요.",
+   "topic": "정하원 미트윌란 이적설",
    "tag": "스포츠",
    "by": "AI",
-   "ev": "",
+   "ev": "이적",
    "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "baseball stadium dugout"
+    "q": "soccer player running"
    },
-   "img": "https://img.mydaily.co.kr/photos/2026/10/17/2026101717554442371_x.jpg",
-   "imgs": "마이데일리",
-   "imgu": "https://www.mydaily.co.kr/page/view/2026121910184552488",
-   "story": "다저스 동료 무키 베츠가 오타니 쇼헤이와 관련된 외로움에 대한 일화를 전했대요. 세계적인 슈퍼스타인 오타니가 침묵할 때 먼저 다가간 사람이 거의 없었다고 해요. 한편 오타니의 일본 시절 유니폼이 경매에서 2억원에 낙찰되기도 했대요.",
+   "img": "https://img1.newsis.com/2026/11/18/NISI20261118_0002295714_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261218_0003915702",
+   "story": "U-17 캡틴 정하원 선수의 덴마크 미트윌란 이적이 임박했어요. 덴마크 매체 보도에 따르면 미트윌란과 이적 합의에 도달했다고 해요. 만 18세 생일인 내년 3월 30일 이후 정식 절차를 밟을 것으로 예상돼요.",
    "sd": "2026-12-19",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/71/231487081_f2950d7172_b.jpg",
-    "s": "https://api.openverse.org/v1/images/649aa0ec-d88c-401f-af38-94491fdf7d84/thumb/?format=json",
-    "by": "Paul L Dineen",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/21983356@N00/231487081"
+    "u": "https://pd.w.org/2025/01/644679a7b36bb3495.78506315-2048x1365.jpg",
+    "s": "https://api.openverse.org/v1/images/cf88ec50-f8fd-46b8-bbea-8fb7c804e5c5/thumb/?format=json",
+    "by": "Pablo Moratinos",
+    "lic": "CC0 1.0",
+    "src": "https://wordpress.org/photos/photo/644679a7b3/"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeVe0DziKPhA4M-8eUNAloxhFczkAEBIq6yAMQgwpf7CaaTiGQTXyXzUOEneQ"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyXWw1zWpWdlC0q7Vcu2tAyjTg_J29YQCpWx2VrcuoUBxLhOOserxNmX-1DKc"
+  },
+  "주한 미군": {
+   "why": "미 언론에서 1기 때보다 노골적인 주한미군 철수 위협이 제기됐대요.",
+   "topic": "주한미군 철수 위협",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military base fence"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/19/jh1215_20261219_080940_aab470a8.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10001741_36911.html",
+   "story": "도널드 트럼프 미국 대통령이 한미 정상회담에서 무역적자 문제를 해결하지 못할 경우 주한미군을 철수시킬 수 있다고 경고했어요. 미 언론은 1기 때보다 노골적인 철수 위협이라고 평가했어요. 이재명 대통령은 우리 스스로 대한민국을 방어하겠다는 입장을 밝혔어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7148/6522211401_167a7bb3b7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bdae7105-c071-477d-9357-bb6cc93b512b/thumb/?format=json",
+    "by": "distar97",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/23285839@N00/6522211401"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpdmldFGrLV04b1t636-iJkF_jyUcXBdLNXdJOfxNMNqgKarYM77F23U010fQ"
   }
  },
  "recent": [
@@ -18699,34 +18829,6 @@
    "at": "2026-12-19 08:31",
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "액화천연가스",
-   "news": [
-    {
-     "t": "한화오션, 22년 만에 중형 가스운반선 수주… “선종 다변화해 성장 기반 확보”",
-     "u": "https://biz.chosun.com/industry/company/2026/12/16/P6LDCGPFZJCKHFZWE47NIXC5UI/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_LGsyg4QcgkYvO6Tf7QX4OfNROyIdFFiI62dU2zwgbDWcTDiXf9e5G-lO9K8"
-    },
-    {
-     "t": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
-     "u": "https://stock.mk.co.kr/news/view/1218050",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuN8sCqcJABfj9ALJ-FP2ZPT85Bu-d19PUj39FFjetKGrgh9LgWRfrBNi5rZs"
-    },
-    {
-     "t": "한화오션, 중형 가스운반선 시장 22년만에 재진입…2척 수주",
-     "u": "https://www.yna.co.kr/view/AKR20261216038500003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwomLUk0KCh6VfjY8dt3hF3XWKndjzW5LUdq8kBwbiH1IJ8UUgToquphIhM8o"
-    }
-   ],
-   "at": "2026-12-16 11:16",
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ]
   },
   {
    "kw": "이상민 이혜영",
@@ -22113,7 +22215,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6uuuWinRp-oZz84Ly-Vliv-9FEJ3wDAutD8uGX_X9ppt791RtKPD4I40LIOM"
     }
    ],
-   "at": "2026-12-19 11:16",
+   "at": "2026-12-19 11:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28194,7 +28296,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQvcZ8S8yPpD21hzebW3HqAeUxt_bD2maortd3eKrLgYMmVSE1YKSru_zxwEU"
     }
    ],
-   "at": "2026-12-19 11:16",
+   "at": "2026-12-19 11:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28220,7 +28322,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmTNgIk-8lky6vQpR50bP6pMM-KbWKBqWV1ZHikPW_7l2NlhfJozPCGmSbkJI"
     }
    ],
-   "at": "2026-12-19 11:16",
+   "at": "2026-12-19 11:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28246,7 +28348,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8qoVMDiABRV2KjSZWHgA4tmibN8SXDRX9AbuKzVNBlsrdlDIsADTVZT8hd70"
     }
    ],
-   "at": "2026-12-19 11:16",
+   "at": "2026-12-19 11:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28272,7 +28374,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYigTJes0o793z58yP80_lWi5w4tqSHaozL6RAkTg10_o_VO7YCM6x19i5lyw"
     }
    ],
-   "at": "2026-12-19 11:16",
+   "at": "2026-12-19 11:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28298,18 +28400,208 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMzUrqO_kvombsTPYm3t7chHBh3H7-UzZGf76kQEzTRJ_jg1IRrGOQLwNljnE"
     }
    ],
-   "at": "2026-12-19 11:16",
-   "sec": "사회",
+   "at": "2026-12-19 11:31",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "정하원",
+   "news": [
+    {
+     "t": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\"",
+     "u": "https://www.newsis.com/view/NISX20261218_0003915702",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyXWw1zWpWdlC0q7Vcu2tAyjTg_J29YQCpWx2VrcuoUBxLhOOserxNmX-1DKc"
+    },
+    {
+     "t": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
+     "u": "https://www.chosun.com/sports/football/2026/12/18/MU4TANZYGMZTSY3FHBRTOYLGGU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9G8ckHlpszaRsi2ugVj93IicO5tWkijaCeTVcddVXuaVSkwB5_Gb95NDT5A"
+    },
+    {
+     "t": "'현지 단독' 韓 축구 또 일냈다! 2009년생 유망주 유럽 진출 가능성 제기...U-17 WC 주장 정하원, 미트윌란과 합의 도달",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025748",
+     "s": "SPOTV NEWS",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyeu3kwznTi0dxcQEe5I-WHzs6803vtDG4t0Q8jMGgZGx41m6QFVJHEZyNFp4"
+    }
+   ],
+   "at": "2026-12-19 11:31",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "주한 미군",
+   "news": [
+    {
+     "t": "이 대통령, 트럼프 면전서 \"국방비 증액 중‥우리 스스로 방어\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10001741_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpdmldFGrLV04b1t636-iJkF_jyUcXBdLNXdJOfxNMNqgKarYM77F23U010fQ"
+    },
+    {
+     "t": "미 언론 “1기 때보다 노골적인 주한미군 철수 위협···북·미 회담 협상 카드 될 수도”",
+     "u": "https://www.khan.co.kr/article/202612191100011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTes4vBpMDMBJV4OnJtX-Kf0RdMUhzmXgJm-yjl25YZfKkRJCwBN5LMNzJbQFc"
+    },
+    {
+     "t": "트럼프 \"한국에 군사적으로 퍼주기…시정되지 않으면 미군 떠날 수도\"",
+     "u": "https://news.jtbc.co.kr/article/NB12333801",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNTunqOo_KGcxenGAwN0WszKLWGzEd5i1JYIyzx6neKvb6_B5jf6bqwAbATxs"
+    }
+   ],
+   "at": "2026-12-19 11:31",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "이명박",
+   "news": [
+    {
+     "t": "MB, 국힘 전·현직 의원과 만찬 “대한민국 위기···이재명 정부 맞서 총공격 나서야”",
+     "u": "https://www.khan.co.kr/article/202612190752001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSajf3tSJjQ0EvdySh7RFzSMYJoBN9aTh2cOk1fEAfIGG3EDyryZ4msou6meMY"
+    },
+    {
+     "t": "MB, 오늘 오세훈·친이계 의원들과 만찬‥보수 통합 강조할 듯",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10001550_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpxDhzoVCaxBZMFc26QQW43-XQRhYHKhb0d9Y44tLVdmyNUtGX-TqUhEAA6Fk"
+    },
+    {
+     "t": "이명박, 장동혁 지도부에 “혼자 가면 안 돼…보수 다 단합해야”",
+     "u": "https://www.hani.co.kr/arti/politics/assembly/1292451.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-9NLldaWHvbj_7qySuTcvCJGf2c6-j1xT7o2oPb8cvzZ2S8XpdBDRhyr1cUI"
+    }
+   ],
+   "at": "2026-12-19 11:31",
+   "sec": "정치",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-19 11:16",
+ "updated": "2026-12-19 11:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "정하원",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\"",
+     "u": "https://www.newsis.com/view/NISX20261218_0003915702",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyXWw1zWpWdlC0q7Vcu2tAyjTg_J29YQCpWx2VrcuoUBxLhOOserxNmX-1DKc"
+    },
+    {
+     "t": "\"초대박!\" 대한민국 U-17 캡틴 정하원 유럽 진출 임박…'K리그 챔피언' FC서울 준프로→덴마크 미트윌란 이적설",
+     "u": "https://www.chosun.com/sports/football/2026/12/18/MU4TANZYGMZTSY3FHBRTOYLGGU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa9G8ckHlpszaRsi2ugVj93IicO5tWkijaCeTVcddVXuaVSkwB5_Gb95NDT5A"
+    },
+    {
+     "t": "'현지 단독' 韓 축구 또 일냈다! 2009년생 유망주 유럽 진출 가능성 제기...U-17 WC 주장 정하원, 미트윌란과 합의 도달",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025748",
+     "s": "SPOTV NEWS",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyeu3kwznTi0dxcQEe5I-WHzs6803vtDG4t0Q8jMGgZGx41m6QFVJHEZyNFp4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "주한 미군",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "이 대통령, 트럼프 면전서 \"국방비 증액 중‥우리 스스로 방어\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10001741_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpdmldFGrLV04b1t636-iJkF_jyUcXBdLNXdJOfxNMNqgKarYM77F23U010fQ"
+    },
+    {
+     "t": "미 언론 “1기 때보다 노골적인 주한미군 철수 위협···북·미 회담 협상 카드 될 수도”",
+     "u": "https://www.khan.co.kr/article/202612191100011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTes4vBpMDMBJV4OnJtX-Kf0RdMUhzmXgJm-yjl25YZfKkRJCwBN5LMNzJbQFc"
+    },
+    {
+     "t": "트럼프 \"한국에 군사적으로 퍼주기…시정되지 않으면 미군 떠날 수도\"",
+     "u": "https://news.jtbc.co.kr/article/NB12333801",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNTunqOo_KGcxenGAwN0WszKLWGzEd5i1JYIyzx6neKvb6_B5jf6bqwAbATxs"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "이명박",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "MB, 국힘 전·현직 의원과 만찬 “대한민국 위기···이재명 정부 맞서 총공격 나서야”",
+     "u": "https://www.khan.co.kr/article/202612190752001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSajf3tSJjQ0EvdySh7RFzSMYJoBN9aTh2cOk1fEAfIGG3EDyryZ4msou6meMY"
+    },
+    {
+     "t": "MB, 오늘 오세훈·친이계 의원들과 만찬‥보수 통합 강조할 듯",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10001550_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpxDhzoVCaxBZMFc26QQW43-XQRhYHKhb0d9Y44tLVdmyNUtGX-TqUhEAA6Fk"
+    },
+    {
+     "t": "이명박, 장동혁 지도부에 “혼자 가면 안 돼…보수 다 단합해야”",
+     "u": "https://www.hani.co.kr/arti/politics/assembly/1292451.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-9NLldaWHvbj_7qySuTcvCJGf2c6-j1xT7o2oPb8cvzZ2S8XpdBDRhyr1cUI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "도널드 j. 트럼프",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "백악관에 '마가 여전사' 영입…트럼프 충성파 보강",
+     "u": "https://www.yna.co.kr/view/AKR20261218039300009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6v68Ep5xU9Ti2Lx8lllGJOGD911RnkZ-tuePYVJSyfd5I8j8YY8sTOVmoWSM"
+    },
+    {
+     "t": "\"트럼프 위해 깨진유리도 걸을 사람\"…백악관, 충성파 참모 보강",
+     "u": "https://www.news1.kr/world/usa-canada/6391420",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmBvFMBYJXimgm_GWQGsStYkbLuDX4CN9NqHDT-vmSzok1kAEVSq5Pz4UHPOI"
+    },
+    {
+     "t": "“진정한 마가 전사” 백악관 영입···충성파로 채워진 트럼프 참모진",
+     "u": "https://www.khan.co.kr/article/202612181458011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMzUrqO_kvombsTPYm3t7chHBh3H7-UzZGf76kQEzTRJ_jg1IRrGOQLwNljnE"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
   {
    "kw": "영일만",
    "traffic": "100+",
@@ -28333,8 +28625,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6uuuWinRp-oZz84Ly-Vliv-9FEJ3wDAutD8uGX_X9ppt791RtKPD4I40LIOM"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28364,7 +28656,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -28392,36 +28684,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -4,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "오타니 쇼헤이",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "“오타니가 日에서 뛴다? 보험도 안 들고 다친다면…” 다저스 슈퍼스타, 락아웃에 오히려 푹 쉬고 재정비",
-     "u": "https://www.mydaily.co.kr/page/view/2026121910184552488",
-     "s": "마이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeVe0DziKPhA4M-8eUNAloxhFczkAEBIq6yAMQgwpf7CaaTiGQTXyXzUOEneQ"
-    },
-    {
-     "t": "“슈퍼스타에게 말 거는 사람 없었다”…116타석 침묵한 오타니에게 다가간 베츠",
-     "u": "https://www.sportsseoul.com/news/read/1657563",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9BijoVW8KIpmba4UhGX6ag8O6UUvn6oWWL6j_YDoxHHm2GPwwlnBmKXiwY6c"
-    },
-    {
-     "t": "\"오타니에게 말 거는 사람 거의 없어\"…베츠가 전한 슈퍼스타의 외로움, \"나는 여기 있다\"",
-     "u": "https://m.news.nate.com/view/20261218n24419",
-     "s": "네이트",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmTNgIk-8lky6vQpR50bP6pMM-KbWKBqWV1ZHikPW_7l2NlhfJozPCGmSbkJI"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -28448,43 +28712,41 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "조갑제",
-   "traffic": "2000+",
+   "kw": "오타니 쇼헤이",
+   "traffic": "100+",
    "news": [
     {
-     "t": "고려대 이어 서울대·연세대도 학생총회 추진…‘조희대 탄핵’ 대학가 집단 대응 확산",
-     "u": "https://www.khan.co.kr/article/202612182117001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgtJt5EFsPW3uEeOu6y7wfGQb2QerjtfcwG7r2QtbAt9ae_zVimKUT5pheOzw"
+     "t": "“오타니가 日에서 뛴다? 보험도 안 들고 다친다면…” 다저스 슈퍼스타, 락아웃에 오히려 푹 쉬고 재정비",
+     "u": "https://www.mydaily.co.kr/page/view/2026121910184552488",
+     "s": "마이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeVe0DziKPhA4M-8eUNAloxhFczkAEBIq6yAMQgwpf7CaaTiGQTXyXzUOEneQ"
     },
     {
-     "t": "\"운명을 만나는 자리를 광장이라 합시다\"… 어른들 울린 고대생들의 9시간",
-     "u": "https://www.chosun.com/national/court_law/2026/12/19/VQZJIBZR3JEKFAZI4Z5IEQXLJI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHRFDQZI_-3843d3Q4sgvI-Xq9c3poRDXQHy2EnUmorgaBtJgWHBWBV7X9t-Y"
+     "t": "“슈퍼스타에게 말 거는 사람 없었다”…116타석 침묵한 오타니에게 다가간 베츠",
+     "u": "https://www.sportsseoul.com/news/read/1657563",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9BijoVW8KIpmba4UhGX6ag8O6UUvn6oWWL6j_YDoxHHm2GPwwlnBmKXiwY6c"
     },
     {
-     "t": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
+     "t": "\"오타니에게 말 거는 사람 거의 없어\"…베츠가 전한 슈퍼스타의 외로움, \"나는 여기 있다\"",
+     "u": "https://m.news.nate.com/view/20261218n24419",
+     "s": "네이트",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmTNgIk-8lky6vQpR50bP6pMM-KbWKBqWV1ZHikPW_7l2NlhfJozPCGmSbkJI"
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
+   "d": -5,
+   "sec": "스포츠",
+   "sec2": []
   },
   {
    "kw": "설인아",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
@@ -28506,96 +28768,9 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "새마을금고",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
-     "u": "https://www.etoday.co.kr/news/view/2661789",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJczshHkUkJT9gewGyKk3ZVl9kpBiPHMBtwg1sH6DS26K8U6T1n009tAEfeag"
-    },
-    {
-     "t": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
-     "u": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
-     "s": "뉴스토마토",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZp8kprYnczjp59TeLhBiIJzQA08U0vup3rEL_IIKGjeO0Az98RDu756oM-6Y"
-    },
-    {
-     "t": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
-     "u": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
-     "s": "뉴스락",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXZlkCQRyUX9DMEbJjW8n5Oz6ap8DJS3V-EVXrgueS3_ZcbMk3f09MRyW0NQ8"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "박기량",
-   "traffic": "",
-   "news": [
-    {
-     "t": "치어리더 서현숙,’아름다운 금발’ [O! SPORTS 숏폼]",
-     "u": "https://www.mt.co.kr/sports/2026/12/17/202612171457776746O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNjAkzGjRb21zjJsqkLGQDLxz-TzQYtwIwQ_qapCuxtIG6ix9lCUCqsWeVnus"
-    },
-    {
-     "t": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
-     "u": "https://www.chosun.com/sports/basketball/2026/12/17/G5SWCMLFGM2WINTCMRSGCODEGI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSug103yh8p0Vo8kRUlJ3Qc6IaBGwvXoQ5mu76UnrHWM46T8gVVL1lOfeO3KK8"
-    },
-    {
-     "t": "`빨래판 복근` 박기량 치어리더, 자기관리 끝판왕 [치얼UP영상]",
-     "u": "https://mydaily.co.kr/page/view/2026121611303792453",
-     "s": "마이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReghX1jEu5a_Kti76KbhY1PA7Fa9zI6NpEA_3ZpF3VNu0ricIAcc9zC4jrfI4"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": [
-    "연예"
-   ]
-  },
-  {
-   "kw": "함양울산고속도로",
-   "traffic": "",
-   "news": [
-    {
-     "t": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
-     "u": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915",
-     "s": "대한경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVFWfy8GHYMSt-PAaPriXq6liyjdm9W0Wob0LGOd1Ci7-wEah4WE53wUdDjhA"
-    },
-    {
-     "t": "KCC건설, 함양울산道 지선 2공구 수주 유력… 코오롱글로벌 제쳐",
-     "u": "https://news.mtn.co.kr/article/2026121813290246009",
-     "s": "MTN 머니투데이방송",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT26Y9uObBlj4beZNF4iADB868X9q24xorDX6jTS-n0dGX2shdF9JhlJMOn97U"
-    },
-    {
-     "t": "함양울산道 지선 2공구 설계심의 돌입… 평가위원 18명 공개",
-     "u": "https://news.mtn.co.kr/article/2026121511194557244",
-     "s": "MTN 머니투데이방송",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvbc3zZ0X7FvU02qKtmyHkTXXRG-zPQAcR205zfj3iKeDQOQGySQQCbL15jQ"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "경제"
   }
  ]
 }
