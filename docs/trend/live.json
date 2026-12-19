@@ -344,7 +344,7 @@
   {
    "kw": "리버풀 대 토트넘",
    "first": "02:46",
-   "last": "05:46",
+   "last": "05:56",
    "best": 1,
    "news": [
     {
@@ -400,7 +400,7 @@
   {
    "kw": "티비",
    "first": "03:16",
-   "last": "05:46",
+   "last": "05:56",
    "best": 1,
    "news": [
     {
@@ -502,7 +502,7 @@
   {
    "kw": "바르셀로나 대 레알 소시에다드",
    "first": "05:16",
-   "last": "05:46",
+   "last": "05:56",
    "best": 1,
    "news": [
     {
@@ -558,7 +558,7 @@
   {
    "kw": "프리미어리그 순위",
    "first": "05:46",
-   "last": "05:46",
+   "last": "05:56",
    "best": 1,
    "news": [
     {
@@ -586,7 +586,7 @@
   {
    "kw": "맨시티 대 헐 시티",
    "first": "05:46",
-   "last": "05:46",
+   "last": "05:56",
    "best": 2,
    "news": [
     {
@@ -610,27 +610,37 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "김연경",
+   "first": "05:56",
+   "last": "05:56",
+   "best": 1,
+   "news": [
+    {
+     "t": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
+     "u": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI"
+    },
+    {
+     "t": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
+     "u": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
+     "s": "Naver Blog",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmbvE2LCtP3ouY5KnfEv4JcNqnb7Aic5zgIPeeCuO2lC937lKMed-WOuvA6Y"
+    },
+    {
+     "t": "프로배구 FA 자격 강화, 여자 샐러리캡 줄이자 선수들 반발…연맹의 항변은?",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743011",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmpQGsRz0c480E2at5cyrTC_6NS7Uc7-emyr8monkaSlpY6llzif6qp2bUSpk"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "ai 에이전트": {
-   "why": "쿠팡과 네이버 시대가 끝나고 결제나 민원까지 대행하는 AI 에이전트 패권 전쟁이 벌어졌대요.",
-   "topic": "AI 에이전트 패권 전쟁",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "img": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/13/tmddk307_20261213_162143_e3f21f83.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/econo/article/10000187_36932.html",
-   "story": "쿠팡과 네이버의 시대가 끝나고 결제나 민원까지 대행하는 AI 에이전트 패권 전쟁이 벌어졌대요. 구글과 메타 등 국내외 빅테크 기업들이 관련 서비스를 잇달아 선보이고 있어요. 다만 오작동이나 정보 유출 때의 책임과 법적 안전망은 아직 백지상태예요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ3P8eX5vsy8duMu4VOC-2oj8KMwO6RGqzeAuKJ-yNcdmip-KfresBQ4GXVg4"
-  },
   "포항제철고등학교": {
    "why": "한 문제만 틀린 포항제철고 강민재 학생이 경북 수능 수석을 차지했대요.",
    "topic": "포항제철고 강민재 수능 수석",
@@ -11308,35 +11318,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1jlmf-Ph6AlhdZ5ThG2ntmthEfg1pg-h2rFcrydLr1e5oMVRg3n2dmqgAImY"
   },
-  "김연경": {
-   "why": "여자배구 샐러리캡 축소에 쓴소리를 남겼대요.",
-   "topic": "김연경 여자배구 샐러리캡 쓴소리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김연경"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002135200223961.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04382086645679504&mediaCodeNo=257",
-   "story": "배구선수 김연경이 여자배구 샐러리캡 축소와 FA 자격 기준 변경에 쓴소리를 냈어요. 프로배구 여자부 팀 보수 총액이 30억 원에서 27억 원으로 줄어들었기 때문이에요. 새로운 기준이 적용되면 선수들의 연봉 삭감과 FA 기회 감소로 이어질 수 있어 논란이 되고 있어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "TV10",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfKXuWi6gIk6olLjj1bpAPkBZe1rAQQLEaoWoCGUf9Mgz5ilFUFFvvykni4Vk"
-  },
   "분리수거": {
    "why": "돈 내고 시간 사는 쓰레기 배출 대행 어플이 확산되고 있대요.",
    "topic": "쓰레기 대신 버려주는 어플",
@@ -17740,6 +17721,64 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrOWgibtJXP70P75SaSS758WMqkvFu4U-O1qAS3uM9Crrv0kxfpAyQKvxNaMc"
   },
+  "브렌트퍼드 fc 대 뉴캐슬": {
+   "why": "뉴캐슬전 교체 명단에 포함됐으나 시즌 첫 PL 출전 다음 기회로 밀렸대요.",
+   "topic": "김지수 EPL 출전 불발",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "premier league match"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MY2WKNTBMI4GGYJZGIZTMMTBGY.jpg?auth=6cf0002635fa952bbedaf61041d06c0c4b1f64f61cf71fc51ec6aceba9b62d19&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/19/GNQWMNJSGZSGMN3CMQ4GEZJRMU/",
+   "story": "브렌트퍼드의 김지수가 뉴캐슬전 교체 명단에 포함되었으나 시즌 첫 프리미어리그 출전은 다음 기회로 밀렸어요. 브렌트포드는 풀럼에 2-0 완승을 거두며 4위로 도약했어요. 김지수는 국가대표팀에서 입지를 넓히며 출격을 기다리고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Azerbaijan_Premier_League_match_Sabail-Sabah_%282022-11-06%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/926d7d30-2026-4fbc-858c-feed87f80952/thumb/?format=json",
+    "by": "Ureinwohner",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=186812039"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBfN__kblAjnQQHpmq-2rZYRDbG0x6I4_VICXY68_3WUyXCsEWg3gJHGLEtzA"
+  },
+  "밀란 대 코모": {
+   "why": "AC밀란이 코모와 1-1 무승부를 거뒀대요.",
+   "topic": "AC밀란 코모 무승부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football match action"
+   },
+   "img": "https://cdn.slist.kr/news/thumbnail/202612/790759_1206167_3756_v150.jpg",
+   "imgs": "싱글리스트",
+   "imgu": "https://www.slist.kr/news/articleView.html?idxno=790759",
+   "story": "AC밀란과 코모가 이탈리아 세리에A 16라운드에서 맞붙었어요. AC밀란은 풀리식의 선제골을 지키지 못하고 코모와 1-1 무승부를 거뒀대요. 세스크 파브레가스 코모 감독은 루카 모드리치를 위험 요소로 평가했어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdlQiCpG5Fobc7B2Q3v1EvackeMW867JV4nRwwlNhmU3CsN5O2wd0HoJqS3BU"
+  },
   "티비": {
    "why": "2026년형 가성비 TV로 가격별 최적의 선택지 가이드를 소개했대요.",
    "topic": "2026년형 가성비 TV 추천",
@@ -17769,34 +17808,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
   },
-  "브렌트퍼드 fc 대 뉴캐슬": {
-   "why": "뉴캐슬전 교체 명단에 포함됐으나 시즌 첫 PL 출전 다음 기회로 밀렸대요.",
-   "topic": "김지수 EPL 출전 불발",
-   "tag": "스포츠",
+  "김연경": {
+   "why": "여자배구 샐러리캡 축소에 쓴소리를 남겼대요.",
+   "topic": "김연경 여자배구 샐러리캡 쓴소리",
+   "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "premier league match"
+    "t": "person",
+    "q": "김연경"
    },
-   "img": "https://www.chosun.com/resizer/v2/MY2WKNTBMI4GGYJZGIZTMMTBGY.jpg?auth=6cf0002635fa952bbedaf61041d06c0c4b1f64f61cf71fc51ec6aceba9b62d19&width=700&height=367&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/19/GNQWMNJSGZSGMN3CMQ4GEZJRMU/",
-   "story": "브렌트퍼드의 김지수가 뉴캐슬전 교체 명단에 포함되었으나 시즌 첫 프리미어리그 출전은 다음 기회로 밀렸어요. 브렌트포드는 풀럼에 2-0 완승을 거두며 4위로 도약했어요. 김지수는 국가대표팀에서 입지를 넓히며 출격을 기다리고 있어요.",
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002135200223961.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04382086645679504&mediaCodeNo=257",
+   "story": "여자배구 샐러리캡 축소와 FA 자격 강화 기준에 대해 김연경이 작심 비판을 남겼어요. 새로운 기준을 적용하면 선수들의 FA 자격 취득 기회가 크게 줄어들기 때문이에요. 선수들의 반발이 이어진 가운데 연맹의 항변과 앞으로의 변화에 관심이 쏠려요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Azerbaijan_Premier_League_match_Sabail-Sabah_%282022-11-06%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/926d7d30-2026-4fbc-858c-feed87f80952/thumb/?format=json",
-    "by": "Ureinwohner",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=186812039"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "TV10",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBfN__kblAjnQQHpmq-2rZYRDbG0x6I4_VICXY68_3WUyXCsEWg3gJHGLEtzA"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfKXuWi6gIk6olLjj1bpAPkBZe1rAQQLEaoWoCGUf9Mgz5ilFUFFvvykni4Vk"
   },
   "맨시티 대 헐 시티": {
    "why": "홀란드가 멀티골을 넣으며 맨시티가 헐 시티를 2-1로 제압했대요.",
@@ -17827,35 +17866,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ"
   },
-  "리버풀 대 토트넘": {
-   "why": "리버풀과 토트넘이 20일 새벽 안필드에서 맞대결을 펼친대요.",
-   "topic": "리버풀 토트넘 맞대결",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853358_441156_426_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853358",
-   "story": "리버풀과 토트넘이 20일 오전 2시 30분 안필드에서 프리미어리그 16라운드를 치른대요. 경기 전 리버풀은 승점 26으로 4위, 토트넘은 승점 20으로 12위에 자리해 있어요. 상위권 경쟁과 중위권 도약을 앞둔 두 팀의 맞대결 결과가 주목돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
-  },
   "프리미어리그 순위": {
    "why": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요.",
    "topic": "프리미어리그 순위",
@@ -17885,9 +17895,9 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQfB5jWKRMXyLFvEduEJpsGK7cSzvQTNWsZmRoxBcnPP0h8cA6fE1DAvyXdug"
   },
-  "밀란 대 코모": {
-   "why": "AC밀란이 코모와 1-1 무승부를 거뒀대요.",
-   "topic": "AC밀란 코모 무승부",
+  "리버풀 대 토트넘": {
+   "why": "리버풀과 토트넘이 20일 새벽 안필드에서 맞대결을 펼친대요.",
+   "topic": "리버풀 토트넘 맞대결",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -17896,23 +17906,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "football match action"
+    "q": "soccer stadium match"
    },
-   "img": "https://cdn.slist.kr/news/thumbnail/202612/790759_1206167_3756_v150.jpg",
-   "imgs": "싱글리스트",
-   "imgu": "https://www.slist.kr/news/articleView.html?idxno=790759",
-   "story": "AC밀란과 코모가 이탈리아 세리에A 16라운드에서 맞붙었어요. AC밀란은 풀리식의 선제골을 지키지 못하고 코모와 1-1 무승부를 거뒀대요. 세스크 파브레가스 코모 감독은 루카 모드리치를 위험 요소로 평가했어요.",
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853358_441156_426_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853358",
+   "story": "리버풀과 토트넘이 20일 오전 2시 30분 안필드에서 프리미어리그 16라운드를 치른대요. 경기 전 리버풀은 승점 26으로 4위, 토트넘은 승점 20으로 12위에 자리해 있어요. 상위권 경쟁과 중위권 도약을 앞둔 두 팀의 맞대결 결과가 주목돼요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdlQiCpG5Fobc7B2Q3v1EvackeMW867JV4nRwwlNhmU3CsN5O2wd0HoJqS3BU"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
   },
   "바르셀로나 대 레알 소시에다드": {
    "why": "52경기 연속 무승부가 없어서 유럽 5대 리그 신기록을 경신했대요.",
@@ -23062,25 +23072,25 @@
    "kw": "김연경",
    "news": [
     {
-     "t": "김연경, 여자배구 샐러리캡 축소에 쓴소리…\"연봉 어디까지 낮추려는 건가\"",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=04382086645679504&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfKXuWi6gIk6olLjj1bpAPkBZe1rAQQLEaoWoCGUf9Mgz5ilFUFFvvykni4Vk"
-    },
-    {
-     "t": "여자배구 보수 총액은 줄이고, 프로아마 슈퍼리그 신설 추진",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742044",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjFNG61wfidnGEzYZzhotj0Tsx9jG71hTjAzZ-uof7bNe5rEVuDc69l5Gr-h8"
-    },
-    {
      "t": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
      "u": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
      "s": "동아일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI"
+    },
+    {
+     "t": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
+     "u": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
+     "s": "Naver Blog",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmbvE2LCtP3ouY5KnfEv4JcNqnb7Aic5zgIPeeCuO2lC937lKMed-WOuvA6Y"
+    },
+    {
+     "t": "프로배구 FA 자격 강화, 여자 샐러리캡 줄이자 선수들 반발…연맹의 항변은?",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743011",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmpQGsRz0c480E2at5cyrTC_6NS7Uc7-emyr8monkaSlpY6llzif6qp2bUSpk"
     }
    ],
-   "at": "2026-12-18 10:46",
+   "at": "2026-12-20 05:56",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28167,7 +28177,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCRDCqzSjwfkPJ6fAQM2Lbk3KVa96tAn2DAfQJS7Lns5vO2FdxaldD28NYEvk"
     }
    ],
-   "at": "2026-12-20 05:46",
+   "at": "2026-12-20 05:56",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28207,7 +28217,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdvfKeQuzlFQUV9Se5o7HZm-XWKiNJ-UAhOQ_5GfC6-jjhDeAYvVUcmLsyNpw"
     }
    ],
-   "at": "2026-12-20 05:46",
+   "at": "2026-12-20 05:56",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -28313,7 +28323,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSE8FrMu_1G44lXDbr_k4YP9IF_N_hpifs0-KuqzXbgtjmKClp_QEWkM6hKGTU"
     }
    ],
-   "at": "2026-12-20 05:46",
+   "at": "2026-12-20 05:56",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28365,7 +28375,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb6FiW-jjKtDbDKfOKwJtXDhOan30iFgNFBPhBKldVhoBRcZ9Z-vZqZfqF19Q"
     }
    ],
-   "at": "2026-12-20 05:46",
+   "at": "2026-12-20 05:56",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28391,18 +28401,46 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVMc-jnogNNxwxd_Yto3XoVDSA9qDh-gEFKhc9DfL7FbaZEdxejfGzLrLOCU"
     }
    ],
-   "at": "2026-12-20 05:46",
+   "at": "2026-12-20 05:56",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 05:46",
+ "updated": "2026-12-20 05:56",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "김연경",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "김연경 우려가 현실로?…새 기준 따르면 한 번뿐인 FA 기회 47.4% 사라진다 [발리볼 비키니]",
+     "u": "https://www.donga.com/news/Sports/article/all/20261218/135222998/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfJ0BEW3yX41NtioZ18-wbZXNziohEeMIFuiBHI4hfCQnQhk2ZKX2myqJuwiI"
+    },
+    {
+     "t": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
+     "u": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
+     "s": "Naver Blog",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmbvE2LCtP3ouY5KnfEv4JcNqnb7Aic5zgIPeeCuO2lC937lKMed-WOuvA6Y"
+    },
+    {
+     "t": "프로배구 FA 자격 강화, 여자 샐러리캡 줄이자 선수들 반발…연맹의 항변은?",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743011",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmpQGsRz0c480E2at5cyrTC_6NS7Uc7-emyr8monkaSlpY6llzif6qp2bUSpk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
   {
    "kw": "프리미어리그 순위",
    "traffic": "100+",
@@ -28426,8 +28464,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb6FiW-jjKtDbDKfOKwJtXDhOan30iFgNFBPhBKldVhoBRcZ9Z-vZqZfqF19Q"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28454,8 +28492,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxVMc-jnogNNxwxd_Yto3XoVDSA9qDh-gEFKhc9DfL7FbaZEdxejfGzLrLOCU"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28483,7 +28521,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28499,7 +28537,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "생활"
@@ -28529,13 +28567,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "밀란 대 코모",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "AC밀란-코모&AS로마-유벤투스, 세리에A 16라운드 연속 생중계",
@@ -28557,13 +28595,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "브렌트퍼드 fc 대 뉴캐슬",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외",
@@ -28585,7 +28623,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28641,39 +28679,11 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "연예"
    ]
-  },
-  {
-   "kw": "이영애",
-   "traffic": "",
-   "news": [
-    {
-     "t": "55세 이영애, 미니스커트 입고 각선미 과시…미모도 몸매도 여신",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261219/135229849/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNYI5Esq8jVfjEGZoTPLowFRfgaHln0ob9hem9lIp0uvL3d4nep1ahvDqD2s"
-    },
-    {
-     "t": "55세 이영애, 가죽 미니스커트로 뽐낸 각선미…조깅 통한 관리도 주목",
-     "u": "https://www.newsis.com/view/NISX20261219_0003915881",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTlqiy9Hi42OU5a9u6cWFHI1RJdsIJB3evTlzBPd6cZbmFXkC2ICwg3Jupiyc"
-    },
-    {
-     "t": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIpbsq04anguSX4zrw-60p0Njqn-UGYr-_8GONRWwhSKH2Ro05zax0je_M8hw"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "연예",
-   "sec2": []
   }
  ]
 }
