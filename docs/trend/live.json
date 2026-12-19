@@ -1177,7 +1177,7 @@
   {
    "kw": "2025 kbs 연예대상",
    "first": "09:01",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1289,7 +1289,7 @@
   {
    "kw": "함양울산고속도로",
    "first": "09:31",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1319,7 +1319,7 @@
   {
    "kw": "버스",
    "first": "09:31",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
@@ -1347,7 +1347,7 @@
   {
    "kw": "전북특별자치도교육청",
    "first": "10:07",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1357,16 +1357,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEF-gx3vyQ6L3fxU4mNWwM5vLYwV9Px2QzDxEj7ueTNjQyOZW8PIQ9O15-11Q"
     },
     {
-     "t": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
-     "u": "https://www.yna.co.kr/view/AKR20261217134000062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOPN2WdYrCl93OUakJtp6r3ZR3FicaYtbmloxCJG08c3NIrVaUNZ3e9_A5Ck"
-    },
-    {
      "t": "전북교육청 행정국장에 김형대 부이사관…지방공무원 인사 단행",
      "u": "https://www.news1.kr/local/jeonbuk/6392046",
      "s": "뉴스1",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRCKgId5FR_Dpk50ejlHZ22ug6qkWfFSo5SM708QTSYtOnkK2hNfKxQeD1YHI"
+    },
+    {
+     "t": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
+     "u": "https://www.yna.co.kr/view/AKR20261217134000062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOPN2WdYrCl93OUakJtp6r3ZR3FicaYtbmloxCJG08c3NIrVaUNZ3e9_A5Ck"
     }
    ],
    "sec": "사회",
@@ -1375,7 +1375,7 @@
   {
    "kw": "박기량",
    "first": "10:07",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
@@ -1405,7 +1405,7 @@
   {
    "kw": "설인아",
    "first": "10:16",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1459,59 +1459,69 @@
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "조갑제",
+   "first": "10:31",
+   "last": "10:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
+    },
+    {
+     "t": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+     "u": "https://www.munhwa.com/article/11639868",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLQqQh9lw5JppOOrewQxd1vhMxhTXTGQvnfHk0NOnc5hiWJtXQzygeybW-00"
+    },
+    {
+     "t": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "u": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqshcjmKoBHrjFha2FvH1lcRr5vqlJlgRi4rgD9AK_8qK-bp2sN6g7y39f-4"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "새마을금고",
+   "first": "10:31",
+   "last": "10:31",
+   "best": 3,
+   "news": [
+    {
+     "t": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
+     "u": "https://www.etoday.co.kr/news/view/2661789",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJczshHkUkJT9gewGyKk3ZVl9kpBiPHMBtwg1sH6DS26K8U6T1n009tAEfeag"
+    },
+    {
+     "t": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
+     "u": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
+     "s": "뉴스토마토",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZp8kprYnczjp59TeLhBiIJzQA08U0vup3rEL_IIKGjeO0Az98RDu756oM-6Y"
+    },
+    {
+     "t": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
+     "u": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
+     "s": "뉴스락",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXZlkCQRyUX9DMEbJjW8n5Oz6ap8DJS3V-EVXrgueS3_ZcbMk3f09MRyW0NQ8"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "인사청문회": {
-   "why": "여야 격돌 끝에 범여권 주도로 채택되었대요.",
-   "topic": "한준호 후보자 청문보고서 채택",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/14/OFGpgs0z/daseul_20261214_101036_d5b17850.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10000316_36911.html",
-   "story": "국회 행정안전위원회가 범여권 주도로 한준호 행정안전부 장관 후보자의 인사청문 경과보고서를 채택했어요. 회의에서는 찬반 격론이 벌어졌고 국민의힘은 퇴장했어요. 청와대 고위관계자는 보고서를 송부하면 대통령이 인사권을 행사할 것이라고 설명했어요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTtT8c0vL_tQGP0x0hr4bhaT9yzm1ZrlC6JsJgW9lw3j_cKIzcqPQRWpQ-tYic"
-  },
-  "방탄소년단": {
-   "why": "BTS가 일본 국립경기장에서 사상 첫 7회 콘서트를 연대요.",
-   "topic": "방탄소년단 일본 콘서트 개최",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214015000005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261214015000005",
-   "story": "그룹 방탄소년단이 내년 일본 국립경기장에서 사상 최초로 7회 공연을 열어요. 이번 무대는 월드투어 아리랑의 마지막 일정으로 진행될 예정이에요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJZiYX_608KHnPY3oDhbp6H-CTkzqzzGauSuTbvH3ngzAKUElYOE6EQuD4u24"
-  },
-  "삼성반도체": {
-   "why": "삼성전자 반도체 부문에서 스마트글래스 조건부 반입을 허용했대요.",
-   "topic": "삼성전자 스마트글래스 반입",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "img": "https://wimg.mk.co.kr/news/cms/202612/11/news-p.v1.20261211.aca1ff58d5f2451a87bf3c6ab112794b_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/economy/12231922",
-   "story": "삼성전자 DS 부문에서 사내 스마트글래스 반입을 조건부로 허용했어요. 보안 검사와 기준을 마련해 자사 제품 등을 쓸 수 있게 했대요. 앞으로 사내 보안 규정과 연동 프로그램 적용에 관심이 쏠려요.",
-   "sd": "2026-12-14",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTyI-kelgMG4L6CbKRbw_Eop5yYz_SjFJjvGd0Fn85ryv9RmYF0Dp4Jq-usrY8"
-  },
   "민호": {
    "why": "민호, 10년 열애 결실 축하한 하정우·차정원 결혼식 초호화 하객",
    "tag": "",
@@ -17450,6 +17460,139 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
   },
+  "이현중": {
+   "why": "이현중이 윈터 쇼케이스 전 마지막 경기에서 13점 5리바운드를 기록했대요.",
+   "topic": "이현중 윈터 쇼케이스",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball player on court"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/sports/article/__icsFiles/afieldfile/2026/12/16/sieun_20261216_080048_7cc4a452.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/sports/article/10000916_36946.html",
+   "story": "한국 남자농구 에이스 이현중이 미국 플로리다주 올랜도에서 열리는 2026 NBA G리그 윈터 쇼케이스에 나선대요. 하승진 이후 22년 만의 NBA 리거 도전을 앞두고 있어요. 소속팀 감독 등은 이현중의 NBA 진출 가능성을 높게 평가했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7632/16811802575_1d4da90950_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fa1036ca-6aa9-43bd-bdd3-0db78afc6d1b/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/16811802575"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCmueRv1d8eriDG3_wOZb5yJ4OT0ZWJrytQnTOh5iFzOxJ8QlsDzs1GPGCCs"
+  },
+  "한국배구연맹": {
+   "why": "한국배구연맹이 12세 이하 엘리트 유소년 선수를 공개 모집한대요.",
+   "topic": "한국배구연맹 유소년 선수 모집",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball youth training"
+   },
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216094000007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261216094000007",
+   "story": "한국배구연맹이 유소년 유망주 발굴과 육성을 위해 12세 이하 엘리트 유소년 선수를 공개 모집해요. 초등학생을 대상으로 남녀 유소년 엘리트팀의 새 얼굴을 찾고 있어요. 지원 접수는 내년 1월 4일까지 진행돼요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2018-10-05_Beach_volleyball_Training_at_2018_Summer_Youth_Olympics_%28Martin_Rulsch%29_1.jpg",
+    "s": "https://api.openverse.org/v1/images/2f4fba93-f877-425a-8c8c-bc0863c856eb/thumb/?format=json",
+    "by": "Martin Rulsch, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=77011307"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu34TpkCZvYZONLqfZj0pvUdIRHqJv2crDWuAjJZB40Xsb4bID-HAfeAD38y0"
+  },
+  "설인아": {
+   "why": "무쇠소녀단3에서 독한 훈련 끝에 첫 쇼트트랙 계주를 완주했대요.",
+   "topic": "설인아 쇼트트랙 계주 완주",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "short track speed skating"
+   },
+   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/18/.cache/512/20261218500312.jpg?v=20261219101644",
+   "imgs": "브릿지경제",
+   "imgu": "https://www.viva100.com/article/20261218500315",
+   "story": "배우 설인아가 예능 프로그램에서 독한 훈련을 거쳐 첫 쇼트트랙 계주를 완주했어요. 훈련 중 코너링 난관에 눈물을 보이기도 했고, 멤버들과 함께 첫 2,000m 계주를 마쳤어요. 이번 방송에서는 첫 대회를 치른 멤버들의 모습이 공개됐어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Krylatskoe_Sport_Palace_during_2015_World_Short_Track_Speed_Skating_Championships.jpg",
+    "s": "https://api.openverse.org/v1/images/cec98fa8-9536-4636-be8f-e017ac4d4075/thumb/?format=json",
+    "by": "Oleg Bkhambri (Voltmetro)",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=38908093"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR18AZwusQBcJciEkGeOZ5SRuXnOIfb_rN8qhitKGflVZjgfUE9r43YpTxuEZU"
+  },
+  "새마을금고": {
+   "why": "경영개선 조치를 받은 새마을금고 103곳이 연체 부실로 위기가 격화되었대요.",
+   "topic": "새마을금고 연체 부실 위기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank building exterior"
+   },
+   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261217170316_2435345_913_953.jpg",
+   "imgs": "이투데이",
+   "imgu": "https://www.etoday.co.kr/news/view/2661789",
+   "story": "경영개선 조치를 받은 새마을금고 103곳이 연체 부실로 위기가 격화되었대요. 합병금고 4곳의 부실채권은 3년 전보다 21.8% 증가했어요. 적자 장기화에 재합병까지 거론되는 상황이래요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJczshHkUkJT9gewGyKk3ZVl9kpBiPHMBtwg1sH6DS26K8U6T1n009tAEfeag"
+  },
+  "조갑제": {
+   "why": "대법원장 탄핵을 규탄하는 대학생들의 공동 행동이 확산되고 있대요.",
+   "topic": "대학가 대법원장 탄핵 규탄",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university students protest"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/news-p.v1.20260825.237dab0a18ed48b3b93e7ab8385b3e51_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639868",
+   "story": "조갑제 대표가 고려대학교의 조희대 대법원장 탄핵소추 규탄 결의와 관련해 입장을 밝혔어요. 고려대 학생들이 극우와 극좌를 심판했다고 평가했대요. 진중권 전 동양대 교수도 고대생들이 대단하다고 반응했어요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
+  },
   "2025 kbs 연예대상": {
    "why": "김숙, 김종민, 신동엽, 전현무 등 대상 후보 7인이 확정됐대요.",
    "topic": "KBS 연예대상 후보 7인",
@@ -17478,6 +17621,64 @@
     "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGILcTobfZxflmYP94nszzSu1sumdY-KtYVQpGXVXFzUEE8vc2c_9Dn6TLB3I"
+  },
+  "전북특별자치도교육청": {
+   "why": "전북특별자치도교육청이 지방공무원 인사를 단행했대요.",
+   "topic": "전북교육청 지방공무원 인사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "government office building"
+   },
+   "img": "https://img.seoul.co.kr//img/n24/seoul_share.png",
+   "imgs": "서울신문",
+   "imgu": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500168",
+   "story": "전북교육청이 771명 규모의 지방공무원 정기인사를 단행했어요. 이번 인사로 신임 행정국장에 김형대 부이사관이 임명됐어요. 핵심 보직을 전면 재배치했다고 해요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
+    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEF-gx3vyQ6L3fxU4mNWwM5vLYwV9Px2QzDxEj7ueTNjQyOZW8PIQ9O15-11Q"
+  },
+  "버스": {
+   "why": "경찰이 8중 추돌사고를 낸 버스기사를 입건하고 블랙박스를 확보했대요.",
+   "topic": "영등포 8중 추돌 버스 사고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "img": "https://stock.mk.co.kr/photos/20261213/PYH2026103102000005400_P4.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1216308",
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgqOb1vIEK92oN8w_plwThxTcbzuw4xnqA7E3kQzmIaPGAxV0C1auKZBH3nL4",
+   "iqt": 1,
+   "story": "경북 성주군의 농어촌버스 하루 이용객이 32.1% 증가했다고 해요. 군은 전기저상버스 도입과 배차 조정 등을 추진해 왔어요. 내년에는 실시간 버스 위치정보 서비스를 제공할 계획이래요.",
+   "sd": "2026-12-19",
+   "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "traffic accident bus"
+   },
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2506/4468616369_414ded6b60_b.jpg",
+    "s": "https://api.openverse.org/v1/images/558107e1-36ca-4e2d-b7ab-b612f283fc7b/thumb/?format=json",
+    "by": "Sistak",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/94801434@N00/4468616369"
+   }
   },
   "박기량": {
    "why": "문경은 감독이 엄지척을 날렸대요.",
@@ -17540,151 +17741,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=70122881"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVFWfy8GHYMSt-PAaPriXq6liyjdm9W0Wob0LGOd1Ci7-wEah4WE53wUdDjhA"
-  },
-  "이현중": {
-   "why": "이현중이 윈터 쇼케이스 전 마지막 경기에서 13점 5리바운드를 기록했대요.",
-   "topic": "이현중 윈터 쇼케이스",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball player on court"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/sports/article/__icsFiles/afieldfile/2026/12/16/sieun_20261216_080048_7cc4a452.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/sports/article/10000916_36946.html",
-   "story": "한국 남자농구 에이스 이현중이 미국 플로리다주 올랜도에서 열리는 2026 NBA G리그 윈터 쇼케이스에 나선대요. 하승진 이후 22년 만의 NBA 리거 도전을 앞두고 있어요. 소속팀 감독 등은 이현중의 NBA 진출 가능성을 높게 평가했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7632/16811802575_1d4da90950_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fa1036ca-6aa9-43bd-bdd3-0db78afc6d1b/thumb/?format=json",
-    "by": "Phil Roeder",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88876166@N00/16811802575"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvCmueRv1d8eriDG3_wOZb5yJ4OT0ZWJrytQnTOh5iFzOxJ8QlsDzs1GPGCCs"
-  },
-  "버스": {
-   "why": "경찰이 8중 추돌사고를 낸 버스기사를 입건하고 블랙박스를 확보했대요.",
-   "topic": "영등포 8중 추돌 버스 사고",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://stock.mk.co.kr/photos/20261213/PYH2026103102000005400_P4.jpg",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1216308",
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgqOb1vIEK92oN8w_plwThxTcbzuw4xnqA7E3kQzmIaPGAxV0C1auKZBH3nL4",
-   "iqt": 1,
-   "story": "경북 성주군의 농어촌버스 하루 이용객이 32.1% 증가했다고 해요. 군은 전기저상버스 도입과 배차 조정 등을 추진해 왔어요. 내년에는 실시간 버스 위치정보 서비스를 제공할 계획이래요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "traffic accident bus"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2506/4468616369_414ded6b60_b.jpg",
-    "s": "https://api.openverse.org/v1/images/558107e1-36ca-4e2d-b7ab-b612f283fc7b/thumb/?format=json",
-    "by": "Sistak",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/94801434@N00/4468616369"
-   }
-  },
-  "설인아": {
-   "why": "무쇠소녀단3에서 독한 훈련 끝에 첫 쇼트트랙 계주를 완주했대요.",
-   "topic": "설인아 쇼트트랙 계주 완주",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "short track speed skating"
-   },
-   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/18/.cache/512/20261218500312.jpg?v=20261219101644",
-   "imgs": "브릿지경제",
-   "imgu": "https://www.viva100.com/article/20261218500315",
-   "story": "배우 설인아가 예능 프로그램에서 독한 훈련을 거쳐 첫 쇼트트랙 계주를 완주했어요. 훈련 중 코너링 난관에 눈물을 보이기도 했고, 멤버들과 함께 첫 2,000m 계주를 마쳤어요. 이번 방송에서는 첫 대회를 치른 멤버들의 모습이 공개됐어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Krylatskoe_Sport_Palace_during_2015_World_Short_Track_Speed_Skating_Championships.jpg",
-    "s": "https://api.openverse.org/v1/images/cec98fa8-9536-4636-be8f-e017ac4d4075/thumb/?format=json",
-    "by": "Oleg Bkhambri (Voltmetro)",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=38908093"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR18AZwusQBcJciEkGeOZ5SRuXnOIfb_rN8qhitKGflVZjgfUE9r43YpTxuEZU"
-  },
-  "전북특별자치도교육청": {
-   "why": "전북특별자치도교육청이 지방공무원 인사를 단행했대요.",
-   "topic": "전북교육청 지방공무원 인사",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "government office building"
-   },
-   "img": "https://img.seoul.co.kr//img/n24/seoul_share.png",
-   "imgs": "서울신문",
-   "imgu": "https://www.seoul.co.kr/news/society/2026/12/18/20261218500168",
-   "story": "전북교육청이 771명 규모의 지방공무원 정기인사를 단행했어요. 이번 인사로 신임 행정국장에 김형대 부이사관이 임명됐어요. 핵심 보직을 전면 재배치했다고 해요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
-    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEF-gx3vyQ6L3fxU4mNWwM5vLYwV9Px2QzDxEj7ueTNjQyOZW8PIQ9O15-11Q"
-  },
-  "한국배구연맹": {
-   "why": "한국배구연맹이 12세 이하 엘리트 유소년 선수를 공개 모집한대요.",
-   "topic": "한국배구연맹 유소년 선수 모집",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball youth training"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216094000007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261216094000007",
-   "story": "한국배구연맹이 유소년 유망주 발굴과 육성을 위해 12세 이하 엘리트 유소년 선수를 공개 모집해요. 초등학생을 대상으로 남녀 유소년 엘리트팀의 새 얼굴을 찾고 있어요. 지원 접수는 내년 1월 4일까지 진행돼요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b4/2018-10-05_Beach_volleyball_Training_at_2018_Summer_Youth_Olympics_%28Martin_Rulsch%29_1.jpg",
-    "s": "https://api.openverse.org/v1/images/2f4fba93-f877-425a-8c8c-bc0863c856eb/thumb/?format=json",
-    "by": "Martin Rulsch, Wikimedia Commons",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=77011307"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu34TpkCZvYZONLqfZj0pvUdIRHqJv2crDWuAjJZB40Xsb4bID-HAfeAD38y0"
   }
  },
  "recent": [
@@ -17762,7 +17818,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCZ2MrChYoFg38A1wuWuyH-A61orsNmKCqEqwCghE_QLDrQp2J_m0kSNg1MA8"
     }
    ],
-   "at": "2026-12-19 10:16",
+   "at": "2026-12-19 10:31",
    "sec": "사회",
    "sec2": []
   },
@@ -17788,7 +17844,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReghX1jEu5a_Kti76KbhY1PA7Fa9zI6NpEA_3ZpF3VNu0ricIAcc9zC4jrfI4"
     }
    ],
-   "at": "2026-12-19 10:16",
+   "at": "2026-12-19 10:31",
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -18091,34 +18147,6 @@
    "sec": "경제",
    "sec2": [
     "연예"
-   ]
-  },
-  {
-   "kw": "정형식",
-   "news": [
-    {
-     "t": "\"한덕수 파면\" 홀로 인용했던 정계선 무작위 추첨에 '주심'",
-     "u": "https://imnews.imbc.com/news/2026/society/article/10000770_36918.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPGhG7td-RewP80y_B_VWmrABUwh8djJFIpsWXDxA36yP7n2CHgjnrpS8NOJY"
-    },
-    {
-     "t": "헌법재판소, 내일 전원재판부 평의 개최…조희대 탄핵심판 논의 전망",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740057",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgFMSUCBYiuAS1JXIi8Oer4wIV8BVG1AVSA0wpYHAXkFi-vpJHvA6FOQ0Xnzs"
-    },
-    {
-     "t": "曺측 이종석 “평생 사법부 있었지만 이건 선넘어”",
-     "u": "https://www.donga.com/news/Society/article/all/20261216/135207453/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRx0CTvTRfA_BO79C_GN0l5Tl3I77bpkF6F11aMvgkZA6JJ2hoQalo9soJ_XUo"
-    }
-   ],
-   "at": "2026-12-16 10:16",
-   "sec": "사회",
-   "sec2": [
-    "정치"
    ]
   },
   {
@@ -27830,7 +27858,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDUk9LKGjFGvrshQbkOpyIixERNbywWh1PvHnXHYcbWWnn2cSseWaYi1st0IM"
     }
    ],
-   "at": "2026-12-19 10:16",
+   "at": "2026-12-19 10:31",
    "sec": "연예",
    "sec2": []
   },
@@ -27908,7 +27936,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvbc3zZ0X7FvU02qKtmyHkTXXRG-zPQAcR205zfj3iKeDQOQGySQQCbL15jQ"
     }
    ],
-   "at": "2026-12-19 10:16",
+   "at": "2026-12-19 10:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27924,19 +27952,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEF-gx3vyQ6L3fxU4mNWwM5vLYwV9Px2QzDxEj7ueTNjQyOZW8PIQ9O15-11Q"
     },
     {
-     "t": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
-     "u": "https://www.yna.co.kr/view/AKR20261217134000062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOPN2WdYrCl93OUakJtp6r3ZR3FicaYtbmloxCJG08c3NIrVaUNZ3e9_A5Ck"
-    },
-    {
      "t": "전북교육청 행정국장에 김형대 부이사관…지방공무원 인사 단행",
      "u": "https://www.news1.kr/local/jeonbuk/6392046",
      "s": "뉴스1",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRCKgId5FR_Dpk50ejlHZ22ug6qkWfFSo5SM708QTSYtOnkK2hNfKxQeD1YHI"
+    },
+    {
+     "t": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
+     "u": "https://www.yna.co.kr/view/AKR20261217134000062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOPN2WdYrCl93OUakJtp6r3ZR3FicaYtbmloxCJG08c3NIrVaUNZ3e9_A5Ck"
     }
    ],
-   "at": "2026-12-19 10:16",
+   "at": "2026-12-19 10:31",
    "sec": "사회",
    "sec2": []
   },
@@ -27962,7 +27990,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2qTVUxONPOs2EcJ6X6U7lTyC-ipuloVTAIKz37_Lk1YfZtxYfYu1qkYH1KK0"
     }
    ],
-   "at": "2026-12-19 10:16",
+   "at": "2026-12-19 10:31",
    "sec": "연예",
    "sec2": []
   },
@@ -27993,15 +28021,101 @@
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "조갑제",
+   "news": [
+    {
+     "t": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
+    },
+    {
+     "t": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+     "u": "https://www.munhwa.com/article/11639868",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLQqQh9lw5JppOOrewQxd1vhMxhTXTGQvnfHk0NOnc5hiWJtXQzygeybW-00"
+    },
+    {
+     "t": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "u": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqshcjmKoBHrjFha2FvH1lcRr5vqlJlgRi4rgD9AK_8qK-bp2sN6g7y39f-4"
+    }
+   ],
+   "at": "2026-12-19 10:31",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "새마을금고",
+   "news": [
+    {
+     "t": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
+     "u": "https://www.etoday.co.kr/news/view/2661789",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJczshHkUkJT9gewGyKk3ZVl9kpBiPHMBtwg1sH6DS26K8U6T1n009tAEfeag"
+    },
+    {
+     "t": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
+     "u": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
+     "s": "뉴스토마토",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZp8kprYnczjp59TeLhBiIJzQA08U0vup3rEL_IIKGjeO0Az98RDu756oM-6Y"
+    },
+    {
+     "t": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
+     "u": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
+     "s": "뉴스락",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXZlkCQRyUX9DMEbJjW8n5Oz6ap8DJS3V-EVXrgueS3_ZcbMk3f09MRyW0NQ8"
+    }
+   ],
+   "at": "2026-12-19 10:31",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-19 10:16",
+ "updated": "2026-12-19 10:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "조갑제",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
+    },
+    {
+     "t": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+     "u": "https://www.munhwa.com/article/11639868",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLQqQh9lw5JppOOrewQxd1vhMxhTXTGQvnfHk0NOnc5hiWJtXQzygeybW-00"
+    },
+    {
+     "t": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "u": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqshcjmKoBHrjFha2FvH1lcRr5vqlJlgRi4rgD9AK_8qK-bp2sN6g7y39f-4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "설인아",
    "traffic": "100+",
@@ -28025,10 +28139,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2qTVUxONPOs2EcJ6X6U7lTyC-ipuloVTAIKz37_Lk1YfZtxYfYu1qkYH1KK0"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "새마을금고",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
+     "u": "https://www.etoday.co.kr/news/view/2661789",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJczshHkUkJT9gewGyKk3ZVl9kpBiPHMBtwg1sH6DS26K8U6T1n009tAEfeag"
+    },
+    {
+     "t": "'경영개선 조치' 새마을금고 103곳, '연체 부실'로 위기 격화",
+     "u": "https://www.newstomato.com/ReadNews.aspx?no=1324721",
+     "s": "뉴스토마토",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZp8kprYnczjp59TeLhBiIJzQA08U0vup3rEL_IIKGjeO0Az98RDu756oM-6Y"
+    },
+    {
+     "t": "[뉴스락 단독] 새마을금고, 연체채권 공시마저 '성역'",
+     "u": "http://www.newslock.co.kr/news/articleView.html?idxno=142859",
+     "s": "뉴스락",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXZlkCQRyUX9DMEbJjW8n5Oz6ap8DJS3V-EVXrgueS3_ZcbMk3f09MRyW0NQ8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "전북특별자치도교육청",
@@ -28041,20 +28185,20 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEF-gx3vyQ6L3fxU4mNWwM5vLYwV9Px2QzDxEj7ueTNjQyOZW8PIQ9O15-11Q"
     },
     {
-     "t": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
-     "u": "https://www.yna.co.kr/view/AKR20261217134000062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOPN2WdYrCl93OUakJtp6r3ZR3FicaYtbmloxCJG08c3NIrVaUNZ3e9_A5Ck"
-    },
-    {
      "t": "전북교육청 행정국장에 김형대 부이사관…지방공무원 인사 단행",
      "u": "https://www.news1.kr/local/jeonbuk/6392046",
      "s": "뉴스1",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRCKgId5FR_Dpk50ejlHZ22ug6qkWfFSo5SM708QTSYtOnkK2hNfKxQeD1YHI"
+    },
+    {
+     "t": "강원교육청, 지방공무원 686명 인사…춘천교육문화관장 김성호",
+     "u": "https://www.yna.co.kr/view/AKR20261217134000062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOPN2WdYrCl93OUakJtp6r3ZR3FicaYtbmloxCJG08c3NIrVaUNZ3e9_A5Ck"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -28082,7 +28226,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -28090,7 +28234,7 @@
   },
   {
    "kw": "함양울산고속도로",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
@@ -28112,7 +28256,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28142,39 +28286,9 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "정치",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
-    },
-    {
-     "t": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
-     "u": "https://www.munhwa.com/article/11639868",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLQqQh9lw5JppOOrewQxd1vhMxhTXTGQvnfHk0NOnc5hiWJtXQzygeybW-00"
-    },
-    {
-     "t": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
-     "u": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqshcjmKoBHrjFha2FvH1lcRr5vqlJlgRi4rgD9AK_8qK-bp2sN6g7y39f-4"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
   },
   {
    "kw": "2025 kbs 연예대상",
@@ -28200,13 +28314,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "이현중",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "‘3점슛 45.6%’ 이현중, NBA 윈터 쇼케이스 출격…하승진 이후 22년 만의 도전",
@@ -28228,65 +28342,39 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "한국배구연맹",
+   "kw": "정치",
    "traffic": "",
    "news": [
     {
-     "t": "배구연맹, KOVO 12세 이하 엘리트 유소년 선수 공개 모집",
-     "u": "https://www.yna.co.kr/view/AKR20261216094000007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu34TpkCZvYZONLqfZj0pvUdIRHqJv2crDWuAjJZB40Xsb4bID-HAfeAD38y0"
+     "t": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743180",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzIZ73OCrIpxe2Zz4KBAeicd4Hc0HMAMncYzdLNdVM6JS9NjNQcF152k0GiYA"
     },
     {
-     "t": "[프로배구] KOVO, 초등 배구 꿈나무 찾는다…내년 1월 4일까지 남녀 신입 선수 선발 접수",
-     "u": "https://www.newspim.com/news/view/20261216000748",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3VKOeRy2taw4kU5a_YAe8v5B5P1CYHWamtrbXilHmzka0ltsvRborWIXx71g"
+     "t": "연세대도 ‘대법원장 탄핵규탄’ 학생총회…대학가로 번진다",
+     "u": "https://www.munhwa.com/article/11639868",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNLQqQh9lw5JppOOrewQxd1vhMxhTXTGQvnfHk0NOnc5hiWJtXQzygeybW-00"
     },
     {
-     "t": "KOVO, U-12 엘리트 배구유망주 공모",
-     "u": "https://www.sedaily.com/article/20127363",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS906DpjNgLHhMXlVVzU1UWWGRzEVIDMwI1MUqnuNspEUrmHJcot9pXshH2nUE"
+     "t": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+     "u": "https://www.chosun.com/national/national_general/2026/12/19/CMAYPSDLTZGAVMRDLCD3PEWNQQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqshcjmKoBHrjFha2FvH1lcRr5vqlJlgRi4rgD9AK_8qK-bp2sN6g7y39f-4"
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "한미약품",
-   "traffic": "",
-   "news": [
-    {
-     "t": "한미약품, 경영권 분쟁 속 본업으로 정면돌파…‘정통 R&D’ 최인영 대표 체제 출범",
-     "u": "https://www.donga.com/news/Economy/article/all/20261218/135226161/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEiRjSIaE0PW59G_ta8L0_3SPBdY2iTVNXpXB60LZcq4VOEfYSg3SJZmpCA0g"
-    },
-    {
-     "t": "\"신약은 회사의 미래\"…R&D 전문가들 경영전면에",
-     "u": "https://www.newsis.com/view/NISX20261217_0003913891",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR032Jn6ishzUjqv-TDmb2CmAoFfnLTlU2ssP5RASNhOtYrzndqsMSZrxzF92k"
-    },
-    {
-     "t": "한미약품 황상연 전 대표, 자진 사임 대신 이사회에 해임 요청",
-     "u": "https://www.sedaily.com/article/20128225",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyp1PXK8yS_THPhKzeoGWDBLcnCmoKSvkYIa4u0LRUX6y2ieLHEc-qd-gHhMw"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
-   "sec2": []
+   "d": -4,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ]
 }
