@@ -1338,11 +1338,12 @@ async function sfRefresh(){if(SFBUSY)return;SFBUSY=true;const pt=$("#ptr");if(pt
     else{ind.style.opacity="";ind.style.transform=""}y0=null;dy=0},{passive:true})})();
 function sfPTR(){const f=$("#feed");if(!f||f._ptr)return;f._ptr=1;const ind=document.createElement("div");ind.id="ptr";ind.className="ptr";f.parentNode.insertBefore(ind,f);
   let y0=null,dy=0;
-  f.addEventListener("touchstart",e=>{y0=f.scrollTop<=2?e.touches[0].clientY:null;dy=0},{passive:true});
+  /* 12/20 사장님 "뜻 창 열었다 스크롤로 내리면 뒤 화면도 같이 내려가며 리프레시" → 창(.pn)에서 시작한 손동작·창 열린(lock) 동안은 당겨서 새로고침 안 함 */
+  f.addEventListener("touchstart",e=>{y0=(f.scrollTop<=2&&!f.classList.contains("lock")&&!(e.target.closest&&e.target.closest(".pn")))?e.touches[0].clientY:null;dy=0},{passive:true});
   f.addEventListener("touchmove",e=>{if(y0===null)return;dy=e.touches[0].clientY-y0;if(dy>8&&f.scrollTop<=2){ind.style.opacity=Math.min(1,dy/70);ind.style.transform=`translate(-50%,${Math.min(dy,140)/2.2}px)`;ind.textContent=dy>80?"↻ 놓으면 새로고침":"↓ 당겨서 새로고침"}},{passive:true});
   f.addEventListener("touchend",()=>{if(y0!==null&&dy>80)sfRefresh();else{ind.style.opacity="";ind.style.transform=""}y0=null;dy=0},{passive:true});
   /* PC: 맨 위에서 휠을 위로 세게 굴리면 */
-  let wsum=0,wt=0;f.addEventListener("wheel",e=>{if(f.scrollTop>2||e.deltaY>=0){wsum=0;return}const n=Date.now();if(n-wt>600)wsum=0;wt=n;wsum-=e.deltaY;if(wsum>500){wsum=0;sfRefresh()}},{passive:true})}
+  let wsum=0,wt=0;f.addEventListener("wheel",e=>{if(f.scrollTop>2||e.deltaY>=0||f.classList.contains("lock")){wsum=0;return}const n=Date.now();if(n-wt>600)wsum=0;wt=n;wsum-=e.deltaY;if(wsum>500){wsum=0;sfRefresh()}},{passive:true})}
 const SFCATS=CATSET.rank.map(k=>[k,k]);
 let SFCAT="전체",SFALL=[];
 function sfCatOf(it){return LBL(it)}
