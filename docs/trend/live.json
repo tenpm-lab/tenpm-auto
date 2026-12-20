@@ -4,7 +4,7 @@
   {
    "kw": "맨유 아스날",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "레이더",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 2,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "파리바게뜨",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 3,
    "news": [
     {
@@ -90,7 +90,7 @@
   {
    "kw": "선덜랜드 대 크리스털 팰리스",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 4,
    "news": [
     {
@@ -118,7 +118,7 @@
   {
    "kw": "노팅엄 포레스트 대 에버턴",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 5,
    "news": [
     {
@@ -228,7 +228,7 @@
   {
    "kw": "이병태",
    "first": "00:16",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -256,7 +256,7 @@
   {
    "kw": "피의자",
    "first": "00:16",
-   "last": "00:16",
+   "last": "00:31",
    "best": 2,
    "news": [
     {
@@ -282,38 +282,37 @@
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "셀타 비고 대 아틀레티코",
+   "first": "00:31",
+   "last": "00:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853571",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
+    },
+    {
+     "t": "'스페인 현지 맹비난' 상처받은 이강인, 보란듯이 증명할 기회... 셀타 비고전 선발 출전",
+     "u": "https://www.mt.co.kr/sports/2026/12/20/2026122021553151709",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsB6zhItBRi8c4seZekNZ3lH81U9ZB3Q3JXt0mup_w-s-lgpTr7wTJ5nEdsw"
+    },
+    {
+     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "u": "https://sports.khan.co.kr/article/202612200606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "카이 하베르츠": {
-   "why": "6경기 무승 끝에 본머스를 완파하고 선두 독주를 재시동했대요.",
-   "topic": "아스널 본머스 4-1 완파",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261214074552_2432747_1200_1081.jpeg",
-   "imgs": "이투데이",
-   "imgu": "https://www.etoday.co.kr/news/view/2660243",
-   "story": "아스널이 6경기 무승 끝에 본머스를 4-1로 완파하며 프리미어리그 선두 독주를 재시동했어요. 외데고르는 하베르츠가 원한 페널티킥을 맡아 아스널 통산 50골을 넣었어요. 한편 바이에른 뮌헨이 하베르츠 영입을 추진한다는 소식이 나왔어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhiVoxfkluxYNcLCa64EJ6AbKd-KEdySoFPfyg8j1dw85py5HgY_ohXMNmITI"
-  },
   "장유빈": {
    "why": "골프존 차이나 오픈 결선이 17일에 개막한대요.",
    "topic": "장유빈 골프존 차이나 오픈 출전",
@@ -17801,6 +17800,37 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg"
   },
+  "배달": {
+   "why": "아파트들의 배달 오토바이 출입 금지를 두고 갈등이 반복되고 있대요.",
+   "topic": "배달 오토바이 출입 금지 갈등",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "delivery motorcycle parking"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261210.7709bb61d7124096978533d44f7c04b5_P1.jpeg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612201519001",
+   "story": "일부 아파트 단지에서 배달 오토바이 출입 제한을 두고 갈등이 이어지고 있어요. 청담르엘아파트의 출입 제한과 관련해 국가인권위원회의 판단에 관심이 쏠리고 있대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/41/104435268_4fec1f821d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e30b8c8f-47ec-4074-b4b9-def130ff3caf/thumb/?format=json",
+    "by": "Tracy Hunter",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11121785@N00/104435268"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvwgtOLo0SLwPZmXeKTwesjgLwM090N1ilc9pEKWATUuogrt1V22J4vWmziYI"
+  },
   "맨유 아스날": {
    "why": "아스널전 앞두고 아르테타가 라이벌 맨유를 감쌌대요.",
    "topic": "맨유 아스날전 앞둔 관심",
@@ -17830,9 +17860,9 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
   },
-  "선덜랜드 대 크리스털 팰리스": {
-   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
-   "topic": "크리스털 팰리스 리그컵 4강 진출",
+  "셀타 비고 대 아틀레티코": {
+   "why": "스페인 매체에서 셀타 비고전 선발 제외 위기라고 보도했대요",
+   "topic": "이강인 셀타 비고전 선발",
    "tag": "스포츠",
    "by": "AI",
    "ev": "",
@@ -17841,23 +17871,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "football stadium match"
+    "q": "soccer stadium match"
    },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
-   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853571_441398_5338_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=853571",
+   "story": "아틀레티코 마드리드의 이강인이 직전 경기에서 2도움을 올리고도 셀타 비고전 선발 제외 위기에 놓였대요. 스페인 현지 매체들은 시메오네 감독이 마지막 전술 훈련에서 아르나우 오르티스를 선발 조에 넣었다고 보도했어요. 경기는 21일 오전 0시 15분에 열려요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
   },
   "레이더": {
    "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
@@ -17917,72 +17947,10 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
   },
-  "피의자": {
-   "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
-   "topic": "특검 허철훈 전 사무총장 조사",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "korean court building"
-   },
-   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251792_1280.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
-   "story": "선관위 특검팀이 허철훈 전 중앙선거관리위원회 사무총장을 2차 피의자 조사한대요. 공명선거추진활동비 부당 지급 의혹과 특정범죄가중처벌법상 국고손실 등 혐의를 받고 있어요. 특검은 21일 오전 9시 30분에 허 전 사무총장을 재차 소환해 조사할 예정이에요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
-    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
-    "by": "dbking",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
-  },
-  "배달": {
-   "why": "아파트들의 배달 오토바이 출입 금지를 두고 갈등이 반복되고 있대요.",
-   "topic": "배달 오토바이 출입 금지 갈등",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "delivery motorcycle parking"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261210.7709bb61d7124096978533d44f7c04b5_P1.jpeg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612201519001",
-   "story": "일부 아파트 단지에서 배달 오토바이 출입 제한을 두고 갈등이 이어지고 있어요. 청담르엘아파트의 출입 제한과 관련해 국가인권위원회의 판단에 관심이 쏠리고 있대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/41/104435268_4fec1f821d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e30b8c8f-47ec-4074-b4b9-def130ff3caf/thumb/?format=json",
-    "by": "Tracy Hunter",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11121785@N00/104435268"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvwgtOLo0SLwPZmXeKTwesjgLwM090N1ilc9pEKWATUuogrt1V22J4vWmziYI"
-  },
-  "노팅엄 포레스트 대 에버턴": {
-   "why": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요.",
-   "topic": "노팅엄 대 에버턴 경기 프리뷰",
-   "tag": "",
+  "선덜랜드 대 크리스털 팰리스": {
+   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
+   "topic": "크리스털 팰리스 리그컵 4강 진출",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
@@ -17990,23 +17958,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "football match preview"
+    "q": "football stadium match"
    },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797759344823_match_thumb_1557525_70c9e4ca.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the",
-   "story": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요. 두 팀은 2026년 12월 20일 오후 9시 시티 그라운드에서 만날 예정이래요.",
+   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
+   "imgs": "SPOTV NEWS",
+   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
+   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3074/2324107316_699a2a34b1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f84d54fe-9067-429e-84f2-f23c431258c3/thumb/?format=json",
-    "by": "Ben Sutherland",
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/60179301@N00/2324107316"
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
   },
   "파리바게뜨": {
    "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
@@ -18038,6 +18006,66 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=138702208"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdZJYujQT5Mv-uLmr7ytPKaQzORz4VDHAzPSC6eGGVW6i8DYzFB6jQCkhbes"
+  },
+  "피의자": {
+   "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
+   "topic": "특검 허철훈 전 사무총장 조사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean court building"
+   },
+   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251792_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
+   "story": "선관위 특검팀이 허철훈 전 중앙선거관리위원회 사무총장을 2차 피의자 조사한대요. 공명선거추진활동비 부당 지급 의혹과 특정범죄가중처벌법상 국고손실 등 혐의를 받고 있어요. 특검은 21일 오전 9시 30분에 허 전 사무총장을 재차 소환해 조사할 예정이에요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
+  },
+  "노팅엄 포레스트 대 에버턴": {
+   "why": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요.",
+   "topic": "노팅엄 대 에버턴 경기 프리뷰",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football match preview"
+   },
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797759344823_match_thumb_1557525_70c9e4ca.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the",
+   "story": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요. 두 팀은 2026년 12월 20일 오후 9시 시티 그라운드에서 만날 예정이래요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3074/2324107316_699a2a34b1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f84d54fe-9067-429e-84f2-f23c431258c3/thumb/?format=json",
+    "by": "Ben Sutherland",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/60179301@N00/2324107316"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
   }
  },
  "recent": [
@@ -28004,7 +28032,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28024,7 +28052,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPe0rsPtjgItaT6vpk0Mlk1JG791GYHeChZMdFzB2ZEQLd6J6EFaUVQUJTk-o"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28104,7 +28132,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "정치",
    "sec2": []
   },
@@ -28130,7 +28158,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28158,7 +28186,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1JptKbQ-NdOfRJrMY251Ssst9uxBQwaDmdp8dlIH6zn2EYshoPYkNKzG1c4"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28212,7 +28240,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "정치",
    "sec2": []
   },
@@ -28238,20 +28266,74 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "at": "2026-12-21 00:16",
+   "at": "2026-12-21 00:31",
    "sec": "사회",
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "셀타 비고 대 아틀레티코",
+   "news": [
+    {
+     "t": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853571",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
+    },
+    {
+     "t": "'스페인 현지 맹비난' 상처받은 이강인, 보란듯이 증명할 기회... 셀타 비고전 선발 출전",
+     "u": "https://www.mt.co.kr/sports/2026/12/20/2026122021553151709",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsB6zhItBRi8c4seZekNZ3lH81U9ZB3Q3JXt0mup_w-s-lgpTr7wTJ5nEdsw"
+    },
+    {
+     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "u": "https://sports.khan.co.kr/article/202612200606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
+    }
+   ],
+   "at": "2026-12-21 00:31",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 00:16",
+ "updated": "2026-12-21 00:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "셀타 비고 대 아틀레티코",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853571",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
+    },
+    {
+     "t": "'스페인 현지 맹비난' 상처받은 이강인, 보란듯이 증명할 기회... 셀타 비고전 선발 출전",
+     "u": "https://www.mt.co.kr/sports/2026/12/20/2026122021553151709",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsB6zhItBRi8c4seZekNZ3lH81U9ZB3Q3JXt0mup_w-s-lgpTr7wTJ5nEdsw"
+    },
+    {
+     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "u": "https://sports.khan.co.kr/article/202612200606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
   {
    "kw": "이병태",
    "traffic": "1000+",
@@ -28275,8 +28357,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28303,8 +28385,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28334,7 +28416,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28362,7 +28444,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28390,7 +28472,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28420,7 +28502,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28442,13 +28524,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "배달",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "배달 오토바이 막아선 ‘천룡인 아파트’···5년째 반복된 출입 갈등, 인권위 판단 달라질까",
@@ -28470,7 +28552,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28500,39 +28582,11 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "브래디 앤더슨",
-   "traffic": "",
-   "news": [
-    {
-     "t": "미운 우리 새끼 : 브래디 앤더슨, 천무 스테파니에게 저녁 데이트 신청했던 첫 만남 회상",
-     "u": "https://programs.sbs.co.kr/enter/woori/clip/52019/OC485135906",
-     "s": "programs.sbs.co.kr",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREK9Y9-m_0xcKPOQBLhPj5ghOsEfrdsFWGmieUh3u-843OMxqWWcXini7z37Q"
-    },
-    {
-     "t": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg"
-    },
-    {
-     "t": "스테파니, 23세 연상 브래디 앤더슨과 러브스토리 공개…\"첫눈에 호감\"",
-     "u": "https://www.news1.kr/entertain/broadcast-tv/6392982",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQevGrKU3myHJYp1NS1lovfCPHNCjnSkWIniIjBqzaS-Iy8jxDwzquHtkHvQPs"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "연예",
-   "sec2": []
   }
  ]
 }
