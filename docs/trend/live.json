@@ -1234,7 +1234,7 @@
   {
    "kw": "경마",
    "first": "09:46",
-   "last": "10:46",
+   "last": "11:01",
    "best": 1,
    "news": [
     {
@@ -1262,7 +1262,7 @@
   {
    "kw": "도경완",
    "first": "09:46",
-   "last": "10:46",
+   "last": "11:01",
    "best": 2,
    "news": [
     {
@@ -1348,7 +1348,7 @@
   {
    "kw": "키움 히어로즈",
    "first": "10:02",
-   "last": "10:46",
+   "last": "11:01",
    "best": 1,
    "news": [
     {
@@ -1376,7 +1376,7 @@
   {
    "kw": "윤석화",
    "first": "10:17",
-   "last": "10:46",
+   "last": "11:01",
    "best": 1,
    "news": [
     {
@@ -1404,15 +1404,9 @@
   {
    "kw": "아틀레티코 마드리드",
    "first": "10:17",
-   "last": "10:46",
+   "last": "11:01",
    "best": 2,
    "news": [
-    {
-     "t": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
-     "u": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPyDdJTUNw3VfVl2n8429sERAKPlIJOFwKKj9a7LgH4zwSwMUMZzfkCmMH0mI"
-    },
     {
      "t": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
      "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
@@ -1424,6 +1418,12 @@
      "u": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
      "s": "머니투데이",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQirAOQIDvr_Pw89GIK3KCNyDfUfbtB6bA4VnUhZW-R4l-Lc9_MO3pxh3dcCGI"
+    },
+    {
+     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "u": "https://sports.khan.co.kr/article/202612200606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
     }
    ],
    "sec": "스포츠",
@@ -1432,7 +1432,7 @@
   {
    "kw": "lg에너지솔루션",
    "first": "10:17",
-   "last": "10:46",
+   "last": "11:01",
    "best": 4,
    "news": [
     {
@@ -1460,7 +1460,7 @@
   {
    "kw": "김길리",
    "first": "10:17",
-   "last": "10:46",
+   "last": "11:01",
    "best": 5,
    "news": [
     {
@@ -1470,16 +1470,16 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es"
     },
     {
+     "t": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAp_R7QWP75QQjG8G-5f3-b6YpTkh0MRJn93QC8jJsiXfsw-Sd_OJuG4b_HRM"
+    },
+    {
      "t": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
      "u": "https://www.jemin.com/news/articleView.html?idxno=853398",
      "s": "제민일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqrYCoUnxyiCO7CNoI5fssUfQrBPm_82jqt4sOaDKHjJfB3xIqKtVh2INxjc"
-    },
-    {
-     "t": "'올림픽 2관왕이 국내 대회서 꼴찌라니' 김길리, 1000m 준결승 충격 탈락...월드투어 金 싹쓸이한 최민정도 우승 실패",
-     "u": "https://www.mt.co.kr/sports/2026/12/19/202612191828776054O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS78atfb1o4YjU-5tSp0gAxIYskVJiH3LA0ADCyETt-KLQCc9lP26YMFyJmFwo"
     }
    ],
    "sec": "스포츠",
@@ -1488,7 +1488,7 @@
   {
    "kw": "김예건",
    "first": "10:46",
-   "last": "10:46",
+   "last": "11:01",
    "best": 1,
    "news": [
     {
@@ -1504,10 +1504,38 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtW4gqEhA2Ddrw1v5bmdjZlYwq2-WToRlojtfJYgks9lGZiEQFrKO62x6NJiU"
     },
     {
-     "t": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpsSH2E07QMaJ8eK1kMMJ0MW3vpGQU2-bwDq3wftFpumlDRUD8MxK5znq7G0E"
+     "t": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
+     "u": "https://www.etoday.co.kr/news/view/2662603",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ97NphplGWzK5lfg6uz6OFViIq5AQLzsiZuzjcFE9n_DW8AhUAVMsVaydwLoU"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "박지성",
+   "first": "11:01",
+   "last": "11:01",
+   "best": 2,
+   "news": [
+    {
+     "t": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853135",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCsTJF9XhePh_or7t3lIuWZRDxjH9YxaWXZMwMARYohMDE7uDAdURYMUvmRwU"
+    },
+    {
+     "t": "아르헨서 뭉친 ‘못생긴 놈·착한 놈·나쁜 놈’ 맨유 3총사",
+     "u": "https://www.koreatimes.com/article/11636091",
+     "s": "미주한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMRpA8szzd2wJxWemPbrXqBq8g3apCTqUV8ss_Cim5IGzNRY76NoGNi58tZTE"
+    },
+    {
+     "t": "'대한민국 축구 역사에 이런 조합이 있었나' 박지성이 뿌리고 메시가 마무리한다...亞 유일 초대받은 해버지, 생애 최초 '축구의 신'과 한솥밥",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DQYJXMJSTCM3CGAZDINBVHA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2qEY0dLysyXLorj6eOKWwg0hMsgfuYemrrvgKCjuDsjtqojIi78OF5jaUeg0"
     }
    ],
    "sec": "스포츠",
@@ -1515,22 +1543,6 @@
   }
  ],
  "why": {
-  "패딩": {
-   "why": "슈퍼 엘니뇨로 포근한 겨울이 이어지면서 패딩 대신 퍼 재킷이 불티나게 팔렸대요.",
-   "topic": "따뜻한 겨울 패딩 대신 퍼 재킷",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://img.hankyung.com/photo/202612/01.46742611.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612149227i",
-   "story": "예년보다 포근한 겨울 날씨가 이어지면서 두꺼운 패딩 판매가 줄고 의류업계가 시름에 잠겼대요. 반면 퍼 재킷과 미드패딩, 레인부츠 같은 품목은 불티나게 팔렸다고 해요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq61n2jgaJPqwyEtreEFkg9_N5JbWRCuZH5Q3ExrAONneGkf9lfHTImmYkzmc"
-  },
   "카트라이더": {
    "why": "서비스 종료 3년 만에 카트라이더 비공개 테스트를 모집한대요.",
    "topic": "카트라이더 CBT 모집 부활",
@@ -18914,64 +18926,6 @@
     "src": "https://www.flickr.com/photos/59398780@N00/52667635733"
    }
   },
-  "김예건": {
-   "why": "후반에 교체로 출전해 팀의 2-1 역전승에 함께했대요.",
-   "topic": "김예건 즈베즈다 역전승",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer match stadium"
-   },
-   "img": "https://img.newspim.com/news/2026/12/18/2612180847511600_334_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20261218000183",
-   "story": "유망주 김예건이 컨퍼런스리그 경기에서 후반 교체로 출전해 팀의 2-1 역전승에 함께했어요. 하지만 유럽 진출 반년 만에 즈베즈다에서 방출될 위기에 놓였다는 현지 매체 보도가 나왔어요. 리예라 감독의 테스트를 통과하지 못해 새로운 팀을 찾는 중이래요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkpa45aeOHjYg67VQ3SWfoVocC0KYArEwDCh0KM9hfPaqz3ijiHdpX62PAUuU"
-  },
-  "윤석화": {
-   "why": "뇌종양으로 사망한 지 1년이 되어 오늘 1주기를 맞이했대요.",
-   "topic": "연극배우 윤석화 1주기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "theatre stage lights"
-   },
-   "img": "https://img1.newsis.com/2025/12/19/NISI20251219_0021101437_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261219_0003915811",
-   "story": "연극계 거장 故 윤석화가 뇌종양 투병 끝에 세상을 떠난 지 1년이 됐어요. 향년 69세로 별세한 고인의 1주기를 맞아 추모가 이어지고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2304/2068433063_fd064edfe2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9afeff1d-f696-4882-a170-11df72ec05b2/thumb/?format=json",
-    "by": "DanBrady",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11853009@N07/2068433063"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hehM-snxooiKBd4vkEfq03t7nA0G6ms7EE_FnJ02sp4T8W5tZlzEM0nOZnc"
-  },
   "편의점": {
    "why": "방한객 2천만 명을 넘으며 외국인 고객의 편의점 매출이 50% 이상 증가했대요.",
    "topic": "외국인 한국 편의점 이용",
@@ -19003,92 +18957,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVBkotxsER_W82s_bR_ZcnSPQRO7tig1VtIidWFZ2e2jSAV0iiWT-1NXash1U"
   },
-  "김길리": {
-   "why": "회장배 쇼트트랙 3000m에서 우승을 차지했대요.",
-   "topic": "쇼트트랙 선수 김길리 우승",
-   "tag": "",
+  "김예건": {
+   "why": "후반에 교체로 출전해 팀의 2-1 역전승에 함께했대요.",
+   "topic": "김예건 즈베즈다 역전승",
+   "tag": "스포츠",
    "by": "AI",
-   "ev": "우승",
+   "ev": "",
    "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "speed skating track"
+    "q": "soccer match stadium"
    },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112207720001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261219057800007",
-   "story": "김길리가 제42회 회장배 쇼트트랙 대회 여자 일반부 3000m 결승에서 우승을 차지했어요. 최민정과 함께 출전한 성남시청은 여자 계주에서 2위에 올랐어요.",
+   "img": "https://img.newspim.com/news/2026/12/18/2612180847511600_334_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261218000183",
+   "story": "유망주 김예건이 컨퍼런스리그 경기에서 후반 교체로 출전해 팀의 2-1 역전승에 함께했어요. 하지만 유럽 진출 반년 만에 즈베즈다에서 방출될 위기에 놓였다는 현지 매체 보도가 나왔어요. 리예라 감독의 테스트를 통과하지 못해 새로운 팀을 찾는 중이래요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sign_for_the_speed_skating_track_%2853971175057%29.jpg",
-    "s": "https://api.openverse.org/v1/images/33e08ccb-6597-49cc-b085-cb536a953449/thumb/?format=json",
-    "by": "Chris Rycroft from Madison, Wisconsin, U",
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
     "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=153129610"
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es"
-  },
-  "lg에너지솔루션": {
-   "why": "일본 이스즈와 3806억원 규모의 배터리 공급 계약을 공개했대요.",
-   "topic": "LG에너지솔루션 배터리 공급",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "lithium ion battery"
-   },
-   "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261220072138047412bd56fbc3c21121419978.jpg",
-   "imgs": "글로벌이코노믹",
-   "imgu": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
-   "story": "LG에너지솔루션이 일본 이스즈자동차와 맺은 3806억원 규모의 배터리 공급 계약 금액을 공개했어요. 정보공개 유보 기간이 끝나 정정 공시를 통해 밝혀졌어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG",
-    "s": "https://api.openverse.org/v1/images/fc951537-3f00-40a3-abb7-f99303086bd6/thumb/?format=json",
-    "by": "RudolfSimon",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=23083583"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH5ilDo2ch8krs-tzx7QLNmEI6uBwNQ1c1hfpOxN642jegpA3Th0Yr-ryK4lA"
-  },
-  "도경완": {
-   "why": "도경완이 318만 원 시계를 구매한 후 쏟아진 반응에 대해 형편에 맞게 구매했다고 해명했대요.",
-   "topic": "도경완 시계 구매 해명",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury wrist watch"
-   },
-   "img": "https://newsimg.hankookilbo.com/2026/12/19/aaad58a6-d2dc-4f84-84f9-3b28d145e21f.jpg",
-   "imgs": "한국일보",
-   "imgu": "https://www.hankookilbo.com/news/article/A2026121915410004683",
-   "story": "도경완이 318만 원 시계를 구매한 후 쏟아진 반응에 대해 형편에 맞게 구매했다고 해명했어요. 통장 잔액 발언과 맞물려 이어진 논란에 대해 너그러이 봐달라고 전했어요. 성형외과 친구의 권유로 얼굴 점을 제거한 사연도 공개했어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3615/3315764272_48491d830a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7008c74d-ad6c-4def-94c0-6cd4e3714194/thumb/?format=json",
-    "by": "alexkerhead",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/26354629@N02/3315764272"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmqkuZF7SkEoQAebygszuGDATgLRhJWvTwvP8m8VSCOUKfcsGzq609YKSDLo"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkpa45aeOHjYg67VQ3SWfoVocC0KYArEwDCh0KM9hfPaqz3ijiHdpX62PAUuU"
   },
   "아틀레티코 마드리드": {
    "why": "이강인만 바라보는 아틀레티코 마드리드 이야기가 나왔대요.",
@@ -19119,6 +19015,64 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
    }
   },
+  "도경완": {
+   "why": "도경완이 318만 원 시계를 구매한 후 쏟아진 반응에 대해 형편에 맞게 구매했다고 해명했대요.",
+   "topic": "도경완 시계 구매 해명",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "luxury wrist watch"
+   },
+   "img": "https://newsimg.hankookilbo.com/2026/12/19/aaad58a6-d2dc-4f84-84f9-3b28d145e21f.jpg",
+   "imgs": "한국일보",
+   "imgu": "https://www.hankookilbo.com/news/article/A2026121915410004683",
+   "story": "도경완이 318만 원 시계를 구매한 후 쏟아진 반응에 대해 형편에 맞게 구매했다고 해명했어요. 통장 잔액 발언과 맞물려 이어진 논란에 대해 너그러이 봐달라고 전했어요. 성형외과 친구의 권유로 얼굴 점을 제거한 사연도 공개했어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3615/3315764272_48491d830a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7008c74d-ad6c-4def-94c0-6cd4e3714194/thumb/?format=json",
+    "by": "alexkerhead",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/26354629@N02/3315764272"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmqkuZF7SkEoQAebygszuGDATgLRhJWvTwvP8m8VSCOUKfcsGzq609YKSDLo"
+  },
+  "김길리": {
+   "why": "회장배 쇼트트랙 3000m에서 우승을 차지했대요.",
+   "topic": "쇼트트랙 선수 김길리 우승",
+   "tag": "",
+   "by": "AI",
+   "ev": "우승",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "speed skating track"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/11/22/PYH2026112207720001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261219057800007",
+   "story": "김길리가 제42회 회장배 쇼트트랙 대회 여자 일반부 3000m 결승에서 우승을 차지했어요. 최민정과 함께 출전한 성남시청은 여자 계주에서 2위에 올랐어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Sign_for_the_speed_skating_track_%2853971175057%29.jpg",
+    "s": "https://api.openverse.org/v1/images/33e08ccb-6597-49cc-b085-cb536a953449/thumb/?format=json",
+    "by": "Chris Rycroft from Madison, Wisconsin, U",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=153129610"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es"
+  },
   "경마": {
    "why": "한국마사회가 경마공원 이전 논의를 본격화하고 경기도와 협의에 착수했대요.",
    "topic": "경마공원 이전 논의",
@@ -19148,6 +19102,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq-31e9a236p-6u8hPqfmEL-FbD0YJEvFtCqVFQVUTIthWS1uFYLc6NyWnKCY"
   },
+  "윤석화": {
+   "why": "뇌종양으로 사망한 지 1년이 되어 오늘 1주기를 맞이했대요.",
+   "topic": "연극배우 윤석화 1주기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "theatre stage lights"
+   },
+   "img": "https://img1.newsis.com/2025/12/19/NISI20251219_0021101437_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261219_0003915811",
+   "story": "연극계 거장 故 윤석화가 뇌종양 투병 끝에 세상을 떠난 지 1년이 됐어요. 향년 69세로 별세한 고인의 1주기를 맞아 추모가 이어지고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2304/2068433063_fd064edfe2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9afeff1d-f696-4882-a170-11df72ec05b2/thumb/?format=json",
+    "by": "DanBrady",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11853009@N07/2068433063"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-hehM-snxooiKBd4vkEfq03t7nA0G6ms7EE_FnJ02sp4T8W5tZlzEM0nOZnc"
+  },
   "키움 히어로즈": {
    "why": "KIA 구애 속 김호령의 거취와 관련된 기사가 보도되었대요.",
    "topic": "키움 김호령 영입 불발",
@@ -19176,6 +19159,64 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=147149088"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0"
+  },
+  "lg에너지솔루션": {
+   "why": "일본 이스즈와 3806억원 규모의 배터리 공급 계약을 공개했대요.",
+   "topic": "LG에너지솔루션 배터리 공급",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lithium ion battery"
+   },
+   "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=20261220072138047412bd56fbc3c21121419978.jpg",
+   "imgs": "글로벌이코노믹",
+   "imgu": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
+   "story": "LG에너지솔루션이 일본 이스즈자동차와 맺은 3806억원 규모의 배터리 공급 계약 금액을 공개했어요. 정보공개 유보 기간이 끝나 정정 공시를 통해 밝혀졌어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Lithium-Ion_Battery_for_BMW_i3_-_Battery_Pack.JPG",
+    "s": "https://api.openverse.org/v1/images/fc951537-3f00-40a3-abb7-f99303086bd6/thumb/?format=json",
+    "by": "RudolfSimon",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=23083583"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH5ilDo2ch8krs-tzx7QLNmEI6uBwNQ1c1hfpOxN642jegpA3Th0Yr-ryK4lA"
+  },
+  "박지성": {
+   "why": "박지성과 메시 등이 테베스의 은퇴 경기 전체 명단에 확정되었대요.",
+   "topic": "박지성 테베스 은퇴 경기 참가",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853135_440880_3950_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853135",
+   "story": "박지성이 카를로스 테베스의 은퇴 경기에 참석하기 위해 아르헨티나를 방문했어요. 이번 경기에서 리오넬 메시와 생애 처음으로 같은 팀에서 호흡을 맞추게 되었어요. 아시아 선수로 유일하게 초청받아 세계적인 스타들과 함께 출전해요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCsTJF9XhePh_or7t3lIuWZRDxjH9YxaWXZMwMARYohMDE7uDAdURYMUvmRwU"
   }
  },
  "recent": [
@@ -20039,80 +20080,6 @@
    ],
    "at": "2026-12-19 10:16",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "윤성한",
-   "news": [
-    {
-     "t": "\"그대로 뒀으면 30억\" 주식 단타로 250억 매매한 개그맨…억대 손해",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/17/2026121705530811264",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2Btki9cUY2iUup6sXgvkHtdx5tGoO0LX6c84oSY_Px95wTKJYvYoCeosQQQU"
-    },
-    {
-     "t": "단타로 250억 사고판 윤성한, 남은 건 '마이너스 1억700만원'",
-     "u": "https://mobile.newsis.com/view.html?ar_id=NISX20261217_0003912310",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTukyuNVSaR6owKvO_jcEC1N4TX1bfR4F8e41TkKig5BXWgjdwTmAxI4HToUZY"
-    },
-    {
-     "t": "“갖고 있었으면 30억”…윤성한, 250억 단타 매매에 1억 넘게 날렸다",
-     "u": "https://www.mk.co.kr/news/hot-issues/12236288",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREyiOYltTzsBtFfCxzuYB9RYSaEBEGaVLt3GWtQts6VJajeaK1xzosqkMCUUk"
-    }
-   ],
-   "at": "2026-12-17 10:46",
-   "sec": "경제",
-   "sec2": [
-    "연예"
-   ]
-  },
-  {
-   "kw": "스페이스 엑스 스타링크",
-   "news": [
-    {
-     "t": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…이유는?",
-     "u": "https://www.donga.com/news/It/article/all/20261216/135211082/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRWJpsUD0lL3V33CkmgVymXHHTj8mZlTsKpJtCxdog3pQ2lgedHIu3kRfGD9vQ"
-    },
-    {
-     "t": "스페이스X, 스타링크 위성 1000기 궤도서 내린다…왜? [우주로 간다]",
-     "u": "https://zdnet.co.kr/view/?no=20261215153758",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqgESPtWRc6k_yM6sQVcam-WUHvXF2HDgpS06v-dcioOY-sz51EOzpyLTcP3k"
-    }
-   ],
-   "at": "2026-12-17 10:46",
-   "sec": "IT",
-   "sec2": []
-  },
-  {
-   "kw": "제32보병사단",
-   "news": [
-    {
-     "t": "참군인 대상 陸32사 김유빈 군무원…훈련중 부상전우 돕다 큰 부상",
-     "u": "https://www.newsis.com/view/NISX20261216_0003911762",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRllr0eZk3xYs9ASf2p50eYRP3xCkn6XI9sR8Q9tBV0S92gD9z4umIGsvlxaZ0"
-    },
-    {
-     "t": "32사단 김유빈 주무관 참군인 대상 포상금 전액 기탁 '잔잔한 감동'",
-     "u": "https://www.pressian.com/pages/articles/2026121614432103490",
-     "s": "프레시안",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVoMIMxRtijhWfAgSCKu7alScfIBGrQeonRRykuluvY2Rt3AnbLt2bJE2lRNg"
-    },
-    {
-     "t": "전우 돕다 다친 해병대 부사관, 이번엔 '참군인 대상' 포상금 전액 쾌척",
-     "u": "https://m.joongdo.co.kr/view.php?key=20261216010005863",
-     "s": "중도일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJOqF8VJ8ZvEyfWNPTpRt2zthnaO6vCnOsATwqAsIhkZwnM2fzEVN5UlhWZn8"
-    }
-   ],
-   "at": "2026-12-17 10:46",
-   "sec": "사회",
    "sec2": []
   },
   {
@@ -26073,13 +26040,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtW4gqEhA2Ddrw1v5bmdjZlYwq2-WToRlojtfJYgks9lGZiEQFrKO62x6NJiU"
     },
     {
-     "t": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpsSH2E07QMaJ8eK1kMMJ0MW3vpGQU2-bwDq3wftFpumlDRUD8MxK5znq7G0E"
+     "t": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
+     "u": "https://www.etoday.co.kr/news/view/2662603",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ97NphplGWzK5lfg6uz6OFViIq5AQLzsiZuzjcFE9n_DW8AhUAVMsVaydwLoU"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29484,7 +29451,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLEgEF3sCvqYiMHHJF3PR52i1sE2LSjkAU6Nv-vcWLppMGjYaDqQTecfBmTTI"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "사회",
    "sec2": []
   },
@@ -29510,7 +29477,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCpnG9zo-BML4GCsKLaELJvkFdMcHHiFmLrB3UNSgPKZ4bUEoTFUIvXtnzB8I"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "연예",
    "sec2": []
   },
@@ -29562,7 +29529,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSefnmxs9GiIeJf9V6K-8G6wp9UnMP1VnVHRNawt2gpQIKhN03PhQo_VkbfD4"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29588,19 +29555,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4aacsSTgqZTd_YfRWlZOw6Fs0fi3aPgMMVqiXLwt-dAaDg1IRDDuEL5eSIrk"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "아틀레티코 마드리드",
    "news": [
-    {
-     "t": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
-     "u": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPyDdJTUNw3VfVl2n8429sERAKPlIJOFwKKj9a7LgH4zwSwMUMZzfkCmMH0mI"
-    },
     {
      "t": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
      "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
@@ -29612,9 +29573,15 @@
      "u": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
      "s": "머니투데이",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQirAOQIDvr_Pw89GIK3KCNyDfUfbtB6bA4VnUhZW-R4l-Lc9_MO3pxh3dcCGI"
+    },
+    {
+     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "u": "https://sports.khan.co.kr/article/202612200606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29640,7 +29607,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLvVRiUfedXMtxRBETo7U6MKo9IVmvmFj86C2tZGnHQmPtxHp-gAmrkfArc3s"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
    "sec": "경제",
    "sec2": []
   },
@@ -29654,25 +29621,51 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es"
     },
     {
+     "t": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAp_R7QWP75QQjG8G-5f3-b6YpTkh0MRJn93QC8jJsiXfsw-Sd_OJuG4b_HRM"
+    },
+    {
      "t": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
      "u": "https://www.jemin.com/news/articleView.html?idxno=853398",
      "s": "제민일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqrYCoUnxyiCO7CNoI5fssUfQrBPm_82jqt4sOaDKHjJfB3xIqKtVh2INxjc"
-    },
-    {
-     "t": "'올림픽 2관왕이 국내 대회서 꼴찌라니' 김길리, 1000m 준결승 충격 탈락...월드투어 金 싹쓸이한 최민정도 우승 실패",
-     "u": "https://www.mt.co.kr/sports/2026/12/19/202612191828776054O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS78atfb1o4YjU-5tSp0gAxIYskVJiH3LA0ADCyETt-KLQCc9lP26YMFyJmFwo"
     }
    ],
-   "at": "2026-12-20 10:46",
+   "at": "2026-12-20 11:01",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "박지성",
+   "news": [
+    {
+     "t": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853135",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCsTJF9XhePh_or7t3lIuWZRDxjH9YxaWXZMwMARYohMDE7uDAdURYMUvmRwU"
+    },
+    {
+     "t": "아르헨서 뭉친 ‘못생긴 놈·착한 놈·나쁜 놈’ 맨유 3총사",
+     "u": "https://www.koreatimes.com/article/11636091",
+     "s": "미주한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMRpA8szzd2wJxWemPbrXqBq8g3apCTqUV8ss_Cim5IGzNRY76NoGNi58tZTE"
+    },
+    {
+     "t": "'대한민국 축구 역사에 이런 조합이 있었나' 박지성이 뿌리고 메시가 마무리한다...亞 유일 초대받은 해버지, 생애 최초 '축구의 신'과 한솥밥",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DQYJXMJSTCM3CGAZDINBVHA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2qEY0dLysyXLorj6eOKWwg0hMsgfuYemrrvgKCjuDsjtqojIi78OF5jaUeg0"
+    }
+   ],
+   "at": "2026-12-20 11:01",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 10:46",
+ "updated": "2026-12-20 11:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29680,7 +29673,7 @@
  "items": [
   {
    "kw": "김예건",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
@@ -29695,10 +29688,38 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtW4gqEhA2Ddrw1v5bmdjZlYwq2-WToRlojtfJYgks9lGZiEQFrKO62x6NJiU"
     },
     {
-     "t": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpsSH2E07QMaJ8eK1kMMJ0MW3vpGQU2-bwDq3wftFpumlDRUD8MxK5znq7G0E"
+     "t": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
+     "u": "https://www.etoday.co.kr/news/view/2662603",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ97NphplGWzK5lfg6uz6OFViIq5AQLzsiZuzjcFE9n_DW8AhUAVMsVaydwLoU"
+    }
+   ],
+   "mark": "same",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "박지성",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "‘박지성·메시 한 팀’ 테베스 은퇴 경기 ‘아디오스 아파치’ 전체 명단 확정",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853135",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCsTJF9XhePh_or7t3lIuWZRDxjH9YxaWXZMwMARYohMDE7uDAdURYMUvmRwU"
+    },
+    {
+     "t": "아르헨서 뭉친 ‘못생긴 놈·착한 놈·나쁜 놈’ 맨유 3총사",
+     "u": "https://www.koreatimes.com/article/11636091",
+     "s": "미주한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMRpA8szzd2wJxWemPbrXqBq8g3apCTqUV8ss_Cim5IGzNRY76NoGNi58tZTE"
+    },
+    {
+     "t": "'대한민국 축구 역사에 이런 조합이 있었나' 박지성이 뿌리고 메시가 마무리한다...亞 유일 초대받은 해버지, 생애 최초 '축구의 신'과 한솥밥",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DQYJXMJSTCM3CGAZDINBVHA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2qEY0dLysyXLorj6eOKWwg0hMsgfuYemrrvgKCjuDsjtqojIi78OF5jaUeg0"
     }
    ],
    "mark": "new",
@@ -29739,12 +29760,6 @@
    "traffic": "500+",
    "news": [
     {
-     "t": "[오피셜]아틀레티코 최고의 '공식발표', 이강인 이렇게 대단한 감독에게 배운다...시메오네 인정받은 대기록, 라리가 역사상 최다승 기념상 전달",
-     "u": "https://www.sportschosun.com/football/2026-12-20/202612200100113740008745",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPyDdJTUNw3VfVl2n8429sERAKPlIJOFwKKj9a7LgH4zwSwMUMZzfkCmMH0mI"
-    },
-    {
      "t": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
      "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
      "s": "조선일보",
@@ -29755,6 +29770,12 @@
      "u": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
      "s": "머니투데이",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQirAOQIDvr_Pw89GIK3KCNyDfUfbtB6bA4VnUhZW-R4l-Lc9_MO3pxh3dcCGI"
+    },
+    {
+     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
+     "u": "https://sports.khan.co.kr/article/202612200606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
     }
    ],
    "mark": "down",
@@ -29829,16 +29850,16 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es"
     },
     {
+     "t": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAp_R7QWP75QQjG8G-5f3-b6YpTkh0MRJn93QC8jJsiXfsw-Sd_OJuG4b_HRM"
+    },
+    {
      "t": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
      "u": "https://www.jemin.com/news/articleView.html?idxno=853398",
      "s": "제민일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqrYCoUnxyiCO7CNoI5fssUfQrBPm_82jqt4sOaDKHjJfB3xIqKtVh2INxjc"
-    },
-    {
-     "t": "'올림픽 2관왕이 국내 대회서 꼴찌라니' 김길리, 1000m 준결승 충격 탈락...월드투어 金 싹쓸이한 최민정도 우승 실패",
-     "u": "https://www.mt.co.kr/sports/2026/12/19/202612191828776054O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS78atfb1o4YjU-5tSp0gAxIYskVJiH3LA0ADCyETt-KLQCc9lP26YMFyJmFwo"
     }
    ],
    "mark": "down",
@@ -29904,7 +29925,7 @@
   },
   {
    "kw": "편의점",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "편의점 라면 먹고 다이소 쇼핑하고…외국인 관광객 18조원 긁었다",
@@ -29931,34 +29952,6 @@
    "sec2": [
     "경제"
    ]
-  },
-  {
-   "kw": "수도권 광역급행철도",
-   "traffic": "",
-   "news": [
-    {
-     "t": "국민의힘 인천시당 \"GTX-B 청학역 국비 투입\" 주장 두고 '무리수'",
-     "u": "https://www.incheontoday.com/news/articleView.html?idxno=328029",
-     "s": "인천투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9lb53SUT0cRILlItpwtVr_Z60xC2t_H07chY3NmWWTDjmS5jftHyjZoPie-0"
-    },
-    {
-     "t": "[사설] GTX 청학역 인천이 전액 부담, 너무 과하다",
-     "u": "https://www.kyeonggi.com/article/20261216580660",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSICqzB7I-6AXYOq-n-UByf0AkXQFrlWZZuz12Wr7sA_GpTmCb9WY4s1kuQ6qY"
-    },
-    {
-     "t": "도심에서 떨어진 ‘외톨이역’ 어쩌나…지방 철도 살릴 해법은? [주말특급]",
-     "u": "https://www.kmib.co.kr/article/20261213501532",
-     "s": "국민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrgPOWjNH0sen6CR0pnmKZeGS0HBV3t-DqgBrTzug9wvkgWFo06Rn8qHWOIXU"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
   }
  ]
 }
