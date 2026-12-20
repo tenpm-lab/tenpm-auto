@@ -4,7 +4,7 @@
   {
    "kw": "맨유 아스날",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:36",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "레이더",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:36",
    "best": 2,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "파리바게뜨",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:36",
    "best": 3,
    "news": [
     {
@@ -90,7 +90,7 @@
   {
    "kw": "선덜랜드 대 크리스털 팰리스",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:36",
    "best": 4,
    "news": [
     {
@@ -228,7 +228,7 @@
   {
    "kw": "이병태",
    "first": "00:16",
-   "last": "00:31",
+   "last": "00:36",
    "best": 1,
    "news": [
     {
@@ -256,7 +256,7 @@
   {
    "kw": "피의자",
    "first": "00:16",
-   "last": "00:31",
+   "last": "00:36",
    "best": 2,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "셀타 비고 대 아틀레티코",
    "first": "00:31",
-   "last": "00:31",
+   "last": "00:36",
    "best": 1,
    "news": [
     {
@@ -310,38 +310,39 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "hd현대",
+   "first": "00:36",
+   "last": "00:36",
+   "best": 8,
+   "news": [
+    {
+     "t": "HD현대중, 지역 아동 대상 ‘산타원정대’ 개최…이지스함 블록 조립·선물 전달",
+     "u": "https://www.munhwa.com/article/11640001",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
+    },
+    {
+     "t": "정조대왕함 블록 만들고 위문편지 쓰고…특별한 크리스마스 선물",
+     "u": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075680",
+     "s": "경상일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSA4V7vGVPDCLOGkHTSaCO5dOL4p8CByduuJOYejdMxih9herk_k3YYdZl5hE"
+    },
+    {
+     "t": "블록으로 만든 정조대왕함… HD현대중공업 ‘산타원정대’ 선물 전달",
+     "u": "https://www.dt.co.kr/article/12101541",
+     "s": "www.dt.co.kr",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "장유빈": {
-   "why": "골프존 차이나 오픈 결선이 17일에 개막한대요.",
-   "topic": "장유빈 골프존 차이나 오픈 출전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "golf tournament trophy"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121401001616000169281.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03224246645678520&mediaCodeNo=257",
-   "story": "총상금 약 40억 원 규모의 골프존 차이나 오픈 최종 결선이 17일에 개막해요. 임성재, 장유빈, 황유민 등 국내외 정상급 프로골퍼들이 출전해요. 중국 청두의 시티골프 3호점에서 나흘간 열려요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/61/Clash_of_the_Titans_Golf_Tournament_trophy_for_old_students.jpg",
-    "s": "https://api.openverse.org/v1/images/1565e63a-67c9-4846-b035-e14e5e0c2fa6/thumb/?format=json",
-    "by": "Samson Ssemakadde",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=175843576"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmFwooZjYpudJzh5cswe-VQpFKsoST_1c5yc4yKt0RPnCWk_thaM5ZQzXmktU"
-  },
   "공유": {
    "why": "공유가 장도연과의 살롱드립 재회에서 3년 만에 전화번호를 주고받으며 설렘을 전했대요.",
    "topic": "배우 공유 방송 출연",
@@ -17831,6 +17832,184 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvwgtOLo0SLwPZmXeKTwesjgLwM090N1ilc9pEKWATUuogrt1V22J4vWmziYI"
   },
+  "노팅엄 포레스트 대 에버턴": {
+   "why": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요.",
+   "topic": "노팅엄 대 에버턴 경기 프리뷰",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football match preview"
+   },
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797759344823_match_thumb_1557525_70c9e4ca.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the",
+   "story": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요. 두 팀은 2026년 12월 20일 오후 9시 시티 그라운드에서 만날 예정이래요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3074/2324107316_699a2a34b1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f84d54fe-9067-429e-84f2-f23c431258c3/thumb/?format=json",
+    "by": "Ben Sutherland",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/60179301@N00/2324107316"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
+  },
+  "레이더": {
+   "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
+   "topic": "일본 레이더 기지 건설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "radar tower"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233266.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1",
+   "story": "일본이 도쿄에서 남쪽으로 약 1250㎞ 떨어진 외딴 섬들에 군사시설을 확충하기로 했어요. 중국의 태평양 진출을 억제하기 위해 레이더 기지들을 설치하는 것을 추진한대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Heathrow_Airport_radar_tower_P1180333.jpg",
+    "s": "https://api.openverse.org/v1/images/61586b3e-565c-449d-a8a2-2604c131c5f8/thumb/?format=json",
+    "by": "Copyright © 2007 David Monniaux",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=1853491"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr5Cc5ENrd-5LWoDZfYxXP1RINrBQkjEeKl7YJroVvy2K2fWMl-gqrK-2S2AM"
+  },
+  "피의자": {
+   "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
+   "topic": "특검 허철훈 전 사무총장 조사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean court building"
+   },
+   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251792_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
+   "story": "선관위 특검팀이 허철훈 전 중앙선거관리위원회 사무총장을 2차 피의자 조사한대요. 공명선거추진활동비 부당 지급 의혹과 특정범죄가중처벌법상 국고손실 등 혐의를 받고 있어요. 특검은 21일 오전 9시 30분에 허 전 사무총장을 재차 소환해 조사할 예정이에요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
+  },
+  "파리바게뜨": {
+   "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
+   "topic": "파리바게뜨 10% 할인",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bakery storefront"
+   },
+   "img": "https://www.koreadaily.com/resources/usa/thumbnail_image/2026/12/15/11a7efdc-c26c-46ab-ba36-93805abdbaec.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261219080031449",
+   "story": "파리바게뜨가 크리스마스를 앞두고 19일과 20일 이틀간 행사를 진행해요. 19일에는 전 품목 10% 할인을 하고, 20일에는 특별 선물을 증정한대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yonah_Schimmel%27s_Knish_Bakery_Storefront.jpg",
+    "s": "https://api.openverse.org/v1/images/52381eaa-903b-432e-8e6d-7c278b4bef54/thumb/?format=json",
+    "by": "Chive Cream Cheese",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=138702208"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdZJYujQT5Mv-uLmr7ytPKaQzORz4VDHAzPSC6eGGVW6i8DYzFB6jQCkhbes"
+  },
+  "선덜랜드 대 크리스털 팰리스": {
+   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
+   "topic": "크리스털 팰리스 리그컵 4강 진출",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium match"
+   },
+   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
+   "imgs": "SPOTV NEWS",
+   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
+   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
+  },
+  "이병태": {
+   "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
+   "topic": "이병태 이재명 정권 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "political press conference"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/news-p.v1.20260705.bb03f3b94a6249fc9a5014eb4a7c26ce_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639903",
+   "story": "이병태 전 규제합리화위원회 부위원장이 페이스북에 이재명 정권은 사실상 끝났다고 글을 올렸어요. 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안이 가결된 것을 두고 나온 주장이에요. 세 번의 대통령 탄핵은 모두 광장에서 먼저 결론이 났다고 밝혔어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
+  },
   "맨유 아스날": {
    "why": "아스널전 앞두고 아르테타가 라이벌 맨유를 감쌌대요.",
    "topic": "맨유 아스날전 앞둔 관심",
@@ -17889,183 +18068,36 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
   },
-  "레이더": {
-   "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
-   "topic": "일본 레이더 기지 건설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "radar tower"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233266.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1",
-   "story": "일본이 도쿄에서 남쪽으로 약 1250㎞ 떨어진 외딴 섬들에 군사시설을 확충하기로 했어요. 중국의 태평양 진출을 억제하기 위해 레이더 기지들을 설치하는 것을 추진한대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Heathrow_Airport_radar_tower_P1180333.jpg",
-    "s": "https://api.openverse.org/v1/images/61586b3e-565c-449d-a8a2-2604c131c5f8/thumb/?format=json",
-    "by": "Copyright © 2007 David Monniaux",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=1853491"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr5Cc5ENrd-5LWoDZfYxXP1RINrBQkjEeKl7YJroVvy2K2fWMl-gqrK-2S2AM"
-  },
-  "이병태": {
-   "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
-   "topic": "이병태 이재명 정권 비판",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "political press conference"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/news-p.v1.20260705.bb03f3b94a6249fc9a5014eb4a7c26ce_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11639903",
-   "story": "이병태 전 규제합리화위원회 부위원장이 페이스북에 이재명 정권은 사실상 끝났다고 글을 올렸어요. 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안이 가결된 것을 두고 나온 주장이에요. 세 번의 대통령 탄핵은 모두 광장에서 먼저 결론이 났다고 밝혔어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
-    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
-    "by": "Phil Roeder",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
-  },
-  "선덜랜드 대 크리스털 팰리스": {
-   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
-   "topic": "크리스털 팰리스 리그컵 4강 진출",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
-   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
-  },
-  "파리바게뜨": {
-   "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
-   "topic": "파리바게뜨 10% 할인",
+  "hd현대": {
+   "why": "지역 아동을 대상으로 이지스함 블록 조립과 선물을 전달했대요.",
+   "topic": "HD현대중공업 산타원정대",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
    "sec2": [
-    "생활"
+    "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "bakery storefront"
+    "q": "christmas gift box children"
    },
-   "img": "https://www.koreadaily.com/resources/usa/thumbnail_image/2026/12/15/11a7efdc-c26c-46ab-ba36-93805abdbaec.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261219080031449",
-   "story": "파리바게뜨가 크리스마스를 앞두고 19일과 20일 이틀간 행사를 진행해요. 19일에는 전 품목 10% 할인을 하고, 20일에는 특별 선물을 증정한대요.",
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.5f0c19d2da344814a0011263b89765c0_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11640001",
+   "story": "HD현대중공업이 울산 동구 지역아동센터 어린이 100여 명을 초청해 산타원정대 행사를 열었어요. 어린이들은 이지스함 블록 조립을 체험하고 크리스마스 선물을 받았대요. 군함을 더 친숙하게 접하도록 마련된 자리예요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yonah_Schimmel%27s_Knish_Bakery_Storefront.jpg",
-    "s": "https://api.openverse.org/v1/images/52381eaa-903b-432e-8e6d-7c278b4bef54/thumb/?format=json",
-    "by": "Chive Cream Cheese",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=138702208"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdZJYujQT5Mv-uLmr7ytPKaQzORz4VDHAzPSC6eGGVW6i8DYzFB6jQCkhbes"
-  },
-  "피의자": {
-   "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
-   "topic": "특검 허철훈 전 사무총장 조사",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "korean court building"
-   },
-   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251792_1280.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
-   "story": "선관위 특검팀이 허철훈 전 중앙선거관리위원회 사무총장을 2차 피의자 조사한대요. 공명선거추진활동비 부당 지급 의혹과 특정범죄가중처벌법상 국고손실 등 혐의를 받고 있어요. 특검은 21일 오전 9시 30분에 허 전 사무총장을 재차 소환해 조사할 예정이에요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
-    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
-    "by": "dbking",
+    "u": "https://live.staticflickr.com/2006/2094189727_df762df30a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/afde8ce6-16c3-4de0-bcb9-a7f2687549a2/thumb/?format=json",
+    "by": "mil8",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+    "src": "https://www.flickr.com/photos/61237118@N00/2094189727"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
-  },
-  "노팅엄 포레스트 대 에버턴": {
-   "why": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요.",
-   "topic": "노팅엄 대 에버턴 경기 프리뷰",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football match preview"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797759344823_match_thumb_1557525_70c9e4ca.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the",
-   "story": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요. 두 팀은 2026년 12월 20일 오후 9시 시티 그라운드에서 만날 예정이래요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3074/2324107316_699a2a34b1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f84d54fe-9067-429e-84f2-f23c431258c3/thumb/?format=json",
-    "by": "Ben Sutherland",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/60179301@N00/2324107316"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
   }
  },
  "recent": [
@@ -19093,54 +19125,6 @@
    "at": "2026-12-19 07:46",
    "sec": "생활",
    "sec2": []
-  },
-  {
-   "kw": "소방관",
-   "news": [
-    {
-     "t": "\"본능적으로 몸이 움직였다\"…퇴근길 차량 화재 진압한 소방관들",
-     "u": "https://www.news1.kr/local/ulsan/6390797",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT7ORsOlFmKys5n4ybTFVtcWYH9H0eqZryYzjqLl5eE_pejCXiuJBFk0QMkwE"
-    },
-    {
-     "t": "퇴근하다 차량화재 목격한 울산 소방관 2명, 2차 사고 막아",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295288",
-     "s": "OhmyNews",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmGRQAt3kd6iISOEfWdpBYMYL7H02BvaYpoYIaP7YJQRZPvIiAz2zRVzlaHS0"
-    },
-    {
-     "t": "퇴근길 도로에서 차량 화재‥일부 교통 혼잡",
-     "u": "https://www.usmbc.co.kr/NewsArticle/879335",
-     "s": "울산MBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8CuSM9tNS9AX3MR3HcWy7HI2j9kHSSRsy9laV4YmgKQV3rOruMIdEqyM6ltA"
-    }
-   ],
-   "at": "2026-12-18 00:32",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "검단신도시",
-   "news": [
-    {
-     "t": "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
-     "u": "https://www.joongboo.com/news/articleView.html?idxno=363745586",
-     "s": "중부일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGL-ZM5i554JKXG1cOL3HRSRTeqY5k_ZDgCl3YcMuapvJwhYZJ3GdATcM1rW0"
-    },
-    {
-     "t": "검단IC 2028년으로 또 지연…공정률 95% 계획에 실제 6%",
-     "u": "https://www.creditnews.kr/news/articleView.html?idxno=33894",
-     "s": "한국신용신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnbIDz8lnsPAYZleDV16_ZMOF1uwoxeYZ-5HCZOe-ZUujq9bNR1QGBr_X_ev0"
-    }
-   ],
-   "at": "2026-12-18 00:32",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "수익률",
@@ -28032,7 +28016,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28132,7 +28116,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "정치",
    "sec2": []
   },
@@ -28158,7 +28142,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28186,7 +28170,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1JptKbQ-NdOfRJrMY251Ssst9uxBQwaDmdp8dlIH6zn2EYshoPYkNKzG1c4"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28240,7 +28224,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "정치",
    "sec2": []
   },
@@ -28266,7 +28250,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28294,13 +28278,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
     }
    ],
-   "at": "2026-12-21 00:31",
+   "at": "2026-12-21 00:36",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "hd현대",
+   "news": [
+    {
+     "t": "HD현대중, 지역 아동 대상 ‘산타원정대’ 개최…이지스함 블록 조립·선물 전달",
+     "u": "https://www.munhwa.com/article/11640001",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
+    },
+    {
+     "t": "정조대왕함 블록 만들고 위문편지 쓰고…특별한 크리스마스 선물",
+     "u": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075680",
+     "s": "경상일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSA4V7vGVPDCLOGkHTSaCO5dOL4p8CByduuJOYejdMxih9herk_k3YYdZl5hE"
+    },
+    {
+     "t": "블록으로 만든 정조대왕함… HD현대중공업 ‘산타원정대’ 선물 전달",
+     "u": "https://www.dt.co.kr/article/12101541",
+     "s": "www.dt.co.kr",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
+    }
+   ],
+   "at": "2026-12-21 00:36",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-21 00:31",
+ "updated": "2026-12-21 00:36",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28329,7 +28341,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -28357,8 +28369,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -28385,8 +28397,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28394,7 +28406,7 @@
   },
   {
    "kw": "맨유 아스날",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "\"맨유가 강등당할 것 같냐고? NO\" 19위 추락한 라이벌 감싼 아르테타...\"내 눈에도, 코치들 눈에도 보였다\"",
@@ -28415,8 +28427,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1JptKbQ-NdOfRJrMY251Ssst9uxBQwaDmdp8dlIH6zn2EYshoPYkNKzG1c4"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28443,8 +28455,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -28471,8 +28483,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28501,14 +28513,44 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
+   "kw": "hd현대",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "HD현대중, 지역 아동 대상 ‘산타원정대’ 개최…이지스함 블록 조립·선물 전달",
+     "u": "https://www.munhwa.com/article/11640001",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
+    },
+    {
+     "t": "정조대왕함 블록 만들고 위문편지 쓰고…특별한 크리스마스 선물",
+     "u": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075680",
+     "s": "경상일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSA4V7vGVPDCLOGkHTSaCO5dOL4p8CByduuJOYejdMxih9herk_k3YYdZl5hE"
+    },
+    {
+     "t": "블록으로 만든 정조대왕함… HD현대중공업 ‘산타원정대’ 선물 전달",
+     "u": "https://www.dt.co.kr/article/12101541",
+     "s": "www.dt.co.kr",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
    "kw": "노팅엄 포레스트 대 에버턴",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "노팅엄 포레스트 vs 에버튼 경기 예측: 원정팀이 리드를 유지할 수 있을까?",
@@ -28556,36 +28598,6 @@
    "sec": "사회",
    "sec2": [
     "경제"
-   ]
-  },
-  {
-   "kw": "금정산국립공원",
-   "traffic": "",
-   "news": [
-    {
-     "t": "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
-     "u": "https://www.yna.co.kr/view/AKR20261220040800051",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfu22rW50Qf4-qMJ7yERjh2NZonGLGamHZjVgPrI2_vpq30Pco67FV1jE-Ckk"
-    },
-    {
-     "t": "부산에 올겨울 첫눈 내렸다",
-     "u": "https://mobile.busan.com/view/busan/view.php?code=2026122016170508031",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDjSXIPuTPdcJK5ea1vsMdNi0uDulHwa_qHqCrTmM0CvEWMXQBFvErQCfdVkQ"
-    },
-    {
-     "t": "부산 금정산에 눈 펑펑…국립공원 지정 후 첫 함박눈",
-     "u": "https://www.news1.kr/local/busan-gyeongnam/6392824",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_8VcAvZeGV7y2MZKSfy2WY8JKgpSN_vv4BLfqRwoCRME9jrose7I1hEWwZNk"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "생활",
-   "sec2": [
-    "사회"
    ]
   }
  ]
