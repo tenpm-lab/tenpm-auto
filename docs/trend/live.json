@@ -4,7 +4,7 @@
   {
    "kw": "맨유 아스날",
    "first": "00:01",
-   "last": "00:36",
+   "last": "00:46",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "레이더",
    "first": "00:01",
-   "last": "00:36",
+   "last": "00:46",
    "best": 2,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "파리바게뜨",
    "first": "00:01",
-   "last": "00:36",
+   "last": "00:46",
    "best": 3,
    "news": [
     {
@@ -90,7 +90,7 @@
   {
    "kw": "선덜랜드 대 크리스털 팰리스",
    "first": "00:01",
-   "last": "00:36",
+   "last": "00:46",
    "best": 4,
    "news": [
     {
@@ -228,7 +228,7 @@
   {
    "kw": "이병태",
    "first": "00:16",
-   "last": "00:36",
+   "last": "00:46",
    "best": 1,
    "news": [
     {
@@ -256,7 +256,7 @@
   {
    "kw": "피의자",
    "first": "00:16",
-   "last": "00:36",
+   "last": "00:46",
    "best": 2,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "셀타 비고 대 아틀레티코",
    "first": "00:31",
-   "last": "00:36",
+   "last": "00:46",
    "best": 1,
    "news": [
     {
@@ -314,7 +314,7 @@
   {
    "kw": "hd현대",
    "first": "00:36",
-   "last": "00:36",
+   "last": "00:46",
    "best": 8,
    "news": [
     {
@@ -17861,6 +17861,95 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
   },
+  "파리바게뜨": {
+   "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
+   "topic": "파리바게뜨 10% 할인",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bakery storefront"
+   },
+   "img": "https://www.koreadaily.com/resources/usa/thumbnail_image/2026/12/15/11a7efdc-c26c-46ab-ba36-93805abdbaec.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261219080031449",
+   "story": "파리바게뜨가 크리스마스를 앞두고 19일과 20일 이틀간 행사를 진행해요. 19일에는 전 품목 10% 할인을 하고, 20일에는 특별 선물을 증정한대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yonah_Schimmel%27s_Knish_Bakery_Storefront.jpg",
+    "s": "https://api.openverse.org/v1/images/52381eaa-903b-432e-8e6d-7c278b4bef54/thumb/?format=json",
+    "by": "Chive Cream Cheese",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=138702208"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdZJYujQT5Mv-uLmr7ytPKaQzORz4VDHAzPSC6eGGVW6i8DYzFB6jQCkhbes"
+  },
+  "맨유 아스날": {
+   "why": "아스널전 앞두고 아르테타가 라이벌 맨유를 감쌌대요.",
+   "topic": "맨유 아스날전 앞둔 관심",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MQYTKOJZG4ZTOMJUMY3DKNRUME.jpg?auth=026a0a16e7926aaedb7db6610c7605d4a7c51ee2d78f6a872cc43214228c959d&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
+   "story": "아스널의 미켈 아르테타 감독이 리그 19위인 맨체스터 유나이티드의 강등 가능성을 부인했어요. 아르테타는 맨유가 실제 성적보다 뛰어난 잠재력을 지녔다고 평가했대요. 다가오는 맞대결에서 방심을 경계하고 필승을 다짐했어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
+  },
+  "이병태": {
+   "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
+   "topic": "이병태 이재명 정권 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "political press conference"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/news-p.v1.20260705.bb03f3b94a6249fc9a5014eb4a7c26ce_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639903",
+   "story": "이병태 전 규제합리화위원회 부위원장이 페이스북에 이재명 정권은 사실상 끝났다고 글을 올렸어요. 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안이 가결된 것을 두고 나온 주장이에요. 세 번의 대통령 탄핵은 모두 광장에서 먼저 결론이 났다고 밝혔어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
+  },
   "레이더": {
    "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
    "topic": "일본 레이더 기지 건설",
@@ -17889,6 +17978,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=1853491"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr5Cc5ENrd-5LWoDZfYxXP1RINrBQkjEeKl7YJroVvy2K2fWMl-gqrK-2S2AM"
+  },
+  "셀타 비고 대 아틀레티코": {
+   "why": "스페인 매체에서 셀타 비고전 선발 제외 위기라고 보도했대요",
+   "topic": "이강인 셀타 비고전 선발",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853571_441398_5338_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=853571",
+   "story": "아틀레티코 마드리드의 이강인이 직전 경기에서 2도움을 올리고도 셀타 비고전 선발 제외 위기에 놓였대요. 스페인 현지 매체들은 시메오네 감독이 마지막 전술 훈련에서 아르나우 오르티스를 선발 조에 넣었다고 보도했어요. 경기는 21일 오전 0시 15분에 열려요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
   },
   "피의자": {
    "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
@@ -17921,153 +18039,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
   },
-  "파리바게뜨": {
-   "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
-   "topic": "파리바게뜨 10% 할인",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bakery storefront"
-   },
-   "img": "https://www.koreadaily.com/resources/usa/thumbnail_image/2026/12/15/11a7efdc-c26c-46ab-ba36-93805abdbaec.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261219080031449",
-   "story": "파리바게뜨가 크리스마스를 앞두고 19일과 20일 이틀간 행사를 진행해요. 19일에는 전 품목 10% 할인을 하고, 20일에는 특별 선물을 증정한대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Yonah_Schimmel%27s_Knish_Bakery_Storefront.jpg",
-    "s": "https://api.openverse.org/v1/images/52381eaa-903b-432e-8e6d-7c278b4bef54/thumb/?format=json",
-    "by": "Chive Cream Cheese",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=138702208"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWdZJYujQT5Mv-uLmr7ytPKaQzORz4VDHAzPSC6eGGVW6i8DYzFB6jQCkhbes"
-  },
-  "선덜랜드 대 크리스털 팰리스": {
-   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
-   "topic": "크리스털 팰리스 리그컵 4강 진출",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
-   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
-  },
-  "이병태": {
-   "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
-   "topic": "이병태 이재명 정권 비판",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "political press conference"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/news-p.v1.20260705.bb03f3b94a6249fc9a5014eb4a7c26ce_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11639903",
-   "story": "이병태 전 규제합리화위원회 부위원장이 페이스북에 이재명 정권은 사실상 끝났다고 글을 올렸어요. 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안이 가결된 것을 두고 나온 주장이에요. 세 번의 대통령 탄핵은 모두 광장에서 먼저 결론이 났다고 밝혔어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
-    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
-    "by": "Phil Roeder",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
-  },
-  "맨유 아스날": {
-   "why": "아스널전 앞두고 아르테타가 라이벌 맨유를 감쌌대요.",
-   "topic": "맨유 아스날전 앞둔 관심",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MQYTKOJZG4ZTOMJUMY3DKNRUME.jpg?auth=026a0a16e7926aaedb7db6610c7605d4a7c51ee2d78f6a872cc43214228c959d&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
-   "story": "아스널의 미켈 아르테타 감독이 리그 19위인 맨체스터 유나이티드의 강등 가능성을 부인했어요. 아르테타는 맨유가 실제 성적보다 뛰어난 잠재력을 지녔다고 평가했대요. 다가오는 맞대결에서 방심을 경계하고 필승을 다짐했어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
-  },
-  "셀타 비고 대 아틀레티코": {
-   "why": "스페인 매체에서 셀타 비고전 선발 제외 위기라고 보도했대요",
-   "topic": "이강인 셀타 비고전 선발",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853571_441398_5338_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "http://www.jemin.com/news/articleView.html?idxno=853571",
-   "story": "아틀레티코 마드리드의 이강인이 직전 경기에서 2도움을 올리고도 셀타 비고전 선발 제외 위기에 놓였대요. 스페인 현지 매체들은 시메오네 감독이 마지막 전술 훈련에서 아르나우 오르티스를 선발 조에 넣었다고 보도했어요. 경기는 21일 오전 0시 15분에 열려요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
-  },
   "hd현대": {
    "why": "지역 아동을 대상으로 이지스함 블록 조립과 선물을 전달했대요.",
    "topic": "HD현대중공업 산타원정대",
@@ -18098,6 +18069,35 @@
     "src": "https://www.flickr.com/photos/61237118@N00/2094189727"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
+  },
+  "선덜랜드 대 크리스털 팰리스": {
+   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
+   "topic": "크리스털 팰리스 리그컵 4강 진출",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium match"
+   },
+   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
+   "imgs": "SPOTV NEWS",
+   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
+   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
   }
  },
  "recent": [
@@ -28016,7 +28016,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28116,7 +28116,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "정치",
    "sec2": []
   },
@@ -28142,7 +28142,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28170,7 +28170,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1JptKbQ-NdOfRJrMY251Ssst9uxBQwaDmdp8dlIH6zn2EYshoPYkNKzG1c4"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28224,7 +28224,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "정치",
    "sec2": []
   },
@@ -28250,7 +28250,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28278,7 +28278,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28304,7 +28304,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
     }
    ],
-   "at": "2026-12-21 00:36",
+   "at": "2026-12-21 00:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28312,7 +28312,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-21 00:36",
+ "updated": "2026-12-21 00:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28320,7 +28320,7 @@
  "items": [
   {
    "kw": "셀타 비고 대 아틀레티코",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "news": [
     {
      "t": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
@@ -28541,7 +28541,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -28565,8 +28565,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPe0rsPtjgItaT6vpk0Mlk1JG791GYHeChZMdFzB2ZEQLd6J6EFaUVQUJTk-o"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28593,8 +28593,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZOwjQ-epGhcZLW122peWcVeI4lk0HUBerjrv8OeoQU9j0fZaXcziNtt4DgQ"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "경제"
