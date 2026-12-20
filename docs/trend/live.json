@@ -1970,7 +1970,7 @@
   {
    "kw": "주식",
    "first": "14:01",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2026,20 +2026,20 @@
   {
    "kw": "북한이탈주민",
    "first": "14:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
-    {
-     "t": "전용기 의원 '2026 국정감사 우수의원' 선정",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA"
-    },
     {
      "t": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
      "u": "https://www.kyeonggi.com/article/20261220580090",
      "s": "경기일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
+    },
+    {
+     "t": "전용기 의원, 3년 연속 국정감사 우수의원 선정",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044697",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPo_GAf82O9U8l8KFST4Hm70XsC5gEGROrwPB_EVYB-yr1rB-qucwPrxdny8"
     },
     {
      "t": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
@@ -2082,7 +2082,7 @@
   {
    "kw": "경기장",
    "first": "14:31",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2112,7 +2112,7 @@
   {
    "kw": "도널드 j. 트럼프",
    "first": "14:31",
-   "last": "15:16",
+   "last": "15:31",
    "best": 2,
    "news": [
     {
@@ -2168,7 +2168,7 @@
   {
    "kw": "박정훈",
    "first": "14:46",
-   "last": "15:16",
+   "last": "15:31",
    "best": 2,
    "news": [
     {
@@ -2198,7 +2198,7 @@
   {
    "kw": "경기도교육감",
    "first": "15:01",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2228,7 +2228,7 @@
   {
    "kw": "파산",
    "first": "15:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -19773,123 +19773,36 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLELaS77zniAOuQg13d1lgJuRCuGK7zAnAQY1t9iBzZyBNIYCZ-zMxMmavJlQ"
   },
-  "북한이탈주민": {
-   "why": "서산에서 제10회 북한이탈주민 명랑운동회를 열어 화합을 나눴대요.",
-   "topic": "서산 북한이탈주민 명랑운동회 개최",
+  "경기장": {
+   "why": "공이 맞으면 색깔이 바뀌어 오심을 없앨 신소재 경기장 바닥이 나왔대요.",
+   "topic": "오심 없앨 신소재 경기장 바닥",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sports day field"
-   },
-   "img": "https://www.joongdo.co.kr/mnt/images/file/2026y/12m/20d/2026122001001532500068072.jpg",
-   "imgs": "중도일보",
-   "imgu": "https://www.joongdo.co.kr/web/view.php?key=20261220010006807",
-   "story": "서산에서 제10회 북한이탈주민 명랑운동회가 열렸어요. 이 행사를 통해 이웃의 정을 나누며 화합을 다졌대요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxu6t1mQtHBzXmLpQ3iHIQRWzuBsaBKMkkEiK6PpS76hh26yUBrX_03nXi85E",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2812/11684505235_4d2bf127d3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ffa62a00-487e-41b4-b243-58de6c249680/thumb/?format=json",
-    "by": "Simon Matzinger",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/107922203@N04/11684505235"
-   }
-  },
-  "도널드 j. 트럼프": {
-   "why": "도널드 트럼프 대통령이 백악관에 충성파 참모진을 보강했대요.",
-   "topic": "트럼프 충성파 참모 보강",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "Donald Trump"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218039300009_03_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218039300009",
-   "story": "도널드 트럼프 미국 대통령이 플로리다주 저택 마러라고에서 한미 정상회담을 가졌대요. 트럼프 대통령은 900억 달러의 무역 적자를 언급하며 한국을 압박했어요. 앞으로 한미 간 투자와 통상 협상이 어떻게 진행될지 지켜봐야 해요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Daniel Torok",
-    "lic": "Public domain",
-    "src": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6v68Ep5xU9Ti2Lx8lllGJOGD911RnkZ-tuePYVJSyfd5I8j8YY8sTOVmoWSM"
-  },
-  "주식": {
-   "why": "10만원인 주식의 권리가 40원인 이유와 ELW 수익률의 착시와 구조를 보도했어요.",
-   "topic": "ELW 수익률의 착시와 구조",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261217.ea2a9a1abc3c4bcfabad88833dd645d5_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/economy/12237893",
-   "story": "미국 증권거래위원회에서 주문 보호 규칙을 폐지했어요. 금감원은 증권사 MTS의 실시간 매매 공개를 손보기로 했어요. 주식워런트증권은 소액으로 큰 레버리지를 기대할 수 있으나 가격 상승만으로 수익을 보장하지 않는 구조적 특징이 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdLBaT2KlNHZ7W8G4z08gxrrRBRtkBUeJgjPtbDDpOGJua1axxtYkDhfTFzEc"
-  },
-  "파산": {
-   "why": "개인회생과 파산 신청 시 부채증명서를 한 번에 발급할 수 있게 되었대요.",
-   "topic": "개인회생 파산 부채증명서 발급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
+   "sec": "스포츠",
    "sec2": [
     "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "court building document"
+    "q": "sports stadium floor"
    },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219037600002_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261219037600002",
-   "story": "앞으로 개인회생과 파산 신청용 부채증명서를 한 번에 발급받을 수 있게 되었대요. 21일부터 온·오프라인 창구에서 5천원만 내면 여러 금융기관의 서류를 한꺼번에 뗄 수 있어요. 이번 조치로 그동안 은행을 찾아다니던 신청자들의 번거로움과 비용 부담이 크게 줄어들 것으로 보여요.",
+   "img": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261217.03a5c8dfd498412cbf6073f679a9717a_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612200900021",
+   "story": "스포츠 경기장에 공이 닿으면 색깔이 바뀌어 오심을 없앨 신소재 바닥이 개발됐대요. 축구나 테니스 등에서 판정 시비를 줄여줄 것으로 보여요. 앞으로 실제 경기장에 도입되어 판정에 도움을 줄지 주목돼요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3134/2739379983_30b8bd0b74_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1233ac7f-cb82-485e-b331-bc3d7da7a767/thumb/?format=json",
-    "by": "Tony Fischer Photography",
+    "u": "https://live.staticflickr.com/5054/5411609845_fa7e4cecd0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d68efb6d-1ba5-48c1-b6ae-cc6e6f825900/thumb/?format=json",
+    "by": "Erin Costa",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/22714323@N06/2739379983"
+    "src": "https://www.flickr.com/photos/12286015@N06/5411609845"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSxVXIOIZBp6oEOeBi2y4cNrNzLNFwuknC8NxiDz6HrlCneE7LDprhkHFsuZo"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRGR97n2dAE_aTUoWe7W2-Ep5y-w7Iap_JjDXoA6SwtkTxZ0vlDZo5-LiP2w"
   },
   "경기도교육감": {
    "why": "안민석 경기도교육감이 교권 침해 초기 대응을 강조하며 교사 보호에 교육청 책임을 언급했대요.",
@@ -19922,36 +19835,123 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA7miKDem69kb-V4hROJ1A_uIys6U-fmI7RRQM8JE4H2AUH4vVYXJUqQtpX-s"
   },
-  "경기장": {
-   "why": "공이 맞으면 색깔이 바뀌어 오심을 없앨 신소재 경기장 바닥이 나왔대요.",
-   "topic": "오심 없앨 신소재 경기장 바닥",
+  "북한이탈주민": {
+   "why": "서산에서 제10회 북한이탈주민 명랑운동회를 열어 화합을 나눴대요.",
+   "topic": "서산 북한이탈주민 명랑운동회 개최",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sports day field"
+   },
+   "img": "https://www.joongdo.co.kr/mnt/images/file/2026y/12m/20d/2026122001001532500068072.jpg",
+   "imgs": "중도일보",
+   "imgu": "https://www.joongdo.co.kr/web/view.php?key=20261220010006807",
+   "story": "서산에서 제10회 북한이탈주민 명랑운동회가 열렸어요. 이 행사를 통해 이웃의 정을 나누며 화합을 다졌대요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxu6t1mQtHBzXmLpQ3iHIQRWzuBsaBKMkkEiK6PpS76hh26yUBrX_03nXi85E",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2812/11684505235_4d2bf127d3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ffa62a00-487e-41b4-b243-58de6c249680/thumb/?format=json",
+    "by": "Simon Matzinger",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/107922203@N04/11684505235"
+   }
+  },
+  "파산": {
+   "why": "개인회생과 파산 신청 시 부채증명서를 한 번에 발급할 수 있게 되었대요.",
+   "topic": "개인회생 파산 부채증명서 발급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
    "sec2": [
     "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "sports stadium floor"
+    "q": "court building document"
    },
-   "img": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261217.03a5c8dfd498412cbf6073f679a9717a_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612200900021",
-   "story": "스포츠 경기장에 공이 닿으면 색깔이 바뀌어 오심을 없앨 신소재 바닥이 개발됐대요. 축구나 테니스 등에서 판정 시비를 줄여줄 것으로 보여요. 앞으로 실제 경기장에 도입되어 판정에 도움을 줄지 주목돼요.",
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219037600002_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261219037600002",
+   "story": "앞으로 개인회생과 파산 신청용 부채증명서를 한 번에 발급받을 수 있게 되었대요. 21일부터 온·오프라인 창구에서 5천원만 내면 여러 금융기관의 서류를 한꺼번에 뗄 수 있어요. 이번 조치로 그동안 은행을 찾아다니던 신청자들의 번거로움과 비용 부담이 크게 줄어들 것으로 보여요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5054/5411609845_fa7e4cecd0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d68efb6d-1ba5-48c1-b6ae-cc6e6f825900/thumb/?format=json",
-    "by": "Erin Costa",
+    "u": "https://live.staticflickr.com/3134/2739379983_30b8bd0b74_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1233ac7f-cb82-485e-b331-bc3d7da7a767/thumb/?format=json",
+    "by": "Tony Fischer Photography",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12286015@N06/5411609845"
+    "src": "https://www.flickr.com/photos/22714323@N06/2739379983"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRGR97n2dAE_aTUoWe7W2-Ep5y-w7Iap_JjDXoA6SwtkTxZ0vlDZo5-LiP2w"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSxVXIOIZBp6oEOeBi2y4cNrNzLNFwuknC8NxiDz6HrlCneE7LDprhkHFsuZo"
+  },
+  "주식": {
+   "why": "10만원인 주식의 권리가 40원인 이유와 ELW 수익률의 착시와 구조를 보도했어요.",
+   "topic": "ELW 수익률의 착시와 구조",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/18/news-p.v1.20261217.ea2a9a1abc3c4bcfabad88833dd645d5_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/economy/12237893",
+   "story": "미국 증권거래위원회에서 주문 보호 규칙을 폐지했어요. 금감원은 증권사 MTS의 실시간 매매 공개를 손보기로 했어요. 주식워런트증권은 소액으로 큰 레버리지를 기대할 수 있으나 가격 상승만으로 수익을 보장하지 않는 구조적 특징이 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSdLBaT2KlNHZ7W8G4z08gxrrRBRtkBUeJgjPtbDDpOGJua1axxtYkDhfTFzEc"
+  },
+  "도널드 j. 트럼프": {
+   "why": "도널드 트럼프 대통령이 백악관에 충성파 참모진을 보강했대요.",
+   "topic": "트럼프 충성파 참모 보강",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Donald Trump"
+   },
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218039300009_03_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218039300009",
+   "story": "도널드 트럼프 미국 대통령이 플로리다주 저택 마러라고에서 한미 정상회담을 가졌대요. 트럼프 대통령은 900억 달러의 무역 적자를 언급하며 한국을 압박했어요. 앞으로 한미 간 투자와 통상 협상이 어떻게 진행될지 지켜봐야 해요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Daniel Torok",
+    "lic": "Public domain",
+    "src": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6v68Ep5xU9Ti2Lx8lllGJOGD911RnkZ-tuePYVJSyfd5I8j8YY8sTOVmoWSM"
   }
  },
  "recent": [
@@ -26387,7 +26387,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOmUXCYBR4bBwRaThpTyD3zIpnGxPnStxXuTs1KosoNeJOyo1NbbKfVfYpUv8"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "정치",
    "sec2": []
   },
@@ -26545,7 +26545,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa98iinvfF1TBL09tvjDqzYrubgy5IT7pOpT88-mmf7vXo-IQkW8qplzB2Nlc"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -29835,7 +29835,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcFzCUr8i6emATNyqJhNkYFAJ5IPrAwASAba0InyPIqfUw3c90gLHz_F5QVVA"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "경제",
    "sec2": []
   },
@@ -29869,16 +29869,16 @@
    "kw": "북한이탈주민",
    "news": [
     {
-     "t": "전용기 의원 '2026 국정감사 우수의원' 선정",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA"
-    },
-    {
      "t": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
      "u": "https://www.kyeonggi.com/article/20261220580090",
      "s": "경기일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
+    },
+    {
+     "t": "전용기 의원, 3년 연속 국정감사 우수의원 선정",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044697",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPo_GAf82O9U8l8KFST4Hm70XsC5gEGROrwPB_EVYB-yr1rB-qucwPrxdny8"
     },
     {
      "t": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
@@ -29887,7 +29887,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY6hXmpeAFIYVmaBCTjoAaKtQt9dBBkZUKqVFUZVR3GVf7hvRpn2VozpM2lls"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29939,7 +29939,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8LdM0_TyCu-r5F-bQx-kDcKCov2P5HDFcR3hCC-XVZbROwebFR-RHB1Mtg4"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "스포츠",
    "sec2": [
     "사회"
@@ -29993,7 +29993,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiJQDIg85FSZYbY3fgkw6oUHR_h3_dZu7U3J0qlsq__PcTa26BJn37sZBKg1o"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30021,7 +30021,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR651Fb40N6sABuqKogWticf4gIqC9Zf4XDKKAvzt92xBk1G9DYIfNBqWlJ1Bg"
     }
    ],
-   "at": "2026-12-20 15:16",
+   "at": "2026-12-20 15:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30029,7 +30029,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-20 15:16",
+ "updated": "2026-12-20 15:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30058,7 +30058,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR651Fb40N6sABuqKogWticf4gIqC9Zf4XDKKAvzt92xBk1G9DYIfNBqWlJ1Bg"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -30088,8 +30088,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiJQDIg85FSZYbY3fgkw6oUHR_h3_dZu7U3J0qlsq__PcTa26BJn37sZBKg1o"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30118,8 +30118,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa98iinvfF1TBL09tvjDqzYrubgy5IT7pOpT88-mmf7vXo-IQkW8qplzB2Nlc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30148,8 +30148,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8LdM0_TyCu-r5F-bQx-kDcKCov2P5HDFcR3hCC-XVZbROwebFR-RHB1Mtg4"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": [
     "사회"
@@ -30178,8 +30178,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOmUXCYBR4bBwRaThpTyD3zIpnGxPnStxXuTs1KosoNeJOyo1NbbKfVfYpUv8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -30188,16 +30188,16 @@
    "traffic": "2000+",
    "news": [
     {
-     "t": "전용기 의원 '2026 국정감사 우수의원' 선정",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339787",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_UGaqg3TC9ugl13gCAvDgVwNg4BBnYxxIhREBk-irK4JXQJWjMHcYJ0eLuA"
-    },
-    {
      "t": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
      "u": "https://www.kyeonggi.com/article/20261220580090",
      "s": "경기일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
+    },
+    {
+     "t": "전용기 의원, 3년 연속 국정감사 우수의원 선정",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044697",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPo_GAf82O9U8l8KFST4Hm70XsC5gEGROrwPB_EVYB-yr1rB-qucwPrxdny8"
     },
     {
      "t": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
@@ -30206,8 +30206,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY6hXmpeAFIYVmaBCTjoAaKtQt9dBBkZUKqVFUZVR3GVf7hvRpn2VozpM2lls"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30234,8 +30234,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcFzCUr8i6emATNyqJhNkYFAJ5IPrAwASAba0InyPIqfUw3c90gLHz_F5QVVA"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -30262,8 +30262,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYVi0l_hdMddJTtX8LEf289ail2K_I0GMFlqOmL1IsFO5vvOUSrqs_qperCf0"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -30291,7 +30291,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
