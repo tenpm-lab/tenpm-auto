@@ -1544,20 +1544,20 @@
   {
    "kw": "중간고사",
    "first": "11:16",
-   "last": "12:46",
+   "last": "12:53",
    "best": 1,
    "news": [
-    {
-     "t": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
-     "u": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
-    },
     {
      "t": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
      "u": "https://www.mk.co.kr/news/society/12238495",
      "s": "매일경제",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMjLLYdkYmdaYa5BMUUO1WspCqoATWnaXx9OnoyLdBsyFTOv-nmHWRjq6K2ao"
+    },
+    {
+     "t": "연세대 중간고사 1·2등, 기말고사 감독 강화되자 공동 꼴찌…부정행위 의혹",
+     "u": "https://www.donga.com/news/Society/article/all/20261220/135231619/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9Jcb5D8A1YBKd5knhf4y1CA1LpQQy6BYUBQmqdS3eZ1YPgTGa8bKMsVGGrc"
     },
     {
      "t": "[사건현장] 'AI 함정 문제'로 커닝 잡았다?…학교 측 \"사실 아냐\"",
@@ -1600,7 +1600,7 @@
   {
    "kw": "스포츠조선",
    "first": "11:16",
-   "last": "12:46",
+   "last": "12:53",
    "best": 3,
    "news": [
     {
@@ -1628,7 +1628,7 @@
   {
    "kw": "한국은행",
    "first": "11:46",
-   "last": "12:46",
+   "last": "12:53",
    "best": 1,
    "news": [
     {
@@ -1656,7 +1656,7 @@
   {
    "kw": "에너지",
    "first": "11:46",
-   "last": "12:46",
+   "last": "12:53",
    "best": 2,
    "news": [
     {
@@ -1714,7 +1714,7 @@
   {
    "kw": "김윤식",
    "first": "12:16",
-   "last": "12:46",
+   "last": "12:53",
    "best": 6,
    "news": [
     {
@@ -1742,15 +1742,9 @@
   {
    "kw": "백종원",
    "first": "12:31",
-   "last": "12:46",
+   "last": "12:53",
    "best": 1,
    "news": [
-    {
-     "t": "백종원, 미국서 전한 근황…피자 푸드트럭 운영",
-     "u": "https://www.newsis.com/view/NISX20261219_0003916111",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
-    },
     {
      "t": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
      "u": "https://www.mk.co.kr/news/society/12238386",
@@ -1762,6 +1756,12 @@
      "u": "https://seoul.co.kr/news/entertainment/starinterN/2026/12/19/20261219500033",
      "s": "서울신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn-3hebxTB8-nVm-R6LfbqbAbkCc0ljSKc1J7S-IZ_aiWai36zyozo0evvxD8"
+    },
+    {
+     "t": "'활동 재개' 백종원, 미국서 포착…LA 피자 푸드트럭 운영",
+     "u": "https://www.hankyung.com/article/2026121903927",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLluOCckp6FSLTpinPfpii3iyhtf0J4gK7OrbWTTHRnyb6pmbkft3TWoWoaDY"
     }
    ],
    "sec": "연예",
@@ -1772,7 +1772,7 @@
   {
    "kw": "병역",
    "first": "12:46",
-   "last": "12:46",
+   "last": "12:53",
    "best": 1,
    "news": [
     {
@@ -1800,7 +1800,7 @@
   {
    "kw": "산타 랠리",
    "first": "12:46",
-   "last": "12:46",
+   "last": "12:53",
    "best": 2,
    "news": [
     {
@@ -19315,66 +19315,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSARNMYutEeocoH7XWh_HMNmmRSLEykJXo3KA7anva8OdS6hTVHyLEjaW8ESCg"
   },
-  "에너지": {
-   "why": "남호주의 대정전 극복과 호주의 에너지전환 현장을 보도했대요.",
-   "topic": "재생에너지 전환 실험",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "renewable energy power plant"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217000500002_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217000500002",
-   "story": "호주 남호주 주가 대정전 위기를 딛고 재생에너지 100%를 향한 전환에 나섰어요. 워라타 슈퍼 배터리 프로젝트 등 대규모 에너지 저장과 자립 실험이 이어지고 있어요. 이재명 대통령은 트럼프 대통령의 무역적자 제기에 에너지 구매와 반도체 투자를 언급했어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzh9cUlBUnkWTmtFcbLVZsMkDWoEH_R7j_AIr2HqdBAi9VZ2vrkDw32AJU7I",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4119/4792955249_8027574ca0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6ff0b7c3-3515-4d28-99d5-fa3b54673765/thumb/?format=json",
-    "by": "John Englart (Takver)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/81043308@N00/4792955249"
-   }
-  },
-  "산타 랠리": {
-   "why": "산타 랠리 기대 속에서 한국 수출과 미국 PCE 인플레 지표를 주목하고 있대요.",
-   "topic": "코스피 산타 랠리 시험대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://img5.yna.co.kr/photo/etc/af/2026/12/01/PAF20261201001301009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261220005900009",
-   "story": "연말 산타 랠리에 대한 기대감 속에서 코스피의 향방에 관심이 집중되고 있어요. 증권가는 한국의 1~20일 수출 지표와 미국의 11월 PCE 물가지수를 반등의 분수령으로 꼽았어요. 앞으로 외국인의 수급 진정과 반도체 반등 여부가 중요한 관건이 될 거래요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
-  },
   "병역": {
    "why": "병역 거부 90배 폭증",
    "tag": "",
@@ -19382,9 +19322,9 @@
    "g": 1,
    "ev": "",
    "topic": "",
-   "n": 1,
+   "n": 2,
+   "ai": 2,
    "iqt": 1,
-   "ai": 1,
    "imgt": 1,
    "img": "https://img1.yna.co.kr/photo/yna/YH/2025/01/14/PYH2025011408350005100_P4.jpg",
    "imgs": "연합뉴스",
@@ -19419,36 +19359,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqdEtTDuzusEW3aux-Wm08wyr70jpgZoiIr83OOIfLxsDZ48vtry2x2S53djk"
   },
-  "백종원": {
-   "why": "미국 LA 푸드트럭에서 피자를 장사하는 모습이 포착됐대요.",
-   "topic": "백종원 미국 푸드트럭 근황",
+  "산타 랠리": {
+   "why": "산타 랠리 기대 속에서 한국 수출과 미국 PCE 인플레 지표를 주목하고 있대요.",
+   "topic": "코스피 산타 랠리 시험대",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "경제",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "food truck pizza"
+    "q": "stock market chart"
    },
-   "img": "https://img1.newsis.com/2026/12/19/NISI20261219_0002324597_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261219_0003916111",
-   "story": "더본코리아 대표 백종원이 미국 로스앤젤레스 야시장에서 푸드트럭을 운영하는 근황이 공개됐어요. 19일 유튜브 라이브 방송을 통해 LA 푸드트럭에서 피자 장사를 하는 모습을 직접 전했어요. 빽보이피자 푸드트럭 팝업 행사는 21일에 마무리될 예정이다.",
+   "img": "https://img5.yna.co.kr/photo/etc/af/2026/12/01/PAF20261201001301009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261220005900009",
+   "story": "연말 산타 랠리에 대한 기대감 속에서 코스피의 향방에 관심이 집중되고 있어요. 증권가는 한국의 1~20일 수출 지표와 미국의 11월 PCE 물가지수를 반등의 분수령으로 꼽았어요. 앞으로 외국인의 수급 진정과 반도체 반등 여부가 중요한 관건이 될 거래요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3820/13788309484_f34ae58c41_b.jpg",
-    "s": "https://api.openverse.org/v1/images/24e94ae6-c327-4edf-9465-ff53c24f2781/thumb/?format=json",
-    "by": "Inverness Trucker",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/48048571@N04/13788309484"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
   },
   "중간고사": {
    "why": "중간고사 1·2등을 했던 학생들이 기말고사에서 나란히 꼴찌를 해 커닝 의심을 받았대요.",
@@ -19508,6 +19446,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPBf5dQWFtggQRJLqmtQH8qFlnEVGghwajKqID9TAiG_0JdkGIQbKolQ2Ilk"
   },
+  "에너지": {
+   "why": "남호주의 대정전 극복과 호주의 에너지전환 현장을 보도했대요.",
+   "topic": "재생에너지 전환 실험",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "renewable energy power plant"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/17/AKR20261217000500002_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217000500002",
+   "story": "호주 남호주 주가 대정전 위기를 딛고 재생에너지 100%를 향한 전환에 나섰어요. 워라타 슈퍼 배터리 프로젝트 등 대규모 에너지 저장과 자립 실험이 이어지고 있어요. 이재명 대통령은 트럼프 대통령의 무역적자 제기에 에너지 구매와 반도체 투자를 언급했어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnzh9cUlBUnkWTmtFcbLVZsMkDWoEH_R7j_AIr2HqdBAi9VZ2vrkDw32AJU7I",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4119/4792955249_8027574ca0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6ff0b7c3-3515-4d28-99d5-fa3b54673765/thumb/?format=json",
+    "by": "John Englart (Takver)",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/81043308@N00/4792955249"
+   }
+  },
   "한국은행": {
    "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
    "topic": "한국은행 지방 이전설 반발",
@@ -19536,6 +19505,37 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
+  },
+  "백종원": {
+   "why": "미국 LA 푸드트럭에서 피자를 장사하는 모습이 포착됐대요.",
+   "topic": "백종원 미국 푸드트럭 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "food truck pizza"
+   },
+   "img": "https://img1.newsis.com/2026/12/19/NISI20261219_0002324597_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261219_0003916111",
+   "story": "더본코리아 대표 백종원이 미국 로스앤젤레스 야시장에서 푸드트럭을 운영하는 근황이 공개됐어요. 19일 유튜브 라이브 방송을 통해 LA 푸드트럭에서 피자 장사를 하는 모습을 직접 전했어요. 빽보이피자 푸드트럭 팝업 행사는 21일에 마무리될 예정이다.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3820/13788309484_f34ae58c41_b.jpg",
+    "s": "https://api.openverse.org/v1/images/24e94ae6-c327-4edf-9465-ff53c24f2781/thumb/?format=json",
+    "by": "Inverness Trucker",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/48048571@N04/13788309484"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
   }
  },
  "recent": [
@@ -19672,32 +19672,6 @@
     }
    ],
    "at": "2026-12-17 15:01",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "대동",
-   "news": [
-    {
-     "t": "대동, 조성우·유용규도 떠난다…부사장단 5명 전원 퇴진",
-     "u": "https://dealsite.co.kr/articles/174810",
-     "s": "딜사이트",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPcUkDGumvpeYt8g9GITzxTvwtYzpzKy6GIROdE5pD9bjKScodsPzawhAjLmw"
-    },
-    {
-     "t": "잘나가던 '농슬라' 대동은 어쩌다…TYM·두산밥캣과 달랐던 이유",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449601",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK1LNw7vctr3G00JPI55fps1fsxBmPFChMTV5J1T_b00OVe8r-ILPgz1SQ9VU"
-    },
-    {
-     "t": "'비상경영' 대동, 서울사무소·임직원용 사택 매각 추진",
-     "u": "https://www.yna.co.kr/view/AKR20261215181600030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH-I9raMAbNZ_JfBQmNZQaunD8d9f_vEZTerfPc96xvNJ0knBKwnX2TCi6ezM"
-    }
-   ],
-   "at": "2026-12-17 12:46",
    "sec": "경제",
    "sec2": []
   },
@@ -20453,60 +20427,6 @@
    "sec": "사회",
    "sec2": [
     "경제"
-   ]
-  },
-  {
-   "kw": "패스 오브 엑자일 2",
-   "news": [
-    {
-     "t": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시",
-     "u": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
-     "s": "NVIDIA",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRprcLb1rrEsoDItLsDIn6VnTW-DEgXvmb-L-kg2i8C49m930HCenkzLanD5qg"
-    },
-    {
-     "t": "‘패스 오브 엑자일2’, 무료 전환 후 스팀 동접 68만명…자체 최고치 경신",
-     "u": "https://zdnet.co.kr/view/?no=20261214083042",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnSGMZpKhzydoc2L0qs3tdLFNmlnmz21Q2uHz04Uxe_ziOJVOmAuDxxqZIqQ0"
-    },
-    {
-     "t": "패스 오브 엑자일 2, 너무 어려웠던 엔드게임 난도 낮춘다",
-     "u": "https://www.gamemeca.com/view.php?gid=1785788",
-     "s": "게임메카",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS333xpDRy1dUsiHL5ALwHzowAjrGQ-ChO50rjku9s8XH0UL6W37gwjoXVGg9g"
-    }
-   ],
-   "at": "2026-12-17 12:46",
-   "sec": "IT",
-   "sec2": []
-  },
-  {
-   "kw": "펄어비스",
-   "news": [
-    {
-     "t": "[특징주] 차기작 업데이트 영상 공개한 펄어비스, 장초반 11% 하락",
-     "u": "https://www.yna.co.kr/view/AKR20261217047400008",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVFhd-ASZGV4K-1vGDeczzD8mpnuhcGuNCl6JvGW_tQlSazoxu_QkcMWZkyw"
-    },
-    {
-     "t": "펄어비스, ‘도깨비’ 개발 현황 공개…2028년 출시 목표",
-     "u": "https://biz.chosun.com/it-science/ict/2026/12/17/WGPFMTVVVRFPDKZ7YR4SFEJ3OI/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3c3-8zOIw6KeL2aZ6a9OHsi128FxGr8rzFawNFQ4rhZGRtEYrAGlxEzPhMb0"
-    },
-    {
-     "t": "'도깨비' 플레이영상 프레임 단위 분석! 이보다 더 한국적일 순 없다",
-     "u": "https://www.thisisgame.com/articles/434425",
-     "s": "디스이즈게임",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXPrpUhqD9RYBsuW-Zm57M5o3oh8Yoy5K98Xz55Nqdv6CCCodf2wEL50pxTa0"
-    }
-   ],
-   "at": "2026-12-17 12:46",
-   "sec": "경제",
-   "sec2": [
-    "IT"
    ]
   },
   {
@@ -29501,16 +29421,16 @@
    "kw": "중간고사",
    "news": [
     {
-     "t": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
-     "u": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
-    },
-    {
      "t": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
      "u": "https://www.mk.co.kr/news/society/12238495",
      "s": "매일경제",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMjLLYdkYmdaYa5BMUUO1WspCqoATWnaXx9OnoyLdBsyFTOv-nmHWRjq6K2ao"
+    },
+    {
+     "t": "연세대 중간고사 1·2등, 기말고사 감독 강화되자 공동 꼴찌…부정행위 의혹",
+     "u": "https://www.donga.com/news/Society/article/all/20261220/135231619/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9Jcb5D8A1YBKd5knhf4y1CA1LpQQy6BYUBQmqdS3eZ1YPgTGa8bKMsVGGrc"
     },
     {
      "t": "[사건현장] 'AI 함정 문제'로 커닝 잡았다?…학교 측 \"사실 아냐\"",
@@ -29519,7 +29439,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM-yrRLg725MfJhzkiDKoOtj0WT2eFrZZwnYBYGUor0GV5KRcBq_MG301Bbx0"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "사회",
    "sec2": []
   },
@@ -29571,7 +29491,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStHQvjrsFuBMEJdSKuTUDYc580VoeY7QtmBcvyhhNsDm7GqmMPIoso29P8c5w"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "연예",
    "sec2": []
   },
@@ -29597,7 +29517,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SG2niUZOFIpliPbN3nkffjyHZvZFOOsD0dhJ8FeWYcgkPr6DCIRiLNviyrM"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "경제",
    "sec2": []
   },
@@ -29623,7 +29543,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29677,19 +29597,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnEJv1PHKmJIYoxhqMbZa6MhKqbajbrJ-K4aZ5XkdAAwNtk1EGOshxyGln6ek"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "백종원",
    "news": [
-    {
-     "t": "백종원, 미국서 전한 근황…피자 푸드트럭 운영",
-     "u": "https://www.newsis.com/view/NISX20261219_0003916111",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
-    },
     {
      "t": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
      "u": "https://www.mk.co.kr/news/society/12238386",
@@ -29701,9 +29615,15 @@
      "u": "https://seoul.co.kr/news/entertainment/starinterN/2026/12/19/20261219500033",
      "s": "서울신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn-3hebxTB8-nVm-R6LfbqbAbkCc0ljSKc1J7S-IZ_aiWai36zyozo0evvxD8"
+    },
+    {
+     "t": "'활동 재개' 백종원, 미국서 포착…LA 피자 푸드트럭 운영",
+     "u": "https://www.hankyung.com/article/2026121903927",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLluOCckp6FSLTpinPfpii3iyhtf0J4gK7OrbWTTHRnyb6pmbkft3TWoWoaDY"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29731,7 +29651,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6oiXJE27nlj8BWIMNfslXJBXlIMp92wmW5MQBUPu4-sxCOHALCQvX4Ok9rS8"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "사회",
    "sec2": []
   },
@@ -29757,13 +29677,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
     }
    ],
-   "at": "2026-12-20 12:46",
+   "at": "2026-12-20 12:53",
    "sec": "경제",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 12:46",
+ "updated": "2026-12-20 12:53",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29792,8 +29712,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -29801,12 +29721,6 @@
    "kw": "백종원",
    "traffic": "100+",
    "news": [
-    {
-     "t": "백종원, 미국서 전한 근황…피자 푸드트럭 운영",
-     "u": "https://www.newsis.com/view/NISX20261219_0003916111",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
-    },
     {
      "t": "‘방송 중단 선언’ 백종원, 미국서 포착…LA 푸드트럭서 피자 장사 근황",
      "u": "https://www.mk.co.kr/news/society/12238386",
@@ -29818,10 +29732,16 @@
      "u": "https://seoul.co.kr/news/entertainment/starinterN/2026/12/19/20261219500033",
      "s": "서울신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn-3hebxTB8-nVm-R6LfbqbAbkCc0ljSKc1J7S-IZ_aiWai36zyozo0evvxD8"
+    },
+    {
+     "t": "'활동 재개' 백종원, 미국서 포착…LA 피자 푸드트럭 운영",
+     "u": "https://www.hankyung.com/article/2026121903927",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLluOCckp6FSLTpinPfpii3iyhtf0J4gK7OrbWTTHRnyb6pmbkft3TWoWoaDY"
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29851,7 +29771,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -29879,7 +29799,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29890,16 +29810,16 @@
    "traffic": "2000+",
    "news": [
     {
-     "t": "연대 중간고사 1·2등 학생, 감독 강화 기말고사선 함께 꼴찌…“커닝 의심”",
-     "u": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
-    },
-    {
      "t": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
      "u": "https://www.mk.co.kr/news/society/12238495",
      "s": "매일경제",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMjLLYdkYmdaYa5BMUUO1WspCqoATWnaXx9OnoyLdBsyFTOv-nmHWRjq6K2ao"
+    },
+    {
+     "t": "연세대 중간고사 1·2등, 기말고사 감독 강화되자 공동 꼴찌…부정행위 의혹",
+     "u": "https://www.donga.com/news/Society/article/all/20261220/135231619/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM9Jcb5D8A1YBKd5knhf4y1CA1LpQQy6BYUBQmqdS3eZ1YPgTGa8bKMsVGGrc"
     },
     {
      "t": "[사건현장] 'AI 함정 문제'로 커닝 잡았다?…학교 측 \"사실 아냐\"",
@@ -29909,7 +29829,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
