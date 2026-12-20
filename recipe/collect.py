@@ -349,6 +349,25 @@ def main():
         f"- 오늘 새로 {got_total}개\n- 재료를 못 뽑은 요리 {len(st['empty'])}개\n- 남은 요리 {len([m for m in menus() if m not in st['done'] and m not in st['empty']])}개\n",
         encoding="utf-8")
     print(f"끝: 오늘 레시피 {got_total}개, 전체 {n_rec}개")
+    left = len([m for m in menus() if m not in st["done"] and m not in st["empty"]])
+    no_steps = sum(1 for p in DATA.glob("*.json") for r in json.loads(p.read_text(encoding="utf-8"))["recipes"] if not r.get("steps"))
+    msg = f"오늘 요리 {len(todo)}개 · 레시피 {got_total}개 새로\n전체 요리 {len(st['done'])}개 · 레시피 {n_rec}개\n순서 없는 레시피 {no_steps}개 · 남은 요리 {left}개"
+    if left < MAX_MENUS * 2:
+        msg += "\n⚠️ 요리 목록이 곧 바닥나요 — 목록 추가 필요"
+    notify("🍳 한끼픽 레시피 수집", msg)
+
+
+
+def notify(title, message):
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        return
+    try:
+        urllib.request.urlopen(urllib.request.Request(
+            "https://ntfy.sh/" + topic, data=message.encode("utf-8"),
+            headers={"Title": title.encode("utf-8")}, method="POST"), timeout=20).read()
+    except Exception as e:
+        print("알림 실패:", e)
 
 
 if __name__ == "__main__":
