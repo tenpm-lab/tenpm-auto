@@ -402,7 +402,7 @@
   {
    "kw": "숲",
    "first": "02:54",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -480,7 +480,7 @@
   {
    "kw": "프리미어리그 순위",
    "first": "04:45",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -508,7 +508,7 @@
   {
    "kw": "샬케 대 묀헨글라트바흐",
    "first": "04:45",
-   "last": "06:16",
+   "last": "06:31",
    "best": 2,
    "news": [
     {
@@ -536,7 +536,7 @@
   {
    "kw": "손태영",
    "first": "04:45",
-   "last": "06:16",
+   "last": "06:31",
    "best": 3,
    "news": [
     {
@@ -586,7 +586,7 @@
   {
    "kw": "데포르티보 대 레알 마드리드",
    "first": "05:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -18164,64 +18164,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt3uKbCupOV5LOCRzBgCs2GmlbddXgwjXm5Yv2CJdHRuneH7goMeYm440hkLs"
   },
-  "숲": {
-   "why": "아듀 2026을 맞아 한국숲사랑 경기지역이 정기총회와 송년회를 개최했대요.",
-   "topic": "한국숲사랑 경기지역 정기총회",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "forest nature landscape"
-   },
-   "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17977847164522.jpg",
-   "imgs": "비건뉴스",
-   "imgu": "https://www.vegannews.co.kr/news/article.html?no=426630",
-   "story": "한국숲사랑총연합회 경기지역이 정기총회와 송년회를 개최했어요. 지난 19일 고양시 일산동구 산림조합 숲카페 문화교실 강당에서 행사가 열렸어요. 김필례 총재를 비롯해 주요 임원과 회원 100여 명이 참석했어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7360/27511836830_f2a114b270_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5ba82209-432c-4184-8b77-3db6d79bd2cb/thumb/?format=json",
-    "by": "Rogge, Britta",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/131460644@N06/27511836830"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM"
-  },
-  "프리미어리그 순위": {
-   "why": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요.",
-   "topic": "프리미어리그 순위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english premier league trophy"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/16/rcv.YNA.20261205.PRU20261205177001009_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612161548011",
-   "story": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요. 아스널이 선두를 달리고 리버풀은 3위로 올라섰어요. 맨유는 최하위로 추락하며 뼈아픈 패배를 당했어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/105/262764558_86b520177e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/02f929ac-fde2-4741-9bf8-a1871a56d9cb/thumb/?format=json",
-    "by": "edwin.11",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/97681386@N00/262764558"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQfB5jWKRMXyLFvEduEJpsGK7cSzvQTNWsZmRoxBcnPP0h8cA6fE1DAvyXdug"
-  },
   "데포르티보 대 레알 마드리드": {
    "why": "좋은 컨디션을 유지하고 있는 두 팀의 맞대결이래요.",
    "topic": "데포르티보 레알마드리드 경기",
@@ -18251,6 +18193,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHku8rT6rgwFSa1e3SJCrZXkj-MI3PFKAUJkftQRrL-ksk3Gel4jreGWczMdM"
   },
+  "숲": {
+   "why": "아듀 2026을 맞아 한국숲사랑 경기지역이 정기총회와 송년회를 개최했대요.",
+   "topic": "한국숲사랑 경기지역 정기총회",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "forest nature landscape"
+   },
+   "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17977847164522.jpg",
+   "imgs": "비건뉴스",
+   "imgu": "https://www.vegannews.co.kr/news/article.html?no=426630",
+   "story": "한국숲사랑총연합회 경기지역이 정기총회와 송년회를 개최했어요. 지난 19일 고양시 일산동구 산림조합 숲카페 문화교실 강당에서 행사가 열렸어요. 김필례 총재를 비롯해 주요 임원과 회원 100여 명이 참석했어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7360/27511836830_f2a114b270_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5ba82209-432c-4184-8b77-3db6d79bd2cb/thumb/?format=json",
+    "by": "Rogge, Britta",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/131460644@N06/27511836830"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM"
+  },
   "손태영": {
    "why": "손태영이 권상우를 쏙 빼닮은 딸의 얼굴을 공개했대요.",
    "topic": "손태영 권상우 딸 얼굴 공개",
@@ -18279,6 +18250,35 @@
     "src": "https://www.rawpixel.com/image/11189738/contemporary-art-exhibition-gallery"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwahVstpTJgZHMeNm982-ms8IEvtPUGQBgiawkjN0RsjypL8gvzlCBBFVKtwI"
+  },
+  "프리미어리그 순위": {
+   "why": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요.",
+   "topic": "프리미어리그 순위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league trophy"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/16/rcv.YNA.20261205.PRU20261205177001009_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612161548011",
+   "story": "2026/27 잉글랜드 프리미어 리그 순위가 공개됐대요. 아스널이 선두를 달리고 리버풀은 3위로 올라섰어요. 맨유는 최하위로 추락하며 뼈아픈 패배를 당했어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/105/262764558_86b520177e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/02f929ac-fde2-4741-9bf8-a1871a56d9cb/thumb/?format=json",
+    "by": "edwin.11",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/97681386@N00/262764558"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQfB5jWKRMXyLFvEduEJpsGK7cSzvQTNWsZmRoxBcnPP0h8cA6fE1DAvyXdug"
   }
  },
  "recent": [
@@ -19331,34 +19331,6 @@
    ],
    "at": "2026-12-20 10:46",
    "sec": "생활",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "혼인",
-   "news": [
-    {
-     "t": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
-     "u": "https://www.kyeonggi.com/article/20261217580518",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS7mhsOMAUUfbCw081bh7bfhXcRPUT_UMkNiuSSb9xUGApInqd2IqRd0P04tis"
-    },
-    {
-     "t": "“결혼하면 100만원 쏜다”…전남광주, 혼인지원금 도입",
-     "u": "https://www.sedaily.com/article/20127847",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQK6ajpWQH7oR41z3x9Y5hWn3rz_GU-146Ndwmx1WLQx5kTSjuxXpOi75Q0rqE"
-    },
-    {
-     "t": "전남광주통합특별시, 내년부터 혼인지원금 부부당 최대 100만 원",
-     "u": "https://www.yna.co.kr/view/RPR20261216001400353",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbKEyvV8e-S3KTI_gMPmZI8jntDXqW6xoJIWpQ-bmfCRWZyFVVSckeGuKK-xs"
-    }
-   ],
-   "at": "2026-12-18 06:16",
-   "sec": "사회",
    "sec2": [
     "경제"
    ]
@@ -25520,7 +25492,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPE13iuoPeu0a69Vu0Rh1Ul2jguW8kYOZd1BmZyUUO_dq-3yjw5AMC7FOaKwc"
     }
    ],
-   "at": "2026-12-21 06:16",
+   "at": "2026-12-21 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28182,7 +28154,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdXv7Wj-6S_dbd0qGCG_dRnWOgOrgqkuYie0NJ58EHOF-Hzk2xEg4jweCzNkQ"
     }
    ],
-   "at": "2026-12-21 06:16",
+   "at": "2026-12-21 06:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28254,7 +28226,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAccvuzVMOob7KHPTuFvoB4xIG_s9B9sbFbcnbJo6uHEQviYX7fm3Gnp9fYRI"
     }
    ],
-   "at": "2026-12-21 06:16",
+   "at": "2026-12-21 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28280,7 +28252,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGBzhqQnft7Gn9b1G9NiC9Fvn0d7dbXkjTPAhuky4NZtfJKOVSGBVnl0DauVY"
     }
    ],
-   "at": "2026-12-21 06:16",
+   "at": "2026-12-21 06:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28306,13 +28278,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO2c8-KDzdWX5nTSe1jv5f_0jsKSe7rzmasKIdSpcb4CCT8UyMwxKwJfTT54w"
     }
    ],
-   "at": "2026-12-21 06:16",
+   "at": "2026-12-21 06:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 06:16",
+ "updated": "2026-12-21 06:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28375,34 +28347,6 @@
    "sec2": []
   },
   {
-   "kw": "샬케 대 묀헨글라트바흐",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "16위 황희찬·17위 정우영·18위 카스트로프…약속이나 한 듯 '코리안 분데스리거' 나란히 강등권",
-     "u": "https://www.sportschosun.com/football/2026-12-20/202612200100117510009013",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt3uKbCupOV5LOCRzBgCs2GmlbddXgwjXm5Yv2CJdHRuneH7goMeYm440hkLs"
-    },
-    {
-     "t": "韓 국대 카스트로프, 황희찬과 정면 충돌! \"두럽지 않다\" 당찬 각오 내놨다…분데스리가 잔류 경쟁 속 '코리안 더비' 앞두고 자신감",
-     "u": "https://www.xportsnews.com/article/2230330",
-     "s": "www.xportsnews.com",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfgCXNdWg0Gl1x4yiYzRp6yTcx3SVcHE3Q7JR5qBzYBlEBzBfrUOBvuI1IZCg"
-    },
-    {
-     "t": "[오피셜] 韓 축구 드디어 그토록 기다렸던 초대형 호재 터졌다! '손흥민과 갈등설' 1996년생 라인 대표 황희찬, 샬케에서 마수걸이골 성공",
-     "u": "https://blog.naver.com/sports_complex/224513986887",
-     "s": "Naver Blog",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAccvuzVMOob7KHPTuFvoB4xIG_s9B9sbFbcnbJo6uHEQviYX7fm3Gnp9fYRI"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "손태영",
    "traffic": "500+",
    "news": [
@@ -28425,9 +28369,37 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGBzhqQnft7Gn9b1G9NiC9Fvn0d7dbXkjTPAhuky4NZtfJKOVSGBVnl0DauVY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "샬케 대 묀헨글라트바흐",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "16위 황희찬·17위 정우영·18위 카스트로프…약속이나 한 듯 '코리안 분데스리거' 나란히 강등권",
+     "u": "https://www.sportschosun.com/football/2026-12-20/202612200100117510009013",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt3uKbCupOV5LOCRzBgCs2GmlbddXgwjXm5Yv2CJdHRuneH7goMeYm440hkLs"
+    },
+    {
+     "t": "韓 국대 카스트로프, 황희찬과 정면 충돌! \"두럽지 않다\" 당찬 각오 내놨다…분데스리가 잔류 경쟁 속 '코리안 더비' 앞두고 자신감",
+     "u": "https://www.xportsnews.com/article/2230330",
+     "s": "www.xportsnews.com",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfgCXNdWg0Gl1x4yiYzRp6yTcx3SVcHE3Q7JR5qBzYBlEBzBfrUOBvuI1IZCg"
+    },
+    {
+     "t": "[오피셜] 韓 축구 드디어 그토록 기다렸던 초대형 호재 터졌다! '손흥민과 갈등설' 1996년생 라인 대표 황희찬, 샬케에서 마수걸이골 성공",
+     "u": "https://blog.naver.com/sports_complex/224513986887",
+     "s": "Naver Blog",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAccvuzVMOob7KHPTuFvoB4xIG_s9B9sbFbcnbJo6uHEQviYX7fm3Gnp9fYRI"
+    }
+   ],
+   "mark": "down",
+   "d": -1,
+   "sec": "스포츠",
    "sec2": []
   },
   {
