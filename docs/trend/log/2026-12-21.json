@@ -5,7 +5,7 @@
 "kw": "맨유 아스날",
 "best": 1,
 "first": "00:01",
-"last": "00:46",
+"last": "01:01",
 "sec": "스포츠",
 "why": "아스널전 앞두고 아르테타가 라이벌 맨유를 감쌌대요.",
 "ev": "",
@@ -30,7 +30,7 @@
 "kw": "이병태",
 "best": 1,
 "first": "00:16",
-"last": "00:46",
+"last": "01:01",
 "sec": "정치",
 "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
 "ev": "",
@@ -55,7 +55,7 @@
 "kw": "셀타 비고 대 아틀레티코",
 "best": 1,
 "first": "00:31",
-"last": "00:46",
+"last": "01:01",
 "sec": "스포츠",
 "why": "스페인 매체에서 셀타 비고전 선발 제외 위기라고 보도했대요",
 "ev": "",
@@ -63,16 +63,16 @@
 "story": "아틀레티코 마드리드의 이강인이 직전 경기에서 2도움을 올리고도 셀타 비고전 선발 제외 위기에 놓였대요. 스페인 현지 매체들은 시메오네 감독이 마지막 전술 훈련에서 아르나우 오르티스를 선발 조에 넣었다고 보도했어요. 경기는 21일 오전 0시 15분에 열려요.",
 "news": [
 {
-"t": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
-"u": "http://www.jemin.com/news/articleView.html?idxno=853571",
-"s": "제민일보",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
-},
-{
 "t": "'스페인 현지 맹비난' 상처받은 이강인, 보란듯이 증명할 기회... 셀타 비고전 선발 출전",
 "u": "https://www.mt.co.kr/sports/2026/12/20/2026122021553151709",
 "s": "머니투데이",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsB6zhItBRi8c4seZekNZ3lH81U9ZB3Q3JXt0mup_w-s-lgpTr7wTJ5nEdsw"
+},
+{
+"t": "‘2도움 맹활약에도’ 이강인, 셀타전 선발 제외 위기…‘4골’ 오르티스 급부상",
+"u": "http://www.jemin.com/news/articleView.html?idxno=853571",
+"s": "제민일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
 },
 {
 "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
@@ -86,13 +86,19 @@
 "kw": "레이더",
 "best": 2,
 "first": "00:01",
-"last": "00:46",
+"last": "01:01",
 "sec": "정치",
 "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
 "ev": "",
 "topic": "일본 레이더 기지 건설",
 "story": "일본이 도쿄에서 남쪽으로 약 1250㎞ 떨어진 외딴 섬들에 군사시설을 확충하기로 했어요. 중국의 태평양 진출을 억제하기 위해 레이더 기지들을 설치하는 것을 추진한대요.",
 "news": [
+{
+"t": "숲속 줄기까지 관측하는 위성 레이더는 P밴드…파장 약 70㎝",
+"u": "https://www.vegannews.co.kr/news/article.html?no=426604",
+"s": "비건뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVJK0vrHj5zB9XotwUSnu0ExDjzNruz-Wj9uDbclD-mWOGP3y2jXQyvBaJEDI"
+},
 {
 "t": "中 견제하는 日, 1250km 밖 외딴섬에 레이더 기지 짓는다",
 "u": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1",
@@ -104,12 +110,6 @@
 "u": "https://news.jkn.co.kr/post/1181217",
 "s": "재경일보",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTduBrPYkAkvt14NM8WPOyXcnEupmV_hrdRG56k57OKNxRftL70doBpLT-DsJM"
-},
-{
-"t": "11층 높이 레이더 타워, 러 저고도 드론 잡는 '홀름' 공개",
-"u": "https://www.dailydefense.co.kr/news/articleView.html?idxno=3580",
-"s": "데일리방산",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
 }
 ]
 },
@@ -117,7 +117,7 @@
 "kw": "피의자",
 "best": 2,
 "first": "00:16",
-"last": "00:46",
+"last": "01:01",
 "sec": "사회",
 "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
 "ev": "",
@@ -136,7 +136,7 @@
 "kw": "파리바게뜨",
 "best": 3,
 "first": "00:01",
-"last": "00:46",
+"last": "01:01",
 "sec": "경제",
 "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
 "ev": "",
@@ -156,10 +156,10 @@
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_zLPA2nZ7DZz9NIx1FjjO3tfcHiWPIkt0TWmCyphE_2uxP1AESv9cbMlLm9o"
 },
 {
-"t": "\"딸기 듬뿍 케이크 통했다\" 파리바게뜨 '베리밤', 예약 비중 30% 차지",
-"u": "https://www.newsis.com/view/NISX20261218_0003915098",
-"s": "뉴시스",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
+"t": "파리바게뜨, ‘생크림샤르르’로 프리미엄 케이크 시장 공략 [히트상품]",
+"u": "https://www.etoday.co.kr/news/view/2661762",
+"s": "이투데이",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXAFx5POsZ1MvPQ8doiKXQtekvWKDZGq3h6iiQM3RAquBQG5HFn7X5MnT4_K0"
 }
 ]
 },
@@ -167,7 +167,7 @@
 "kw": "선덜랜드 대 크리스털 팰리스",
 "best": 4,
 "first": "00:01",
-"last": "00:46",
+"last": "01:01",
 "sec": "스포츠",
 "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
 "ev": "",
@@ -286,7 +286,7 @@
 "kw": "hd현대",
 "best": 8,
 "first": "00:36",
-"last": "00:46",
+"last": "01:01",
 "sec": "경제",
 "why": "지역 아동을 대상으로 이지스함 블록 조립과 선물을 전달했대요.",
 "ev": "",
