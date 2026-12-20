@@ -1544,7 +1544,7 @@
   {
    "kw": "중간고사",
    "first": "11:16",
-   "last": "12:53",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -1572,7 +1572,7 @@
   {
    "kw": "산타랠리",
    "first": "11:16",
-   "last": "12:31",
+   "last": "13:01",
    "best": 2,
    "news": [
     {
@@ -1600,7 +1600,7 @@
   {
    "kw": "스포츠조선",
    "first": "11:16",
-   "last": "12:53",
+   "last": "13:01",
    "best": 3,
    "news": [
     {
@@ -1628,7 +1628,7 @@
   {
    "kw": "한국은행",
    "first": "11:46",
-   "last": "12:53",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -1656,7 +1656,7 @@
   {
    "kw": "에너지",
    "first": "11:46",
-   "last": "12:53",
+   "last": "13:01",
    "best": 2,
    "news": [
     {
@@ -1714,7 +1714,7 @@
   {
    "kw": "김윤식",
    "first": "12:16",
-   "last": "12:53",
+   "last": "13:01",
    "best": 6,
    "news": [
     {
@@ -1742,7 +1742,7 @@
   {
    "kw": "백종원",
    "first": "12:31",
-   "last": "12:53",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -1772,7 +1772,7 @@
   {
    "kw": "병역",
    "first": "12:46",
-   "last": "12:53",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -19286,79 +19286,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkpa45aeOHjYg67VQ3SWfoVocC0KYArEwDCh0KM9hfPaqz3ijiHdpX62PAUuU"
   },
-  "산타랠리": {
-   "why": "미국 금리 불확실성 등으로 코스피 5000선이 깨지고 외국인 매도세가 지속되었대요.",
-   "topic": "코스피 5000선 하락",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZA.46753586.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121634626",
-   "story": "글로벌 증시에 연말 산타랠리 기대감이 조성되고 있어요. 미국 기술주가 강하게 반등하며 투자심리가 개선되는 모습이에요. 다만 코스피는 외국인 매도세와 인공지능 산업 불확실성 속에서 흐름을 지켜보고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSARNMYutEeocoH7XWh_HMNmmRSLEykJXo3KA7anva8OdS6hTVHyLEjaW8ESCg"
-  },
-  "병역": {
-   "why": "병역 거부 90배 폭증",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 2,
-   "ai": 2,
-   "iqt": 1,
-   "imgt": 1,
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2025/01/14/PYH2025011408350005100_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218177100504"
-  },
-  "김윤식": {
-   "why": "배우 김윤식의 팬미팅 현장에서 팬들끼리 몸싸움이 벌어져 객석이 아수라장이 되었대요.",
-   "topic": "김윤식 팬미팅 난투극",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fan meeting event"
-   },
-   "img": "https://images.khan.co.kr/article/2026/12/20/news-p.v1.20261220.dd873b3b8e8a4b3f8d4a28c4b6f4680f_P1.jpeg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612200730003",
-   "story": "배우 김윤식의 첫 단독 팬미팅 현장에서 팬들끼리 몸싸움이 벌어졌대요. 객석에서 응원도구를 빼앗으며 소동을 벌여 아수라장이 되었다고 해요. 이 모습이 담긴 영상이 온라인에 확산되면서 큰 화제가 되었어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4142/5411631379_57fd4ee0b0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9e9e4283-0b14-42cb-b45b-7c0832f1b0b5/thumb/?format=json",
-    "by": "Erin Costa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12286015@N06/5411631379"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqdEtTDuzusEW3aux-Wm08wyr70jpgZoiIr83OOIfLxsDZ48vtry2x2S53djk"
-  },
   "산타 랠리": {
    "why": "산타 랠리 기대 속에서 한국 수출과 미국 PCE 인플레 지표를 주목하고 있대요.",
    "topic": "코스피 산타 랠리 시험대",
@@ -19416,6 +19343,139 @@
     "src": "https://www.flickr.com/photos/27087959@N00/359572656"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
+  },
+  "산타랠리": {
+   "why": "미국 금리 불확실성 등으로 코스피 5000선이 깨지고 외국인 매도세가 지속되었대요.",
+   "topic": "코스피 5000선 하락",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZA.46753586.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121634626",
+   "story": "글로벌 증시에 연말 산타랠리 기대감이 조성되고 있어요. 미국 기술주가 강하게 반등하며 투자심리가 개선되는 모습이에요. 다만 코스피는 외국인 매도세와 인공지능 산업 불확실성 속에서 흐름을 지켜보고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSARNMYutEeocoH7XWh_HMNmmRSLEykJXo3KA7anva8OdS6hTVHyLEjaW8ESCg"
+  },
+  "한국은행": {
+   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
+   "topic": "한국은행 지방 이전설 반발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank headquarters building"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
+   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
+    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
+  },
+  "병역": {
+   "why": "병역 거부 90배 폭증",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 3,
+   "ai": 3,
+   "iqt": 1,
+   "imgt": 1,
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2025/01/14/PYH2025011408350005100_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218177100504"
+  },
+  "백종원": {
+   "why": "미국 LA 푸드트럭에서 피자를 장사하는 모습이 포착됐대요.",
+   "topic": "백종원 미국 푸드트럭 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "food truck pizza"
+   },
+   "img": "https://img1.newsis.com/2026/12/19/NISI20261219_0002324597_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261219_0003916111",
+   "story": "더본코리아 대표 백종원이 미국 로스앤젤레스 야시장에서 푸드트럭을 운영하는 근황이 공개됐어요. 19일 유튜브 라이브 방송을 통해 LA 푸드트럭에서 피자 장사를 하는 모습을 직접 전했어요. 빽보이피자 푸드트럭 팝업 행사는 21일에 마무리될 예정이다.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3820/13788309484_f34ae58c41_b.jpg",
+    "s": "https://api.openverse.org/v1/images/24e94ae6-c327-4edf-9465-ff53c24f2781/thumb/?format=json",
+    "by": "Inverness Trucker",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/48048571@N04/13788309484"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
+  },
+  "김윤식": {
+   "why": "배우 김윤식의 팬미팅 현장에서 팬들끼리 몸싸움이 벌어져 객석이 아수라장이 되었대요.",
+   "topic": "김윤식 팬미팅 난투극",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "fan meeting event"
+   },
+   "img": "https://images.khan.co.kr/article/2026/12/20/news-p.v1.20261220.dd873b3b8e8a4b3f8d4a28c4b6f4680f_P1.jpeg",
+   "imgs": "스포츠경향",
+   "imgu": "https://sports.khan.co.kr/article/202612200730003",
+   "story": "배우 김윤식의 첫 단독 팬미팅 현장에서 팬들끼리 몸싸움이 벌어졌대요. 객석에서 응원도구를 빼앗으며 소동을 벌여 아수라장이 되었다고 해요. 이 모습이 담긴 영상이 온라인에 확산되면서 큰 화제가 되었어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4142/5411631379_57fd4ee0b0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9e9e4283-0b14-42cb-b45b-7c0832f1b0b5/thumb/?format=json",
+    "by": "Erin Costa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12286015@N06/5411631379"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqdEtTDuzusEW3aux-Wm08wyr70jpgZoiIr83OOIfLxsDZ48vtry2x2S53djk"
   },
   "스포츠조선": {
    "why": "연하 피부과 의사와 결혼을 앞둔 개그우먼 맹승지가 남매처럼 닮았다는 하관운명설에 입장을 밝혔대요.",
@@ -19476,66 +19536,6 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/81043308@N00/4792955249"
    }
-  },
-  "한국은행": {
-   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
-   "topic": "한국은행 지방 이전설 반발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank headquarters building"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
-    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
-  },
-  "백종원": {
-   "why": "미국 LA 푸드트럭에서 피자를 장사하는 모습이 포착됐대요.",
-   "topic": "백종원 미국 푸드트럭 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "food truck pizza"
-   },
-   "img": "https://img1.newsis.com/2026/12/19/NISI20261219_0002324597_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261219_0003916111",
-   "story": "더본코리아 대표 백종원이 미국 로스앤젤레스 야시장에서 푸드트럭을 운영하는 근황이 공개됐어요. 19일 유튜브 라이브 방송을 통해 LA 푸드트럭에서 피자 장사를 하는 모습을 직접 전했어요. 빽보이피자 푸드트럭 팝업 행사는 21일에 마무리될 예정이다.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3820/13788309484_f34ae58c41_b.jpg",
-    "s": "https://api.openverse.org/v1/images/24e94ae6-c327-4edf-9465-ff53c24f2781/thumb/?format=json",
-    "by": "Inverness Trucker",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/48048571@N04/13788309484"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
   }
  },
  "recent": [
@@ -29439,7 +29439,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM-yrRLg725MfJhzkiDKoOtj0WT2eFrZZwnYBYGUor0GV5KRcBq_MG301Bbx0"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "사회",
    "sec2": []
   },
@@ -29465,7 +29465,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 13:01",
    "sec": "경제",
    "sec2": []
   },
@@ -29491,7 +29491,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStHQvjrsFuBMEJdSKuTUDYc580VoeY7QtmBcvyhhNsDm7GqmMPIoso29P8c5w"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "연예",
    "sec2": []
   },
@@ -29517,7 +29517,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SG2niUZOFIpliPbN3nkffjyHZvZFOOsD0dhJ8FeWYcgkPr6DCIRiLNviyrM"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "경제",
    "sec2": []
   },
@@ -29543,7 +29543,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29597,7 +29597,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnEJv1PHKmJIYoxhqMbZa6MhKqbajbrJ-K4aZ5XkdAAwNtk1EGOshxyGln6ek"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "연예",
    "sec2": []
   },
@@ -29623,7 +29623,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLluOCckp6FSLTpinPfpii3iyhtf0J4gK7OrbWTTHRnyb6pmbkft3TWoWoaDY"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29651,7 +29651,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6oiXJE27nlj8BWIMNfslXJBXlIMp92wmW5MQBUPu4-sxCOHALCQvX4Ok9rS8"
     }
    ],
-   "at": "2026-12-20 12:53",
+   "at": "2026-12-20 13:01",
    "sec": "사회",
    "sec2": []
   },
@@ -29683,40 +29683,12 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-20 12:53",
+ "updated": "2026-12-20 13:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
-  {
-   "kw": "산타 랠리",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-     "u": "https://www.yna.co.kr/view/AKR20261220005900009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
-    },
-    {
-     "t": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvkImAVVXUnpU4dzuJNDWPhJnilkOaiRbMbtegCC1qs3jMLmqWfflZQhzpG0"
-    },
-    {
-     "t": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
-     "u": "https://www.newsis.com/view/NISX20261219_0003915902",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
   {
    "kw": "백종원",
    "traffic": "100+",
@@ -29740,8 +29712,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLluOCckp6FSLTpinPfpii3iyhtf0J4gK7OrbWTTHRnyb6pmbkft3TWoWoaDY"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29770,8 +29742,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SG2niUZOFIpliPbN3nkffjyHZvZFOOsD0dhJ8FeWYcgkPr6DCIRiLNviyrM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -29798,8 +29770,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29828,9 +29800,37 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM-yrRLg725MfJhzkiDKoOtj0WT2eFrZZwnYBYGUor0GV5KRcBq_MG301Bbx0"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "산타랠리",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+     "u": "https://www.yna.co.kr/view/AKR20261220005900009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
+    },
+    {
+     "t": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvkImAVVXUnpU4dzuJNDWPhJnilkOaiRbMbtegCC1qs3jMLmqWfflZQhzpG0"
+    },
+    {
+     "t": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915902",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
    "sec2": []
   },
   {
@@ -29913,7 +29913,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
