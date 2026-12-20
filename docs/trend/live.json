@@ -4,7 +4,7 @@
   {
    "kw": "맨유 아스날",
    "first": "00:01",
-   "last": "00:01",
+   "last": "00:16",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "레이더",
    "first": "00:01",
-   "last": "00:01",
+   "last": "00:16",
    "best": 2,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "파리바게뜨",
    "first": "00:01",
-   "last": "00:01",
+   "last": "00:16",
    "best": 3,
    "news": [
     {
@@ -90,7 +90,7 @@
   {
    "kw": "선덜랜드 대 크리스털 팰리스",
    "first": "00:01",
-   "last": "00:01",
+   "last": "00:16",
    "best": 4,
    "news": [
     {
@@ -118,7 +118,7 @@
   {
    "kw": "노팅엄 포레스트 대 에버턴",
    "first": "00:01",
-   "last": "00:01",
+   "last": "00:16",
    "best": 5,
    "news": [
     {
@@ -140,7 +140,7 @@
   {
    "kw": "배달",
    "first": "00:01",
-   "last": "00:01",
+   "last": "00:16",
    "best": 6,
    "news": [
     {
@@ -224,71 +224,67 @@
    ],
    "sec": "연예",
    "sec2": []
-  }
- ],
- "why": {
-  "한동훈 영남대": {
-   "why": "영남대 총학 집회를 찾은 한동훈이 시민이 던진 물건에 봉변을 당했대요.",
-   "topic": "한동훈 영남대 집회 피습",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+  },
+  {
+   "kw": "이병태",
+   "first": "00:16",
+   "last": "00:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”",
+     "u": "https://www.munhwa.com/article/11639903",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
+    },
+    {
+     "t": "김웅 “김어준, 돈 많이 벌었으니 은퇴해도 돼···뛰어넘는 경쟁자들 속속 등장”",
+     "u": "https://weekly.khan.co.kr/article/202612192132001",
+     "s": "주간경향",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRofLIEtU0BFUutS5jQtkhVXCT4O4-oBdl5NRngWXpimHNTQgBsGNQk4aojyFo"
+    },
+    {
+     "t": "고대생 2166명 '탄핵 규탄'…이병태 \"이재명 정권은 사실상 끝났다\"",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915890",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "피의자",
+   "first": "00:16",
+   "last": "00:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피의자 조사",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
+    },
+    {
+     "t": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
+     "u": "https://www.yna.co.kr/view/AKR20261218157551004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSayFw9X6W5drHGDBre-W_l3E84TQiS-MdnogtQ2VYtKCNgyp3Zkn9u9DrET0"
+    },
+    {
+     "t": "선관위 특검, 내일 허철훈 前사무총장 '공추비 의혹' 2차 조사",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916426",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
+    }
+   ],
    "sec": "사회",
    "sec2": [
     "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "crowd protest riot"
-   },
-   "img": "https://www.chosun.com/resizer/v2/XUNJ7RFFHBAGXM6LWJZAYNBPIE.gif?auth=1e66164d57d824df1318a249181a59b7c1ad599842fb03e7b8ce23221becb199&width=480&height=252&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/incident/2026/12/15/UBKYMMCHGFHMXHZSUPQAM3QWBM/",
-   "story": "한동훈 무소속 의원이 영남대에서 열린 대법원장 탄핵 규탄 집회에 참석했다가 시민이 던진 물건에 얼굴을 맞았어요. 현장에서 물체를 던진 70대 여성은 경찰 조사를 받고 있어요. 얼굴을 맞고 주저앉았던 한 의원은 곧장 일어나 집회를 이어갔어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/345/18425536450_e15f9dcf8a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d647ec95-a0e2-480f-92ab-95d8042b4ac7/thumb/?format=json",
-    "by": "alisdare1",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/59952459@N08/18425536450"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlZVm9SOOj-dzSAvGCIHUqLD6TWyoDNZFDbPl7gOfpM9HO7FRATWsmwQbEZ0E"
-  },
-  "서장훈의 이웃집 백만장자": {
-   "why": "연 매출 300억 원인 빵집 주인이 빌딩 한 채를 날렸다고 고백했대요.",
-   "topic": "연매출 삼백억 빵집 주인 사연",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "img": "https://images.khan.co.kr/article/2026/12/10/news-p.v1.20261210.59786a50585046ac97f868358f2c4c81_P1.jpeg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612101837003",
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV64XBzJn6UtBCEEK6eyXBRjfvXyZBu3I5JJfx5TkecCnzMTO_T8ZY-Ad8_dU",
-   "iqt": 1,
-   "story": "연 매출 300억 원을 기록한 부산 유명 빵집 주인 김상용이 빌딩 한 채를 날리며 사과 농사를 짓게 된 사연을 고백했어요. 애플파이 1개에 사과 7개를 넣을 만큼 정성을 쏟아 빵만장자가 된 성공 스토리가 공개돼요. 16일 방송되는 EBS '서장훈의 이웃집 백만장자'에서 확인할 수 있어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "bakery apple pie"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bf/HK_SYP_Sai_Ying_Pun_%E5%BE%B7%E8%BC%94%E9%81%93%E8%A5%BF_Des_Voeux_Road_West_%E9%A6%99%E6%B8%AF%E5%95%86%E6%A5%AD%E4%B8%AD%E5%BF%83_Hong_Kong_Plaza_shop_A-1_Bakery_apple_pie_September_2021_SS2.jpg",
-    "s": "https://api.openverse.org/v1/images/e7cdb3d2-8c61-4d29-8e7e-ded97c956f88/thumb/?format=json",
-    "by": "Groam Lou SUM",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=110216112"
-   }
-  },
+   ]
+  }
+ ],
+ "why": {
   "카이 하베르츠": {
    "why": "6경기 무승 끝에 본머스를 완파하고 선두 독주를 재시동했대요.",
    "topic": "아스널 본머스 4-1 완파",
@@ -17745,35 +17741,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR25j7gz9mCEcuXeRTUvdNHXPqLuyFUC_zqodllt4QxJGgJMtT34y7fv5XH_ig"
   },
-  "선덜랜드 대 크리스털 팰리스": {
-   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
-   "topic": "크리스털 팰리스 리그컵 4강 진출",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
-   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
-  },
   "금정산국립공원": {
    "why": "부산에 올겨울 첫눈이 내리면서 금정산 국립공원에 함박눈이 내렸대요.",
    "topic": "금정산국립공원 첫눈",
@@ -17805,6 +17772,35 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfu22rW50Qf4-qMJ7yERjh2NZonGLGamHZjVgPrI2_vpq30Pco67FV1jE-Ckk"
   },
+  "브래디 앤더슨": {
+   "why": "스테파니가 23세 연상 남자친구 브래디 앤더슨과의 러브스토리를 공개했대요.",
+   "topic": "브래디 앤더슨 스테파니 남친 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "celebrity couple interview"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1594,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121811180374506_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
+   "story": "그룹 천상지희 더 그레이스 출신 스테파니가 23세 연상 남자친구인 전 메이저리거 브래디 앤더슨과 6년째 열애 중인 근황을 공개했어요. 두 사람의 데이트 현장이 처음 방송에서 공개되었대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5562/15001668185_14132883a8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5338eecd-21bf-4e4d-9f5f-982a97b53fda/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/15001668185"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg"
+  },
   "맨유 아스날": {
    "why": "아스널전 앞두고 아르테타가 라이벌 맨유를 감쌌대요.",
    "topic": "맨유 아스날전 앞둔 관심",
@@ -17834,10 +17830,10 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
   },
-  "노팅엄 포레스트 대 에버턴": {
-   "why": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요.",
-   "topic": "노팅엄 대 에버턴 경기 프리뷰",
-   "tag": "",
+  "선덜랜드 대 크리스털 팰리스": {
+   "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
+   "topic": "크리스털 팰리스 리그컵 4강 진출",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
@@ -17845,23 +17841,112 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "football match preview"
+    "q": "football stadium match"
    },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797759344823_match_thumb_1557525_70c9e4ca.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the",
-   "story": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요. 두 팀은 2026년 12월 20일 오후 9시 시티 그라운드에서 만날 예정이래요.",
+   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025881_2055609_747.jpg",
+   "imgs": "SPOTV NEWS",
+   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
+   "story": "크리스털 팰리스가 선덜랜드에 승리하며 잉글랜드 리그컵 4강에 올랐대요. 토마스 프랭크 감독은 준결승 진출의 기쁨도 잠시, 경기 일정을 확인하고 작심 발언을 쏟아냈어요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3074/2324107316_699a2a34b1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f84d54fe-9067-429e-84f2-f23c431258c3/thumb/?format=json",
-    "by": "Ben Sutherland",
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/60179301@N00/2324107316"
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
+  },
+  "레이더": {
+   "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
+   "topic": "일본 레이더 기지 건설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "radar tower"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233266.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1",
+   "story": "일본이 도쿄에서 남쪽으로 약 1250㎞ 떨어진 외딴 섬들에 군사시설을 확충하기로 했어요. 중국의 태평양 진출을 억제하기 위해 레이더 기지들을 설치하는 것을 추진한대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Heathrow_Airport_radar_tower_P1180333.jpg",
+    "s": "https://api.openverse.org/v1/images/61586b3e-565c-449d-a8a2-2604c131c5f8/thumb/?format=json",
+    "by": "Copyright © 2007 David Monniaux",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=1853491"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr5Cc5ENrd-5LWoDZfYxXP1RINrBQkjEeKl7YJroVvy2K2fWMl-gqrK-2S2AM"
+  },
+  "이병태": {
+   "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
+   "topic": "이병태 이재명 정권 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "political press conference"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/news-p.v1.20260705.bb03f3b94a6249fc9a5014eb4a7c26ce_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639903",
+   "story": "이병태 전 규제합리화위원회 부위원장이 페이스북에 이재명 정권은 사실상 끝났다고 글을 올렸어요. 고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄 결의안이 가결된 것을 두고 나온 주장이에요. 세 번의 대통령 탄핵은 모두 광장에서 먼저 결론이 났다고 밝혔어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
+  },
+  "피의자": {
+   "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
+   "topic": "특검 허철훈 전 사무총장 조사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean court building"
+   },
+   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251792_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
+   "story": "선관위 특검팀이 허철훈 전 중앙선거관리위원회 사무총장을 2차 피의자 조사한대요. 공명선거추진활동비 부당 지급 의혹과 특정범죄가중처벌법상 국고손실 등 혐의를 받고 있어요. 특검은 21일 오전 9시 30분에 허 전 사무총장을 재차 소환해 조사할 예정이에요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
   },
   "배달": {
    "why": "아파트들의 배달 오토바이 출입 금지를 두고 갈등이 반복되고 있대요.",
@@ -17894,63 +17979,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvwgtOLo0SLwPZmXeKTwesjgLwM090N1ilc9pEKWATUuogrt1V22J4vWmziYI"
   },
-  "레이더": {
-   "why": "일본이 1250km 밖 외딴섬에 레이더 기지를 짓는대요.",
-   "topic": "일본 레이더 기지 건설",
+  "노팅엄 포레스트 대 에버턴": {
+   "why": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요.",
+   "topic": "노팅엄 대 에버턴 경기 프리뷰",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "radar tower"
+    "q": "football match preview"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233266.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261220/135232567/1",
-   "story": "일본이 도쿄에서 남쪽으로 약 1250㎞ 떨어진 외딴 섬들에 군사시설을 확충하기로 했어요. 중국의 태평양 진출을 억제하기 위해 레이더 기지들을 설치하는 것을 추진한대요.",
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/20/1797759344823_match_thumb_1557525_70c9e4ca.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-nottingham-forest-vs-everton-doi-khach-tiep-tuc-duy-tri-uu-the",
+   "story": "노팅엄 포레스트와 에버턴의 경기를 앞두고 프리뷰가 공개되었대요. 두 팀은 2026년 12월 20일 오후 9시 시티 그라운드에서 만날 예정이래요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Heathrow_Airport_radar_tower_P1180333.jpg",
-    "s": "https://api.openverse.org/v1/images/61586b3e-565c-449d-a8a2-2604c131c5f8/thumb/?format=json",
-    "by": "Copyright © 2007 David Monniaux",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=1853491"
+    "u": "https://live.staticflickr.com/3074/2324107316_699a2a34b1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f84d54fe-9067-429e-84f2-f23c431258c3/thumb/?format=json",
+    "by": "Ben Sutherland",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/60179301@N00/2324107316"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr5Cc5ENrd-5LWoDZfYxXP1RINrBQkjEeKl7YJroVvy2K2fWMl-gqrK-2S2AM"
-  },
-  "브래디 앤더슨": {
-   "why": "스테파니가 23세 연상 남자친구 브래디 앤더슨과의 러브스토리를 공개했대요.",
-   "topic": "브래디 앤더슨 스테파니 남친 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "celebrity couple interview"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=1594,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026121811180374506_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506",
-   "story": "그룹 천상지희 더 그레이스 출신 스테파니가 23세 연상 남자친구인 전 메이저리거 브래디 앤더슨과 6년째 열애 중인 근황을 공개했어요. 두 사람의 데이트 현장이 처음 방송에서 공개되었대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5562/15001668185_14132883a8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5338eecd-21bf-4e4d-9f5f-982a97b53fda/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/15001668185"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwT1vA61iiffUjgcvywU0AoflVkuYSCjbMTKs0vhjd58bDhAdZvjXLNWXSSYE"
   },
   "파리바게뜨": {
    "why": "파리바게뜨가 19일 전 품목 10% 할인과 선물 증정을 한대요.",
@@ -19009,85 +19065,6 @@
    "at": "2026-12-19 07:46",
    "sec": "생활",
    "sec2": []
-  },
-  {
-   "kw": "전인화",
-   "news": [
-    {
-     "t": "유동근 최애 집밥 공개💗 콩나물로 만드는 전인화표 [콩나물고추장찌개] & [원팬 콩나물무침] | KBS 261217 방송",
-     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026227114-01-000_MFSC1&program_code=T2019-0286&program_id=PS-2026227114-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-     "s": "대한민국 대표 공영미디어 KBS",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWDPJH-UmVZL4Gp_3D-lJElTlB8kR0TJOvyGEJCoRbKJ0wCgkcnlcUNuKFi3c"
-    },
-    {
-     "t": "전인화 대단하네..아들 \"평생 母방귀 뀐 모습 본 적 없어(편스토랑)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/MY4WEMJZHEYDKMZTMZRGMMDGMY/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-    },
-    {
-     "t": "전인화 “♥유동근 반찬 투정에 3일간 파업” (편스토랑)",
-     "u": "https://sports.donga.com/ent/article/all/20261217/135219221/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWzKRSs6R9d9vuJsY5jdGLlp8HW80dbVRQdd3QYmp2btjHwzLOdz6n5-9UDo"
-    }
-   ],
-   "at": "2026-12-18 00:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "조혜련",
-   "news": [
-    {
-     "t": "조혜련, 어머니 칠순에 강호동 1020만 원 축의…“전화 와서 돌려달라고”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261217/135218882/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT04NPW6VcGQBZE4xv9QB2vRe-DvBvo-lFM-AM5QBVCt59mt04dFOuCUk5R59k"
-    },
-    {
-     "t": "\"평생 바쳐야겠다 생각했는데\"…조혜련, 강호동 '1020만원 축의금' 반전 사연",
-     "u": "https://www.newsis.com/view/NISX20261217_0003913557",
-     "s": "뉴시스"
-    },
-    {
-     "t": "강호동, 1000만 원권 수표를 10만 원권으로 착각…남다른 재력 ‘화제’",
-     "u": "https://sports.khan.co.kr/article/202612171516003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJDA_WZpCpm-UonSSlnCo8tf-kkvf0VHiBtIh-04Z28tbxaFmxgAH-2h2Smus"
-    }
-   ],
-   "at": "2026-12-18 00:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "모더나",
-   "news": [
-    {
-     "t": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
-    },
-    {
-     "t": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2213273",
-     "s": "Investing.com 한국어",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLwrZMqZWUlmBrIs9i_YYdzzoy03NgEVav4611iWbx_aukORtyvLOn5HRk0Hk"
-    },
-    {
-     "t": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
-     "u": "https://www.sedaily.com/article/20128214",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbHq0sOJPatkpVLiqVn4M9wlvJb71ZDENNfrXhKaEbJUU8PK_Yat6T6GSYv4"
-    }
-   ],
-   "at": "2026-12-18 00:01",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
   },
   {
    "kw": "소방관",
@@ -28027,7 +28004,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "at": "2026-12-21 00:01",
+   "at": "2026-12-21 00:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28047,7 +28024,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPe0rsPtjgItaT6vpk0Mlk1JG791GYHeChZMdFzB2ZEQLd6J6EFaUVQUJTk-o"
     }
    ],
-   "at": "2026-12-21 00:01",
+   "at": "2026-12-21 00:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28073,7 +28050,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZOwjQ-epGhcZLW122peWcVeI4lk0HUBerjrv8OeoQU9j0fZaXcziNtt4DgQ"
     }
    ],
-   "at": "2026-12-21 00:01",
+   "at": "2026-12-21 00:16",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28127,7 +28104,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
     }
    ],
-   "at": "2026-12-21 00:01",
+   "at": "2026-12-21 00:16",
    "sec": "정치",
    "sec2": []
   },
@@ -28153,7 +28130,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
     }
    ],
-   "at": "2026-12-21 00:01",
+   "at": "2026-12-21 00:16",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28181,7 +28158,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1JptKbQ-NdOfRJrMY251Ssst9uxBQwaDmdp8dlIH6zn2EYshoPYkNKzG1c4"
     }
    ],
-   "at": "2026-12-21 00:01",
+   "at": "2026-12-21 00:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28212,15 +28189,127 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "이병태",
+   "news": [
+    {
+     "t": "이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”",
+     "u": "https://www.munhwa.com/article/11639903",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
+    },
+    {
+     "t": "김웅 “김어준, 돈 많이 벌었으니 은퇴해도 돼···뛰어넘는 경쟁자들 속속 등장”",
+     "u": "https://weekly.khan.co.kr/article/202612192132001",
+     "s": "주간경향",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRofLIEtU0BFUutS5jQtkhVXCT4O4-oBdl5NRngWXpimHNTQgBsGNQk4aojyFo"
+    },
+    {
+     "t": "고대생 2166명 '탄핵 규탄'…이병태 \"이재명 정권은 사실상 끝났다\"",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915890",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
+    }
+   ],
+   "at": "2026-12-21 00:16",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "피의자",
+   "news": [
+    {
+     "t": "특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피의자 조사",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
+    },
+    {
+     "t": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
+     "u": "https://www.yna.co.kr/view/AKR20261218157551004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSayFw9X6W5drHGDBre-W_l3E84TQiS-MdnogtQ2VYtKCNgyp3Zkn9u9DrET0"
+    },
+    {
+     "t": "선관위 특검, 내일 허철훈 前사무총장 '공추비 의혹' 2차 조사",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916426",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
+    }
+   ],
+   "at": "2026-12-21 00:16",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-21 00:01",
+ "updated": "2026-12-21 00:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "이병태",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”",
+     "u": "https://www.munhwa.com/article/11639903",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAWKP1nGpXlXlkZwVBY4mfvPrN_FHNzxyUtkNNdYcOPil-cW97H9xQ0P1l2XI"
+    },
+    {
+     "t": "김웅 “김어준, 돈 많이 벌었으니 은퇴해도 돼···뛰어넘는 경쟁자들 속속 등장”",
+     "u": "https://weekly.khan.co.kr/article/202612192132001",
+     "s": "주간경향",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRofLIEtU0BFUutS5jQtkhVXCT4O4-oBdl5NRngWXpimHNTQgBsGNQk4aojyFo"
+    },
+    {
+     "t": "고대생 2166명 '탄핵 규탄'…이병태 \"이재명 정권은 사실상 끝났다\"",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915890",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "피의자",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "특검, 허철훈 전 중앙선관위 사무총장 내일 2차 피의자 조사",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901549",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
+    },
+    {
+     "t": "147억원 투표지분류기 입찰비리…선관위 공무원 2명 구속영장",
+     "u": "https://www.yna.co.kr/view/AKR20261218157551004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSayFw9X6W5drHGDBre-W_l3E84TQiS-MdnogtQ2VYtKCNgyp3Zkn9u9DrET0"
+    },
+    {
+     "t": "선관위 특검, 내일 허철훈 前사무총장 '공추비 의혹' 2차 조사",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916426",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "맨유 아스날",
    "traffic": "100+",
@@ -28244,8 +28333,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1JptKbQ-NdOfRJrMY251Ssst9uxBQwaDmdp8dlIH6zn2EYshoPYkNKzG1c4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28272,8 +28361,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRydspo_Uzz1q524dP33_hYeJ1LGPljmmQadE8nXEXJNbXrm1_cJ_MbnwSLyjo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "정치",
    "sec2": []
   },
@@ -28300,8 +28389,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjChFmhVbtzSG8ztrVzWcQRLuVpOtGF1apJCrc51LB8R8DDbWfjLiFibkKPYY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28330,8 +28419,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28352,8 +28441,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPe0rsPtjgItaT6vpk0Mlk1JG791GYHeChZMdFzB2ZEQLd6J6EFaUVQUJTk-o"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28380,8 +28469,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmZOwjQ-epGhcZLW122peWcVeI4lk0HUBerjrv8OeoQU9j0fZaXcziNtt4DgQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28389,7 +28478,7 @@
   },
   {
    "kw": "금정산국립공원",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
@@ -28410,8 +28499,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_8VcAvZeGV7y2MZKSfy2WY8JKgpSN_vv4BLfqRwoCRME9jrose7I1hEWwZNk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -28419,7 +28508,7 @@
   },
   {
    "kw": "브래디 앤더슨",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "미운 우리 새끼 : 브래디 앤더슨, 천무 스테파니에게 저녁 데이트 신청했던 첫 만남 회상",
@@ -28440,68 +28529,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQevGrKU3myHJYp1NS1lovfCPHNCjnSkWIniIjBqzaS-Iy8jxDwzquHtkHvQPs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "대한민국 청와대",
-   "traffic": "",
-   "news": [
-    {
-     "t": "공항 도착 행사 (마이애미 국제공항) - 사진 | 멀티미디어",
-     "u": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74861",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR25j7gz9mCEcuXeRTUvdNHXPqLuyFUC_zqodllt4QxJGgJMtT34y7fv5XH_ig"
-    },
-    {
-     "t": "강경화 대사와 인사 나누는 김혜경 여사",
-     "u": "https://www.news1.kr/photos/8272185",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiFuJTQ_UfJVluS3CKsB7J8Xpxi7Nq3CKhCwjY5rwQHBSWeKMqzEj5mnzflEU"
-    },
-    {
-     "t": "강경화 주미국대사와 인사하는 이재명 대통령 부부",
-     "u": "https://www.newsis.com/view/NISI20261220_0021574151",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRG8_rK1abiSLfrXt_jyOavgdIQqzVYJ14CEUSbkqneY5Wjxne6I_RobJXaZI0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "사고",
-   "traffic": "",
-   "news": [
-    {
-     "t": "충북도내 보행자 사망자 60% '무단횡단 사고'",
-     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118844",
-     "s": "충청매일",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDbM6pZvS6_kcXBxEaLUJOhSlFVyQsOzBL3oDN8oGY7LOmX2_tlcHdZkrvpqo"
-    },
-    {
-     "t": "충북경찰청, 교통사망사고 급증...긴급 대응 나서",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3787576",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiVQrepJeoizKZzJjMptKvwvjH7ay660SMMfa1CCTXrOm3ASfX4STnC-sjP_U"
-    },
-    {
-     "t": "청주상당경찰서, 교통법규 위반 합동단속 실시",
-     "u": "https://www.inews365.com/news/article.html?no=948568",
-     "s": "충북일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZA5So7sDi__mnQn6S-4IPopSZLg1gVLiZKc6wS-pdr-J63HRYhr8G8zSdUd4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
   }
  ]
 }
