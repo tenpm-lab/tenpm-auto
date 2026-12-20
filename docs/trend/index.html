@@ -1352,7 +1352,8 @@ const LSB=`<button class="ls" type="button" aria-label="목록으로 보기"><sv
 function sfList2(){const m=sfSeenM();const cat=(SFCATS.find(([k])=>k===SFCAT)||[,"전체"])[1];
   openS(`<div class="shd"><button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">최신 · ${esc(cat)} · ${SF.length}개</div><h3>목록으로 보기</h3></div><ol class="sfl2">${SF.map((x,i)=>`<li><button type="button" onclick="sfGo(${i})"><i>${i+1}</i><span><b>${esc(x.it.name)}</b><small>${esc(x.it.one||"")}</small></span>${m[x.it.id]?'<em>봤음</em>':''}</button></li>`).join("")}</ol>`);
   try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-list",title:"최신 목록 열기",event:true})}catch(e){}}
-function sfGo(i){closeS();setTimeout(()=>{const el=document.querySelector(`#feed .sc[data-i="${i}"]`);if(el)el.scrollIntoView({block:"start"})},80)}
+/* 12/20 사장님 "목록으로 보기 눌러서 항목 선택해서 나오는 창은 고정되버려. 위에 부분 스크롤하면 올라가야되는데" → scrollIntoView 가 페이지 전체까지 내려서 위 메뉴가 잘린 채 멈췄음. 영상 칸만 옮기고 페이지는 맨 위로 */
+function sfGo(i){closeS();setTimeout(()=>{const f=$("#feed"),el=document.querySelector(`#feed .sc[data-i="${i}"]`);if(f&&el)f.scrollTo({top:f.scrollTop+el.getBoundingClientRect().top-f.getBoundingClientRect().top,behavior:"instant"});scrollTo({top:0,behavior:"instant"});setTimeout(()=>{try{sfResume()}catch(e){}},120)},80)}
 /* 12/18 사장님 "요즘력 테스트는 요즘거 보다가 바로 풀어볼수 있는 위치에 있는게 좋을것 같은데"·"랭킹에도 있어야하지 않을까" → 최신·랭킹 영상 6개째 뒤, 그다음 14개마다 테스트 카드 */
 function SFQZ(){return `<div class="sc sfqz"><div class="qzc"><span class="qzb">잠깐!</span><h2>요즘력 테스트</h2><p>방금 넘긴 말들, 진짜 알아?</p><button type="button" class="y" onclick="sfQz('day')">오늘의 5문제 풀기</button><button type="button" class="n" onclick="sfQz('ten')">10문제 도전</button><small>아래로 넘기면 계속 영상</small></div></div>`}
 function sfQz(k){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"shorts-quiz/"+k,title:"쇼츠 중간 테스트",event:true})}catch(e){}k==="day"?dailyQuiz():quiz()}
