@@ -45,6 +45,7 @@ button{font-family:inherit}
 .search{display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:0 14px;margin-bottom:22px}
 .search input{flex:1;border:0;outline:0;font:inherit;font-size:16px;padding:14px 0;background:transparent;color:var(--ink)}
 .search input::placeholder{color:var(--mute)}
+.search:has(#q.hi){box-shadow:0 0 0 4px rgba(232,51,109,.35)}
 .board{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:18px 18px 8px;box-shadow:6px 6px 0 var(--ink);margin-bottom:28px}
 .board-h{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
 .board-h h2{font-family:var(--display);font-weight:400;font-size:24px;margin:0;letter-spacing:-.3px}
@@ -1287,7 +1288,7 @@ let SFWAIT=false,SFBUSY=false,SFMODE="all",LISTV=false,RKCAT="전체";
 const RKN=50;
 /* 12/17 오른쪽 버튼: 이모지 대신 흰 선 아이콘 */
 const SVGI=d=>`<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-const IC={on:SVGI('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>'),off:SVGI('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M22 9l-6 6"/><path d="M16 9l6 6"/>'),share:SVGI('<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>'),no:SVGI('<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>')};
+const IC={find:SVGI('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),on:SVGI('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>'),off:SVGI('<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M22 9l-6 6"/><path d="M16 9l6 6"/>'),share:SVGI('<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>'),no:SVGI('<circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/>')};
 async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   if(SFIO)SFIO.disconnect();SFCUR=-1;rkChips();
   if(!D.length){SF=[];box.innerHTML=`<div class="sc"><div class="sfe"><b>불러오는 중…</b></div></div>`;SFWAIT=true;return}
@@ -1305,6 +1306,8 @@ function rkChips(){const box=$("#sfc");if(!box)return;const L=CATSET[SET]||["전
   box.querySelectorAll("button[data-k]").forEach(b=>b.onclick=()=>{if(RKCAT===b.dataset.k)return;RKCAT=b.dataset.k;buildRank();sfSize();
     try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"rank-cat/"+SET+"/"+RKCAT,title:"순위 쇼츠 분류",event:true})}catch(e){}});
   box.querySelector(".ls").onclick=sfList}
+/* 12/20 사장님 "막상들어오면 영상만 나오잖아? 검색 기능은 실검에서바께 없는데, 제보 버튼 처럼 띄우는건 어때?" → 쇼츠 오른쪽 버튼 맨 위에 '검색', 누르면 목록 화면 검색창으로 바로 */
+function goFind(){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"find-btn",title:"쇼츠 검색 버튼",event:true})}catch(e){}sfList();scrollTo(0,0);const q=$("#q");if(q){q.focus();q.classList.add("hi");setTimeout(()=>q.classList.remove("hi"),1600)}}
 function sfList(){LISTV=true;cat=RKCAT;goTab(SET);try{tabs();rows()}catch(e){}}
 function sfBuild(){return SFMODE==="all"?buildFeed(SFALL.length?SFALL:undefined):buildRank()}
 /* 12/16 사장님 "스크롤을 맨위로 하면 리프레시가 되야", "뚜둥 마크나 … 누르면 홈으로(리프레시)" → 새로 받아서 순서를 조금 섞어 다시 그림(소리 켠 건 유지) */
@@ -1373,7 +1376,7 @@ function sfCard(x,i){const it=x.it,v=x.v[0];if(!v)return sfCardTx(x,i);const tal
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
   <div class="hd">${pill}${sfTitle(it.name)}<p class="bait">${esc(bait(it))}</p></div>
-  <div class="rb"><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
+  <div class="rb"><button onclick="goFind()" aria-label="모르는 말 검색"><span>${IC.find}</span>검색</button><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button><p class="vt" id="vt${i}">▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener">${esc(v.ch)}</a> · ${esc(v.t)}</p></div>
   ${sfPanel(it,i)}
   </div></section>`}
