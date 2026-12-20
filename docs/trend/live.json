@@ -1628,7 +1628,7 @@
   {
    "kw": "한국은행",
    "first": "11:46",
-   "last": "13:16",
+   "last": "13:31",
    "best": 1,
    "news": [
     {
@@ -1656,7 +1656,7 @@
   {
    "kw": "에너지",
    "first": "11:46",
-   "last": "13:16",
+   "last": "13:31",
    "best": 2,
    "news": [
     {
@@ -1742,7 +1742,7 @@
   {
    "kw": "백종원",
    "first": "12:31",
-   "last": "13:16",
+   "last": "13:31",
    "best": 1,
    "news": [
     {
@@ -1772,26 +1772,26 @@
   {
    "kw": "병역",
    "first": "12:46",
-   "last": "13:16",
+   "last": "13:31",
    "best": 1,
    "news": [
     {
-     "t": "IQ 54인데 병무청 황당실수로 현역입대…전역 직전에야 4급 변경",
-     "u": "https://www.yna.co.kr/view/AKR20261218177100504",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7izC40PuKj75i1IMv5zVQjnMvhzNn4u2jp2VgzZ1JHs5250NdnxaBPETCLuo"
-    },
-    {
-     "t": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
-     "u": "https://www.newsis.com/view/NISX20261219_0003916013",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOkulrswwJLiOnrfzzm9QgErGbKR9q99r3KCWB7MHqUfLH4B1HPwSEN1JZy8"
+     "t": "병무청 황당실수로 IQ 54 남성 현역입대 15개월 복무…전역 1달 전에야 4급 보충역 처분",
+     "u": "https://www.munhwa.com/article/11639851",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTauPoLWNdM8WdMq_jYTw2CuQ16NmX9iE8iit7grc2HRPB52iytviN9VTmIMHw"
     },
     {
      "t": "'IQ 54' 황당 입대‥'매일 지옥' 뒤늦게 '착오'",
      "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001737_37012.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6oiXJE27nlj8BWIMNfslXJBXlIMp92wmW5MQBUPu4-sxCOHALCQvX4Ok9rS8"
+    },
+    {
+     "t": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
+     "u": "https://www.newsis.com/view/NISX20261219_0003916013",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOkulrswwJLiOnrfzzm9QgErGbKR9q99r3KCWB7MHqUfLH4B1HPwSEN1JZy8"
     }
    ],
    "sec": "사회",
@@ -1828,7 +1828,7 @@
   {
    "kw": "부산 눈",
    "first": "13:16",
-   "last": "13:16",
+   "last": "13:31",
    "best": 1,
    "news": [
     {
@@ -1856,7 +1856,7 @@
   {
    "kw": "청담르엘",
    "first": "13:16",
-   "last": "13:16",
+   "last": "13:31",
    "best": 4,
    "news": [
     {
@@ -1882,29 +1882,37 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "탄핵",
+   "first": "13:31",
+   "last": "13:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/20/VLHSDXVA75AXVPKFJI2UPUQOSE/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgH901y0cPmqbrjho6q57GRoeNONaR5DIP5_3jABWa6jjvwosvHQ0mBDUY9os"
+    },
+    {
+     "t": "조희대 탄핵에 與 \"민주주의 성장통\"…野 \"탄핵소추 취소해야\"",
+     "u": "https://www.news1.kr/politics/assembly/6392742",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfxOdpMocxNI-OYAaE13k_bbxvjQoWmK7DbGgHJbaaKRqFZg1ZIIVktjmyRGs"
+    },
+    {
+     "t": "김민석 “曺 탄핵은 K-민주주의 성장통…대학생 의견은 무겁게 경청”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261220/135231352/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCBLHbSMA_hIWL5SVG08o6KJwAARtp_uAvdMzqs35dD34xxov5525EH5ps5Nk"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
   }
  ],
  "why": {
-  "안병훈": {
-   "why": "LIV 골프에서 260억 원을 받지 못해 전현직 선수들과 함께 채권 청구 소송을 제기했대요.",
-   "topic": "안병훈 LIV골프 소송",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "경제"
-   ],
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135202318.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261215/135202121/1",
-   "story": "안병훈 선수가 파산한 LIV 골프에서 받지 못한 260억 원 규모의 미지급금을 돌려달라고 소송을 제기했어요. 전현직 선수들도 함께 채권 청구 소송에 나섰대요. 오일머니로 출범했던 LIV 골프가 파산 후폭풍에 휩싸인 거래요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTjijOBoS_flLgm80tHqeud_QdNz24mSfKBAhAHVMftgGxLPO_Yw9e75kGIiWk",
-   "iqt": 1,
-   "ai": 1
-  },
   "조종실": {
    "why": "제주항공과 진에어 조종실에서 안전 관리 문제와 난투극이 발생해 논란이 되고 있대요.",
    "topic": "조종실 난투극 및 안전 논란",
@@ -19398,70 +19406,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
   },
-  "병역": {
-   "why": "병역 거부 90배 폭증",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 4,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2025/01/14/PYH2025011408350005100_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218177100504"
-  },
-  "한국은행": {
-   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
-   "topic": "한국은행 지방 이전설 반발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank headquarters building"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
-    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
-  },
-  "부산 눈": {
-   "why": "부산에 모레까지 눈과 비가 내리고 강풍과 높은 파도가 주의된다고 해요.",
-   "topic": "부산 모레까지 눈비",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "snowy city street"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102807180005100_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261219008500051",
-   "story": "부산과 울산, 경남에 모레까지 비와 눈이 내려요. 경남권에는 5에서 40mm의 비나 1에서 3cm의 눈이 쌓인대요. 강풍과 높은 파도가 주의되며 내린 눈이 얼어 빙판길이 될 수 있대요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDEJ2463SxMOG9M0PLG5dwiqCUYvQvqBrNHavL09Y1eV_F_XcR8Q3wSQLhP9U"
-  },
   "청담르엘": {
    "why": "배달 오토바이 출입 금지 아파트를 두고 갈등이 이어져 정부와 플랫폼업계가 해법을 찾는대요.",
    "topic": "청담르엘 오토바이 갈등",
@@ -19483,7 +19427,29 @@
    "story": "청담르엘 등 아파트 단지의 배달 오토바이 출입 제한을 두고 갈등이 이어지고 있어요. 이에 국토교통부와 배달의민족, 쿠팡이츠 등 배달 플랫폼 업체들이 해법을 논의해요.",
    "sd": "2026-12-20",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK_6R-E6nu4cpD08s6yTJ7CJKHDyGM1HvveRC5S8AqDEWOUU5znx145nWlR6k"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK_6R-E6nu4cpD08s6yTJ7CJKHDyGM1HvveRC5S8AqDEWOUU5znx145nWlR6k",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/5a/1941_Auto_Union_DKW_F8_Cabriolet_%2846132682394%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/5e63f1a6-4889-4863-b0f4-3dc47e4cc8ba/thumb/?format=json",
+    "by": "Sicnag",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=81848989"
+   }
+  },
+  "병역": {
+   "why": "병역 거부 90배 폭증",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 5,
+   "ai": 3,
+   "imgt": 1,
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/18/news-p.v1.20261218.cf98054e97774fcd8ff87b3a51239444_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639851"
   },
   "백종원": {
    "why": "미국 LA 푸드트럭에서 피자를 장사하는 모습이 포착됐대요.",
@@ -19546,6 +19512,93 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/81043308@N00/4792955249"
    }
+  },
+  "부산 눈": {
+   "why": "부산에 모레까지 눈과 비가 내리고 강풍과 높은 파도가 주의된다고 해요.",
+   "topic": "부산 모레까지 눈비",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "snowy city street"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/10/28/PYH2026102807180005100_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261219008500051",
+   "story": "부산과 울산, 경남에 모레까지 비와 눈이 내려요. 경남권에는 5에서 40mm의 비나 1에서 3cm의 눈이 쌓인대요. 강풍과 높은 파도가 주의되며 내린 눈이 얼어 빙판길이 될 수 있대요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDEJ2463SxMOG9M0PLG5dwiqCUYvQvqBrNHavL09Y1eV_F_XcR8Q3wSQLhP9U",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7368/12041911856_847dc6ccb5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a8644d0c-8c69-4046-8781-c86b33d2e7b3/thumb/?format=json",
+    "by": "Justin Wolfe",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/18167556@N05/12041911856"
+   }
+  },
+  "한국은행": {
+   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
+   "topic": "한국은행 지방 이전설 반발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank headquarters building"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
+   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
+    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
+  },
+  "탄핵": {
+   "why": "더불어민주당의 조희대 대법원장 탄핵 추진을 두고 여야가 공방을 벌였대요.",
+   "topic": "조희대 대법원장 탄핵",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly building seoul"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MEZTGNRXGM2TQNBTMFTDEMBUMY.jpg?auth=f5d6875988dc2119556d5555df09bc47df8047cd05a4904cedb2daadff1e331c&width=1200&height=630&focal=901,1420",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/assembly/2026/12/20/VLHSDXVA75AXVPKFJI2UPUQOSE/",
+   "story": "더불어민주당의 조희대 대법원장 탄핵 추진을 두고 여야가 공방을 벌였대요. 김민석 더불어민주당 대표는 대법원장 탄핵이 K-민주주의 성장통이라고 주장했어요. 이에 여당은 탄핵소추를 취소해야 한다고 맞섰어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korea-Seoul-Yeouido-National_Assembly_Building-06.jpg",
+    "s": "https://api.openverse.org/v1/images/56ff01e8-cc79-4968-9e42-1a80ee1355c9/thumb/?format=json",
+    "by": "Alain Seguin at Flickr, from Ottawa, Can",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=7976231"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgH901y0cPmqbrjho6q57GRoeNONaR5DIP5_3jABWa6jjvwosvHQ0mBDUY9os"
   }
  },
  "recent": [
@@ -29449,7 +29502,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk5xevnXz3OM03DcsFc0-om63k9Xm0rQF_dVYkE0vebXc9sRsQjDUfgnjURFg"
     }
    ],
-   "at": "2026-12-20 13:16",
+   "at": "2026-12-20 13:31",
    "sec": "경제",
    "sec2": []
   },
@@ -29475,7 +29528,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
-   "at": "2026-12-20 13:16",
+   "at": "2026-12-20 13:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29555,7 +29608,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn-3hebxTB8-nVm-R6LfbqbAbkCc0ljSKc1J7S-IZ_aiWai36zyozo0evvxD8"
     }
    ],
-   "at": "2026-12-20 13:16",
+   "at": "2026-12-20 13:31",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29565,25 +29618,25 @@
    "kw": "병역",
    "news": [
     {
-     "t": "IQ 54인데 병무청 황당실수로 현역입대…전역 직전에야 4급 변경",
-     "u": "https://www.yna.co.kr/view/AKR20261218177100504",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7izC40PuKj75i1IMv5zVQjnMvhzNn4u2jp2VgzZ1JHs5250NdnxaBPETCLuo"
-    },
-    {
-     "t": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
-     "u": "https://www.newsis.com/view/NISX20261219_0003916013",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOkulrswwJLiOnrfzzm9QgErGbKR9q99r3KCWB7MHqUfLH4B1HPwSEN1JZy8"
+     "t": "병무청 황당실수로 IQ 54 남성 현역입대 15개월 복무…전역 1달 전에야 4급 보충역 처분",
+     "u": "https://www.munhwa.com/article/11639851",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTauPoLWNdM8WdMq_jYTw2CuQ16NmX9iE8iit7grc2HRPB52iytviN9VTmIMHw"
     },
     {
      "t": "'IQ 54' 황당 입대‥'매일 지옥' 뒤늦게 '착오'",
      "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001737_37012.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6oiXJE27nlj8BWIMNfslXJBXlIMp92wmW5MQBUPu4-sxCOHALCQvX4Ok9rS8"
+    },
+    {
+     "t": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
+     "u": "https://www.newsis.com/view/NISX20261219_0003916013",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOkulrswwJLiOnrfzzm9QgErGbKR9q99r3KCWB7MHqUfLH4B1HPwSEN1JZy8"
     }
    ],
-   "at": "2026-12-20 13:16",
+   "at": "2026-12-20 13:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29635,7 +29688,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaaRB8qnWB-w_DHBPxXRbh9xA7zmMnL7Yolp-djIdREGlGRS2nidxlc8PPuhI"
     }
    ],
-   "at": "2026-12-20 13:16",
+   "at": "2026-12-20 13:31",
    "sec": "생활",
    "sec2": []
   },
@@ -29661,23 +29714,77 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe0ixt6Oq836drrUt9tWgmE7lqx2O9KYwvwPD3R49aJnF8Y5loOJ-6jFjKXv4"
     }
    ],
-   "at": "2026-12-20 13:16",
+   "at": "2026-12-20 13:31",
    "sec": "사회",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "탄핵",
+   "news": [
+    {
+     "t": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/20/VLHSDXVA75AXVPKFJI2UPUQOSE/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgH901y0cPmqbrjho6q57GRoeNONaR5DIP5_3jABWa6jjvwosvHQ0mBDUY9os"
+    },
+    {
+     "t": "조희대 탄핵에 與 \"민주주의 성장통\"…野 \"탄핵소추 취소해야\"",
+     "u": "https://www.news1.kr/politics/assembly/6392742",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfxOdpMocxNI-OYAaE13k_bbxvjQoWmK7DbGgHJbaaKRqFZg1ZIIVktjmyRGs"
+    },
+    {
+     "t": "김민석 “曺 탄핵은 K-민주주의 성장통…대학생 의견은 무겁게 경청”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261220/135231352/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCBLHbSMA_hIWL5SVG08o6KJwAARtp_uAvdMzqs35dD34xxov5525EH5ps5Nk"
+    }
+   ],
+   "at": "2026-12-20 13:31",
+   "sec": "정치",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 13:16",
+ "updated": "2026-12-20 13:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "탄핵",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
+     "u": "https://www.chosun.com/politics/assembly/2026/12/20/VLHSDXVA75AXVPKFJI2UPUQOSE/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgH901y0cPmqbrjho6q57GRoeNONaR5DIP5_3jABWa6jjvwosvHQ0mBDUY9os"
+    },
+    {
+     "t": "조희대 탄핵에 與 \"민주주의 성장통\"…野 \"탄핵소추 취소해야\"",
+     "u": "https://www.news1.kr/politics/assembly/6392742",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfxOdpMocxNI-OYAaE13k_bbxvjQoWmK7DbGgHJbaaKRqFZg1ZIIVktjmyRGs"
+    },
+    {
+     "t": "김민석 “曺 탄핵은 K-민주주의 성장통…대학생 의견은 무겁게 경청”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261220/135231352/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCBLHbSMA_hIWL5SVG08o6KJwAARtp_uAvdMzqs35dD34xxov5525EH5ps5Nk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
    "kw": "부산 눈",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "부산 모레까지 눈·비…강풍·높은 파도 ‘주의’",
@@ -29698,8 +29805,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaaRB8qnWB-w_DHBPxXRbh9xA7zmMnL7Yolp-djIdREGlGRS2nidxlc8PPuhI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -29756,8 +29863,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe0ixt6Oq836drrUt9tWgmE7lqx2O9KYwvwPD3R49aJnF8Y5loOJ-6jFjKXv4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29787,7 +29894,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
@@ -29815,7 +29922,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29823,7 +29930,7 @@
   },
   {
    "kw": "중간고사",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "“중간고사 1·2등이 기말에는 나란히 꼴찌”…연세대서 무슨 일이?",
@@ -29845,7 +29952,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -29873,7 +29980,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
@@ -29901,7 +30008,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -29929,36 +30036,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "김예건",
-   "traffic": "",
-   "news": [
-    {
-     "t": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
-     "u": "https://www.etoday.co.kr/news/view/2662603",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ97NphplGWzK5lfg6uz6OFViIq5AQLzsiZuzjcFE9n_DW8AhUAVMsVaydwLoU"
-    },
-    {
-     "t": "韓 축구 '18세 초신성' 최악의 소식! 김예건 벌써 퇴출?…\"성인·유럽 축구에 익숙하지 않아\" 반년 만에 쫓겨날 위기→\"새 팀 찾는 중\"",
-     "u": "https://www.xportsnews.com/article/2230425",
-     "s": "엑스포츠뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtW4gqEhA2Ddrw1v5bmdjZlYwq2-WToRlojtfJYgks9lGZiEQFrKO62x6NJiU"
-    },
-    {
-     "t": "“성인 무대에서 필요한 힘도, 진지함도 부족하다” 韓 축구 기대주 김예건 향한 혹평…35분 만에 드리블 공동 1위에도 쓴소리",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=700968",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpsSH2E07QMaJ8eK1kMMJ0MW3vpGQU2-bwDq3wftFpumlDRUD8MxK5znq7G0E"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "스포츠"
+   "sec": "연예"
   }
  ]
 }
