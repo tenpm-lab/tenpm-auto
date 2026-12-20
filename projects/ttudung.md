@@ -31,6 +31,8 @@
 - 슬로건 "요즘 뭐 뜸? 넘겨보면 앎" (title·og·manifest·trend_build TAG). og 그림 og/site2.jpg.
 - 지켜야 할 것: 목록은 map(it=>rowHTML(it)) (map(rowHTML) 금지), .th·.ex·.lv·.more 이름 겹침 주의, 숫자 강조·꼬리표 꾸밈 다시 넣지 말 것, 같은 모양 색 상자 줄줄이 금지, 노란 칸 이름 '요즘력 테스트' 유지.
 
+- 12/20 22:50 뜻 창(.pn)을 아래로 내려 닫을 때 뒤 영상 칸(sfPTR)이 같이 새로고침되던 버그 수정 — sfPTR touchstart/wheel 이 lock(창 열림)·.pn 시작 손동작을 무시. 사장님 "창만 닫히는게 아니라 뒤의 화면도 같이 스크롤내려져 리프레시".
+
 ## 데이터 규칙 (data.json)
 - 필드: id·name·cat·status(hot/rising/steady/fading)·since·one·body·why·org·example·src·seen·added·word/hot/ch·until·aka·amb.
 - 출처 1곳 이상(가능하면 2곳), 내 말로, 지어낸 숫자 금지. 지난 유행은 지우지 말고 fading. 다시 화제면 seen 만 오늘로.
