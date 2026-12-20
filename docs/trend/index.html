@@ -1134,7 +1134,12 @@ async function addHome(from){try{if(window.goatcounter&&goatcounter.count)goatco
     const AN=/Barcelona|Threads/i.test(u)?"쓰레드":/Instagram/i.test(u)?"인스타":/FBAN|FBAV/i.test(u)?"페이스북":/NAVER/i.test(u)?"네이버":/KAKAOTALK/i.test(u)?"카카오톡":/DaumApps/i.test(u)?"다음":/Line\//i.test(u)?"라인":"이 앱";
     const BR=IOS?"Safari":"크롬",MENU=IOS&&/NAVER|DaumApps/i.test(u)?`화면 아래 ${DOT} (또는 ${MN})`:IOS?`오른쪽 위 ${DOT}`:`오른쪽 위 ${VD}`;
     const OPEN=/Barcelona|Threads|Instagram|FBAN|FBAV/i.test(u)?(IOS?"외부 브라우저에서 열기":"외부 브라우저에서 열기 / Chrome에서 열기"):/NAVER/i.test(u)?"기본 브라우저로 열기":(IOS?"Safari로 열기":"다른 브라우저로 열기");
-    return sh(`${AN} 안에서는 바로 추가가 안 돼요`,[`${MENU}를 눌러요`,`<b>${OPEN}</b>를 눌러요 — ${BR}가 열려요`,`${BR}에서 뚜둥이 열리면 위쪽 <b>홈 화면 추가</b>를 한 번 더 눌러요`],`${AN} 같은 앱 안 화면은 홈 화면 추가 메뉴가 없어서, ${BR}로 옮겨서 해야 해요. ${BR}에서 만든 아이콘은 앱처럼 꽉 찬 화면으로 열려요.`,AN+" 앱")}
+    // 12/20 사장님 "사파리 넘어가진다음 어떻게 할지가 스킵됐잖아" → 넘어간 뒤 등록 방법까지 이어서
+    const OV=+((u.match(/OS (\d+)_/)||[])[1]||0),P=`<b style="color:#e8336d">${BR}에서</b> `;
+    const NEXT=!IOS?[`${P}오른쪽 위 ${VD} <b>메뉴</b>를 눌러요`,`<b>홈 화면에 추가</b>를 눌러요 (폰에 따라 <b>앱 설치</b>로 보여요)`,"<b>추가</b> 또는 <b>설치</b>를 누르면 끝"]
+      :OV>=26?[`${P}주소창 왼쪽 ${MN} 버튼(또는 ${DOT})을 눌러요`,`${SH} <b>공유</b>를 누르고, 목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요 (안 보이면 <b>더 보기</b>)`,"<b>웹 앱으로 열기</b>가 켜진 채로 오른쪽 위 <b>추가</b>를 누르면 끝"]
+      :[`${P}화면 아래 가운데 ${SH} <b>공유</b> 버튼을 눌러요`,"목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요","오른쪽 위 <b>추가</b>를 누르면 끝"];
+    return sh(`${AN} 안에서는 바로 추가가 안 돼요`,[`${MENU}를 눌러요`,`<b>${OPEN}</b>를 누르면 ${BR}로 넘어가요`,...NEXT],`${AN} 같은 앱 안 화면엔 홈 화면 추가 메뉴가 없어서 ${BR}로 옮겨서 해요. 다 하고 나면 홈 화면의 뚜둥 아이콘을 누르면 앱처럼 꽉 찬 화면으로 열려요.`,AN+" 앱")}
   if(IOS&&/GSA\/|YaBrowser|DuckDuckGo/.test(u))return sh(T,[`위쪽 주소창 옆 ${SH} <b>공유</b>를 눌러요`,"목록에 <b>홈 화면에 추가</b>가 있으면 누르고 <b>추가</b> — 끝",`없으면 오른쪽 위 ${DOT} → <b>Safari에서 열기</b> 후 <b>홈 화면 추가</b>를 다시 눌러요`],"구글 앱 안에서 열었어요. 여기선 안 될 수 있어서 Safari에서 하는 게 확실해요.","구글 앱");
   if(IOS&&/CriOS/.test(u))return sh(T,[`주소창 옆 ${SH} <b>공유</b>를 눌러요 (보통 왼쪽 끝, 버전에 따라 오른쪽)`,"목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요","오른쪽 위 <b>추가</b>를 누르면 끝"],0,"아이폰 크롬");
   if(IOS&&/FxiOS|EdgiOS|Whale/i.test(u))return sh(T,[`메뉴(${DOT} 또는 ${MN})에서 ${SH} <b>공유</b>를 눌러요`,"목록을 내려 <b>홈 화면에 추가</b>를 눌러요","<b>추가</b>를 누르면 끝"],"안 보이면 Safari에서 열어 같은 방법으로 해주세요.");
