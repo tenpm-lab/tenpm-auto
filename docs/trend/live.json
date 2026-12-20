@@ -2082,7 +2082,7 @@
   {
    "kw": "경기장",
    "first": "14:31",
-   "last": "15:31",
+   "last": "15:46",
    "best": 1,
    "news": [
     {
@@ -2168,7 +2168,7 @@
   {
    "kw": "박정훈",
    "first": "14:46",
-   "last": "15:31",
+   "last": "15:46",
    "best": 2,
    "news": [
     {
@@ -2198,7 +2198,7 @@
   {
    "kw": "경기도교육감",
    "first": "15:01",
-   "last": "15:31",
+   "last": "15:46",
    "best": 1,
    "news": [
     {
@@ -2228,7 +2228,7 @@
   {
    "kw": "파산",
    "first": "15:16",
-   "last": "15:31",
+   "last": "15:46",
    "best": 1,
    "news": [
     {
@@ -2254,96 +2254,125 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "경북매일신문",
+   "first": "15:46",
+   "last": "15:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "민주 \"박상용 조작기소 특검법 헌법소원, 도둑이 제 발 저리는 격\"",
+     "u": "https://www.ytn.co.kr/_ln/0101_202612192235137528",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaW0-mjXIJCgKRY1juhwR9SKLBEwCAwueycER-50gGtaCmVvat-sFlwzXBtNw"
+    },
+    {
+     "t": "“재판 뒤집는 특검”…검사들의 ‘결사항전’ 이유는?",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742189",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQna3fTHxGvtsTgxXvK4sfuG1ueqEp55WvdEAK8BrdTPdnTAlcyqgOzt5nCTjQ"
+    },
+    {
+     "t": "‘김밥·커피’ 줬다고 박상용 면직… 10년간 검사 징계 86건 중 유사 사례 없다",
+     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231369",
+     "s": "법률신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEnyTf3onePk6wXJHiindd33xUF1Lu1GqCt4L1josSUoGe9whyXc5cABZC348"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "강주은",
+   "first": "15:46",
+   "last": "15:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853233",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc"
+    },
+    {
+     "t": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm-MXFP30GAsHNjsW5kBjIsY3N5biOOebkn_TmwKpb0LAWLBtVCowcOMbQCfU"
+    },
+    {
+     "t": "강주은, 부모님 합가 나선 ♥최민수에 고마움 “5년 설득..30년 납치한 날 갚는다고”",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRTDQODEGRQWCMTEGNSDCYJWGA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "이하늘",
+   "first": "15:46",
+   "last": "15:46",
+   "best": 4,
+   "news": [
+    {
+     "t": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
+     "u": "https://www.munhwa.com/article/11639935",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDam3KSkKDYlw1nPBbb3tKNZME1cVdtrHtFMZfQU0shHmu9kQt0nRmUzBT1Ts"
+    },
+    {
+     "t": "이하늘 “한준호 같은 사람 장관 되는 건 태어나서 처음 봐”",
+     "u": "https://weekly.khan.co.kr/article/202612200847001",
+     "s": "주간경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPFe5FgnNnq3RlpHNPS3AQfcLMJnMtVbKA2h-hJl2zhF73htQ73OTXg103F0"
+    },
+    {
+     "t": "`민주당 지지` 이하늘도 쓴소리…`한준호 같은 사람과 엮이고 싶지 않아`",
+     "u": "https://www.imaeil.com/page/view/2026122013440587764",
+     "s": "매일신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtcO7bvvbJ-BMuTO9TZHVsNDirhrmuOa8e7JLJ2EiURWUanRbzeeTl-cr7a24"
+    }
+   ],
+   "sec": "연예",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "종이팩",
+   "first": "15:46",
+   "last": "15:46",
+   "best": 8,
+   "news": [
+    {
+     "t": "종이팩 분리배출, 내년 1월부터 별도 품목…헹군 우유팩·두유팩 전용함에",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852933",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpQplj598QgJwNdqo4W9igLA09oTs40mnDmjmwNH8GbyoQKiMaw-H_WbeEYE"
+    },
+    {
+     "t": "포장재공제조합 김동진이사장,\"정부,'2036년까지 자원순환율 80% 이상으로 제고'",
+     "u": "http://www.ecobs.co.kr/news/articleView.html?idxno=38240",
+     "s": "환경방송",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd5FLrmEEts-PSxqoRrzjssc_z_lkxDNpKvXkMLHRc_BBp2pR9dxugsajX3DA"
+    },
+    {
+     "t": "12월 2주차 국내 ESG 핫클립",
+     "u": "https://www.impacton.net/news/articleView.html?idxno=31167",
+     "s": "임팩트온",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUPwfp5mBMkYj7hOHg-cWpb7_d599dnG6FGXK2tAMnnHLmZZweffMOUTrBea0"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "why": {
-  "데이비드 베이커": {
-   "why": "노벨화학상 교수도 AI 검증에 사과하며 일부 데이터가 인위적으로 생성됐대요.",
-   "topic": "데이비드 베이커 논문 데이터 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "scientific research paper"
-   },
-   "img": "https://social.news.hada.io/topic/38869/pc21fb612015bd2f6eccdefebc0bd7b5",
-   "imgs": "GeekNews",
-   "imgu": "https://news.hada.io/topic?id=38869",
-   "story": "단백질 구조 설계 연구로 2024년 노벨화학상을 받은 데이비드 베이커 미국 워싱턴대 교수가 자신의 연구팀 논문에서 비정상적인 실험 데이터가 발견된 사실을 인정하고 공식 사과했어요. 연구 진실성 검증 스타트업 블랙라이트가 논문의 원자료를 검사한 결과, 난수 생성기 출력과 일치하는 측정 데이터가 논문 500편에서 공개됐어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5107/5612784687_e8f4d1b4bd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6a1e1edc-a572-48b3-ab40-a3f1eb45a087/thumb/?format=json",
-    "by": "European Southern Observatory",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/51207680@N04/5612784687"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmQWU_sxPi-btSRzPufAi880OhrYzQHpB6ZC-Xnj-a054Obo5QA24oiR3M-x0"
-  },
-  "듄3": {
-   "why": "듄3와 둠스데이 사전 예매액이 1억 달러를 돌파하며 동시 개봉 기대감을 높였대요.",
-   "topic": "듄3 사전 예매액 돌파",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie theater screen"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/14/l_2026121501000448100040191.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612142029005",
-   "story": "올해 할리우드 기대작인 어벤져스: 둠스데이와 듄: 파트3(듄3)의 사전 예매액이 1억 달러를 돌파했어요. 두 작품이 동시 개봉하면서 극장가 기대감을 높이고 있어요. 첫 주말 세계 흥행 1조 3000억 원이 전망돼요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/20/Tengis_Movie_Theater_-_Screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/c564ed29-ecff-44b0-bb8e-785b7a58679a/thumb/?format=json",
-    "by": "Fred Cherrygarden",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192989172"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoWNVvUQ-8b5_7Xw3-lNfasfCEaEVoPlGRtiz09quazJGEEUaA3JPKlXhd83o"
-  },
-  "호랑이": {
-   "why": "인도에서 사람을 공격했던 식인 호랑이가 8일 만에 생포되었대요.",
-   "topic": "인도 살인 호랑이 생포",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://img.etnews.com/news/article/2026/12/11/news-p.v1.20261211.9ca20d2594c645ca9c279a8c6505170b_P1.png",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261211000230",
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAn8DIqck3JPvA2860FjOPb9_rx2nLx5m78vwwBzPQ-4zOlnZjhGrysks0ulQ",
-   "iqt": 1,
-   "story": "인도에서 사람을 공격하고 동물원을 탈출했던 식인 호랑이가 8일 만에 생포되었대요. 당국은 코끼리와 전문가를 동원해 대규모 수색을 벌여 마취총으로 포획했다고 해요. 생포된 호랑이는 앞으로 평생 재활센터에서 지낼 것이라고 전해졌어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "bengal tiger in zoo"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bengal_tiger_in_zoo.jpg",
-    "s": "https://api.openverse.org/v1/images/c9dd4bc9-6d25-4910-9499-33cd52619965/thumb/?format=json",
-    "by": "Iamarunkumarnt",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=49589372"
-   }
-  },
   "부천시": {
    "why": "사용승인을 못 받은 주택을 대상으로 위반건축물 한시적 양성화를 접수받는데요.",
    "topic": "부천시 위반건축물 양성화",
@@ -19742,99 +19771,6 @@
     "src": "https://www.flickr.com/photos/80029441@N00/14923358047"
    }
   },
-  "박정훈": {
-   "why": "채상병 관련 박정훈 전 수사단장의 구속영장 허위기재 혐의를 받던 군검사 2명이 무죄가 확정되었대요.",
-   "topic": "박정훈 구속영장 군검사 무죄",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom gavel"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/18/hyemi131_20261218_181823_adc91f5d.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10001645_36918.html",
-   "story": "박정훈 전 수사단장의 구속영장에 허위 내용을 기재한 혐의를 받던 전·현직 군검사들이 무죄를 확정받았어요. 이에 대해 채상병 특검팀은 대법원 판결을 존중하기 어렵다고 비판했어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/51958051241_84722ecb68_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a29a3f48-d72a-487a-a0de-13e344efe053/thumb/?format=json",
-    "by": "advokatsmart.no",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/195273280@N04/51958051241"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLELaS77zniAOuQg13d1lgJuRCuGK7zAnAQY1t9iBzZyBNIYCZ-zMxMmavJlQ"
-  },
-  "경기장": {
-   "why": "공이 맞으면 색깔이 바뀌어 오심을 없앨 신소재 경기장 바닥이 나왔대요.",
-   "topic": "오심 없앨 신소재 경기장 바닥",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sports stadium floor"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261217.03a5c8dfd498412cbf6073f679a9717a_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612200900021",
-   "story": "스포츠 경기장에 공이 닿으면 색깔이 바뀌어 오심을 없앨 신소재 바닥이 개발됐대요. 축구나 테니스 등에서 판정 시비를 줄여줄 것으로 보여요. 앞으로 실제 경기장에 도입되어 판정에 도움을 줄지 주목돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5054/5411609845_fa7e4cecd0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d68efb6d-1ba5-48c1-b6ae-cc6e6f825900/thumb/?format=json",
-    "by": "Erin Costa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12286015@N06/5411609845"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRGR97n2dAE_aTUoWe7W2-Ep5y-w7Iap_JjDXoA6SwtkTxZ0vlDZo5-LiP2w"
-  },
-  "경기도교육감": {
-   "why": "안민석 경기도교육감이 교권 침해 초기 대응을 강조하며 교사 보호에 교육청 책임을 언급했대요.",
-   "topic": "안민석 교권보호 강조",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "school classroom teacher"
-   },
-   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339781_683927_2839_v150.jpg",
-   "imgs": "인천일보",
-   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339781",
-   "story": "안민석 경기도교육감이 교권 침해 초기 대응을 강조하며 교사 보호에 교육청이 끝까지 책임을 다하겠다고 밝혔대요. 경기도교육청은 교권보호단 협력을 통해 교원이 안심하고 수업하도록 지원할 예정이래요. 이번에 교육부가 교권 보호 전담 조직을 신설하면서 경기도교육청의 제도적 지원이 확대될지 관심이 쏠리고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4129/5045429816_85b7284b37_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7f3607a7-7e51-47e4-9ffa-6189b3f94dec/thumb/?format=json",
-    "by": "Rob Shenk",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/50115004@N00/5045429816"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA7miKDem69kb-V4hROJ1A_uIys6U-fmI7RRQM8JE4H2AUH4vVYXJUqQtpX-s"
-  },
   "북한이탈주민": {
    "why": "서산에서 제10회 북한이탈주민 명랑운동회를 열어 화합을 나눴대요.",
    "topic": "서산 북한이탈주민 명랑운동회 개최",
@@ -19863,37 +19799,6 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/107922203@N04/11684505235"
    }
-  },
-  "파산": {
-   "why": "개인회생과 파산 신청 시 부채증명서를 한 번에 발급할 수 있게 되었대요.",
-   "topic": "개인회생 파산 부채증명서 발급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "court building document"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219037600002_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261219037600002",
-   "story": "앞으로 개인회생과 파산 신청용 부채증명서를 한 번에 발급받을 수 있게 되었대요. 21일부터 온·오프라인 창구에서 5천원만 내면 여러 금융기관의 서류를 한꺼번에 뗄 수 있어요. 이번 조치로 그동안 은행을 찾아다니던 신청자들의 번거로움과 비용 부담이 크게 줄어들 것으로 보여요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3134/2739379983_30b8bd0b74_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1233ac7f-cb82-485e-b331-bc3d7da7a767/thumb/?format=json",
-    "by": "Tony Fischer Photography",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/22714323@N06/2739379983"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSxVXIOIZBp6oEOeBi2y4cNrNzLNFwuknC8NxiDz6HrlCneE7LDprhkHFsuZo"
   },
   "주식": {
    "why": "10만원인 주식의 권리가 40원인 이유와 ELW 수익률의 착시와 구조를 보도했어요.",
@@ -19952,6 +19857,243 @@
     "src": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6v68Ep5xU9Ti2Lx8lllGJOGD911RnkZ-tuePYVJSyfd5I8j8YY8sTOVmoWSM"
+  },
+  "경기도교육감": {
+   "why": "안민석 경기도교육감이 교권 침해 초기 대응을 강조하며 교사 보호에 교육청 책임을 언급했대요.",
+   "topic": "안민석 교권보호 강조",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "school classroom teacher"
+   },
+   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339781_683927_2839_v150.jpg",
+   "imgs": "인천일보",
+   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339781",
+   "story": "안민석 경기도교육감이 교권 침해 초기 대응을 강조하며 교사 보호에 교육청이 끝까지 책임을 다하겠다고 밝혔대요. 경기도교육청은 교권보호단 협력을 통해 교원이 안심하고 수업하도록 지원할 예정이래요. 이번에 교육부가 교권 보호 전담 조직을 신설하면서 경기도교육청의 제도적 지원이 확대될지 관심이 쏠리고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4129/5045429816_85b7284b37_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7f3607a7-7e51-47e4-9ffa-6189b3f94dec/thumb/?format=json",
+    "by": "Rob Shenk",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/50115004@N00/5045429816"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA7miKDem69kb-V4hROJ1A_uIys6U-fmI7RRQM8JE4H2AUH4vVYXJUqQtpX-s"
+  },
+  "이하늘": {
+   "why": "한준호 같은 사람이 장관이 되는 건 처음이라며 쓴소리를 했대요.",
+   "topic": "이하늘 한준호 장관 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "microphone press conference"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.f9a1aedd2da14818a16e06ff66141f05_R.png",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639935",
+   "story": "가수 이하늘이 유튜브 방송에서 한준호 장관 임명 소식에 쓴소리를 했대요. 민주당 지지자라고 밝힌 이하늘은 한준호 같은 사람이 장관이 되는 건 처음이라며 당혹감을 드러냈어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3133/2858261316_40a63f6dd5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7d1d7d7f-cbf4-490d-bf5b-1cf6175e9ef4/thumb/?format=json",
+    "by": "jdlasica",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36521958135@N01/2858261316"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDam3KSkKDYlw1nPBbb3tKNZME1cVdtrHtFMZfQU0shHmu9kQt0nRmUzBT1Ts"
+  },
+  "박정훈": {
+   "why": "채상병 관련 박정훈 전 수사단장의 구속영장 허위기재 혐의를 받던 군검사 2명이 무죄가 확정되었대요.",
+   "topic": "박정훈 구속영장 군검사 무죄",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom gavel"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/18/hyemi131_20261218_181823_adc91f5d.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10001645_36918.html",
+   "story": "박정훈 전 수사단장의 구속영장에 허위 내용을 기재한 혐의를 받던 전·현직 군검사들이 무죄를 확정받았어요. 이에 대해 채상병 특검팀은 대법원 판결을 존중하기 어렵다고 비판했어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/51958051241_84722ecb68_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a29a3f48-d72a-487a-a0de-13e344efe053/thumb/?format=json",
+    "by": "advokatsmart.no",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/195273280@N04/51958051241"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLELaS77zniAOuQg13d1lgJuRCuGK7zAnAQY1t9iBzZyBNIYCZ-zMxMmavJlQ"
+  },
+  "경북매일신문": {
+   "why": "김밥과 커피를 줬다는 이유로 면직 처분을 받았대요.",
+   "topic": "박상용 검사 징계 및 특검법",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korea courtroom"
+   },
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1219/202612192235137528_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_ln/0101_202612192235137528",
+   "story": "박상용 전 검사의 면직 처분을 두고 민주당이 특검법 헌법소원을 비판했어요. 쌍방울 대북송금 사건을 수사했던 박 전 검사의 면직은 보복성 징계라는 말이 나와요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaW0-mjXIJCgKRY1juhwR9SKLBEwCAwueycER-50gGtaCmVvat-sFlwzXBtNw"
+  },
+  "강주은": {
+   "why": "전참시에서 홈쇼핑 본업 현장과 자택을 공개했대요.",
+   "topic": "강주은 갤러리 같은 집 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern luxury living room"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853233_440991_1337_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=853233",
+   "story": "MBC 전지적 참견 시점에서 강주은의 홈쇼핑 본업 현장과 자택이 공개됐대요. 연 매출 600억 원을 기록하는 쇼호스트의 일상과 최민수와의 부부 이야기가 전해져요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Modern_luxury_living_room_with_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/30166fd4-b5d1-4849-8010-3d2745c5e97c/thumb/?format=json",
+    "by": "Shixart1985",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192968130"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc"
+  },
+  "종이팩": {
+   "why": "내년 1월부터 우유팩과 두유팩을 전용함에 배출해야 한대요.",
+   "topic": "종이팩 분리배출 별도 품목",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "recycling bins paper carton"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/852933_440667_911_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=852933",
+   "story": "내년 1월부터 우유팩과 두유팩 등이 재활용 분리수거 지침에서 독립된 품목으로 분류된대요. 가정에서는 음료를 비우고 헹군 뒤 전용 수거함에 배출해야 해요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Recycling_bins%2C_The_Willows_-_geograph.org.uk_-_1243666.jpg",
+    "s": "https://api.openverse.org/v1/images/10fa80cc-b8bd-4d4b-8b24-2db4b3200f7b/thumb/?format=json",
+    "by": "Derek Harper",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=13968045"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpQplj598QgJwNdqo4W9igLA09oTs40mnDmjmwNH8GbyoQKiMaw-H_WbeEYE"
+  },
+  "경기장": {
+   "why": "공이 맞으면 색깔이 바뀌어 오심을 없앨 신소재 경기장 바닥이 나왔대요.",
+   "topic": "오심 없앨 신소재 경기장 바닥",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sports stadium floor"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/20/news-p.v1.20261217.03a5c8dfd498412cbf6073f679a9717a_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612200900021",
+   "story": "스포츠 경기장에 공이 닿으면 색깔이 바뀌어 오심을 없앨 신소재 바닥이 개발됐대요. 축구나 테니스 등에서 판정 시비를 줄여줄 것으로 보여요. 앞으로 실제 경기장에 도입되어 판정에 도움을 줄지 주목돼요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5054/5411609845_fa7e4cecd0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d68efb6d-1ba5-48c1-b6ae-cc6e6f825900/thumb/?format=json",
+    "by": "Erin Costa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12286015@N06/5411609845"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRGR97n2dAE_aTUoWe7W2-Ep5y-w7Iap_JjDXoA6SwtkTxZ0vlDZo5-LiP2w"
+  },
+  "파산": {
+   "why": "개인회생과 파산 신청 시 부채증명서를 한 번에 발급할 수 있게 되었대요.",
+   "topic": "개인회생 파산 부채증명서 발급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "court building document"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/19/AKR20261219037600002_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261219037600002",
+   "story": "앞으로 개인회생과 파산 신청용 부채증명서를 한 번에 발급받을 수 있게 되었대요. 21일부터 온·오프라인 창구에서 5천원만 내면 여러 금융기관의 서류를 한꺼번에 뗄 수 있어요. 이번 조치로 그동안 은행을 찾아다니던 신청자들의 번거로움과 비용 부담이 크게 줄어들 것으로 보여요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3134/2739379983_30b8bd0b74_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1233ac7f-cb82-485e-b331-bc3d7da7a767/thumb/?format=json",
+    "by": "Tony Fischer Photography",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22714323@N06/2739379983"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSxVXIOIZBp6oEOeBi2y4cNrNzLNFwuknC8NxiDz6HrlCneE7LDprhkHFsuZo"
   }
  },
  "recent": [
@@ -20952,84 +21094,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "신진 서",
-   "news": [
-    {
-     "t": "“최우수 기사상은 신진서 독무대? 올해는 달라” [서정보 기자의 반집패]",
-     "u": "https://www.donga.com/news/Culture/article/all/20261216/135213363/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSsifzBvjPDokwlEJwxsLut0TjeknrNqmvjAsZri9oEGpRvSSxf_WRQgpF2-R8"
-    },
-    {
-     "t": "승률 99%에서 역전패한 신진서 “이기는 것도 중요하지만 ‘작품’ 남기고 싶었다”",
-     "u": "https://www.hankookilbo.com/news/article/A2026121404310005163",
-     "s": "한국일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFdwE8A69QEbai_07LIIe0ocsLKLIh08Lq06lYhPr72qdEgWM1o8m08n_EGxQ"
-    },
-    {
-     "t": "15년 만에 명인전 2연패한 신진서, 통산 5회 우승에 도전",
-     "u": "https://m.cyberoro.com/news/news_view.oro?div_no=A1&num=533030",
-     "s": "사이버오로",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlnNv8tMW9cSgb4x8XEQWjfWOOmhIWuIDXPbmKa7NN1Om5yOhOEIjKZYwbZLQ"
-    }
-   ],
-   "at": "2026-12-17 15:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "아리엘 후라도",
-   "news": [
-    {
-     "t": "후라도 동결·디아즈 삭감…프로야구 삼성, 외국인 선수 재계약",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8741477",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJV_u6gEoGVV6Iv0UMb7Z4KpvHFszCZGIn9lbVGKX-zCJpW7WwEvNHOFjMIl0"
-    },
-    {
-     "t": "후라도·디아즈와 동행 선택한 삼성 라이온즈…“우승 위해 노력”",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007352",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJYSY-rQ9fNdvvrbFT30FDzFbQALFg89bBrwTx7pP-F0jmrJXK_az8GNzzdWo"
-    },
-    {
-     "t": "페덱 뺏긴 삼성, '악마의 에이전트' 보라스까지 만났다… 후라도 200만 달러 주면 디아즈가 위험하다",
-     "u": "https://www.fnnews.com/news/202612170945239285",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiNEqC2FGELeKHvpEzWXDb4l4Sp07lTMiOU_x06muqEw-FdoCpwXq7DeCMFr4"
-    }
-   ],
-   "at": "2026-12-17 15:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "여객선",
-   "news": [
-    {
-     "t": "인천 소연평항 내년 준설…여객선 정상기항 여건 조성",
-     "u": "https://www.yna.co.kr/view/AKR20261217019100065",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNfnr1uB-gyMzAQOAcheADxgYaQscrphjzfytLbW2l4bMsfIPZjdugINB2bPU"
-    },
-    {
-     "t": "수심 부족에 발 묶인 옹진군 소연평항…내년 준설로 뱃길 정상화 추진",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044437",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJCL880oDTEIZ7Nc-ZD43XPkFBET_vAJMuX6Xxs197wIPAt6HRc0yJDXPc188"
-    },
-    {
-     "t": "인천시, 소연평항 준설 30억 원 확보…2027년 준공",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3784732",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWahWZ1cJR5OkbQoXHDGkH_EpIqVcS8k_Z6CMyMF7jnMZbk12BfEBdJ_EIR6Q"
-    }
-   ],
-   "at": "2026-12-17 15:31",
-   "sec": "생활",
-   "sec2": []
   },
   {
    "kw": "우리은행",
@@ -26545,7 +26609,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa98iinvfF1TBL09tvjDqzYrubgy5IT7pOpT88-mmf7vXo-IQkW8qplzB2Nlc"
     }
    ],
-   "at": "2026-12-20 15:31",
+   "at": "2026-12-20 15:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -29939,7 +30003,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8LdM0_TyCu-r5F-bQx-kDcKCov2P5HDFcR3hCC-XVZbROwebFR-RHB1Mtg4"
     }
    ],
-   "at": "2026-12-20 15:31",
+   "at": "2026-12-20 15:46",
    "sec": "스포츠",
    "sec2": [
     "사회"
@@ -29993,7 +30057,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiJQDIg85FSZYbY3fgkw6oUHR_h3_dZu7U3J0qlsq__PcTa26BJn37sZBKg1o"
     }
    ],
-   "at": "2026-12-20 15:31",
+   "at": "2026-12-20 15:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30021,20 +30085,186 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR651Fb40N6sABuqKogWticf4gIqC9Zf4XDKKAvzt92xBk1G9DYIfNBqWlJ1Bg"
     }
    ],
-   "at": "2026-12-20 15:31",
+   "at": "2026-12-20 15:46",
    "sec": "경제",
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "경북매일신문",
+   "news": [
+    {
+     "t": "민주 \"박상용 조작기소 특검법 헌법소원, 도둑이 제 발 저리는 격\"",
+     "u": "https://www.ytn.co.kr/_ln/0101_202612192235137528",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaW0-mjXIJCgKRY1juhwR9SKLBEwCAwueycER-50gGtaCmVvat-sFlwzXBtNw"
+    },
+    {
+     "t": "“재판 뒤집는 특검”…검사들의 ‘결사항전’ 이유는?",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742189",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQna3fTHxGvtsTgxXvK4sfuG1ueqEp55WvdEAK8BrdTPdnTAlcyqgOzt5nCTjQ"
+    },
+    {
+     "t": "‘김밥·커피’ 줬다고 박상용 면직… 10년간 검사 징계 86건 중 유사 사례 없다",
+     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231369",
+     "s": "법률신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEnyTf3onePk6wXJHiindd33xUF1Lu1GqCt4L1josSUoGe9whyXc5cABZC348"
+    }
+   ],
+   "at": "2026-12-20 15:46",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "강주은",
+   "news": [
+    {
+     "t": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853233",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc"
+    },
+    {
+     "t": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm-MXFP30GAsHNjsW5kBjIsY3N5biOOebkn_TmwKpb0LAWLBtVCowcOMbQCfU"
+    },
+    {
+     "t": "강주은, 부모님 합가 나선 ♥최민수에 고마움 “5년 설득..30년 납치한 날 갚는다고”",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRTDQODEGRQWCMTEGNSDCYJWGA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    }
+   ],
+   "at": "2026-12-20 15:46",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "이하늘",
+   "news": [
+    {
+     "t": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
+     "u": "https://www.munhwa.com/article/11639935",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDam3KSkKDYlw1nPBbb3tKNZME1cVdtrHtFMZfQU0shHmu9kQt0nRmUzBT1Ts"
+    },
+    {
+     "t": "이하늘 “한준호 같은 사람 장관 되는 건 태어나서 처음 봐”",
+     "u": "https://weekly.khan.co.kr/article/202612200847001",
+     "s": "주간경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPFe5FgnNnq3RlpHNPS3AQfcLMJnMtVbKA2h-hJl2zhF73htQ73OTXg103F0"
+    },
+    {
+     "t": "`민주당 지지` 이하늘도 쓴소리…`한준호 같은 사람과 엮이고 싶지 않아`",
+     "u": "https://www.imaeil.com/page/view/2026122013440587764",
+     "s": "매일신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtcO7bvvbJ-BMuTO9TZHVsNDirhrmuOa8e7JLJ2EiURWUanRbzeeTl-cr7a24"
+    }
+   ],
+   "at": "2026-12-20 15:46",
+   "sec": "연예",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "종이팩",
+   "news": [
+    {
+     "t": "종이팩 분리배출, 내년 1월부터 별도 품목…헹군 우유팩·두유팩 전용함에",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852933",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpQplj598QgJwNdqo4W9igLA09oTs40mnDmjmwNH8GbyoQKiMaw-H_WbeEYE"
+    },
+    {
+     "t": "포장재공제조합 김동진이사장,\"정부,'2036년까지 자원순환율 80% 이상으로 제고'",
+     "u": "http://www.ecobs.co.kr/news/articleView.html?idxno=38240",
+     "s": "환경방송",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd5FLrmEEts-PSxqoRrzjssc_z_lkxDNpKvXkMLHRc_BBp2pR9dxugsajX3DA"
+    },
+    {
+     "t": "12월 2주차 국내 ESG 핫클립",
+     "u": "https://www.impacton.net/news/articleView.html?idxno=31167",
+     "s": "임팩트온",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUPwfp5mBMkYj7hOHg-cWpb7_d599dnG6FGXK2tAMnnHLmZZweffMOUTrBea0"
+    }
+   ],
+   "at": "2026-12-20 15:46",
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 15:31",
+ "updated": "2026-12-20 15:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "경북매일신문",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "민주 \"박상용 조작기소 특검법 헌법소원, 도둑이 제 발 저리는 격\"",
+     "u": "https://www.ytn.co.kr/_ln/0101_202612192235137528",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaW0-mjXIJCgKRY1juhwR9SKLBEwCAwueycER-50gGtaCmVvat-sFlwzXBtNw"
+    },
+    {
+     "t": "“재판 뒤집는 특검”…검사들의 ‘결사항전’ 이유는?",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742189",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQna3fTHxGvtsTgxXvK4sfuG1ueqEp55WvdEAK8BrdTPdnTAlcyqgOzt5nCTjQ"
+    },
+    {
+     "t": "‘김밥·커피’ 줬다고 박상용 면직… 10년간 검사 징계 86건 중 유사 사례 없다",
+     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231369",
+     "s": "법률신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEnyTf3onePk6wXJHiindd33xUF1Lu1GqCt4L1josSUoGe9whyXc5cABZC348"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "강주은",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "‘전참시’ 강주은, 갤러리 같은 자택 공개…최민수의 과거 셀프 폭로까지",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853233",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc"
+    },
+    {
+     "t": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm-MXFP30GAsHNjsW5kBjIsY3N5biOOebkn_TmwKpb0LAWLBtVCowcOMbQCfU"
+    },
+    {
+     "t": "강주은, 부모님 합가 나선 ♥최민수에 고마움 “5년 설득..30년 납치한 날 갚는다고”",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/20/GRTDQODEGRQWCMTEGNSDCYJWGA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
   {
    "kw": "파산",
    "traffic": "200+",
@@ -30058,11 +30288,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR651Fb40N6sABuqKogWticf4gIqC9Zf4XDKKAvzt92xBk1G9DYIfNBqWlJ1Bg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
+   ]
+  },
+  {
+   "kw": "이하늘",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "가수 이하늘 “한준호 같은 사람이 장관되는 거 처음 봐”",
+     "u": "https://www.munhwa.com/article/11639935",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDam3KSkKDYlw1nPBbb3tKNZME1cVdtrHtFMZfQU0shHmu9kQt0nRmUzBT1Ts"
+    },
+    {
+     "t": "이하늘 “한준호 같은 사람 장관 되는 건 태어나서 처음 봐”",
+     "u": "https://weekly.khan.co.kr/article/202612200847001",
+     "s": "주간경향",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPFe5FgnNnq3RlpHNPS3AQfcLMJnMtVbKA2h-hJl2zhF73htQ73OTXg103F0"
+    },
+    {
+     "t": "`민주당 지지` 이하늘도 쓴소리…`한준호 같은 사람과 엮이고 싶지 않아`",
+     "u": "https://www.imaeil.com/page/view/2026122013440587764",
+     "s": "매일신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtcO7bvvbJ-BMuTO9TZHVsNDirhrmuOa8e7JLJ2EiURWUanRbzeeTl-cr7a24"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": [
+    "정치"
    ]
   },
   {
@@ -30088,8 +30348,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiJQDIg85FSZYbY3fgkw6oUHR_h3_dZu7U3J0qlsq__PcTa26BJn37sZBKg1o"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30097,7 +30357,7 @@
   },
   {
    "kw": "박정훈",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "채상병 관련 '박정훈 전 수사단장 허위영장' 군검사들 무죄 확정",
@@ -30118,8 +30378,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa98iinvfF1TBL09tvjDqzYrubgy5IT7pOpT88-mmf7vXo-IQkW8qplzB2Nlc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30148,72 +30408,44 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8LdM0_TyCu-r5F-bQx-kDcKCov2P5HDFcR3hCC-XVZbROwebFR-RHB1Mtg4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": [
     "사회"
    ]
   },
   {
-   "kw": "도널드 j. 트럼프",
+   "kw": "종이팩",
    "traffic": "100+",
    "news": [
     {
-     "t": "1년 전보다 노골화한 트럼프의 철수 위협···미 전문가 “대미 투자·국방비 늘려도 압박 계속될 수도”",
-     "u": "https://www.khan.co.kr/article/202612201029001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnThfMqfRR-Padgn_Cv-dMRNqFdEle6Ymb989XzkS2nshOJLJYVNgb5YkBxMI"
+     "t": "종이팩 분리배출, 내년 1월부터 별도 품목…헹군 우유팩·두유팩 전용함에",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=852933",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwpQplj598QgJwNdqo4W9igLA09oTs40mnDmjmwNH8GbyoQKiMaw-H_WbeEYE"
     },
     {
-     "t": "국힘 \"한미 정상회담, 안보 불안만 남아‥마러라고 참사\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10001879_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQM-CB1MWRDPhAuRgXheEOxBdq9OorqdHt_HwcneBKnVOUQGqDWF6KDtQ_zYdQ"
+     "t": "포장재공제조합 김동진이사장,\"정부,'2036년까지 자원순환율 80% 이상으로 제고'",
+     "u": "http://www.ecobs.co.kr/news/articleView.html?idxno=38240",
+     "s": "환경방송",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd5FLrmEEts-PSxqoRrzjssc_z_lkxDNpKvXkMLHRc_BBp2pR9dxugsajX3DA"
     },
     {
-     "t": "與 \"동맹 미래 다져\"…野 \"참담한 성적표\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261220094117sHx",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOmUXCYBR4bBwRaThpTyD3zIpnGxPnStxXuTs1KosoNeJOyo1NbbKfVfYpUv8"
+     "t": "12월 2주차 국내 ESG 핫클립",
+     "u": "https://www.impacton.net/news/articleView.html?idxno=31167",
+     "s": "임팩트온",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUPwfp5mBMkYj7hOHg-cWpb7_d599dnG6FGXK2tAMnnHLmZZweffMOUTrBea0"
     }
    ],
-   "mark": "same",
+   "mark": "new",
    "d": 0,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "북한이탈주민",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
-     "u": "https://www.kyeonggi.com/article/20261220580090",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
-    },
-    {
-     "t": "전용기 의원, 3년 연속 국정감사 우수의원 선정",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044697",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPo_GAf82O9U8l8KFST4Hm70XsC5gEGROrwPB_EVYB-yr1rB-qucwPrxdny8"
-    },
-    {
-     "t": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
-     "u": "https://view.asiae.co.kr/article/2026122010413653713",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY6hXmpeAFIYVmaBCTjoAaKtQt9dBBkZUKqVFUZVR3GVf7hvRpn2VozpM2lls"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
+   "sec": "생활",
    "sec2": []
   },
   {
    "kw": "주식",
-   "traffic": "10000+",
+   "traffic": "",
    "news": [
     {
      "t": "“250만원 따고 500만원 잃었는데 세금 내라고요?”…서학개미, 稅 덜 내는법",
@@ -30234,93 +30466,38 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTcFzCUr8i6emATNyqJhNkYFAJ5IPrAwASAba0InyPIqfUw3c90gLHz_F5QVVA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
   {
-   "kw": "대게",
+   "kw": "북한이탈주민",
    "traffic": "",
    "news": [
     {
-     "t": "영덕군 정승식품, 영덕의 맛 일본 식탁에 오르다…‘영덕대게라면’ 연간 114억 원 수출 기대",
-     "u": "https://www.metroseoul.co.kr/article/20261220500198",
-     "s": "메트로신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKVefMisYJo79u1M1Hc4yookCKSaqQbroMYViENckv_9Zt_NJj6d7xPphv1Es"
+     "t": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
+     "u": "https://www.kyeonggi.com/article/20261220580090",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy9bonTwJQZrTvIJ7Ahr8fhst-ZsTXDzzYqV7ei11pLlBxKk-ujHRrVPcXPFw"
     },
     {
-     "t": "비싸서 먹기 망설였는데…광어보다도 싸진 '겨울 별미' [프라이스&]",
-     "u": "https://www.hankyung.com/article/202612125748i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjHq7E2W-5QWt62i8Hsmj-fgeC3Bd8LbU2LtEdtpLklH3_Q7mOzEttM7Hulmo"
+     "t": "전용기 의원, 3년 연속 국정감사 우수의원 선정",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044697",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToPo_GAf82O9U8l8KFST4Hm70XsC5gEGROrwPB_EVYB-yr1rB-qucwPrxdny8"
     },
     {
-     "t": "제철인데 30% 폭락한 겨울 대표 생선회... 그런데 고르는 법이 따로 있었다",
-     "u": "https://www.wikitree.co.kr/articles/1184441",
-     "s": "위키트리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYVi0l_hdMddJTtX8LEf289ail2K_I0GMFlqOmL1IsFO5vvOUSrqs_qperCf0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "제주특별자치도교육청",
-   "traffic": "",
-   "news": [
-    {
-     "t": "제주도교육청 222명 정기인사, 임희숙 3급 부이사관 승진",
-     "u": "https://www.jejusori.net/news/articleView.html?idxno=509459",
-     "s": "제주의소리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzlTjsYKtvJQzYLT95PEu8Kg22eVXRvqFEpZ-wDXOoiptuJTKlOpf3GyxFaTc"
-    },
-    {
-     "t": "제주도교육청 지방공무원 222명 정기인사 단행",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=852845",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTh17BafTEHD2ptA_RY5ATasMjRQgV_mqAzFdHuXHPniM4wT6MwG8n-kP8E0no"
-    },
-    {
-     "t": "연구-사업 연계성 저조 여성가족연구원 혁신 필요",
-     "u": "http://m.ihalla.com/article.php?aid=1797308773794002073",
-     "s": "한라일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPh1nUZlt-2JiJx6Mk2kF56RvYIoYGkYfo91VUqt_38TeldwrWfPRgODE9qQc"
+     "t": "정진욱, 민주당 국감 우수의원 3년 연속 선정",
+     "u": "https://view.asiae.co.kr/article/2026122010413653713",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSY6hXmpeAFIYVmaBCTjoAaKtQt9dBBkZUKqVFUZVR3GVf7hvRpn2VozpM2lls"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "탄핵",
-   "traffic": "",
-   "news": [
-    {
-     "t": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
-     "u": "https://www.chosun.com/politics/assembly/2026/12/20/VLHSDXVA75AXVPKFJI2UPUQOSE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRgH901y0cPmqbrjho6q57GRoeNONaR5DIP5_3jABWa6jjvwosvHQ0mBDUY9os"
-    },
-    {
-     "t": "한동훈, 김민석 ‘성장통’ 발언에 “가해자가 피해자에게 조용히 하란다”",
-     "u": "https://www.munhwa.com/article/11639992",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQybfmYw40GXbhLGxFZX1A-PG81CgKsH0D46Zg358gIzYCEnF9BD5jfU5oTkU4"
-    },
-    {
-     "t": "[속보] 김민석 “조희대 탄핵은 민주주의 성장통…당 어려움 무겁게 인식”",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1292777.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLLQwIisK7YQ9G19CsqUmlLPCr5JfDf2I-dWAKQnSff6xbdj0ik1gqI950koA"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "정치"
   }
  ]
 }
