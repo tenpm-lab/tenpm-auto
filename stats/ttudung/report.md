@@ -1,7 +1,7 @@
-# 뚜둥 방문자 (12/20 20:01 기준)
+# 뚜둥 방문자 (12/20 21:02 기준)
 
-- 오늘 21명 · 어제 5명
-- 최근 7일 225명 (그 전 7일 58명)
+- 오늘 22명 · 어제 5명
+- 최근 7일 226명 (그 전 7일 58명)
 
 ## 날짜별
 
@@ -18,7 +18,7 @@
 - 2026-12-17 66
 - 2026-12-18 40
 - 2026-12-19 5
-- 2026-12-20 21
+- 2026-12-20 22
 
 ## 많이 본 페이지 (7일)
 
@@ -51,3 +51,4 @@
 - 1 · www.facebook.com
 - 1 · tenpm-lab.github.io
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/wajyeosseo.html
+- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/nmixhada.html
