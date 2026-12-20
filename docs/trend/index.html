@@ -493,6 +493,12 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 .sv .nm2{text-shadow:none;letter-spacing:.2px}
 .sv .nsub{color:#E4E3EE!important;opacity:1!important;font-size:14px!important}
 .sv .bait{font-size:17px;margin-top:9px;text-shadow:none}
+/* 12/20 사장님 "헤더부분이 너무 두꺼워 저 검은색 부분. 영상이 너무 조금밖에 안보이는거 같아" → 딱지+한 줄 설명을 한 줄로, 제목 38px→ 최대 38·두 줄이면 30, 여백 줄임 */
+.sv .hd{padding:10px 16px 10px}.sv .hd::after{height:16px}
+.sv .hd .r1{display:flex;align-items:center;gap:8px;margin-bottom:4px;min-width:0}
+.sv .hd .r1 .pill{margin:0;flex:none;font-size:11.5px;padding:2px 9px}
+.sv .hd .r1 .bait{margin:0;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sv .nsub{margin:2px 0 0!important;font-size:13px!important;line-height:1.3}
 .sv .tap{background:linear-gradient(180deg,transparent 0,transparent 55%,rgba(0,0,0,.88) 100%)}
 .sv .vt{font-size:13.5px;font-weight:700;opacity:1;text-shadow:0 1px 4px rgba(0,0,0,.9)}
 .sv .rb button{font-size:12.5px}.sv .rb button span{background:rgba(12,11,22,.62)}
@@ -1361,11 +1367,11 @@ function sfTitle(name){const m=name.match(/^(.*?)\s*\((.+)\)\s*$/);const main=(m
    ① 한 줄로 들어가면 한 줄(48→30px까지 줄여 봄) ② 그래도 길면 두 줄로, 줄 길이를 비슷하게(balance) 나누고 두 줄 안에 들어갈 때까지 줄임.
    띄어쓰기 없는 긴 말은 글자 사이에서 끊음(안 그러면 오른쪽이 잘림) */
 function sfFit(el){if(!el||!el.clientWidth)return;const st=el.style,W=el.clientWidth+1,sp=/\s/.test(el.textContent.trim());
-  st.whiteSpace="nowrap";st.display="block";st.webkitLineClamp="unset";let fs=48;st.fontSize=fs+"px";
-  while(el.scrollWidth>W&&fs>30){fs-=2;st.fontSize=fs+"px"}
+  st.whiteSpace="nowrap";st.display="block";st.webkitLineClamp="unset";let fs=38;st.fontSize=fs+"px";
+  while(el.scrollWidth>W&&fs>26){fs-=2;st.fontSize=fs+"px"}
   if(el.scrollWidth<=W)return;
   /* 12/16 사장님 캡처 '서울윈터페스티 / 벌 2026' — 띄어쓰기 있는 제목은 낱말 중간에서 안 끊고, 제일 긴 낱말이 한 줄에 들어갈 때까지 글자를 줄임 */
-  fs=38;if(sp){const cv=sfFit.cv||(sfFit.cv=document.createElement("canvas").getContext("2d")),ff=getComputedStyle(el).fontFamily,
+  fs=30;if(sp){const cv=sfFit.cv||(sfFit.cv=document.createElement("canvas").getContext("2d")),ff=getComputedStyle(el).fontFamily,
     longest=el.textContent.trim().split(/\s+/).reduce((a,b)=>b.length>a.length?b:a,""),pad=(parseFloat(getComputedStyle(el).paddingLeft)||0)*2+4;
     const ww=f=>{cv.font=`${f}px ${ff}`;return cv.measureText(longest).width};while(ww(fs)>W-pad&&fs>20)fs-=2}
   st.whiteSpace="normal";st.textWrap="balance";st.wordBreak=sp?"keep-all":"break-all";st.overflowWrap=sp?"normal":"anywhere";st.fontSize=fs+"px";
@@ -1378,7 +1384,7 @@ function sfCard(x,i){const it=x.it,v=x.v[0];if(!v)return sfCardTx(x,i);const tal
   return `<section class="sc" data-i="${i}"><div class="sv${tall?" tall":""}" id="sv${i}">
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
-  <div class="hd">${pill}${sfTitle(it.name)}<p class="bait">${esc(bait(it))}</p></div>
+  <div class="hd"><div class="r1">${pill}<p class="bait">${esc(bait(it))}</p></div>${sfTitle(it.name)}</div>
   <div class="rb"><button class="fd" onclick="goFind()" aria-label="모르는 말 검색"><span>${IC.find}</span>검색</button><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button><p class="vt" id="vt${i}">▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener">${esc(v.ch)}</a> · ${esc(v.t)}</p></div>
   ${sfPanel(it,i)}
