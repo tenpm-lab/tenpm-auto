@@ -2228,7 +2228,7 @@
   {
    "kw": "파산",
    "first": "15:16",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -2258,7 +2258,7 @@
   {
    "kw": "경북매일신문",
    "first": "15:46",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -2288,7 +2288,7 @@
   {
    "kw": "강주은",
    "first": "15:46",
-   "last": "16:16",
+   "last": "16:31",
    "best": 2,
    "news": [
     {
@@ -2316,7 +2316,7 @@
   {
    "kw": "이하늘",
    "first": "15:46",
-   "last": "16:16",
+   "last": "16:31",
    "best": 4,
    "news": [
     {
@@ -2374,7 +2374,7 @@
   {
    "kw": "황우여",
    "first": "16:01",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -2402,7 +2402,7 @@
   {
    "kw": "규제 완화",
    "first": "16:01",
-   "last": "16:16",
+   "last": "16:31",
    "best": 2,
    "news": [
     {
@@ -2418,10 +2418,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe1DkBiDW2RWjMn5vi5CDxRpE12EFFiUG980OP2PzVKBQ3VgHizLSqZK7XDPE"
     },
     {
-     "t": "롯데렌터카, 신차 장기렌터카 계약기간 확대… 월 부담 낮춰",
-     "u": "https://www.s-journal.co.kr/news/articleView.html?idxno=46478",
-     "s": "S저널",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOgBlvDfgw-U0vBtwZkoCgjcQKQcYIjudWg7fNh07OZrrkumwXqhLd87s75qQ"
+     "t": "롯데렌터카, 신차 장기렌트 계약 기간 '최장 6년'으로 확대",
+     "u": "https://www.fnnews.com/news/202612170921192424",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfuXhs86kcCjtRcalxaDVzpC-w2l2O0W9uuI8CYGt6sbf2eD3MoyNSjqzsyk8"
     }
    ],
    "sec": "경제",
@@ -2430,7 +2430,7 @@
   {
    "kw": "강원 fc",
    "first": "16:16",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -2453,6 +2453,34 @@
     }
    ],
    "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "포항시",
+   "first": "16:31",
+   "last": "16:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
+     "u": "https://www.etoday.co.kr/news/view/2663061",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaSfmwZZaXjLmUDugE-b1vKUivShniBJA8IoA43G_ys-R5HKiFkZOvtCbpPPg"
+    },
+    {
+     "t": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916391",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsxhRE3TPe7EGSglz7PVdb63PRc9JvKfOgajdt2pSm7XHtS2KUZyjoY8241tY"
+    },
+    {
+     "t": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853062",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLYGT4a3ewuROXZYTX0iM1amyDiJCHKxIGSkHxdRmOTvSOI0vFG33MCAZHGs"
+    }
+   ],
+   "sec": "사회",
    "sec2": []
   }
  ],
@@ -14042,35 +14070,6 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXPW4UxrEK9w2No-OMl9D8eyWijQH0qWMF0m5J7cLtCK0h-2Vxk2p-0aPoAFk"
   },
-  "포항시": {
-   "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
-   "topic": "포항시 지방자치경쟁력지수 1위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "city hall building"
-   },
-   "img": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217055800061",
-   "story": "포항시가 포항철길숲광장 조성사업 도시숲을 온실가스 배출권거래제 외부사업으로 추가 승인받았어요. 이에 따라 총 7개 도시숲의 외부사업 승인을 완료하며 전국 지자체 중 최다 기록을 세웠대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
-    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
-    "by": "TheCatalyst31",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
-  },
   "기성용": {
    "why": "한혜진이 결혼 14년 차인데도 남편 기성용을 따라 축구를 아직도 잘 모른다고 밝혔대요.",
    "topic": "기성용 아내 한혜진 축구 고백",
@@ -19942,30 +19941,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLELaS77zniAOuQg13d1lgJuRCuGK7zAnAQY1t9iBzZyBNIYCZ-zMxMmavJlQ"
   },
-  "경북매일신문": {
-   "why": "김밥과 커피를 줬다는 이유로 면직 처분을 받았대요.",
-   "topic": "박상용 검사 징계 및 특검법",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korea courtroom"
-   },
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1219/202612192235137528_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_ln/0101_202612192235137528",
-   "story": "박상용 전 검사의 면직 처분을 두고 민주당이 특검법 헌법소원을 비판했어요. 쌍방울 대북송금 사건을 수사했던 박 전 검사의 면직은 보복성 징계라는 말이 나와요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaW0-mjXIJCgKRY1juhwR9SKLBEwCAwueycER-50gGtaCmVvat-sFlwzXBtNw"
-  },
   "경기도교육감": {
    "why": "안민석 경기도교육감이 교권 침해 초기 대응을 강조하며 교사 보호에 교육청 책임을 언급했대요.",
    "topic": "안민석 교권보호 강조",
@@ -19996,6 +19971,95 @@
     "src": "https://www.flickr.com/photos/50115004@N00/5045429816"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA7miKDem69kb-V4hROJ1A_uIys6U-fmI7RRQM8JE4H2AUH4vVYXJUqQtpX-s"
+  },
+  "강원 fc": {
+   "why": "강원FC가 2027시즌 코칭스태프 구성을 완료했대요.",
+   "topic": "강원FC 코칭스태프 선임",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium coach"
+   },
+   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251786_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
+   "story": "강원FC가 2027시즌을 이끌 코칭스태프 구성을 완료했어요. 최효진 코치가 수석코치로 승격하고, 오범석과 김경중 코치가 친정팀으로 복귀해요. 정경호 감독과 함께 새 시즌을 본격적으로 준비할 예정이래요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8033/7934516642_6e0d55f55c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/180ea577-f7f2-4dbb-9511-fbf070129df7/thumb/?format=json",
+    "by": "Claire Cook44",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/85622685@N08/7934516642"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUKt2yBe6Vd5N7c4_Hk8Lxf33I0051gznPT8Cg3JExij_51djg1YeMBvNGDg"
+  },
+  "포항시": {
+   "why": "한국지방자치경쟁력지수 평가에서 10년 연속 전국 1위를 차지했대요.",
+   "topic": "포항시 지방자치경쟁력지수 1위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://img3.yna.co.kr/photo/cms/2026/05/18/34/PCM20260518000034061_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217055800061",
+   "story": "포항시가 2026년 경북도 투자유치 대상 시상식에서 시군부문 대상 등 3개 부문을 석권했어요. 이번 수상은 적극적인 투자유치와 기업투자로 지역경제 활성화에 이바지한 성과를 인정받은 결과예요. 앞으로 미래 신산업 중심지로 도약할 수 있을지 주목돼요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYA4GUOk7mIUoyCIuZBup2fOI17WWanfQwtX1EL08QIlDahCdTPNPlmt6HWxo"
+  },
+  "이하늘": {
+   "why": "한준호 같은 사람이 장관이 되는 건 처음이라며 쓴소리를 했대요.",
+   "topic": "이하늘 한준호 장관 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "microphone press conference"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.f9a1aedd2da14818a16e06ff66141f05_R.png",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639935",
+   "story": "가수 이하늘이 유튜브 방송에서 한준호 장관 임명 소식에 쓴소리를 했대요. 민주당 지지자라고 밝힌 이하늘은 한준호 같은 사람이 장관이 되는 건 처음이라며 당혹감을 드러냈어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3133/2858261316_40a63f6dd5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7d1d7d7f-cbf4-490d-bf5b-1cf6175e9ef4/thumb/?format=json",
+    "by": "jdlasica",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36521958135@N01/2858261316"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDam3KSkKDYlw1nPBbb3tKNZME1cVdtrHtFMZfQU0shHmu9kQt0nRmUzBT1Ts"
   },
   "규제 완화": {
    "why": "장기렌터카 규제가 완화되면서 금융사가 시장을 흔들고 있대요.",
@@ -20048,6 +20112,59 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkqb5j0Kc4UmUBIDZUX4VtQ-LgyI_7XBjPMMD11T2jcvVW7bFEdIUy0QgrzQM"
   },
+  "강주은": {
+   "why": "전참시에서 홈쇼핑 본업 현장과 자택을 공개했대요.",
+   "topic": "강주은 갤러리 같은 집 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern luxury living room"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853233_440991_1337_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=853233",
+   "story": "MBC 전지적 참견 시점에서 강주은의 홈쇼핑 본업 현장과 자택이 공개됐대요. 연 매출 600억 원을 기록하는 쇼호스트의 일상과 최민수와의 부부 이야기가 전해져요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Modern_luxury_living_room_with_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/30166fd4-b5d1-4849-8010-3d2745c5e97c/thumb/?format=json",
+    "by": "Shixart1985",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192968130"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc"
+  },
+  "경북매일신문": {
+   "why": "김밥과 커피를 줬다는 이유로 면직 처분을 받았대요.",
+   "topic": "박상용 검사 징계 및 특검법",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korea courtroom"
+   },
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1219/202612192235137528_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_ln/0101_202612192235137528",
+   "story": "박상용 전 검사의 면직 처분을 두고 민주당이 특검법 헌법소원을 비판했어요. 쌍방울 대북송금 사건을 수사했던 박 전 검사의 면직은 보복성 징계라는 말이 나와요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaW0-mjXIJCgKRY1juhwR9SKLBEwCAwueycER-50gGtaCmVvat-sFlwzXBtNw"
+  },
   "파산": {
    "why": "개인회생과 파산 신청 시 부채증명서를 한 번에 발급할 수 있게 되었대요.",
    "topic": "개인회생 파산 부채증명서 발급",
@@ -20078,95 +20195,6 @@
     "src": "https://www.flickr.com/photos/22714323@N06/2739379983"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSxVXIOIZBp6oEOeBi2y4cNrNzLNFwuknC8NxiDz6HrlCneE7LDprhkHFsuZo"
-  },
-  "강주은": {
-   "why": "전참시에서 홈쇼핑 본업 현장과 자택을 공개했대요.",
-   "topic": "강주은 갤러리 같은 집 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern luxury living room"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853233_440991_1337_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "http://www.jemin.com/news/articleView.html?idxno=853233",
-   "story": "MBC 전지적 참견 시점에서 강주은의 홈쇼핑 본업 현장과 자택이 공개됐대요. 연 매출 600억 원을 기록하는 쇼호스트의 일상과 최민수와의 부부 이야기가 전해져요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Modern_luxury_living_room_with_kitchen_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/30166fd4-b5d1-4849-8010-3d2745c5e97c/thumb/?format=json",
-    "by": "Shixart1985",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192968130"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvwf4C02GzVO0ANjXZb8Fj4HRQtBoebVvzwWnGcpZjlahYaqsH-i88Oyo37uc"
-  },
-  "이하늘": {
-   "why": "한준호 같은 사람이 장관이 되는 건 처음이라며 쓴소리를 했대요.",
-   "topic": "이하늘 한준호 장관 비판",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "microphone press conference"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.f9a1aedd2da14818a16e06ff66141f05_R.png",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11639935",
-   "story": "가수 이하늘이 유튜브 방송에서 한준호 장관 임명 소식에 쓴소리를 했대요. 민주당 지지자라고 밝힌 이하늘은 한준호 같은 사람이 장관이 되는 건 처음이라며 당혹감을 드러냈어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3133/2858261316_40a63f6dd5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7d1d7d7f-cbf4-490d-bf5b-1cf6175e9ef4/thumb/?format=json",
-    "by": "jdlasica",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36521958135@N01/2858261316"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDam3KSkKDYlw1nPBbb3tKNZME1cVdtrHtFMZfQU0shHmu9kQt0nRmUzBT1Ts"
-  },
-  "강원 fc": {
-   "why": "강원FC가 2027시즌 코칭스태프 구성을 완료했대요.",
-   "topic": "강원FC 코칭스태프 선임",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium coach"
-   },
-   "img": "https://img.sbs.co.kr/newimg/news/20261220/202251786_1280.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
-   "story": "강원FC가 2027시즌을 이끌 코칭스태프 구성을 완료했어요. 최효진 코치가 수석코치로 승격하고, 오범석과 김경중 코치가 친정팀으로 복귀해요. 정경호 감독과 함께 새 시즌을 본격적으로 준비할 예정이래요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8033/7934516642_6e0d55f55c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/180ea577-f7f2-4dbb-9511-fbf070129df7/thumb/?format=json",
-    "by": "Claire Cook44",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/85622685@N08/7934516642"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGUKt2yBe6Vd5N7c4_Hk8Lxf33I0051gznPT8Cg3JExij_51djg1YeMBvNGDg"
   }
  },
  "recent": [
@@ -20956,25 +20984,25 @@
    "kw": "포항시",
    "news": [
     {
-     "t": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
-     "u": "https://www.newsis.com/view/NISX20261218_0003915500",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRnZLNzTZ0xSTurMTZ4QuuwecbC7uD5SnqEXX38ES4RNdaMyaQvE4vReT9dY"
-    },
-    {
-     "t": "포항 도시숲 7곳, 탄소배출권 외부사업 승인… 전국 지자체 최다",
-     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318080",
-     "s": "스트레이트뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvDHWImhoB5OXR4m9FIBurwbF0aR9VO6bdaKBSH6vqZBTgJta79U5hMzoXWRs"
-    },
-    {
-     "t": "포항시 도시숲 7곳 온실가스 30년간 2880톤 줄여…탄소중립 도시 박차",
-     "u": "https://www.etoday.co.kr/news/view/2662900",
+     "t": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
+     "u": "https://www.etoday.co.kr/news/view/2663061",
      "s": "이투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYxsCa9rgHLnq8izpFkit-9lInWT-7iAOFsla4odCLPH5TojlQYl01oZKcN5Q"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaSfmwZZaXjLmUDugE-b1vKUivShniBJA8IoA43G_ys-R5HKiFkZOvtCbpPPg"
+    },
+    {
+     "t": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916391",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsxhRE3TPe7EGSglz7PVdb63PRc9JvKfOgajdt2pSm7XHtS2KUZyjoY8241tY"
+    },
+    {
+     "t": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853062",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLYGT4a3ewuROXZYTX0iM1amyDiJCHKxIGSkHxdRmOTvSOI0vFG33MCAZHGs"
     }
    ],
-   "at": "2026-12-19 01:01",
+   "at": "2026-12-20 16:31",
    "sec": "사회",
    "sec2": []
   },
@@ -21169,62 +21197,6 @@
    ]
   },
   {
-   "kw": "우리은행",
-   "news": [
-    {
-     "t": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261217100151002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNIXkdwf4NCV6sWHQhlYuTFiK5megIJku8RLNf1UhWlnNB3UqdR_RCwMGhAKc"
-    },
-    {
-     "t": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
-     "u": "https://www.mk.co.kr/news/economy/12236638",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3vOti-dzER_JgAPVSLP6ikOAraClW9l4mWZhod-DCluEJHd43tsdp_tYS0Tc"
-    },
-    {
-     "t": "우리은행 사실상 전 직원 정보 털려, 1만4000건 정보 유출…SC제일은행도 해킹",
-     "u": "https://www.khan.co.kr/article/202612171416001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScgnKuvMWjWEqS_O2TVMHTOqwQz2WKb_gMGbsRQqNVq0XRCW02Yi0TNTHxOUI"
-    }
-   ],
-   "at": "2026-12-17 16:16",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "한국장기조직기증원",
-   "news": [
-    {
-     "t": "\"엄마 좋아해요\" 먼저 안아주던 지적장애 청년, 6명에 새 삶 선물...어머니 \"너는 나의 전부였어\" [살맛나는 세상]",
-     "u": "https://www.ikbc.co.kr/article/view/kbc202612170031",
-     "s": "KBC광주방송",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7yzcyi8HB9SAfW6z_qF1NIOpiTbvDqzSFKhu2S2Z7PcHH1zJwO9frKys57Ag"
-    },
-    {
-     "t": "“엄마 좋아해요” 안기던 29세 아들, 6명에 새 삶 주고 하늘의 별 되다",
-     "u": "https://www.kyeonggi.com/article/20261217580069",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFrcSmOiTy_TbFnYyJdWoRYQ70XbM0vNUtHFCT63Vle0V0PLhKvRdjbXECMtQ"
-    },
-    {
-     "t": "\"나의 전부\" 사랑 많던 아들의 뇌사…6명에 새 삶",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912597",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrNHfJhS5vkzWh-4IKgKUxeDJwUBJlr4CEDnQQFC1hF31Rl2L2kKt4_AuW-dY"
-    }
-   ],
-   "at": "2026-12-17 16:16",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
    "kw": "헌법소원심판",
    "news": [
     {
@@ -21307,32 +21279,6 @@
    "sec2": [
     "연예"
    ]
-  },
-  {
-   "kw": "충청남도",
-   "news": [
-    {
-     "t": "충남 명장 26명 한자리에…기술 전수 아카데미 내년 시범 운영",
-     "u": "https://www.anewsa.com/detail.php?number=3229501",
-     "s": "아시아뉴스통신",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJdYoUFMTK33r_Cyr6he07fTKHQKuL7TLBBvJploZefoEXwaxZM4w9cEkKSb0"
-    },
-    {
-     "t": "충남 산업현장 숙련기술인 한자리에…‘명장 숙련기술인의 밤’ 개최",
-     "u": "https://www.news-home.co.kr/news/articleView.html?idxno=82521",
-     "s": "뉴스홈(newshome)",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoN25pTe7TXmKm_ye77vjIiQLodtYREVJvSAchsB_bQFy9wLgjl7XrOuRT2ao"
-    },
-    {
-     "t": "충남 산업현장 버팀목 ‘명장’ 한자리에",
-     "u": "https://www.ikbn.news/news/article.html?no=218930",
-     "s": "한국방송뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNIJz_7GCWbbqUhtMfKoVUMrawf3ciAd42C8WvmgRrrP85NwLg1Rat6MVvDH4"
-    }
-   ],
-   "at": "2026-12-17 16:16",
-   "sec": "생활",
-   "sec2": []
   },
   {
    "kw": "전 청조",
@@ -30104,7 +30050,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR651Fb40N6sABuqKogWticf4gIqC9Zf4XDKKAvzt92xBk1G9DYIfNBqWlJ1Bg"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30132,7 +30078,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuieqCIs6DkCSGkUo8FMmrgjR3ZljLRfBnC2_p13Gu5A0GJ5Hxo67jJB54Yws"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30160,7 +30106,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "연예",
    "sec2": []
   },
@@ -30186,7 +30132,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtcO7bvvbJ-BMuTO9TZHVsNDirhrmuOa8e7JLJ2EiURWUanRbzeeTl-cr7a24"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "연예",
    "sec2": [
     "정치"
@@ -30240,7 +30186,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4nyPrgwIB73ng4_dVuxIMF01TVOyEbMatIhm27U6Eat2mGIRhCkePUPYbliM"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30260,13 +30206,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe1DkBiDW2RWjMn5vi5CDxRpE12EFFiUG980OP2PzVKBQ3VgHizLSqZK7XDPE"
     },
     {
-     "t": "롯데렌터카, 신차 장기렌터카 계약기간 확대… 월 부담 낮춰",
-     "u": "https://www.s-journal.co.kr/news/articleView.html?idxno=46478",
-     "s": "S저널",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOgBlvDfgw-U0vBtwZkoCgjcQKQcYIjudWg7fNh07OZrrkumwXqhLd87s75qQ"
+     "t": "롯데렌터카, 신차 장기렌트 계약 기간 '최장 6년'으로 확대",
+     "u": "https://www.fnnews.com/news/202612170921192424",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfuXhs86kcCjtRcalxaDVzpC-w2l2O0W9uuI8CYGt6sbf2eD3MoyNSjqzsyk8"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30292,18 +30238,46 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQH5susVmuXcJhr5jLQ4uDyPBkE1y61jSnNLDL0ev6G3puYZz-2QrI1vaar5k"
     }
    ],
-   "at": "2026-12-20 16:16",
+   "at": "2026-12-20 16:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 16:16",
+ "updated": "2026-12-20 16:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "포항시",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "영주시, 2680억원 투자유치·740명 고용 성과…경북 투자유치대상 3관왕",
+     "u": "https://www.etoday.co.kr/news/view/2663061",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaSfmwZZaXjLmUDugE-b1vKUivShniBJA8IoA43G_ys-R5HKiFkZOvtCbpPPg"
+    },
+    {
+     "t": "포항시, 이차전지·첨단소재·친환경 등 투자 유치 성과",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916391",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsxhRE3TPe7EGSglz7PVdb63PRc9JvKfOgajdt2pSm7XHtS2KUZyjoY8241tY"
+    },
+    {
+     "t": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 재건",
+     "u": "http://www.jemin.com/news/articleView.html?idxno=853062",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYLYGT4a3ewuROXZYTX0iM1amyDiJCHKxIGSkHxdRmOTvSOI0vFG33MCAZHGs"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
   {
    "kw": "강원 fc",
    "traffic": "200+",
@@ -30327,8 +30301,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQH5susVmuXcJhr5jLQ4uDyPBkE1y61jSnNLDL0ev6G3puYZz-2QrI1vaar5k"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30377,10 +30351,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe1DkBiDW2RWjMn5vi5CDxRpE12EFFiUG980OP2PzVKBQ3VgHizLSqZK7XDPE"
     },
     {
-     "t": "롯데렌터카, 신차 장기렌터카 계약기간 확대… 월 부담 낮춰",
-     "u": "https://www.s-journal.co.kr/news/articleView.html?idxno=46478",
-     "s": "S저널",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOgBlvDfgw-U0vBtwZkoCgjcQKQcYIjudWg7fNh07OZrrkumwXqhLd87s75qQ"
+     "t": "롯데렌터카, 신차 장기렌트 계약 기간 '최장 6년'으로 확대",
+     "u": "https://www.fnnews.com/news/202612170921192424",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfuXhs86kcCjtRcalxaDVzpC-w2l2O0W9uuI8CYGt6sbf2eD3MoyNSjqzsyk8"
     }
    ],
    "mark": "down",
@@ -30390,7 +30364,7 @@
   },
   {
    "kw": "경북매일신문",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "안철수 \"曺 탄핵 대리인단, 헌정사 대역죄인…이름 낱낱이 박제해야\"",
@@ -30508,7 +30482,7 @@
   },
   {
    "kw": "경기도교육감",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "교육부 교권보호 전담과 신설…경기 교권보호단 현장 대응에도 힘 실리나",
@@ -30564,36 +30538,6 @@
    "sec": "사회",
    "sec2": [
     "정치"
-   ]
-  },
-  {
-   "kw": "경기장",
-   "traffic": "",
-   "news": [
-    {
-     "t": "공 맞으면 색깔 바뀌는 경기장 바닥…“선 넘었나” 다툼 끝낼까",
-     "u": "https://www.khan.co.kr/article/202612200900021",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwRGR97n2dAE_aTUoWe7W2-Ep5y-w7Iap_JjDXoA6SwtkTxZ0vlDZo5-LiP2w"
-    },
-    {
-     "t": "공 맞으면 색깔 바뀐다…스포츠 오심 없앨 신소재 나왔다",
-     "u": "https://view.asiae.co.kr/article/2026122013440827488",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRItqfpD7fg-if0qtZacLljKwl_NIInENLisTv2-ppJlX3Dc2pzYDT8_Y7CJgg"
-    },
-    {
-     "t": "인천 동춘 인라인하키경기장 현대화 추진…전국·국제대회 유치 기반 마련",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044716",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ8LdM0_TyCu-r5F-bQx-kDcKCov2P5HDFcR3hCC-XVZbROwebFR-RHB1Mtg4"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
    ]
   }
  ]
