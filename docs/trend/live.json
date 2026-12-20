@@ -228,7 +228,7 @@
   {
    "kw": "이병태",
    "first": "00:16",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -256,7 +256,7 @@
   {
    "kw": "피의자",
    "first": "00:16",
-   "last": "02:01",
+   "last": "02:16",
    "best": 2,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "셀타 비고 대 아틀레티코",
    "first": "00:31",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -344,7 +344,7 @@
   {
    "kw": "아스널 대 맨유",
    "first": "01:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -372,7 +372,7 @@
   {
    "kw": "대진연",
    "first": "02:01",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -17898,6 +17898,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
   },
+  "아스널 대 맨유": {
+   "why": "맨체스터 유나이티드가 강등 위기를 맞아 하루 두 차례 훈련을 강행했대요.",
+   "topic": "아스널 맨유 경기",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium match"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MQYTKOJZG4ZTOMJUMY3DKNRUME.jpg?auth=026a0a16e7926aaedb7db6610c7605d4a7c51ee2d78f6a872cc43214228c959d&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
+   "story": "리그 19위로 추락한 맨체스터 유나이티드가 강등 위기를 타개하기 위해 하루 두 차례 훈련을 강행했어요. 마우리시오 포체티노 감독이 선수단 체질 개선에 나선 가운데, 아스널의 미켈 아르테타 감독은 맨유의 강등 가능성을 부인했어요. 두 팀의 경기는 12월 20일 밤 11시 30분에 생중계돼요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
+  },
   "피의자": {
    "why": "특검이 허철훈 전 중앙선관위 사무총장을 2차 피의자 조사한대요.",
    "topic": "특검 허철훈 전 사무총장 조사",
@@ -17928,35 +17957,6 @@
     "src": "https://www.flickr.com/photos/65193799@N00/215151711"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmbpeuugZQTQl1kBBsSjLmJEfXI2rBskgfvYBUzxpTSNPfbYcLVBfoBSTNYKI"
-  },
-  "아스널 대 맨유": {
-   "why": "맨체스터 유나이티드가 강등 위기를 맞아 하루 두 차례 훈련을 강행했대요.",
-   "topic": "아스널 맨유 경기",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MQYTKOJZG4ZTOMJUMY3DKNRUME.jpg?auth=026a0a16e7926aaedb7db6610c7605d4a7c51ee2d78f6a872cc43214228c959d&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
-   "story": "리그 19위로 추락한 맨체스터 유나이티드가 강등 위기를 타개하기 위해 하루 두 차례 훈련을 강행했어요. 마우리시오 포체티노 감독이 선수단 체질 개선에 나선 가운데, 아스널의 미켈 아르테타 감독은 맨유의 강등 가능성을 부인했어요. 두 팀의 경기는 12월 20일 밤 11시 30분에 생중계돼요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
   },
   "이병태": {
    "why": "이병태 교수가 이재명 정권은 사실상 끝났다고 밝혔대요.",
@@ -19347,60 +19347,6 @@
    "sec2": []
   },
   {
-   "kw": "모더나 주가",
-   "news": [
-    {
-     "t": "모더나, 또 개장전 급등…맞춤형 mRNA 암 백신 방광암 임상 2상 성과",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04818326645679504",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
-    },
-    {
-     "t": "UBS 데스크 “모더나 급등세, 중간 결과 불확실성에 꺾일 수도”",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2213273",
-     "s": "Investing.com 한국어",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLwrZMqZWUlmBrIs9i_YYdzzoy03NgEVav4611iWbx_aukORtyvLOn5HRk0Hk"
-    },
-    {
-     "t": "머크·모더나, 방광암 2상서 성과…프리마켓서 모더나 주가 40% 급등",
-     "u": "https://www.sedaily.com/article/20128214",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIbHq0sOJPatkpVLiqVn4M9wlvJb71ZDENNfrXhKaEbJUU8PK_Yat6T6GSYv4"
-    }
-   ],
-   "at": "2026-12-18 02:01",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "이혜영 화보",
-   "news": [
-    {
-     "t": "이상민, '40억 대납' 설명 요구했는데…\"행복하길\" 이혜영, 사과 수용",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/16/2026121621384097552",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI2AnMXpzxWuC2joPeINz8y0ctEXGmx0EYb_Y7-QpulL_-3ryWfxCO9P0FpnY"
-    },
-    {
-     "t": "이혜영·이상민 채무 공방에 제3자 등장…\"이혜영 우는 모습 아직 선해\"",
-     "u": "https://www.newsis.com/view/NISX20261217_0003912480",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzsOa7P-y49rHLNhirQqej35Aq65upwIczDsC2kW0oRHI4HjF7PfXeC9B7Kuc"
-    },
-    {
-     "t": "[단독] 이혜영·이상민 '40억 빚 공방' 시발점 다시 본다..'남겨서 뭐하게' 돌연 편성 취소 후 재방 강행",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/17/HE3GIZJQGA4DIY3CGVRTENLCMY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwmiaGdA1Zd0e01DnyC8oIyDVbBWYwb2t-Ng38sM5vQgDZKzBzdUGoBWc8wMM"
-    }
-   ],
-   "at": "2026-12-18 02:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "대진연",
    "news": [
     {
@@ -19422,7 +19368,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWLWhTyJdyd2JVODnVqAINkhFDcTVjl7DWVw-a5P6a7VrxapBsuyAqGrcVux0"
     }
    ],
-   "at": "2026-12-21 02:01",
+   "at": "2026-12-21 02:16",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28115,7 +28061,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "at": "2026-12-21 02:01",
+   "at": "2026-12-21 02:16",
    "sec": "정치",
    "sec2": []
   },
@@ -28141,7 +28087,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "at": "2026-12-21 02:01",
+   "at": "2026-12-21 02:16",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28169,7 +28115,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsB6zhItBRi8c4seZekNZ3lH81U9ZB3Q3JXt0mup_w-s-lgpTr7wTJ5nEdsw"
     }
    ],
-   "at": "2026-12-21 02:01",
+   "at": "2026-12-21 02:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28223,13 +28169,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4lQA6PDHXlY5kIgO7tBWa25yX62qlZYD-GhkPgD7teyftWvFOpZH0H_Ytrs8"
     }
    ],
-   "at": "2026-12-21 02:01",
+   "at": "2026-12-21 02:16",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 02:01",
+ "updated": "2026-12-21 02:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28258,7 +28204,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWLWhTyJdyd2JVODnVqAINkhFDcTVjl7DWVw-a5P6a7VrxapBsuyAqGrcVux0"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": [
@@ -28288,8 +28234,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4lQA6PDHXlY5kIgO7tBWa25yX62qlZYD-GhkPgD7teyftWvFOpZH0H_Ytrs8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28316,14 +28262,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhsB6zhItBRi8c4seZekNZ3lH81U9ZB3Q3JXt0mup_w-s-lgpTr7wTJ5nEdsw"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "이병태",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "이 대통령이 발탁했던 이병태 “이재명 정권 끝났다”",
@@ -28344,8 +28290,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqldtOPEmKR5NaYnvFZ1UQgOiHKc8y-2FZ-MBY_StGbk6PMr7Bvyo61qCqyDw"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -28372,8 +28318,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28402,8 +28348,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4lQA6PDHXlY5kIgO7tBWa25yX62qlZYD-GhkPgD7teyftWvFOpZH0H_Ytrs8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28430,8 +28376,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTduBrPYkAkvt14NM8WPOyXcnEupmV_hrdRG56k57OKNxRftL70doBpLT-DsJM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -28458,8 +28404,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28486,8 +28432,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXAFx5POsZ1MvPQ8doiKXQtekvWKDZGq3h6iiQM3RAquBQG5HFn7X5MnT4_K0"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28516,8 +28462,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
