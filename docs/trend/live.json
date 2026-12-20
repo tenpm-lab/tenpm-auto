@@ -344,7 +344,7 @@
   {
    "kw": "아스널 대 맨유",
    "first": "01:46",
-   "last": "02:46",
+   "last": "02:54",
    "best": 1,
    "news": [
     {
@@ -372,7 +372,7 @@
   {
    "kw": "대진연",
    "first": "02:01",
-   "last": "02:46",
+   "last": "02:54",
    "best": 1,
    "news": [
     {
@@ -398,6 +398,34 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "숲",
+   "first": "02:54",
+   "last": "02:54",
+   "best": 1,
+   "news": [
+    {
+     "t": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=426630",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM"
+    },
+    {
+     "t": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=420211",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR19oJiUlI0VbJpA9qQhsFvs6VQrVPJr2srKc-sUvAc2b6-1PePs8QJoy0kVIM"
+    },
+    {
+     "t": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3787773",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7ZRxJfsMFErn4A5XzuwXBVzlA3YA_BbII31fWpL6gZvCEhoNs4Z5QzwYVrRc"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "why": {
@@ -17958,6 +17986,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
   },
+  "숲": {
+   "why": "아듀 2026을 맞아 한국숲사랑 경기지역이 정기총회와 송년회를 개최했대요.",
+   "topic": "한국숲사랑 경기지역 정기총회",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "forest nature landscape"
+   },
+   "img": "https://www.vegannews.co.kr/data/photos/20261252/art_17977847164522.jpg",
+   "imgs": "비건뉴스",
+   "imgu": "https://www.vegannews.co.kr/news/article.html?no=426630",
+   "story": "한국숲사랑총연합회 경기지역이 정기총회와 송년회를 개최했어요. 지난 19일 고양시 일산동구 산림조합 숲카페 문화교실 강당에서 행사가 열렸어요. 김필례 총재를 비롯해 주요 임원과 회원 100여 명이 참석했어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7360/27511836830_f2a114b270_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5ba82209-432c-4184-8b77-3db6d79bd2cb/thumb/?format=json",
+    "by": "Rogge, Britta",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/131460644@N06/27511836830"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM"
+  },
   "아스널 대 맨유": {
    "why": "맨체스터 유나이티드가 강등 위기를 맞아 하루 두 차례 훈련을 강행했대요.",
    "topic": "아스널 맨유 경기",
@@ -19254,7 +19311,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWLWhTyJdyd2JVODnVqAINkhFDcTVjl7DWVw-a5P6a7VrxapBsuyAqGrcVux0"
     }
    ],
-   "at": "2026-12-21 02:46",
+   "at": "2026-12-21 02:54",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28055,18 +28112,72 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4lQA6PDHXlY5kIgO7tBWa25yX62qlZYD-GhkPgD7teyftWvFOpZH0H_Ytrs8"
     }
    ],
-   "at": "2026-12-21 02:46",
+   "at": "2026-12-21 02:54",
    "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "숲",
+   "news": [
+    {
+     "t": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=426630",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM"
+    },
+    {
+     "t": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=420211",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR19oJiUlI0VbJpA9qQhsFvs6VQrVPJr2srKc-sUvAc2b6-1PePs8QJoy0kVIM"
+    },
+    {
+     "t": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3787773",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7ZRxJfsMFErn4A5XzuwXBVzlA3YA_BbII31fWpL6gZvCEhoNs4Z5QzwYVrRc"
+    }
+   ],
+   "at": "2026-12-21 02:54",
+   "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 02:46",
+ "updated": "2026-12-21 02:54",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "숲",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=426630",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVE37NQFbbs6HsrIuwxJjbJSPAgwCI5GxKbw3FQcFLhxWeUkOoT6KcoZ5RjvM"
+    },
+    {
+     "t": "쓰러진 통나무가 어린 나무의 터전 되는 ‘간호목’",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=420211",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR19oJiUlI0VbJpA9qQhsFvs6VQrVPJr2srKc-sUvAc2b6-1PePs8QJoy0kVIM"
+    },
+    {
+     "t": "'아듀 2026'...한국숲사랑 경기지역, 정기총회·송년회 개최",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3787773",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7ZRxJfsMFErn4A5XzuwXBVzlA3YA_BbII31fWpL6gZvCEhoNs4Z5QzwYVrRc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "대진연",
    "traffic": "100+",
@@ -28090,8 +28201,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWLWhTyJdyd2JVODnVqAINkhFDcTVjl7DWVw-a5P6a7VrxapBsuyAqGrcVux0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28120,8 +28231,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4lQA6PDHXlY5kIgO7tBWa25yX62qlZYD-GhkPgD7teyftWvFOpZH0H_Ytrs8"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28177,7 +28288,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28204,8 +28315,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRq-8IZzV-VEPjBPpebdye1xZeiB7r1hkYum-Ab8tbeTp-WQWdFnkwIcvzZd9U"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28234,8 +28345,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4lQA6PDHXlY5kIgO7tBWa25yX62qlZYD-GhkPgD7teyftWvFOpZH0H_Ytrs8"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28262,8 +28373,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTduBrPYkAkvt14NM8WPOyXcnEupmV_hrdRG56k57OKNxRftL70doBpLT-DsJM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28290,8 +28401,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28318,41 +28429,11 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXAFx5POsZ1MvPQ8doiKXQtekvWKDZGq3h6iiQM3RAquBQG5HFn7X5MnT4_K0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
-   ]
-  },
-  {
-   "kw": "hd현대",
-   "traffic": "",
-   "news": [
-    {
-     "t": "HD현대중, 지역 아동 대상 ‘산타원정대’ 개최…이지스함 블록 조립·선물 전달",
-     "u": "https://www.munhwa.com/article/11640001",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
-    },
-    {
-     "t": "정조대왕함 블록 만들고 위문편지 쓰고…특별한 크리스마스 선물",
-     "u": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075680",
-     "s": "경상일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSA4V7vGVPDCLOGkHTSaCO5dOL4p8CByduuJOYejdMxih9herk_k3YYdZl5hE"
-    },
-    {
-     "t": "블록으로 만든 정조대왕함… HD현대중공업 ‘산타원정대’ 선물 전달",
-     "u": "https://www.dt.co.kr/article/12101541",
-     "s": "www.dt.co.kr",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "사회"
    ]
   }
  ]
