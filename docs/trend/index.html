@@ -1125,12 +1125,16 @@ let DIP=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault(
 const APP=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 async function addHome(from){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"app-install/"+(from||"quiz"),title:"홈 화면 추가 누름",event:true})}catch(e){}
   if(DIP){DIP.prompt();try{const r=await DIP.userChoice;if(r&&r.outcome==="accepted"){const b=$("#appb");if(b)b.hidden=true;toast("홈 화면에 뚜둥 아이콘이 생겼어요")}}catch(e){}DIP=null;return}
-  const u=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(u),INAPP=/NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|everytimeApp|KAKAOTALK/i.test(u);
+  const u=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(u),INAPP=/Barcelona|Threads|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|everytimeApp|KAKAOTALK/i.test(u);
   const ic=d=>`<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin:0 2px">${d}</svg>`;
   const SH=ic('<path d="M8 8H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1h-2"/><path d="M12 3v11"/><path d="M8.5 6.5 12 3l3.5 3.5"/>'),MN=ic('<path d="M5 7h14M5 12h14M5 17h9"/>'),DOT=ic('<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'),VD=ic('<circle cx="12" cy="5" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="12" cy="19" r="1.3"/>');
   const sh=(t,steps,note,br)=>openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가${br?" · "+br:""}</div><h3>${t}</h3><ol class="hsteps">${steps.map(x=>`<li><span>${x}</span></li>`).join("")}</ol><p class="txt" style="font-size:13px;color:#6b6b76">${note||"그다음부터는 홈 화면의 뚜둥 아이콘을 누르면 주소창 없이 꽉 찬 화면으로 바로 열려요."}</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
   const T="뚜둥 아이콘 만들기";
-  if(INAPP)return sh("여기선 추가가 안 돼요",[IOS?`화면 아래나 위의 ${DOT} 또는 ${SH}를 눌러요`:`오른쪽 위 ${VD}를 눌러요`,"<b>"+(IOS?"Safari로 열기":"다른 브라우저로 열기")+"</b>를 눌러요","열린 화면 위쪽 <b>홈 화면 추가</b>를 다시 눌러요"],"인스타·네이버 같은 앱 안에서는 홈 화면 추가 메뉴가 없어요.");
+  if(INAPP){// 12/20 사장님 "쓰레드에서 추가햇더니 사파리로 나와" → 앱별로 나눠서 안내
+    const AN=/Barcelona|Threads/i.test(u)?"쓰레드":/Instagram/i.test(u)?"인스타":/FBAN|FBAV/i.test(u)?"페이스북":/NAVER/i.test(u)?"네이버":/KAKAOTALK/i.test(u)?"카카오톡":/DaumApps/i.test(u)?"다음":/Line\//i.test(u)?"라인":"이 앱";
+    const BR=IOS?"Safari":"크롬",MENU=IOS&&/NAVER|DaumApps/i.test(u)?`화면 아래 ${DOT} (또는 ${MN})`:IOS?`오른쪽 위 ${DOT}`:`오른쪽 위 ${VD}`;
+    const OPEN=/Barcelona|Threads|Instagram|FBAN|FBAV/i.test(u)?(IOS?"외부 브라우저에서 열기":"외부 브라우저에서 열기 / Chrome에서 열기"):/NAVER/i.test(u)?"기본 브라우저로 열기":(IOS?"Safari로 열기":"다른 브라우저로 열기");
+    return sh(`${AN} 안에서는 바로 추가가 안 돼요`,[`${MENU}를 눌러요`,`<b>${OPEN}</b>를 눌러요 — ${BR}가 열려요`,`${BR}에서 뚜둥이 열리면 위쪽 <b>홈 화면 추가</b>를 한 번 더 눌러요`],`${AN} 같은 앱 안 화면은 홈 화면 추가 메뉴가 없어서, ${BR}로 옮겨서 해야 해요. ${BR}에서 만든 아이콘은 앱처럼 꽉 찬 화면으로 열려요.`,AN+" 앱")}
   if(IOS&&/GSA\/|YaBrowser|DuckDuckGo/.test(u))return sh(T,[`위쪽 주소창 옆 ${SH} <b>공유</b>를 눌러요`,"목록에 <b>홈 화면에 추가</b>가 있으면 누르고 <b>추가</b> — 끝",`없으면 오른쪽 위 ${DOT} → <b>Safari에서 열기</b> 후 <b>홈 화면 추가</b>를 다시 눌러요`],"구글 앱 안에서 열었어요. 여기선 안 될 수 있어서 Safari에서 하는 게 확실해요.","구글 앱");
   if(IOS&&/CriOS/.test(u))return sh(T,[`주소창 옆 ${SH} <b>공유</b>를 눌러요 (보통 왼쪽 끝, 버전에 따라 오른쪽)`,"목록을 아래로 내려 <b>홈 화면에 추가</b>를 눌러요","오른쪽 위 <b>추가</b>를 누르면 끝"],0,"아이폰 크롬");
   if(IOS&&/FxiOS|EdgiOS|Whale/i.test(u))return sh(T,[`메뉴(${DOT} 또는 ${MN})에서 ${SH} <b>공유</b>를 눌러요`,"목록을 내려 <b>홈 화면에 추가</b>를 눌러요","<b>추가</b>를 누르면 끝"],"안 보이면 Safari에서 열어 같은 방법으로 해주세요.");
@@ -1403,7 +1407,7 @@ addEventListener("blur",()=>setTimeout(()=>{if(!SFP||document.activeElement!==SF
   const sv=$("#sv"+SFCUR);if(sv){sv.dataset.mb="";sv.dataset.up=""}
   if(SFCUR>=0){sfMsg(SFCUR,"unMute");sfMsg(SFCUR,"setVolume",[80]);sfMsg(SFCUR,"playVideo");setTimeout(()=>{sfMsg(SFCUR,"playVideo")},400)}
   sfGate();sfHint();setTimeout(()=>{try{SFP.blur();window.focus()}catch(e){}},600)},0));
-const SAFARI=(()=>{const u=navigator.userAgent;return navigator.standalone===true||(/iP(hone|ad|od)/.test(u)&&/Safari/.test(u)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|whale/i.test(u))})();
+const SAFARI=(()=>{const u=navigator.userAgent;return navigator.standalone===true||(/iP(hone|ad|od)/.test(u)&&/Safari/.test(u)&&!/CriOS|FxiOS|EdgiOS|KAKAOTALK|NAVER|Instagram|Barcelona|Threads|FBAN|FBAV|Line\/|DaumApps|whale/i.test(u))})();
 let SNDBLK=false;try{SNDBLK=sessionStorage.getItem("ddeum_sndblk")==="1"}catch(e){}
 function sfBlock(){SNDBLK=true;SNDOK=false;try{sessionStorage.setItem("ddeum_sndblk","1")}catch(e){}}
 setInterval(function sfWatch(){if(!document.body.classList.contains("sf")||document.hidden||SFCUR<0||!SFP)return;const x=SF[SFCUR],sv=$("#sv"+SFCUR);
