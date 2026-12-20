@@ -1544,7 +1544,7 @@
   {
    "kw": "중간고사",
    "first": "11:16",
-   "last": "12:31",
+   "last": "12:46",
    "best": 1,
    "news": [
     {
@@ -1600,7 +1600,7 @@
   {
    "kw": "스포츠조선",
    "first": "11:16",
-   "last": "12:31",
+   "last": "12:46",
    "best": 3,
    "news": [
     {
@@ -1628,7 +1628,7 @@
   {
    "kw": "한국은행",
    "first": "11:46",
-   "last": "12:31",
+   "last": "12:46",
    "best": 1,
    "news": [
     {
@@ -1656,7 +1656,7 @@
   {
    "kw": "에너지",
    "first": "11:46",
-   "last": "12:31",
+   "last": "12:46",
    "best": 2,
    "news": [
     {
@@ -1672,10 +1672,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcv4_bPZIYok4qHNEcpVG6qnxGXLqpdCb7ZIWwPc1WyI-QFs1G4t8BQ21PeEY"
     },
     {
-     "t": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
-     "u": "https://stock.mk.co.kr/news/view/1220640",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSspry7i9JzrdZ-xtgcLZoN7LMu90eTskZ7mDBmkHti-DnRRrdkOsgu55pqOnk"
+     "t": "[호주 청정에너지 경제를 가다 ①] 철광석 대신 그린철 수출…호주가 한국에 제안한 청정산업 협력",
+     "u": "https://www.metroseoul.co.kr/article/20261220500017",
+     "s": "메트로신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
    "sec": "경제",
@@ -1714,7 +1714,7 @@
   {
    "kw": "김윤식",
    "first": "12:16",
-   "last": "12:31",
+   "last": "12:46",
    "best": 6,
    "news": [
     {
@@ -1742,7 +1742,7 @@
   {
    "kw": "백종원",
    "first": "12:31",
-   "last": "12:31",
+   "last": "12:46",
    "best": 1,
    "news": [
     {
@@ -1768,69 +1768,65 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "병역",
+   "first": "12:46",
+   "last": "12:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "IQ 54인데 병무청 황당실수로 현역입대…전역 직전에야 4급 변경",
+     "u": "https://www.yna.co.kr/view/AKR20261218177100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7izC40PuKj75i1IMv5zVQjnMvhzNn4u2jp2VgzZ1JHs5250NdnxaBPETCLuo"
+    },
+    {
+     "t": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
+     "u": "https://www.newsis.com/view/NISX20261219_0003916013",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOkulrswwJLiOnrfzzm9QgErGbKR9q99r3KCWB7MHqUfLH4B1HPwSEN1JZy8"
+    },
+    {
+     "t": "'IQ 54' 황당 입대‥'매일 지옥' 뒤늦게 '착오'",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001737_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6oiXJE27nlj8BWIMNfslXJBXlIMp92wmW5MQBUPu4-sxCOHALCQvX4Ok9rS8"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "산타 랠리",
+   "first": "12:46",
+   "last": "12:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+     "u": "https://www.yna.co.kr/view/AKR20261220005900009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
+    },
+    {
+     "t": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvkImAVVXUnpU4dzuJNDWPhJnilkOaiRbMbtegCC1qs3jMLmqWfflZQhzpG0"
+    },
+    {
+     "t": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915902",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "올림픽 경기 종목": {
-   "why": "인기 없는 종목들이 올림픽에서 퇴출될 위기에 처했다고 해요.",
-   "topic": "인기 없는 종목 올림픽 퇴출 위기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://www.chosun.com/resizer/v2/ALY6QDMT5JKP3HE5HCMEHUBJQ4.jpg?auth=d9a6cb7aa7ce975370be1b41b3666d49c585b5408ab9605d9fe830762ae13eb6&width=1200&height=630&focal=2472,1660",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/international/international_general/2026/12/15/2KLO4JZCW5HCFJ7ZNCXWF7ZSPE/",
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYfHtAcBjOoPTq0moyXFnRRzvAadlhG8qhBrA3IVl8iYpDislTW8BwwTOvDkw",
-   "iqt": 1,
-   "story": "국제올림픽위원회(IOC)가 2032년 브리즈번 올림픽부터 인기도와 운영 비용 등을 평가해 종목을 개편할 방침이래요. 이에 대중성과 인기가 부족한 레슬링 그레코로만형과 근대5종 등 전통 종목이 퇴출 위기에 처했다고 해요. IOC 집행위원회는 14일에 개막했어요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "olympic stadium rings"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Atlanta%2C_Olympic_rings_near_stadium.jpg",
-    "s": "https://api.openverse.org/v1/images/960089de-d23e-46d3-a6fa-4828d01d6d06/thumb/?format=json",
-    "by": "Samuel Mann",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=16564772"
-   }
-  },
-  "소송": {
-   "why": "사옥 카페 CCTV를 법원 명령으로 제출했던 일화를 밝혔대요.",
-   "topic": "송은이 사옥 CCTV 일화",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "사회"
-   ],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121508523291407_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/15/2026121508523291407",
-   "story": "방송인 송은이가 157억 사옥과 관련된 불륜 이혼 소송 때문에 법원 명령으로 CCTV 영상을 제출했던 일화를 공개했어요. 이 이야기는 15일 방송되는 KBS2 옥탑방의 문제아들에서 나와요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPO5EFVHmQQW9IwGUDobJoo0N6ZPaooFcUYwDFcLyhV7-RWOTlQu009Ac91e0",
-   "iq": {
-    "t": "thing",
-    "q": "cafe security camera"
-   },
-   "iqt": 1,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5506/10030094063_3ae9cc7f4e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5fa54616-a187-41b7-a5a2-93182845a423/thumb/?format=json",
-    "by": "mikecogh",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/89165847@N00/10030094063"
-   }
-  },
   "남구": {
    "why": "남구가 주민 생활 불편 해소를 위한 가로수 정비를 추진한다고 해요.",
    "topic": "남구 주민 생활 불편 가로수 정비",
@@ -19261,64 +19257,6 @@
     "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
    }
   },
-  "김윤식": {
-   "why": "배우 김윤식의 팬미팅 현장에서 팬들끼리 몸싸움이 벌어져 객석이 아수라장이 되었대요.",
-   "topic": "김윤식 팬미팅 난투극",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fan meeting event"
-   },
-   "img": "https://images.khan.co.kr/article/2026/12/20/news-p.v1.20261220.dd873b3b8e8a4b3f8d4a28c4b6f4680f_P1.jpeg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612200730003",
-   "story": "배우 김윤식의 첫 단독 팬미팅 현장에서 팬들끼리 몸싸움이 벌어졌대요. 객석에서 응원도구를 빼앗으며 소동을 벌여 아수라장이 되었다고 해요. 이 모습이 담긴 영상이 온라인에 확산되면서 큰 화제가 되었어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4142/5411631379_57fd4ee0b0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9e9e4283-0b14-42cb-b45b-7c0832f1b0b5/thumb/?format=json",
-    "by": "Erin Costa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12286015@N06/5411631379"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqdEtTDuzusEW3aux-Wm08wyr70jpgZoiIr83OOIfLxsDZ48vtry2x2S53djk"
-  },
-  "한국은행": {
-   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
-   "topic": "한국은행 지방 이전설 반발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank headquarters building"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
-    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
-  },
   "김예건": {
    "why": "후반에 교체로 출전해 팀의 2-1 역전승에 함께했대요.",
    "topic": "김예건 즈베즈다 역전승",
@@ -19347,6 +19285,35 @@
     "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkpa45aeOHjYg67VQ3SWfoVocC0KYArEwDCh0KM9hfPaqz3ijiHdpX62PAUuU"
+  },
+  "산타랠리": {
+   "why": "미국 금리 불확실성 등으로 코스피 5000선이 깨지고 외국인 매도세가 지속되었대요.",
+   "topic": "코스피 5000선 하락",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZA.46753586.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121634626",
+   "story": "글로벌 증시에 연말 산타랠리 기대감이 조성되고 있어요. 미국 기술주가 강하게 반등하며 투자심리가 개선되는 모습이에요. 다만 코스피는 외국인 매도세와 인공지능 산업 불확실성 속에서 흐름을 지켜보고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSARNMYutEeocoH7XWh_HMNmmRSLEykJXo3KA7anva8OdS6hTVHyLEjaW8ESCg"
   },
   "에너지": {
    "why": "남호주의 대정전 극복과 호주의 에너지전환 현장을 보도했대요.",
@@ -19379,38 +19346,9 @@
     "src": "https://www.flickr.com/photos/81043308@N00/4792955249"
    }
   },
-  "중간고사": {
-   "why": "중간고사 1·2등을 했던 학생들이 기말고사에서 나란히 꼴찌를 해 커닝 의심을 받았대요.",
-   "topic": "연세대 중간고사 꼴찌",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university exam classroom"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135230563.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
-   "story": "연세대 전기전자공학과 전공 시험에서 인공지능을 활용한 부정행위 의혹이 제기됐어요. 중간고사에서 1·2등을 한 학생들이 시험 감독이 강화된 기말고사에서 나란히 꼴찌를 했다는 주장이 나왔어요. 학교 측은 인공지능 함정 문제로 커닝을 잡았다는 소문은 사실이 아니라고 밝혔어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/123/359572656_51a00dc2a6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bfbdf7b9-b9b7-494b-8369-08b0a20f7999/thumb/?format=json",
-    "by": "ccarlstead",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27087959@N00/359572656"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
-  },
-  "산타랠리": {
-   "why": "미국 금리 불확실성 등으로 코스피 5000선이 깨지고 외국인 매도세가 지속되었대요.",
-   "topic": "코스피 5000선 하락",
+  "산타 랠리": {
+   "why": "산타 랠리 기대 속에서 한국 수출과 미국 PCE 인플레 지표를 주목하고 있대요.",
+   "topic": "코스피 산타 랠리 시험대",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -19421,10 +19359,10 @@
     "t": "thing",
     "q": "stock market chart"
    },
-   "img": "https://img.hankyung.com/photo/202612/ZA.46753586.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121634626",
-   "story": "글로벌 증시에 연말 산타랠리 기대감이 조성되고 있어요. 미국 기술주가 강하게 반등하며 투자심리가 개선되는 모습이에요. 다만 코스피는 외국인 매도세와 인공지능 산업 불확실성 속에서 흐름을 지켜보고 있어요.",
+   "img": "https://img5.yna.co.kr/photo/etc/af/2026/12/01/PAF20261201001301009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261220005900009",
+   "story": "연말 산타 랠리에 대한 기대감 속에서 코스피의 향방에 관심이 집중되고 있어요. 증권가는 한국의 1~20일 수출 지표와 미국의 11월 PCE 물가지수를 반등의 분수령으로 꼽았어요. 앞으로 외국인의 수급 진정과 반도체 반등 여부가 중요한 관건이 될 거래요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
@@ -19435,12 +19373,27 @@
     "lic": "CC0 1.0",
     "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSARNMYutEeocoH7XWh_HMNmmRSLEykJXo3KA7anva8OdS6hTVHyLEjaW8ESCg"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
   },
-  "스포츠조선": {
-   "why": "연하 피부과 의사와 결혼을 앞둔 개그우먼 맹승지가 남매처럼 닮았다는 하관운명설에 입장을 밝혔대요.",
-   "topic": "맹승지 연하 의사 결혼",
+  "병역": {
+   "why": "병역 거부 90배 폭증",
    "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2025/01/14/PYH2025011408350005100_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218177100504"
+  },
+  "김윤식": {
+   "why": "배우 김윤식의 팬미팅 현장에서 팬들끼리 몸싸움이 벌어져 객석이 아수라장이 되었대요.",
+   "topic": "김윤식 팬미팅 난투극",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "연예",
@@ -19448,23 +19401,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "wedding couple portrait"
+    "q": "fan meeting event"
    },
-   "img": "https://biz.chosun.com/resizer/v2/MQYDSZRVGQ3WKMRUGJTGGZRSMM.jpg?auth=235e07a58b624c5fe08aa475f91acabfc32689f3404aa77ed6b0bd253601a257&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3DQNRXGQ2TCZJXGFSTOZBYGU/",
-   "story": "결혼을 앞둔 개그우먼 맹승지가 연하의 예비신랑과 남매처럼 닮았다는 말을 많이 듣는다고 근황을 전했어요. 맹승지는 최근 소셜미디어를 통해 예비신랑과 함께 찍은 사진을 공개했어요. 두 사람의 닮은 외모를 두고 하관운명설이라는 반응이 나오고 있어요.",
+   "img": "https://images.khan.co.kr/article/2026/12/20/news-p.v1.20261220.dd873b3b8e8a4b3f8d4a28c4b6f4680f_P1.jpeg",
+   "imgs": "스포츠경향",
+   "imgu": "https://sports.khan.co.kr/article/202612200730003",
+   "story": "배우 김윤식의 첫 단독 팬미팅 현장에서 팬들끼리 몸싸움이 벌어졌대요. 객석에서 응원도구를 빼앗으며 소동을 벌여 아수라장이 되었다고 해요. 이 모습이 담긴 영상이 온라인에 확산되면서 큰 화제가 되었어요.",
    "sd": "2026-12-20",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/1201/898586431_cc771ca13a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2371e936-7c2a-42a7-bea9-875dc0353c4e/thumb/?format=json",
-    "by": "tarotastic",
+    "u": "https://live.staticflickr.com/4142/5411631379_57fd4ee0b0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9e9e4283-0b14-42cb-b45b-7c0832f1b0b5/thumb/?format=json",
+    "by": "Erin Costa",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/30674396@N00/898586431"
+    "src": "https://www.flickr.com/photos/12286015@N06/5411631379"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPBf5dQWFtggQRJLqmtQH8qFlnEVGghwajKqID9TAiG_0JdkGIQbKolQ2Ilk"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqdEtTDuzusEW3aux-Wm08wyr70jpgZoiIr83OOIfLxsDZ48vtry2x2S53djk"
   },
   "백종원": {
    "why": "미국 LA 푸드트럭에서 피자를 장사하는 모습이 포착됐대요.",
@@ -19496,6 +19449,93 @@
     "src": "https://www.flickr.com/photos/48048571@N04/13788309484"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Kqp8ULqGNsitfslEy-8E8mlxITeNu6-aYQObIzY1Rg1OFIKh69IBVOsWSjM"
+  },
+  "중간고사": {
+   "why": "중간고사 1·2등을 했던 학생들이 기말고사에서 나란히 꼴찌를 해 커닝 의심을 받았대요.",
+   "topic": "연세대 중간고사 꼴찌",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university exam classroom"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135230563.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Society/article/all/20261220/135230562/1",
+   "story": "연세대 전기전자공학과 전공 시험에서 인공지능을 활용한 부정행위 의혹이 제기됐어요. 중간고사에서 1·2등을 한 학생들이 시험 감독이 강화된 기말고사에서 나란히 꼴찌를 했다는 주장이 나왔어요. 학교 측은 인공지능 함정 문제로 커닝을 잡았다는 소문은 사실이 아니라고 밝혔어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/123/359572656_51a00dc2a6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bfbdf7b9-b9b7-494b-8369-08b0a20f7999/thumb/?format=json",
+    "by": "ccarlstead",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/27087959@N00/359572656"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtTGHLVfpEdZezbTEwDR2R5p8MCSQnWeYX0o6tlBAXM2HT6TtfX6A6GIaKzvk"
+  },
+  "스포츠조선": {
+   "why": "연하 피부과 의사와 결혼을 앞둔 개그우먼 맹승지가 남매처럼 닮았다는 하관운명설에 입장을 밝혔대요.",
+   "topic": "맹승지 연하 의사 결혼",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding couple portrait"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/MQYDSZRVGQ3WKMRUGJTGGZRSMM.jpg?auth=235e07a58b624c5fe08aa475f91acabfc32689f3404aa77ed6b0bd253601a257&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3DQNRXGQ2TCZJXGFSTOZBYGU/",
+   "story": "결혼을 앞둔 개그우먼 맹승지가 연하의 예비신랑과 남매처럼 닮았다는 말을 많이 듣는다고 근황을 전했어요. 맹승지는 최근 소셜미디어를 통해 예비신랑과 함께 찍은 사진을 공개했어요. 두 사람의 닮은 외모를 두고 하관운명설이라는 반응이 나오고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1201/898586431_cc771ca13a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2371e936-7c2a-42a7-bea9-875dc0353c4e/thumb/?format=json",
+    "by": "tarotastic",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/30674396@N00/898586431"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPBf5dQWFtggQRJLqmtQH8qFlnEVGghwajKqID9TAiG_0JdkGIQbKolQ2Ilk"
+  },
+  "한국은행": {
+   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
+   "topic": "한국은행 지방 이전설 반발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank headquarters building"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
+   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
+    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
   }
  },
  "recent": [
@@ -20442,34 +20482,6 @@
    "sec2": []
   },
   {
-   "kw": "공공기관 지방이전",
-   "news": [
-    {
-     "t": "제2차 공공기관 이전 명단 나온다…정부, 23일 발표",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449955",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToFhsK0p7HKNX89dvOofZ56Qj4BVYezmxCxAGfecLReT6oJ_huJKUFpgfAZ2M"
-    },
-    {
-     "t": "홍지선 국토장관, 공공기관 이전 명단 확산에 “수사 의뢰 검토”",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02630566645679504",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmCP3S6n-TFQQ9Q49i9YOHSHMJn3Rzsu213itO9hbfOSwWdbyvpPn4iPkNvvM"
-    },
-    {
-     "t": "LH 개혁안·공공기관 2차 이전 언제쯤…결론 나도 내부 반발에 험로 예고",
-     "u": "https://www.newspim.com/news/view/20261216001069",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTskhgewV_eYq1xALF_V7SAuALFhIftiHFBXkceHGBcSy1nqfKtiEuLTnwwtmU"
-    }
-   ],
-   "at": "2026-12-17 12:31",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
    "kw": "펄어비스",
    "news": [
     {
@@ -20495,34 +20507,6 @@
    "sec": "경제",
    "sec2": [
     "IT"
-   ]
-  },
-  {
-   "kw": "텍사스",
-   "news": [
-    {
-     "t": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\"",
-     "u": "https://zdnet.co.kr/view/?no=20261217022111",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReqNTFmjR0JlPHHocRB4NMP9-dDPKlX6o7CLfEGdzBo2ICO1dJjoIS27Xm0Vc"
-    },
-    {
-     "t": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
-     "u": "https://www.yna.co.kr/view/AKR20261217086000003?section=industry/electronics",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEzlb2vUzY54EddnFR07v-1urID3BENZw55n0Ut01PYKA8uNcHSTLuDLiiHak"
-    },
-    {
-     "t": "삼성전자, 美 180조원 베팅…반도체 생산부터 패키징까지",
-     "u": "http://www.inews24.com/view/2038310",
-     "s": "아이뉴스24",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVL1EDB0ywRDMG-U0x2FVyQD1sboWi_eAr4I5bvZ_TTURHphD-jSxnjtpL0Qk"
-    }
-   ],
-   "at": "2026-12-17 12:31",
-   "sec": "경제",
-   "sec2": [
-    "정치"
    ]
   },
   {
@@ -29535,7 +29519,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQM-yrRLg725MfJhzkiDKoOtj0WT2eFrZZwnYBYGUor0GV5KRcBq_MG301Bbx0"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 12:46",
    "sec": "사회",
    "sec2": []
   },
@@ -29587,7 +29571,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStHQvjrsFuBMEJdSKuTUDYc580VoeY7QtmBcvyhhNsDm7GqmMPIoso29P8c5w"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 12:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29613,7 +29597,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SG2niUZOFIpliPbN3nkffjyHZvZFOOsD0dhJ8FeWYcgkPr6DCIRiLNviyrM"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 12:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29633,13 +29617,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcv4_bPZIYok4qHNEcpVG6qnxGXLqpdCb7ZIWwPc1WyI-QFs1G4t8BQ21PeEY"
     },
     {
-     "t": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
-     "u": "https://stock.mk.co.kr/news/view/1220640",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSspry7i9JzrdZ-xtgcLZoN7LMu90eTskZ7mDBmkHti-DnRRrdkOsgu55pqOnk"
+     "t": "[호주 청정에너지 경제를 가다 ①] 철광석 대신 그린철 수출…호주가 한국에 제안한 청정산업 협력",
+     "u": "https://www.metroseoul.co.kr/article/20261220500017",
+     "s": "메트로신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 12:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29693,7 +29677,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnEJv1PHKmJIYoxhqMbZa6MhKqbajbrJ-K4aZ5XkdAAwNtk1EGOshxyGln6ek"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 12:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29719,20 +29703,100 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn-3hebxTB8-nVm-R6LfbqbAbkCc0ljSKc1J7S-IZ_aiWai36zyozo0evvxD8"
     }
    ],
-   "at": "2026-12-20 12:31",
+   "at": "2026-12-20 12:46",
    "sec": "연예",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "병역",
+   "news": [
+    {
+     "t": "IQ 54인데 병무청 황당실수로 현역입대…전역 직전에야 4급 변경",
+     "u": "https://www.yna.co.kr/view/AKR20261218177100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7izC40PuKj75i1IMv5zVQjnMvhzNn4u2jp2VgzZ1JHs5250NdnxaBPETCLuo"
+    },
+    {
+     "t": "병무청 전산누락에 IQ 54 청년 15개월 현역복무…전역 한달 전 4급 변경",
+     "u": "https://www.newsis.com/view/NISX20261219_0003916013",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpOkulrswwJLiOnrfzzm9QgErGbKR9q99r3KCWB7MHqUfLH4B1HPwSEN1JZy8"
+    },
+    {
+     "t": "'IQ 54' 황당 입대‥'매일 지옥' 뒤늦게 '착오'",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001737_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6oiXJE27nlj8BWIMNfslXJBXlIMp92wmW5MQBUPu4-sxCOHALCQvX4Ok9rS8"
+    }
+   ],
+   "at": "2026-12-20 12:46",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "산타 랠리",
+   "news": [
+    {
+     "t": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+     "u": "https://www.yna.co.kr/view/AKR20261220005900009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
+    },
+    {
+     "t": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvkImAVVXUnpU4dzuJNDWPhJnilkOaiRbMbtegCC1qs3jMLmqWfflZQhzpG0"
+    },
+    {
+     "t": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915902",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
+    }
+   ],
+   "at": "2026-12-20 12:46",
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-20 12:31",
+ "updated": "2026-12-20 12:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "산타 랠리",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+     "u": "https://www.yna.co.kr/view/AKR20261220005900009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
+    },
+    {
+     "t": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvkImAVVXUnpU4dzuJNDWPhJnilkOaiRbMbtegCC1qs3jMLmqWfflZQhzpG0"
+    },
+    {
+     "t": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
+     "u": "https://www.newsis.com/view/NISX20261219_0003915902",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
   {
    "kw": "백종원",
    "traffic": "100+",
@@ -29756,8 +29820,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn-3hebxTB8-nVm-R6LfbqbAbkCc0ljSKc1J7S-IZ_aiWai36zyozo0evvxD8"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29787,7 +29851,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
@@ -29808,14 +29872,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcv4_bPZIYok4qHNEcpVG6qnxGXLqpdCb7ZIWwPc1WyI-QFs1G4t8BQ21PeEY"
     },
     {
-     "t": "[호주 에너지전환] ② 수소 담는 합금·과일 껍질로 연료…에너지 자립 실험",
-     "u": "https://stock.mk.co.kr/news/view/1220640",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSspry7i9JzrdZ-xtgcLZoN7LMu90eTskZ7mDBmkHti-DnRRrdkOsgu55pqOnk"
+     "t": "[호주 청정에너지 경제를 가다 ①] 철광석 대신 그린철 수출…호주가 한국에 제안한 청정산업 협력",
+     "u": "https://www.metroseoul.co.kr/article/20261220500017",
+     "s": "메트로신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY89xVFMLo1P_K0uwD_4YGaXdTcmXvZqMQa9TLo_TWn1WZmN7C4tWMLZNMCls"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29845,36 +29909,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "산타랠리",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
-     "u": "https://www.yna.co.kr/view/AKR20261220005900009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZWf2zVya4v1P2OtxgRKMxBjK83kc0C7QCUtNr8T5o1WVdSYJcCmqVTRxinQk"
-    },
-    {
-     "t": "5000 지킨 코스피, 산타랠리 시험대…한국 수출·美 PCE 주목",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645680488",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmvkImAVVXUnpU4dzuJNDWPhJnilkOaiRbMbtegCC1qs3jMLmqWfflZQhzpG0"
-    },
-    {
-     "t": "\"내년에 큰 기회 올 것\"…전문가가 짚은 산타랠리 이후 진짜 투자 기회",
-     "u": "https://www.newsis.com/view/NISX20261219_0003915902",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvKEWqkjpKp8AhgrKpugLwo2z5WQjTUeAI9-RaSNppWs83L1JfPW3LE7vK13E"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
    "sec2": []
   },
   {
@@ -29935,7 +29971,7 @@
   },
   {
    "kw": "김예건",
-   "traffic": "5000+",
+   "traffic": "",
    "news": [
     {
      "t": "‘김예건 35분’ 즈베즈다, 트라브존스포르에 2-1 역전승",
@@ -29984,10 +30020,9 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR2qEY0dLysyXLorj6eOKWwg0hMsgfuYemrrvgKCjuDsjtqojIi78OF5jaUeg0"
     }
    ],
-   "mark": "same",
+   "mark": "down",
    "d": 0,
-   "sec": "스포츠",
-   "sec2": []
+   "sec": "스포츠"
   },
   {
    "kw": "핑계고",
@@ -30013,9 +30048,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "연예",
-   "sec2": []
+   "d": 0,
+   "sec": "연예"
   }
  ]
 }
