@@ -26,8 +26,9 @@ STATE = ROOT / "state.json"
 KST = timezone(timedelta(hours=9))
 YT = os.environ.get("RECIPE_YOUTUBE_KEY", "")
 GEM = os.environ.get("RECIPE_GEMINI_KEY", "")
-MAX_MENUS = int(os.environ.get("MAX_MENUS", "85"))
+MAX_MENUS = int(os.environ.get("MAX_MENUS", "45"))
 PER_MENU = 10
+CEL_PER_MENU = 4   # 유명인 레시피 추가 몫
 GOOD = re.compile(r"맛있|존맛|대박|성공|최고|따라\s*했|해\s*먹었|해먹었|만들어\s*봤|만들어봤|맛나|감사합니다|강추|인생")
 BAD = re.compile(r"실패|별로|맛없|짜요|짰어|싱거|비려|망했")
 
@@ -71,9 +72,12 @@ def num(x):
         return 0
 
 
-def search(menu):
-    """검색 1번(100점) + 영상 정보(1점). 설명란에 재료가 있을 법한 영상만, 반응 좋은 순 PER_MENU 개."""
-    r = yt("search", part="snippet", q=f"{menu} 레시피", type="video", maxResults=25,
+CELEBS = ["백종원", "류수영", "이연복", "김수미", "정호영", "최현석", "승우아빠", "김대석", "1분요리 뚝딱이형"]
+
+
+def _search(q, limit):
+    """검색 1번(100점) + 영상 정보(1점). 설명란에 재료가 있을 법한 영상만, 조회수 순."""
+    r = yt("search", part="snippet", q=q, type="video", maxResults=25,
            regionCode="KR", relevanceLanguage="ko", safeSearch="strict")
     ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
     if not ids:
@@ -90,7 +94,34 @@ def search(menu):
                     "date": sn.get("publishedAt", "")[:10], "views": views, "likes": likes, "cmts": cmts,
                     "dur": it.get("contentDetails", {}).get("duration", ""), "_desc": desc[:3000]})
     out.sort(key=lambda x: x["views"], reverse=True)
-    return out[:PER_MENU]
+    return out[:limit]
+
+
+def search(menu):
+    """인기 레시피 PER_MENU 개 + 유명인 레시피 최대 CEL_PER_MENU 개(12/20 사장님 "유명인 레시피도 추가되면 좋을것 같긴해").
+    검색 2번이라 요리 하나에 약 216점 → MAX_MENUS 45."""
+    out = _search(f"{menu} 레시피", PER_MENU)
+    have = {x["id"] for x in out}
+    try:
+        cel = _search(f"{menu} " + "|".join(CELEBS), 25)
+    except urllib.error.HTTPError:
+        cel = []
+    n = 0
+    for x in cel:
+        if n >= CEL_PER_MENU:
+            break
+        if not any(c in x["title"] or c in x["ch"] for c in CELEBS):
+            continue
+        n += 1
+        if x["id"] in have:
+            next(y for y in out if y["id"] == x["id"])["cel"] = 1
+        else:
+            x["cel"] = 1
+            out.append(x)
+    for x in out:
+        if any(c in x["title"] or c in x["ch"] for c in CELEBS):
+            x["cel"] = 1
+    return out
 
 
 def reactions(vid):

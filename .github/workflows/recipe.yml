@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       max:
-        description: "오늘 모을 요리 수 (기본 85, 0이면 영상 순서 채우기만)"
+        description: "오늘 모을 요리 수 (기본 45, 0이면 영상 순서 채우기만)"
         required: false
         default: ""
       vmin:
@@ -36,7 +36,8 @@ jobs:
           RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           VIDEO_MIN: ${{ inputs.vmin || '100' }}
-          MAX_MENUS: ${{ inputs.max || '85' }}   # 12/18 사장님 "유튜브 영상 다 풀로 받아오고 있는거지? 토큰 남기지말고" → 70개(7,770점)는 22% 남아서 85개(약 9,435점)로
+          MAX_MENUS: ${{ inputs.max || '45' }}   # 12/20 유명인 레시피 검색 추가로 요리당 약 216점 → 45개(약 9,700점)
+            # 12/18 사장님 "유튜브 영상 다 풀로 받아오고 있는거지? 토큰 남기지말고" → 70개(7,770점)는 22% 남아서 85개(약 9,435점)로
       - name: 저장
         if: always()
         run: |
