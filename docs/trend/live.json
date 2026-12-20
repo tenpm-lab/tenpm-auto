@@ -372,7 +372,7 @@
   {
    "kw": "대진연",
    "first": "02:01",
-   "last": "03:46",
+   "last": "04:01",
    "best": 1,
    "news": [
     {
@@ -402,7 +402,7 @@
   {
    "kw": "숲",
    "first": "02:54",
-   "last": "03:46",
+   "last": "04:01",
    "best": 1,
    "news": [
     {
@@ -430,7 +430,7 @@
   {
    "kw": "맨유",
    "first": "03:16",
-   "last": "03:31",
+   "last": "04:01",
    "best": 1,
    "news": [
     {
@@ -440,16 +440,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9-12jlbABin9hEhXlhPku6TXFKcp9iLRl2EdYJqcJmUwLE1Pmr-FZb-UlMrI"
     },
     {
-     "t": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
-     "s": "포포투",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVDRdw2HJEMU6y6qgWGs7VaGIWmIIug9GR0cr6o8uiLZMMeq5G-vA8F5fG2NE"
-    },
-    {
      "t": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
      "u": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
      "s": "Vietnam.vn",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw"
+    },
+    {
+     "t": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
+     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
+     "s": "포포투",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVDRdw2HJEMU6y6qgWGs7VaGIWmIIug9GR0cr6o8uiLZMMeq5G-vA8F5fG2NE"
     }
    ],
    "sec": "스포츠",
@@ -17952,6 +17952,35 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcWJjx633J7Jnoe9SmYXHCJ98noUGebm47kQEhUHn6g7SaMv5OFspqQLtpoHg"
   },
+  "아스널 대 맨유": {
+   "why": "맨체스터 유나이티드가 강등 위기를 맞아 하루 두 차례 훈련을 강행했대요.",
+   "topic": "아스널 맨유 경기",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium match"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MQYTKOJZG4ZTOMJUMY3DKNRUME.jpg?auth=026a0a16e7926aaedb7db6610c7605d4a7c51ee2d78f6a872cc43214228c959d&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
+   "story": "리그 19위로 추락한 맨체스터 유나이티드가 강등 위기를 타개하기 위해 하루 두 차례 훈련을 강행했어요. 마우리시오 포체티노 감독이 선수단 체질 개선에 나선 가운데, 아스널의 미켈 아르테타 감독은 맨유의 강등 가능성을 부인했어요. 두 팀의 경기는 12월 20일 밤 11시 30분에 생중계돼요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
+  },
   "맨유": {
    "why": "이적료 없이 맨유를 떠난 칼버트 르윈이 최근 6경기 6골을 터뜨리며 리즈의 상승세를 이끌고 있대요.",
    "topic": "맨유 방출 르윈 리즈 맹활약",
@@ -18011,35 +18040,6 @@
     "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
-  },
-  "아스널 대 맨유": {
-   "why": "맨체스터 유나이티드가 강등 위기를 맞아 하루 두 차례 훈련을 강행했대요.",
-   "topic": "아스널 맨유 경기",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MQYTKOJZG4ZTOMJUMY3DKNRUME.jpg?auth=026a0a16e7926aaedb7db6610c7605d4a7c51ee2d78f6a872cc43214228c959d&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/20/G44GKMBQME4TQMJXMZRTEOLGMM/",
-   "story": "리그 19위로 추락한 맨체스터 유나이티드가 강등 위기를 타개하기 위해 하루 두 차례 훈련을 강행했어요. 마우리시오 포체티노 감독이 선수단 체질 개선에 나선 가운데, 아스널의 미켈 아르테타 감독은 맨유의 강등 가능성을 부인했어요. 두 팀의 경기는 12월 20일 밤 11시 30분에 생중계돼요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-arkWIHtNLF_ygDSjqcx6D2HbLcKI5UcI-ydztANlqhZcM_1eJ5hd9-PYWzs"
   },
   "숲": {
    "why": "아듀 2026을 맞아 한국숲사랑 경기지역이 정기총회와 송년회를 개최했대요.",
@@ -19337,7 +19337,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWLWhTyJdyd2JVODnVqAINkhFDcTVjl7DWVw-a5P6a7VrxapBsuyAqGrcVux0"
     }
    ],
-   "at": "2026-12-21 03:46",
+   "at": "2026-12-21 04:01",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28164,7 +28164,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7ZRxJfsMFErn4A5XzuwXBVzlA3YA_BbII31fWpL6gZvCEhoNs4Z5QzwYVrRc"
     }
    ],
-   "at": "2026-12-21 03:46",
+   "at": "2026-12-21 04:01",
    "sec": "생활",
    "sec2": []
   },
@@ -28178,30 +28178,58 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9-12jlbABin9hEhXlhPku6TXFKcp9iLRl2EdYJqcJmUwLE1Pmr-FZb-UlMrI"
     },
     {
+     "t": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw"
+    },
+    {
      "t": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
      "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
      "s": "포포투",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVDRdw2HJEMU6y6qgWGs7VaGIWmIIug9GR0cr6o8uiLZMMeq5G-vA8F5fG2NE"
+    }
+   ],
+   "at": "2026-12-21 04:01",
+   "sec": "스포츠",
+   "sec2": []
+  }
+ ],
+ "hits": {},
+ "updated": "2026-12-21 04:01",
+ "source": {
+  "t": "구글 트렌드 한국 급상승 검색어",
+  "u": "https://trends.google.co.kr/trending?geo=KR"
+ },
+ "items": [
+  {
+   "kw": "맨유",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9-12jlbABin9hEhXlhPku6TXFKcp9iLRl2EdYJqcJmUwLE1Pmr-FZb-UlMrI"
     },
     {
      "t": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
      "u": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
      "s": "Vietnam.vn",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw"
+    },
+    {
+     "t": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
+     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
+     "s": "포포투",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVDRdw2HJEMU6y6qgWGs7VaGIWmIIug9GR0cr6o8uiLZMMeq5G-vA8F5fG2NE"
     }
    ],
-   "at": "2026-12-21 03:31",
+   "mark": "up",
+   "d": 3,
    "sec": "스포츠",
    "sec2": []
-  }
- ],
- "hits": {},
- "updated": "2026-12-21 03:46",
- "source": {
-  "t": "구글 트렌드 한국 급상승 검색어",
-  "u": "https://trends.google.co.kr/trending?geo=KR"
- },
- "items": [
+  },
   {
    "kw": "숲",
    "traffic": "500+",
@@ -28225,8 +28253,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7ZRxJfsMFErn4A5XzuwXBVzlA3YA_BbII31fWpL6gZvCEhoNs4Z5QzwYVrRc"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28253,8 +28281,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWLWhTyJdyd2JVODnVqAINkhFDcTVjl7DWVw-a5P6a7VrxapBsuyAqGrcVux0"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28262,7 +28290,7 @@
   },
   {
    "kw": "아스널 대 맨유",
-   "traffic": "20000+",
+   "traffic": "",
    "news": [
     {
      "t": "\"맨유가 강등당할 것 같냐고? NO\" 19위 추락한 라이벌 감싼 아르테타...\"내 눈에도, 코치들 눈에도 보였다\"",
@@ -28283,36 +28311,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQZBfib05xYXTSwEAdLo0MfFN-x9ibIYmhf_3V68Szl4xCi68pwj-HqQFxyQQ"
     }
    ],
-   "mark": "up",
-   "d": 1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "맨유",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9-12jlbABin9hEhXlhPku6TXFKcp9iLRl2EdYJqcJmUwLE1Pmr-FZb-UlMrI"
-    },
-    {
-     "t": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강등 걱정하는데, 리즈는 PL 5위!",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102579",
-     "s": "포포투",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVDRdw2HJEMU6y6qgWGs7VaGIWmIIug9GR0cr6o8uiLZMMeq5G-vA8F5fG2NE"
-    },
-    {
-     "t": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuczZsvKRhWNs4htHzsSwiOLEZkjkMEGCUjvReLzvT4VvxY5_QSs0cqyePhVw"
-    }
-   ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
