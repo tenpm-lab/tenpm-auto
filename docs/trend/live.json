@@ -946,7 +946,7 @@
   {
    "kw": "나는 solo, 그 후 사랑은 계속된다",
    "first": "08:31",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -974,7 +974,7 @@
   {
    "kw": "오현규",
    "first": "08:45",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -1002,7 +1002,7 @@
   {
    "kw": "신진서",
    "first": "08:45",
-   "last": "09:01",
+   "last": "09:16",
    "best": 2,
    "news": [
     {
@@ -1030,7 +1030,7 @@
   {
    "kw": "롯데백화점",
    "first": "08:45",
-   "last": "09:01",
+   "last": "09:16",
    "best": 3,
    "news": [
     {
@@ -1060,7 +1060,7 @@
   {
    "kw": "크리스티아누 호날두",
    "first": "08:45",
-   "last": "09:01",
+   "last": "09:16",
    "best": 5,
    "news": [
     {
@@ -1118,7 +1118,7 @@
   {
    "kw": "키움증권",
    "first": "09:01",
-   "last": "09:01",
+   "last": "09:16",
    "best": 7,
    "news": [
     {
@@ -1142,61 +1142,67 @@
    ],
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "조선민주주의인민공화국",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "북한, 벨라루스와 우호 조약 비준…김정은, 직접 서명",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743218",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEDKnIbbDpeKuR9lsPtJxUPjuEgOeJvUCbDAn2AEiTLwds-TlbkD23mzbByT8"
+    },
+    {
+     "t": "北 벨라루스 우호조약 비준…친러 연대·군사교류 확대 수순",
+     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/19/6HJ52UGRVRBTXLZFYHHVV5BEHI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNWzlGbKwjYku431Apyh5n4R0oDz90ciVnCDd-jdyCpmV4zW4hw0zQS_9VlSA"
+    },
+    {
+     "t": "벨라루스 대통령 \"北 군사 경험 관심…방위기술 공유 희망\"",
+     "u": "https://www.yna.co.kr/view/AKR20261216001100108",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4qFbipfYS1nPZ2jAnBhyjcxtL4vxLNpOzo6xJ4ydv_FkVEgLYX0RJmFnKTW0"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "용인시",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근성 확보 요청",
+     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=726184",
+     "s": "뉴스타운",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOz3oZQCXzj0XdkWvFry3iOZGJbTUMF7EOS02t2K_9q8nLIxr-1_KWhjeoFao"
+    },
+    {
+     "t": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
+     "u": "https://www.etnews.com/20261218000467",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnbTOOOl_3bFDrMyo-FpS41psPKylq63diKsK0_GATlZY8NT_PR3jtAgk3IU"
+    },
+    {
+     "t": "용인시, 경강선 연장 ‘신규사업 반영’ 총력.. JTX와 연계 추진",
+     "u": "https://sports.donga.com/region/article/all/20261219/135229593/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcl5qA9D0Y8kSTFHh3miIS6JNvIK90OKmK3tHvcRXIRrtvQxizvtjrEl8gZOs"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "why": {
-  "해병대": {
-   "why": "해병대가 서북도서에 식량과 의약품 등을 무인 수송하는 드론 택배를 띄운대요.",
-   "topic": "해병대 서북도서 드론 수송",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "IT"
-   ],
-   "img": "https://i3n.news1.kr/system/photos/2026/10/22/8172775/high.jpg",
-   "imgs": "뉴스1",
-   "imgu": "https://www.news1.kr/diplomacy/defense-diplomacy/6386463",
-   "story": "해병대가 서북도서에 식량과 의약품 등을 무인 수송하는 드론 택배를 띄운대요. 총 7억 원을 투입해 주둔 장병들에게 물품을 배송하는 방안을 추진한대요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQU3Yy6b2zG_a3QOdGpHYT7RU9dmNZcja83uira72x8hhfVsczBD_8m1cDySUE"
-  },
-  "gc녹십자": {
-   "why": "직원에게 상습적인 폭언과 욕설을 했다는 논란이 불거졌대요.",
-   "topic": "GC녹십자엠에스 대표 직무정지",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4449510_363471_362_v150.jpg",
-   "imgs": "연합인포맥스",
-   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449510",
-   "story": "김연근 GC녹십자MS 대표가 직원들에게 상습적인 폭언과 욕설을 했다는 의혹이 제기됐어요. 회사 측은 녹취 유출 당일 긴급 이사회를 열고 김 대표의 직무를 정지했어요. 그룹 차원에서 객관적인 진상 조사가 진행될 예정이에요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYRXQZccZ4fakE248HzE_EUZQ1h5ewpPSG7xr__LwvzmsUhPsz-B75xUUDmoM"
-  },
-  "국방부": {
-   "why": "이두희 국방차관이 스페인 국방장관을 접견하고 국방협력 확대를 논의했대요.",
-   "topic": "이두희 스페인 국방장관 접견",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/14/AKR20261214155800504_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261214155800504",
-   "story": "이두희 국방차관이 스페인 국방장관을 접견하고 국방협력 확대를 논의했대요. 14일 서울 국방부에서 로블레스 페르난데스 장관을 만나 양국의 국방 교류를 평가했어요. 앞으로 군사교육과 국제 안보 협력을 이어갈 예정이에요.",
-   "sd": "2026-12-15",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQcsxN36mFjLeH3OL1gsBJT2FSzFGc-Tw8fw64yzm7Qf5TICRaAEHRU0xsCAU"
-  },
   "청담동": {
    "why": "오토바이와 택배 차량 출입을 막고 감시 초소까지 설치했대요.",
    "topic": "청담동 아파트 택배 갈등",
@@ -18439,64 +18445,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzkHFjQA9zWv9uvF4MILr0_IW3t5gZmeTgLvkztXHfIhWr8QBqtJd0IxvT4NY"
   },
-  "키움증권": {
-   "why": "1주당 1만 8천 원의 현금배당과 224억 원 규모의 자사주를 매입한대요.",
-   "topic": "키움증권 현금배당 및 자사주 매입",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://nimage.newsway.co.kr/photo/2026/03/09/20260309000103_1200.jpg",
-   "imgs": "뉴스웨이",
-   "imgu": "https://www.newsway.co.kr/news/view?ud=2026121814463993489",
-   "story": "키움증권이 1주당 1만 8천 원의 현금배당과 224억 원 규모의 자사주 매입을 한대요. 이번 배당 확대와 자사주 취득은 임직원 주식 보상 재원 마련 등에 활용된다고 해요. 김익래 전 다우키움그룹 회장 일가도 460억대 배당을 챙길 것으로 보여요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMDv5ZVO9ocTSSAZvif5i-D8JpcTa_rSha3dW6lwyNa40_0Zcxa8UThG_quj4"
-  },
-  "크리스티아누 호날두": {
-   "why": "호날두가 경기장 안내요원의 외모를 조롱했다는 논란이 일었대요.",
-   "topic": "호날두 안내요원 외모 조롱 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium pitch"
-   },
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1218/202612181540330612_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_ln/0134_202612181540330612",
-   "story": "크리스티아누 호날두가 경기장 안내요원의 외모를 조롱했다는 논란에 휩싸였대요. 영국 매체 미러는 호날두가 사우디아라비아 프로리그 경기를 앞두고 젊은 진행 요원과 인사를 나눈 직후 작고 뚱뚱하다고 말하며 웃었다고 보도했어요. 이 행동으로 호날두는 현재 거센 비판을 받고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5080/7388204652_399c5d48e7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c27fcab3-7709-48cb-8457-40c8ba9b687b/thumb/?format=json",
-    "by": "radimersky",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35811712@N07/7388204652"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmVOmRedrc23adBCWNp8x9JtLoDyqnCGwgpcq6lyBW30GiGgY27w1uR2e_MAg"
-  },
   "엔비디아": {
    "why": "후임 부재 우려로 젠슨 황의 복귀가 어쩔 수 없었다고 밝혔대요.",
    "topic": "엔비디아 이사회 젠슨 황 복귀",
@@ -18527,28 +18475,6 @@
     "src": "https://stocksnap.io/photo/computer-chip-IOZ1RNUBRY"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvwlzOPD8PSv41xh5lYBjvamn3qH3IMwT-afuWfH0HHSO1lgm07FB9ivR3_6k"
-  },
-  "신진서": {
-   "why": "신진서가 15년 만에 명인전 2연패를 달성하고 통산 5회 우승에 도전한다고 밝혔대요.",
-   "topic": "신진서 명인전 2연패 달성",
-   "tag": "",
-   "by": "AI",
-   "ev": "우승",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "badgo game board"
-   },
-   "img": "https://newsimg.hankookilbo.com/2026/12/15/a53c0d93-cfcd-4610-ac83-c6924e706989.jpg",
-   "imgs": "한국일보",
-   "imgu": "https://www.hankookilbo.com/news/article/A2026121404310005163",
-   "story": "세계 최강 프로기사 신진서 9단이 세계기선전 본선 32강에서 강유택 9단을 꺾고 순항했어요. 16강에 안착하며 한국 기사 8명이 생존해 절반을 차지했대요. 다가오는 16강전에서 안성준과의 맞대결을 앞두고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFdwE8A69QEbai_07LIIe0ocsLKLIh08Lq06lYhPr72qdEgWM1o8m08n_EGxQ"
   },
   "도로": {
    "why": "용인에서 광주로 가는 고속화도로가 민간투자심의를 통과했대요.",
@@ -18581,59 +18507,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxJ4XwXjSo-eKB2suFpK1M-A-Dpgn6Sb5haSR4U8TcKfWN9JUhPnLmpgs6QCc"
   },
-  "오현규": {
-   "why": "교체투입된 지 9분 만에 2골을 터뜨리며 강렬한 에너지를 보여줬대요.",
-   "topic": "오현규 교체투입 9분 만에 멀티골",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "img": "https://assets.goal.com/images/v3/blt4d889dd385f5304f/crop/MM5DGOJYGI5DEMRUGA5G433XMU5DAORSGA4A====/GettyImages-2308654942%20(1).jpg",
-   "imgs": "Goal.com",
-   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%A6%E1%84%89%E1%85%B5%E1%86%A8%E1%84%90%E1%85%A1%E1%84%89%E1%85%B5-%E1%84%8E%E1%85%A9%E1%84%87%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC--%E1%84%85%E1%85%A6%E1%84%87%E1%85%A5%E1%84%8F%E1%85%AE%E1%84%8C%E1%85%A6%E1%86%AB%E1%84%8B%E1%85%A6-0-4-%E1%84%83%E1%85%A2%E1%84%91%E1%85%A2%E2%86%92%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A1%E1%84%92%E1%85%A9%E1%84%87%E1%85%B5%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5-%E1%84%90%E1%85%B3%E1%84%85%E1%85%A9%E1%84%89%E1%85%A1%E1%84%85%E1%85%B3%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%87%E1%85%AE%E1%84%89%E1%85%A1%E1%86%BC-out/bltb3eb43c85e8e8591",
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQum-4Y-V8M-DWTu97I7NEmRYtLGMKJlQUyNN4RN66lFvulzwmzmzwwCKOBzNc",
-   "iqt": 1,
-   "story": "베식타스에서 활약 중인 오현규가 제한적인 출전 시간에도 폭발적인 득점력을 보여주고 있어요. 주전 경쟁에서 밀린 상황에서도 동료를 향해 칭찬을 아끼지 않는 인품으로 현지 매체의 극찬을 받았대요. 앞으로 유럽 구단들의 영입 관심 속에서 어떤 행보를 보일지 주목돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "iq": {
-    "t": "person",
-    "q": "오현규"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Oh_Hyeon-gyu_BJK.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Oh_Hyeon-gyu_BJK.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "두쫀쿠뉴스",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Oh_Hyeon-gyu_BJK.jpeg"
-   }
-  },
-  "롯데백화점": {
-   "why": "서울보훈청 등과 저소득 고령 유공자에 구강건강용품을 지원했대요.",
-   "topic": "롯데백화점 보훈가정 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "oral health kit"
-   },
-   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218046500030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218046500030",
-   "story": "롯데백화점이 서울지방보훈청 및 스마일재단과 함께 고령 보훈 가정을 위한 구강건강 증진 용품 전달식을 열었어요. 4,000만 원 상당의 칫솔과 치약 등 물품을 저소득·고령 국가유공자 645가구에 지원했대요. 앞으로도 다양한 사회공헌 활동을 지속할 예정이에요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtM1xnaqUdmUcr3IdbnJAx4jpcH-SVGbU9b-6xPGF2PNobxKcHvYtJH3e8Oe4"
-  },
   "유럽 의회": {
    "why": "EU 회원국이 한국산 자동차 부품의 EU산 인정 여부 결정을 미뤘대요.",
    "topic": "EU 한국산 자동차부품 인정 연기",
@@ -18663,6 +18536,139 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQflWZeBo8PaZl2Ws4zkt1Wjzr9oDQQ34dA7nsQ51-3r7SMVQ9sI8-wiW_O_eU"
   },
+  "오현규": {
+   "why": "교체투입된 지 9분 만에 2골을 터뜨리며 강렬한 에너지를 보여줬대요.",
+   "topic": "오현규 교체투입 9분 만에 멀티골",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "img": "https://assets.goal.com/images/v3/blt4d889dd385f5304f/crop/MM5DGOJYGI5DEMRUGA5G433XMU5DAORSGA4A====/GettyImages-2308654942%20(1).jpg",
+   "imgs": "Goal.com",
+   "imgu": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%A9%E1%84%92%E1%85%A7%E1%86%AB%E1%84%80%E1%85%B2%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%A6%E1%84%89%E1%85%B5%E1%86%A8%E1%84%90%E1%85%A1%E1%84%89%E1%85%B5-%E1%84%8E%E1%85%A9%E1%84%87%E1%85%B5%E1%84%89%E1%85%A1%E1%86%BC--%E1%84%85%E1%85%A6%E1%84%87%E1%85%A5%E1%84%8F%E1%85%AE%E1%84%8C%E1%85%A6%E1%86%AB%E1%84%8B%E1%85%A6-0-4-%E1%84%83%E1%85%A2%E1%84%91%E1%85%A2%E2%86%92%E1%84%87%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A1%E1%84%92%E1%85%A9%E1%84%87%E1%85%B5%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%A5-%E1%84%90%E1%85%B3%E1%84%85%E1%85%A9%E1%84%89%E1%85%A1%E1%84%85%E1%85%B3%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%87%E1%85%AE%E1%84%89%E1%85%A1%E1%86%BC-out/bltb3eb43c85e8e8591",
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQum-4Y-V8M-DWTu97I7NEmRYtLGMKJlQUyNN4RN66lFvulzwmzmzwwCKOBzNc",
+   "iqt": 1,
+   "story": "베식타스에서 활약 중인 오현규가 제한적인 출전 시간에도 폭발적인 득점력을 보여주고 있어요. 주전 경쟁에서 밀린 상황에서도 동료를 향해 칭찬을 아끼지 않는 인품으로 현지 매체의 극찬을 받았대요. 앞으로 유럽 구단들의 영입 관심 속에서 어떤 행보를 보일지 주목돼요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "iq": {
+    "t": "person",
+    "q": "오현규"
+   },
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Oh_Hyeon-gyu_BJK.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Oh_Hyeon-gyu_BJK.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "두쫀쿠뉴스",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Oh_Hyeon-gyu_BJK.jpeg"
+   }
+  },
+  "신진서": {
+   "why": "신진서가 15년 만에 명인전 2연패를 달성하고 통산 5회 우승에 도전한다고 밝혔대요.",
+   "topic": "신진서 명인전 2연패 달성",
+   "tag": "",
+   "by": "AI",
+   "ev": "우승",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "badgo game board"
+   },
+   "img": "https://newsimg.hankookilbo.com/2026/12/15/a53c0d93-cfcd-4610-ac83-c6924e706989.jpg",
+   "imgs": "한국일보",
+   "imgu": "https://www.hankookilbo.com/news/article/A2026121404310005163",
+   "story": "세계 최강 프로기사 신진서 9단이 세계기선전 본선 32강에서 강유택 9단을 꺾고 순항했어요. 16강에 안착하며 한국 기사 8명이 생존해 절반을 차지했대요. 다가오는 16강전에서 안성준과의 맞대결을 앞두고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFdwE8A69QEbai_07LIIe0ocsLKLIh08Lq06lYhPr72qdEgWM1o8m08n_EGxQ"
+  },
+  "조선민주주의인민공화국": {
+   "why": "북한이 벨라루스와의 우호 조약을 비준하고 군사교류 확대를 추진하고 있대요.",
+   "topic": "북한 벨라루스 우호조약 비준",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "state treaty handshake"
+   },
+   "img": "https://www.chosun.com/resizer/v2/X7TMPZMNMVIEXNJ53UEJC2D42A.jpg?auth=96f587f1b32da42669146f89e3cf92e55fda35f1994867ae6ad54963d9ee479a&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/diplomacy-defense/2026/12/19/6HJ52UGRVRBTXLZFYHHVV5BEHI/",
+   "story": "북한이 벨라루스와 체결한 우호 조약을 비준하고 군사교류 확대를 추진하고 있대요. 김정은은 직접 서명하며 친러 연대와 방위기술 공유에 나섰어요. 한편 북한 외무성은 유엔총회 북한인권결의안을 규탄하며 국가존엄을 침해했다고 주장했어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1338/1022730487_cd4264d938_b.jpg",
+    "s": "https://api.openverse.org/v1/images/48f47773-d993-46bb-9d7c-7aefd0936cdd/thumb/?format=json",
+    "by": "Ken Lund",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/75683070@N00/1022730487"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEDKnIbbDpeKuR9lsPtJxUPjuEgOeJvUCbDAn2AEiTLwds-TlbkD23mzbByT8"
+  },
+  "키움증권": {
+   "why": "1주당 1만 8천 원의 현금배당과 224억 원 규모의 자사주를 매입한대요.",
+   "topic": "키움증권 현금배당 및 자사주 매입",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://nimage.newsway.co.kr/photo/2026/03/09/20260309000103_1200.jpg",
+   "imgs": "뉴스웨이",
+   "imgu": "https://www.newsway.co.kr/news/view?ud=2026121814463993489",
+   "story": "키움증권이 1주당 1만 8천 원의 현금배당과 224억 원 규모의 자사주 매입을 한대요. 이번 배당 확대와 자사주 취득은 임직원 주식 보상 재원 마련 등에 활용된다고 해요. 김익래 전 다우키움그룹 회장 일가도 460억대 배당을 챙길 것으로 보여요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMDv5ZVO9ocTSSAZvif5i-D8JpcTa_rSha3dW6lwyNa40_0Zcxa8UThG_quj4"
+  },
+  "롯데백화점": {
+   "why": "서울보훈청 등과 저소득 고령 유공자에 구강건강용품을 지원했대요.",
+   "topic": "롯데백화점 보훈가정 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "oral health kit"
+   },
+   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218046500030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261218046500030",
+   "story": "롯데백화점이 서울지방보훈청 및 스마일재단과 함께 고령 보훈 가정을 위한 구강건강 증진 용품 전달식을 열었어요. 4,000만 원 상당의 칫솔과 치약 등 물품을 저소득·고령 국가유공자 645가구에 지원했대요. 앞으로도 다양한 사회공헌 활동을 지속할 예정이에요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtM1xnaqUdmUcr3IdbnJAx4jpcH-SVGbU9b-6xPGF2PNobxKcHvYtJH3e8Oe4"
+  },
   "나는 solo, 그 후 사랑은 계속된다": {
    "why": "결별 후 새로운 원픽으로 장미를 꼽았대요.",
    "topic": "나솔사계 20기 영호 장미",
@@ -18691,6 +18697,66 @@
     "src": "https://www.flickr.com/photos/44124348109@N01/6443299725"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN-d1qkxcBnzwfUF-1cYXV-xwcfYa42xBIgwasHzpjO5P19cCsGc0vtCXmtdQ"
+  },
+  "크리스티아누 호날두": {
+   "why": "호날두가 경기장 안내요원의 외모를 조롱했다는 논란이 일었대요.",
+   "topic": "호날두 안내요원 외모 조롱 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium pitch"
+   },
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1218/202612181540330612_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_ln/0134_202612181540330612",
+   "story": "크리스티아누 호날두가 경기장 안내요원의 외모를 조롱했다는 논란에 휩싸였대요. 영국 매체 미러는 호날두가 사우디아라비아 프로리그 경기를 앞두고 젊은 진행 요원과 인사를 나눈 직후 작고 뚱뚱하다고 말하며 웃었다고 보도했어요. 이 행동으로 호날두는 현재 거센 비판을 받고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5080/7388204652_399c5d48e7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c27fcab3-7709-48cb-8457-40c8ba9b687b/thumb/?format=json",
+    "by": "radimersky",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35811712@N07/7388204652"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmVOmRedrc23adBCWNp8x9JtLoDyqnCGwgpcq6lyBW30GiGgY27w1uR2e_MAg"
+  },
+  "용인시": {
+   "why": "용인시가 경강선 연장 사업의 국가철도망 신규사업 반영을 촉구하고 있대요.",
+   "topic": "용인 경강선 연장 추진",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "railway station platform"
+   },
+   "img": "https://cdn.newstown.co.kr/news/thumbnail/202612/726184_683097_1619_v150.jpg",
+   "imgs": "뉴스타운",
+   "imgu": "https://www.newstown.co.kr/news/articleView.html?idxno=726184",
+   "story": "용인시가 경강선 연장 사업의 국가철도망 신규사업 반영을 거듭 촉구하고 있대요. 이상일 시장은 반도체 국가산단 등 여건 변화에 따라 사업 지연에 대비해야 한다는 입장을 밝혔어요. 경강선 연장과 중부권광역급행철도를 병행 추진하며 철도 접근성 확보에 총력을 기울이고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_station_platforms_-_Rahim_Yar_Khan_railway_station.jpg",
+    "s": "https://api.openverse.org/v1/images/7dcca69a-5640-4323-909b-4c46f7bb7f72/thumb/?format=json",
+    "by": "Safeer Ahmad",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=43854865"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOz3oZQCXzj0XdkWvFry3iOZGJbTUMF7EOS02t2K_9q8nLIxr-1_KWhjeoFao"
   }
  },
  "recent": [
@@ -19501,32 +19567,6 @@
    "sec2": [
     "IT"
    ]
-  },
-  {
-   "kw": "경찰관",
-   "news": [
-    {
-     "t": "\"최선 다하다 지치면 무슨 소용\"…27년 차 경찰관의 현장 리더십 [fn이사람]",
-     "u": "https://www.fnnews.com/news/202612161505018383",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-UDXokH6olR7TBS0JuHic54wVfo4UQtosxcTHsT9CPbGPY9SkBjEqInrB304"
-    },
-    {
-     "t": "[fn이사람] \"상인들 애로 듣고 범죄예방 힘써… 1등 순찰관서 비결이죠\"",
-     "u": "https://www.fnnews.com/news/202612161835529742",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS27ycXilvC7nO6jPeTwV0FX5skw1A2pAuOCy-aXM7jqdcQTAMLDI3eXpxINJI"
-    },
-    {
-     "t": "[랭킹뉴스] 취객 잡던 경찰, 가발이 '훌러덩'…지켜보던 시민이 다가가더니",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892634",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFpUuLQfHEWRQtjj7fy0nw3ip42PV3FMkhVO3S8PFe58pT6q0owB9-fSwxm4o"
-    }
-   ],
-   "at": "2026-12-17 09:01",
-   "sec": "사회",
-   "sec2": []
   },
   {
    "kw": "수성구",
@@ -20723,7 +20763,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8tBVPUncpcZsK-Nxu3-Dbjz-mL7FPee2lVro1LDw0nZv_hoWu1A0GJialUxA"
     }
    ],
-   "at": "2026-12-20 09:01",
+   "at": "2026-12-20 09:16",
    "sec": "사회",
    "sec2": []
   },
@@ -28943,7 +28983,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZtdjvJwlmRw0zPuwqx10Pmc4bMXvV4muU7w4NZbyoczeWE1dniU-Y2nJZpmg"
     }
    ],
-   "at": "2026-12-20 09:01",
+   "at": "2026-12-20 09:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28969,7 +29009,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_kTEVNfDjrpz9PJReHhRwpv9fCgNFaeg_J5WEpPM26iagiBwuLU6yxtKToco"
     }
    ],
-   "at": "2026-12-20 09:01",
+   "at": "2026-12-20 09:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28995,7 +29035,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7LtBs2CJQQPHyTtfczM5dpqMWeIqtvkZv9SBgfxVilaE2bfYeBLPkuaytZXk"
     }
    ],
-   "at": "2026-12-20 09:01",
+   "at": "2026-12-20 09:16",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -29023,7 +29063,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_lJUcK-dSLhaRA4h9vcRDPVW6ajaOyFmWQzTAOzeaoQwzPhnuY43ABJWctjw"
     }
    ],
-   "at": "2026-12-20 09:01",
+   "at": "2026-12-20 09:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29077,18 +29117,130 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyb_ypJI56bHnj8bNngoVDZWQtaqICqP9yYueEnljsKJcodR8FgbWRZ6fg0u4"
     }
    ],
-   "at": "2026-12-20 09:01",
+   "at": "2026-12-20 09:16",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "조선민주주의인민공화국",
+   "news": [
+    {
+     "t": "북한, 벨라루스와 우호 조약 비준…김정은, 직접 서명",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743218",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEDKnIbbDpeKuR9lsPtJxUPjuEgOeJvUCbDAn2AEiTLwds-TlbkD23mzbByT8"
+    },
+    {
+     "t": "北 벨라루스 우호조약 비준…친러 연대·군사교류 확대 수순",
+     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/19/6HJ52UGRVRBTXLZFYHHVV5BEHI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNWzlGbKwjYku431Apyh5n4R0oDz90ciVnCDd-jdyCpmV4zW4hw0zQS_9VlSA"
+    },
+    {
+     "t": "벨라루스 대통령 \"北 군사 경험 관심…방위기술 공유 희망\"",
+     "u": "https://www.yna.co.kr/view/AKR20261216001100108",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4qFbipfYS1nPZ2jAnBhyjcxtL4vxLNpOzo6xJ4ydv_FkVEgLYX0RJmFnKTW0"
+    }
+   ],
+   "at": "2026-12-20 09:16",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "용인시",
+   "news": [
+    {
+     "t": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근성 확보 요청",
+     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=726184",
+     "s": "뉴스타운",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOz3oZQCXzj0XdkWvFry3iOZGJbTUMF7EOS02t2K_9q8nLIxr-1_KWhjeoFao"
+    },
+    {
+     "t": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
+     "u": "https://www.etnews.com/20261218000467",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnbTOOOl_3bFDrMyo-FpS41psPKylq63diKsK0_GATlZY8NT_PR3jtAgk3IU"
+    },
+    {
+     "t": "용인시, 경강선 연장 ‘신규사업 반영’ 총력.. JTX와 연계 추진",
+     "u": "https://sports.donga.com/region/article/all/20261219/135229593/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcl5qA9D0Y8kSTFHh3miIS6JNvIK90OKmK3tHvcRXIRrtvQxizvtjrEl8gZOs"
+    }
+   ],
+   "at": "2026-12-20 09:16",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-20 09:01",
+ "updated": "2026-12-20 09:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "조선민주주의인민공화국",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "북한, 벨라루스와 우호 조약 비준…김정은, 직접 서명",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743218",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEDKnIbbDpeKuR9lsPtJxUPjuEgOeJvUCbDAn2AEiTLwds-TlbkD23mzbByT8"
+    },
+    {
+     "t": "北 벨라루스 우호조약 비준…친러 연대·군사교류 확대 수순",
+     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/19/6HJ52UGRVRBTXLZFYHHVV5BEHI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNWzlGbKwjYku431Apyh5n4R0oDz90ciVnCDd-jdyCpmV4zW4hw0zQS_9VlSA"
+    },
+    {
+     "t": "벨라루스 대통령 \"北 군사 경험 관심…방위기술 공유 희망\"",
+     "u": "https://www.yna.co.kr/view/AKR20261216001100108",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4qFbipfYS1nPZ2jAnBhyjcxtL4vxLNpOzo6xJ4ydv_FkVEgLYX0RJmFnKTW0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "용인시",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[김병철 시선⑭] 용인 경강선 연장·JTX 병행 추진…국가산단 철도 접근성 확보 요청",
+     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=726184",
+     "s": "뉴스타운",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOz3oZQCXzj0XdkWvFry3iOZGJbTUMF7EOS02t2K_9q8nLIxr-1_KWhjeoFao"
+    },
+    {
+     "t": "이상일 용인시장, '경강선 연장' 국가철도망 신규사업 반영 재차 촉구",
+     "u": "https://www.etnews.com/20261218000467",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdnbTOOOl_3bFDrMyo-FpS41psPKylq63diKsK0_GATlZY8NT_PR3jtAgk3IU"
+    },
+    {
+     "t": "용인시, 경강선 연장 ‘신규사업 반영’ 총력.. JTX와 연계 추진",
+     "u": "https://sports.donga.com/region/article/all/20261219/135229593/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcl5qA9D0Y8kSTFHh3miIS6JNvIK90OKmK3tHvcRXIRrtvQxizvtjrEl8gZOs"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "오현규",
    "traffic": "500+",
@@ -29112,8 +29264,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_kTEVNfDjrpz9PJReHhRwpv9fCgNFaeg_J5WEpPM26iagiBwuLU6yxtKToco"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29140,8 +29292,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8tBVPUncpcZsK-Nxu3-Dbjz-mL7FPee2lVro1LDw0nZv_hoWu1A0GJialUxA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -29168,8 +29320,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7LtBs2CJQQPHyTtfczM5dpqMWeIqtvkZv9SBgfxVilaE2bfYeBLPkuaytZXk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -29177,7 +29329,7 @@
   },
   {
    "kw": "나는 solo, 그 후 사랑은 계속된다",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "‘나솔 20기’ 정숙, ‘뽀뽀남’ 영호 출연에 “몇 년째 사골 끓여 먹어” 제작진 저격",
@@ -29198,8 +29350,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZtdjvJwlmRw0zPuwqx10Pmc4bMXvV4muU7w4NZbyoczeWE1dniU-Y2nJZpmg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -29226,40 +29378,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_lJUcK-dSLhaRA4h9vcRDPVW6ajaOyFmWQzTAOzeaoQwzPhnuY43ABJWctjw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "도로",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "충청권 광역급행철도 CTX ‘속도’…민간투자대상사업 지정",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742951",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxJ4XwXjSo-eKB2suFpK1M-A-Dpgn6Sb5haSR4U8TcKfWN9JUhPnLmpgs6QCc"
-    },
-    {
-     "t": "위례과천선, 양재서 압구정·문정 두 축…충청권 광역급행철도도 민자 심의 통과",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853308",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZKRfi4fVeYbdYZ0zJwqFkDWWbQdlMPw-Wscz8tt1D8ZxjWNATpl4N4RCLqlM"
-    },
-    {
-     "t": "‘용인~광주 고속화도로’ 민간투자심의통과...전국 첫 도민펀드 민자도로",
-     "u": "https://www.kyeonggi.com/article/20261218580285",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_ywv_QKnpLtdNQYbC1x39n8kbtt290L8Jh99ZJ0KTv0bzr5Eyzhe4VUwJdMk"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "키움증권",
@@ -29284,14 +29406,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyb_ypJI56bHnj8bNngoVDZWQtaqICqP9yYueEnljsKJcodR8FgbWRZ6fg0u4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "엔비디아",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
@@ -29321,7 +29443,7 @@
   },
   {
    "kw": "유럽 의회",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 미뤄…협상 교착",
@@ -29345,34 +29467,6 @@
    "mark": "down",
    "d": -1,
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "김혜윤",
-   "traffic": "",
-   "news": [
-    {
-     "t": "굿파트너2 : 박해진, 날 선 질문으로 ‘증인’ 이노아 압박하며 유리하게 끌고 가는 재판",
-     "u": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485125769?div=live_end",
-     "s": "programs.sbs.co.kr",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzkHFjQA9zWv9uvF4MILr0_IW3t5gZmeTgLvkztXHfIhWr8QBqtJd0IxvT4NY"
-    },
-    {
-     "t": "'굿파트너2' 장나라, '결혼 무효' 인용 권해효와 악연 되풀이...시청률 하락 14.2%[종합]",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/19/2026121907437210459",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9JGSgQNsEKDBakWQNVMrqnZxmAu1p-_bk5_n3CBRkhjx6kgrksUoh9VSPgJc"
-    },
-    {
-     "t": "‘굿파트너’ 장나라, ‘SBS 연기대상’ 상 받나…최고시청률 17.9%[美친시청률]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/20/MU2WIZJZMU4TKMZUMVQTONJTGQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXGsk5cTPVakMe0nZZG5WjXmv8Pa9Z_u7tiKNHl8apACQ0-ebm9IbMEEtFHxA"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
    "sec2": []
   }
  ]
