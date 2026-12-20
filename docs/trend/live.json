@@ -2544,7 +2544,7 @@
   {
    "kw": "kbo 리그",
    "first": "17:01",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2572,7 +2572,7 @@
   {
    "kw": "비트코인",
    "first": "17:16",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2600,7 +2600,7 @@
   {
    "kw": "추방",
    "first": "17:16",
-   "last": "18:56",
+   "last": "19:01",
    "best": 2,
    "news": [
     {
@@ -2628,7 +2628,7 @@
   {
    "kw": "고양 소노 대 서울 sk",
    "first": "17:46",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2656,7 +2656,7 @@
   {
    "kw": "공공기관",
    "first": "18:16",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2666,10 +2666,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Od5beaebJL6Tx7vCd_7SH33ofMCQoJpdtK9A4dsSghwKlI1mrbqP_F7Gg20"
     },
     {
-     "t": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
-     "u": "https://stock.mk.co.kr/news/view/1220744",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnOUOkUqzgsBgedqDP8XAR1TOFOSYK_Ik1Bdf_WPBfH5eEyRCholIct6JIwQs"
+     "t": "[만화경] 한국은행의 피란",
+     "u": "https://www.sedaily.com/article/20128973",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCx1MzhmRo_WhHudVgxL8e6JRjsYtmLH3JiusradDmKKD3bBig--nanQ0NaCs"
     },
     {
      "t": "李 이어 靑비서실장도 ‘한은’ 경고…“공공기관 이전 흔들림 없다”",
@@ -2686,7 +2686,7 @@
   {
    "kw": "배두나",
    "first": "18:31",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2714,7 +2714,7 @@
   {
    "kw": "함서희",
    "first": "18:47",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2736,7 +2736,7 @@
   {
    "kw": "대한민국 국회",
    "first": "18:56",
-   "last": "18:56",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -20245,6 +20245,28 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq2fSvN7uvsRcdg8W8ZSApncUByGI7xi2jjPLJHwifp8WAH3nmfYf-MUn4w8"
   },
+  "비트코인": {
+   "why": "미실현 손실이 538조원에 달해 투자자들의 손실이 커졌대요.",
+   "topic": "비트코인 투자자 미실현 손실",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bitcoin crash chart"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/rcv.YNA.20261208.PYH2026120809240001300_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11639873",
+   "story": "최근 비트코인 가격이 하락하면서 투자자들의 미실현 손실이 538조원을 넘었어요. 보안 우려와 긴축 기조가 겹치면서 투자 심리가 위축됐기 때문이래요. 앞으로 다가올 크리스마스와 연말 시장 흐름에 관심이 쏠려요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg6Lj6eQX3oJCm-aP50s21wne8rn9EwYOq-xHlR-X4eBxfuYlnkuXL5c4pgMU",
+   "ft": 1
+  },
   "공공기관": {
    "why": "정부가 오는 23일 공공기관 2차 지방이전 계획을 발표할 예정이래요.",
    "topic": "공공기관 2차 지방이전 계획",
@@ -20275,59 +20297,6 @@
    "story": "정부가 오는 23일 제2차 공공기관 지방 이전 계획 발표를 앞두고 있어요. 임광현 대통령비서실장은 한국은행의 지방 이전 반발과 관련해 대의에 동참해 주기를 바란다고 밝혔어요. 이번 발표를 앞두고 지역별 유치 경쟁과 갈등 조짐도 나타나고 있어요.",
    "sd": "2026-12-20",
    "st": 0
-  },
-  "비트코인": {
-   "why": "미실현 손실이 538조원에 달해 투자자들의 손실이 커졌대요.",
-   "topic": "비트코인 투자자 미실현 손실",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bitcoin crash chart"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/19/rcv.YNA.20261208.PYH2026120809240001300_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11639873",
-   "story": "최근 비트코인 가격이 하락하면서 투자자들의 미실현 손실이 538조원을 넘었어요. 보안 우려와 긴축 기조가 겹치면서 투자 심리가 위축됐기 때문이래요. 앞으로 다가올 크리스마스와 연말 시장 흐름에 관심이 쏠려요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg6Lj6eQX3oJCm-aP50s21wne8rn9EwYOq-xHlR-X4eBxfuYlnkuXL5c4pgMU",
-   "ft": 1
-  },
-  "대한민국 국회": {
-   "why": "트럼프의 주한미군 철수 압박과 북미 회담 재개 가능성이 언급됐대요.",
-   "topic": "대한민국 국회 트럼프 미군 철수",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly building seoul"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122013552585565_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/world/2026/12/20/2026122013552585565",
-   "story": "이재명 대통령과 도널드 트럼프 미국 대통령이 한미정상회담을 진행했어요. 트럼프 대통령은 주한미군 철수 압박과 함께 북미 회담 가능성을 언급했어요. 이번 회담을 두고 삼성의 1330억달러 투자와 무역적자 해소 등 다양한 평가가 나오고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korea-Seoul-Yeouido-National_Assembly_Building-06.jpg",
-    "s": "https://api.openverse.org/v1/images/56ff01e8-cc79-4968-9e42-1a80ee1355c9/thumb/?format=json",
-    "by": "Alain Seguin at Flickr, from Ottawa, Can",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=7976231"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfmNfG7jSR50PQ5Fiuf17cpibQ3skkEl9YjroHK6UDLQgToeed3Q4rLMNlEAI"
   },
   "고양 소노 대 서울 sk": {
    "why": "서울 SK의 전희철 감독이 3점슛 성공률 12%에 그쳐 막는 게 승산 있다고 말했대요.",
@@ -20387,6 +20356,37 @@
     "src": "https://www.flickr.com/photos/123918963@N03/15766589453"
    }
   },
+  "대한민국 국회": {
+   "why": "트럼프의 주한미군 철수 압박과 북미 회담 재개 가능성이 언급됐대요.",
+   "topic": "대한민국 국회 트럼프 미군 철수",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly building seoul"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122013552585565_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/world/2026/12/20/2026122013552585565",
+   "story": "이재명 대통령과 도널드 트럼프 미국 대통령이 한미정상회담을 진행했어요. 트럼프 대통령은 주한미군 철수 압박과 함께 북미 회담 가능성을 언급했어요. 이번 회담을 두고 삼성의 1330억달러 투자와 무역적자 해소 등 다양한 평가가 나오고 있어요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korea-Seoul-Yeouido-National_Assembly_Building-06.jpg",
+    "s": "https://api.openverse.org/v1/images/56ff01e8-cc79-4968-9e42-1a80ee1355c9/thumb/?format=json",
+    "by": "Alain Seguin at Flickr, from Ottawa, Can",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=7976231"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfmNfG7jSR50PQ5Fiuf17cpibQ3skkEl9YjroHK6UDLQgToeed3Q4rLMNlEAI"
+  },
   "함서희": {
    "why": "3년 3개월의 공백을 딛고 돌아와 판정승을 거뒀대요.",
    "topic": "함서희 복귀전 판정승",
@@ -20416,35 +20416,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThu59AjKlJ4QrgFQtx4MtfFNgkcG8SpLfNSlMqGHwlRROvfw20lm4GV3wYgSc"
   },
-  "kbo 리그": {
-   "why": "2027년 프로야구 정규시즌이 역대 가장 이른 3월 20일에 개막한대요.",
-   "topic": "2027 KBO리그 개막",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball stadium"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/20/.cache/512/20261220580121.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261220580120",
-   "story": "2027년 KBO 프로야구 정규시즌이 역대 가장 이른 3월 20일에 개막한대요. 한국야구위원회는 18일 내년 시즌 일정을 발표하며 전국 5개 구장에서 개막 2연전을 시작한다고 밝혔어요. 한화 이글스와 LG 트윈스가 주경기장에서 개막전을 치르고, 8년 308억 원 계약을 맺은 구자욱은 4월 16일 삼성과 처음 만나요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg",
-    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
-    "by": "https://www.flickr.com/people/redjef25/",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=44798217"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoKnL3MmQJTl1dw4sUgzi6V14dikId-0J6ya94htWbIyNcWkGwSsQ5bmCvfHM"
-  },
   "배두나": {
    "why": "배두나가 과거 한물갔으니 시집이나 가라는 막말에 상처받았다고 고백했대요.",
    "topic": "배두나 막말 상처 고백",
@@ -20473,6 +20444,35 @@
     "src": "https://www.flickr.com/photos/51035655291@N01/2167082174"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcs7bD6VrCzavfuUwGyTgrK9GxDjS60E9jrvQhUswwwXwmMpH0vYQ80ns54X0"
+  },
+  "kbo 리그": {
+   "why": "2027년 프로야구 정규시즌이 역대 가장 이른 3월 20일에 개막한대요.",
+   "topic": "2027 KBO리그 개막",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/20/.cache/512/20261220580121.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261220580120",
+   "story": "2027년 KBO 프로야구 정규시즌이 역대 가장 이른 3월 20일에 개막한대요. 한국야구위원회는 18일 내년 시즌 일정을 발표하며 전국 5개 구장에서 개막 2연전을 시작한다고 밝혔어요. 한화 이글스와 LG 트윈스가 주경기장에서 개막전을 치르고, 8년 308억 원 계약을 맺은 구자욱은 4월 16일 삼성과 처음 만나요.",
+   "sd": "2026-12-20",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg",
+    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
+    "by": "https://www.flickr.com/people/redjef25/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=44798217"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoKnL3MmQJTl1dw4sUgzi6V14dikId-0J6ya94htWbIyNcWkGwSsQ5bmCvfHM"
   }
  },
  "recent": [
@@ -21067,7 +21067,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbKux-ZAmZp83guTYI8QlYTaUyrrJTiV_MICwqrrVKIPd3KXyX2pvYdW0abKs"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "연예",
    "sec2": []
   },
@@ -30325,7 +30325,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoKnL3MmQJTl1dw4sUgzi6V14dikId-0J6ya94htWbIyNcWkGwSsQ5bmCvfHM"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30351,7 +30351,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYY790KoEp2JImAqlxGMykdfAQi-jLfh3obDlXwvOJo0hmlBV_D9aW8PZwsY"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "경제",
    "sec2": []
   },
@@ -30377,7 +30377,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrkx--krS_1607tftEtQZq1f0dfqw8lsI1T8ybAO9eNGAdLU3bR1Peo718dEM"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30403,7 +30403,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsPmYZyyxr4qkRt-4Wix5eKbmC3libmWuky2d6ncOO03Y0Gt9hmyGI1iDQ8d4"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30417,10 +30417,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Od5beaebJL6Tx7vCd_7SH33ofMCQoJpdtK9A4dsSghwKlI1mrbqP_F7Gg20"
     },
     {
-     "t": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
-     "u": "https://stock.mk.co.kr/news/view/1220744",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnOUOkUqzgsBgedqDP8XAR1TOFOSYK_Ik1Bdf_WPBfH5eEyRCholIct6JIwQs"
+     "t": "[만화경] 한국은행의 피란",
+     "u": "https://www.sedaily.com/article/20128973",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCx1MzhmRo_WhHudVgxL8e6JRjsYtmLH3JiusradDmKKD3bBig--nanQ0NaCs"
     },
     {
      "t": "李 이어 靑비서실장도 ‘한은’ 경고…“공공기관 이전 흔들림 없다”",
@@ -30429,7 +30429,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4JEq_I1m459mdIMTyFxPfAY9tspIWrfQuz4TkT6j5_5tdAZ8P5Lv9xwc44RE"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30451,7 +30451,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkrxHI6268_neC4qjCEq2q-6S-o-_oHp3NPrgOmvPkAyY4vF4qSYXHWNGrA88"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30477,7 +30477,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjm6jvAGnZZD2hd6gb3CoSfAr6V094ZsoZ7Me2W2LpfmVdMxBLVUqOLgzpl8I"
     }
    ],
-   "at": "2026-12-20 18:56",
+   "at": "2026-12-20 19:01",
    "sec": "정치",
    "sec2": [
     "경제"
@@ -30485,7 +30485,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-20 18:56",
+ "updated": "2026-12-20 19:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30514,7 +30514,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjm6jvAGnZZD2hd6gb3CoSfAr6V094ZsoZ7Me2W2LpfmVdMxBLVUqOLgzpl8I"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": [
@@ -30538,8 +30538,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkrxHI6268_neC4qjCEq2q-6S-o-_oHp3NPrgOmvPkAyY4vF4qSYXHWNGrA88"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30566,8 +30566,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbKux-ZAmZp83guTYI8QlYTaUyrrJTiV_MICwqrrVKIPd3KXyX2pvYdW0abKs"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -30582,10 +30582,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Od5beaebJL6Tx7vCd_7SH33ofMCQoJpdtK9A4dsSghwKlI1mrbqP_F7Gg20"
     },
     {
-     "t": "세종 경제단체 \"한국은행 세종 이전 논의 환영…적극 추진 필요\"",
-     "u": "https://stock.mk.co.kr/news/view/1220744",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnOUOkUqzgsBgedqDP8XAR1TOFOSYK_Ik1Bdf_WPBfH5eEyRCholIct6JIwQs"
+     "t": "[만화경] 한국은행의 피란",
+     "u": "https://www.sedaily.com/article/20128973",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCx1MzhmRo_WhHudVgxL8e6JRjsYtmLH3JiusradDmKKD3bBig--nanQ0NaCs"
     },
     {
      "t": "李 이어 靑비서실장도 ‘한은’ 경고…“공공기관 이전 흔들림 없다”",
@@ -30594,8 +30594,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4JEq_I1m459mdIMTyFxPfAY9tspIWrfQuz4TkT6j5_5tdAZ8P5Lv9xwc44RE"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30624,8 +30624,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsPmYZyyxr4qkRt-4Wix5eKbmC3libmWuky2d6ncOO03Y0Gt9hmyGI1iDQ8d4"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30652,8 +30652,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKYY790KoEp2JImAqlxGMykdfAQi-jLfh3obDlXwvOJo0hmlBV_D9aW8PZwsY"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -30680,8 +30680,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrkx--krS_1607tftEtQZq1f0dfqw8lsI1T8ybAO9eNGAdLU3bR1Peo718dEM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30708,8 +30708,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoKnL3MmQJTl1dw4sUgzi6V14dikId-0J6ya94htWbIyNcWkGwSsQ5bmCvfHM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30764,8 +30764,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNn6V2y_34EV9KMJ3GaRJYu_y32efJRKLoK1ajGBl4V0yeJaLv19kTd03KQ-Q"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "경제"
