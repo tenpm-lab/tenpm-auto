@@ -33,6 +33,8 @@
 
 - 12/20 22:50 뜻 창(.pn)을 아래로 내려 닫을 때 뒤 영상 칸(sfPTR)이 같이 새로고침되던 버그 수정 — sfPTR touchstart/wheel 이 lock(창 열림)·.pn 시작 손동작을 무시. 사장님 "창만 닫히는게 아니라 뒤의 화면도 같이 스크롤내려져 리프레시".
 
+- 12/21 19:50 뜻 창 닫은 뒤 다음 영상 스크롤이 뚝 끊기던 문제 — 원인 추정(아이폰에서 .feed.lock 의 overflow hidden→auto 되돌림 때 스냅 먹통): 폰은 overflow 안 건드리고 sfPTR 안 touchmove preventDefault 로 막음, overflow hidden 은 PC(hover:hover)만. 사장님 폰 확인 대기(안 풀리면 다른 원인: 영상 재생·IntersectionObserver).
+
 ## 데이터 규칙 (data.json)
 - 필드: id·name·cat·status(hot/rising/steady/fading)·since·one·body·why·org·example·src·seen·added·word/hot/ch·until·aka·amb.
 - 출처 1곳 이상(가능하면 2곳), 내 말로, 지어낸 숫자 금지. 지난 유행은 지우지 말고 fading. 다시 화제면 seen 만 오늘로.
