@@ -2401,7 +2401,7 @@
   {
    "kw": "김태희",
    "first": "14:02",
-   "last": "14:16",
+   "last": "14:32",
    "best": 1,
    "news": [
     {
@@ -2429,7 +2429,7 @@
   {
    "kw": "스테픈 커리",
    "first": "14:02",
-   "last": "14:16",
+   "last": "14:32",
    "best": 2,
    "news": [
     {
@@ -2487,7 +2487,7 @@
   {
    "kw": "k-컬처밸리 아레나",
    "first": "14:16",
-   "last": "14:16",
+   "last": "14:32",
    "best": 1,
    "news": [
     {
@@ -2509,13 +2509,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoizqeyBAIF1ZWbYVfIxW3nS5r6Qu7IIeTxOphJCYsmsUzfI_pR8UJxYWZGM"
     }
    ],
-   "sec": "스포츠",
+   "sec": "생활",
    "sec2": []
   },
   {
    "kw": "수도권 광역급행철도 c노선",
    "first": "14:16",
-   "last": "14:16",
+   "last": "14:32",
    "best": 2,
    "news": [
     {
@@ -2538,12 +2538,14 @@
     }
    ],
    "sec": "사회",
-   "sec2": []
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "공효진",
    "first": "14:16",
-   "last": "14:16",
+   "last": "14:32",
    "best": 3,
    "news": [
     {
@@ -2559,10 +2561,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2tlyF63hzcQSJwzV6TfPTGo3Z4a31sFoO-wavRDKpSG7YNQ4YGxpormeUzg8"
     },
     {
-     "t": "김고은의 겨울 뉴욕 여행 룩이 멋스러운 이유",
-     "u": "https://www.harpersbazaar.co.kr/article/1915042",
-     "s": "하퍼스 바자 코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIRoFi0mQpiJtnrqyQTspgWoaZBTA_Yw0KgllFCX_X-4OT-3cQhn9IfZh-j8"
+     "t": "공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261221/135235443/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP600XWYUSlAd_tsKB2Mck3nCBQol0gxYNNe1m00kT9SFUgbAAjN5sw_cM__g"
     }
    ],
    "sec": "연예",
@@ -2571,7 +2573,7 @@
   {
    "kw": "경마공원",
    "first": "14:16",
-   "last": "14:16",
+   "last": "14:32",
    "best": 4,
    "news": [
     {
@@ -2597,100 +2599,65 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "대우건설",
+   "first": "14:32",
+   "last": "14:32",
+   "best": 1,
+   "news": [
+    {
+     "t": "목동·여의도 이어 금정역까지…대우건설 도시정비 수주 8조 원 ‘역대 최대’",
+     "u": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN9WvwBp6ViV9uumD-2XR_R8qctn7jDSx8Axr8XkF40h6XC8Z0v6GaiFDDdg"
+    },
+    {
+     "t": "대우건설, GTX 금정역 재개발 수주…도시정비 수주 8조 돌파",
+     "u": "https://www.newsis.com/view/NISX20261221_0003917557",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCtw5-oCp7mvLgGOeGp_GPM3aT83uFo4P4bj7IHdQyk5S6xQXSHJ2dcvqpedg"
+    },
+    {
+     "t": "대우건설, 올해 도시정비 수주액 8조원 돌파…창사 이래 최대",
+     "u": "https://www.ajunews.com/view/20261221133522102",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg1GOuJVCgv0tY4gCe9xRWxmPp_c2RN-vaYUAsVk54u85fLMObSx4LyrcF0x0"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "포스코퓨처엠",
+   "first": "14:32",
+   "last": "14:32",
+   "best": 2,
+   "news": [
+    {
+     "t": "포스코퓨처엠, 배터리 음극재 사업 강자로 ‘우뚝’",
+     "u": "https://www.sedaily.com/article/20128958",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6190l0Hd5SqSSNNRXO7v2CybeAL4gcFYhX1hOtvi1I_Ky1gsavPnmiecW0dM"
+    },
+    {
+     "t": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
+     "u": "https://www.yna.co.kr/view/AKR20261218177700003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO9r7d-9FGkfeEDbaGq3TK00YOlc_RPRf5iIFOyUQpJYnJZSAUkkoni9ElJPg"
+    },
+    {
+     "t": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심사업으로 육성\"",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=358005",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcC0YfqtO78Q8klmzQN9KhwG_UkFPcc3oUY6wkVmrqLMfkoVAwlxySPRhH70"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "서울 지하철 2호선": {
-   "why": "원주시가 GTX-D 원주 연결 최종계획 반영에 총력을 기울이고 있대요.",
-   "topic": "GTX-D 원주 연결 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "subway station platform"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215042800062_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261215042800062",
-   "story": "서울 2호선이 김포까지 연결되는 방안 등이 포함된 수도권 광역철도망 구축 계획이 공개됐어요. 이번 계획안으로 목동과 신월동, 김포 등이 수혜지로 주목받고 있어요. 앞으로 광역교통시행계획 반영 등을 통해 철도망 연계 논의가 구체화될 것으로 보여요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sheppard-Yonge_Subway_station_Platform_for_Line_4%2C_April_8_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/e96c95b7-c523-4906-ac22-476e24afcaf5/thumb/?format=json",
-    "by": "Dillan Payne",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=188600391"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ364mT5DTBKX1xlQ6NmkjM5uJYZrZM0h7irLtE0FDdcA1derob3Z-0JyOLqFQ"
-  },
-  "김건모": {
-   "why": "성폭행 무혐의 이후 10년 만에 직접 만든 자작곡을 발표하고 돌아왔대요.",
-   "topic": "김건모 10년 만의 신곡",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김건모"
-   },
-   "img": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/12/16/today_20261216_065934_2_19_Large.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000894_37012.html",
-   "story": "가수 김건모가 10년 만에 직접 만든 자작곡 '솔파미레도시라솔'을 발표하고 활동을 재개했대요. 성폭행 혐의에서 벗어난 뒤 오랜만에 팬들에게 신곡을 선보였어요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kim_Kun-Mo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kim_Kun-Mo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "EXPO 2012 YEOSU KOREA",
-    "lic": "CC BY 2.0 kr",
-    "src": "https://commons.wikimedia.org/wiki/File:Kim_Kun-Mo.jpg"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_J4rcT_lJrdQphsiMRODf3KCVTeqSgvqzSpgvPpSvsFyFl-jti-ORRmIFqHs"
-  },
-  "엔드게임": {
-   "why": "패스 오브 엑자일 2가 출시 이틀 만에 스팀 동시접속자 68만 명을 기록했대요.",
-   "topic": "패스 오브 엑자일 2 출시",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "IT",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "video game gameplay screen"
-   },
-   "img": "https://www.nvidia.com/content/dam/en-zz/nvidiaweb/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex-ogimage.jpg",
-   "imgs": "NVIDIA",
-   "imgu": "https://www.nvidia.com/ko-kr/geforce/news/path-of-exile-2-geforce-rtx-geforce-now-rtx-spark-dlss-reflex/",
-   "story": "패스 오브 엑자일 2가 출시 이틀 만에 스팀 동시접속자 68만 명을 기록했대요. 무료 정식 출시 이후 자체 최고치를 경신하며 흥행몰이에 성공했어요. 액션 RPG 게임으로 스팀에서 좋은 반응을 얻고 있어요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8308/7973387064_9d0dc14395_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6b6fc599-abbf-418c-aafc-d07449012730/thumb/?format=json",
-    "by": "Digital Game Museum",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/63776567@N03/7973387064"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRprcLb1rrEsoDItLsDIn6VnTW-DEgXvmb-L-kg2i8C49m930HCenkzLanD5qg"
-  },
   "위스키": {
    "why": "홈파티 시즌을 겨냥해 연말에 위스키 등을 최대 40% 할인한다고 해요.",
    "topic": "세븐일레븐 위스키 할인",
@@ -20103,81 +20070,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTACI9bLsTkDkWeVtmxAtJ4qNxkWVnZSWRKmqlHM-NAijvoSEVkPWDEA4F_R9Y"
   },
-  "k-컬처밸리 아레나": {
-   "why": "고양 K-컬처밸리 아레나 반쪽 재개",
-   "tag": "스포츠",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339813_683989_352_v150.jpg",
-   "imgs": "인천일보",
-   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339813"
-  },
-  "공효진": {
-   "why": "공효진이 10세 연하 케빈오와의 달콤한 일상과 뉴욕에서의 모임을 공개했대요.",
-   "topic": "공효진 뉴욕 일상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "공효진"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122106402933844_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/21/2026122106402933844",
-   "story": "배우 공효진이 10세 연하 남편인 가수 케빈오와 미국 뉴욕에서 보낸 달콤한 일상을 공개했어요. 인스타그램을 통해 남편 품에 안긴 다정한 데이트 사진을 선보였는데요. 절친한 배우 김고은과 뉴욕에서 함께 만난 근황도 전해져 눈길을 끌고 있어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gong_Hyo_Jin_%28Sep_2016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gong_Hyo_Jin_%28Sep_2016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "SSG BLOG (Shinsegye official)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Gong_Hyo_Jin_(Sep_2016).png"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY_sf54zwDVc-82-bCFwXfKxux3ycGJWT8NY7eh8J6go65tV2kURqMOZjCXgI"
-  },
-  "경마공원": {
-   "why": "한국마사회가 경마공원 이전 논의를 가속하고 경기도와 협력 방안을 모색 중이래요.",
-   "topic": "한국마사회 경마공원 이전 논의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "horse race track"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853683_441524_2629_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853683",
-   "story": "한국마사회가 정부의 주택공급 확대 기조에 발맞춰 서울경마공원 이전 작업에 속도를 내고 있어요. 노사 공감대를 형성한 뒤 경기도와 구체적인 협력 방안 마련에 착수했는데요. 정부의 2차 공공기관 지방 이전 계획 발표를 앞두고 이전 논의가 더욱 가속화되고 있어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Aerial_image_of_the_Krefeld_horse_racing_track_%28view_from_the_south%29.jpg",
-    "s": "https://api.openverse.org/v1/images/ae51ab7e-4dcf-4662-8f82-3e4a0f170038/thumb/?format=json",
-    "by": "Carsten Steger",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=137066524"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUbKtwiw7ZR5XK3bhp4y4KJA5zDBBDsbpgpcrVxU1tqWUZkdTp-XrVOJucF0M"
-  },
   "경향신문": {
    "why": "송혜교가 공유와 파격적인 베드신을 선보여 시청자 반응이 폭발했대요.",
    "topic": "송혜교 공유 파격 베드신",
@@ -20236,72 +20128,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
   },
-  "수도권 광역급행철도 c노선": {
-   "why": "성동구 GTX-C노선 왕십리역 대합실 지하화해야",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221051500004_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261221051500004"
-  },
-  "스테픈 커리": {
-   "why": "스테픈 커리가 잦은 부상과 팔꿈치 부상으로 결장하며 팀이 2연패를 당했대요.",
-   "topic": "스테픈 커리 팔꿈치 부상",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball injury timeout"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261113.4b20f78a23554d68ac2d5c636ddf6c90_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/sports/12236291",
-   "story": "스테픈 커리가 밀워키와의 경기에서 31점을 기록하며 팀의 승리를 이끌었대요. 골든스테이트는 커리의 활약에 힘입어 3연패에서 벗어났어요. 커리는 뛰어난 득점력으로 팀의 연패 탈출을 견인했어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY5tekQK_sZq0piZi0qZo6IepW43uFmzt_AKpETPnFA7CPKIOiEyoDw3XcTds"
-  },
-  "김태희": {
-   "why": "가수 비가 홍콩에서 9살 큰 딸과 손을 잡고 관광하는 모습이 포착됐대요.",
-   "topic": "김태희 남편 비 딸과 홍콩 포착",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "family vacation trip"
-   },
-   "img": "https://img1.newsis.com/2024/08/30/NISI20240830_0020504050_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261221_0003916826",
-   "story": "가수 비가 아내 김태희 없이 9살 큰 딸과 홍콩 거리를 관광하는 모습이 포착됐대요. 팬들에 의해 목격된 사진에서 두 부녀는 손을 꼭 잡고 다정한 모습을 보였어요. 비와 김태희 부부의 빌딩 가치에 대한 소식도 함께 전해졌어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/169/390286612_4fe2cc6a05_b.jpg",
-    "s": "https://api.openverse.org/v1/images/deb5cc82-28d6-413c-a54b-5145d8ba11ce/thumb/?format=json",
-    "by": "kippster",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/74446879@N00/390286612"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbWaJNrti_EQr_XhlgvunqVAjA80c8dAk1C-Y6FqXVY6QG44RqG4HJjqipdRU"
-  },
   "가덕도신공항": {
    "why": "가덕신공항 본공사가 내년 6월께 착공될 예정이며 특별법 조속 입법을 촉구했대요.",
    "topic": "가덕도신공항 내년 6월 착공",
@@ -20332,6 +20158,235 @@
     "src": "https://www.flickr.com/photos/72746018@N00/4824517154"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFk_R-gWoaD60Jovsrw2XPmgeb5Rvz7Rtpkjn0_5avdVCIbXtd88bx657q-M8"
+  },
+  "대우건설": {
+   "why": "올해 도시정비 사업 수주액이 8조 원을 돌파하며 창사 이래 최대 실적을 달성했대요.",
+   "topic": "대우건설 도시정비 수주 8조",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern corporate office building"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/10/27/134918149.2.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
+   "story": "대우건설이 GTX 금정역 재개발사업을 수주하며 올해 도시정비사업 누적 수주액 8조 원을 돌파했어요. 목동과 여의도에 이어 핵심지 공략이 통하면서 창사 이래 최대 실적을 기록했대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8184/8123419948_da4b5b3222_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e296e79e-7751-4602-b2d6-d16b675f46ba/thumb/?format=json",
+    "by": "Honor Photo Bar",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88579532@N03/8123419948"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN9WvwBp6ViV9uumD-2XR_R8qctn7jDSx8Axr8XkF40h6XC8Z0v6GaiFDDdg"
+  },
+  "경마공원": {
+   "why": "한국마사회가 경마공원 이전 논의를 가속하고 경기도와 협력 방안을 모색 중이래요.",
+   "topic": "한국마사회 경마공원 이전 논의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "horse race track"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853683_441524_2629_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853683",
+   "story": "한국마사회가 정부의 주택공급 확대 기조에 발맞춰 서울경마공원 이전 작업에 속도를 내고 있어요. 노사 공감대를 형성한 뒤 경기도와 구체적인 협력 방안 마련에 착수했는데요. 정부의 2차 공공기관 지방 이전 계획 발표를 앞두고 이전 논의가 더욱 가속화되고 있어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Aerial_image_of_the_Krefeld_horse_racing_track_%28view_from_the_south%29.jpg",
+    "s": "https://api.openverse.org/v1/images/ae51ab7e-4dcf-4662-8f82-3e4a0f170038/thumb/?format=json",
+    "by": "Carsten Steger",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=137066524"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUbKtwiw7ZR5XK3bhp4y4KJA5zDBBDsbpgpcrVxU1tqWUZkdTp-XrVOJucF0M"
+  },
+  "김태희": {
+   "why": "가수 비가 홍콩에서 9살 큰 딸과 손을 잡고 관광하는 모습이 포착됐대요.",
+   "topic": "김태희 남편 비 딸과 홍콩 포착",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "family vacation trip"
+   },
+   "img": "https://img1.newsis.com/2024/08/30/NISI20240830_0020504050_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261221_0003916826",
+   "story": "가수 비가 아내 김태희 없이 9살 큰 딸과 홍콩 거리를 관광하는 모습이 포착됐대요. 팬들에 의해 목격된 사진에서 두 부녀는 손을 꼭 잡고 다정한 모습을 보였어요. 비와 김태희 부부의 빌딩 가치에 대한 소식도 함께 전해졌어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/169/390286612_4fe2cc6a05_b.jpg",
+    "s": "https://api.openverse.org/v1/images/deb5cc82-28d6-413c-a54b-5145d8ba11ce/thumb/?format=json",
+    "by": "kippster",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/74446879@N00/390286612"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbWaJNrti_EQr_XhlgvunqVAjA80c8dAk1C-Y6FqXVY6QG44RqG4HJjqipdRU"
+  },
+  "k-컬처밸리 아레나": {
+   "why": "고양 K-컬처밸리 아레나가 반쪽으로 재개되면서 절반 부지는 안갯속에 빠졌대요.",
+   "topic": "고양 K컬처밸리 아레나 재개",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern concert arena"
+   },
+   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339813_683989_352_v150.jpg",
+   "imgs": "인천일보",
+   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339813",
+   "story": "약 4년간 멈춰 있던 고양 K-컬처밸리 아레나 건립사업이 재개 수순에 들어갔어요. 하지만 전체 사업부지의 절반가량을 차지하는 나머지 부지는 아직 개발 방식이 확정되지 않았대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5542/9505637121_56622e3c60_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aeef9a51-ea17-42df-b266-e4026fee2d46/thumb/?format=json",
+    "by": "shannonpatrick17",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10799351@N00/9505637121"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsGhk_wHuMg4eL4_N3zlO3hOURy4_lJI3Zv8Y0RiEBXhbDU9WB97QcvZOqLo"
+  },
+  "스테픈 커리": {
+   "why": "스테픈 커리가 잦은 부상과 팔꿈치 부상으로 결장하며 팀이 2연패를 당했대요.",
+   "topic": "스테픈 커리 팔꿈치 부상",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball injury timeout"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261113.4b20f78a23554d68ac2d5c636ddf6c90_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/sports/12236291",
+   "story": "스테픈 커리가 밀워키와의 경기에서 31점을 기록하며 팀의 승리를 이끌었대요. 골든스테이트는 커리의 활약에 힘입어 3연패에서 벗어났어요. 커리는 뛰어난 득점력으로 팀의 연패 탈출을 견인했어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY5tekQK_sZq0piZi0qZo6IepW43uFmzt_AKpETPnFA7CPKIOiEyoDw3XcTds"
+  },
+  "포스코퓨처엠": {
+   "why": "글로벌 업체와 4천200억 원 규모의 배터리 음극재 공급계약을 체결했대요.",
+   "topic": "포스코퓨처엠 음극재 공급계약",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lithium ion battery anode"
+   },
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/20/news-p.v1.20261220.3335bb32344243ceb0b1759381dda105_P1.png",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20128958",
+   "story": "포스코퓨처엠이 글로벌 배터리 업체와 4천200억 원 규모의 흑연 음극재 장기 공급계약을 체결했어요. 중국의 저가 공세 속에서 공급망 재편을 반전의 계기로 삼아 사업 경쟁력을 키우고 있대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/52200136367_ee00808711_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6e035779-a74b-4194-8e74-c3b0a62bc927/thumb/?format=json",
+    "by": "Jacobs School of Engineering",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/52938224@N08/52200136367"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6190l0Hd5SqSSNNRXO7v2CybeAL4gcFYhX1hOtvi1I_Ky1gsavPnmiecW0dM"
+  },
+  "수도권 광역급행철도 c노선": {
+   "why": "GTX-C노선 왕십리역 대합실 지하화 문제를 두고 갈등이 이어져 권익위가 중재에 착수했대요.",
+   "topic": "GTX-C 왕십리역 지하화 갈등",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "underground subway station construction"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221051500004_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261221051500004",
+   "story": "GTX-C노선 왕십리역 대합실 지하화 문제를 두고 갈등이 이어지면서 국민권익위원회가 중재에 착수했어요. 서울 성동구와 주민들의 요구에 따라 권익위가 현장 실지 조사를 진행했대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7319/10572972474_a2ac7a4d33_b.jpg",
+    "s": "https://api.openverse.org/v1/images/88535e68-552d-415c-8853-73ffb55603ac/thumb/?format=json",
+    "by": "Amsterdam free photos & pictures of the ",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/104736837@N03/10572972474"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3NWlvbdG9UCJ2HDF-BXTQJu_E5gWILj0592yNux75Xs3D1Y2OtbhEm-8DLS8"
+  },
+  "공효진": {
+   "why": "공효진이 10세 연하 케빈오와의 달콤한 일상과 뉴욕에서의 모임을 공개했대요.",
+   "topic": "공효진 뉴욕 일상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "공효진"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122106402933844_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/21/2026122106402933844",
+   "story": "배우 공효진이 10세 연하 남편인 가수 케빈오와 미국 뉴욕에서 보낸 달콤한 일상을 공개했어요. 인스타그램을 통해 남편 품에 안긴 다정한 데이트 사진을 선보였는데요. 절친한 배우 김고은과 뉴욕에서 함께 만난 근황도 전해져 눈길을 끌고 있어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gong_Hyo_Jin_%28Sep_2016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Gong_Hyo_Jin_%28Sep_2016%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "SSG BLOG (Shinsegye official)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Gong_Hyo_Jin_(Sep_2016).png"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY_sf54zwDVc-82-bCFwXfKxux3ycGJWT8NY7eh8J6go65tV2kURqMOZjCXgI"
   }
  },
  "recent": [
@@ -21249,32 +21304,6 @@
    ]
   },
   {
-   "kw": "정은채",
-   "news": [
-    {
-     "t": "석 달 전까지 애정 과시했는데…정은채·김충재, 3년만 결별, 왜",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811035859377",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUO5YcafeJ3mNEl6IOpwBkXb2JteP_m4OaHuuZkygUIZQWqAeHEQZ5rLJhG9E"
-    },
-    {
-     "t": "[공식] 정은채·김충재 결별…공개 열애 2년 9개월 만",
-     "u": "https://sports.donga.com/ent/article/all/20261218/135223917/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCtHT1_0rqEF568flTg5fSvtjWiFXk5Fj6dIbg9n8SI8j2zi2uEmh0psmEjAg"
-    },
-    {
-     "t": "정은채·김충재, 공개 연애 약 3년 만에 결별…\"앞날 응원\"",
-     "u": "https://www.yna.co.kr/view/AKR20261218072300005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW7mjAdNq0RjGlqWp-7r8HgFMeGbHqiCjjvbyOOWgoBDCm26LnSzKgKwirUbo"
-    }
-   ],
-   "at": "2026-12-18 14:31",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "해든이",
    "news": [
     {
@@ -21299,34 +21328,6 @@
    "at": "2026-12-18 14:46",
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "이삭토스트",
-   "news": [
-    {
-     "t": "’3,900만뷰’ 이순채, 직접 밝힌 내공 비결...중학생 때부터 ’이 고민’",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218091035dCU",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1cnFm6zANutXtoS7Dg039GrzhrOlyfpfGvPJYpoN8fa8kNefE-FLWgmfBI8"
-    },
-    {
-     "t": "\"토스트 굽는 성실한 청춘에 박수를\"…'이순채 신드롬' 열광의 이유",
-     "u": "https://www.newsis.com/view/NISX20261218_0003914517",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSisTTIinn-QWagCeZfe1LlwsVS0P6P69r-elSILcY0zrUBSrNqnwzcdGsR15U"
-    },
-    {
-     "t": "‘토스트 알바’ 깎아내린 김어준에 박지원 “민주당 스피커? 그건 오해”",
-     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60823",
-     "s": "주간조선",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZklPFDLhTEYcskbeUS7z-l7ATllS2VZOCzJjluMfWvCfrQSQpCxei_pTy3Vo"
-    }
-   ],
-   "at": "2026-12-18 14:31",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "차정원",
@@ -21380,34 +21381,6 @@
    "sec": "사회",
    "sec2": [
     "정치"
-   ]
-  },
-  {
-   "kw": "lg전자",
-   "news": [
-    {
-     "t": "LG전자, 서울대와 피지컬AI 공동연구센터 설립",
-     "u": "https://www.yna.co.kr/view/AKR20261218031100003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH1qkOGgVWtf5CKBlfP6mtK52dnNkEzh0wT8oONZodE1Zl6k9A-bRKX-F7lvU"
-    },
-    {
-     "t": "LG전자, 서울대 손잡고 피지컬 AI 기술 선점 나선다…로봇 사업화 속도",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=852761",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5vKW3Z1xWKPR1Xasdk9Tm5I2GHPSv8iiz8jIzSaqsQe0PEQ89gGrMZAlhQ"
-    },
-    {
-     "t": "KIRIA-서울대 로보틱스연구소, 피지컬AI·로보틱스 연구과제·협력사업 발굴 업무협약",
-     "u": "https://www.etnews.com/20261217000025",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSg6gx8TNIi3KTwHcCSIAW9Iampt6tCcHXFE48nVnYJocsZ4sEZxqgZEY-0DI8"
-    }
-   ],
-   "at": "2026-12-18 14:16",
-   "sec": "IT",
-   "sec2": [
-    "경제"
    ]
   },
   {
@@ -24085,7 +24058,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqSsztKMfiPljBXZdLOrLV_4UXtHmExrHnvhvuXT7Z-qKR6cWFMHhz7VtgC1w"
     }
    ],
-   "at": "2026-12-21 14:16",
+   "at": "2026-12-21 14:32",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30102,7 +30075,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_OB9f6kotYyP-ZRgOR-njf4QW8YTHPpxx3dYBegq776J8qLP3W2R2bhhMUF8"
     }
    ],
-   "at": "2026-12-21 14:16",
+   "at": "2026-12-21 14:32",
    "sec": "연예",
    "sec2": []
   },
@@ -30156,8 +30129,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoizqeyBAIF1ZWbYVfIxW3nS5r6Qu7IIeTxOphJCYsmsUzfI_pR8UJxYWZGM"
     }
    ],
-   "at": "2026-12-21 14:16",
-   "sec": "스포츠",
+   "at": "2026-12-21 14:32",
+   "sec": "생활",
    "sec2": []
   },
   {
@@ -30182,9 +30155,11 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvOm7qFxoqV-J7L4ubwTEKtPtn1fsgODUV5Ggbs5QCvLRk-HYlpnQCyRlIRpU"
     }
    ],
-   "at": "2026-12-21 14:16",
+   "at": "2026-12-21 14:32",
    "sec": "사회",
-   "sec2": []
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "공효진",
@@ -30202,13 +30177,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2tlyF63hzcQSJwzV6TfPTGo3Z4a31sFoO-wavRDKpSG7YNQ4YGxpormeUzg8"
     },
     {
-     "t": "김고은의 겨울 뉴욕 여행 룩이 멋스러운 이유",
-     "u": "https://www.harpersbazaar.co.kr/article/1915042",
-     "s": "하퍼스 바자 코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIRoFi0mQpiJtnrqyQTspgWoaZBTA_Yw0KgllFCX_X-4OT-3cQhn9IfZh-j8"
+     "t": "공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261221/135235443/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP600XWYUSlAd_tsKB2Mck3nCBQol0gxYNNe1m00kT9SFUgbAAjN5sw_cM__g"
     }
    ],
-   "at": "2026-12-21 14:16",
+   "at": "2026-12-21 14:32",
    "sec": "연예",
    "sec2": []
   },
@@ -30234,20 +30209,186 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcxMnGuRrmZJe-YdwclalVp2o3RC5I7Z-03-fw7Cno6YhgwY0Xgmhoa8aAE3w"
     }
    ],
-   "at": "2026-12-21 14:16",
+   "at": "2026-12-21 14:32",
    "sec": "사회",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "대우건설",
+   "news": [
+    {
+     "t": "목동·여의도 이어 금정역까지…대우건설 도시정비 수주 8조 원 ‘역대 최대’",
+     "u": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN9WvwBp6ViV9uumD-2XR_R8qctn7jDSx8Axr8XkF40h6XC8Z0v6GaiFDDdg"
+    },
+    {
+     "t": "대우건설, GTX 금정역 재개발 수주…도시정비 수주 8조 돌파",
+     "u": "https://www.newsis.com/view/NISX20261221_0003917557",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCtw5-oCp7mvLgGOeGp_GPM3aT83uFo4P4bj7IHdQyk5S6xQXSHJ2dcvqpedg"
+    },
+    {
+     "t": "대우건설, 올해 도시정비 수주액 8조원 돌파…창사 이래 최대",
+     "u": "https://www.ajunews.com/view/20261221133522102",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg1GOuJVCgv0tY4gCe9xRWxmPp_c2RN-vaYUAsVk54u85fLMObSx4LyrcF0x0"
+    }
+   ],
+   "at": "2026-12-21 14:32",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "포스코퓨처엠",
+   "news": [
+    {
+     "t": "포스코퓨처엠, 배터리 음극재 사업 강자로 ‘우뚝’",
+     "u": "https://www.sedaily.com/article/20128958",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6190l0Hd5SqSSNNRXO7v2CybeAL4gcFYhX1hOtvi1I_Ky1gsavPnmiecW0dM"
+    },
+    {
+     "t": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
+     "u": "https://www.yna.co.kr/view/AKR20261218177700003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO9r7d-9FGkfeEDbaGq3TK00YOlc_RPRf5iIFOyUQpJYnJZSAUkkoni9ElJPg"
+    },
+    {
+     "t": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심사업으로 육성\"",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=358005",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcC0YfqtO78Q8klmzQN9KhwG_UkFPcc3oUY6wkVmrqLMfkoVAwlxySPRhH70"
+    }
+   ],
+   "at": "2026-12-21 14:32",
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 14:16",
+ "updated": "2026-12-21 14:32",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "대우건설",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "목동·여의도 이어 금정역까지…대우건설 도시정비 수주 8조 원 ‘역대 최대’",
+     "u": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN9WvwBp6ViV9uumD-2XR_R8qctn7jDSx8Axr8XkF40h6XC8Z0v6GaiFDDdg"
+    },
+    {
+     "t": "대우건설, GTX 금정역 재개발 수주…도시정비 수주 8조 돌파",
+     "u": "https://www.newsis.com/view/NISX20261221_0003917557",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCtw5-oCp7mvLgGOeGp_GPM3aT83uFo4P4bj7IHdQyk5S6xQXSHJ2dcvqpedg"
+    },
+    {
+     "t": "대우건설, 올해 도시정비 수주액 8조원 돌파…창사 이래 최대",
+     "u": "https://www.ajunews.com/view/20261221133522102",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg1GOuJVCgv0tY4gCe9xRWxmPp_c2RN-vaYUAsVk54u85fLMObSx4LyrcF0x0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "포스코퓨처엠",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "포스코퓨처엠, 배터리 음극재 사업 강자로 ‘우뚝’",
+     "u": "https://www.sedaily.com/article/20128958",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6190l0Hd5SqSSNNRXO7v2CybeAL4gcFYhX1hOtvi1I_Ky1gsavPnmiecW0dM"
+    },
+    {
+     "t": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
+     "u": "https://www.yna.co.kr/view/AKR20261218177700003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO9r7d-9FGkfeEDbaGq3TK00YOlc_RPRf5iIFOyUQpJYnJZSAUkkoni9ElJPg"
+    },
+    {
+     "t": "포스코퓨처엠, 4209억원 음극재 공급계약 체결··· 장인화 회장 \"핵심사업으로 육성\"",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=358005",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcC0YfqtO78Q8klmzQN9KhwG_UkFPcc3oUY6wkVmrqLMfkoVAwlxySPRhH70"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "k-컬처밸리 아레나",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "고양 K-컬처밸리 아레나 반쪽 재개…절반 부지 '안갯속'",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339813",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsGhk_wHuMg4eL4_N3zlO3hOURy4_lJI3Zv8Y0RiEBXhbDU9WB97QcvZOqLo"
+    },
+    {
+     "t": "고양 아레나 생긴다…공연장 설립 뛰어든 라이브네이션, K공연 시장에 미칠 영향[초점S]",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025493",
+     "s": "SPOTV NEWS",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZEiPZ_FWN5OfLVcw0d0VrQ1jYWlWOKgalsvFpMUHb3i7OulUfSlayf0kIcYY"
+    },
+    {
+     "t": "[패트롤] 고양시의회-남양주시의회-동두천시의회-포천시의회",
+     "u": "https://m.ekn.kr/view.php?key=20261217029474604",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoizqeyBAIF1ZWbYVfIxW3nS5r6Qu7IIeTxOphJCYsmsUzfI_pR8UJxYWZGM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "수도권 광역급행철도 c노선",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "성동구 \"GTX-C노선 왕십리역 대합실 지하화해야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261221051500004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3NWlvbdG9UCJ2HDF-BXTQJu_E5gWILj0592yNux75Xs3D1Y2OtbhEm-8DLS8"
+    },
+    {
+     "t": "GTX-C 왕십리역 대합실 지하화 갈등…권익위 중재 착수",
+     "u": "https://www.sedaily.com/article/20129152",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmCKgXzGZXH6Mk_lMy0tdEnB3e-g6VNH-MdCbc-kHE2qgNeNk42e6O3pADRbE"
+    },
+    {
+     "t": "유보화 성동구청장 “GTX-C 왕십리역 대합실 지하화해야” [메트로]",
+     "u": "https://www.etoday.co.kr/news/view/2663375",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvOm7qFxoqV-J7L4ubwTEKtPtn1fsgODUV5Ggbs5QCvLRk-HYlpnQCyRlIRpU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
   {
    "kw": "공효진",
    "traffic": "1000+",
@@ -30265,14 +30406,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2tlyF63hzcQSJwzV6TfPTGo3Z4a31sFoO-wavRDKpSG7YNQ4YGxpormeUzg8"
     },
     {
-     "t": "김고은의 겨울 뉴욕 여행 룩이 멋스러운 이유",
-     "u": "https://www.harpersbazaar.co.kr/article/1915042",
-     "s": "하퍼스 바자 코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrIRoFi0mQpiJtnrqyQTspgWoaZBTA_Yw0KgllFCX_X-4OT-3cQhn9IfZh-j8"
+     "t": "공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261221/135235443/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP600XWYUSlAd_tsKB2Mck3nCBQol0gxYNNe1m00kT9SFUgbAAjN5sw_cM__g"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -30299,8 +30440,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcxMnGuRrmZJe-YdwclalVp2o3RC5I7Z-03-fw7Cno6YhgwY0Xgmhoa8aAE3w"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30363,38 +30504,36 @@
    "sec2": []
   },
   {
-   "kw": "가덕도신공항",
-   "traffic": "100+",
+   "kw": "신인감독 김연경 2",
+   "traffic": "",
    "news": [
     {
-     "t": "부산 시민단체·상공계, 가덕신공항 특별법 조속 입법 촉구",
-     "u": "https://www.yna.co.kr/view/AKR20261221033200051",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFk_R-gWoaD60Jovsrw2XPmgeb5Rvz7Rtpkjn0_5avdVCIbXtd88bx657q-M8"
+     "t": "11회",
+     "u": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
+     "s": "MBC",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlhfN2nTBrMNAY2SmsX-UyR8O-iCAWaOpbUvpe9wATeTuDHIKkSAKPyhL3XAM"
     },
     {
-     "t": "가덕신공항 본공사 내년 6월께 착공",
-     "u": "https://www.busan.com/view/busan/view.php?code=2026122018190557160",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUhlI_I6wt2Tr_c1pTpr95lBCh9Btdc4ZYJpBCyPD2lJy5PUUxkvkz2Erx8Ow"
+     "t": "김연경 감독, V리그 신생 프로팀 ‘SOOP 슈퍼스’와 마지막 승부(‘신인감독2’)",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GQZDKMLGG5SDQYRYMU3WIZRSMM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ93iWkesdTGuaZx7TgwWCZrMlOngrWsCHesVReIgQY8tFeJ8jD-I_KtXVPNg4"
     },
     {
-     "t": "최인호 수석 “내년 2월 가덕도신공항 착공 추진”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742379",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlBILx65vzNJ6hRwJGzlbh8EXd9QfAyuKhOjv_vAL74SIOuZBxqi1bGUYB1y8"
+     "t": "‘신인감독 김연경2’ 원더독스, 창단의 꿈을 먼저 이룬 수퍼스와 마주했다",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853743",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxmP-SqbGlrXtSAKqIPW1B3fF9L4RbK7IX0KBmNRHICZOKrLeU2g_thUP8vPI"
     }
    ],
    "mark": "down",
-   "d": -4,
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
+   "d": -2,
+   "sec": "스포츠",
+   "sec2": []
   },
   {
    "kw": "경향신문",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "[사설] 탄핵은 성장통? 결국 국민들을 가르치겠다는 것",
@@ -30419,116 +30558,6 @@
    "d": -4,
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "신인감독 김연경 2",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "11회",
-     "u": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
-     "s": "MBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlhfN2nTBrMNAY2SmsX-UyR8O-iCAWaOpbUvpe9wATeTuDHIKkSAKPyhL3XAM"
-    },
-    {
-     "t": "김연경 감독, V리그 신생 프로팀 ‘SOOP 슈퍼스’와 마지막 승부(‘신인감독2’)",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GQZDKMLGG5SDQYRYMU3WIZRSMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ93iWkesdTGuaZx7TgwWCZrMlOngrWsCHesVReIgQY8tFeJ8jD-I_KtXVPNg4"
-    },
-    {
-     "t": "‘신인감독 김연경2’ 원더독스, 창단의 꿈을 먼저 이룬 수퍼스와 마주했다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853743",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxmP-SqbGlrXtSAKqIPW1B3fF9L4RbK7IX0KBmNRHICZOKrLeU2g_thUP8vPI"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "베트남",
-   "traffic": "",
-   "news": [
-    {
-     "t": "“연차 딱 이틀 썼을 뿐인데 9일 쉰다”…2027년 황금연휴는 바로 ‘이때’",
-     "u": "https://www.sedaily.com/article/20129180",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3t30Ik4LadSv4aeZ_-QkyZY_bsSdDUkA58KOeIwh-KZLrAsrlArZhqIhgXUc"
-    },
-    {
-     "t": "웹투어, 설 연휴 앞두고 '2027 설 연휴 기획전'... 자유여행 눈길",
-     "u": "https://www.lawissue.co.kr/view.php?ud=202612201848347936cf2d78c68_12",
-     "s": "로이슈",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_8hj05xy6cn_SCqXiv3bh_EAIBnMczH4vIqjkLYC8wVJ-QjZc-D3V1Anmy6c"
-    },
-    {
-     "t": "연차 이틀 쓰면 9일 쉰다…2027년 '황금 여행' 시기는 이때 [여행 라이브]",
-     "u": "https://www.news1.kr/industry/hotel-tourism/6391807",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeKqDVyolsr0wF8zYAV416YBzyGHab1mZrC2dtJp7wFD9GvApYN752h_JG3wM"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "미국 증권거래위원회",
-   "traffic": "",
-   "news": [
-    {
-     "t": "美 SEC, 21년 묵은 '최우선호가 보호' 폐지…토큰화주식 수혜",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01912246645680160&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKFOdGN8f3mdvH8Yr06IeONHGwX2I5C_dopBlcBNpHXTFoXc6xqkqTcnTONxQ"
-    },
-    {
-     "t": "美 SEC, 21년 '주문 보호 규칙' 폐지…토큰화 주식·디파이 빗장 풀린다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853187",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHcdPETLNm7f8BN17rf93pToqLouooa7hOq8bfEKcs_GYBGAm_UDr1d5n8irQ"
-    },
-    {
-     "t": "SEC, 수십 년 된 주식 거래 규정 폐지…미국 시장 구조에 큰 변화",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2214937",
-     "s": "Investing.com 한국어",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXqEDesiNgg1GIgjjUCIgmHkB-UajXBYd0qZtSksQatykafbhI3KJtrI4MrHs"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "경제"
-  },
-  {
-   "kw": "김소유",
-   "traffic": "",
-   "news": [
-    {
-     "t": "트로트 가수 김소유 결혼…\"평생 함께하기로 약속\"",
-     "u": "https://www.yna.co.kr/view/AKR20261221039900005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTACI9bLsTkDkWeVtmxAtJ4qNxkWVnZSWRKmqlHM-NAijvoSEVkPWDEA4F_R9Y"
-    },
-    {
-     "t": "’미스트롯’ 출신 김소유 결혼…절친 송가인·박구윤 축가",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261221111128wcU",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8a8JLHarg17cgUaDX3NYZMUJEeBSZnhL90ShIxVfVQktgepezzVV9tBLzBWs"
-    },
-    {
-     "t": "‘미스트롯’ 출신 김소유, 비연예인과 결혼…절친 송가인 축가",
-     "u": "https://www.kyeonggi.com/article/20261221580061",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeLwjSxiLhgeKpGiRCAHjfRtehSdawmmhxfSNnwsrp85j32-y6mIQDzqK3ZWQ"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "연예"
   }
  ]
 }
