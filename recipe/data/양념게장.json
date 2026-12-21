@@ -221,12 +221,20 @@
      "b": 0
     }
    ],
-   "steps": [],
+   "steps": [
+    "꽃게를 손질한다.",
+    "양념 재료와 채소를 썬다.",
+    "꽃게를 진간장과 채소로 밑간한다.",
+    "양념장을 만든다.",
+    "양념장과 채소를 꽃게에 버무린다."
+   ],
    "servings": null,
    "minutes": null,
    "level": 3,
    "score": 71,
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-19",
+   "vt": 1,
+   "sv": 1
   },
   {
    "id": "_1A0-exceQE",
@@ -335,7 +343,8 @@
    "minutes": null,
    "level": 3,
    "score": 70,
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-19",
+   "vt": 1
   },
   {
    "id": "R8hrt04EojI",
