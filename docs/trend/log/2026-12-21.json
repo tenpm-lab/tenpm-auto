@@ -1041,7 +1041,7 @@
 "kw": "이더 리움",
 "best": 1,
 "first": "16:31",
-"last": "18:01",
+"last": "18:16",
 "sec": "경제",
 "why": "이더리움의 하루 소각량이 15개로 92% 급감했대요.",
 "ev": "",
@@ -1072,7 +1072,7 @@
 "kw": "권력 남용",
 "best": 1,
 "first": "16:46",
-"last": "18:01",
+"last": "18:16",
 "sec": "정치",
 "why": "여야가 계엄 당일 회의록 제출과 법원 탄핵 심판 관련 직권남용을 두고 법사위에서 충돌했대요.",
 "ev": "",
@@ -1080,16 +1080,10 @@
 "story": "국회 법사위에서 여야와 사법부가 12·3 비상계엄 당시 자료 제출 문제를 두고 정면으로 충돌했어요. 민주당 등은 조희대 대법원장 탄핵 관련 자료를 내라고 요구했고요. 노경필 법원행정처장은 이를 국회의 권력 남용과 직권남용이라며 거부했어요.",
 "news": [
 {
-"t": "與 \"계엄때 회의록 내라\"…노경필 \"직권남용\"",
-"u": "https://www.mk.co.kr/news/politics/12239563",
-"s": "매일경제",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyPPBrWU1ezhIedpUjynSYgx0ea9qjQNWeePotvl6pDW1zHnaQp0Im2_Lazv4"
-},
-{
-"t": "與 \"계엄 때 회의록 내라\"... 법원행정처장 \"직권남용\"",
-"u": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/",
-"s": "조선일보",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvxdMMguMEBU44vgMTj-RvxaiOqnunqCHQ1uzRbK3LZd77DbBV166S25nZeJg"
+"t": "법사위, ‘국감 선서 거부’ 조희대 고발 의결…‘직권남용’ 공방도",
+"u": "https://www.hani.co.kr/arti/politics/politics_general/1293005.html",
+"s": "한겨레",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLa_70P_DAFnmyNFqn6npSTnmmA4fnLZrALtjaeqXtDLAMSiFgufotv29hmuY"
 }
 ]
 },
@@ -1097,7 +1091,7 @@
 "kw": "장동주",
 "best": 1,
 "first": "17:16",
-"last": "18:01",
+"last": "18:16",
 "sec": "연예",
 "why": "해킹 피해로 40억 빚을 진 장동주가 건설 현장에서 일하는 근황이 포착됐대요.",
 "ev": "",
@@ -1128,7 +1122,7 @@
 "kw": "일산신도시",
 "best": 1,
 "first": "17:46",
-"last": "18:01",
+"last": "18:16",
 "sec": "경제",
 "why": "1기 신도시 재건축 물량을 대폭 늘리기로 했대요.",
 "ev": "",
@@ -1142,16 +1136,41 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PltW2eOQLi0M785RMHR-xz-MeDR0SnpfOw7FFGNkj2fFwAS5y7LLnyY3dYg"
 },
 {
-"t": "1기 신도시 재건축 문 넓힌다…특별정비구역 내년 9만9000가구, 계획의 4배",
-"u": "https://www.khan.co.kr/article/202612211727001",
-"s": "경향신문",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhMWhxBm0YYWiadSLCvNnOXE8iIXrCcJ1gQ7rZTGwb4wdNDwzSS1qo-4zR0ro"
+"t": "일산에만 3.1만가구…1.5만가구 받은 분당 “너무 적다” 불만",
+"u": "https://www.sedaily.com/article/20129396",
+"s": "서울경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0_U0hhgTfyCf1pyytSdrLwrbPC2RCAjJ6QAu0CeczJNmI8aP_Zy-jCMGn9kk"
 },
 {
-"t": "부천 중동신도시 통합재건축 ‘순항’…4개 마을 예비사업시행자 지정",
-"u": "https://www.kyeonggi.com/article/20261221580078",
-"s": "경기일보",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTh5TVG09EgKhhXrU5XQj7WraApIXFKODt2t9ljNw4tY5KpDz0K54mfjq_I0Ns"
+"t": "내년 1기 신도시 특별정비구역 지정 가능물량 9만 9000호로 확대",
+"u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978399",
+"s": "대한민국 정책브리핑",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS14mqIMqakAbUrRfrvkBx-OQL3diCDHHuvlM6Hzylk-KJlwp_74jhTUG2oNxk"
+}
+]
+},
+{
+"kw": "신용카드",
+"best": 1,
+"first": "18:16",
+"last": "18:16",
+"sec": "경제",
+"why": "취약계층을 위해 월 50만 원 한도의 신용카드를 추진한다고 해요.",
+"ev": "",
+"topic": "취약계층 월 50만원 신용카드",
+"story": "신용카드를 발급받기 어려운 취약계층을 위해 월 50만 원 한도의 소액 신용카드 발급이 추진돼요. 금융위원회는 서민금융 지원 확대를 위해 이 같은 복합지원 업무계획을 밝혔어요. 이르면 내년 4월부터 발급이 가능해질 전망이에요.",
+"news": [
+{
+"t": "서민금융 복합지원에 주거복지서비스 연계…월 50만 원 신용카드 추진도",
+"u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978411",
+"s": "대한민국 정책브리핑",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmLVZbWWMzcNskg9BFJGhojEcC5Sbrj5ZFlnKogwFyIsxmc5dEB1iL3tukTdU"
+},
+{
+"t": "취약계층에 ‘月 50만원’ 신용카드 나온다…6개월 후 한도 증액 가능",
+"u": "https://www.donga.com/news/Economy/article/all/20261221/135238460/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_wfBbr2HK4UCVE4S6vM9yLUGmdR7kMhI73trUOrsJFUFyamRitvfvHhniDkk"
 }
 ]
 },
@@ -1833,7 +1852,7 @@
 "kw": "수사",
 "best": 2,
 "first": "17:16",
-"last": "18:01",
+"last": "18:16",
 "sec": "사회",
 "why": "경찰이 조작기소 특검에 서울청 수사과장 등 11명을 파견했대요.",
 "ev": "",
@@ -1841,10 +1860,10 @@
 "story": "경찰이 조작기소 특검에 서울청 수사과장 등을 포함해 11명을 파견했어요. 조작기소 특별검사팀이 출범하며 본격적인 수사에 돌입했대요.",
 "news": [
 {
-"t": "이임성 조작기소 특검, 개소식 갖고 본격 수사 돌입…이재명 대통령 연관 사건 6건도 수사",
-"u": "https://www.kyeonggi.com/article/20261221580499",
-"s": "경기일보",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkSkGqY_xJcInY0lCEDQcEwHpKM2hInwMtOYvAVPcbvf3nPCu7xZXufszxGVY"
+"t": "조작기소 특검 출범...\"수사 절차 중점적으로 살필 것\"",
+"u": "https://www.ytn.co.kr/_cs/_ln_0103_202612211434342633_005.html",
+"s": "YTN",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-CUMvH-kMkadn3CyNjhjElV1m6AgNVhXvxiHnra18KhlL3fUsqW0UPbSrsFw"
 }
 ]
 },
@@ -1852,7 +1871,7 @@
 "kw": "파주시",
 "best": 2,
 "first": "17:46",
-"last": "18:01",
+"last": "18:16",
 "sec": "사회",
 "why": "2027년 도시발전 전략과 평화경제특구 유치를 추진한대요.",
 "ev": "",
@@ -2269,6 +2288,37 @@
 "u": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088",
 "s": "머니투데이",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrcjtQCZLc5eCaHvKzbE3v--gonEjySkTLeC4z60JmPhJtOnz2uB-Wupl60E"
+}
+]
+},
+{
+"kw": "가수",
+"best": 3,
+"first": "18:01",
+"last": "18:16",
+"sec": "연예",
+"why": "연령대별 조사에서 BTS와 임영웅이 올해를 빛낸 가수 1위에 꼽혔대요.",
+"ev": "",
+"topic": "올해를 빛낸 가수 BTS 임영웅",
+"story": "방탄소년단과 임영웅이 연령대별 조사에서 올해를 빛낸 가수 1위에 꼽혔어요. 30대 이하 부문에서는 방탄소년단이, 40대 이상 부문에서는 임영웅이 정상을 차지했어요. 한국갤럽이 발표한 조사 결과예요.",
+"news": [
+{
+"t": "30대 이하는 BTS·40대 이상은 임영웅…올해를 빛낸 가수 1위",
+"u": "https://www.yna.co.kr/view/AKR20261221143300005",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtHQeSFLKCGJCwkYg1lLcApa1_7V3pPuCSnca2l3r7qKG2wl8SyjxxJS0Pnvk"
+},
+{
+"t": "BTS·임영웅 ’올해의 가수 1위’…’거제 야호’ 리센느, 첫 10위권",
+"u": "https://www.yonhapnewstv.co.kr/news/AKR20261221163301bs7",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScONxUwjsGkYDOVGsverBMmeRElKCJ1Hl6VyWlm9YioSp8fBDcDjvgNcpMAJg"
+},
+{
+"t": "30대 이하는 아이돌, 40대 이상은 트로트…BTS-임영웅 ‘올해를 빛낸 가수’ 1위",
+"u": "https://www.donga.com/news/Culture/article/all/20261221/135240598/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHjxyxWHkHSozV2eeyTyqJBdIrcO06ySSnbW6kk1_3OTbstY9em6gy8oC2qSI"
 }
 ]
 },
