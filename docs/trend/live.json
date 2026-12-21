@@ -2487,7 +2487,7 @@
   {
    "kw": "k-컬처밸리 아레나",
    "first": "14:16",
-   "last": "14:32",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2515,7 +2515,7 @@
   {
    "kw": "수도권 광역급행철도 c노선",
    "first": "14:16",
-   "last": "14:32",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2545,7 +2545,7 @@
   {
    "kw": "공효진",
    "first": "14:16",
-   "last": "14:32",
+   "last": "14:46",
    "best": 3,
    "news": [
     {
@@ -2603,7 +2603,7 @@
   {
    "kw": "대우건설",
    "first": "14:32",
-   "last": "14:32",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2631,7 +2631,7 @@
   {
    "kw": "포스코퓨처엠",
    "first": "14:32",
-   "last": "14:32",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2655,103 +2655,125 @@
    ],
    "sec": "경제",
    "sec2": []
-  }
- ],
- "why": {
-  "위스키": {
-   "why": "홈파티 시즌을 겨냥해 연말에 위스키 등을 최대 40% 할인한다고 해요.",
-   "topic": "세븐일레븐 위스키 할인",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "whisky bottle"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/15/AKR20261215026500030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261215026500030",
-   "story": "세븐일레븐이 연말 홈파티 수요를 겨냥해 와인과 위스키 173종을 할인한다고 해요. 본격적인 연말 시즌을 맞아 최대 40%까지 할인 판매해요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Black_%26_White_%28whisky%29_bottle_04.jpg",
-    "s": "https://api.openverse.org/v1/images/7180cf47-9d53-4413-8cc3-4281356f4d32/thumb/?format=json",
-    "by": "Pinakpani",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=126407316"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3Dy6iuQS_UkXu5yZcwcqlX9Rs8QiUgxnhYfKHXXehTMYio_xSsq8K6GJbM6g"
   },
-  "윤상도": {
-   "why": "대법원장 탄핵소추 여파로 현직 법원장으로는 처음으로 사의를 표명했대요.",
-   "topic": "윤상도 서울북부지법원장 사의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+  {
+   "kw": "이더리움",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "이더리움(ETH), 하루 소각량 15개로 92% 급감…신규 발행 0.5%만 상쇄",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853914",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
+    },
+    {
+     "t": "지수 제자리여도 5%대 손실…이더리움 3배 ETF",
+     "u": "https://www.coinreaders.com/280183",
+     "s": "코인리더스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZFaiR20g8Zw1Fv397lcL7BSN8n88rDGHtkhrt2jpIxK3N0bCokgOI11d8yg"
+    },
+    {
+     "t": "나스닥 3배 비트코인·이더 ETP 규제 관문 넘었지만…등록 효력 전엔 거래 못 한다",
+     "u": "https://www.wikitree.co.kr/articles/1183896",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bfdYRHSdf4PyURYh4NQFLQgvJWLwGDixXfEQE5QAK14WGKja9soIAmGpC24"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "충청타임즈",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "김은아 충남 아산시의원, \"아산호에 이어 삽교호까지…아산시의 에너지 주도권은 어디에 있나\"",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118746",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4SHnKdDhntCKuoS1itjBa8jz0SZOG7_fSNPQR5e3EELauGKJ4LKsCfjVLUKQ"
+    },
+    {
+     "t": "“수익 3:3:3 공유·21일 실시협약 뒤 민관협의회”… 농어촌공사, 아산호 수상태양광 논란 해명",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=357761",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs6Ph5HtaOmhgIeth91j-qbQdWCY3-fIB_CQg1YAoX-SCqSUsUA9DeaSj_wMU"
+    },
+    {
+     "t": "주민 빼고 공모부터··· 한국농어촌공사 ‘갑질’ 논란",
+     "u": "https://www.hankookilbo.com/news/article/A2026121300130004260",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi8Lw2NErh5SRDqUiaH2pjKnfrHqNsoRQ-qGIpacXHGMKCkPaH_3jlPrBhWEU"
+    }
+   ],
    "sec": "사회",
    "sec2": [
     "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "court building"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/16/135210128.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261216/135210116/1",
-   "story": "윤상도 서울북부지법원장이 대법원에 사직 의사를 밝혔대요. 조희대 대법원장 탄핵소추안 가결 이후 현직 법원장으로는 처음이에요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Thurston_County_Courthouse%2C_aka_Capitol_Court_Building%2C_Olympia%2C_Washington%2C_June_23%2C_2025.jpg",
-    "s": "https://api.openverse.org/v1/images/2974227b-b019-4200-8d5a-b3ea4c32fdb1/thumb/?format=json",
-    "by": "OceanLoop",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=168400691"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM45dZ4kiD7lY7ruEQFt39qd2vRIrFHIvhTf7TIdliNq4PmXCZaXfqtgIUwiE"
+   ]
   },
-  "종합운동장": {
-   "why": "따뜻한동행과 YG엔터가 고양종합운동장 등의 장애인 관람 시설을 개선했대요.",
-   "topic": "고양종합운동장 장애인 시설 개선",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "생활",
-    "연예"
+  {
+   "kw": "한미정상회담",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "홍준표 “트럼프 별장 소환돼 청구서 강요받는 한국 대통령…그게 정상회담인가”",
+     "u": "https://www.hani.co.kr/arti/politics/politics_general/1292772.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqjbSSIwA3EAml8w3ywf5Wl4r1lgBIpJTwZDTklVkvLPyUDZSJlQSYhVALW20"
+    },
+    {
+     "t": "오세훈 “한미동맹 골든타임 놓쳐… 등골 서늘”",
+     "u": "https://biz.chosun.com/topics/topics_social/2026/12/21/SW3UZYQLRVAY3AE6TGI3NZ7ZPE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ50xZxTwKn9-TW8Shlhz3tGM9Co3X8KAOVhJyvW6ew0MXPY4imYb7lgKweS0k"
+    },
+    {
+     "t": "\"마러라고 간 것만 성과... 대한민국 대통령, 모욕 당해\"",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296018",
+     "s": "OhmyNews",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbqnUR3e1XZRlJaTeHjEWzL6dzkvd2XrSnpCCkuKHuDdlRYu1V42cvBEcisdQ"
+    }
    ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stadium exterior architecture"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/15/135205695.2.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261215/135205738/1",
-   "story": "따뜻한동행과 YG엔터가 고양종합운동장 등의 장애인 관람 시설을 개선했대요. 고양종합운동장은 휠체어석 시야를 가리던 철제 난간이 투명 강화유리로 바뀌었어요. 장애 유형별 관람 편의를 높이기 위한 조치예요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/LucasOilStadiumTheLuke.jpg",
-    "s": "https://api.openverse.org/v1/images/0a56dbf2-4483-47d4-ac43-5583efc8f59b/thumb/?format=json",
-    "by": "Josh Hallett from Winter Haven, FL, USA",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=6209088"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQcEiPyfl_TxbsOqsSpRDHO_ygZPedS9vZVFLpC404ovY8L4nSv9TapsBAfKZQ"
+   "sec": "정치",
+   "sec2": []
   },
+  {
+   "kw": "서울 눈",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 6,
+   "news": [
+    {
+     "t": "[날씨] 낮에도 찬 바람...수도권 등 빗방울·눈 날림",
+     "u": "https://www.ytn.co.kr/_ln/0108_202612211301539353",
+     "s": "YTN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0aaqjHR2U38gxW4CPEZuloBoSLXitLgwHNVjcrj2SNJEJ4KdTLU7wESalmHk"
+    },
+    {
+     "t": "[포토] 영하권 강추위 출근길",
+     "u": "https://www.viva100.com/article/20261221500167",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHFG8IhxiK0Iderm9srRGaowgEwSAiXg9FOIM09RGMLB-XMWGbs_WuqNUHX3g"
+    },
+    {
+     "t": "유모차끌고 광화문광장 나들이 온 시민들, 너무 춥다",
+     "u": "https://www.newsis.com/view/NISI20261220_0021574267",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNSp2KuOI65OTyuILlZvFhfYfI5NIwyQdu6ESnun4f8ij-uZKVkoHmw_mmJmI"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
+  }
+ ],
+ "why": {
   "최형우": {
    "why": "KIA가 돈을 더 많이 줬지만 조금 서운해서 삼성 복귀를 택했다고 밝혔대요.",
    "topic": "최형우 삼성 복귀 비화",
@@ -20159,35 +20181,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFk_R-gWoaD60Jovsrw2XPmgeb5Rvz7Rtpkjn0_5avdVCIbXtd88bx657q-M8"
   },
-  "대우건설": {
-   "why": "올해 도시정비 사업 수주액이 8조 원을 돌파하며 창사 이래 최대 실적을 달성했대요.",
-   "topic": "대우건설 도시정비 수주 8조",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern corporate office building"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/10/27/134918149.2.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
-   "story": "대우건설이 GTX 금정역 재개발사업을 수주하며 올해 도시정비사업 누적 수주액 8조 원을 돌파했어요. 목동과 여의도에 이어 핵심지 공략이 통하면서 창사 이래 최대 실적을 기록했대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8184/8123419948_da4b5b3222_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e296e79e-7751-4602-b2d6-d16b675f46ba/thumb/?format=json",
-    "by": "Honor Photo Bar",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88579532@N03/8123419948"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN9WvwBp6ViV9uumD-2XR_R8qctn7jDSx8Axr8XkF40h6XC8Z0v6GaiFDDdg"
-  },
   "경마공원": {
    "why": "한국마사회가 경마공원 이전 논의를 가속하고 경기도와 협력 방안을 모색 중이래요.",
    "topic": "한국마사회 경마공원 이전 논의",
@@ -20248,35 +20241,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbWaJNrti_EQr_XhlgvunqVAjA80c8dAk1C-Y6FqXVY6QG44RqG4HJjqipdRU"
   },
-  "k-컬처밸리 아레나": {
-   "why": "고양 K-컬처밸리 아레나가 반쪽으로 재개되면서 절반 부지는 안갯속에 빠졌대요.",
-   "topic": "고양 K컬처밸리 아레나 재개",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern concert arena"
-   },
-   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339813_683989_352_v150.jpg",
-   "imgs": "인천일보",
-   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339813",
-   "story": "약 4년간 멈춰 있던 고양 K-컬처밸리 아레나 건립사업이 재개 수순에 들어갔어요. 하지만 전체 사업부지의 절반가량을 차지하는 나머지 부지는 아직 개발 방식이 확정되지 않았대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5542/9505637121_56622e3c60_b.jpg",
-    "s": "https://api.openverse.org/v1/images/aeef9a51-ea17-42df-b266-e4026fee2d46/thumb/?format=json",
-    "by": "shannonpatrick17",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/10799351@N00/9505637121"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsGhk_wHuMg4eL4_N3zlO3hOURy4_lJI3Zv8Y0RiEBXhbDU9WB97QcvZOqLo"
-  },
   "스테픈 커리": {
    "why": "스테픈 커리가 잦은 부상과 팔꿈치 부상으로 결장하며 팀이 2연패를 당했대요.",
    "topic": "스테픈 커리 팔꿈치 부상",
@@ -20298,35 +20262,6 @@
    "st": 0,
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY5tekQK_sZq0piZi0qZo6IepW43uFmzt_AKpETPnFA7CPKIOiEyoDw3XcTds"
-  },
-  "포스코퓨처엠": {
-   "why": "글로벌 업체와 4천200억 원 규모의 배터리 음극재 공급계약을 체결했대요.",
-   "topic": "포스코퓨처엠 음극재 공급계약",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "lithium ion battery anode"
-   },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/20/news-p.v1.20261220.3335bb32344243ceb0b1759381dda105_P1.png",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20128958",
-   "story": "포스코퓨처엠이 글로벌 배터리 업체와 4천200억 원 규모의 흑연 음극재 장기 공급계약을 체결했어요. 중국의 저가 공세 속에서 공급망 재편을 반전의 계기로 삼아 사업 경쟁력을 키우고 있대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/52200136367_ee00808711_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6e035779-a74b-4194-8e74-c3b0a62bc927/thumb/?format=json",
-    "by": "Jacobs School of Engineering",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/52938224@N08/52200136367"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6190l0Hd5SqSSNNRXO7v2CybeAL4gcFYhX1hOtvi1I_Ky1gsavPnmiecW0dM"
   },
   "수도권 광역급행철도 c노선": {
    "why": "GTX-C노선 왕십리역 대합실 지하화 문제를 두고 갈등이 이어져 권익위가 중재에 착수했대요.",
@@ -20359,6 +20294,124 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3NWlvbdG9UCJ2HDF-BXTQJu_E5gWILj0592yNux75Xs3D1Y2OtbhEm-8DLS8"
   },
+  "한미정상회담": {
+   "why": "트럼프 별장에 소환돼 청구서만 강요받았다는 지적이 나왔대요.",
+   "topic": "한미정상회담 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "us korea summit flags"
+   },
+   "img": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/original/2026/1220/20261220500815.webp",
+   "imgs": "한겨레",
+   "imgu": "https://www.hani.co.kr/arti/politics/politics_general/1292772.html",
+   "story": "미국 플로리다주 마러라고 리조트에서 한미정상회담이 열렸어요. 홍준표 전 대구시장은 대통령 별장에 소환되어 청구서만 강요받았다고 주장했어요. 최종건 연세대학교 교수는 마러라고에 간 것만 성과라며 비판했어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2437/5817264792_7a16cc0c86_b.jpg",
+    "s": "https://api.openverse.org/v1/images/08eb7af1-24d0-4469-b8c7-1e193da596c3/thumb/?format=json",
+    "by": "DonkeyHotey",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/47422005@N04/5817264792"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqjbSSIwA3EAml8w3ywf5Wl4r1lgBIpJTwZDTklVkvLPyUDZSJlQSYhVALW20"
+  },
+  "충청타임즈": {
+   "why": "김은아 아산시의원이 아산호에 이어 삽교호까지 에너지 주도권을 물었대요.",
+   "topic": "아산시의원 아산호 태양광 지적",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "floating solar panels lake"
+   },
+   "img": "https://cdn.ccdn.co.kr/news/thumbnail/202612/1118746_632534_5510_v150.jpg",
+   "imgs": "충청매일",
+   "imgu": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118746",
+   "story": "김은아 아산시의원이 아산호에 이어 삽교호까지 에너지 주도권을 지적했어요. 아산시의 재생에너지가 지역 소득으로 이어지도록 시 주도 집적화단지 추진을 요구했대요. 한국농어촌공사는 사업 추진 과정에서 소통을 강화하겠다고 밝혔어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Herons_or_storks_next_to_solar_panels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c3ecafee-a72e-492c-bc99-9cb226311f5e/thumb/?format=json",
+    "by": "A Random Internaut",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=201982071"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4SHnKdDhntCKuoS1itjBa8jz0SZOG7_fSNPQR5e3EELauGKJ4LKsCfjVLUKQ"
+  },
+  "서울 눈": {
+   "why": "낮에도 찬 바람이 불며 수도권 등에 빗방울과 눈이 날렸대요.",
+   "topic": "수도권 눈 날림 강추위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "snowy winter street seoul"
+   },
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1221/202612211301539353_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_ln/0108_202612211301539353",
+   "story": "서울 아침 체감온도가 영하 9도로 떨어졌어요. 낮에도 찬 바람이 불며 수도권 등에 빗방울과 눈이 날렸대요. 제주도에는 약한 비와 눈이 내렸어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4022/4244344116_cc0b33a797_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f2a59c9a-0f30-4cd6-808a-502022d3e46f/thumb/?format=json",
+    "by": "namho",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/41894171246@N01/4244344116"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0aaqjHR2U38gxW4CPEZuloBoSLXitLgwHNVjcrj2SNJEJ4KdTLU7wESalmHk"
+  },
+  "k-컬처밸리 아레나": {
+   "why": "고양 K-컬처밸리 아레나가 반쪽으로 재개되면서 절반 부지는 안갯속에 빠졌대요.",
+   "topic": "고양 K컬처밸리 아레나 재개",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern concert arena"
+   },
+   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339813_683989_352_v150.jpg",
+   "imgs": "인천일보",
+   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339813",
+   "story": "약 4년간 멈춰 있던 고양 K-컬처밸리 아레나 건립사업이 재개 수순에 들어갔어요. 하지만 전체 사업부지의 절반가량을 차지하는 나머지 부지는 아직 개발 방식이 확정되지 않았대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5542/9505637121_56622e3c60_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aeef9a51-ea17-42df-b266-e4026fee2d46/thumb/?format=json",
+    "by": "shannonpatrick17",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10799351@N00/9505637121"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsGhk_wHuMg4eL4_N3zlO3hOURy4_lJI3Zv8Y0RiEBXhbDU9WB97QcvZOqLo"
+  },
   "공효진": {
    "why": "공효진이 10세 연하 케빈오와의 달콤한 일상과 뉴욕에서의 모임을 공개했대요.",
    "topic": "공효진 뉴욕 일상",
@@ -20387,6 +20440,95 @@
     "src": "https://commons.wikimedia.org/wiki/File:Gong_Hyo_Jin_(Sep_2016).png"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY_sf54zwDVc-82-bCFwXfKxux3ycGJWT8NY7eh8J6go65tV2kURqMOZjCXgI"
+  },
+  "이더리움": {
+   "why": "하루 소각량이 15개로 92% 급감했대요.",
+   "topic": "이더리움 소각량 급감",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "ethereum cryptocurrency coin"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853914_441766_1712_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853914",
+   "story": "이더리움 네트워크의 하루 소각량이 15개로 92% 급감했어요. 이로 인해 유통 물량이 매일 3,000개 넘게 순증가하고 있대요. 단기 수급 경계감이 커지며 가격이 1,540달러로 밀렸어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/636/30770563673_091cd8c2c0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/273b5b47-94ad-4d5b-a31d-e95619d4d38a/thumb/?format=json",
+    "by": "btckeychain",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/100239928@N08/30770563673"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
+  },
+  "포스코퓨처엠": {
+   "why": "글로벌 업체와 4천200억 원 규모의 배터리 음극재 공급계약을 체결했대요.",
+   "topic": "포스코퓨처엠 음극재 공급계약",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lithium ion battery anode"
+   },
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/20/news-p.v1.20261220.3335bb32344243ceb0b1759381dda105_P1.png",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20128958",
+   "story": "포스코퓨처엠이 글로벌 배터리 업체와 4천200억 원 규모의 흑연 음극재 장기 공급계약을 체결했어요. 중국의 저가 공세 속에서 공급망 재편을 반전의 계기로 삼아 사업 경쟁력을 키우고 있대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/52200136367_ee00808711_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6e035779-a74b-4194-8e74-c3b0a62bc927/thumb/?format=json",
+    "by": "Jacobs School of Engineering",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/52938224@N08/52200136367"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6190l0Hd5SqSSNNRXO7v2CybeAL4gcFYhX1hOtvi1I_Ky1gsavPnmiecW0dM"
+  },
+  "대우건설": {
+   "why": "올해 도시정비 사업 수주액이 8조 원을 돌파하며 창사 이래 최대 실적을 달성했대요.",
+   "topic": "대우건설 도시정비 수주 8조",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern corporate office building"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/10/27/134918149.2.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261221/135238220/1",
+   "story": "대우건설이 GTX 금정역 재개발사업을 수주하며 올해 도시정비사업 누적 수주액 8조 원을 돌파했어요. 목동과 여의도에 이어 핵심지 공략이 통하면서 창사 이래 최대 실적을 기록했대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8184/8123419948_da4b5b3222_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e296e79e-7751-4602-b2d6-d16b675f46ba/thumb/?format=json",
+    "by": "Honor Photo Bar",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88579532@N03/8123419948"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN9WvwBp6ViV9uumD-2XR_R8qctn7jDSx8Axr8XkF40h6XC8Z0v6GaiFDDdg"
   }
  },
  "recent": [
@@ -30129,7 +30271,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoizqeyBAIF1ZWbYVfIxW3nS5r6Qu7IIeTxOphJCYsmsUzfI_pR8UJxYWZGM"
     }
    ],
-   "at": "2026-12-21 14:32",
+   "at": "2026-12-21 14:46",
    "sec": "생활",
    "sec2": []
   },
@@ -30155,7 +30297,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvOm7qFxoqV-J7L4ubwTEKtPtn1fsgODUV5Ggbs5QCvLRk-HYlpnQCyRlIRpU"
     }
    ],
-   "at": "2026-12-21 14:32",
+   "at": "2026-12-21 14:46",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30183,7 +30325,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP600XWYUSlAd_tsKB2Mck3nCBQol0gxYNNe1m00kT9SFUgbAAjN5sw_cM__g"
     }
    ],
-   "at": "2026-12-21 14:32",
+   "at": "2026-12-21 14:46",
    "sec": "연예",
    "sec2": []
   },
@@ -30237,7 +30379,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg1GOuJVCgv0tY4gCe9xRWxmPp_c2RN-vaYUAsVk54u85fLMObSx4LyrcF0x0"
     }
    ],
-   "at": "2026-12-21 14:32",
+   "at": "2026-12-21 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -30263,21 +30405,217 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcC0YfqtO78Q8klmzQN9KhwG_UkFPcc3oUY6wkVmrqLMfkoVAwlxySPRhH70"
     }
    ],
-   "at": "2026-12-21 14:32",
+   "at": "2026-12-21 14:46",
    "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "이더리움",
+   "news": [
+    {
+     "t": "이더리움(ETH), 하루 소각량 15개로 92% 급감…신규 발행 0.5%만 상쇄",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853914",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
+    },
+    {
+     "t": "지수 제자리여도 5%대 손실…이더리움 3배 ETF",
+     "u": "https://www.coinreaders.com/280183",
+     "s": "코인리더스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZFaiR20g8Zw1Fv397lcL7BSN8n88rDGHtkhrt2jpIxK3N0bCokgOI11d8yg"
+    },
+    {
+     "t": "나스닥 3배 비트코인·이더 ETP 규제 관문 넘었지만…등록 효력 전엔 거래 못 한다",
+     "u": "https://www.wikitree.co.kr/articles/1183896",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bfdYRHSdf4PyURYh4NQFLQgvJWLwGDixXfEQE5QAK14WGKja9soIAmGpC24"
+    }
+   ],
+   "at": "2026-12-21 14:46",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "충청타임즈",
+   "news": [
+    {
+     "t": "김은아 충남 아산시의원, \"아산호에 이어 삽교호까지…아산시의 에너지 주도권은 어디에 있나\"",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118746",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4SHnKdDhntCKuoS1itjBa8jz0SZOG7_fSNPQR5e3EELauGKJ4LKsCfjVLUKQ"
+    },
+    {
+     "t": "“수익 3:3:3 공유·21일 실시협약 뒤 민관협의회”… 농어촌공사, 아산호 수상태양광 논란 해명",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=357761",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs6Ph5HtaOmhgIeth91j-qbQdWCY3-fIB_CQg1YAoX-SCqSUsUA9DeaSj_wMU"
+    },
+    {
+     "t": "주민 빼고 공모부터··· 한국농어촌공사 ‘갑질’ 논란",
+     "u": "https://www.hankookilbo.com/news/article/A2026121300130004260",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi8Lw2NErh5SRDqUiaH2pjKnfrHqNsoRQ-qGIpacXHGMKCkPaH_3jlPrBhWEU"
+    }
+   ],
+   "at": "2026-12-21 14:46",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "한미정상회담",
+   "news": [
+    {
+     "t": "홍준표 “트럼프 별장 소환돼 청구서 강요받는 한국 대통령…그게 정상회담인가”",
+     "u": "https://www.hani.co.kr/arti/politics/politics_general/1292772.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqjbSSIwA3EAml8w3ywf5Wl4r1lgBIpJTwZDTklVkvLPyUDZSJlQSYhVALW20"
+    },
+    {
+     "t": "오세훈 “한미동맹 골든타임 놓쳐… 등골 서늘”",
+     "u": "https://biz.chosun.com/topics/topics_social/2026/12/21/SW3UZYQLRVAY3AE6TGI3NZ7ZPE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ50xZxTwKn9-TW8Shlhz3tGM9Co3X8KAOVhJyvW6ew0MXPY4imYb7lgKweS0k"
+    },
+    {
+     "t": "\"마러라고 간 것만 성과... 대한민국 대통령, 모욕 당해\"",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296018",
+     "s": "OhmyNews",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbqnUR3e1XZRlJaTeHjEWzL6dzkvd2XrSnpCCkuKHuDdlRYu1V42cvBEcisdQ"
+    }
+   ],
+   "at": "2026-12-21 14:46",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "서울 눈",
+   "news": [
+    {
+     "t": "[날씨] 낮에도 찬 바람...수도권 등 빗방울·눈 날림",
+     "u": "https://www.ytn.co.kr/_ln/0108_202612211301539353",
+     "s": "YTN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0aaqjHR2U38gxW4CPEZuloBoSLXitLgwHNVjcrj2SNJEJ4KdTLU7wESalmHk"
+    },
+    {
+     "t": "[포토] 영하권 강추위 출근길",
+     "u": "https://www.viva100.com/article/20261221500167",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHFG8IhxiK0Iderm9srRGaowgEwSAiXg9FOIM09RGMLB-XMWGbs_WuqNUHX3g"
+    },
+    {
+     "t": "유모차끌고 광화문광장 나들이 온 시민들, 너무 춥다",
+     "u": "https://www.newsis.com/view/NISI20261220_0021574267",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNSp2KuOI65OTyuILlZvFhfYfI5NIwyQdu6ESnun4f8ij-uZKVkoHmw_mmJmI"
+    }
+   ],
+   "at": "2026-12-21 14:46",
+   "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 14:32",
+ "updated": "2026-12-21 14:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "대우건설",
+   "kw": "이더리움",
    "traffic": "200+",
+   "news": [
+    {
+     "t": "이더리움(ETH), 하루 소각량 15개로 92% 급감…신규 발행 0.5%만 상쇄",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=853914",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
+    },
+    {
+     "t": "지수 제자리여도 5%대 손실…이더리움 3배 ETF",
+     "u": "https://www.coinreaders.com/280183",
+     "s": "코인리더스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZFaiR20g8Zw1Fv397lcL7BSN8n88rDGHtkhrt2jpIxK3N0bCokgOI11d8yg"
+    },
+    {
+     "t": "나스닥 3배 비트코인·이더 ETP 규제 관문 넘었지만…등록 효력 전엔 거래 못 한다",
+     "u": "https://www.wikitree.co.kr/articles/1183896",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bfdYRHSdf4PyURYh4NQFLQgvJWLwGDixXfEQE5QAK14WGKja9soIAmGpC24"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "충청타임즈",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "김은아 충남 아산시의원, \"아산호에 이어 삽교호까지…아산시의 에너지 주도권은 어디에 있나\"",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118746",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4SHnKdDhntCKuoS1itjBa8jz0SZOG7_fSNPQR5e3EELauGKJ4LKsCfjVLUKQ"
+    },
+    {
+     "t": "“수익 3:3:3 공유·21일 실시협약 뒤 민관협의회”… 농어촌공사, 아산호 수상태양광 논란 해명",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=357761",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs6Ph5HtaOmhgIeth91j-qbQdWCY3-fIB_CQg1YAoX-SCqSUsUA9DeaSj_wMU"
+    },
+    {
+     "t": "주민 빼고 공모부터··· 한국농어촌공사 ‘갑질’ 논란",
+     "u": "https://www.hankookilbo.com/news/article/A2026121300130004260",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRi8Lw2NErh5SRDqUiaH2pjKnfrHqNsoRQ-qGIpacXHGMKCkPaH_3jlPrBhWEU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "한미정상회담",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "홍준표 “트럼프 별장 소환돼 청구서 강요받는 한국 대통령…그게 정상회담인가”",
+     "u": "https://www.hani.co.kr/arti/politics/politics_general/1292772.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqjbSSIwA3EAml8w3ywf5Wl4r1lgBIpJTwZDTklVkvLPyUDZSJlQSYhVALW20"
+    },
+    {
+     "t": "오세훈 “한미동맹 골든타임 놓쳐… 등골 서늘”",
+     "u": "https://biz.chosun.com/topics/topics_social/2026/12/21/SW3UZYQLRVAY3AE6TGI3NZ7ZPE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ50xZxTwKn9-TW8Shlhz3tGM9Co3X8KAOVhJyvW6ew0MXPY4imYb7lgKweS0k"
+    },
+    {
+     "t": "\"마러라고 간 것만 성과... 대한민국 대통령, 모욕 당해\"",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296018",
+     "s": "OhmyNews",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbqnUR3e1XZRlJaTeHjEWzL6dzkvd2XrSnpCCkuKHuDdlRYu1V42cvBEcisdQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "대우건설",
+   "traffic": "500+",
    "news": [
     {
      "t": "목동·여의도 이어 금정역까지…대우건설 도시정비 수주 8조 원 ‘역대 최대’",
@@ -30298,14 +30636,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg1GOuJVCgv0tY4gCe9xRWxmPp_c2RN-vaYUAsVk54u85fLMObSx4LyrcF0x0"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "포스코퓨처엠",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "포스코퓨처엠, 배터리 음극재 사업 강자로 ‘우뚝’",
@@ -30326,9 +30664,37 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcC0YfqtO78Q8klmzQN9KhwG_UkFPcc3oUY6wkVmrqLMfkoVAwlxySPRhH70"
     }
    ],
+   "mark": "down",
+   "d": -3,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "서울 눈",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[날씨] 낮에도 찬 바람...수도권 등 빗방울·눈 날림",
+     "u": "https://www.ytn.co.kr/_ln/0108_202612211301539353",
+     "s": "YTN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0aaqjHR2U38gxW4CPEZuloBoSLXitLgwHNVjcrj2SNJEJ4KdTLU7wESalmHk"
+    },
+    {
+     "t": "[포토] 영하권 강추위 출근길",
+     "u": "https://www.viva100.com/article/20261221500167",
+     "s": "브릿지경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRHFG8IhxiK0Iderm9srRGaowgEwSAiXg9FOIM09RGMLB-XMWGbs_WuqNUHX3g"
+    },
+    {
+     "t": "유모차끌고 광화문광장 나들이 온 시민들, 너무 춥다",
+     "u": "https://www.newsis.com/view/NISI20261220_0021574267",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNSp2KuOI65OTyuILlZvFhfYfI5NIwyQdu6ESnun4f8ij-uZKVkoHmw_mmJmI"
+    }
+   ],
    "mark": "new",
    "d": 0,
-   "sec": "경제",
+   "sec": "생활",
    "sec2": []
   },
   {
@@ -30354,8 +30720,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzoizqeyBAIF1ZWbYVfIxW3nS5r6Qu7IIeTxOphJCYsmsUzfI_pR8UJxYWZGM"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "생활",
    "sec2": []
   },
@@ -30382,8 +30748,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvOm7qFxoqV-J7L4ubwTEKtPtn1fsgODUV5Ggbs5QCvLRk-HYlpnQCyRlIRpU"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30418,38 +30784,8 @@
    "sec2": []
   },
   {
-   "kw": "경마공원",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "공공기관 이전 ‘D-2’…제주 막판 총력전",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853683",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUbKtwiw7ZR5XK3bhp4y4KJA5zDBBDsbpgpcrVxU1tqWUZkdTp-XrVOJucF0M"
-    },
-    {
-     "t": "[단독] 마사회 이전 법리 검토…2차 공공이전 본격화",
-     "u": "https://www.fnnews.com/news/202612201817021096",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmd53vbJZYr3KrtoiP9fEBGZZJ7NdjlaVpPurkGEPcZXW8hmkaoL3-ZsBgzR0"
-    },
-    {
-     "t": "한국마사회, 경마공원 이전 논의 가속…경기도와 협력 방안 모색",
-     "u": "https://www.newspim.com/news/view/20261219000095",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcxMnGuRrmZJe-YdwclalVp2o3RC5I7Z-03-fw7Cno6YhgwY0Xgmhoa8aAE3w"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "김태희",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "김태희는 어디로…비, 훌쩍 큰 딸과 홍콩서 포착",
@@ -30471,91 +30807,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "스테픈 커리",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "‘커리 31점·렌더보그 26점’ 골든스테이트, 밀워키 제압…3연패 탈출",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853909",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Zx8XTRupiPf6PPJSxSY_lR5tb6580TijZ6k_NZE4FbhB03sPZUA_NVGWh9A"
-    },
-    {
-     "t": "[골든스테이트 밀워키] 관중석으로 넘어지는 조지 니앙",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3788402",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQkSogrrAxtnkNjDqmCcguSex9Czemq4nUQmjYR_WRipVBXjpyNCum0x_ChHc"
-    },
-    {
-     "t": "스테픈 커리 4쿼터 접수…골든스테이트, 밀워키 꺾고 3연패 탈출",
-     "u": "https://www.kukinews.com/article/view/kuk202612210107",
-     "s": "쿠키뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqSsztKMfiPljBXZdLOrLV_4UXtHmExrHnvhvuXT7Z-qKR6cWFMHhz7VtgC1w"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "신인감독 김연경 2",
-   "traffic": "",
-   "news": [
-    {
-     "t": "11회",
-     "u": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
-     "s": "MBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlhfN2nTBrMNAY2SmsX-UyR8O-iCAWaOpbUvpe9wATeTuDHIKkSAKPyhL3XAM"
-    },
-    {
-     "t": "김연경 감독, V리그 신생 프로팀 ‘SOOP 슈퍼스’와 마지막 승부(‘신인감독2’)",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GQZDKMLGG5SDQYRYMU3WIZRSMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ93iWkesdTGuaZx7TgwWCZrMlOngrWsCHesVReIgQY8tFeJ8jD-I_KtXVPNg4"
-    },
-    {
-     "t": "‘신인감독 김연경2’ 원더독스, 창단의 꿈을 먼저 이룬 수퍼스와 마주했다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853743",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxmP-SqbGlrXtSAKqIPW1B3fF9L4RbK7IX0KBmNRHICZOKrLeU2g_thUP8vPI"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "경향신문",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[사설] 탄핵은 성장통? 결국 국민들을 가르치겠다는 것",
-     "u": "https://www.chosun.com/opinion/editorial/2026/12/21/RRM6OLDETBDO7CBHOE57PXPE6I/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVygpCH9oRHd-O26XULHdtQF2zobN4TiiP93eGI4iJxzTnwzd3E9vkC74I6b4"
-    },
-    {
-     "t": "대학생들 반발 심상치 않다...김민석 '성장통' 발언 후폭풍 [이슈톺]",
-     "u": "https://www.ytn.co.kr/_ln/0134_202612211348440943",
-     "s": "YTN",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSbIHkgU19q7R9m1Ocf63IcrsT7EwvlHmLUuj5Gl4uzs4Aw9SkFvH7D9xt1Mr0"
-    },
-    {
-     "t": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워”",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1292865.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo_oIiG95De8IY5ow6PM2cYnt10MMoIuy8hA0jw_IquD1ZVf2awrcwpdH5ySA"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   }
