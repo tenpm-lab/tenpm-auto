@@ -966,7 +966,7 @@
 "kw": "연금",
 "best": 1,
 "first": "15:46",
-"last": "16:16",
+"last": "16:31",
 "sec": "경제",
 "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
 "ev": "",
@@ -991,7 +991,7 @@
 "kw": "스토킹",
 "best": 1,
 "first": "16:01",
-"last": "16:16",
+"last": "16:31",
 "sec": "사회",
 "why": "유명 트로트 가수를 쫓아가다 출동한 경찰관의 다리를 차로 친 50대 여성이 검거되었대요.",
 "ev": "",
@@ -1016,7 +1016,7 @@
 "kw": "태양광 발전",
 "best": 1,
 "first": "16:16",
-"last": "16:16",
+"last": "16:31",
 "sec": "경제",
 "why": "농사를 지으며 태양광 발전으로 추가 소득을 얻을 수 있대요.",
 "ev": "",
@@ -1040,6 +1040,31 @@
 "u": "https://www.yna.co.kr/view/AKR20261218174000002",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfu1HMMRrKvwWK_OOCrciMFSDOcHzzsip6QpBqgyPeTzN-E2tRmw42plCTDR4"
+}
+]
+},
+{
+"kw": "이더 리움",
+"best": 1,
+"first": "16:31",
+"last": "16:31",
+"sec": "경제",
+"why": "이더리움의 하루 소각량이 15개로 92% 급감했대요.",
+"ev": "",
+"topic": "이더리움 하루 소각량 급감",
+"story": "이더리움의 하루 수수료 소각량이 15개로 92% 급감했대요. 이로 인해 유통 물량이 매일 3,000개 넘게 순증가하고 있대요. 나스닥의 3배 상품은 규칙이 발효됐지만 등록 신청서 미발효로 아직 거래할 수 없대요.",
+"news": [
+{
+"t": "이더리움(ETH), 하루 소각량 15개로 92% 급감…신규 발행 0.5%만 상쇄",
+"u": "https://www.jemin.com/news/articleView.html?idxno=853914",
+"s": "제민일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
+},
+{
+"t": "나스닥 3배 비트코인·이더 ETP 규제 관문 넘었지만…등록 효력 전엔 거래 못 한다",
+"u": "https://www.wikitree.co.kr/articles/1183896",
+"s": "위키트리",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bfdYRHSdf4PyURYh4NQFLQgvJWLwGDixXfEQE5QAK14WGKja9soIAmGpC24"
 }
 ]
 },
@@ -1646,7 +1671,7 @@
 "kw": "냉장고를 부탁해",
 "best": 2,
 "first": "15:46",
-"last": "16:16",
+"last": "16:31",
 "sec": "연예",
 "why": "페이커와 아이유가 내달 JTBC 냉장고를 부탁해에 동반 출연한대요.",
 "ev": "",
@@ -1671,7 +1696,7 @@
 "kw": "일론 머스크",
 "best": 2,
 "first": "16:16",
-"last": "16:16",
+"last": "16:31",
 "sec": "경제",
 "why": "기상 악화와 발사대 문제로 스페이스X 비행이 연기됐대요.",
 "ev": "",
@@ -1685,16 +1710,35 @@
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg-cw7vDrB9zZMB6mO1iLNcNcIkpohzoMVUudyrulSBNbriZmbP8sXiPvMVR8"
 },
 {
+"t": "스페이스X 발사 연기",
+"u": "https://www.munhwa.com/article/11640156",
+"s": "문화일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7TDQEuwu77oHqGXB9uL47_Z3VNigCe88yaQ1kHPFCbc63DZB1VNjgUrwrNec"
+},
+{
 "t": "스페이스X, 스타십 16번째 비행 연기…기상 악화·발사대 문제",
 "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645680816",
 "s": "마켓인",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEYB5ERZqCSp1Fo9nQQuo8o3W-cKrfolLokripHkFtrdgRATzlHgIZZncrl-0"
+}
+]
 },
 {
-"t": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
-"u": "https://www.yna.co.kr/view/AKR20261219040200075",
-"s": "연합뉴스",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReDGbA1J1Ox5QklW7j-VwUYPBIvtOABpdyGeaFTGXTWLFmkI7sn3YQ-JUhYJA"
+"kw": "퇴직금",
+"best": 2,
+"first": "16:31",
+"last": "16:31",
+"sec": "사회",
+"why": "쿠팡CFS 전현직 대표의 퇴직금 미지급 1심 재판에서 무죄가 선고되었대요.",
+"ev": "",
+"topic": "쿠팡 퇴직금 미지급 1심 무죄",
+"story": "고용노동부가 공공부문 200곳을 감독한 결과 162곳에서 노동관계법 위반이 적발되었대요. 일부 공공기관은 퇴직금을 주지 않으려고 364일 계약을 맺은 꼼수가 드러났대요. 이로 인해 기간제 퇴직금과 수당 등이 미지급된 사실이 확인되었대요.",
+"news": [
+{
+"t": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
+"u": "https://www.hani.co.kr/arti/society/labor/1292917.html",
+"s": "한겨레",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM5GWkwBCAouw3VmI7lhJr-TeWt3NhnE9Vzy9NYQqw3BHfHRiLmU0aBCspKIk"
 }
 ]
 },
@@ -2064,7 +2108,7 @@
 "kw": "핵연료",
 "best": 3,
 "first": "16:16",
-"last": "16:16",
+"last": "16:31",
 "sec": "정치",
 "why": "내년 초 핵잠과 원자력 논의를 위한 실무협의가 본격화될 전망이래요.",
 "ev": "",
@@ -2264,7 +2308,7 @@
 "kw": "도미닉 솔란케",
 "best": 4,
 "first": "16:16",
-"last": "16:16",
+"last": "16:31",
 "sec": "스포츠",
 "why": "토트넘이 리버풀 원정에서 패하며 4경기 무승 수렁에 빠졌대요.",
 "ev": "",
@@ -2805,6 +2849,31 @@
 "u": "https://www.dt.co.kr/article/12101541",
 "s": "www.dt.co.kr",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ0egzPYPH1gKgt7tuSuSiNr5GJrce8GsojdAj1dFzoCFfAkSJikAXcH4-3gSc"
+}
+]
+},
+{
+"kw": "lck 어워드",
+"best": 8,
+"first": "16:31",
+"last": "16:31",
+"sec": "스포츠",
+"why": "작년과 달라진 LCK 어워드 결과가 발표되었대요.",
+"ev": "발표",
+"topic": "LCK 어워드 수상자 발표",
+"story": "2026 LCK 어워드 결과가 발표되었대요. 올해는 선수 투표 도입과 내역 공개로 공신력을 높였대요. 젠지의 쵸비 정지훈이 데뷔 첫 올해의 선수상을 포함해 5관왕에 올랐대요.",
+"news": [
+{
+"t": "[롤짤] \"납득할 만한 결과\" 작년과 달라진 LCK 어워드",
+"u": "https://www.gamemeca.com/view.php?gid=1786069",
+"s": "게임메카",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQum7g9j0s6OIC-bAeBaU4Hlt7pXHIl3LLyijwuVWT6eBNMseWimIuK-xccevA"
+},
+{
+"t": "데뷔 첫 '올해의 선수' 품은 '쵸비' \"그동안 다른 선수들의 수상 납득… 올해 상이 더욱 뜻깊어\" [LCK 어워드] (인터뷰)",
+"u": "https://www.xportsnews.com/article/2229672",
+"s": "www.xportsnews.com",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQK5ePdmC408AmJMzi2cJGbHfLSsue6h0oO9EMg47rH1aWYaBGisLco_kUQPS4"
 }
 ]
 },
