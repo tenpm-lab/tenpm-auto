@@ -5,12 +5,12 @@
 "kw": "골드만삭스",
 "best": 1,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "경제",
 "why": "골드만삭스가 국내 로봇주 최선호 종목을 꼽았대요.",
 "ev": "",
 "topic": "골드만삭스 국내 로봇주",
-"story": "",
+"story": "골드만삭스가 국내 로봇주 최선호 종목을 꼽았대요. 또한 블랙록 비트코인 ETF 연계 상품 출시 소식도 전해졌어요. 앞으로 글로벌 경제 전망과 금리 향방에 관심이 쏠려요.",
 "news": [
 {
 "t": "골드만삭스가 꼽은 국내 로봇주 최선호 종목",
@@ -21,15 +21,46 @@
 ]
 },
 {
+"kw": "버거킹",
+"best": 1,
+"first": "00:16",
+"last": "00:16",
+"sec": "생활",
+"why": "연말을 맞아 대표 메뉴 6개 부문을 선정한 2026 버거킹 어워즈를 진행한대요.",
+"ev": "",
+"topic": "버거킹 어워즈 할인 행사",
+"story": "버거킹이 연말을 맞아 2026 버거킹 어워즈 프로모션을 진행해요. 인기 메뉴 6개 부문 수상작을 선정해 최대 40% 할인을 선보여요. 햄버거 2개 할인 행사도 함께 열려요.",
+"news": [
+{
+"t": "\"대상은 와퍼\" 2026년 '버거킹 어워즈' 최대 40% 할인",
+"u": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150071.html",
+"s": "뉴데일리 경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZcl_aVWMBYUvfz60qyhGeCvEqoO9sv7nPWt-mWGjnanC4mDr8dzbBbaUrw4k"
+},
+{
+"t": "버거킹, 연말 맞아 대표 메뉴 6개 부문 선정한 ‘2026 버거킹 어워즈’ 진행",
+"u": "https://www.lawissue.co.kr/view.php?ud=202612210915145094204ead0791_12",
+"s": "로이슈",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTYOIdHy3Eyvx2xsIXj3x5WDC4jYlKRzAPjqpgtxBUXN1CqmARMSVvCg-UKN7s"
+},
+{
+"t": "버거킹, 햄버거 2개 6000원에 판매 시작... 기간·메뉴는?",
+"u": "https://www.ggilbo.com/news/articleView.html?idxno=1200801",
+"s": "금강일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaBFBnig_dN0NXTUz4aJbEhORT30hu99GKQZ0aoIjnpyklmO5VVvb5naWR0pA"
+}
+]
+},
+{
 "kw": "오영준",
 "best": 2,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "정치",
 "why": "조희대 측에서 정치 목적의 탄핵소추라며 오영준 헌법재판관 기피를 검토하고 있대요.",
 "ev": "",
 "topic": "오영준 헌재 재판관 기피 검토",
-"story": "",
+"story": "조희대 대법원장 측이 정치 목적의 탄핵소추라며 헌법재판소에 각하를 요구했어요. 이와 함께 오영준 헌법재판관 등의 기피 신청을 검토하고 있대요. 헌재는 관련 논의를 이어가고 있어요.",
 "news": [
 {
 "t": "조희대 측 \"재판 불만 탄핵, 각하돼야\"‥소추인단 \"터무니없어\"",
@@ -38,16 +69,16 @@
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjRWyhZl9OggNkW0cB5vmBionZr7tsDG-qRAEU_p0mKnOTMhzOPJpGEWSCZvQ"
 },
 {
-"t": "야근 들어간 헌재 “집중 심리”…曺 측 “이번주 기피 신청”",
-"u": "https://news.kbs.co.kr/news/view.do?ncd=8744713",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrddpzvKVizeFp-zTEa7s-FNbl1LbNV9ZcvFweZgEunMi8EuZNpxlYR_Tkfjo"
-},
-{
 "t": "조희대측 \"헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토\"",
 "u": "https://news.jtbc.co.kr/article/NB12334064",
 "s": "JTBC",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz-PzP1S9rP3KsjocGnqxjM6DQy2X1CMVKe9hlH21su53JRSnOr7skJ7jaHpQ"
+},
+{
+"t": "[속보]헌재, 조희대 측 ‘재판관 기피·회피’ 문제 논의",
+"u": "https://www.khan.co.kr/article/202612211758001",
+"s": "경향신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxkg3Aj_TpTu2m3MrgH8culEUsY4RcKQGTI2O9roeom54QfNWPwuKfngB12do"
 }
 ]
 },
@@ -55,12 +86,12 @@
 "kw": "말자쇼",
 "best": 3,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "연예",
 "why": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 처음으로 방송된대요.",
 "ev": "",
 "topic": "KBS 다큐 팬덤 첫 방송",
-"story": "",
+"story": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 첫 방송돼요. 성시경이 프리젠터로 참여해 팬 문화 30년 역사를 조명해요. 이번 방송으로 말자쇼는 결방돼요.",
 "news": [
 {
 "t": "성시경이 짚는 ‘오빠부대’ 30년… KBS 특별기획 ‘팬덤’ 오늘 첫 방송",
@@ -83,21 +114,40 @@
 ]
 },
 {
+"kw": "김연아",
+"best": 3,
+"first": "00:16",
+"last": "00:16",
+"sec": "연예",
+"why": "댄스 챌린지를 하고 오면 애잔한 눈빛을 보낸다고 고우림이 아내 김연아의 반응을 공개했대요.",
+"ev": "",
+"topic": "고우림 김연아 반응 공개",
+"story": "가수 고우림이 아내 김연아의 반응을 공개했어요. 댄스 챌린지를 하고 오면 애잔한 눈빛을 보낸대요. 최근 방송된 불후의 명곡 소식도 함께 주목받았어요.",
+"news": [
+{
+"t": "“댄스 챌린지 하고 오면 애잔한 눈빛”…고우림, ♥김연아 반응 공개 (불후)",
+"u": "https://www.mk.co.kr/news/broadcasting-service/12238290",
+"s": "매일경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQo2EILtTdvZbIof2eVO31fbw1vORyponnMKzv87P1vxNkI4QlkZFkLgV8xWY"
+}
+]
+},
+{
 "kw": "술",
 "best": 4,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "사회",
 "why": "제주 등에서 연말 출근길 숙취운전 단속으로 줄줄이 적발됐대요.",
 "ev": "",
 "topic": "출근길 숙취운전 적발",
-"story": "",
+"story": "제주경찰청이 연말 출근길 숙취운전 일제 단속을 실시했어요. 그 결과 면허정지 6건 등 숙취운전자가 줄줄이 적발됐대요. 경찰은 술을 마셨다면 절대 운전하지 말라고 당부했어요.",
 "news": [
 {
 "t": "“어제 마신 술인데”…출근길 음주운전 단속 줄줄이 적발",
 "u": "https://news.kbs.co.kr/news/view.do?ncd=8744276",
 "s": "KBS 뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPG0nTiE02aMW0Q1qXftlcIVRW6rWweGPzCcY_NvyPFhwlTsgq5UXJYWg4Uug"
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2U9_y6RLY2T_Ut5KEu9stQHNoWKYWRQI_GgQH7fXkOWZANsE0ctfE4tfOs3Y"
 },
 {
 "t": "[사설] 송년 술자리엔 반드시 차를 두고 갈 것",
@@ -108,15 +158,40 @@
 ]
 },
 {
+"kw": "이시아",
+"best": 4,
+"first": "00:16",
+"last": "00:16",
+"sec": "연예",
+"why": "솔로라서에서 35만 게임 유튜버로서 무병장수가 인생의 목표인 반전 일상을 공개했대요.",
+"ev": "",
+"topic": "이시아 반전 일상 공개",
+"story": "배우 이시아가 솔로라서에서 35만 게임 유튜버로서의 일상을 공개했어요. 집에만 있어 연애할 기회가 줄었다며 무병장수가 인생의 목표라고 밝혔어요. 털털한 반전 매력으로 화제를 모았어요.",
+"news": [
+{
+"t": "이시아, 사람들 밟는 황토를 얼굴에?..조윤희 경악 “기안84, 긴장해야” (‘솔로라서2’)",
+"u": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/GNRGMOLEGA2WGNRYGRSTMYRYGY/",
+"s": "Chosunbiz",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7q1HRDvX7JaZpMHNz37k_kjvrQgkS00a6vIisDCteo0YyDFKKO6fycfJfMlA"
+},
+{
+"t": "‘솔로라서2’ 이시아, 35만 게임 유튜버의 반전 일상…“무병장수가 인생의 목표”",
+"u": "https://www.viva100.com/article/20261221501255",
+"s": "브릿지경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2qVQdjaQe0etAflce_2tMKpQn-NQfm7az8kRKSWoU8nrCEuN8ktJabv8wNOI"
+}
+]
+},
+{
 "kw": "셀트리온",
 "best": 5,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "경제",
 "why": "자가면역질환 신약 개발에 박차를 가하며 비임상 결과를 첫 공개했대요.",
 "ev": "",
 "topic": "셀트리온 자가면역 신약 개발",
-"story": "",
+"story": "셀트리온이 자가면역질환 신약 개발에 박차를 가하고 있어요. 바이오시밀러 성공 토대를 바탕으로 신약 파이프라인 확장에 나섰대요. 향후 미국 시장 규제 완화 수혜도 기대돼요.",
 "news": [
 {
 "t": "[리더십] 셀트리온 서진석, 바이오시밀러 성공 토대 ’신약 파이프라인’ 승부 By FinancialPost",
@@ -136,12 +211,12 @@
 "kw": "대한민국 과학기술정보통신부",
 "best": 6,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "IT",
 "why": "대한민국 과학상에 심흥선·김동욱, 공학상에 심재윤·강기석이 선정됐대요.",
 "ev": "",
 "topic": "대한민국 최고 과학자상 선정",
-"story": "",
+"story": "과학기술정보통신부가 올해 대한민국 과학상과 공학상 수상자를 선정했어요. 과학상에는 심흥선과 김동욱이, 공학상에는 심재윤과 강기석이 이름을 올렸어요.",
 "news": [
 {
 "t": "대한민국 과학상에 심흥선·김동욱, 공학상에 심재윤·강기석",
@@ -161,18 +236,24 @@
 "kw": "농구",
 "best": 7,
 "first": "00:01",
-"last": "00:01",
+"last": "00:16",
 "sec": "스포츠",
 "why": "신한은행이 하나은행을 25점 차로 완파하고 단독 선두로 도약했대요.",
 "ev": "",
 "topic": "신한은행 여자농구 단독 선두 도약",
-"story": "",
+"story": "여자프로농구 신한은행이 하나은행을 72-47로 완파했어요. 이날 승리로 신한은행은 순위표 최상단을 꿰차며 단독 선두로 도약했어요. 프로농구에서는 LG가 5연승을 질주했어요.",
 "news": [
 {
 "t": "여자농구 신한은행, 하나은행 25점 차 완파…단독 선두 도약",
 "u": "https://www.donga.com/news/Sports/article/all/20261221/135242664/1",
 "s": "동아일보",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRIsvgNynOSgkOXijiZaqCcbUxktJerGV4M3c_pupLIhXxfYPHzTHdByObQZw"
+},
+{
+"t": "'새 얼굴' 델라로사 12점 6리바운드…여자농구 신한은행, 단독 선두",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903576",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3b0y2uw918QaB0PifxcWbtheE2XIhim0CpmrpwGDeT4j-hJNRQrNqUl70NKI"
 }
 ]
 },
