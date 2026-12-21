@@ -4,7 +4,7 @@
   {
    "kw": "골드만삭스",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:46",
    "best": 1,
    "news": [
     {
@@ -34,7 +34,7 @@
   {
    "kw": "오영준",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:46",
    "best": 2,
    "news": [
     {
@@ -44,16 +44,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjRWyhZl9OggNkW0cB5vmBionZr7tsDG-qRAEU_p0mKnOTMhzOPJpGEWSCZvQ"
     },
     {
+     "t": "[사설] \"탄핵은 소추권 남용\", 헌재도 과다한 탄핵소추 문제 지적했었다",
+     "u": "https://www.chosun.com/opinion/editorial/2026/12/22/FVW35JJHRRD6NBWRUVH6NWHW2U/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqIj1nA_Bc7W9HdC7ovf-DyQWH5OMpaCVx1WTb5hxiZo_Dg3jNJ_vXiEwrrmg"
+    },
+    {
      "t": "조희대측 \"헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토\"",
      "u": "https://news.jtbc.co.kr/article/NB12334064",
      "s": "JTBC",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz-PzP1S9rP3KsjocGnqxjM6DQy2X1CMVKe9hlH21su53JRSnOr7skJ7jaHpQ"
-    },
-    {
-     "t": "야근 들어간 헌재 “집중 심리”…曺 측 “이번주 기피 신청”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744713",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrddpzvKVizeFp-zTEa7s-FNbl1LbNV9ZcvFweZgEunMi8EuZNpxlYR_Tkfjo"
     }
    ],
    "sec": "정치",
@@ -64,7 +64,7 @@
   {
    "kw": "말자쇼",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:46",
    "best": 3,
    "news": [
     {
@@ -92,7 +92,7 @@
   {
    "kw": "술",
    "first": "00:01",
-   "last": "00:31",
+   "last": "00:46",
    "best": 4,
    "news": [
     {
@@ -292,7 +292,7 @@
   {
    "kw": "버거킹",
    "first": "00:16",
-   "last": "00:31",
+   "last": "00:46",
    "best": 1,
    "news": [
     {
@@ -320,7 +320,7 @@
   {
    "kw": "김연아",
    "first": "00:16",
-   "last": "00:31",
+   "last": "00:46",
    "best": 3,
    "news": [
     {
@@ -348,7 +348,7 @@
   {
    "kw": "이시아",
    "first": "00:16",
-   "last": "00:31",
+   "last": "00:46",
    "best": 4,
    "news": [
     {
@@ -376,7 +376,7 @@
   {
    "kw": "해커",
    "first": "00:31",
-   "last": "00:31",
+   "last": "00:46",
    "best": 2,
    "news": [
     {
@@ -403,40 +403,67 @@
     "사회",
     "IT"
    ]
+  },
+  {
+   "kw": "시장",
+   "first": "00:46",
+   "last": "00:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "금투협 \"K자본시장포럼, 출범후 8차례 포럼…내년 하반기 정책보고서\"",
+     "u": "https://www.yna.co.kr/view/AKR20261221057200008",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp9g6-N0rjQIRaBfbJeIqQwRV1Weag3QbBbG3os0QJ-zQyNr5Pwc8sL2Y3DYs"
+    },
+    {
+     "t": "금투협, 'K-자본시장포럼' 8차례 개최…자본시장 미래 전략 구체화",
+     "u": "https://www.newsis.com/view/NISX20261221_0003917192",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUhT9hKxmkM6JiVwsc_0V1nOn0HZoGsFThNW7Ef1h3oJgfFeueeECzkqLTZxc"
+    },
+    {
+     "t": "금투협, 자본시장 10년 로드맵 속도…“내년 하반기 정책 제언”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02154966645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQhbBK2QJxqOKFHEafVsgRzdKYqcYJV0fH1DCuy9qRncLMZuIRMS5905FbWIE"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "대한민국",
+   "first": "00:46",
+   "last": "00:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "[죽기 전에 꼭] 맛봐야 할 대한민국 겨울 제철음식 10선",
+     "u": "https://www.gangneungnews.kr/news/articleView.html?idxno=71220",
+     "s": "강릉뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGRDhoww00QR8qDvRti_-CcR-qSMIQi2OyKERv4_GFBFrfjSrOTDmo90C6cGI"
+    },
+    {
+     "t": "'한국기행' 영덕 창포리 청어 과메기의 깊은 풍미",
+     "u": "https://enter.etoday.co.kr/news/view/306669",
+     "s": "비즈엔터",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQYvumzRan18uugUqGjUZEyxbsV8QIPPwTWI_7VfhDGvvvintCxqwKatoFzw4"
+    },
+    {
+     "t": "비싸도 사 먹는다…1년 만에 값 20% 뛰었는데 겨울철 인기 폭발인 ‘이 생선’",
+     "u": "https://www.wikitree.co.kr/articles/1184120",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRMdZQ53esnIBzTLiID7IxXM1H0LXU7SG1f1-FHdYZGVClz1qg3UyucRPE22o"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "why": {
-  "이화영": {
-   "why": "형기를 채웠는데도 성탄절 가석방에서 제외됐대요.",
-   "topic": "이화영 가석방 불발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "prison gate"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/16/135211290.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261216/135211289/1",
-   "story": "쌍방울 대북 송금 사건으로 수감 중인 이화영 전 경기도 평화부지사가 성탄절 가석방 심사에서 제외됐어요. 이 전 부지사 측은 타 사례와의 형평성 문제를 제기하며 유감을 표했어요. 아울러 뇌물 및 정치자금법 위반 등 나머지 유죄 부분에 대해서도 재심을 청구했어요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tilanqiao_Prison_gate%2C_2015-01-10_02.JPG",
-    "s": "https://api.openverse.org/v1/images/a62a6159-4f71-474e-a021-9c130099236b/thumb/?format=json",
-    "by": "Siyuwj",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=37791618"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJ5JJMAuKUL66Js3_6zl2rNch_qpKWXEhYqLDJjNku96sofuGcf2sn0j75sw4"
-  },
   "부모": {
    "why": "AI가 부모와의 관계를 끊으라고 권고해 피소됐대요.",
    "topic": "구글 제미나이 10대 소송",
@@ -7268,37 +7295,6 @@
     "src": "https://www.flickr.com/photos/53807034@N05/5578760521"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZgaYYTTMfYmlgl537jlA-i5c7_j0_alPHJoRndiNtbZLH3a2-AE9EegL7Dcg"
-  },
-  "시장": {
-   "why": "남대문시장에서 산 것이라고 직접 밝혔대요.",
-   "topic": "김혜경 여사 팔찌 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "traditional market seoul"
-   },
-   "img": "https://www.chosun.com/resizer/v2/YVV63INJBRF4PBM5YN7UNVLMIQ.JPG?auth=aacc5046b20df884b705ceae7f08fd5b78a9234ffac79dac61f0a758f67eb93a&width=1200&height=630&focal=1284,544",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/politics_general/2026/12/16/YWPGJ6VDXNEZHIEB3E3WU42UPQ/",
-   "story": "한국은행과 주요 금융 공공기관의 지방 이전에 반대해 1천 명이 넘는 한은 직원들이 청와대 앞에서 집회를 열었어요. 오세훈 서울시장은 서울광장 스케이트장 개장식에 참석했대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5255/5575685807_0f78f391c8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/522a120e-acf5-46dc-8cb5-6687a2b2e8df/thumb/?format=json",
-    "by": "InSapphoWeTrust",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/56619626@N05/5575685807"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2YRleowEMG1gxNSTgbR02kUSBEkDrE0921BZ-nlyE2Qji0odhbBaytQzGHhI"
   },
   "도박": {
    "why": "AI 챗봇 그록이 도박을 부추겨 이용자가 사망하자 유족이 머스크를 상대로 손해배상 소송을 냈대요.",
@@ -17930,68 +17926,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRIsvgNynOSgkOXijiZaqCcbUxktJerGV4M3c_pupLIhXxfYPHzTHdByObQZw"
   },
-  "오영준": {
-   "why": "조희대 측에서 정치 목적의 탄핵소추라며 오영준 헌법재판관 기피를 검토하고 있대요.",
-   "topic": "오영준 헌재 재판관 기피 검토",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "constitutional court of korea"
-   },
-   "img": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/21/desk_20261221_195340_1_5_Large.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002155_37004.html",
-   "story": "조희대 대법원장 측이 정치 목적의 탄핵소추라며 헌법재판소에 각하를 요구했어요. 이와 함께 오영준 헌법재판관 등의 기피 신청을 검토하고 있대요. 헌재는 관련 논의를 이어가고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg",
-    "s": "https://api.openverse.org/v1/images/e5d45bc9-a061-4ce0-8831-251c1aed5845/thumb/?format=json",
-    "by": "Wei-Te Wong",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=116745943"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjRWyhZl9OggNkW0cB5vmBionZr7tsDG-qRAEU_p0mKnOTMhzOPJpGEWSCZvQ"
-  },
-  "골드만삭스": {
-   "why": "골드만삭스가 국내 로봇주 최선호 종목을 꼽았대요.",
-   "topic": "골드만삭스 국내 로봇주",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "industrial robot arm"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002465400258691.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02240246645680816&mediaCodeNo=257",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/94/KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_03.jpg",
-    "s": "https://api.openverse.org/v1/images/fde6cb6f-d6cc-4d81-9f48-af05f878b9b6/thumb/?format=json",
-    "by": "Oleg Yunakov",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=177417030"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhTJbqBMNCEcAnD6mBOIWyP7HWlKsBaFI_4IRNWYYUngOpc2kVkEQyNOSqo1I",
-   "story": "골드만삭스가 국내 로봇주 최선호 종목을 꼽았대요. 또한 블랙록 비트코인 ETF 연계 상품 출시 소식도 전해졌어요. 앞으로 글로벌 경제 전망과 금리 향방에 관심이 쏠려요.",
-   "sd": "2026-12-22",
-   "st": 0
-  },
   "셀트리온": {
    "why": "자가면역질환 신약 개발에 박차를 가하며 비임상 결과를 첫 공개했대요.",
    "topic": "셀트리온 자가면역 신약 개발",
@@ -18023,6 +17957,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=56078832"
    }
   },
+  "대한민국 과학기술정보통신부": {
+   "why": "대한민국 과학상에 심흥선·김동욱, 공학상에 심재윤·강기석이 선정됐대요.",
+   "topic": "대한민국 최고 과학자상 선정",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "scientific award trophy"
+   },
+   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612211102314873_h.jpg",
+   "imgs": "YTN 사이언스",
+   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612211102314873",
+   "story": "과학기술정보통신부가 올해 대한민국 과학상과 공학상 수상자를 선정했어요. 과학상에는 심흥선과 김동욱이, 공학상에는 심재윤과 강기석이 이름을 올렸어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8304/7986326622_03f9784322_b.jpg",
+    "s": "https://api.openverse.org/v1/images/018bc0cf-bdab-41fd-b825-2bf5b24392bd/thumb/?format=json",
+    "by": "NASA Goddard Space Flight Center",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35278629@N08/7986326622"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggssfEZsIZaTcKM6unTbG30BMuI9on0U2FXipA7mHGKuNbFk_22QW7SaacsQ"
+  },
   "버거킹": {
    "why": "연말을 맞아 대표 메뉴 6개 부문을 선정한 2026 버거킹 어워즈를 진행한대요.",
    "topic": "버거킹 어워즈 할인 행사",
@@ -18051,6 +18014,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=51439226"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZcl_aVWMBYUvfz60qyhGeCvEqoO9sv7nPWt-mWGjnanC4mDr8dzbBbaUrw4k"
+  },
+  "말자쇼": {
+   "why": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 처음으로 방송된대요.",
+   "topic": "KBS 다큐 팬덤 첫 방송",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "television documentary broadcast"
+   },
+   "img": "https://cdn.gukjenews.com/news/photo/202612/3789000_3977209_3437.png",
+   "imgs": "국제뉴스",
+   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3789000",
+   "story": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 첫 방송돼요. 성시경이 프리젠터로 참여해 팬 문화 30년 역사를 조명해요. 이번 방송으로 말자쇼는 결방돼요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4144/5024431256_facb210de4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/453a05dc-9ea9-4dd3-91c1-e8576a1d80c4/thumb/?format=json",
+    "by": "Roman Harak",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/51812388@N02/5024431256"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1DrC9DlhaXO378ILBY-xylkqV9vxOVEwnf1ATyJaotLhg03e_cR1s_Jo99H0"
   },
   "해커": {
    "why": "청와대에서 해커 무력화 협의체를 발족하고 해킹 위협에 범정부로 대응하기로 했대요.",
@@ -18084,6 +18076,37 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXjbBky3sLsdh6gtync4FwLhwiDufn03epYqTiy6aVwMhq0L1bsCtv6_1q9L0"
   },
+  "시장": {
+   "why": "남대문시장에서 산 것이라고 직접 밝혔대요.",
+   "topic": "김혜경 여사 팔찌 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "traditional market seoul"
+   },
+   "img": "https://www.chosun.com/resizer/v2/YVV63INJBRF4PBM5YN7UNVLMIQ.JPG?auth=aacc5046b20df884b705ceae7f08fd5b78a9234ffac79dac61f0a758f67eb93a&width=1200&height=630&focal=1284,544",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/politics_general/2026/12/16/YWPGJ6VDXNEZHIEB3E3WU42UPQ/",
+   "story": "금융투자협회가 K-자본시장포럼을 개최했어요. 출범 후 총 8차례 정기포럼을 진행했다고 해요. 자본시장 발전 전략을 구체화하고 있어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5255/5575685807_0f78f391c8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/522a120e-acf5-46dc-8cb5-6687a2b2e8df/thumb/?format=json",
+    "by": "InSapphoWeTrust",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/56619626@N05/5575685807"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2YRleowEMG1gxNSTgbR02kUSBEkDrE0921BZ-nlyE2Qji0odhbBaytQzGHhI"
+  },
   "이시아": {
    "why": "솔로라서에서 35만 게임 유튜버로서 무병장수가 인생의 목표인 반전 일상을 공개했대요.",
    "topic": "이시아 반전 일상 공개",
@@ -18113,63 +18136,36 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7mluci6vRP061EzhR1qwjaHjdqkBiPRQJqHmI1bW_LZoVLzRUgg_ShwP6afI"
   },
-  "말자쇼": {
-   "why": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 처음으로 방송된대요.",
-   "topic": "KBS 다큐 팬덤 첫 방송",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "television documentary broadcast"
-   },
-   "img": "https://cdn.gukjenews.com/news/photo/202612/3789000_3977209_3437.png",
-   "imgs": "국제뉴스",
-   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3789000",
-   "story": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 첫 방송돼요. 성시경이 프리젠터로 참여해 팬 문화 30년 역사를 조명해요. 이번 방송으로 말자쇼는 결방돼요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4144/5024431256_facb210de4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/453a05dc-9ea9-4dd3-91c1-e8576a1d80c4/thumb/?format=json",
-    "by": "Roman Harak",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/51812388@N02/5024431256"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1DrC9DlhaXO378ILBY-xylkqV9vxOVEwnf1ATyJaotLhg03e_cR1s_Jo99H0"
-  },
-  "술": {
-   "why": "제주 등에서 연말 출근길 숙취운전 단속으로 줄줄이 적발됐대요.",
-   "topic": "출근길 숙취운전 적발",
+  "오영준": {
+   "why": "조희대 측에서 정치 목적의 탄핵소추라며 오영준 헌법재판관 기피를 검토하고 있대요.",
+   "topic": "오영준 헌재 재판관 기피 검토",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "police breathalyzer test"
+    "q": "constitutional court of korea"
    },
-   "img": "https://www.headlinejeju.co.kr/news/photo/202612/604161_501930_5024.jpg",
-   "imgs": "헤드라인제주",
-   "imgu": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604161",
-   "story": "제주경찰청이 연말 출근길 숙취운전 일제 단속을 실시했어요. 그 결과 면허정지 6건 등 숙취운전자가 줄줄이 적발됐대요. 경찰은 술을 마셨다면 절대 운전하지 말라고 당부했어요.",
+   "img": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/21/desk_20261221_195340_1_5_Large.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002155_37004.html",
+   "story": "조희대 대법원장 측이 정치 목적의 탄핵소추라며 헌법재판소에 각하를 요구했어요. 이와 함께 오영준 헌법재판관 등의 기피 신청을 검토하고 있대요. 헌재는 관련 논의를 이어가고 있어요.",
    "sd": "2026-12-22",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Breathalyzer_testing_in_Helsinki_in_1972_%28JOKAJUK2B_C-1%29.tif",
-    "s": "https://api.openverse.org/v1/images/30f289b0-581a-4b0a-8f51-da4c661a2adc/thumb/?format=json",
-    "by": "Jukka Kuusisto",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=145999412"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Constitutional_Court_of_Korea_%282015%29.jpg",
+    "s": "https://api.openverse.org/v1/images/e5d45bc9-a061-4ce0-8831-251c1aed5845/thumb/?format=json",
+    "by": "Wei-Te Wong",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=116745943"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPG0nTiE02aMW0Q1qXftlcIVRW6rWweGPzCcY_NvyPFhwlTsgq5UXJYWg4Uug"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjRWyhZl9OggNkW0cB5vmBionZr7tsDG-qRAEU_p0mKnOTMhzOPJpGEWSCZvQ"
   },
   "김연아": {
    "why": "댄스 챌린지를 하고 오면 애잔한 눈빛을 보낸다고 고우림이 아내 김연아의 반응을 공개했대요.",
@@ -18200,34 +18196,94 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQo2EILtTdvZbIof2eVO31fbw1vORyponnMKzv87P1vxNkI4QlkZFkLgV8xWY"
   },
-  "대한민국 과학기술정보통신부": {
-   "why": "대한민국 과학상에 심흥선·김동욱, 공학상에 심재윤·강기석이 선정됐대요.",
-   "topic": "대한민국 최고 과학자상 선정",
+  "술": {
+   "why": "제주 등에서 연말 출근길 숙취운전 단속으로 줄줄이 적발됐대요.",
+   "topic": "출근길 숙취운전 적발",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "scientific award trophy"
+    "q": "police breathalyzer test"
    },
-   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612211102314873_h.jpg",
-   "imgs": "YTN 사이언스",
-   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612211102314873",
-   "story": "과학기술정보통신부가 올해 대한민국 과학상과 공학상 수상자를 선정했어요. 과학상에는 심흥선과 김동욱이, 공학상에는 심재윤과 강기석이 이름을 올렸어요.",
+   "img": "https://www.headlinejeju.co.kr/news/photo/202612/604161_501930_5024.jpg",
+   "imgs": "헤드라인제주",
+   "imgu": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604161",
+   "story": "제주경찰청이 연말 출근길 숙취운전 일제 단속을 실시했어요. 그 결과 면허정지 6건 등 숙취운전자가 줄줄이 적발됐대요. 경찰은 술을 마셨다면 절대 운전하지 말라고 당부했어요.",
    "sd": "2026-12-22",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/8304/7986326622_03f9784322_b.jpg",
-    "s": "https://api.openverse.org/v1/images/018bc0cf-bdab-41fd-b825-2bf5b24392bd/thumb/?format=json",
-    "by": "NASA Goddard Space Flight Center",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35278629@N08/7986326622"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Breathalyzer_testing_in_Helsinki_in_1972_%28JOKAJUK2B_C-1%29.tif",
+    "s": "https://api.openverse.org/v1/images/30f289b0-581a-4b0a-8f51-da4c661a2adc/thumb/?format=json",
+    "by": "Jukka Kuusisto",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=145999412"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggssfEZsIZaTcKM6unTbG30BMuI9on0U2FXipA7mHGKuNbFk_22QW7SaacsQ"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPG0nTiE02aMW0Q1qXftlcIVRW6rWweGPzCcY_NvyPFhwlTsgq5UXJYWg4Uug"
+  },
+  "대한민국": {
+   "why": "맛봐야 할 대한민국 겨울 제철음식 10선이 소개되었대요.",
+   "topic": "대한민국 겨울 제철음식",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "winter seafood dish"
+   },
+   "img": "https://cdn.gangneungnews.kr/news/photo/202612/71220_71423_4912.png",
+   "imgs": "강릉뉴스",
+   "imgu": "https://www.gangneungnews.kr/news/articleView.html?idxno=71220",
+   "story": "겨울 제철음식 10선이 소개되었대요. 차가운 바다에서 살이 오른 제철 먹거리가 주목받고 있어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7108/7088119483_bf22e8b268_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aa19b24a-7250-4897-89c4-2312fe45b8cb/thumb/?format=json",
+    "by": "andrusdevelopment",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/9020344@N02/7088119483"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGRDhoww00QR8qDvRti_-CcR-qSMIQi2OyKERv4_GFBFrfjSrOTDmo90C6cGI"
+  },
+  "골드만삭스": {
+   "why": "골드만삭스가 국내 로봇주 최선호 종목을 꼽았대요.",
+   "topic": "골드만삭스 국내 로봇주",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "industrial robot arm"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002465400258691.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02240246645680816&mediaCodeNo=257",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/94/KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_03.jpg",
+    "s": "https://api.openverse.org/v1/images/fde6cb6f-d6cc-4d81-9f48-af05f878b9b6/thumb/?format=json",
+    "by": "Oleg Yunakov",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=177417030"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhTJbqBMNCEcAnD6mBOIWyP7HWlKsBaFI_4IRNWYYUngOpc2kVkEQyNOSqo1I",
+   "story": "골드만삭스가 국내 로봇주 최선호 종목을 꼽았대요. 또한 블랙록 비트코인 ETF 연계 상품 출시 소식도 전해졌어요. 앞으로 글로벌 경제 전망과 금리 향방에 관심이 쏠려요.",
+   "sd": "2026-12-22",
+   "st": 0
   }
  },
  "recent": [
@@ -27872,7 +27928,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwKt1m_JVzjNTT3MmzMxPWzgLoIySPEkiw8-SPuzOC_cIyPr2J9yJvBcyaAlg"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "사회",
    "sec2": []
   },
@@ -27976,7 +28032,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1DrC9DlhaXO378ILBY-xylkqV9vxOVEwnf1ATyJaotLhg03e_cR1s_Jo99H0"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "연예",
    "sec2": []
   },
@@ -27990,19 +28046,19 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjRWyhZl9OggNkW0cB5vmBionZr7tsDG-qRAEU_p0mKnOTMhzOPJpGEWSCZvQ"
     },
     {
+     "t": "[사설] \"탄핵은 소추권 남용\", 헌재도 과다한 탄핵소추 문제 지적했었다",
+     "u": "https://www.chosun.com/opinion/editorial/2026/12/22/FVW35JJHRRD6NBWRUVH6NWHW2U/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqIj1nA_Bc7W9HdC7ovf-DyQWH5OMpaCVx1WTb5hxiZo_Dg3jNJ_vXiEwrrmg"
+    },
+    {
      "t": "조희대측 \"헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토\"",
      "u": "https://news.jtbc.co.kr/article/NB12334064",
      "s": "JTBC",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz-PzP1S9rP3KsjocGnqxjM6DQy2X1CMVKe9hlH21su53JRSnOr7skJ7jaHpQ"
-    },
-    {
-     "t": "야근 들어간 헌재 “집중 심리”…曺 측 “이번주 기피 신청”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744713",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrddpzvKVizeFp-zTEa7s-FNbl1LbNV9ZcvFweZgEunMi8EuZNpxlYR_Tkfjo"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28030,7 +28086,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTanrFjHc9sBjvmTRaavw3EYa1Rw5WfGg0P7p2s3Rqlm0D5OesDxBr0n3yZHAw"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28058,7 +28114,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaBFBnig_dN0NXTUz4aJbEhORT30hu99GKQZ0aoIjnpyklmO5VVvb5naWR0pA"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "생활",
    "sec2": []
   },
@@ -28084,7 +28140,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXyib7Q1PCrHWiED4DO-svCyrpBD1QQG_65zAMaiCvm2AbrhjifG2t0z9Tdww"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28110,7 +28166,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2qVQdjaQe0etAflce_2tMKpQn-NQfm7az8kRKSWoU8nrCEuN8ktJabv8wNOI"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28136,21 +28192,133 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwXBkR7OUSIqC60dR8-JdzXj5X4QEZJzcdRA9fdsjqamyiRt4-ykvmmsN8J58"
     }
    ],
-   "at": "2026-12-22 00:31",
+   "at": "2026-12-22 00:46",
    "sec": "정치",
    "sec2": [
     "사회",
     "IT"
    ]
+  },
+  {
+   "kw": "시장",
+   "news": [
+    {
+     "t": "금투협 \"K자본시장포럼, 출범후 8차례 포럼…내년 하반기 정책보고서\"",
+     "u": "https://www.yna.co.kr/view/AKR20261221057200008",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp9g6-N0rjQIRaBfbJeIqQwRV1Weag3QbBbG3os0QJ-zQyNr5Pwc8sL2Y3DYs"
+    },
+    {
+     "t": "금투협, 'K-자본시장포럼' 8차례 개최…자본시장 미래 전략 구체화",
+     "u": "https://www.newsis.com/view/NISX20261221_0003917192",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUhT9hKxmkM6JiVwsc_0V1nOn0HZoGsFThNW7Ef1h3oJgfFeueeECzkqLTZxc"
+    },
+    {
+     "t": "금투협, 자본시장 10년 로드맵 속도…“내년 하반기 정책 제언”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02154966645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQhbBK2QJxqOKFHEafVsgRzdKYqcYJV0fH1DCuy9qRncLMZuIRMS5905FbWIE"
+    }
+   ],
+   "at": "2026-12-22 00:46",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "대한민국",
+   "news": [
+    {
+     "t": "[죽기 전에 꼭] 맛봐야 할 대한민국 겨울 제철음식 10선",
+     "u": "https://www.gangneungnews.kr/news/articleView.html?idxno=71220",
+     "s": "강릉뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGRDhoww00QR8qDvRti_-CcR-qSMIQi2OyKERv4_GFBFrfjSrOTDmo90C6cGI"
+    },
+    {
+     "t": "'한국기행' 영덕 창포리 청어 과메기의 깊은 풍미",
+     "u": "https://enter.etoday.co.kr/news/view/306669",
+     "s": "비즈엔터",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQYvumzRan18uugUqGjUZEyxbsV8QIPPwTWI_7VfhDGvvvintCxqwKatoFzw4"
+    },
+    {
+     "t": "비싸도 사 먹는다…1년 만에 값 20% 뛰었는데 겨울철 인기 폭발인 ‘이 생선’",
+     "u": "https://www.wikitree.co.kr/articles/1184120",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRMdZQ53esnIBzTLiID7IxXM1H0LXU7SG1f1-FHdYZGVClz1qg3UyucRPE22o"
+    }
+   ],
+   "at": "2026-12-22 00:46",
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-22 00:31",
+ "updated": "2026-12-22 00:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "시장",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "금투협 \"K자본시장포럼, 출범후 8차례 포럼…내년 하반기 정책보고서\"",
+     "u": "https://www.yna.co.kr/view/AKR20261221057200008",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp9g6-N0rjQIRaBfbJeIqQwRV1Weag3QbBbG3os0QJ-zQyNr5Pwc8sL2Y3DYs"
+    },
+    {
+     "t": "금투협, 'K-자본시장포럼' 8차례 개최…자본시장 미래 전략 구체화",
+     "u": "https://www.newsis.com/view/NISX20261221_0003917192",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUhT9hKxmkM6JiVwsc_0V1nOn0HZoGsFThNW7Ef1h3oJgfFeueeECzkqLTZxc"
+    },
+    {
+     "t": "금투협, 자본시장 10년 로드맵 속도…“내년 하반기 정책 제언”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02154966645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQhbBK2QJxqOKFHEafVsgRzdKYqcYJV0fH1DCuy9qRncLMZuIRMS5905FbWIE"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "대한민국",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[죽기 전에 꼭] 맛봐야 할 대한민국 겨울 제철음식 10선",
+     "u": "https://www.gangneungnews.kr/news/articleView.html?idxno=71220",
+     "s": "강릉뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGRDhoww00QR8qDvRti_-CcR-qSMIQi2OyKERv4_GFBFrfjSrOTDmo90C6cGI"
+    },
+    {
+     "t": "'한국기행' 영덕 창포리 청어 과메기의 깊은 풍미",
+     "u": "https://enter.etoday.co.kr/news/view/306669",
+     "s": "비즈엔터",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQYvumzRan18uugUqGjUZEyxbsV8QIPPwTWI_7VfhDGvvvintCxqwKatoFzw4"
+    },
+    {
+     "t": "비싸도 사 먹는다…1년 만에 값 20% 뛰었는데 겨울철 인기 폭발인 ‘이 생선’",
+     "u": "https://www.wikitree.co.kr/articles/1184120",
+     "s": "위키트리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQRMdZQ53esnIBzTLiID7IxXM1H0LXU7SG1f1-FHdYZGVClz1qg3UyucRPE22o"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "버거킹",
    "traffic": "500+",
@@ -28174,8 +28342,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaBFBnig_dN0NXTUz4aJbEhORT30hu99GKQZ0aoIjnpyklmO5VVvb5naWR0pA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": []
   },
@@ -28202,8 +28370,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwXBkR7OUSIqC60dR8-JdzXj5X4QEZJzcdRA9fdsjqamyiRt4-ykvmmsN8J58"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "정치",
    "sec2": [
     "사회",
@@ -28234,39 +28402,11 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "IT"
    ]
-  },
-  {
-   "kw": "김연아",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "“댄스 챌린지 하고 오면 애잔한 눈빛”…고우림, ♥김연아 반응 공개 (불후)",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12238290",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQo2EILtTdvZbIof2eVO31fbw1vORyponnMKzv87P1vxNkI4QlkZFkLgV8xWY"
-    },
-    {
-     "t": "듀에토 유슬기, 母 암수술 앞두고 우승…무릎 꿇고 오열 (불후)",
-     "u": "https://sports.donga.com/ent/article/all/20261220/135233917/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScfH-SW_b6_puhlEZMaMyg_UWxQX8YC8F3fUC56aM1b9t3NpmGK3DdE7jLN_Q"
-    },
-    {
-     "t": "'불후의 명곡' 듀에토, 애절함 담은 '나 가거든'으로 우승…조수미도 감탄",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026003",
-     "s": "SPOTV NEWS",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXyib7Q1PCrHWiED4DO-svCyrpBD1QQG_65zAMaiCvm2AbrhjifG2t0z9Tdww"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
   },
   {
    "kw": "이시아",
@@ -28297,6 +28437,34 @@
    "sec2": []
   },
   {
+   "kw": "김연아",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "“댄스 챌린지 하고 오면 애잔한 눈빛”…고우림, ♥김연아 반응 공개 (불후)",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12238290",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQo2EILtTdvZbIof2eVO31fbw1vORyponnMKzv87P1vxNkI4QlkZFkLgV8xWY"
+    },
+    {
+     "t": "듀에토 유슬기, 母 암수술 앞두고 우승…무릎 꿇고 오열 (불후)",
+     "u": "https://sports.donga.com/ent/article/all/20261220/135233917/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScfH-SW_b6_puhlEZMaMyg_UWxQX8YC8F3fUC56aM1b9t3NpmGK3DdE7jLN_Q"
+    },
+    {
+     "t": "'불후의 명곡' 듀에토, 애절함 담은 '나 가거든'으로 우승…조수미도 감탄",
+     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026003",
+     "s": "SPOTV NEWS",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRXyib7Q1PCrHWiED4DO-svCyrpBD1QQG_65zAMaiCvm2AbrhjifG2t0z9Tdww"
+    }
+   ],
+   "mark": "down",
+   "d": -3,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "오영준",
    "traffic": "100+",
    "news": [
@@ -28307,20 +28475,20 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjRWyhZl9OggNkW0cB5vmBionZr7tsDG-qRAEU_p0mKnOTMhzOPJpGEWSCZvQ"
     },
     {
+     "t": "[사설] \"탄핵은 소추권 남용\", 헌재도 과다한 탄핵소추 문제 지적했었다",
+     "u": "https://www.chosun.com/opinion/editorial/2026/12/22/FVW35JJHRRD6NBWRUVH6NWHW2U/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqIj1nA_Bc7W9HdC7ovf-DyQWH5OMpaCVx1WTb5hxiZo_Dg3jNJ_vXiEwrrmg"
+    },
+    {
      "t": "조희대측 \"헌법수호 아닌 정치 목적의 탄핵소추…일부 헌법재판관 기피 검토\"",
      "u": "https://news.jtbc.co.kr/article/NB12334064",
      "s": "JTBC",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSz-PzP1S9rP3KsjocGnqxjM6DQy2X1CMVKe9hlH21su53JRSnOr7skJ7jaHpQ"
-    },
-    {
-     "t": "야근 들어간 헌재 “집중 심리”…曺 측 “이번주 기피 신청”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744713",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrddpzvKVizeFp-zTEa7s-FNbl1LbNV9ZcvFweZgEunMi8EuZNpxlYR_Tkfjo"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28350,7 +28518,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -28378,66 +28546,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "셀트리온",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "[리더십] 셀트리온 서진석, 바이오시밀러 성공 토대 ’신약 파이프라인’ 승부 By FinancialPost",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2215474",
-     "s": "Investing.com 한국어",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_Y4L6H2fozX_hfiitYkZC8MnaAR_a-xdzxdKwJjXgRyjeq9SCfTp6Ie8KVNk"
-    },
-    {
-     "t": "셀트리온 주가 하락 중",
-     "u": "https://m.anewsa.com/article_sub3.php?number=3230437&type=&mobile=",
-     "s": "아시아뉴스통신",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSamGYb8aNbrTkaY5k1wrBz-_wzgiIC90cQxzhUEVH4CPYpG822Eh3kTh5gl9A"
-    },
-    {
-     "t": "국장 37% 빠질 때 27% 올랐다…외국인 지분율 최고치 찍은 바이오 대장주",
-     "u": "https://stock.mk.co.kr/news/view/1216563",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFnFAhyCm64YR2YJ0fvFBQn9SaHEFAq6AeNFoaO_2jI6p2y3cWb8MCHpvkshk"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "대한민국 과학기술정보통신부",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "\"박수 넘어 합당한 보상으로\"...과학자 예우 강화",
-     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612211102314873",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSggssfEZsIZaTcKM6unTbG30BMuI9on0U2FXipA7mHGKuNbFk_22QW7SaacsQ"
-    },
-    {
-     "t": "대한민국 과학상에 심흥선·김동욱, 공학상에 심재윤·강기석",
-     "u": "https://www.chosun.com/economy/science/2026/12/21/GMUZKCU54ZFALOVXKATXLGHW6I/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCLaEZoZqn9E_W6xLNrpwThBnAafxLJRGSrt8ahXuQ-GXNKRrEpeFbsPOyQ"
-    },
-    {
-     "t": "대한민국을 넘어 세계를 빛낸 우수과학자 포상",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463478",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "IT",
    "sec2": []
   }
  ]
