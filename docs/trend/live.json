@@ -2803,7 +2803,7 @@
   {
    "kw": "이찬원",
    "first": "15:31",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2831,7 +2831,7 @@
   {
    "kw": "이삭토스트",
    "first": "15:31",
-   "last": "16:01",
+   "last": "16:16",
    "best": 2,
    "news": [
     {
@@ -2841,16 +2841,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVgZ31wav5T1E0l0hEgRGGKzt1GaRHleHwpyhVbtABjFuCSdnndFFxdpOPTxU"
     },
     {
+     "t": "\"이순채처럼 일하라\"는 팀장…직원들 주 3일 야근에도 혼자 '칼퇴근'",
+     "u": "https://www.newsis.com/view/NISX20261221_0003916781",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcPhZRT4L3Yu7GXuB3HLbGZ7GpSvm7_If2JBkqpyHXygpXeCi9NW6uhDRdt4"
+    },
+    {
      "t": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
      "u": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
      "s": "머니투데이",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SlYA-1oCAR2a6yPpwlbrq-lIqhVtXmLF6pUNH8AT4t9fdKT_09E_4ZtVVeI"
-    },
-    {
-     "t": "청년의 땀 저버리는 與 입법[뉴스와 시각]",
-     "u": "https://www.munhwa.com/article/11640143",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbniTS0F-Txto3LnHM0_pFaYe1uk2E4EE_ZjnouNhgBrfcSuRoTlXvW0NukwE"
     }
    ],
    "sec": "생활",
@@ -2861,7 +2861,7 @@
   {
    "kw": "연금",
    "first": "15:46",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2889,7 +2889,7 @@
   {
    "kw": "냉장고를 부탁해",
    "first": "15:46",
-   "last": "16:01",
+   "last": "16:16",
    "best": 2,
    "news": [
     {
@@ -2917,7 +2917,7 @@
   {
    "kw": "스토킹",
    "first": "16:01",
-   "last": "16:01",
+   "last": "16:16",
    "best": 1,
    "news": [
     {
@@ -2943,40 +2943,125 @@
    "sec2": [
     "연예"
    ]
-  }
- ],
- "why": {
-  "은마아파트": {
-   "why": "강남구 대치동 은마아파트가 내년 5월부터 10개월간 이주를 시작한대요.",
-   "topic": "강남구 은마아파트 내년 이주",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+  },
+  {
+   "kw": "태양광 발전",
+   "first": "16:16",
+   "last": "16:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
+     "u": "https://www.electimes.com/news/articleView.html?idxno=376327",
+     "s": "전기신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCpv-PBLB-khv3XCTbjn528kV5IVUXwTc0pvm146QHIwWEyWvbUOsXB4SnKt0"
+    },
+    {
+     "t": "한국남동발전, 국내 최대 해남 태양광 발전사업 금융약정 체결",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006804",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr5sCYB43oMW3CaD-GqcPvFxu3XowhUQnRhY9z-Z5OH-sfKrSFZfn9Ey_GDJk"
+    },
+    {
+     "t": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+     "u": "https://www.yna.co.kr/view/AKR20261218174000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfu1HMMRrKvwWK_OOCrciMFSDOcHzzsip6QpBqgyPeTzN-E2tRmw42plCTDR4"
+    }
+   ],
    "sec": "경제",
    "sec2": [
     "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment complex Seoul"
-   },
-   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/16/AKR20261216024100004_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261216024100004",
-   "story": "서울 강남구 대치동 은마아파트가 내년 5월부터 이주를 시작한대요. 강남구는 재건축 이주 수요 분산을 위해 이주 기간을 10개월로 확보했어요. 다만 상가 분담금 문제로 사업 지연 가능성도 제기되고 있어요.",
-   "sd": "2026-12-16",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg",
-    "s": "https://api.openverse.org/v1/images/bae51891-2d8c-4986-b0a2-d1e1f0ef23c4/thumb/?format=json",
-    "by": "Ox1997cow",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=121586717"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFOq3MdkYNGbZjNOW5w_yLPne1QBU9SBPt2slNsKienKhG_qptevb89Z51FIU"
+   ]
   },
+  {
+   "kw": "일론 머스크",
+   "first": "16:16",
+   "last": "16:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "스페이스X, 세계 첫 '더블 캐치' 도전 연기‥\"21일 발사\"",
+     "u": "https://imnews.imbc.com/news/2026/world/article/10001962_36925.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg-cw7vDrB9zZMB6mO1iLNcNcIkpohzoMVUudyrulSBNbriZmbP8sXiPvMVR8"
+    },
+    {
+     "t": "스페이스X, 스타십 16번째 비행 연기…기상 악화·발사대 문제",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEYB5ERZqCSp1Fo9nQQuo8o3W-cKrfolLokripHkFtrdgRATzlHgIZZncrl-0"
+    },
+    {
+     "t": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
+     "u": "https://www.yna.co.kr/view/AKR20261219040200075",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReDGbA1J1Ox5QklW7j-VwUYPBIvtOABpdyGeaFTGXTWLFmkI7sn3YQ-JUhYJA"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "핵연료",
+   "first": "16:16",
+   "last": "16:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+     "u": "https://www.khan.co.kr/article/202612202225005",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDemf6zklgbq_zSx39eNWkvEXGOCE7CvLBM8tnpRr1vxxskWiXR8sFG_BmUaU"
+    },
+    {
+     "t": "핵잠 묻자… 트럼프 “韓국민 사랑해” 동문서답",
+     "u": "https://www.donga.com/news/Politics/article/all/20261221/135235265/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjo_OwJV-k7sb2_7gL2n-vshpFk5a74D1KXcq5iO4JCM6mmL0tQSMti-wwsAE"
+    },
+    {
+     "t": "핵잠·원자력 논의 재시동… 내년초 실무협의 본격화 전망",
+     "u": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrcjtQCZLc5eCaHvKzbE3v--gonEjySkTLeC4z60JmPhJtOnz2uB-Wupl60E"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "도미닉 솔란케",
+   "first": "16:16",
+   "last": "16:16",
+   "best": 4,
+   "news": [
+    {
+     "t": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+     "u": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcCW2BzFw9dYQq7fT_vtv66cmMHGkxR1dSrWVVcnuGa9zUQhNRpLLaOaphN0M"
+    },
+    {
+     "t": "EPL 토트넘, 리버풀 원정서 1-2 덜미…4경기 무승 수렁",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916373",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSleTy18i0vId9H3YdMlgPnjzzohUi-11e8QOt5v3QK_mL91QuMf654gY2cUpM"
+    },
+    {
+     "t": "수비수 4명이 달라붙어도 소용없다...'각포 멀티골 폭발' 리버풀, 토트넘 2-1 제압→3위 도약",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/20/G44DAMZYMVSTSNBXMRSDSOLDGM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFrYrh0udRV6r6mtUZFZD1b69bG_djRhOrlC8a79Gklzggyo9GEeAGxWWPI1A"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  }
+ ],
+ "why": {
   "노희경": {
    "why": "노희경 작가의 신작 드라마가 아쉬운 귀환이라는 평가를 받았대요.",
    "topic": "노희경 작가 드라마 귀환",
@@ -13716,37 +13801,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdxqp16LoIa7tQ_zBgpZybcSfPVetr5fZ33n1B68OiBMjwtwsKd8jnij9xl-M"
   },
-  "태양광 발전": {
-   "why": "농사를 지으며 태양광 발전으로 추가 소득을 얻을 수 있대요.",
-   "topic": "영농형 태양광 발전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "solar panels on farm"
-   },
-   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/16/ae75398afd3f2fef0999d30f4c82eff9.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148978122",
-   "story": "농업인은 농사를 지으면서 최대 23년간 태양광 발전사업으로 추가 소득을 얻을 수 있게 됐어요. 충남도는 도유지를 활용해 태양광 단지를 조성하고 20년간 1,443억원의 수익을 거둘 것으로 예상해요. 현대차그룹은 새만금에 AI 데이터센터와 200MW 태양광발전단지를 조성하기로 했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Solar_Panels%2C_Common_Farm_-_geograph.org.uk_-_7389106.jpg",
-    "s": "https://api.openverse.org/v1/images/5eeabbd8-8ed4-4262-8ff1-1a7137e1d39d/thumb/?format=json",
-    "by": "Des Blenkinsopp",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=159741249"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHSRYhvEmA-iCMg-oKVLmAgIuNL2iUPfORSFdxS0WoWr5x-SZ89k2-gcTKNg"
-  },
   "대구 도시철도 1호선": {
    "why": "대구 도시철도 1호선 영천 연장 노선이 예타안에 가깝게 조정됐대요.",
    "topic": "대구 1호선 영천 연장",
@@ -20451,124 +20505,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4SHnKdDhntCKuoS1itjBa8jz0SZOG7_fSNPQR5e3EELauGKJ4LKsCfjVLUKQ"
   },
-  "연금": {
-   "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
-   "topic": "한투증권 퇴직연금 ELB 중단",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "financial document chart"
-   },
-   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/16/2026121680128_0.png",
-   "imgs": "인베스트조선",
-   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680129.html",
-   "story": "한국주택금융공사가 주택연금 수요실태 조사 결과를 발표했어요. 주택연금 가입 후 월평균 수입이 187만 원에서 263만 원으로 41% 늘어났대요. 노후자금 준비가 충분하다고 답한 55세 이상 주택 보유자는 5명 중 1명에 그쳤어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
-    "s": "https://api.openverse.org/v1/images/968a6081-50ec-418d-91da-3a8f0a8f16b8/thumb/?format=json",
-    "by": "kenteegardin",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/26373139@N08/6093690339"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
-  },
-  "스토킹": {
-   "why": "유명 트로트 가수를 쫓아가다 출동한 경찰관의 다리를 차로 친 50대 여성이 검거되었대요.",
-   "topic": "유명 가수 스토킹 50대 검거",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police car emergency lights"
-   },
-   "img": "https://img8.yna.co.kr/photo/cms/2019/12/03/51/PCM20191203000051990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261221085800060",
-   "story": "공연을 마치고 귀가하던 유명 트로트 가수를 쫓아가고 출동한 경찰관의 다리를 차로 친 50대 여성이 붙잡혔어요. 경기 일산서부경찰서는 50대 여성 A 씨를 스토킹처벌법 위반과 특수공무집행방해 혐의로 붙잡아 조사하고 있대요. A 씨는 어제 밤 9시 30분쯤 트로트 가수 B 씨를 차로 뒤쫓은 혐의를 받고 있어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4071/4295212101_b566dd394a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9e448d55-95dd-43a5-9cfa-55e307130a30/thumb/?format=json",
-    "by": "Police_Mad_Liam",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/29216107@N06/4295212101"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWM00uMRbWOlvU4JlA83lm2JypI6LjS6yWhWo7zBWb6yNsPAyOSgD8jntyXcg"
-  },
-  "이찬원": {
-   "why": "트로트부터 팝·국악까지 230분을 채운 연말 콘서트를 마쳤대요.",
-   "topic": "이찬원 연말 콘서트 성료",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "이찬원"
-   },
-   "img": "https://cdn.topclass.chosun.com/news/thumbnail/202612/37216_54735_115_v150.jpg",
-   "imgs": "톱클래스",
-   "imgu": "http://topclass.chosun.com/news/articleView.html?idxno=37216",
-   "story": "가수 이찬원이 7년간 함께한 팬들을 위해 연말 콘서트 '찬스 감사제'를 성료했어요. 트로트부터 팝, 국악까지 다채로운 무대로 230분 동안 꽉 채워 화제예요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/92/%EA%B0%80%EC%88%98_%EC%9D%B4%EC%B0%AC%EC%9B%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/9/92/%EA%B0%80%EC%88%98_%EC%9D%B4%EC%B0%AC%EC%9B%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "SBS Radio 에라오",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:%EA%B0%80%EC%88%98_%EC%9D%B4%EC%B0%AC%EC%9B%90.jpg"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRflQitOT8VeVYzUaXk6K_WY1E4wpivOUKCvuhnAl_ZrpgXhuyYhj8K2l7SPAo"
-  },
-  "냉장고를 부탁해": {
-   "why": "페이커와 아이유가 내달 JTBC 냉장고를 부탁해에 동반 출연한대요.",
-   "topic": "페이커 아이유 냉부해 동반 출연",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "refrigerator and kitchen"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221069300005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261221069300005",
-   "story": "프로게이머 페이커 이상혁과 가수 아이유가 JTBC '냉장고를 부탁해'에 동반 출연해요. 두 사람의 만남은 새해 첫 게스트로 성사됐으며 내년 1월 방송될 예정이래요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbG9jMjAxNzczNTQ0Ny1pbWFnZS5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/1213507d-210d-46c0-9d56-02f099eda8b1/thumb/?format=json",
-    "by": "libraryofcongress",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/12145234/image-person-art-vintage"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYbTjPkESyiCQEeseFoAYlBcF2yYQSTmNXcuTPr589Xz8gFhj92SaNdsbR8LQ"
-  },
   "한미정상회담": {
    "why": "트럼프 별장에 소환돼 청구서만 강요받았다는 지적이 나왔대요.",
    "topic": "한미정상회담 비판",
@@ -20597,6 +20533,64 @@
     "src": "https://www.flickr.com/photos/47422005@N04/5817264792"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqjbSSIwA3EAml8w3ywf5Wl4r1lgBIpJTwZDTklVkvLPyUDZSJlQSYhVALW20"
+  },
+  "허경환": {
+   "why": "비연예인 예비 신부와 내년 결혼을 앞두고 새 생명이 찾아왔다고 발표했대요.",
+   "topic": "허경환 결혼 및 임신 발표",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding rings"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.53e3bde24ef74c30a9aee7917d13dca4_R.jpeg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/culture/12239202",
+   "story": "개그맨 허경환이 비연예인 예비 신부와 내년 결혼식을 올린다고 발표했어요. 결혼을 준비하는 과정에서 감사하게도 새 생명까지 찾아왔다고 밝혔는데요. 평생을 함께할 반려자를 만난 데 이어 2세 소식까지 전하며 인생의 새로운 출발을 알렸어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5189/5555275297_3af7df309b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/504405e1-1a6d-4ae9-bbe8-089e8be7e456/thumb/?format=json",
+    "by": "slgckgc",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/14771153@N04/5555275297"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu6jj3zhmHNQs2yyGPNFrD88UsPAjKxdztfppPDl6avR-Br6cM3BD638p6h5o"
+  },
+  "연금": {
+   "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
+   "topic": "한투증권 퇴직연금 ELB 중단",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "financial document chart"
+   },
+   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/16/2026121680128_0.png",
+   "imgs": "인베스트조선",
+   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680129.html",
+   "story": "한국주택금융공사가 주택연금 수요실태 조사 결과를 발표했어요. 주택연금 가입 후 월평균 수입이 187만 원에서 263만 원으로 41% 늘어났대요. 노후자금 준비가 충분하다고 답한 55세 이상 주택 보유자는 5명 중 1명에 그쳤어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
+    "s": "https://api.openverse.org/v1/images/968a6081-50ec-418d-91da-3a8f0a8f16b8/thumb/?format=json",
+    "by": "kenteegardin",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/26373139@N08/6093690339"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
   },
   "이삭토스트": {
    "why": "이순채가 직접 밝힌 내공 비결과 이삭토스트 신드롬 열광의 이유가 화제예요.",
@@ -20629,34 +20623,214 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1cnFm6zANutXtoS7Dg039GrzhrOlyfpfGvPJYpoN8fa8kNefE-FLWgmfBI8"
   },
-  "허경환": {
-   "why": "비연예인 예비 신부와 내년 결혼을 앞두고 새 생명이 찾아왔다고 발표했대요.",
-   "topic": "허경환 결혼 및 임신 발표",
+  "태양광 발전": {
+   "why": "농사를 지으며 태양광 발전으로 추가 소득을 얻을 수 있대요.",
+   "topic": "영농형 태양광 발전",
    "tag": "",
    "by": "AI",
-   "ev": "발표",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "solar panels on farm"
+   },
+   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/16/ae75398afd3f2fef0999d30f4c82eff9.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148978122",
+   "story": "한국남동발전이 공동 출자사들과 함께 국내 최대 규모의 해남 태양광 발전사업 금융약정을 체결했어요. 총사업비 6846억원 중 5819억원을 프로젝트파이랜싱으로 조달했어요. 이번 사업은 태양광 발전사업 중 최초로 국민성장펀드 지원을 받아 본격적인 추진에 나설 예정이에요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Solar_Panels%2C_Common_Farm_-_geograph.org.uk_-_7389106.jpg",
+    "s": "https://api.openverse.org/v1/images/5eeabbd8-8ed4-4262-8ff1-1a7137e1d39d/thumb/?format=json",
+    "by": "Des Blenkinsopp",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=159741249"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHSRYhvEmA-iCMg-oKVLmAgIuNL2iUPfORSFdxS0WoWr5x-SZ89k2-gcTKNg"
+  },
+  "일론 머스크": {
+   "why": "기상 악화와 발사대 문제로 스페이스X 비행이 연기됐대요.",
+   "topic": "스페이스X 발사 연기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "spacex rocket launch"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/21/daseul_20261221_064137_aa536e3c.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/world/article/10001962_36925.html",
+   "story": "일론 머스크가 이끄는 스페이스X가 미국 텍사스주 스타베이스에서 진행할 예정이었던 스타십 16번째 시험 발사를 연기했어요. 기상 악화와 발사대 문제 및 지상 연료 누출 등이 지연 원인으로 꼽혔어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1935/44468090934_86da6be5e0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7bda022b-3f83-4853-b3ce-c17e5bb8f559/thumb/?format=json",
+    "by": "Harold Litwiler, Poppy",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/116337886@N07/44468090934"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg-cw7vDrB9zZMB6mO1iLNcNcIkpohzoMVUudyrulSBNbriZmbP8sXiPvMVR8"
+  },
+  "스토킹": {
+   "why": "유명 트로트 가수를 쫓아가다 출동한 경찰관의 다리를 차로 친 50대 여성이 검거되었대요.",
+   "topic": "유명 가수 스토킹 50대 검거",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police car emergency lights"
+   },
+   "img": "https://img8.yna.co.kr/photo/cms/2019/12/03/51/PCM20191203000051990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261221085800060",
+   "story": "공연을 마치고 귀가하던 유명 트로트 가수를 쫓아가고 출동한 경찰관의 다리를 차로 친 50대 여성이 붙잡혔어요. 경기 일산서부경찰서는 50대 여성 A 씨를 스토킹처벌법 위반과 특수공무집행방해 혐의로 붙잡아 조사하고 있대요. A 씨는 어제 밤 9시 30분쯤 트로트 가수 B 씨를 차로 뒤쫓은 혐의를 받고 있어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4071/4295212101_b566dd394a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9e448d55-95dd-43a5-9cfa-55e307130a30/thumb/?format=json",
+    "by": "Police_Mad_Liam",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/29216107@N06/4295212101"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWM00uMRbWOlvU4JlA83lm2JypI6LjS6yWhWo7zBWb6yNsPAyOSgD8jntyXcg"
+  },
+  "핵연료": {
+   "why": "내년 초 핵잠과 원자력 논의를 위한 실무협의가 본격화될 전망이래요.",
+   "topic": "핵잠원자력 논의 재시동",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nuclear submarine fleet"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/20/l_2026122101000618300056831.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612202225005",
+   "story": "이재명 대통령이 도널드 트럼프 미국 대통령과 정상회담을 갖고 핵추진잠수함 건조 등 안보 현안을 논의했어요. 양국은 핵잠과 원자력 협력을 본격 논의하기 위한 실무협의를 내년 초에 본격화할 전망이에요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4098/4822122334_31be7e77df_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c8a54dd0-d94c-4543-9240-b69bcdeb4373/thumb/?format=json",
+    "by": "Peer.Gynt",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/25554263@N04/4822122334"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDemf6zklgbq_zSx39eNWkvEXGOCE7CvLBM8tnpRr1vxxskWiXR8sFG_BmUaU"
+  },
+  "도미닉 솔란케": {
+   "why": "토트넘이 리버풀 원정에서 패하며 4경기 무승 수렁에 빠졌대요.",
+   "topic": "토트넘 리버풀전 패배",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league football match"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=746,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122020501845241_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241",
+   "story": "잉글랜드 프로축구 프리미어리그 토트넘 홋스퍼가 리버풀 원정 경기에서 1-2로 패배했어요. 이날 패배로 토트넘은 4경기 무승 수렁에 빠지며 승점 20으로 12위에 머물렀어요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
+    "by": "wonker",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcCW2BzFw9dYQq7fT_vtv66cmMHGkxR1dSrWVVcnuGa9zUQhNRpLLaOaphN0M"
+  },
+  "냉장고를 부탁해": {
+   "why": "페이커와 아이유가 내달 JTBC 냉장고를 부탁해에 동반 출연한대요.",
+   "topic": "페이커 아이유 냉부해 동반 출연",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
    "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "wedding rings"
+    "q": "refrigerator and kitchen"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/21/news-p.v1.20261221.53e3bde24ef74c30a9aee7917d13dca4_R.jpeg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/culture/12239202",
-   "story": "개그맨 허경환이 비연예인 예비 신부와 내년 결혼식을 올린다고 발표했어요. 결혼을 준비하는 과정에서 감사하게도 새 생명까지 찾아왔다고 밝혔는데요. 평생을 함께할 반려자를 만난 데 이어 2세 소식까지 전하며 인생의 새로운 출발을 알렸어요.",
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221069300005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261221069300005",
+   "story": "프로게이머 페이커 이상혁과 가수 아이유가 JTBC '냉장고를 부탁해'에 동반 출연해요. 두 사람의 만남은 새해 첫 게스트로 성사됐으며 내년 1월 방송될 예정이래요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5189/5555275297_3af7df309b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/504405e1-1a6d-4ae9-bbe8-089e8be7e456/thumb/?format=json",
-    "by": "slgckgc",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/14771153@N04/5555275297"
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbG9jMjAxNzczNTQ0Ny1pbWFnZS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/1213507d-210d-46c0-9d56-02f099eda8b1/thumb/?format=json",
+    "by": "libraryofcongress",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/12145234/image-person-art-vintage"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu6jj3zhmHNQs2yyGPNFrD88UsPAjKxdztfppPDl6avR-Br6cM3BD638p6h5o"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYbTjPkESyiCQEeseFoAYlBcF2yYQSTmNXcuTPr589Xz8gFhj92SaNdsbR8LQ"
+  },
+  "이찬원": {
+   "why": "트로트부터 팝·국악까지 230분을 채운 연말 콘서트를 마쳤대요.",
+   "topic": "이찬원 연말 콘서트 성료",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "이찬원"
+   },
+   "img": "https://cdn.topclass.chosun.com/news/thumbnail/202612/37216_54735_115_v150.jpg",
+   "imgs": "톱클래스",
+   "imgu": "http://topclass.chosun.com/news/articleView.html?idxno=37216",
+   "story": "가수 이찬원이 7년간 함께한 팬들을 위해 연말 콘서트 '찬스 감사제'를 성료했어요. 트로트부터 팝, 국악까지 다채로운 무대로 230분 동안 꽉 채워 화제예요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/92/%EA%B0%80%EC%88%98_%EC%9D%B4%EC%B0%AC%EC%9B%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/9/92/%EA%B0%80%EC%88%98_%EC%9D%B4%EC%B0%AC%EC%9B%90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "SBS Radio 에라오",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:%EA%B0%80%EC%88%98_%EC%9D%B4%EC%B0%AC%EC%9B%90.jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRflQitOT8VeVYzUaXk6K_WY1E4wpivOUKCvuhnAl_ZrpgXhuyYhj8K2l7SPAo"
   }
  },
  "recent": [
@@ -21546,60 +21720,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "잠수함",
-   "news": [
-    {
-     "t": "한국, 중남미 5대 핵심 시장 페루와 조선산업 협력 강화",
-     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978312",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUwyEO-PiQ73E9UJh99gh2yPSaMgSYycQS3Yro5OSlTYi1FyT051-A9UR3G8Q"
-    },
-    {
-     "t": "'방산·조선' 페루 순방 마무리‥내일 한미정상회담",
-     "u": "https://imnews.imbc.com/replay/2026/nw1400/article/10001602_36974.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAEjWeLPxqohb8jYbWcbfh0yKIaxfvfp0hJypuPU7gfd2qgpsqPwywzPwCroA"
-    },
-    {
-     "t": "전세계서 대박 터져도 '꼴찌'…주가 추락한 K조선 '깜짝 전망' [종목+]",
-     "u": "https://www.hankyung.com/article/2026121881786",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDcJTASyuLj0Owcm3Fvir2Z_M0aM-gEXYPR67Z2eVoXnuDkzBrLQTpRmP5--g"
-    }
-   ],
-   "at": "2026-12-18 16:01",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "부채비율",
-   "news": [
-    {
-     "t": "내가 부은 청약통장이 나랏빚?···지난해 정부 부채 GDP 대비 53.3% 역대 최고",
-     "u": "https://www.khan.co.kr/article/202612181457011",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeKdo-Ky90zR5KhozRgvJdphlqYuz_qw2t6INKaHQuT-0SZ2uE8imeYlhyh70"
-    },
-    {
-     "t": "[연합뉴스 이 시각 헤드라인] - 10:30",
-     "u": "https://www.yna.co.kr/view/AKR20261218058600011",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlLizxPh7MdEWPWHZbaELdtxgaOlhOjl78AyHOgv8fXLp3Be9Y7qSCNuq7ZTA"
-    },
-    {
-     "t": "자산재평가 나선 상장사들…부채비율 낮춰도 빚은 늘었다",
-     "u": "https://www.sedaily.com/article/20128128",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQMeecpAhtVn7hVoqOAYXTSxX8TaZr3EFQ8D05TNg-LuhPhvL9Uuv9ZYhvkCmc"
-    }
-   ],
-   "at": "2026-12-18 16:01",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "디에고 로페스",
@@ -23293,7 +23413,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgYjZulVtaL0kXWUWs5ziTxZ0kAFRVx9Z052cenyAUJyx9gJHvAJY3ZakrL7g"
     }
    ],
-   "at": "2026-12-21 16:01",
+   "at": "2026-12-21 16:16",
    "sec": "경제",
    "sec2": []
   },
@@ -24886,25 +25006,25 @@
    "kw": "태양광 발전",
    "news": [
     {
-     "t": "\"충남도유지서 전력 생산해 1천억대 수익 올리고 주민에도 분배\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261218110255qvq",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgkYTQbgikoFOYMk__KaWe235lFwC0UDnJ8obbtd_cRQAOEw1U_B1hBpM5W58"
+     "t": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
+     "u": "https://www.electimes.com/news/articleView.html?idxno=376327",
+     "s": "전기신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCpv-PBLB-khv3XCTbjn528kV5IVUXwTc0pvm146QHIwWEyWvbUOsXB4SnKt0"
     },
     {
-     "t": "충남도, 도유지에 태양광 발전단지…20년간 360억원 수입 기대",
-     "u": "https://www.yna.co.kr/view/AKR20261218076100063",
+     "t": "한국남동발전, 국내 최대 해남 태양광 발전사업 금융약정 체결",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006804",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr5sCYB43oMW3CaD-GqcPvFxu3XowhUQnRhY9z-Z5OH-sfKrSFZfn9Ey_GDJk"
+    },
+    {
+     "t": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+     "u": "https://www.yna.co.kr/view/AKR20261218174000002",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrwJyWurRtx19_bq3NDWtIGdMFhv1pC2uetHXz3sGQEVjQnNHg55ZIn3l67v4"
-    },
-    {
-     "t": "농지에 태양광 깔아 수입 10배로···충남도, 주민에겐 ‘햇빛연금’",
-     "u": "https://www.khan.co.kr/article/202612181041001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvuAvDPfei4JS6PYEFcu-uvimwG4VDSyZXnNGTJGdfsjnDrcoNS4vMXriOhaA"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfu1HMMRrKvwWK_OOCrciMFSDOcHzzsip6QpBqgyPeTzN-E2tRmw42plCTDR4"
     }
    ],
-   "at": "2026-12-19 19:46",
+   "at": "2026-12-21 16:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30479,7 +30599,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBzlC6lyU1ZNqqxMSNZNtL8DY5U1hDT4x8xpA6ZSU_69HpZUirsXp9qttmYXs"
     }
    ],
-   "at": "2026-12-21 16:01",
+   "at": "2026-12-21 16:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30493,19 +30613,19 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVgZ31wav5T1E0l0hEgRGGKzt1GaRHleHwpyhVbtABjFuCSdnndFFxdpOPTxU"
     },
     {
+     "t": "\"이순채처럼 일하라\"는 팀장…직원들 주 3일 야근에도 혼자 '칼퇴근'",
+     "u": "https://www.newsis.com/view/NISX20261221_0003916781",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcPhZRT4L3Yu7GXuB3HLbGZ7GpSvm7_If2JBkqpyHXygpXeCi9NW6uhDRdt4"
+    },
+    {
      "t": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
      "u": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
      "s": "머니투데이",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SlYA-1oCAR2a6yPpwlbrq-lIqhVtXmLF6pUNH8AT4t9fdKT_09E_4ZtVVeI"
-    },
-    {
-     "t": "청년의 땀 저버리는 與 입법[뉴스와 시각]",
-     "u": "https://www.munhwa.com/article/11640143",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbniTS0F-Txto3LnHM0_pFaYe1uk2E4EE_ZjnouNhgBrfcSuRoTlXvW0NukwE"
     }
    ],
-   "at": "2026-12-21 16:01",
+   "at": "2026-12-21 16:16",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -30533,7 +30653,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHJUPTkqSWmHsM8yFDTYuBFOtKUUeBMgsQGDL-1cvb2E4jRXRl1SDF5zSvjd0"
     }
    ],
-   "at": "2026-12-21 16:01",
+   "at": "2026-12-21 16:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30559,23 +30679,219 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPELpKrWbbY8eg0Ei1LjGT4hI-t9X_BPYwAm3sWArqD5oxwBS_yUJfEPxEfhc"
     }
    ],
-   "at": "2026-12-21 16:01",
+   "at": "2026-12-21 16:16",
    "sec": "사회",
    "sec2": [
     "연예"
    ]
+  },
+  {
+   "kw": "일론 머스크",
+   "news": [
+    {
+     "t": "스페이스X, 세계 첫 '더블 캐치' 도전 연기‥\"21일 발사\"",
+     "u": "https://imnews.imbc.com/news/2026/world/article/10001962_36925.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg-cw7vDrB9zZMB6mO1iLNcNcIkpohzoMVUudyrulSBNbriZmbP8sXiPvMVR8"
+    },
+    {
+     "t": "스페이스X, 스타십 16번째 비행 연기…기상 악화·발사대 문제",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEYB5ERZqCSp1Fo9nQQuo8o3W-cKrfolLokripHkFtrdgRATzlHgIZZncrl-0"
+    },
+    {
+     "t": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
+     "u": "https://www.yna.co.kr/view/AKR20261219040200075",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReDGbA1J1Ox5QklW7j-VwUYPBIvtOABpdyGeaFTGXTWLFmkI7sn3YQ-JUhYJA"
+    }
+   ],
+   "at": "2026-12-21 16:16",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "핵연료",
+   "news": [
+    {
+     "t": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+     "u": "https://www.khan.co.kr/article/202612202225005",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDemf6zklgbq_zSx39eNWkvEXGOCE7CvLBM8tnpRr1vxxskWiXR8sFG_BmUaU"
+    },
+    {
+     "t": "핵잠 묻자… 트럼프 “韓국민 사랑해” 동문서답",
+     "u": "https://www.donga.com/news/Politics/article/all/20261221/135235265/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjo_OwJV-k7sb2_7gL2n-vshpFk5a74D1KXcq5iO4JCM6mmL0tQSMti-wwsAE"
+    },
+    {
+     "t": "핵잠·원자력 논의 재시동… 내년초 실무협의 본격화 전망",
+     "u": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrcjtQCZLc5eCaHvKzbE3v--gonEjySkTLeC4z60JmPhJtOnz2uB-Wupl60E"
+    }
+   ],
+   "at": "2026-12-21 16:16",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "도미닉 솔란케",
+   "news": [
+    {
+     "t": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+     "u": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcCW2BzFw9dYQq7fT_vtv66cmMHGkxR1dSrWVVcnuGa9zUQhNRpLLaOaphN0M"
+    },
+    {
+     "t": "EPL 토트넘, 리버풀 원정서 1-2 덜미…4경기 무승 수렁",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916373",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSleTy18i0vId9H3YdMlgPnjzzohUi-11e8QOt5v3QK_mL91QuMf654gY2cUpM"
+    },
+    {
+     "t": "수비수 4명이 달라붙어도 소용없다...'각포 멀티골 폭발' 리버풀, 토트넘 2-1 제압→3위 도약",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/20/G44DAMZYMVSTSNBXMRSDSOLDGM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFrYrh0udRV6r6mtUZFZD1b69bG_djRhOrlC8a79Gklzggyo9GEeAGxWWPI1A"
+    }
+   ],
+   "at": "2026-12-21 16:16",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 16:01",
+ "updated": "2026-12-21 16:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "태양광 발전",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "남동발전, 국내 최대 해남 태양광에 5819억원 PF 조달",
+     "u": "https://www.electimes.com/news/articleView.html?idxno=376327",
+     "s": "전기신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCpv-PBLB-khv3XCTbjn528kV5IVUXwTc0pvm146QHIwWEyWvbUOsXB4SnKt0"
+    },
+    {
+     "t": "한국남동발전, 국내 최대 해남 태양광 발전사업 금융약정 체결",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006804",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTr5sCYB43oMW3CaD-GqcPvFxu3XowhUQnRhY9z-Z5OH-sfKrSFZfn9Ey_GDJk"
+    },
+    {
+     "t": "우리은행, 국민성장펀드 첫 태양광 사업에 5천800억원 금융주선",
+     "u": "https://www.yna.co.kr/view/AKR20261218174000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfu1HMMRrKvwWK_OOCrciMFSDOcHzzsip6QpBqgyPeTzN-E2tRmw42plCTDR4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "일론 머스크",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "스페이스X, 세계 첫 '더블 캐치' 도전 연기‥\"21일 발사\"",
+     "u": "https://imnews.imbc.com/news/2026/world/article/10001962_36925.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg-cw7vDrB9zZMB6mO1iLNcNcIkpohzoMVUudyrulSBNbriZmbP8sXiPvMVR8"
+    },
+    {
+     "t": "스페이스X, 스타십 16번째 비행 연기…기상 악화·발사대 문제",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01338246645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEYB5ERZqCSp1Fo9nQQuo8o3W-cKrfolLokripHkFtrdgRATzlHgIZZncrl-0"
+    },
+    {
+     "t": "스페이스X, 로켓 1·2단 회수에 재도전…\"기업가치 평가 핵심\"",
+     "u": "https://www.yna.co.kr/view/AKR20261219040200075",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReDGbA1J1Ox5QklW7j-VwUYPBIvtOABpdyGeaFTGXTWLFmkI7sn3YQ-JUhYJA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "핵연료",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+     "u": "https://www.khan.co.kr/article/202612202225005",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDemf6zklgbq_zSx39eNWkvEXGOCE7CvLBM8tnpRr1vxxskWiXR8sFG_BmUaU"
+    },
+    {
+     "t": "핵잠 묻자… 트럼프 “韓국민 사랑해” 동문서답",
+     "u": "https://www.donga.com/news/Politics/article/all/20261221/135235265/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjo_OwJV-k7sb2_7gL2n-vshpFk5a74D1KXcq5iO4JCM6mmL0tQSMti-wwsAE"
+    },
+    {
+     "t": "핵잠·원자력 논의 재시동… 내년초 실무협의 본격화 전망",
+     "u": "https://www.mt.co.kr/politics/2026/12/21/2026122019200883088",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrcjtQCZLc5eCaHvKzbE3v--gonEjySkTLeC4z60JmPhJtOnz2uB-Wupl60E"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "도미닉 솔란케",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+     "u": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcCW2BzFw9dYQq7fT_vtv66cmMHGkxR1dSrWVVcnuGa9zUQhNRpLLaOaphN0M"
+    },
+    {
+     "t": "EPL 토트넘, 리버풀 원정서 1-2 덜미…4경기 무승 수렁",
+     "u": "https://www.newsis.com/view/NISX20261220_0003916373",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSleTy18i0vId9H3YdMlgPnjzzohUi-11e8QOt5v3QK_mL91QuMf654gY2cUpM"
+    },
+    {
+     "t": "수비수 4명이 달라붙어도 소용없다...'각포 멀티골 폭발' 리버풀, 토트넘 2-1 제압→3위 도약",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/20/G44DAMZYMVSTSNBXMRSDSOLDGM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFrYrh0udRV6r6mtUZFZD1b69bG_djRhOrlC8a79Gklzggyo9GEeAGxWWPI1A"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
    "kw": "스토킹",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "news": [
     {
      "t": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
@@ -30596,8 +30912,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPELpKrWbbY8eg0Ei1LjGT4hI-t9X_BPYwAm3sWArqD5oxwBS_yUJfEPxEfhc"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "연예"
@@ -30627,7 +30943,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "경제",
    "sec2": []
   },
@@ -30655,7 +30971,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -30683,7 +30999,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -30698,20 +31014,20 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVgZ31wav5T1E0l0hEgRGGKzt1GaRHleHwpyhVbtABjFuCSdnndFFxdpOPTxU"
     },
     {
+     "t": "\"이순채처럼 일하라\"는 팀장…직원들 주 3일 야근에도 혼자 '칼퇴근'",
+     "u": "https://www.newsis.com/view/NISX20261221_0003916781",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcPhZRT4L3Yu7GXuB3HLbGZ7GpSvm7_If2JBkqpyHXygpXeCi9NW6uhDRdt4"
+    },
+    {
      "t": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
      "u": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
      "s": "머니투데이",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SlYA-1oCAR2a6yPpwlbrq-lIqhVtXmLF6pUNH8AT4t9fdKT_09E_4ZtVVeI"
-    },
-    {
-     "t": "청년의 땀 저버리는 與 입법[뉴스와 시각]",
-     "u": "https://www.munhwa.com/article/11640143",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbniTS0F-Txto3LnHM0_pFaYe1uk2E4EE_ZjnouNhgBrfcSuRoTlXvW0NukwE"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -30719,7 +31035,7 @@
   },
   {
    "kw": "허경환",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
@@ -30741,124 +31057,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "한미정상회담",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "선물 주고 청구서 받은 ‘마러라고 회담’",
-     "u": "https://www.chosun.com/politics/politics_general/2026/12/21/TXW5FTOCWRFMXPUCLZNHBOXGYE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYxe0LLJVu2sRTLiJUZl2YSMcMVoJFx_FhyX_tftTUILJO0zReH3lQaNZItKs"
-    },
-    {
-     "t": "[뉴스 다이브] 한미 정상회담 집중 분석!",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1292952.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5o22ShKl0STBuyX0O_j2fHWK2R07XPICkl5M1xTHQE3EOtHsOiX0ydTKD5Ak"
-    },
-    {
-     "t": "[모닝콜] 트럼프 '주한미군 철수' 언급‥한반도 정세 어디로?",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001989_37012.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw6tbSKknhgWmsfB5EFtOAajxieXofQR0F2L1HpBYmg0gWEqs2f_n8QPH2Z7A"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "이더리움",
-   "traffic": "",
-   "news": [
-    {
-     "t": "코인 3배 상품, 나스닥 규칙 발효에도 거래는 막혔다",
-     "u": "https://www.coinreaders.com/279896",
-     "s": "코인리더스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcwFTZSPiCAPGfXH8F71Xq1VpSpY8-IzEOQUei4BMrxJZDHkcq8qlyKa_b8q8"
-    },
-    {
-     "t": "나스닥 3배 비트코인·이더 ETP 규제 관문 넘었지만…등록 효력 전엔 거래 못 한다",
-     "u": "https://www.wikitree.co.kr/articles/1183896",
-     "s": "위키트리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7bfdYRHSdf4PyURYh4NQFLQgvJWLwGDixXfEQE5QAK14WGKja9soIAmGpC24"
-    },
-    {
-     "t": "12월 16일 저녁 팟캐스트 — SEC, 비트코인·이더리움 3배 ETF 대기 면제…반등 속 현물 ETF 순유출",
-     "u": "https://www.tokenpost.kr/news/insights/456287",
-     "s": "토큰포스트",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3GD3u00Klyj_HDTwvhmpV1kNVQntqGT3tIuTuTro91PjspfTQxHGOMaxpXfM"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "충청타임즈",
-   "traffic": "",
-   "news": [
-    {
-     "t": "박수현 \"지난 6개월간 역동적인 시간 보내고 있다\"",
-     "u": "https://www.newsis.com/view/NISX20261221_0003917680",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqY-M0fz3ZHZs5-iV7TicIRY6hwpBtTTow-1Y-9sNYNH0o8o2ihPyep1YV-vI"
-    },
-    {
-     "t": "박수현 충남지사 \"새벽·야간 보고, 줄이겠다\" 말한 이유는",
-     "u": "https://www.dtnews24.com/news/articleView.html?idxno=818763",
-     "s": "디트NEWS24",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSw1sQnl8mWCOWEp-FFB3L3ilToxPwOWQixxoMo60zrt--FpbdxQv3AV2MIOYE"
-    },
-    {
-     "t": "충남도 '실국원장회의' 명칭 변경 후 첫 '도정회의' 열어",
-     "u": "https://www.news1.kr/local/daejeon-chungnam/6393642",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvoM6E-tnYO7sBQrO-noVgkHUXVWm76QcdMwBU0XgqtsPHeyTeaKZOP5fYZWo"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "대우건설",
-   "traffic": "",
-   "news": [
-    {
-     "t": "대우건설, 도시정비 수주 8조원 돌파…창사 이래 최대 실적",
-     "u": "https://edata.ekn.kr/article/view/ekn202612210014",
-     "s": "기후에너지데이터뱅크",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUl_Qzr9Evog2nBnf9x-pwnKUBuQ6_ri15OYZF-FMh0KmDnG10XFN4MCAMLMQ"
-    },
-    {
-     "t": "대우건설, 올해 도시정비 수주액 8조 돌파…창사 이래 최대",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450635",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQROlrDQevnqjbzpn0bUXreYJbarNDd5n7QW_q_5fREQw1OCHPU7XezJWsBOtM"
-    },
-    {
-     "t": "대우건설, GTX 금정역 재개발 수주…도시정비 수주 8조 돌파",
-     "u": "https://www.newsis.com/view/NISX20261221_0003917557",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCtw5-oCp7mvLgGOeGp_GPM3aT83uFo4P4bj7IHdQyk5S6xQXSHJ2dcvqpedg"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
    "sec2": []
   }
  ]
