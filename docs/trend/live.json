@@ -2947,7 +2947,7 @@
   {
    "kw": "태양광 발전",
    "first": "16:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2977,7 +2977,7 @@
   {
    "kw": "일론 머스크",
    "first": "16:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 2,
    "news": [
     {
@@ -3007,7 +3007,7 @@
   {
    "kw": "핵연료",
    "first": "16:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 3,
    "news": [
     {
@@ -3035,7 +3035,7 @@
   {
    "kw": "도미닉 솔란케",
    "first": "16:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 4,
    "news": [
     {
@@ -3063,7 +3063,7 @@
   {
    "kw": "이더 리움",
    "first": "16:31",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -3093,7 +3093,7 @@
   {
    "kw": "퇴직금",
    "first": "16:31",
-   "last": "17:16",
+   "last": "17:31",
    "best": 2,
    "news": [
     {
@@ -3103,16 +3103,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlD4GRfvHG0EYKhyj3F4kB82CuDy20iyqSBmCwaDm83N4SEKqhujifu4qX80I"
     },
     {
-     "t": "공공부문 200곳중 162곳 비정규직 처우 위법…364일 계약 꼼수도",
-     "u": "https://www.yna.co.kr/view/AKR20261221064500530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxnbr-Z9gXdzpiB8l2Ciu39UIYH_c5CsiawEOgyPivbW3CwlJmAVfbcj4rRfg"
-    },
-    {
      "t": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
      "u": "https://www.hani.co.kr/arti/society/labor/1292917.html",
      "s": "한겨레",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM5GWkwBCAouw3VmI7lhJr-TeWt3NhnE9Vzy9NYQqw3BHfHRiLmU0aBCspKIk"
+    },
+    {
+     "t": "공공부문 비정규직 집중감독 결과 발표",
+     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463426",
+     "s": "서울Pn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
    "sec": "사회",
@@ -3151,7 +3151,7 @@
   {
    "kw": "권력 남용",
    "first": "16:46",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -3181,7 +3181,7 @@
   {
    "kw": "장동주",
    "first": "17:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -3209,7 +3209,7 @@
   {
    "kw": "수사",
    "first": "17:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 2,
    "news": [
     {
@@ -3239,7 +3239,7 @@
   {
    "kw": "트레이드",
    "first": "17:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 8,
    "news": [
     {
@@ -20767,36 +20767,96 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWM00uMRbWOlvU4JlA83lm2JypI6LjS6yWhWo7zBWb6yNsPAyOSgD8jntyXcg"
   },
-  "수사": {
-   "why": "경찰이 조작기소 특검에 서울청 수사과장 등 11명을 파견했대요.",
-   "topic": "경찰 조작기소 특검에 파견",
-   "tag": "",
+  "장동주": {
+   "why": "해킹 피해로 40억 빚을 진 장동주가 건설 현장에서 일하는 근황이 포착됐대요.",
+   "topic": "장동주 건설 현장 막노동 근황",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
+   "sec": "연예",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "police station building"
+    "q": "construction site worker"
    },
-   "img": "https://d1lawh9lju1xqd.cloudfront.net/2026/12/18171304-2A1F-3D05-DF48-XWGWITS1EZPZ415S96VQ.jpg",
-   "imgs": "뉴스타파",
-   "imgu": "https://newstapa.org/article/bd4Vq",
-   "story": "경찰이 조작기소 특검에 서울청 수사과장 등을 포함해 11명을 파견했어요. 조작기소 특별검사팀이 출범하며 본격적인 수사에 돌입했대요.",
+   "img": "https://img1.newsis.com/2026/05/17/NISI20260517_0002137535_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261221_0003917439",
+   "story": "해킹 피해로 40억 빚을 졌던 배우 장동주가 건설 현장에서 일하는 근황이 포착됐어요. 남은 채무를 갚기 위해 아버지 회사의 공사 현장에서 막내로 근무 중이래요.",
    "sd": "2026-12-21",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Former_Windsor_Police_Station_-_Building_1.jpg",
-    "s": "https://api.openverse.org/v1/images/ef2c386a-161b-4159-be18-ce256a38b5b0/thumb/?format=json",
-    "by": "Collywolly",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/27/Construction_site._Workers_carrying_a_ladder._Timber_in_the_background%2C_NINO_F_Scholten_Tel_Aviv_08_41.tiff",
+    "s": "https://api.openverse.org/v1/images/39923ea2-6b50-45b5-9ef4-96bd437da315/thumb/?format=json",
+    "by": "Frank Scholten",
     "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=98805976"
+    "src": "https://commons.wikimedia.org/w/index.php?curid=130200643"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBVjKXMP6PoJ9nK89SE8d8wr54lP_MlIpGzgtjB4vk16GmTkU7H54FotvTqYw"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6g4zgsuz2LBTLMF4y4TzPgkAlwQq9DWeDUQNVAhbR6a-RU6bVj70akwqo3og"
+  },
+  "이더 리움": {
+   "why": "이더리움의 하루 소각량이 15개로 92% 급감했대요.",
+   "topic": "이더리움 하루 소각량 급감",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "ethereum cryptocurrency coin"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/853914_441766_1712_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853914",
+   "story": "이더리움의 하루 수수료 소각량이 15개로 92% 급감했대요. 이로 인해 유통 물량이 매일 3,000개 넘게 순증가하고 있대요. 나스닥의 3배 상품은 규칙이 발효됐지만 등록 신청서 미발효로 아직 거래할 수 없대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/636/30770563673_091cd8c2c0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/273b5b47-94ad-4d5b-a31d-e95619d4d38a/thumb/?format=json",
+    "by": "btckeychain",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/100239928@N08/30770563673"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
+  },
+  "태양광 발전": {
+   "why": "농사를 지으며 태양광 발전으로 추가 소득을 얻을 수 있대요.",
+   "topic": "영농형 태양광 발전",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "solar panels on farm"
+   },
+   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/16/ae75398afd3f2fef0999d30f4c82eff9.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148978122",
+   "story": "한국남동발전이 공동 출자사들과 함께 국내 최대 규모의 해남 태양광 발전사업 금융약정을 체결했어요. 총사업비 6846억원 중 5819억원을 프로젝트파이랜싱으로 조달했어요. 이번 사업은 태양광 발전사업 중 최초로 국민성장펀드 지원을 받아 본격적인 추진에 나설 예정이에요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Solar_Panels%2C_Common_Farm_-_geograph.org.uk_-_7389106.jpg",
+    "s": "https://api.openverse.org/v1/images/5eeabbd8-8ed4-4262-8ff1-1a7137e1d39d/thumb/?format=json",
+    "by": "Des Blenkinsopp",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=159741249"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHSRYhvEmA-iCMg-oKVLmAgIuNL2iUPfORSFdxS0WoWr5x-SZ89k2-gcTKNg"
   },
   "도미닉 솔란케": {
    "why": "토트넘이 리버풀 원정에서 패하며 4경기 무승 수렁에 빠졌대요.",
@@ -20887,6 +20947,66 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFZx8bTaRSXyzqUpAQpxZGBVXZISsEdMz9nfzsiaQmnZLMPVIGy0QoMsrtBY4"
   },
+  "트레이드": {
+   "why": "KT 위즈의 배정대가 두산으로 이적하고 김기연과 천현재 등이 팀을 옮겼대요.",
+   "topic": "배정대 두산 이적",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium game"
+   },
+   "img": "https://flexible.img.hani.co.kr/flexible/normal/1200/1799/imgdb/original/2026/1221/20261221501196.webp",
+   "imgs": "한겨레",
+   "imgu": "https://www.hani.co.kr/arti/sports/baseball/1292909.html",
+   "story": "프로야구 두산 베어스와 KT 위즈가 2대1 사인 앤드 트레이드를 단행했어요. KT와 계약한 외야수 배정대가 두산으로 가고, 포수 김기연과 외야수 천현재가 KT로 이적했대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1414/5294432524_e50e4880bf_b.jpg",
+    "s": "https://api.openverse.org/v1/images/91537633-aab6-4f87-83f2-1a1869408bd1/thumb/?format=json",
+    "by": "Paolo Camera",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/81265351@N00/5294432524"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-2q_QVpZa2dAB0XvOROTRxlj-eOihuUXKQ-SNHWWULZCVi57UNsCljS4eL0c"
+  },
+  "수사": {
+   "why": "경찰이 조작기소 특검에 서울청 수사과장 등 11명을 파견했대요.",
+   "topic": "경찰 조작기소 특검에 파견",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police station building"
+   },
+   "img": "https://d1lawh9lju1xqd.cloudfront.net/2026/12/18171304-2A1F-3D05-DF48-XWGWITS1EZPZ415S96VQ.jpg",
+   "imgs": "뉴스타파",
+   "imgu": "https://newstapa.org/article/bd4Vq",
+   "story": "경찰이 조작기소 특검에 서울청 수사과장 등을 포함해 11명을 파견했어요. 조작기소 특별검사팀이 출범하며 본격적인 수사에 돌입했대요.",
+   "sd": "2026-12-21",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Former_Windsor_Police_Station_-_Building_1.jpg",
+    "s": "https://api.openverse.org/v1/images/ef2c386a-161b-4159-be18-ce256a38b5b0/thumb/?format=json",
+    "by": "Collywolly",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=98805976"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBVjKXMP6PoJ9nK89SE8d8wr54lP_MlIpGzgtjB4vk16GmTkU7H54FotvTqYw"
+  },
   "일론 머스크": {
    "why": "기상 악화와 발사대 문제로 스페이스X 비행이 연기됐대요.",
    "topic": "스페이스X 발사 연기",
@@ -20918,95 +21038,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSg-cw7vDrB9zZMB6mO1iLNcNcIkpohzoMVUudyrulSBNbriZmbP8sXiPvMVR8"
   },
-  "트레이드": {
-   "why": "KT 위즈의 배정대가 두산으로 이적하고 김기연과 천현재 등이 팀을 옮겼대요.",
-   "topic": "배정대 두산 이적",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball stadium game"
-   },
-   "img": "https://flexible.img.hani.co.kr/flexible/normal/1200/1799/imgdb/original/2026/1221/20261221501196.webp",
-   "imgs": "한겨레",
-   "imgu": "https://www.hani.co.kr/arti/sports/baseball/1292909.html",
-   "story": "프로야구 두산 베어스와 KT 위즈가 2대1 사인 앤드 트레이드를 단행했어요. KT와 계약한 외야수 배정대가 두산으로 가고, 포수 김기연과 외야수 천현재가 KT로 이적했대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1414/5294432524_e50e4880bf_b.jpg",
-    "s": "https://api.openverse.org/v1/images/91537633-aab6-4f87-83f2-1a1869408bd1/thumb/?format=json",
-    "by": "Paolo Camera",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/81265351@N00/5294432524"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-2q_QVpZa2dAB0XvOROTRxlj-eOihuUXKQ-SNHWWULZCVi57UNsCljS4eL0c"
-  },
-  "장동주": {
-   "why": "해킹 피해로 40억 빚을 진 장동주가 건설 현장에서 일하는 근황이 포착됐대요.",
-   "topic": "장동주 건설 현장 막노동 근황",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "construction site worker"
-   },
-   "img": "https://img1.newsis.com/2026/05/17/NISI20260517_0002137535_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261221_0003917439",
-   "story": "해킹 피해로 40억 빚을 졌던 배우 장동주가 건설 현장에서 일하는 근황이 포착됐어요. 남은 채무를 갚기 위해 아버지 회사의 공사 현장에서 막내로 근무 중이래요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/27/Construction_site._Workers_carrying_a_ladder._Timber_in_the_background%2C_NINO_F_Scholten_Tel_Aviv_08_41.tiff",
-    "s": "https://api.openverse.org/v1/images/39923ea2-6b50-45b5-9ef4-96bd437da315/thumb/?format=json",
-    "by": "Frank Scholten",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=130200643"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6g4zgsuz2LBTLMF4y4TzPgkAlwQq9DWeDUQNVAhbR6a-RU6bVj70akwqo3og"
-  },
-  "태양광 발전": {
-   "why": "농사를 지으며 태양광 발전으로 추가 소득을 얻을 수 있대요.",
-   "topic": "영농형 태양광 발전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "solar panels on farm"
-   },
-   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/16/ae75398afd3f2fef0999d30f4c82eff9.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148978122",
-   "story": "한국남동발전이 공동 출자사들과 함께 국내 최대 규모의 해남 태양광 발전사업 금융약정을 체결했어요. 총사업비 6846억원 중 5819억원을 프로젝트파이랜싱으로 조달했어요. 이번 사업은 태양광 발전사업 중 최초로 국민성장펀드 지원을 받아 본격적인 추진에 나설 예정이에요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Solar_Panels%2C_Common_Farm_-_geograph.org.uk_-_7389106.jpg",
-    "s": "https://api.openverse.org/v1/images/5eeabbd8-8ed4-4262-8ff1-1a7137e1d39d/thumb/?format=json",
-    "by": "Des Blenkinsopp",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=159741249"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfHSRYhvEmA-iCMg-oKVLmAgIuNL2iUPfORSFdxS0WoWr5x-SZ89k2-gcTKNg"
-  },
   "권력 남용": {
    "why": "여야가 계엄 당일 회의록 제출과 법원 탄핵 심판 관련 직권남용을 두고 법사위에서 충돌했대요.",
    "topic": "법원행정처장 직권남용 공방",
@@ -21037,37 +21068,6 @@
     "src": "https://www.flickr.com/photos/10630857@N04/13430561354"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvxdMMguMEBU44vgMTj-RvxaiOqnunqCHQ1uzRbK3LZd77DbBV166S25nZeJg"
-  },
-  "이더 리움": {
-   "why": "이더리움의 하루 소각량이 15개로 92% 급감했대요.",
-   "topic": "이더리움 하루 소각량 급감",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "ethereum cryptocurrency coin"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853914_441766_1712_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853914",
-   "story": "이더리움의 하루 수수료 소각량이 15개로 92% 급감했대요. 이로 인해 유통 물량이 매일 3,000개 넘게 순증가하고 있대요. 나스닥의 3배 상품은 규칙이 발효됐지만 등록 신청서 미발효로 아직 거래할 수 없대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/636/30770563673_091cd8c2c0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/273b5b47-94ad-4d5b-a31d-e95619d4d38a/thumb/?format=json",
-    "by": "btckeychain",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/100239928@N08/30770563673"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRop-4zi0_bwNDPhGTDHmbR6r83j1X5-8tBoXKFbOsjZPOeQ02j4ggKNkHAaS8"
   }
  },
  "recent": [
@@ -25105,7 +25105,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVv_BlHfX_HQdkzSXjNMwQYvWh7rTym5aalJJS9U7gNHRurzcgGilA9Uxr2QY"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30788,7 +30788,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEYB5ERZqCSp1Fo9nQQuo8o3W-cKrfolLokripHkFtrdgRATzlHgIZZncrl-0"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30816,7 +30816,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrcjtQCZLc5eCaHvKzbE3v--gonEjySkTLeC4z60JmPhJtOnz2uB-Wupl60E"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30842,7 +30842,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFrYrh0udRV6r6mtUZFZD1b69bG_djRhOrlC8a79Gklzggyo9GEeAGxWWPI1A"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30868,7 +30868,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3oxKoeTugI0ctj2EA-Q0KYklgtE5UwHkUvO73PCPfLXl-yEY_ANz8MpRugPY"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30884,19 +30884,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlD4GRfvHG0EYKhyj3F4kB82CuDy20iyqSBmCwaDm83N4SEKqhujifu4qX80I"
     },
     {
-     "t": "공공부문 200곳중 162곳 비정규직 처우 위법…364일 계약 꼼수도",
-     "u": "https://www.yna.co.kr/view/AKR20261221064500530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxnbr-Z9gXdzpiB8l2Ciu39UIYH_c5CsiawEOgyPivbW3CwlJmAVfbcj4rRfg"
-    },
-    {
      "t": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
      "u": "https://www.hani.co.kr/arti/society/labor/1292917.html",
      "s": "한겨레",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM5GWkwBCAouw3VmI7lhJr-TeWt3NhnE9Vzy9NYQqw3BHfHRiLmU0aBCspKIk"
+    },
+    {
+     "t": "공공부문 비정규직 집중감독 결과 발표",
+     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463426",
+     "s": "서울Pn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30950,7 +30950,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_RkUuKXfXi0kNkLujKVoBDlJnQYE3RPY-L5xvwusxpGl2B5Vtm4PylrraV9c"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30978,7 +30978,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjMCkHHUXYCQCGjk4rnnb28qvNz6FFO3rCpTWtFt60XyXkZA_7q_xGzp3Mjxw"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "연예",
    "sec2": []
   },
@@ -31004,7 +31004,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0x-y6eXbOXPIaYgNLgoQgKzmHCzhDtNteyHqcWg0VYy_E0gWbXN618sLfVDQ"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31032,13 +31032,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdRdjHGyJeMER9-sGv3kaZsxDLCGabddUfVcVJS1H200AEabL6lVR948HOHRc"
     }
    ],
-   "at": "2026-12-21 17:16",
+   "at": "2026-12-21 17:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-21 17:16",
+ "updated": "2026-12-21 17:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31046,7 +31046,7 @@
  "items": [
   {
    "kw": "장동주",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "'해킹 피해 40억 빚' 장동주, 건설 현장서 포착…\"스스로 갚겠다\"",
@@ -31067,7 +31067,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjMCkHHUXYCQCGjk4rnnb28qvNz6FFO3rCpTWtFt60XyXkZA_7q_xGzp3Mjxw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -31095,7 +31095,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0x-y6eXbOXPIaYgNLgoQgKzmHCzhDtNteyHqcWg0VYy_E0gWbXN618sLfVDQ"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -31125,8 +31125,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_RkUuKXfXi0kNkLujKVoBDlJnQYE3RPY-L5xvwusxpGl2B5Vtm4PylrraV9c"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -31155,8 +31155,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3oxKoeTugI0ctj2EA-Q0KYklgtE5UwHkUvO73PCPfLXl-yEY_ANz8MpRugPY"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -31173,20 +31173,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlD4GRfvHG0EYKhyj3F4kB82CuDy20iyqSBmCwaDm83N4SEKqhujifu4qX80I"
     },
     {
-     "t": "공공부문 200곳중 162곳 비정규직 처우 위법…364일 계약 꼼수도",
-     "u": "https://www.yna.co.kr/view/AKR20261221064500530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxnbr-Z9gXdzpiB8l2Ciu39UIYH_c5CsiawEOgyPivbW3CwlJmAVfbcj4rRfg"
-    },
-    {
      "t": "퇴직금 안 주려고 ‘364일’짜리 근로계약…‘모범’ 못 된 공공부문의 노동법 위반",
      "u": "https://www.hani.co.kr/arti/society/labor/1292917.html",
      "s": "한겨레",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM5GWkwBCAouw3VmI7lhJr-TeWt3NhnE9Vzy9NYQqw3BHfHRiLmU0aBCspKIk"
+    },
+    {
+     "t": "공공부문 비정규직 집중감독 결과 발표",
+     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463426",
+     "s": "서울Pn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -31215,8 +31215,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEYB5ERZqCSp1Fo9nQQuo8o3W-cKrfolLokripHkFtrdgRATzlHgIZZncrl-0"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -31245,8 +31245,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVv_BlHfX_HQdkzSXjNMwQYvWh7rTym5aalJJS9U7gNHRurzcgGilA9Uxr2QY"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -31275,7 +31275,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdRdjHGyJeMER9-sGv3kaZsxDLCGabddUfVcVJS1H200AEabL6lVR948HOHRc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -31303,8 +31303,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnrcjtQCZLc5eCaHvKzbE3v--gonEjySkTLeC4z60JmPhJtOnz2uB-Wupl60E"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -31331,8 +31331,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFrYrh0udRV6r6mtUZFZD1b69bG_djRhOrlC8a79Gklzggyo9GEeAGxWWPI1A"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
