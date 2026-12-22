@@ -2480,7 +2480,7 @@
   {
    "kw": "제니",
    "first": "14:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2510,7 +2510,7 @@
   {
    "kw": "존리",
    "first": "14:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 2,
    "news": [
     {
@@ -2566,7 +2566,7 @@
   {
    "kw": "스마트폰",
    "first": "14:31",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2626,7 +2626,7 @@
   {
    "kw": "국무회 의",
    "first": "14:46",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2636,16 +2636,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6cpCXHDv04fMIsoEPN7TUGsJnzEjm6vst_jwt8UkV8x_a6DaMX_Mk_n58sQw"
     },
     {
+     "t": "한준호, 취임 후 李 첫 대면…\"주거복지 재원 7500억\" 의견개진",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919272",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_5_Swmxti0FCeZUFYpEfcHjBgvzOrbnwwfPE2RNoHMDv_uGtr9rQntH-Q1I"
+    },
+    {
      "t": "이 대통령 “’왜 부당요구 당했나’ 공격, 국익 부합 안해“",
      "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222110137I8Z",
      "s": "연합뉴스TV",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoZdbZRZk8l6Em-jXyvlGI0cO72o5CBHM7fijVGPwH_HVaqCpqQA4ZXiyuT04"
-    },
-    {
-     "t": "[속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261222/135244758/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6WUi7t4-uuUoBH9R_6fgPEVCcHrx-26qgkhUWSxRtJrUBVcc7MQESQY-J7l8"
     }
    ],
    "sec": "정치",
@@ -2654,7 +2654,7 @@
   {
    "kw": "전기 요금",
    "first": "14:46",
-   "last": "15:16",
+   "last": "15:31",
    "best": 2,
    "news": [
     {
@@ -2670,10 +2670,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6zfuTqWGIcrEp9RxoYTf9VC6ZCmph3rdMUO-jBTuopVba33NbbWjkKkqWwn8"
     },
     {
-     "t": "내년 4월 산업용 전기요금 지역별 차등‥남부권 킬로와트시당 최대 16.4원↓",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10002358_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2-IwDyOJShxPOxz-IIAtueVs4fC5BADxNP1uXOsHbHlJyT9nNXEFRzjvKfVY"
+     "t": "산업용 지역요금제 최종안 `후퇴`…남부권 인하폭 18원→16.4원",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261222.99099007116",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9_GSWYetJ4I82vXOJLXgB4zEkgArsQSLichR8RZ709XJYMgCO0OtfzIMFgYw"
     }
    ],
    "sec": "경제",
@@ -2684,7 +2684,7 @@
   {
    "kw": "미스터트롯",
    "first": "15:02",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2712,7 +2712,7 @@
   {
    "kw": "시즌2",
    "first": "15:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 1,
    "news": [
     {
@@ -2740,7 +2740,7 @@
   {
    "kw": "3기 신도시",
    "first": "15:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 2,
    "news": [
     {
@@ -2770,7 +2770,7 @@
   {
    "kw": "철도",
    "first": "15:16",
-   "last": "15:16",
+   "last": "15:31",
    "best": 3,
    "news": [
     {
@@ -2796,38 +2796,25 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "김민우",
+   "first": "15:31",
+   "last": "15:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
+     "u": "https://www.koreadaily.com/article/20261221070234680",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUt9bLeqMtfZI9q7mJh7XIWf0pD6QKC4Xaiqpc_4TdPN9w0PqNW6c6nna6VI"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "조진웅": {
-   "why": "조진웅이 출연하는 드라마 두번째 시그널이 화제성 1위를 찍었대요.",
-   "topic": "조진웅 시그널 화제성 1위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "television drama broadcast"
-   },
-   "img": "https://img.seoul.co.kr//img/upload/2025/12/07/SSC_20251207094244.jpg.webp",
-   "imgs": "TWIG",
-   "imgu": "https://www.twig24.com/news/world/2026/12/16/20261216500167",
-   "story": "tvN 월화드라마 두번째 시그널이 12월 2주 차 TV·OTT 화제성 1위를 차지했어요. 첫 방송 뒤 16.76% 점유율을 기록하며 다른 작품들을 제쳤대요. 출연자 화제성에서는 조진웅이 4위에 올랐어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5173/5481447848_4bb43cb7c7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/89b7ca21-8e29-46eb-b80e-b98adceadecb/thumb/?format=json",
-    "by": "InSapphoWeTrust",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/56619626@N05/5481447848"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl8K7ztjFdzrHKK3DL0QFiEC76rRiiLjhBTly2cDEbZYB-PL3BA1VUQQ935rU"
-  },
   "손 새은": {
    "why": "임찬규와 손새은이 5년 열애 끝에 19일 결혼식을 올렸대요.",
    "topic": "임찬규 손새은 결혼",
@@ -20356,119 +20343,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOEi1guRuWa9b3bvDiEGpNUhtUBN-Dgv1g_hqeTxqKUarL88CHHOvw2KCrKts"
   },
-  "시즌2": {
-   "why": "배우 정다정, 박병은, 전혜진이 쿠팡플레이 가족계획 시즌2에 합류했대요.",
-   "topic": "가족계획 시즌2 배우 합류",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tv drama filming"
-   },
-   "img": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.a06b23f5d8aa4080bfdfceb00c82bd23_P1.png",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261222000237",
-   "story": "쿠팡플레이 시리즈 '가족계획 시즌2'에 배우 정다정, 박병은, 전혜진이 합류했어요. 정다정은 최유빈 역을 맡았고, 박병은은 가발과 콧수염 분장을 선보였어요. 전혜진은 윤선희 역으로 등장해 강렬한 존재감을 드러냈대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/36/74661630_173e4db81f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e6cd10bc-efc6-4cf8-aad2-bbeb8baf1981/thumb/?format=json",
-    "by": "StormyDog",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/32184789@N00/74661630"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQelpvi9fCYPClwRH7fh_-JHdUZgGplj5eaiXHV-q3K9DmqqUzmvMH-RRjmkqY"
-  },
-  "전기 요금": {
-   "why": "내년 4월부터 산업용 전기요금이 지역별로 차등 적용된대요.",
-   "topic": "산업용 전기요금 지역별 차등",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "electric power plant electricity meter"
-   },
-   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122205000001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222064151530",
-   "story": "내년 4월부터 산업용 전기요금이 지역별로 차등 적용돼 비수도권을 중심으로 인하돼요. 수도권은 동결되고 남부권 등은 1kWh당 최대 17.4원 낮아져요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2395/2378672137_de84e93161_b.jpg",
-    "s": "https://api.openverse.org/v1/images/360b9fd8-fb6c-4322-b2fe-72864f47d453/thumb/?format=json",
-    "by": "Ken Lund",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/75683070@N00/2378672137"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8-1lXrTCdG1FJ7Sa9qyaEVB9lpi_iTfWQ7qfJ2y2m1N6JwwSvCHgbxR74HQs"
-  },
-  "존리": {
-   "why": "존리 대표가 코스피 5만도 가능하다고 조언했대요.",
-   "topic": "존리 코스피 5만 가능 조언",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "존리"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=758,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122209053255313_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/stock/2026/12/22/2026122209053255313",
-   "story": "존리의투자학교 대표 존리가 상속세 인하와 활발한 창업 등이 뒷받침되면 코스피가 5만까지 오를 수 있다고 전망했대요. 그는 수익률 30%를 이유로 주식을 파는 것은 부적절하다고 조언했어요. 주식 매도 기준으로는 기업의 성장성 둔화와 새로운 경쟁자의 등장을 꼽았대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKVfWxlEA1asv5H3JdekVcScetC9OQJ5a_ctA2uWk17PW_ta8NVPGE-bPnm0"
-  },
-  "철도": {
-   "why": "온수에서 인천, 안산 초지에서 중앙 등 경기와 인천 5곳의 철도 지하화를 추진한대요.",
-   "topic": "경기 인천 철도 지하화 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "underground railway construction"
-   },
-   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222091351054_03_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222091351054",
-   "story": "국토교통부가 온수에서 인천역, 안산 초지에서 중앙 등 경기와 인천 5곳을 포함해 전국 12개 구간의 철도 지하화 및 복합개발을 추진해요. 지상 철도를 지하화하고 상부 공간을 녹지 및 생활·문화 거점으로 조성할 계획이래요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/38/Underground_railway_construction_of_Tokyu_at_Shibuya_2007-05-14.jpg",
-    "s": "https://api.openverse.org/v1/images/fe5dd21b-b1aa-4154-b9b3-ad1e3c6fe20f/thumb/?format=json",
-    "by": "yoppy",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=111496755"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWCpZ2RrWoMHBWgPdUQXuJRKFaf67mIACBQtCjoPnCi1E4ev0gKWtmj3Ugptc"
-  },
   "카를로스 알카라스": {
    "why": "시너보다 알카라스와 경기하는 게 낫다며 백핸드 높은 쪽이 공략 포인트로 꼽혔대요.",
    "topic": "카를로스 알카라스 경기 분석",
@@ -20529,36 +20403,58 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQN1c7R3QMZAnYPldFUl8j-ehklpFeUToT_ErEhD__tS330dWcjTukk6LIEvgE"
   },
-  "제니": {
-   "why": "제니의 리허설 영상에 때아닌 몸매 품평이 이어져 논란이 됐대요.",
-   "topic": "제니 리허설 영상 외모 품평 논란",
+  "철도": {
+   "why": "온수에서 인천, 안산 초지에서 중앙 등 경기와 인천 5곳의 철도 지하화를 추진한대요.",
+   "topic": "경기 인천 철도 지하화 추진",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [
-    "사회"
+    "경제"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "concert rehearsal stage"
+    "q": "underground railway construction"
    },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261222/AKR20261222090358Hyo_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261222090358Hyo",
-   "story": "그룹 블랙핑크 제니가 리허설 영상을 공개한 뒤 일부 누리꾼들로부터 몸매 품평과 악플을 받았대요. 영상 속 한 장면만으로 외모를 평가하는 것은 부적절하다는 비판이 나왔어요. 이에 꾸밈없는 모습이 진정한 자신감이라며 팬들의 옹호와 분노가 이어졌대요.",
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222091351054_03_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222091351054",
+   "story": "국토교통부가 온수에서 인천역, 안산 초지에서 중앙 등 경기와 인천 5곳을 포함해 전국 12개 구간의 철도 지하화 및 복합개발을 추진해요. 지상 철도를 지하화하고 상부 공간을 녹지 및 생활·문화 거점으로 조성할 계획이래요.",
    "sd": "2026-12-22",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/1051/548955080_954281053e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2b78bc6a-c909-46c0-ab92-476cc8956c17/thumb/?format=json",
-    "by": "Laertes",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/38/Underground_railway_construction_of_Tokyu_at_Shibuya_2007-05-14.jpg",
+    "s": "https://api.openverse.org/v1/images/fe5dd21b-b1aa-4154-b9b3-ad1e3c6fe20f/thumb/?format=json",
+    "by": "yoppy",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/56685562@N00/548955080"
+    "src": "https://commons.wikimedia.org/w/index.php?curid=111496755"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6QgYXFk1k3EQrN09ehC3S6uGvffYau6fFhaiXWEvRs3vBaSgiZSKjJBoBowI"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWCpZ2RrWoMHBWgPdUQXuJRKFaf67mIACBQtCjoPnCi1E4ev0gKWtmj3Ugptc"
+  },
+  "존리": {
+   "why": "존리 대표가 코스피 5만도 가능하다고 조언했대요.",
+   "topic": "존리 코스피 5만 가능 조언",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "존리"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=758,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122209053255313_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/stock/2026/12/22/2026122209053255313",
+   "story": "존리의투자학교 대표 존리가 상속세 인하와 활발한 창업 등이 뒷받침되면 코스피가 5만까지 오를 수 있다고 전망했대요. 그는 수익률 30%를 이유로 주식을 파는 것은 부적절하다고 조언했어요. 주식 매도 기준으로는 기업의 성장성 둔화와 새로운 경쟁자의 등장을 꼽았대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqKVfWxlEA1asv5H3JdekVcScetC9OQJ5a_ctA2uWk17PW_ta8NVPGE-bPnm0"
   },
   "미스터트롯": {
    "why": "미스터트롯4가 1000만 뷰를 넘기며 화제가 되고 있대요.",
@@ -20634,6 +20530,126 @@
     "src": "https://www.flickr.com/photos/36281822@N08/5514273557"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6cpCXHDv04fMIsoEPN7TUGsJnzEjm6vst_jwt8UkV8x_a6DaMX_Mk_n58sQw"
+  },
+  "전기 요금": {
+   "why": "내년 4월부터 산업용 전기요금이 지역별로 차등 적용된대요.",
+   "topic": "산업용 전기요금 지역별 차등",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "electric power plant electricity meter"
+   },
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122205000001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222064151530",
+   "story": "내년 4월부터 산업용 전기요금이 지역별로 차등 적용돼 비수도권을 중심으로 인하돼요. 수도권은 동결되고 남부권 등은 1kWh당 최대 17.4원 낮아져요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2395/2378672137_de84e93161_b.jpg",
+    "s": "https://api.openverse.org/v1/images/360b9fd8-fb6c-4322-b2fe-72864f47d453/thumb/?format=json",
+    "by": "Ken Lund",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/75683070@N00/2378672137"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8-1lXrTCdG1FJ7Sa9qyaEVB9lpi_iTfWQ7qfJ2y2m1N6JwwSvCHgbxR74HQs"
+  },
+  "시즌2": {
+   "why": "배우 정다정, 박병은, 전혜진이 쿠팡플레이 가족계획 시즌2에 합류했대요.",
+   "topic": "가족계획 시즌2 배우 합류",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama filming"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.a06b23f5d8aa4080bfdfceb00c82bd23_P1.png",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261222000237",
+   "story": "쿠팡플레이 시리즈 '가족계획 시즌2'에 배우 정다정, 박병은, 전혜진이 합류했어요. 정다정은 최유빈 역을 맡았고, 박병은은 가발과 콧수염 분장을 선보였어요. 전혜진은 윤선희 역으로 등장해 강렬한 존재감을 드러냈대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/36/74661630_173e4db81f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e6cd10bc-efc6-4cf8-aad2-bbeb8baf1981/thumb/?format=json",
+    "by": "StormyDog",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/32184789@N00/74661630"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQelpvi9fCYPClwRH7fh_-JHdUZgGplj5eaiXHV-q3K9DmqqUzmvMH-RRjmkqY"
+  },
+  "김민우": {
+   "why": "한 이닝, 아니 공 한 개라도 던지고 싶다고 밝혔대요.",
+   "topic": "한화 김민우 복귀 의지",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball pitcher"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/22/339eef90-f993-4d72-9b89-b00b729e2023.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261221070234680",
+   "story": "한화 이글스 김민우 선수가 한 이닝, 아니 공 한 개라도 다시 던지고 싶다고 밝혔대요. 그의 마지막 1군 등판은 2024년 4월 13일 대전 KIA 타이거즈전이었어요. 그 후 2년 8개월간 마운드에서 자취를 감췄지만, 한화 팬들은 여전히 그를 기억하고 있대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2016-10-23_Andrew_Miller_Baseball_Pitcher.jpg",
+    "s": "https://api.openverse.org/v1/images/b06b59e0-1044-4ec0-819b-bb740142d57d/thumb/?format=json",
+    "by": "Arturo Pardavila III from Hoboken, NJ, U",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=52492191"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUt9bLeqMtfZI9q7mJh7XIWf0pD6QKC4Xaiqpc_4TdPN9w0PqNW6c6nna6VI"
+  },
+  "제니": {
+   "why": "제니의 리허설 영상에 때아닌 몸매 품평이 이어져 논란이 됐대요.",
+   "topic": "제니 리허설 영상 외모 품평 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "concert rehearsal stage"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261222/AKR20261222090358Hyo_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261222090358Hyo",
+   "story": "그룹 블랙핑크 제니가 리허설 영상을 공개한 뒤 일부 누리꾼들로부터 몸매 품평과 악플을 받았대요. 영상 속 한 장면만으로 외모를 평가하는 것은 부적절하다는 비판이 나왔어요. 이에 꾸밈없는 모습이 진정한 자신감이라며 팬들의 옹호와 분노가 이어졌대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1051/548955080_954281053e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2b78bc6a-c909-46c0-ab92-476cc8956c17/thumb/?format=json",
+    "by": "Laertes",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/56685562@N00/548955080"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6QgYXFk1k3EQrN09ehC3S6uGvffYau6fFhaiXWEvRs3vBaSgiZSKjJBoBowI"
   }
  },
  "recent": [
@@ -30323,7 +30339,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ9HO5gvKN6Pk38Cj4DRjImWIhkilXBROPZrI-jgqP2Qj30CvF12DLhdMOEsM"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "연예",
    "sec2": [
     "사회"
@@ -30351,7 +30367,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQv8SfW-ZzNBpZfwv2s-zNqLReeHbc5i1WnoaYY3ZvopFZI6ruXbN6fsJ30VvU"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30403,7 +30419,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqZUYms2q_otupYU2et_KWh51i8ByfFhgI2-I_81ZNgTE-J3sIDxBGGD4rrGk"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "IT",
    "sec2": [
     "생활"
@@ -30447,19 +30463,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6cpCXHDv04fMIsoEPN7TUGsJnzEjm6vst_jwt8UkV8x_a6DaMX_Mk_n58sQw"
     },
     {
+     "t": "한준호, 취임 후 李 첫 대면…\"주거복지 재원 7500억\" 의견개진",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919272",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_5_Swmxti0FCeZUFYpEfcHjBgvzOrbnwwfPE2RNoHMDv_uGtr9rQntH-Q1I"
+    },
+    {
      "t": "이 대통령 “’왜 부당요구 당했나’ 공격, 국익 부합 안해“",
      "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222110137I8Z",
      "s": "연합뉴스TV",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoZdbZRZk8l6Em-jXyvlGI0cO72o5CBHM7fijVGPwH_HVaqCpqQA4ZXiyuT04"
-    },
-    {
-     "t": "[속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261222/135244758/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6WUi7t4-uuUoBH9R_6fgPEVCcHrx-26qgkhUWSxRtJrUBVcc7MQESQY-J7l8"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30479,13 +30495,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6zfuTqWGIcrEp9RxoYTf9VC6ZCmph3rdMUO-jBTuopVba33NbbWjkKkqWwn8"
     },
     {
-     "t": "내년 4월 산업용 전기요금 지역별 차등‥남부권 킬로와트시당 최대 16.4원↓",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10002358_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2-IwDyOJShxPOxz-IIAtueVs4fC5BADxNP1uXOsHbHlJyT9nNXEFRzjvKfVY"
+     "t": "산업용 지역요금제 최종안 `후퇴`…남부권 인하폭 18원→16.4원",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261222.99099007116",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9_GSWYetJ4I82vXOJLXgB4zEkgArsQSLichR8RZ709XJYMgCO0OtfzIMFgYw"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -30513,7 +30529,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBTA1kCv5XaEKLcozHxKZT-T-t5j7DZOw5SrnijUf4DJ4JR6NMMCKRDzRZnps"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "연예",
    "sec2": []
   },
@@ -30539,7 +30555,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjR1KzUYheUphGIUJnpdy-nB-0uw3ixdJ_ljm0-sSFE6B6mLfabIo62JMwAGg"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "연예",
    "sec2": []
   },
@@ -30565,7 +30581,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoDZyK5l_jEvgwVYXQRosQ73Fn6GzAE5U1xHhRLk4TtnWqwh3RQEoizSCOjYU"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30593,25 +30609,55 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxcuqdJiBUTiVNVPv0yzIrCq1E129PyeSdiDkEBZzrt-cU9_dCgPzxpF5Sd2Q"
     }
    ],
-   "at": "2026-12-22 15:16",
+   "at": "2026-12-22 15:31",
    "sec": "사회",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "김민우",
+   "news": [
+    {
+     "t": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
+     "u": "https://www.koreadaily.com/article/20261221070234680",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUt9bLeqMtfZI9q7mJh7XIWf0pD6QKC4Xaiqpc_4TdPN9w0PqNW6c6nna6VI"
+    }
+   ],
+   "at": "2026-12-22 15:31",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {
   "mrtrot": "미스터트롯"
  },
- "updated": "2026-12-22 15:16",
+ "updated": "2026-12-22 15:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "김민우",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "“한 이닝, 아니 공 한 개라도 던지고 싶다”",
+     "u": "https://www.koreadaily.com/article/20261221070234680",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUt9bLeqMtfZI9q7mJh7XIWf0pD6QKC4Xaiqpc_4TdPN9w0PqNW6c6nna6VI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
    "kw": "시즌2",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "정다정, 쿠팡플레이 '가족계획' 시즌2 합류···사건의 시작 알리는 최유빈 역",
@@ -30632,14 +30678,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjR1KzUYheUphGIUJnpdy-nB-0uw3ixdJ_ljm0-sSFE6B6mLfabIo62JMwAGg"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "3기 신도시",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "부산·대구 같은 영남권이라고?…돔구장 유치 ‘기계적 지역 안배’ 경계",
@@ -30660,8 +30706,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoDZyK5l_jEvgwVYXQRosQ73Fn6GzAE5U1xHhRLk4TtnWqwh3RQEoizSCOjYU"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30669,7 +30715,7 @@
   },
   {
    "kw": "철도",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "광주역 철길 2.1㎞ 지하화…AI·주거 복합개발 구상(종합)",
@@ -30690,8 +30736,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxcuqdJiBUTiVNVPv0yzIrCq1E129PyeSdiDkEBZzrt-cU9_dCgPzxpF5Sd2Q"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30721,13 +30767,13 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "국무회 의",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
@@ -30736,20 +30782,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ6cpCXHDv04fMIsoEPN7TUGsJnzEjm6vst_jwt8UkV8x_a6DaMX_Mk_n58sQw"
     },
     {
+     "t": "한준호, 취임 후 李 첫 대면…\"주거복지 재원 7500억\" 의견개진",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919272",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH_5_Swmxti0FCeZUFYpEfcHjBgvzOrbnwwfPE2RNoHMDv_uGtr9rQntH-Q1I"
+    },
+    {
      "t": "이 대통령 “’왜 부당요구 당했나’ 공격, 국익 부합 안해“",
      "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222110137I8Z",
      "s": "연합뉴스TV",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoZdbZRZk8l6Em-jXyvlGI0cO72o5CBHM7fijVGPwH_HVaqCpqQA4ZXiyuT04"
-    },
-    {
-     "t": "[속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261222/135244758/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6WUi7t4-uuUoBH9R_6fgPEVCcHrx-26qgkhUWSxRtJrUBVcc7MQESQY-J7l8"
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -30770,14 +30816,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6zfuTqWGIcrEp9RxoYTf9VC6ZCmph3rdMUO-jBTuopVba33NbbWjkKkqWwn8"
     },
     {
-     "t": "내년 4월 산업용 전기요금 지역별 차등‥남부권 킬로와트시당 최대 16.4원↓",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10002358_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2-IwDyOJShxPOxz-IIAtueVs4fC5BADxNP1uXOsHbHlJyT9nNXEFRzjvKfVY"
+     "t": "산업용 지역요금제 최종안 `후퇴`…남부권 인하폭 18원→16.4원",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261222.99099007116",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9_GSWYetJ4I82vXOJLXgB4zEkgArsQSLichR8RZ709XJYMgCO0OtfzIMFgYw"
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -30807,7 +30853,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "생활"
@@ -30837,7 +30883,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "사회"
@@ -30867,36 +30913,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "카를로스 알카라스",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "카를로스 알카라스 스포츠맨십상 수상 “미소를 지으며 떠난다”",
-     "u": "https://news.jkn.co.kr/post/1186118",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS18Wjm1tgiW2bx4tr7Rbe6utKpSHQrzvvMNafyTs98QfoiadZYO7CUzajANLE"
-    },
-    {
-     "t": "알카라즈는 2026년 시즌에 조코비치보다 더 나은 기록을 가지고 있습니다.",
-     "u": "https://www.vietnam.vn/ko/alcaraz-co-mot-chi-so-vuot-djokovic-o-mua-giai-2026",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScHBPvdcTJ5ZtOtowKteg5kODNKELUnA6cV73wOv48sD3nW4U4T5C5inZ1S9I"
-    },
-    {
-     "t": "[김경무의 오디세이] ‘코트 위의 품격’인가, ‘팬들의 사랑’인가?…알카라스와 시너, 다른 방식으로 다시 ATP 투어 정점에 서다",
-     "u": "https://www.tennis.co.kr/news/articleView.html?idxno=54518",
-     "s": "테니스코리아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9-Mtcb_c0b0X-a45WbLeF0Bdv8czL3I0vFyrZlYOGLC0AIaYdZvqj7nfOMY4"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
    "sec2": []
   }
  ]
