@@ -238,7 +238,7 @@
   {
    "kw": "자동차",
    "first": "00:17",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -296,7 +296,7 @@
   {
    "kw": "이차 전지",
    "first": "00:31",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -326,7 +326,7 @@
   {
    "kw": "강원랜드",
    "first": "00:31",
-   "last": "02:01",
+   "last": "02:16",
    "best": 2,
    "news": [
     {
@@ -356,7 +356,7 @@
   {
    "kw": "두번째 시그널",
    "first": "00:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -384,7 +384,7 @@
   {
    "kw": "서천 지진",
    "first": "01:01",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -394,16 +394,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYN_5bLMuHkKw2p70XTrQLzo7SH965TGZYjuSdyL_JIos8HylLJMRq7h_uAc4"
     },
     {
-     "t": "충남 서천 규모 3.6 지진‥기상청 \"피해 유의\"",
-     "u": "https://imnews.imbc.com/replay/2026/nw2500/article/10002487_36989.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3X64UoO8WYAgkEVPBEBYzOQIRQUgnwHMymDepdhneLpPbXvIg6uu5SgJnncc"
-    },
-    {
      "t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+    },
+    {
+     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
    "sec": "사회",
@@ -412,7 +412,7 @@
   {
    "kw": "재난문자",
    "first": "01:01",
-   "last": "02:01",
+   "last": "02:16",
    "best": 2,
    "news": [
     {
@@ -440,7 +440,7 @@
   {
    "kw": "국내총생산",
    "first": "01:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 1,
    "news": [
     {
@@ -468,7 +468,7 @@
   {
    "kw": "일본 지진",
    "first": "01:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 2,
    "news": [
     {
@@ -496,7 +496,7 @@
   {
    "kw": "한국 지진",
    "first": "01:46",
-   "last": "02:01",
+   "last": "02:16",
    "best": 4,
    "news": [
     {
@@ -520,40 +520,37 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "돌싱앤모솔2",
+   "first": "02:16",
+   "last": "02:16",
+   "best": 6,
+   "news": [
+    {
+     "t": "'돌싱녀' 까망콩vs사월, 이러다 진짜 싸우겠네…\"불편하게 왜 와\" (돌싱N모솔)",
+     "u": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+    },
+    {
+     "t": "최종 선택 난리 “제작진이 시킨 거 아니냐” (돌싱N모솔)",
+     "u": "https://sports.donga.com/ent/article/all/20261222/135245909/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQp86PIEfPqwkVsvQZvFUV1r8xxEnrFQPWB8UTvDPpXNpbMqu7Y8Wu_1YOQuU"
+    },
+    {
+     "t": "'돌싱N모솔2' 선장, 까망콩 선택 후 포옹…사월, 눈물",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6395653",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "이창용": {
-   "why": "지방 이전 추진에 반발해 파업 투표를 추진한대요.",
-   "topic": "한국은행 서울 본점 이전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank building exterior"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135217418.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261217/135220401/1",
-   "story": "정부가 한국은행 본점을 지방으로 이전하려는 움직임을 보이자 한은 내부와 이창용 전 총재가 강하게 반발했어요. 금융 기능이 서울에 집중되어 있어 지방 이전은 중앙은행에 대한 이해가 부족한 조치라고 지적했대요. 한은 노조는 파업 찬반투표를 예고하며 강력하게 반발하고 있어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
-    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
-    "by": "dbking",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmhxVVODgnHxDHyQlS7MY7I2AC36Q54qc0Dz0NSD9M1kC76GcrQC9RZVDFYZ8"
-  },
   "압구정동": {
    "why": "112억 원이 넘던 압구정 아파트 가격이 떨어지며 5개월 만에 변화가 생겼대요.",
    "topic": "압구정 아파트 하락세",
@@ -18049,93 +18046,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAQ68CjB02qN4reDC8puoj0y3utV6GPQAehtNaZUD4lXduLfTTnUUE3XX_58"
   },
-  "두번째 시그널": {
-   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
-   "topic": "두번째 시그널 김혜수 흔적",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tv drama script"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
-  },
-  "자동차": {
-   "why": "2026 자동차인 혁신상에 현대차그룹 박민우 사장 등이 선정됐대요.",
-   "topic": "박민우 사장 등 자동차인 선정",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "automobile industry award"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222149400003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222149400003",
-   "story": "한국자동차기자협회가 22일 포시즌스호텔에서 2026 자동차인 시상식을 열었어요. 이번 시상식에서 박민우 현대차그룹 사장이 혁신상에 선정됐어요. 정대진 한국자동차모빌리티산업협회 회장 등도 함께 수상했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8476/8419989295_db37460eb2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5f494cef-4452-45a4-95d2-6b4be618ad91/thumb/?format=json",
-    "by": "Karen Roe",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28752865@N08/8419989295"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
-  },
-  "서천 지진": {
-   "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
-   "topic": "서천 규모 3.6 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "seismograph earthquake monitoring"
-   },
-   "img": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
-   "imgs": "파이낸셜뉴스",
-   "imgu": "https://www.fnnews.com/news/202612230000137192",
-   "story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
-  },
   "지휘관": {
    "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
    "topic": "이라크 차량 피격 대원 사망",
@@ -18167,6 +18077,93 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
   },
+  "일본 지진": {
+   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
+   "topic": "일본 홋카이도 규모 7.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "earthquake damage ruins"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121897947",
+   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
+    "by": "Bernard Spragg",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
+  },
+  "두번째 시그널": {
+   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
+   "topic": "두번째 시그널 김혜수 흔적",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama script"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+  },
+  "재난문자": {
+   "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
+   "topic": "포천 의류창고 화재",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "factory warehouse fire disaster"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/mvoice_20261222_163128_fe7c9358.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+   "story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2906/33962925872_2e4df227c4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6ce6c6a5-d50f-46fd-8b1d-c6b7285a2ab7/thumb/?format=json",
+    "by": "infomatique",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
+  },
   "국내총생산": {
    "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
    "topic": "일본 1인당 GDP 한국 추월",
@@ -18195,6 +18192,124 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
+  },
+  "강원랜드": {
+   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
+   "topic": "강원랜드 오사카 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "casino slot machine"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
+   "story": "일본 오사카에 복합리조트가 개장하면 강원랜드 고객이 연간 44만명 이탈하고 1조원 이상이 유출될 수 있대요. 김도균 강원랜드 대표는 국내 카지노 산업을 국가 전략산업으로 육성해야 한다고 강조했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
+    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
+    "by": "huminbde",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
+  },
+  "서천 지진": {
+   "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
+   "topic": "서천 규모 3.6 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismograph earthquake monitoring"
+   },
+   "img": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
+   "imgs": "파이낸셜뉴스",
+   "imgu": "https://www.fnnews.com/news/202612230000137192",
+   "story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
+  },
+  "돌싱앤모솔2": {
+   "why": "선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요.",
+   "topic": "돌싱앤모솔2 최종 선택",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "dating reality show"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/MIYDCMRYMQ2TSNZRHFTDKZJTGI.jpg?auth=c4a6709892a518e498a8d4a1f9e5e60d5fd7aa1e0c89421a9f1999f5457cd8ec&width=900&height=472&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+   "story": "연애기숙학교 2기-돌싱N모솔에서 최종 선택 결과 루팡·뉴욕쥐와 선장·까망콩 두 커플이 탄생했어요. 방송에서 선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요. MC들은 예상 밖의 최종 선택에 놀라움을 감추지 못했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Isha_Upanishad_Verses_1_to_3%2C_Shukla_Yajurveda%2C_Sanskrit%2C_Devanagari.jpg",
+    "s": "https://api.openverse.org/v1/images/009218ad-cefc-4528-9b84-79e631b42cf1/thumb/?format=json",
+    "by": "Ms Sarah Welch",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=73832484"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+  },
+  "자동차": {
+   "why": "2026 자동차인 혁신상에 현대차그룹 박민우 사장 등이 선정됐대요.",
+   "topic": "박민우 사장 등 자동차인 선정",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "automobile industry award"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222149400003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222149400003",
+   "story": "한국자동차기자협회가 22일 포시즌스호텔에서 2026 자동차인 시상식을 열었어요. 이번 시상식에서 박민우 현대차그룹 사장이 혁신상에 선정됐어요. 정대진 한국자동차모빌리티산업협회 회장 등도 함께 수상했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8476/8419989295_db37460eb2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5f494cef-4452-45a4-95d2-6b4be618ad91/thumb/?format=json",
+    "by": "Karen Roe",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28752865@N08/8419989295"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
   },
   "한국 지진": {
    "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
@@ -18255,95 +18370,6 @@
     "src": "https://www.flickr.com/photos/43070267@N08/4113210324"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
-  },
-  "강원랜드": {
-   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
-   "topic": "강원랜드 오사카 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "casino slot machine"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
-   "story": "일본 오사카에 복합리조트가 개장하면 강원랜드 고객이 연간 44만명 이탈하고 1조원 이상이 유출될 수 있대요. 김도균 강원랜드 대표는 국내 카지노 산업을 국가 전략산업으로 육성해야 한다고 강조했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
-    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
-    "by": "huminbde",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
-  },
-  "일본 지진": {
-   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
-   "topic": "일본 홋카이도 규모 7.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "earthquake damage ruins"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121897947",
-   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
-    "by": "Bernard Spragg",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
-  },
-  "재난문자": {
-   "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
-   "topic": "포천 의류창고 화재",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "factory warehouse fire disaster"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/mvoice_20261222_163128_fe7c9358.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
-   "story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2906/33962925872_2e4df227c4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6ce6c6a5-d50f-46fd-8b1d-c6b7285a2ab7/thumb/?format=json",
-    "by": "infomatique",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
   }
  },
  "recent": [
@@ -28169,7 +28195,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLpRgxeHhnqFrvtgpkUkwkQuNLWMvdRdLxPTCEZM31iQJX7TCF39HMlkTxlDQ"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "경제",
    "sec2": []
   },
@@ -28223,7 +28249,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28251,7 +28277,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU14LFHDE_ay6eFkNW67n8PryuRNkUo_UZxis4WbJHXJbFGAiZynW3ti_utvg"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28279,7 +28305,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28293,19 +28319,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYN_5bLMuHkKw2p70XTrQLzo7SH965TGZYjuSdyL_JIos8HylLJMRq7h_uAc4"
     },
     {
-     "t": "충남 서천 규모 3.6 지진‥기상청 \"피해 유의\"",
-     "u": "https://imnews.imbc.com/replay/2026/nw2500/article/10002487_36989.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3X64UoO8WYAgkEVPBEBYzOQIRQUgnwHMymDepdhneLpPbXvIg6uu5SgJnncc"
-    },
-    {
      "t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+    },
+    {
+     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "사회",
    "sec2": []
   },
@@ -28331,7 +28357,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "사회",
    "sec2": []
   },
@@ -28357,7 +28383,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "경제",
    "sec2": []
   },
@@ -28383,7 +28409,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "사회",
    "sec2": []
   },
@@ -28409,15 +28435,41 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
     }
    ],
-   "at": "2026-12-23 02:01",
+   "at": "2026-12-23 02:16",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "돌싱앤모솔2",
+   "news": [
+    {
+     "t": "'돌싱녀' 까망콩vs사월, 이러다 진짜 싸우겠네…\"불편하게 왜 와\" (돌싱N모솔)",
+     "u": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+    },
+    {
+     "t": "최종 선택 난리 “제작진이 시킨 거 아니냐” (돌싱N모솔)",
+     "u": "https://sports.donga.com/ent/article/all/20261222/135245909/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQp86PIEfPqwkVsvQZvFUV1r8xxEnrFQPWB8UTvDPpXNpbMqu7Y8Wu_1YOQuU"
+    },
+    {
+     "t": "'돌싱N모솔2' 선장, 까망콩 선택 후 포옹…사월, 눈물",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6395653",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
+    }
+   ],
+   "at": "2026-12-23 02:16",
+   "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 02:01",
+ "updated": "2026-12-23 02:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28490,16 +28542,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYN_5bLMuHkKw2p70XTrQLzo7SH965TGZYjuSdyL_JIos8HylLJMRq7h_uAc4"
     },
     {
-     "t": "충남 서천 규모 3.6 지진‥기상청 \"피해 유의\"",
-     "u": "https://imnews.imbc.com/replay/2026/nw2500/article/10002487_36989.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3X64UoO8WYAgkEVPBEBYzOQIRQUgnwHMymDepdhneLpPbXvIg6uu5SgJnncc"
-    },
-    {
      "t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+    },
+    {
+     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
    "mark": "same",
@@ -28509,7 +28561,7 @@
   },
   {
    "kw": "한국 지진",
-   "traffic": "1000+",
+   "traffic": "500+",
    "news": [
     {
      "t": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
@@ -28564,6 +28616,34 @@
    "sec2": []
   },
   {
+   "kw": "돌싱앤모솔2",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "'돌싱녀' 까망콩vs사월, 이러다 진짜 싸우겠네…\"불편하게 왜 와\" (돌싱N모솔)",
+     "u": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+    },
+    {
+     "t": "최종 선택 난리 “제작진이 시킨 거 아니냐” (돌싱N모솔)",
+     "u": "https://sports.donga.com/ent/article/all/20261222/135245909/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQp86PIEfPqwkVsvQZvFUV1r8xxEnrFQPWB8UTvDPpXNpbMqu7Y8Wu_1YOQuU"
+    },
+    {
+     "t": "'돌싱N모솔2' 선장, 까망콩 선택 후 포옹…사월, 눈물",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6395653",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "두번째 시그널",
    "traffic": "100+",
    "news": [
@@ -28586,8 +28666,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28614,8 +28694,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28644,8 +28724,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU14LFHDE_ay6eFkNW67n8PryuRNkUo_UZxis4WbJHXJbFGAiZynW3ti_utvg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28674,40 +28754,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLpRgxeHhnqFrvtgpkUkwkQuNLWMvdRdLxPTCEZM31iQJX7TCF39HMlkTxlDQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "지휘관",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "[기고] \"부하 지적하기 겁납니다\"… 흔들리는 軍 지휘권 바로 세워야",
-     "u": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
-    },
-    {
-     "t": "\"이라크서 차량 피격에 혁수대원 사망\"…이란, 미국에 보복 예고",
-     "u": "https://www.yna.co.kr/view/AKR20261222175700079",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_N5Kp5k2EAjiHY1e4HKNYFLotxOgbZj4BxaVDIusehXLuBuD44iaB0IHyd2Y"
-    },
-    {
-     "t": "이라크서 차량 피격, 4명 사망…“친이란 민병대 지휘관 숨져”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744776",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ_fiW6E-CgvnmVvSd54A3mYx3ZY6QLeZflBEMYD8oh6IIMOrGGvGHYnZzvY0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
   }
  ]
 }
