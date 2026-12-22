@@ -238,7 +238,7 @@
   {
    "kw": "자동차",
    "first": "00:17",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -266,7 +266,7 @@
   {
    "kw": "지휘관",
    "first": "00:17",
-   "last": "01:31",
+   "last": "01:46",
    "best": 2,
    "news": [
     {
@@ -296,7 +296,7 @@
   {
    "kw": "이차 전지",
    "first": "00:31",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -326,7 +326,7 @@
   {
    "kw": "강원랜드",
    "first": "00:31",
-   "last": "01:31",
+   "last": "01:46",
    "best": 2,
    "news": [
     {
@@ -356,7 +356,7 @@
   {
    "kw": "두번째 시그널",
    "first": "00:46",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -384,15 +384,9 @@
   {
    "kw": "서천 지진",
    "first": "01:01",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
-    {
-     "t": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261222186952530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf_K1UWgDaaG8cFwCX7p5ET6gx_DVSX5QQL1C6HA-WXJbq15P9rlgly123-Xw"
-    },
     {
      "t": "[속보] 충남 서천군 동쪽 9km 지역 규모 4.2 지진 발생",
      "u": "https://www.gukjenews.com/news/articleView.html?idxno=3790355",
@@ -404,6 +398,12 @@
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+    },
+    {
+     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
    "sec": "사회",
@@ -412,7 +412,7 @@
   {
    "kw": "재난문자",
    "first": "01:01",
-   "last": "01:31",
+   "last": "01:46",
    "best": 2,
    "news": [
     {
@@ -436,40 +436,93 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "국내총생산",
+   "first": "01:46",
+   "last": "01:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+     "u": "https://www.khan.co.kr/article/202612222243001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
+    },
+    {
+     "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
+    },
+    {
+     "t": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919910",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "일본 지진",
+   "first": "01:46",
+   "last": "01:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "u": "https://www.khan.co.kr/article/202612211501011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+    },
+    {
+     "t": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
+     "u": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
+     "s": "KBS 재난포털",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2eUWGbs5gppWEuHOn8FKpP2ES86ajvQ9izK1SuHi5RZdKY3jpiCqhsSyLOgc"
+    },
+    {
+     "t": "'한국 관광객 어쩌나'...홋카이도 강진에 '이것' 판매 5배 껑충",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04782246645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "한국 지진",
+   "first": "01:46",
+   "last": "01:46",
+   "best": 4,
+   "news": [
+    {
+     "t": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "u": "https://www.hankyung.com/article/2026122265067",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
+    },
+    {
+     "t": "울산지법·군산지원 판사들 \"대법원장 탄핵 유감… 사법 독립 위협 용인 못 해\"",
+     "u": "https://www.chosun.com/national/court_law/2026/12/22/D6ZSR7UWM5HR3P72UGELGJ4H5A/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcV_vecT8Z1s3AbyK1-BoKw4slQHMVWCmNsqVRslonmMT7XyjDsI0Iv8XPxio"
+    },
+    {
+     "t": "'검은 넥타이' 맨 법관들‥\"국민 신뢰\" 첫 언급",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002215_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "연합뉴스": {
-   "why": "마이크론이 이끌고 기술주가 강세를 보이면서 뉴욕증시 3대 지수가 일제히 상승했대요.",
-   "topic": "뉴욕증시 마이크론 반등",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wall street stock market"
-   },
-   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMTdfMjcg/MDAxNzk3NDY3OTMyMTc1.utd5GrNy9FecW-Rqoopf1MxrS_f_72DggKTDCe9mcyMg.iwmMuuzo9sKDkCR40906jlWnvLxJtCDgYHQ3SvsvTlcg.JPEG/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%EC%9D%B4_%EC%9D%B4%EB%81%88_%EB%B0%98%EB%93%B1%2C_%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C_3%EB%8C%80_%EC%A7%80%EC%88%98_%EC%9D%BC%EC%A0%9C%ED%9E%88_%EC%83%81%EC%8A%B92026.12.17.Daily%EA%B8%80%EB%A1%9C%EB%B2%8C%EA%B2%BD.jpg",
-   "imgs": "네이버페이 머니스토리",
-   "imgu": "https://story.pay.naver.com/content/4238_2_C1",
-   "story": "마이크론이 이끌고 기술주가 강세를 보이면서 뉴욕증시 3대 지수가 일제히 상승했어요. 애플과 마이크론은 85억 달러 규모의 메모리 개발 및 양산 협력에 나섰어요. 美 실업수당 청구 건수는 57년 만에 최저를 기록했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3008/2932191922_1f919d6437_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e1c37c78-a37f-427f-85d3-67b5c908ff7c/thumb/?format=json",
-    "by": "mudpig",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/11746711@N08/2932191922"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIvPWo0i95FTtXB29CRestA_KPwDC0sDoX_AJq17_qazGKFWRmWv8MmqWIKao"
-  },
   "이창용": {
    "why": "지방 이전 추진에 반발해 파업 투표를 추진한대요.",
    "topic": "한국은행 서울 본점 이전",
@@ -4039,35 +4092,6 @@
     "src": "https://www.flickr.com/photos/44124348109@N01/4418263942"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4"
-  },
-  "일본 지진": {
-   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
-   "topic": "일본 홋카이도 규모 7.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "earthquake damage ruins"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121897947",
-   "story": "일본 홋카이도 동쪽 해역에서 규모 7.2의 강진이 발생했어요. 일본 기상청과 외신들은 쓰나미 위험은 없다고 전했어요. 우리 기상청도 국내 영향은 없다고 밝혔어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
-    "by": "Bernard Spragg",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
   },
   "이하늬": {
    "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
@@ -17994,126 +18018,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo-0_u7bOAjvfgqOk9YJAOovjfTJdOyvbvdWRFJbVMKwgEiWSdEVCJTLa4gl0"
   },
-  "자동차": {
-   "why": "2026 자동차인 혁신상에 현대차그룹 박민우 사장 등이 선정됐대요.",
-   "topic": "박민우 사장 등 자동차인 선정",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "automobile industry award"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222149400003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222149400003",
-   "story": "한국자동차기자협회가 22일 포시즌스호텔에서 2026 자동차인 시상식을 열었어요. 이번 시상식에서 박민우 현대차그룹 사장이 혁신상에 선정됐어요. 정대진 한국자동차모빌리티산업협회 회장 등도 함께 수상했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8476/8419989295_db37460eb2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5f494cef-4452-45a4-95d2-6b4be618ad91/thumb/?format=json",
-    "by": "Karen Roe",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28752865@N08/8419989295"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
-  },
-  "지휘관": {
-   "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
-   "topic": "이라크 차량 피격 대원 사망",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military convoy attack"
-   },
-   "img": "https://www.chosun.com/resizer/v2/TKGCZMCCVZEHJAETIK66S5BENQ.png?auth=ae3656e83fd03ffc86605f74331df73a6deec956079d66da868f9b6dac8695c6&width=1111&height=583&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
-   "story": "이라크 남부에서 발생한 차량 피격과 화재로 친이란 민병대 지휘관을 포함해 4명이 숨졌어요. 이란은 이번 사건의 배후로 미국을 지목하며 보복을 예고했어요. 미군은 21일 이라크에서 이란 측을 겨냥한 공습을 단행했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7119/7866220846_04a8461bbc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cc13727a-13a1-44a4-82bc-0d5925b626b2/thumb/?format=json",
-    "by": "archer10 (Dennis)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/22490717@N02/7866220846"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
-  },
-  "이차 전지": {
-   "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
-   "topic": "경북도 이차전지 R&D",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "battery manufacturing factory"
-   },
-   "img": "https://img0.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218930005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222088300053",
-   "story": "산업용 전기료가 내려가면서 철강과 이차전지 산업에 숨통이 트였다고 해요. 인터지스는 반도체와 이차전지 맞춤 물류센터를 개소했어요. 지식재산처는 이차전지 등 10개 기술분야의 특허심사 기준을 정비한다고 해요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2537/4113210324_b61e01a9ed_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ace54763-2893-43f9-8998-47992db3f1c9/thumb/?format=json",
-    "by": "HTS Ultra-Rack",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/43070267@N08/4113210324"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
-  },
-  "재난문자": {
-   "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
-   "topic": "포천 의류창고 화재",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "factory warehouse fire disaster"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/mvoice_20261222_163128_fe7c9358.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
-   "story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2906/33962925872_2e4df227c4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6ce6c6a5-d50f-46fd-8b1d-c6b7285a2ab7/thumb/?format=json",
-    "by": "infomatique",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
-  },
   "송지효": {
    "why": "송지효에게 9억 원을 안 준 전 대표가 고액 상습체납자에 올랐대요.",
    "topic": "송지효 미정산금 전 대표 고액체납",
@@ -18144,6 +18048,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=49611338"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAQ68CjB02qN4reDC8puoj0y3utV6GPQAehtNaZUD4lXduLfTTnUUE3XX_58"
+  },
+  "한국 지진": {
+   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
+   "topic": "충남 서천 규모 4.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismograph earthquake monitoring"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122265067",
+   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
   },
   "강원랜드": {
    "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
@@ -18176,34 +18109,94 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
   },
-  "두번째 시그널": {
-   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
-   "topic": "두번째 시그널 김혜수 흔적",
+  "지휘관": {
+   "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
+   "topic": "이라크 차량 피격 대원 사망",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "tv drama script"
+    "q": "military convoy attack"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "img": "https://www.chosun.com/resizer/v2/TKGCZMCCVZEHJAETIK66S5BENQ.png?auth=ae3656e83fd03ffc86605f74331df73a6deec956079d66da868f9b6dac8695c6&width=1111&height=583&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
+   "story": "이라크 남부에서 발생한 차량 피격과 화재로 친이란 민병대 지휘관을 포함해 4명이 숨졌어요. 이란은 이번 사건의 배후로 미국을 지목하며 보복을 예고했어요. 미군은 21일 이라크에서 이란 측을 겨냥한 공습을 단행했어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
+    "u": "https://live.staticflickr.com/7119/7866220846_04a8461bbc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cc13727a-13a1-44a4-82bc-0d5925b626b2/thumb/?format=json",
+    "by": "archer10 (Dennis)",
     "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+    "src": "https://www.flickr.com/photos/22490717@N02/7866220846"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
+  },
+  "자동차": {
+   "why": "2026 자동차인 혁신상에 현대차그룹 박민우 사장 등이 선정됐대요.",
+   "topic": "박민우 사장 등 자동차인 선정",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "automobile industry award"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222149400003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222149400003",
+   "story": "한국자동차기자협회가 22일 포시즌스호텔에서 2026 자동차인 시상식을 열었어요. 이번 시상식에서 박민우 현대차그룹 사장이 혁신상에 선정됐어요. 정대진 한국자동차모빌리티산업협회 회장 등도 함께 수상했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8476/8419989295_db37460eb2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5f494cef-4452-45a4-95d2-6b4be618ad91/thumb/?format=json",
+    "by": "Karen Roe",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28752865@N08/8419989295"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
+  },
+  "일본 지진": {
+   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
+   "topic": "일본 홋카이도 규모 7.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "earthquake damage ruins"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121897947",
+   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
+    "by": "Bernard Spragg",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
   },
   "서천 지진": {
    "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
@@ -18233,6 +18226,124 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
+  },
+  "재난문자": {
+   "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
+   "topic": "포천 의류창고 화재",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "factory warehouse fire disaster"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/mvoice_20261222_163128_fe7c9358.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+   "story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2906/33962925872_2e4df227c4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6ce6c6a5-d50f-46fd-8b1d-c6b7285a2ab7/thumb/?format=json",
+    "by": "infomatique",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
+  },
+  "두번째 시그널": {
+   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
+   "topic": "두번째 시그널 김혜수 흔적",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama script"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+  },
+  "이차 전지": {
+   "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
+   "topic": "경북도 이차전지 R&D",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "battery manufacturing factory"
+   },
+   "img": "https://img0.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218930005300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222088300053",
+   "story": "산업용 전기료가 내려가면서 철강과 이차전지 산업에 숨통이 트였다고 해요. 인터지스는 반도체와 이차전지 맞춤 물류센터를 개소했어요. 지식재산처는 이차전지 등 10개 기술분야의 특허심사 기준을 정비한다고 해요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2537/4113210324_b61e01a9ed_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ace54763-2893-43f9-8998-47992db3f1c9/thumb/?format=json",
+    "by": "HTS Ultra-Rack",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/43070267@N08/4113210324"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
+  },
+  "국내총생산": {
+   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
+   "topic": "일본 1인당 GDP 한국 추월",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "economic chart growth"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612222243001",
+   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
+    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
+    "by": "GiovanniMartin16",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
   }
  },
  "recent": [
@@ -28058,7 +28169,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLpRgxeHhnqFrvtgpkUkwkQuNLWMvdRdLxPTCEZM31iQJX7TCF39HMlkTxlDQ"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28084,7 +28195,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2rAr6jL968THVDIF2D_7EWKfyDHygi8-xgIVCI8UdSWDfCzkTnEc3-b_unVo"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28112,7 +28223,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28140,7 +28251,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZAuSspguBUMWsXGamPkBrRA99I-8ej_8AXvXopYOSRrqsGDC5Fk95JgkaIJU"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28168,19 +28279,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "서천 지진",
    "news": [
-    {
-     "t": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261222186952530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf_K1UWgDaaG8cFwCX7p5ET6gx_DVSX5QQL1C6HA-WXJbq15P9rlgly123-Xw"
-    },
     {
      "t": "[속보] 충남 서천군 동쪽 9km 지역 규모 4.2 지진 발생",
      "u": "https://www.gukjenews.com/news/articleView.html?idxno=3790355",
@@ -28192,9 +28297,15 @@
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+    },
+    {
+     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28220,7 +28331,85 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "at": "2026-12-23 01:31",
+   "at": "2026-12-23 01:46",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "국내총생산",
+   "news": [
+    {
+     "t": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+     "u": "https://www.khan.co.kr/article/202612222243001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
+    },
+    {
+     "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
+    },
+    {
+     "t": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919910",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
+    }
+   ],
+   "at": "2026-12-23 01:46",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "일본 지진",
+   "news": [
+    {
+     "t": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "u": "https://www.khan.co.kr/article/202612211501011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+    },
+    {
+     "t": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
+     "u": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
+     "s": "KBS 재난포털",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2eUWGbs5gppWEuHOn8FKpP2ES86ajvQ9izK1SuHi5RZdKY3jpiCqhsSyLOgc"
+    },
+    {
+     "t": "'한국 관광객 어쩌나'...홋카이도 강진에 '이것' 판매 5배 껑충",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04782246645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
+    }
+   ],
+   "at": "2026-12-23 01:46",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "한국 지진",
+   "news": [
+    {
+     "t": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "u": "https://www.hankyung.com/article/2026122265067",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
+    },
+    {
+     "t": "울산지법·군산지원 판사들 \"대법원장 탄핵 유감… 사법 독립 위협 용인 못 해\"",
+     "u": "https://www.chosun.com/national/court_law/2026/12/22/D6ZSR7UWM5HR3P72UGELGJ4H5A/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcV_vecT8Z1s3AbyK1-BoKw4slQHMVWCmNsqVRslonmMT7XyjDsI0Iv8XPxio"
+    },
+    {
+     "t": "'검은 넥타이' 맨 법관들‥\"국민 신뢰\" 첫 언급",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002215_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
+    }
+   ],
+   "at": "2026-12-23 01:46",
    "sec": "사회",
    "sec2": []
   }
@@ -28228,22 +28417,72 @@
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 01:31",
+ "updated": "2026-12-23 01:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "국내총생산",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+     "u": "https://www.khan.co.kr/article/202612222243001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
+    },
+    {
+     "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
+    },
+    {
+     "t": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919910",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "일본 지진",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "u": "https://www.khan.co.kr/article/202612211501011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+    },
+    {
+     "t": "[맵 브리핑] 규모 7.4 지진 후 ‘주의’ 발령",
+     "u": "https://d.kbs.co.kr/news/view?newsCode=8745321&category=D",
+     "s": "KBS 재난포털",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2eUWGbs5gppWEuHOn8FKpP2ES86ajvQ9izK1SuHi5RZdKY3jpiCqhsSyLOgc"
+    },
+    {
+     "t": "'한국 관광객 어쩌나'...홋카이도 강진에 '이것' 판매 5배 껑충",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04782246645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
    "kw": "서천 지진",
    "traffic": "10000+",
    "news": [
-    {
-     "t": "충남 서천서 밤중 규모 3.6 지진…'거의 모든 사람이 느낄 진동'(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261222186952530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf_K1UWgDaaG8cFwCX7p5ET6gx_DVSX5QQL1C6HA-WXJbq15P9rlgly123-Xw"
-    },
     {
      "t": "[속보] 충남 서천군 동쪽 9km 지역 규모 4.2 지진 발생",
      "u": "https://www.gukjenews.com/news/articleView.html?idxno=3790355",
@@ -28255,9 +28494,43 @@
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+    },
+    {
+     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
-   "mark": "same",
+   "mark": "down",
+   "d": -2,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "한국 지진",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"",
+     "u": "https://www.hankyung.com/article/2026122265067",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
+    },
+    {
+     "t": "울산지법·군산지원 판사들 \"대법원장 탄핵 유감… 사법 독립 위협 용인 못 해\"",
+     "u": "https://www.chosun.com/national/court_law/2026/12/22/D6ZSR7UWM5HR3P72UGELGJ4H5A/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcV_vecT8Z1s3AbyK1-BoKw4slQHMVWCmNsqVRslonmMT7XyjDsI0Iv8XPxio"
+    },
+    {
+     "t": "'검은 넥타이' 맨 법관들‥\"국민 신뢰\" 첫 언급",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002215_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
+    }
+   ],
+   "mark": "new",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -28285,8 +28558,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
@@ -28313,8 +28586,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -28341,8 +28614,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28371,8 +28644,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZAuSspguBUMWsXGamPkBrRA99I-8ej_8AXvXopYOSRrqsGDC5Fk95JgkaIJU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28401,8 +28674,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLpRgxeHhnqFrvtgpkUkwkQuNLWMvdRdLxPTCEZM31iQJX7TCF39HMlkTxlDQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": []
   },
@@ -28429,100 +28702,12 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2rAr6jL968THVDIF2D_7EWKfyDHygi8-xgIVCI8UdSWDfCzkTnEc3-b_unVo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
    ]
-  },
-  {
-   "kw": "hlb이노베이션",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "HLB이노베이션, 치료제 개발 순항…목표가↑-현대차",
-     "u": "https://www.mt.co.kr/stock/2026/12/22/2026122208205831427",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSo-0_u7bOAjvfgqOk9YJAOovjfTJdOyvbvdWRFJbVMKwgEiWSdEVCJTLa4gl0"
-    },
-    {
-     "t": "HLB이노베이션, CAR-T 치료 후 재발 환자도 완전관해…혈액암 치료제 효과 기대 [Why 바이오]",
-     "u": "https://www.sedaily.com/article/20129515",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvTZHLn0aaFfKDxl5tWzpdWXqO2A6fCVpnrmWr-fCAn8zWesAxN3_AutkNJg"
-    },
-    {
-     "t": "\"HLB이노베이션, 임상 1상 데이터 예상보다 훨씬 좋다 ... 상승 여력 62%\"",
-     "u": "https://www.hankyung.com/article/202612224492i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoC7mfP3X43MlLZboklEKG79fCotccfaXgri9I4OHhPVyspeXnesvt7F_Wvoo"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "송지효",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "[속보] 송지효 9억 안 준 전 대표 겸 세무사, 고액체납자였다",
-     "u": "https://sports.khan.co.kr/article/202612221535003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAQ68CjB02qN4reDC8puoj0y3utV6GPQAehtNaZUD4lXduLfTTnUUE3XX_58"
-    },
-    {
-     "t": "송지효 전 소속사 대표 체납액 2억9400만원…정산금 9억8400만원 판결",
-     "u": "https://www.diarypoint.com/news/articleView.html?idxno=8444",
-     "s": "www.diarypoint.com",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCfpmfbzzmgKuSlT_7a2XO1ckL_BSomi4Qq117KRmNeCG9hGngC-dW_VeEKJI"
-    },
-    {
-     "t": "`송지효 정산금 미지급` 前 소속사 대표, 국세 2억9400만원 체납자 명단에…[MD이슈]",
-     "u": "https://mydaily.co.kr/page/view/2026122215542016326",
-     "s": "마이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJwH7im8ptNFRZ2eCU8Uh1VRLU-stxoIRYYTqcxtBiY_wHKxNN_IUJcQFCYWU"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ]
-  },
-  {
-   "kw": "정유미",
-   "traffic": "",
-   "news": [
-    {
-     "t": "유인영, 첫 손님 ‘강타♥’ 정유미에 긴장 “오자마자 욕할 것 같아”",
-     "u": "https://sports.donga.com/ent/article/all/20261221/135243004/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQrWJIBemfPLkhbPSLM1GDH6P7zGtv-hfX6KdC8-wLorwNaNeOL4ckl3rDsbs"
-    },
-    {
-     "t": "유인영 크리스마스 홈파티, 고속터미널서 트리 용품 쇼핑부터 무알콜 칵테일 제조까지",
-     "u": "https://www.famtimes.co.kr/news/articleView.html?idxno=707369",
-     "s": "팸타임스 FAM Times",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZKURMI8xVnbZjlS0MFmtXTfBxSAW_RiKM5gNIPqaJFlCO4GY5bC9mJOqMaH4"
-    },
-    {
-     "t": "'7년째 공개 열애' 강타·정유미, 결혼설 제기… 왼손 약지 반지 포착",
-     "u": "https://www.hankookilbo.com/news/article/A2026121613240000946",
-     "s": "한국일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7oGkg6B6SzWwrU8dpNTxMjWnLUsimCBjoskJs92H9BNZ7zo6jP6j_z6EXAxc"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
   }
  ]
 }
