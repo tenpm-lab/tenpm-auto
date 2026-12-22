@@ -5,7 +5,7 @@
 "kw": "hlb이노베이션",
 "best": 1,
 "first": "00:01",
-"last": "00:46",
+"last": "01:01",
 "sec": "경제",
 "why": "치료제 개발이 순항 중이며 완전관해 기대감으로 목표가가 올랐대요.",
 "ev": "",
@@ -36,7 +36,7 @@
 "kw": "자동차",
 "best": 1,
 "first": "00:17",
-"last": "00:46",
+"last": "01:01",
 "sec": "경제",
 "why": "2026 자동차인 혁신상에 현대차그룹 박민우 사장 등이 선정됐대요.",
 "ev": "",
@@ -67,7 +67,7 @@
 "kw": "이차 전지",
 "best": 1,
 "first": "00:31",
-"last": "00:46",
+"last": "01:01",
 "sec": "경제",
 "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
 "ev": "",
@@ -98,7 +98,7 @@
 "kw": "두번째 시그널",
 "best": 1,
 "first": "00:46",
-"last": "00:46",
+"last": "01:01",
 "sec": "연예",
 "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
 "ev": "",
@@ -126,10 +126,41 @@
 ]
 },
 {
+"kw": "서천 지진",
+"best": 1,
+"first": "01:01",
+"last": "01:01",
+"sec": "사회",
+"why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
+"ev": "",
+"topic": "서천 규모 3.6 지진",
+"story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
+"news": [
+{
+"t": "[속보]충남 서천 동쪽서 규모 4.2 추정 지진",
+"u": "https://www.fnnews.com/news/202612230000137192",
+"s": "파이낸셜뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
+},
+{
+"t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
+"u": "https://www.imaeil.com/page/view/2026122223585763454",
+"s": "매일신문",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
+},
+{
+"t": "충남 서천서 한밤중 규모 3.6 지진…기상청 “일부 피해 발생 가능성”",
+"u": "https://weekly.chosun.com/news/articleView.html?idxno=60991",
+"s": "주간조선",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOKaaMVbsfrBvr9rX1ACNGMdDlSEIwJ_sKVf-boNox7ZsM1rVFBgjMOey9NVc"
+}
+]
+},
+{
 "kw": "송지효",
 "best": 2,
 "first": "00:01",
-"last": "00:46",
+"last": "01:01",
 "sec": "사회",
 "why": "송지효에게 9억 원을 안 준 전 대표가 고액 상습체납자에 올랐대요.",
 "ev": "",
@@ -160,7 +191,7 @@
 "kw": "지휘관",
 "best": 2,
 "first": "00:17",
-"last": "00:46",
+"last": "01:01",
 "sec": "사회",
 "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
 "ev": "",
@@ -191,7 +222,7 @@
 "kw": "강원랜드",
 "best": 2,
 "first": "00:31",
-"last": "00:46",
+"last": "01:01",
 "sec": "경제",
 "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
 "ev": "큰돈",
@@ -215,6 +246,37 @@
 "u": "https://www.newsis.com/view/NISX20261222_0003919763",
 "s": "뉴시스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU14LFHDE_ay6eFkNW67n8PryuRNkUo_UZxis4WbJHXJbFGAiZynW3ti_utvg"
+}
+]
+},
+{
+"kw": "재난문자",
+"best": 2,
+"first": "01:01",
+"last": "01:01",
+"sec": "사회",
+"why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
+"ev": "",
+"topic": "포천 의류창고 화재",
+"story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
+"news": [
+{
+"t": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
+"u": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
+},
+{
+"t": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk-HU5JPG9S-PfftcJq8aoEJ8H9h7NXgLkb1Cjnyy_7nJksLnfwSq5toFa9B4"
+},
+{
+"t": "[속보] 경기 포천 동교동 공장 화재 발생",
+"u": "https://www.etoday.co.kr/news/view/2664130",
+"s": "이투데이",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
 }
 ]
 },
