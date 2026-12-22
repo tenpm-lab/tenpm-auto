@@ -3277,7 +3277,7 @@
   {
    "kw": "가짜ai",
    "first": "18:17",
-   "last": "19:31",
+   "last": "19:46",
    "best": 1,
    "news": [
     {
@@ -3335,7 +3335,7 @@
   {
    "kw": "브라질",
    "first": "18:31",
-   "last": "19:31",
+   "last": "19:46",
    "best": 1,
    "news": [
     {
@@ -3363,7 +3363,7 @@
   {
    "kw": "lig 디펜스 & 에어로 스페이스",
    "first": "18:47",
-   "last": "19:31",
+   "last": "19:46",
    "best": 1,
    "news": [
     {
@@ -3391,7 +3391,7 @@
   {
    "kw": "실종자",
    "first": "19:16",
-   "last": "19:31",
+   "last": "19:46",
    "best": 1,
    "news": [
     {
@@ -3419,7 +3419,7 @@
   {
    "kw": "국민은행",
    "first": "19:16",
-   "last": "19:31",
+   "last": "19:46",
    "best": 2,
    "news": [
     {
@@ -3445,96 +3445,127 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "배임죄",
+   "first": "19:46",
+   "last": "19:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
+     "u": "https://story.pay.naver.com/content/4293_3_C1",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY"
+    },
+    {
+     "t": "내년 3.9% 성장 전망…반도체 훈풍 이어간다",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261222185134yvL",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnJOQpX0nHY-TywscIQhHOvfTK-bR-PT9lReZOtC4-FPGVnRsGDE-Rsa20jTI"
+    },
+    {
+     "t": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261222137001003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGcyGyfabDhioZAIumUnSalbA8aeHG28Mn1WtASCVDPcnkin3PyoYx6M5WiNY"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "디플러스 기아",
+   "first": "19:46",
+   "last": "19:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
+     "u": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
+     "s": "르몽드디플로마티크",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWpfSRWSehVTEi9zKdhSFL7y3ozq-jiDact0jQaWtil1Lvtoh9heo9C8_DuI0"
+    },
+    {
+     "t": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
+     "u": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
+     "s": "전남일보|진일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-X-hWVXFFkKHVkGon9xjFEIqqiVdQgF1y7YzgJK4x0sFXViboln-gtZRe6Bw"
+    },
+    {
+     "t": "LCK, ‘임금 체불’ 디플러스 기아 슬롯 매각 추진",
+     "u": "https://www.kukinews.com/article/view/kuk202612220199",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc2yKbumXceEFbSL41xXtd-dTPzZW7hWipTAvXCfvFLpFmrsPLTS1dLQkDwAk"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이화 여대 학생 총회",
+   "first": "19:46",
+   "last": "19:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "2년전 광장서 계엄 맞섰던 20대 … 이번엔 국회 권한남용에 맞섰다",
+     "u": "https://www.mk.co.kr/news/society/12240595",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdlhiHtotOVG7RfPXHv33czQ4joFZZkzcTZEmUBPUrvpApgFd1U9kjx3T3dBg"
+    },
+    {
+     "t": "[MBC 뉴스데스크 주요뉴스] 중앙대·부산대·연세대 등 대학가 탄핵 규탄 총회 확산, 내일은 대학생 총궐기대회‥탄핵 역풍에 민주당은 수습 난맥, 청와대는 불구경?",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002438_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT30b1oKd_iuRRA1OKD0MRxfeOILPJDM7JYj6Wu3uIt8vWoFwiN0fEDPyUBYSk"
+    },
+    {
+     "t": "거리집회에 경찰도 ’비상’…내일 신촌·여의도 통제",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261222191004JXt",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgvdst4AxGgqEQeOYVnV8elb2tnBSJyANCHNojypxRxdlP-9lC9DW9lKw54lw"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "다산 정약용함",
+   "first": "19:46",
+   "last": "19:46",
+   "best": 7,
+   "news": [
+    {
+     "t": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
+     "u": "https://www.yna.co.kr/view/AKR20261222154300704",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k"
+    },
+    {
+     "t": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+     "u": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD5KXiOvt7Lx9W6j4AXRdwK1fR84Uq4uPjB015aeTo8m9ZvZ1PDnsx4Ex_-pE"
+    },
+    {
+     "t": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=04851126645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEqh-CuDtr2en2V6DcMY4PUrULxD-lMOGa_xzJBHVuB3dNcBMFK67jq8D5yMw"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "김지민": {
-   "why": "김준호가 뱃살을 보고 바람을 못 피우겠다고 했대요.",
-   "topic": "김준호 김지민 결혼 언급",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding couple embrace"
-   },
-   "img": "https://cdn.newscj.com/news/thumbnail/202612/3458328_3589576_3527_v150.jpg",
-   "imgs": "천지일보",
-   "imgu": "https://www.newscj.com/news/articleView.html?idxno=3458328",
-   "story": "김준호가 김지민의 뱃살을 보고 바람을 못 피우겠다고 했대요. 김지민은 김준호가 운전을 못 하는 대신 뛰어서 다 해준다고 해명했어요. 방송에서 공개된 두 사람의 일화가 화제를 모으고 있어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7324/10167225486_d8bc858482_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5a27f366-a02d-4a55-b21d-9855461dbf6f/thumb/?format=json",
-    "by": "photosbyjosue",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/104744977@N06/10167225486"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiejsOmBP0r8yFPdxWpZMCiYvGR89vDx-DNJEBvrDzC2mKv9-tqL8dgujea_U"
-  },
-  "2030 년 fifa 월드컵": {
-   "why": "2030년 월드컵 본선은 48개국으로 치러지며 아시아 티켓은 8+1장이 유지된대요.",
-   "topic": "2030 월드컵 본선 48개국",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fifa world cup trophy"
-   },
-   "img": "https://img2.yna.co.kr/photo/yna/YH/2026/06/12/PYH2026061216060001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217090100007",
-   "story": "2030년 FIFA 월드컵 본선이 48개국 체제로 치러진대요. 참가국을 64개국으로 늘리는 방안이 거론됐지만 유지로 확정됐어요. 아시아 티켓은 8+1장이 유지되고 6개 개최국이 자동 출전한대요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Vladimir_Putin_FIFA_World_Cup_Trophy_Tour_kick-off_ceremony.jpg",
-    "s": "https://api.openverse.org/v1/images/21d2678e-416f-4cfe-9c36-864129f4c5f0/thumb/?format=json",
-    "by": "Фото пресс-службы Президента России",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=64256753"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1mQ9B80b3kGywmIpOD9PN0sKaUN3kdWLMZNj56yvW5qL9wkacntQEXAKGX5I"
-  },
-  "창": {
-   "why": "신카이 마코토 감독이 5년 만에 신작 창을 들고 온대요.",
-   "topic": "신카이 마코토 감독 신작 창",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "신카이 마코토"
-   },
-   "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322775_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261217_0003913468",
-   "story": "일본 애니메이션 영화 감독 신카이 마코토가 5년 만에 신작 '창'을 들고 돌아온대요. 수입사 미디어캐슬은 새 영화 제목이 '창'으로 정해졌다고 17일 밝혔어요. 주인공 이나호의 목소리는 1400대 1의 경쟁률을 뚫은 배우 이나가키 구루미가 맡는대요. 신작은 2027년 일본 개봉 예정이며 한국 개봉일은 아직 미정이래요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Makoto_Shinkhai_in_Moscow.JPG/960px-Makoto_Shinkhai_in_Moscow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Makoto_Shinkhai_in_Moscow.JPG/960px-Makoto_Shinkhai_in_Moscow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Ilya Voyager",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Makoto_Shinkhai_in_Moscow.JPG"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm3j0KHzSgLqpNTWitqeP5JQCJ8qQJOh877sJHsBP8oVQaU0dro6yNfQem_Uo"
-  },
   "주식시장": {
    "why": "미국발 반도체 훈풍으로 코스피가 2%대 상승하며 5100선을 회복했대요.",
    "topic": "코스피 5100선 회복",
@@ -20993,6 +21024,250 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrFrVJydTBbSnaQXmcnRv92uxC_nGc5i4RSmbBaVghfq6NXTOM0hP7y1OLatI"
   },
+  "수익": {
+   "why": "주식 부자설과 1억 원에서 67억 원이 된 수익설에 대해 사실이 아니라고 해명했대요.",
+   "topic": "소유 하이닉스 주식 수익 해명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market graph"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/21/8530b53c-ae90-47f5-956d-1f192f9ed485.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261221030105407",
+   "story": "가수 소유가 주식 부자설과 1억 원에서 67억 원이 된 수익설에 대해 사실이 아니라고 해명했어요. 10년 전 하이닉스 투자설은 술을 마시고 피곤한 상태에서 한 발언이라고 밝혔어요. 집을 살 정도의 수익을 거둔 것은 아니라고 직접 설명했답니다.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbnMxODE5LWltYWdlLWt3dnduMWU2LmpwZw.jpg",
+    "s": "https://api.openverse.org/v1/images/a916f924-19e5-4f92-8bc1-fbfc2386e623/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/5916235/photo-image-public-domain-office-free"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsbgQwt-v5-7aZMppKHWn5HyoiPupU8VJjroM8oS-EvdZRdKho0OAWNBmFEzk"
+  },
+  "크릭앤리버엔터테인먼트": {
+   "why": "해킹으로 비밀번호와 주민번호 등이 털렸대요.",
+   "topic": "크릭앤리버엔터 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data breach cyber attack"
+   },
+   "img": "https://cdn.itdaily.kr/news/thumbnail/202612/243838_250062_3736_v150.jpg",
+   "imgs": "아이티데일리",
+   "imgu": "https://www.itdaily.kr/news/articleView.html?idxno=243838",
+   "story": "방송·콘텐츠 인력 파견 업체 크릭앤리버엔터테인먼트에서 개인정보가 유출됐대요. 해외 IP 주소를 통한 불법 접근으로 이름과 비밀번호, 주민등록번호 등이 털렸어요. 비밀번호와 주민번호는 암호화되지 않은 상태였대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
+    "by": "Visual Content",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe61MClSK6D5IIqYFqp0i3ud5zoMQnOiUxJ_AfH8IP_rrCWvAB0Y6x_EVKsNs"
+  },
+  "이화 여대 학생 총회": {
+   "why": "중앙대·부산대·연세대 등 대학가로 탄핵 규탄 총회가 확산하고 있대요.",
+   "topic": "대학가 탄핵 규탄 총회",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university student protest"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/23/20261223_01160105000001_L00.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/society/12240595",
+   "story": "연세대와 중앙대 등 전국 대학가에서 대법원장 탄핵소추를 규탄하는 학생총회가 잇따라 열렸어요. 국회의 권한 남용에 맞서는 대학생들의 반발이 전국으로 확산하고 있기 때문이에요. 대학생들의 대규모 거리 집회와 총궐기 대응을 지켜봐야 해요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bangladesh_private_University_students_protests_against_the_imposition_of_vat.JPG",
+    "s": "https://api.openverse.org/v1/images/f6fc82d8-d7ad-416e-ac52-e221c5f0f883/thumb/?format=json",
+    "by": "Mushfiqur Rahman Himel",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=43197519"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdlhiHtotOVG7RfPXHv33czQ4joFZZkzcTZEmUBPUrvpApgFd1U9kjx3T3dBg"
+  },
+  "실종자": {
+   "why": "의정부 시설에서 실종된 10대 여성이 4년 만에 부산에서 발견됐대요.",
+   "topic": "잠옷 차림 실종 10대 발견",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "missing person poster"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248314.3.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Society/article/all/20261222/135248351/2",
+   "story": "의정부의 한 청소년 보호시설에서 잠옷 차림으로 실종됐던 여성이 약 3년 10개월 만에 부산에서 발견됐대요. 경기북부경찰청 광역범죄수사1대가 장기 실종자 집중점검을 통해 소재를 확인했다고 해요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7822/46255496835_657e541e07_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6445dc11-8cd2-4e91-9008-acf76661c687/thumb/?format=json",
+    "by": "infomatique",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/80824546@N00/46255496835"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_kKSAl4o0k488ZUMIupvipCnPQucKKHx5qOuMZy5oodjZoEcipTY5oqVSneY"
+  },
+  "배임죄": {
+   "why": "정부가 내년 경제정책으로 50조원을 풀고 성장과 민생을 동시에 제고한다고 해요.",
+   "topic": "정부 50조원 경제 대책",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korea bank"
+   },
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMjJfMTM1/MDAxNzk3OTI2OTg5Nzk3.Kpi-IGOFuYadcHx9OOiN4DoYkk6jAvcWeouVEsSsT_Ig.wxYb4NDbDQvvDRJWq6wxWmdv1JNt5LrsGBt5kcXnsaog.JPEG/207%EB%A7%8C%EB%AA%85_%EC%9D%B4%EC%9E%90_%EB%B6%80%EB%8B%B4_%EB%8D%9C%EC%96%B4%EC%A4%80%EB%8B%A4%EA%B3%A0_%EC%A0%95%EB%B6%80%EA%B0%80_50%EC%A1%B0%EC%9B%90_%ED%91%B8%EB%8A%94_%EC%9D%B4%EC%9C%A0_2026.12.22Daily_%EA%B5%AD%EB%82%B4%EA%B2%BD%EC%A0%9C.jpg",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4293_3_C1",
+   "story": "정부가 내년 경제정책방향을 발표하며 20조원 이상의 국부펀드 가동과 함께 기업들을 옥죄던 배임죄를 손보겠다고 밝혔어요. 내년 우리 경제가 반도체 호황에 힘입어 3.9% 성장할 것이란 전망이 나왔기 때문이에요. 앞으로 배임죄 개선과 규제 혁신이 실제 경제 활력으로 이어질지 주목돼요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5819/22185229081_b20176c4ef_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b7a7e237-b89c-486b-b585-ea54b68db344/thumb/?format=json",
+    "by": "NASA Goddard Photo and Video",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24662369@N07/22185229081"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY"
+  },
+  "가짜ai": {
+   "why": "AI 에이전트용 가짜 스킬 9000여 개가 발견되어 악성코드를 유포했대요.",
+   "topic": "가짜 AI 스킬 악성코드 유포",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "malware computer screen"
+   },
+   "img": "https://cdn.aitimes.com/news/photo/202612/218761_223494_3329.png",
+   "imgs": "AI타임스",
+   "imgu": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+   "story": "AI 에이전트 스킬 공유 플랫폼에서 악성코드가 포함된 가짜 스킬 9000여 개가 발견됐대요. 공격자는 설치 횟수를 조작해 인기 순위 상위에 노출했어요. 개발자들은 악성코드 유포와 정보 탈취 위험에 노출됐어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2855/11885592144_d92d13a659_b.jpg",
+    "s": "https://api.openverse.org/v1/images/8cb3b6e6-db4b-4a01-abd4-5218295ab58c/thumb/?format=json",
+    "by": "siraf72",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44090799@N07/11885592144"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ3bBJWWP-svQ9VDP9TViOL-S8YDX8ya1Y-opYou3da1d5sUIlzeB8BcyaOvY"
+  },
+  "다산 정약용함": {
+   "why": "HD현대중공업이 차세대 이지스구축함 다산정약용함을 해군에 조기 인도했대요.",
+   "topic": "다산정약용함 해군 인도",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern naval warship"
+   },
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222154300704_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222154300704",
+   "story": "HD현대중공업이 차세대 이지스구축함 다산정약용함을 해군에 조기 인도했어요. 지난해 진수 이후 예정보다 앞서 시운전을 마치고 납품을 완료했기 때문이에요. 앞으로 북한 탄도미사일 요격 등 해군의 핵심 전력으로 활약할지 기대돼요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8316/8017437769_82ffb7fd72_b.jpg",
+    "s": "https://api.openverse.org/v1/images/09e9a6dc-29d4-4717-a071-52fd11fc3c62/thumb/?format=json",
+    "by": "Ron Cogswell",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22711505@N05/8017437769"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k"
+  },
+  "디플러스 기아": {
+   "why": "선수 월급이 밀려 국회가 실태 점검에 나서고 LCK가 슬롯 매각을 추진한다고 해요.",
+   "topic": "디플러스 기아 임금체불",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "esports gaming pc"
+   },
+   "img": "https://cdn.ilemonde.com/news/photo/202612/31262_53050_170.png",
+   "imgs": "르몽드디플로마티크",
+   "imgu": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
+   "story": "프로게임단 디플러스 기아의 선수와 직원 임금 체불 사태가 벌어졌어요. 3달 넘게 월급이 밀리면서 LCK가 직접 슬롯 매각을 추진하고 국회도 실태 점검에 나섰어요. 앞으로 구단 매각과 미지급금 문제가 어떻게 해결될지 지켜봐야 해요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2375/2252765669_4b039f2dee_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b2e45d06-e410-40b6-9b40-dd858435010c/thumb/?format=json",
+    "by": "derCosmo",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/23648058@N04/2252765669"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWpfSRWSehVTEi9zKdhSFL7y3ozq-jiDact0jQaWtil1Lvtoh9heo9C8_DuI0"
+  },
   "lig 디펜스 & 에어로 스페이스": {
    "why": "우주항공산업 테마 상승세에 10.51퍼센트 올랐대요.",
    "topic": "LIG디펜스 주가 상승",
@@ -21050,128 +21325,6 @@
     "src": "https://www.flickr.com/photos/32109282@N00/10029492814"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFZ3eZEJP2PaoXdUdh-LH-_HSusXQik1Ih4hLxUH_7MJFU55MzN5HZp-6mT7M"
-  },
-  "수익": {
-   "why": "주식 부자설과 1억 원에서 67억 원이 된 수익설에 대해 사실이 아니라고 해명했대요.",
-   "topic": "소유 하이닉스 주식 수익 해명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market graph"
-   },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/21/8530b53c-ae90-47f5-956d-1f192f9ed485.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261221030105407",
-   "story": "가수 소유가 주식 부자설과 1억 원에서 67억 원이 된 수익설에 대해 사실이 아니라고 해명했어요. 10년 전 하이닉스 투자설은 술을 마시고 피곤한 상태에서 한 발언이라고 밝혔어요. 집을 살 정도의 수익을 거둔 것은 아니라고 직접 설명했답니다.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbnMxODE5LWltYWdlLWt3dnduMWU2LmpwZw.jpg",
-    "s": "https://api.openverse.org/v1/images/a916f924-19e5-4f92-8bc1-fbfc2386e623/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/5916235/photo-image-public-domain-office-free"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsbgQwt-v5-7aZMppKHWn5HyoiPupU8VJjroM8oS-EvdZRdKho0OAWNBmFEzk"
-  },
-  "실종자": {
-   "why": "의정부 시설에서 실종된 10대 여성이 4년 만에 부산에서 발견됐대요.",
-   "topic": "잠옷 차림 실종 10대 발견",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "missing person poster"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248314.3.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261222/135248351/2",
-   "story": "의정부의 한 청소년 보호시설에서 잠옷 차림으로 실종됐던 여성이 약 3년 10개월 만에 부산에서 발견됐대요. 경기북부경찰청 광역범죄수사1대가 장기 실종자 집중점검을 통해 소재를 확인했다고 해요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7822/46255496835_657e541e07_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6445dc11-8cd2-4e91-9008-acf76661c687/thumb/?format=json",
-    "by": "infomatique",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/80824546@N00/46255496835"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_kKSAl4o0k488ZUMIupvipCnPQucKKHx5qOuMZy5oodjZoEcipTY5oqVSneY"
-  },
-  "가짜ai": {
-   "why": "AI 에이전트용 가짜 스킬 9000여 개가 발견되어 악성코드를 유포했대요.",
-   "topic": "가짜 AI 스킬 악성코드 유포",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "malware computer screen"
-   },
-   "img": "https://cdn.aitimes.com/news/photo/202612/218761_223494_3329.png",
-   "imgs": "AI타임스",
-   "imgu": "https://www.aitimes.com/news/articleView.html?idxno=218761",
-   "story": "AI 에이전트 스킬 공유 플랫폼에서 악성코드가 포함된 가짜 스킬 9000여 개가 발견됐대요. 공격자는 설치 횟수를 조작해 인기 순위 상위에 노출했어요. 개발자들은 악성코드 유포와 정보 탈취 위험에 노출됐어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2855/11885592144_d92d13a659_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8cb3b6e6-db4b-4a01-abd4-5218295ab58c/thumb/?format=json",
-    "by": "siraf72",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44090799@N07/11885592144"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ3bBJWWP-svQ9VDP9TViOL-S8YDX8ya1Y-opYou3da1d5sUIlzeB8BcyaOvY"
-  },
-  "크릭앤리버엔터테인먼트": {
-   "why": "해킹으로 비밀번호와 주민번호 등이 털렸대요.",
-   "topic": "크릭앤리버엔터 개인정보 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "data breach cyber attack"
-   },
-   "img": "https://cdn.itdaily.kr/news/thumbnail/202612/243838_250062_3736_v150.jpg",
-   "imgs": "아이티데일리",
-   "imgu": "https://www.itdaily.kr/news/articleView.html?idxno=243838",
-   "story": "방송·콘텐츠 인력 파견 업체 크릭앤리버엔터테인먼트에서 개인정보가 유출됐대요. 해외 IP 주소를 통한 불법 접근으로 이름과 비밀번호, 주민등록번호 등이 털렸어요. 비밀번호와 주민번호는 암호화되지 않은 상태였대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
-    "by": "Visual Content",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe61MClSK6D5IIqYFqp0i3ud5zoMQnOiUxJ_AfH8IP_rrCWvAB0Y6x_EVKsNs"
   },
   "국민은행": {
    "why": "직원의 업무상 배임으로 36억 원 규모의 금융사고가 발생해 형사고소할 예정이래요.",
@@ -21872,32 +22025,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "방어진",
-   "news": [
-    {
-     "t": "울산 방어진 앞바다서 북한 추정 목선 발견",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8742872",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdxqp16LoIa7tQ_zBgpZybcSfPVetr5fZ33n1B68OiBMjwtwsKd8jnij9xl-M"
-    },
-    {
-     "t": "울산 앞바다서 북한 선박 추정 목선 발견…대공용의점 낮아",
-     "u": "https://www.news1.kr/local/ulsan/6391191",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyXBiSX5luVD9mlJ4YVDsCB-XKnwpkYu6I_WtWZ4y_Nvsa7j-Tjfq3WRnAcEQ"
-    },
-    {
-     "t": "울산 앞바다서 북한 배 추정 목선 발견…“대공 용의점 없어”",
-     "u": "https://www.donga.com/news/Society/article/all/20261218/135224014/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0a0Sk-6LyYB32htveRWvaHN6Ak9Z3dfX9_ZshWa4BC-lHKFtGERCUR5mD-VM"
-    }
-   ],
-   "at": "2026-12-19 19:32",
-   "sec": "사회",
-   "sec2": []
   },
   {
    "kw": "치지직",
@@ -31125,7 +31252,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoIdnC9bmBQjvZVXaty0m5jfdcXcnrNcA91ew2yUhb_9TQxk173GnOGM4PuUI"
     }
    ],
-   "at": "2026-12-22 19:31",
+   "at": "2026-12-22 19:46",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -31179,7 +31306,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTarxOnNgSjO5ROEQafRk5U48BdnBwwsUh59h68M1IOJEhGyj7yHj1JaFgc1YA"
     }
    ],
-   "at": "2026-12-22 19:31",
+   "at": "2026-12-22 19:46",
    "sec": "경제",
    "sec2": []
   },
@@ -31205,7 +31332,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpOySnbrxWtiCzlkQ8TnmNgJwrhpoLEq0yoSEFdfF47zNCgE0U_6i9Zn-k__I"
     }
    ],
-   "at": "2026-12-22 19:31",
+   "at": "2026-12-22 19:46",
    "sec": "경제",
    "sec2": []
   },
@@ -31231,7 +31358,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpvH8jRD_aFQPNaQXoNZCtT5dDbSPvKgvmgB9tmAuSJtStqdeb7FoC3AC07os"
     }
    ],
-   "at": "2026-12-22 19:31",
+   "at": "2026-12-22 19:46",
    "sec": "사회",
    "sec2": []
   },
@@ -31257,22 +31384,220 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg5FcJDqohT5dCyMYj8PoEceQUsn_rDt91PHH1u8DwQDkTGp5gWDAgTmLFQVQ"
     }
    ],
-   "at": "2026-12-22 19:31",
+   "at": "2026-12-22 19:46",
    "sec": "경제",
    "sec2": [
     "사회"
+   ]
+  },
+  {
+   "kw": "배임죄",
+   "news": [
+    {
+     "t": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
+     "u": "https://story.pay.naver.com/content/4293_3_C1",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY"
+    },
+    {
+     "t": "내년 3.9% 성장 전망…반도체 훈풍 이어간다",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261222185134yvL",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnJOQpX0nHY-TywscIQhHOvfTK-bR-PT9lReZOtC4-FPGVnRsGDE-Rsa20jTI"
+    },
+    {
+     "t": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261222137001003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGcyGyfabDhioZAIumUnSalbA8aeHG28Mn1WtASCVDPcnkin3PyoYx6M5WiNY"
+    }
+   ],
+   "at": "2026-12-22 19:46",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "디플러스 기아",
+   "news": [
+    {
+     "t": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
+     "u": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
+     "s": "르몽드디플로마티크",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWpfSRWSehVTEi9zKdhSFL7y3ozq-jiDact0jQaWtil1Lvtoh9heo9C8_DuI0"
+    },
+    {
+     "t": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
+     "u": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
+     "s": "전남일보|진일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-X-hWVXFFkKHVkGon9xjFEIqqiVdQgF1y7YzgJK4x0sFXViboln-gtZRe6Bw"
+    },
+    {
+     "t": "LCK, ‘임금 체불’ 디플러스 기아 슬롯 매각 추진",
+     "u": "https://www.kukinews.com/article/view/kuk202612220199",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc2yKbumXceEFbSL41xXtd-dTPzZW7hWipTAvXCfvFLpFmrsPLTS1dLQkDwAk"
+    }
+   ],
+   "at": "2026-12-22 19:46",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이화 여대 학생 총회",
+   "news": [
+    {
+     "t": "2년전 광장서 계엄 맞섰던 20대 … 이번엔 국회 권한남용에 맞섰다",
+     "u": "https://www.mk.co.kr/news/society/12240595",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdlhiHtotOVG7RfPXHv33czQ4joFZZkzcTZEmUBPUrvpApgFd1U9kjx3T3dBg"
+    },
+    {
+     "t": "[MBC 뉴스데스크 주요뉴스] 중앙대·부산대·연세대 등 대학가 탄핵 규탄 총회 확산, 내일은 대학생 총궐기대회‥탄핵 역풍에 민주당은 수습 난맥, 청와대는 불구경?",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002438_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT30b1oKd_iuRRA1OKD0MRxfeOILPJDM7JYj6Wu3uIt8vWoFwiN0fEDPyUBYSk"
+    },
+    {
+     "t": "거리집회에 경찰도 ’비상’…내일 신촌·여의도 통제",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261222191004JXt",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgvdst4AxGgqEQeOYVnV8elb2tnBSJyANCHNojypxRxdlP-9lC9DW9lKw54lw"
+    }
+   ],
+   "at": "2026-12-22 19:46",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "다산 정약용함",
+   "news": [
+    {
+     "t": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
+     "u": "https://www.yna.co.kr/view/AKR20261222154300704",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k"
+    },
+    {
+     "t": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+     "u": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD5KXiOvt7Lx9W6j4AXRdwK1fR84Uq4uPjB015aeTo8m9ZvZ1PDnsx4Ex_-pE"
+    },
+    {
+     "t": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=04851126645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEqh-CuDtr2en2V6DcMY4PUrULxD-lMOGa_xzJBHVuB3dNcBMFK67jq8D5yMw"
+    }
+   ],
+   "at": "2026-12-22 19:46",
+   "sec": "사회",
+   "sec2": [
+    "경제"
    ]
   }
  ],
  "hits": {
   "mrtrot": "미스터트롯"
  },
- "updated": "2026-12-22 19:31",
+ "updated": "2026-12-22 19:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "배임죄",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
+     "u": "https://story.pay.naver.com/content/4293_3_C1",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY"
+    },
+    {
+     "t": "내년 3.9% 성장 전망…반도체 훈풍 이어간다",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261222185134yvL",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnJOQpX0nHY-TywscIQhHOvfTK-bR-PT9lReZOtC4-FPGVnRsGDE-Rsa20jTI"
+    },
+    {
+     "t": "\"내년 경제정책, 성장·민생 동시제고…현장애로 해소도 속도를\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261222137001003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGcyGyfabDhioZAIumUnSalbA8aeHG28Mn1WtASCVDPcnkin3PyoYx6M5WiNY"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "디플러스 기아",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "기아차 이름을 단 프로게임단은 왜 6개월간 임금체불을 했지?",
+     "u": "https://www.ilemonde.com/news/articleView.html?idxno=31262",
+     "s": "르몽드디플로마티크",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWpfSRWSehVTEi9zKdhSFL7y3ozq-jiDact0jQaWtil1Lvtoh9heo9C8_DuI0"
+    },
+    {
+     "t": "선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다",
+     "u": "https://www.jnilbo.com/news/articleView.html?idxno=90000095963",
+     "s": "전남일보|진일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-X-hWVXFFkKHVkGon9xjFEIqqiVdQgF1y7YzgJK4x0sFXViboln-gtZRe6Bw"
+    },
+    {
+     "t": "LCK, ‘임금 체불’ 디플러스 기아 슬롯 매각 추진",
+     "u": "https://www.kukinews.com/article/view/kuk202612220199",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRc2yKbumXceEFbSL41xXtd-dTPzZW7hWipTAvXCfvFLpFmrsPLTS1dLQkDwAk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이화 여대 학생 총회",
+   "traffic": "10000+",
+   "news": [
+    {
+     "t": "2년전 광장서 계엄 맞섰던 20대 … 이번엔 국회 권한남용에 맞섰다",
+     "u": "https://www.mk.co.kr/news/society/12240595",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdlhiHtotOVG7RfPXHv33czQ4joFZZkzcTZEmUBPUrvpApgFd1U9kjx3T3dBg"
+    },
+    {
+     "t": "[MBC 뉴스데스크 주요뉴스] 중앙대·부산대·연세대 등 대학가 탄핵 규탄 총회 확산, 내일은 대학생 총궐기대회‥탄핵 역풍에 민주당은 수습 난맥, 청와대는 불구경?",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002438_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT30b1oKd_iuRRA1OKD0MRxfeOILPJDM7JYj6Wu3uIt8vWoFwiN0fEDPyUBYSk"
+    },
+    {
+     "t": "거리집회에 경찰도 ’비상’…내일 신촌·여의도 통제",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261222191004JXt",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgvdst4AxGgqEQeOYVnV8elb2tnBSJyANCHNojypxRxdlP-9lC9DW9lKw54lw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "실종자",
    "traffic": "2000+",
@@ -31296,8 +31621,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpvH8jRD_aFQPNaQXoNZCtT5dDbSPvKgvmgB9tmAuSJtStqdeb7FoC3AC07os"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
@@ -31324,8 +31649,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTg5FcJDqohT5dCyMYj8PoEceQUsn_rDt91PHH1u8DwQDkTGp5gWDAgTmLFQVQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -31354,10 +31679,40 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpOySnbrxWtiCzlkQ8TnmNgJwrhpoLEq0yoSEFdfF47zNCgE0U_6i9Zn-k__I"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "다산 정약용함",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
+     "u": "https://www.yna.co.kr/view/AKR20261222154300704",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k"
+    },
+    {
+     "t": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
+     "u": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD5KXiOvt7Lx9W6j4AXRdwK1fR84Uq4uPjB015aeTo8m9ZvZ1PDnsx4Ex_-pE"
+    },
+    {
+     "t": "[르포]첫 국산 전투함 만들던 조선소, 50년 만에 글로벌 해양방산 기지로",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=04851126645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEqh-CuDtr2en2V6DcMY4PUrULxD-lMOGa_xzJBHVuB3dNcBMFK67jq8D5yMw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "브라질",
@@ -31382,8 +31737,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTarxOnNgSjO5ROEQafRk5U48BdnBwwsUh59h68M1IOJEhGyj7yHj1JaFgc1YA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": []
   },
@@ -31410,74 +31765,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoIdnC9bmBQjvZVXaty0m5jfdcXcnrNcA91ew2yUhb_9TQxk173GnOGM4PuUI"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "IT",
    "sec2": [
     "사회"
    ]
   },
   {
-   "kw": "조정식",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "한준호 본회의 참석에 국힘 \"거짓말\" 야유…정점식 2시간 필버(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261222132201001",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI1zIIGEagagPFp8VQ7zmUmk3NOrH4tb6QcmOGz3plu2oc52CZWHD3BsPCArQ"
-    },
-    {
-     "t": "조정식 의장 \"지난 본회의에서 다친 의원들‥위로와 유감\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10002403_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrFrVJydTBbSnaQXmcnRv92uxC_nGc5i4RSmbBaVghfq6NXTOM0hP7y1OLatI"
-    },
-    {
-     "t": "본회의장서 구호 외치는 국민의힘",
-     "u": "https://www.news1.kr/photos/8276704",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD7pupnomdIKJQ7rWOKYX9E-Aqx2_GB5nLw8bkwliuy8rQKODdi6yIq1Df7-o"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "수익",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "소유 “10년 전 하이닉스 투자 사실 아냐” 해명",
-     "u": "https://www.mk.co.kr/news/hot-issues/12239732",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUN_Y1ySwXm82LkeipjPkfsSZF00ABajbI5jmlBZGd4YxHXtvxUscdDcFknvA"
-    },
-    {
-     "t": "소유, 금수저설 입 연 뒤 \"지금은 공격형 주식도 한다\"",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919259",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUYb-FCRenJSYc5UHN3Pf5sI315dQBWKk_rbNUTImffhEtKZKi3ZLG3JVjnP0"
-    },
-    {
-     "t": "'삼전닉스 1억→67억 수익' 해명한 소유...\"그랬으면 연예인 안 했지\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/22/2026122121115756251",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsnTMjFI-Po2c_eelR1VRUxNXwIgTgAYXXAzzG7y8dBNAaH3OlaDHWryHuOFU"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "크릭앤리버엔터테인먼트",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "크릭앤리버엔터테인먼트 해킹…비밀번호·주민번호 암호화도 안 됐다",
@@ -31498,68 +31795,12 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR92sJOlnTBuvPT2ZpgbUbG0JsmarzL2Zrjy5wkaRcmPDj6eDLFBrrasNE6lV0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "IT",
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "빗썸",
-   "traffic": "",
-   "news": [
-    {
-     "t": "상장 직후 반토막 난 젠레이어…이틀간 40% 급등[특징코인]",
-     "u": "https://www.news1.kr/finance/blockchain-fintech/6395227",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL9ecVw8fJ530D1WPhdx3TzKp5Voo7IA3VlpQ4yk8o_Z4PxJpvtwC_5TFfpwg"
-    },
-    {
-     "t": "빗썸 거래소, 밈코인·퀀트 등 3종 신규 상장",
-     "u": "https://news.jkn.co.kr/post/1186737",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLTu-JVLpzRknlhFr1QzS3n-o8uWfDiYWklGB3XQuX3TonEzLS6uFR2ZZxWgA"
-    },
-    {
-     "t": "빗썸, 밈코인(MEME)·퀀트(QNT) 원화 마켓 추가 공지",
-     "u": "https://www.coinreaders.com/278739",
-     "s": "코인리더스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-uC-Gn0tAQfy7uzJ_QuVtWlt_1_uXO-3ZLhvERYDLI-TkeRvq8KHdzyc6gXY"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "퇴직",
-   "traffic": "",
-   "news": [
-    {
-     "t": "中企 직원 22만명 노후자금 모으니…2조원 '뭉칫돈' 됐다",
-     "u": "https://www.hankyung.com/article/202612225174i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnk7O-4AdglJnwCA8__W89gDrNgldX81d5xe9Ye9Kdfc6t7yPc_EeTWn2vhLE"
-    },
-    {
-     "t": "[기고] 푸른씨앗, 작은 일터에도 존엄한 노후를",
-     "u": "https://www.fnnews.com/news/202612221815215892",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSglATJuctxbC9NQ-uiF7WI3kFq5pI-YDqpvbR9qZGIK75DRYkQGV90JNZDn40"
-    },
-    {
-     "t": "중소기업 퇴직연금 '푸른씨앗' 적립금 4년만에 2조원 돌파",
-     "u": "https://www.yna.co.kr/view/AKR20261222043900530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOo-DSLZZm_-UQKFA_4TCqxBj-fP7OivEZJ789i3v4iP0-vi_2Q1hIL2slZe4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": []
   }
  ]
 }
