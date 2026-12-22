@@ -13,7 +13,7 @@ SPEC=dict(key='enmix',word='엔믹스하다',
  mean=["갑자기 분위기를","확 바꾸는 것"],
  sub=("노래 중간에 전혀 다른 곡처럼 바뀌는","아이돌 엔믹스 스타일에서 나온 말"),
  ex=["회의 중에 갑자기 엔믹스함ㅋㅋ","분위기가 한순간에 바뀌었어"],
- others=[("모깅","옆 사람보다 돋보여 기죽이는 것"),("책없쾌","책임 없는 쾌락, 즐거움만 누릴 때"),("난리자베스","'난리 났다'를 우아하게 비튼 말")])
+ ad=["요즘 뜨는 말, 영상으로 쏙쏙","눌러서 바로 뜻 확인","실검 + 왜 떴는지까지"])
 T={'light':dict(BG=(255,255,255),FG=(20,20,28),ACC=(255,61,110),ON=(255,255,255),SUR=(255,255,255),LINE=(20,20,28),SH=(20,20,28),SUB=(110,110,120)),
    'dark':dict(BG=(16,16,24),FG=(255,255,255),ACC=(255,224,0),ON=(16,16,24),SUR=(34,34,48),LINE=(255,255,255),SH=None,SUB=(170,170,185))}
 def run(name):
@@ -41,34 +41,30 @@ def run(name):
         f=F(s);b=d.textbbox((0,0),t,font=f);w=b[2]-b[0]+90;h=b[3]-b[1]+50
         d.rounded_rectangle((W/2-w/2,y,W/2+w/2,y+h),radius=h/2,fill=c['ACC']);d.text((W/2-(b[2]-b[0])/2-b[0],y+25-b[1]),t,font=f,fill=c['ON']);return y+h
     def make(sp,out):
-        word,mean,ex,others=sp['word'],sp['mean'],sp['ex'],sp['others'];S=[]
-        im,d=new(1);y=ctext(d,sp['title'][0],88,300,c['FG']);y=ctext(d,sp['title'][1],88,y+24,c['ACC'])
+        word,mean,ex=sp['word'],sp['mean'],sp['ex'];S=[]
+        im,d=new(1,5);y=ctext(d,sp['title'][0],88,300,c['FG']);y=ctext(d,sp['title'][1],88,y+24,c['ACC'])
         y+=90
         for t,acc,side in sp['chat']: y=bubble(d,t,y,side,acc,s=54)
         ctext(d,"넘기면 뜻이 나와요  →",46,1180,c['ACC'],R);S.append(im)
-        im,d=new(2);ctext(d,"이 말, 뭘까요?",72,330,c['FG'])
+        im,d=new(2,5);ctext(d,"이 말, 뭘까요?",72,330,c['FG'])
         box(d,(80,470,W-80,830),c['ACC'],60,s=0,o=0);cmid(d,word,min(210,int(860/len(word))),650,c['ON'])
         ctext(d,sp['hint'],52,950,c['FG'],R);ctext(d,"정답은 다음 장  →",46,1180,c['ACC'],R);S.append(im)
-        im,d=new(3);ctext(d,"정답",64,300,c['ACC']);ms=min(130,int(900/max(len(m) for m in mean)))
-        y=ctext(d,mean[0],ms,430,c['FG']);ctext(d,mean[1],ms,y+40,c['ACC'])
-        ctext(d,sp['sub'][0],46,900,c['SUB'],R);ctext(d,sp['sub'][1],46,975,c['SUB'],R);S.append(im)
-        im,d=new(4);ctext(d,"이렇게 쓰면 돼요",64,330,c['ACC'])
+        im,d=new(3,5);ctext(d,"정답",64,340,c['ACC']);ms=min(130,int(900/max(len(m) for m in mean)))
+        y=ctext(d,mean[0],ms,470,c['FG']);ctext(d,mean[1],ms,y+40,c['ACC'])
+        ctext(d,sp['sub'][0],46,880,c['SUB'],R);ctext(d,sp['sub'][1],46,955,c['SUB'],R);S.append(im)
+        im,d=new(4,5);ctext(d,"이렇게 쓰면 돼요",64,330,c['ACC'])
         y=bubble(d,ex[0],470,'L');y=bubble(d,ex[1],y,'L');bubble(d,"아~ 그런 뜻이었어?",y+10,'R',True);S.append(im)
-        im,d=new(5);ctext(d,"이런 말도 요즘 떠요",60,300,c['ACC']);ctext(d,"몇 개나 알아요?",104,400,c['FG'])
-        y=620
-        for n,_ in others:
-            box(d,(110,y,W-110,y+170),c['SUR'],50,o=8);cmid(d,n,92,y+85,c['FG']);y+=215
-        ctext(d,"뜻은 다음 장  →",46,1265,c['ACC'],R);S.append(im)
-        im,d=new(6);ctext(d,"뜻 확인",64,215,c['ACC']);ctext(d,"3개 다 알면 신세대  ·  0개면 아재 확정",44,320,c['FG'],R)
-        y=400
-        for n,o in others:
-            box(d,(70,y,W-70,y+185),c['SUR'],44,o=8)
-            d.text((120,y+26),n,font=F(62),fill=c['FG']);d.text((120,y+108),o,font=F(38,R),fill=c['SUB']);y+=205
-        box(d,(190,y+25,W-190,y+145),c['ACC'],60,s=0,o=0);cmid(d,"ttudung.com",64,y+85,c['ON'])
-        ctext(d,"모르는 말은 뚜둥에 쳐보세요",44,y+190,c['FG'],R);S.append(im)
+        im,d=new(5,5)
+        box(d,(W/2-130,160,W/2+130,420),c['ACC'],70,s=0,o=0);cmid(d,"뚜둥",96,290,c['ON'])
+        y=ctext(d,"요즘 뭐 뜸?",96,490,c['FG']);ctext(d,"넘겨보면 앎",96,y+30,c['ACC'])
+        yy=770;fw=max(d.textbbox((0,0),t,font=F(50,R))[2] for t in sp['ad']);x0=(W-(fw+55))/2
+        for t in sp['ad']:
+            d.ellipse((x0,yy+16,x0+24,yy+40),fill=c['ACC']);d.text((x0+55,yy-2),t,font=F(50,R),fill=c['FG']);yy+=92
+        box(d,(190,1090,W-190,1220),c['ACC'],65,s=0,o=0);cmid(d,"ttudung.com",66,1155,c['ON'])
+        ctext(d,"프로필 링크에서 바로 가기",44,1260,c['SUB'],R);S.append(im)
         for i,im in enumerate(S,1):im.save(f"{out}_{i}.png")
         ims=[im.resize((360,450)) for im in S]
-        sh=Image.new('RGB',(1080,900));[sh.paste(im,((i%3)*360,(i//3)*450)) for i,im in enumerate(ims)];sh.save(f"{out}_sheet.png")
+        sh=Image.new('RGB',(1080,900),(235,235,235));[sh.paste(im,((i%3)*360,(i//3)*450)) for i,im in enumerate(ims)];sh.save(f"{out}_sheet.png")
     make(SPEC,f"insta/card_out/{SPEC['key']}")
 mkdir_p=__import__('os').makedirs('insta/card_out',exist_ok=True)
 run('light')
