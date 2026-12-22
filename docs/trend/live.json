@@ -238,7 +238,7 @@
   {
    "kw": "자동차",
    "first": "00:17",
-   "last": "03:16",
+   "last": "03:31",
    "best": 1,
    "news": [
     {
@@ -296,7 +296,7 @@
   {
    "kw": "이차 전지",
    "first": "00:31",
-   "last": "03:16",
+   "last": "03:31",
    "best": 1,
    "news": [
     {
@@ -326,7 +326,7 @@
   {
    "kw": "강원랜드",
    "first": "00:31",
-   "last": "03:16",
+   "last": "03:31",
    "best": 2,
    "news": [
     {
@@ -356,7 +356,7 @@
   {
    "kw": "두번째 시그널",
    "first": "00:46",
-   "last": "03:16",
+   "last": "03:31",
    "best": 1,
    "news": [
     {
@@ -384,26 +384,26 @@
   {
    "kw": "서천 지진",
    "first": "01:01",
-   "last": "03:01",
+   "last": "03:31",
    "best": 1,
    "news": [
     {
-     "t": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+     "t": "[속보] 충남 서천군에서 규모 4.2 지진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745883",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
     },
     {
-     "t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
+     "t": "충청남도 서천군, 규모 3.6(최대진도 Ⅴ) 지진 발생(2보)",
+     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463727",
+     "s": "서울Pn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
+    },
+    {
+     "t": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
-    },
-    {
-     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
    "sec": "사회",
@@ -412,7 +412,7 @@
   {
    "kw": "재난문자",
    "first": "01:01",
-   "last": "03:16",
+   "last": "03:31",
    "best": 2,
    "news": [
     {
@@ -440,7 +440,7 @@
   {
    "kw": "국내총생산",
    "first": "01:46",
-   "last": "03:16",
+   "last": "03:31",
    "best": 1,
    "news": [
     {
@@ -468,7 +468,7 @@
   {
    "kw": "일본 지진",
    "first": "01:46",
-   "last": "03:16",
+   "last": "03:31",
    "best": 2,
    "news": [
     {
@@ -496,7 +496,7 @@
   {
    "kw": "한국 지진",
    "first": "01:46",
-   "last": "03:16",
+   "last": "03:31",
    "best": 4,
    "news": [
     {
@@ -524,7 +524,7 @@
   {
    "kw": "돌싱앤모솔2",
    "first": "02:16",
-   "last": "03:16",
+   "last": "03:31",
    "best": 5,
    "news": [
     {
@@ -18074,9 +18074,9 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
   },
-  "서천 지진": {
-   "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
-   "topic": "서천 규모 3.6 지진",
+  "충남 지진": {
+   "why": "충남 서천군에서 규모 3.6 지진이 발생했대요.",
+   "topic": "충남 서천 규모 3.6 지진",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18085,52 +18085,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "seismograph earthquake monitoring"
+    "q": "seismograph earthquake"
    },
-   "img": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
-   "imgs": "파이낸셜뉴스",
-   "imgu": "https://www.fnnews.com/news/202612230000137192",
-   "story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
+   "img": "https://www.imaeil.com/photos/2026/12/23/2026122300223769260_l.jpg",
+   "imgs": "매일신문",
+   "imgu": "https://www.imaeil.com/page/view/2026122223585763454",
+   "story": "충남 서천군에서 규모 3.6 지진이 발생했어요. 기상청 지진속보가 당초 4.2에서 3.6으로 하향 조정되었어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+    "u": "https://live.staticflickr.com/104/303718236_83a8b3d535_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6429b039-6bc0-4026-9ee5-84c2b07b51e3/thumb/?format=json",
+    "by": "Brooke Anderson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/46698212@N00/303718236"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
-  },
-  "국내총생산": {
-   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
-   "topic": "일본 1인당 GDP 한국 추월",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "economic chart growth"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612222243001",
-   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
-    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
-    "by": "GiovanniMartin16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
   },
   "재난문자": {
    "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
@@ -18161,40 +18132,9 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
   },
-  "강원랜드": {
-   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
-   "topic": "강원랜드 오사카 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "casino slot machine"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
-   "story": "일본 오사카에 복합리조트가 개장하면 강원랜드 고객이 연간 44만명 이탈하고 1조원 이상이 유출될 수 있대요. 김도균 강원랜드 대표는 국내 카지노 산업을 국가 전략산업으로 육성해야 한다고 강조했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
-    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
-    "by": "huminbde",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
-  },
-  "한국 지진": {
-   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
-   "topic": "충남 서천 규모 4.2 지진",
+  "일본 지진": {
+   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
+   "topic": "일본 홋카이도 규모 7.2 지진",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18203,52 +18143,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "seismograph earthquake monitoring"
+    "q": "earthquake damage ruins"
    },
-   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
+   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
    "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122265067",
-   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
+   "imgu": "https://www.hankyung.com/article/2026121897947",
+   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
+    "by": "Bernard Spragg",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
   },
-  "충남 지진": {
-   "why": "충남 서천군에서 규모 3.6 지진이 발생했대요.",
-   "topic": "충남 서천 규모 3.6 지진",
+  "두번째 시그널": {
+   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
+   "topic": "두번째 시그널 김혜수 흔적",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "seismograph earthquake"
+    "q": "tv drama script"
    },
-   "img": "https://www.imaeil.com/photos/2026/12/23/2026122300223769260_l.jpg",
-   "imgs": "매일신문",
-   "imgu": "https://www.imaeil.com/page/view/2026122223585763454",
-   "story": "충남 서천군에서 규모 3.6 지진이 발생했어요. 기상청 지진속보가 당초 4.2에서 3.6으로 하향 조정되었어요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/104/303718236_83a8b3d535_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6429b039-6bc0-4026-9ee5-84c2b07b51e3/thumb/?format=json",
-    "by": "Brooke Anderson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/46698212@N00/303718236"
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
   },
   "이차 전지": {
    "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
@@ -18281,35 +18221,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
   },
-  "일본 지진": {
-   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
-   "topic": "일본 홋카이도 규모 7.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "earthquake damage ruins"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121897947",
-   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
-    "by": "Bernard Spragg",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
-  },
   "돌싱앤모솔2": {
    "why": "선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요.",
    "topic": "돌싱앤모솔2 최종 선택",
@@ -18338,6 +18249,95 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=73832484"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+  },
+  "서천 지진": {
+   "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
+   "topic": "서천 규모 3.6 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismograph earthquake monitoring"
+   },
+   "img": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
+   "imgs": "파이낸셜뉴스",
+   "imgu": "https://www.fnnews.com/news/202612230000137192",
+   "story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
+  },
+  "강원랜드": {
+   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
+   "topic": "강원랜드 오사카 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "casino slot machine"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
+   "story": "일본 오사카에 복합리조트가 개장하면 강원랜드 고객이 연간 44만명 이탈하고 1조원 이상이 유출될 수 있대요. 김도균 강원랜드 대표는 국내 카지노 산업을 국가 전략산업으로 육성해야 한다고 강조했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
+    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
+    "by": "huminbde",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
+  },
+  "국내총생산": {
+   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
+   "topic": "일본 1인당 GDP 한국 추월",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "economic chart growth"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612222243001",
+   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
+    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
+    "by": "GiovanniMartin16",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
   },
   "자동차": {
    "why": "2026 자동차인 혁신상에 현대차그룹 박민우 사장 등이 선정됐대요.",
@@ -18368,34 +18368,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
   },
-  "두번째 시그널": {
-   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
-   "topic": "두번째 시그널 김혜수 흔적",
+  "한국 지진": {
+   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
+   "topic": "충남 서천 규모 4.2 지진",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "tv drama script"
+    "q": "seismograph earthquake monitoring"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122265067",
+   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
   }
  },
  "recent": [
@@ -28169,7 +28169,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK03F9WRxTzu-Tyx7BUwqIOkRHzoFwoddMhFJLxvWGX0EnA385VpNT2eruweg"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28223,7 +28223,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28251,7 +28251,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU14LFHDE_ay6eFkNW67n8PryuRNkUo_UZxis4WbJHXJbFGAiZynW3ti_utvg"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28279,7 +28279,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28287,25 +28287,25 @@
    "kw": "서천 지진",
    "news": [
     {
-     "t": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+     "t": "[속보] 충남 서천군에서 규모 4.2 지진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745883",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
     },
     {
-     "t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
+     "t": "충청남도 서천군, 규모 3.6(최대진도 Ⅴ) 지진 발생(2보)",
+     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463727",
+     "s": "서울Pn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
+    },
+    {
+     "t": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
-    },
-    {
-     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
-   "at": "2026-12-23 03:01",
+   "at": "2026-12-23 03:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28331,7 +28331,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28357,7 +28357,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28383,7 +28383,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28409,7 +28409,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcV_vecT8Z1s3AbyK1-BoKw4slQHMVWCmNsqVRslonmMT7XyjDsI0Iv8XPxio"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28435,7 +28435,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
     }
    ],
-   "at": "2026-12-23 03:16",
+   "at": "2026-12-23 03:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28469,7 +28469,7 @@
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 03:16",
+ "updated": "2026-12-23 03:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28532,26 +28532,26 @@
    "sec2": []
   },
   {
-   "kw": "충남 지진",
+   "kw": "서천 지진",
    "traffic": "10000+",
    "news": [
     {
-     "t": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+     "t": "[속보] 충남 서천군에서 규모 4.2 지진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745883",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
     },
     {
-     "t": "[속보] 충남 서천 규모 3.6 지진 발생…지진속보 4.2서 하향 조정",
+     "t": "충청남도 서천군, 규모 3.6(최대진도 Ⅴ) 지진 발생(2보)",
+     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463727",
+     "s": "서울Pn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
+    },
+    {
+     "t": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
      "u": "https://www.imaeil.com/page/view/2026122223585763454",
      "s": "매일신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
-    },
-    {
-     "t": "[속보] 서강대 학생총회서 ‘曺 탄핵 규탄 결의안’ 가결",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3459774",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZzqlTUcn60Gawy58WqbsNyIn9L9qNdg3ZY-QdmaxkLxRAD1dN_SD-8kW7vz0"
     }
    ],
    "mark": "new",
