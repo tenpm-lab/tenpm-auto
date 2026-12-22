@@ -1039,7 +1039,7 @@
 "kw": "퇴직",
 "best": 1,
 "first": "17:17",
-"last": "18:01",
+"last": "18:17",
 "sec": "경제",
 "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
 "ev": "",
@@ -1058,7 +1058,7 @@
 "kw": "은마아파트",
 "best": 1,
 "first": "17:31",
-"last": "18:01",
+"last": "18:17",
 "sec": "경제",
 "why": "강남구에서 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요.",
 "ev": "",
@@ -1077,7 +1077,7 @@
 "kw": "크릭앤리버엔터테인먼트",
 "best": 1,
 "first": "17:43",
-"last": "18:01",
+"last": "18:17",
 "sec": "IT",
 "why": "해킹으로 비밀번호와 주민번호 등이 털렸대요.",
 "ev": "",
@@ -1108,7 +1108,7 @@
 "kw": "수익",
 "best": 1,
 "first": "18:01",
-"last": "18:01",
+"last": "18:17",
 "sec": "연예",
 "why": "주식 부자설과 1억 원에서 67억 원이 된 수익설에 대해 사실이 아니라고 해명했대요.",
 "ev": "",
@@ -1120,6 +1120,37 @@
 "u": "https://www.mt.co.kr/entertainment/2026/12/22/2026122121115756251",
 "s": "머니투데이",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsnTMjFI-Po2c_eelR1VRUxNXwIgTgAYXXAzzG7y8dBNAaH3OlaDHWryHuOFU"
+}
+]
+},
+{
+"kw": "가짜ai",
+"best": 1,
+"first": "18:17",
+"last": "18:17",
+"sec": "IT",
+"why": "AI 에이전트용 가짜 스킬 9000여 개가 발견되어 악성코드를 유포했대요.",
+"ev": "",
+"topic": "가짜 AI 스킬 악성코드 유포",
+"story": "AI 에이전트 스킬 공유 플랫폼에서 악성코드가 포함된 가짜 스킬 9000여 개가 발견됐대요. 공격자는 설치 횟수를 조작해 인기 순위 상위에 노출했어요. 개발자들은 악성코드 유포와 정보 탈취 위험에 노출됐어요.",
+"news": [
+{
+"t": "AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포",
+"u": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+"s": "AI타임스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZ3bBJWWP-svQ9VDP9TViOL-S8YDX8ya1Y-opYou3da1d5sUIlzeB8BcyaOvY"
+},
+{
+"t": "Vite /_sw_rpc 임플란트: AI 코딩 로그인이 먼저였다",
+"u": "https://www.orcarouter.ai/ko/blog/2026-12-12-vite-sw-rpc-implant-ai-agent-credential-theft",
+"s": "OrcaRouter",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhOr-aEW4LYSFgjDoCpPYHFOdKCDdrY8-LB_4euuv4rzfqWbnZqA-8RN7FUuI"
+},
+{
+"t": "Pluto Security, 악성 폴더를 통한 원격 코드 실행에 취약한 AI IDE 3종 발견",
+"u": "https://www.unite.ai/ko/pluto-security-finds-three-ai-ides-vulnerable-to-malicious-folder-rce/",
+"s": "Unite.AI",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoIdnC9bmBQjvZVXaty0m5jfdcXcnrNcA91ew2yUhb_9TQxk173GnOGM4PuUI"
 }
 ]
 },
@@ -1844,7 +1875,7 @@
 "kw": "김혜성",
 "best": 2,
 "first": "17:17",
-"last": "18:01",
+"last": "18:17",
 "sec": "스포츠",
 "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
 "ev": "이적",
@@ -1863,7 +1894,7 @@
 "kw": "빗썸",
 "best": 2,
 "first": "17:43",
-"last": "18:01",
+"last": "18:17",
 "sec": "경제",
 "why": "비트코인과 업비트 등 가상자산 시장 소식이 전해졌대요.",
 "ev": "",
@@ -1880,13 +1911,32 @@
 "t": "\"거래량 19배 터졌다\"…인터폴드, 하루 만에 60% 폭등[특징코인]",
 "u": "https://www.news1.kr/finance/blockchain-fintech/6395446",
 "s": "뉴스1",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyeJzscPRTmlkdYHyuToNuptoLq6dZEuZTDbSQuUw27ltA2mXnUYz0inKVNEE"
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnR_DMT-dnvCJg_1GfClavrEgJul5r1oG1SKeVpYXFLrjNnYOPLzLEBSw3-yo"
 },
 {
 "t": "디파이앱(HOME) 120% 급등…거래대금 1,263억원, 비트코인 제쳤다",
 "u": "https://www.coinreaders.com/280350",
 "s": "코인리더스",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUaNwclTVox8cMEPNJxg6Bx4O727oXmaU6cX8jdt4BQ-zb8rGf7ewJ0dqSc8A"
+}
+]
+},
+{
+"kw": "조정식",
+"best": 2,
+"first": "18:17",
+"last": "18:17",
+"sec": "정치",
+"why": "조정식 의장이 지난 본회의에서 다친 의원들에게 위로와 유감을 전했대요.",
+"ev": "",
+"topic": "조정식 의장 부상 의원 위로",
+"story": "조정식 국회의장이 지난 본회의에서 다친 의원들에게 위로와 유감을 전했대요. 본회의는 시작부터 여야 의원들의 고성과 야유로 얼룩졌어요. 국민의힘 의원들은 조정식 의장을 향해 폭력 국회 사과를 요구하며 항의했어요.",
+"news": [
+{
+"t": "조정식 의장 \"지난 본회의에서 다친 의원들‥위로와 유감\"",
+"u": "https://imnews.imbc.com/news/2026/politics/article/10002403_36911.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrFrVJydTBbSnaQXmcnRv92uxC_nGc5i4RSmbBaVghfq6NXTOM0hP7y1OLatI"
 }
 ]
 },
@@ -2474,7 +2524,7 @@
 "kw": "디 에이치 반포 124",
 "best": 4,
 "first": "17:31",
-"last": "18:01",
+"last": "18:17",
 "sec": "경제",
 "why": "공공보행통로 지역권 설정 등이 걸림돌이 되어 분양 또 연기되었대요.",
 "ev": "",
