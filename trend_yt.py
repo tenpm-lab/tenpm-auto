@@ -52,6 +52,20 @@ def qload():
 PREV = {}
 
 
+def notify(title, msg):
+    """12/22 사장님 "찾아봤지만 없어서 29일동안 안찾습니다 — 이런 알림을 줘야할거같아. 나는 모르고 마냥 기다리고만 있었거든" """
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        return
+    try:
+        req = urllib.request.Request("https://ntfy.sh/" + topic, data=msg.encode("utf-8"),
+                                     headers={"Title": title.encode("utf-8").decode("latin-1"), "Tags": "mag"})
+        urllib.request.urlopen(req, timeout=15)
+        print("알림 보냄:", title)
+    except Exception as e:
+        print("알림 실패", type(e).__name__, e)
+
+
 def daily_note():
     """12/17 사장님 "될때마다 그거도 알림 못받으려나?" → 하루 한 번(한도 초기화되는 한국 17시쯤) 묶어서 ntfy."""
     topic = os.environ.get("NTFY_TOPIC", "").strip()
@@ -294,6 +308,7 @@ def related():
     prio = lambda i: 0 if (i["id"] in top and not hasv(i)) else (1 if tneed(i) else 2)
     todo.sort(key=lambda i: (prio(i), top.get(i["id"], 999) if i["id"] in top else 0, not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
+    gave = []   # 끝 단계까지 찾아도 영상이 없는 말
     reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
     for it in todo[:RELN]:
         if Q.get("used", 0) + 100 > CAP - reserve:
@@ -340,10 +355,19 @@ def related():
             print(f"  {it['name'][:24]} → {lvl}단계에서 영상 {len(good)}개")
         rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 3, "q": lvl, "v": allv[:6]}
         done += 1
+        if not allv and lvl >= 3:
+            gave.append((top.get(it["id"], 999), it["name"]))
         if any(is_tall(v) for v in allv[:6]):
             Q["got"] = Q.get("got", 0) + 1
             qsave(Q)
     REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    if gave:   # 한 번 돌 때 모아서 한 번에 알림(순위권 말이 맨 위)
+        gave.sort()
+        lines = [("🏆 " if r < 50 else "· ") + n[:30] for r, n in gave[:12]]
+        more = f"\n…외 {len(gave) - 12}개" if len(gave) > 12 else ""
+        notify(f"뚜둥 영상 못 찾은 말 {len(gave)}개",
+               "4단계(영어 제목·가로·긴 영상까지)로 찾아봤지만 영상이 없어서 29일 동안 다시 안 찾아요.\n" + "\n".join(lines) + more
+               + "\n(🏆 = 순위 TOP50 안의 말)")
     have = sum(1 for x in rel.values() if x.get("v"))
     print(f"관련 영상 이번 {done}개 찾음 · 영상 있는 말 {have}/{len(d)} · 남은 말 {max(0, len(todo) - done)}")
 
