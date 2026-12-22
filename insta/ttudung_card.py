@@ -9,7 +9,7 @@ W,H=1080,1350
 SPEC=dict(key='enmix',word='엔믹스하다',
  title=("친구 카톡에","이 말이 왔다면?"),
  chat=[("ㅋㅋ 너 방금 완전 엔믹스했다",False,'L'),("…뭐라고?",True,'R')],
- hint="힌트  노래 · 갑자기 · 분위기",
+ hint=["노래","갑자기","분위기"],
  mean=["갑자기 분위기를","확 바꾸는 것"],
  sub=("한 노래 안에서 곡이 확 바뀌듯","분위기가 갑자기 바뀔 때 써요"),
  origin=(("노래 중간에 전혀 다른 곡처럼","확 바뀌는 아이돌 엔믹스 스타일"),("2026 신조어 테스트","1번 문제로도 나왔어요")),
@@ -48,7 +48,11 @@ def run(name):
         ctext(d,"넘기면 뜻이 나와요  →",46,1180,c['ACC'],R);S.append(im)
         im,d=new(2,N);ctext(d,"이 말, 뭘까요?",72,330,c['FG'])
         box(d,(80,470,W-80,830),c['ACC'],60,s=0,o=0);cmid(d,word,min(210,int(860/len(word))),650,c['ON'])
-        ctext(d,sp['hint'],52,950,c['FG'],R);ctext(d,"정답은 다음 장  →",46,1180,c['ACC'],R);S.append(im)
+        ctext(d,"힌트",50,900,c['ACC'])
+        f=F(52);ws=[d.textbbox((0,0),h,font=f)[2]+80 for h in sp['hint']];x=(W-(sum(ws)+26*(len(ws)-1)))/2
+        for h,w in zip(sp['hint'],ws):
+            box(d,(x,985,x+w,1085),c['SUR'],50,o=6);cmid(d,h,52,1035,c['FG'],cx=x+w/2);x+=w+26
+        ctext(d,"정답은 다음 장  →",46,1195,c['ACC'],R);S.append(im)
         im,d=new(3,N);ctext(d,"정답",64,340,c['ACC']);ms=min(130,int(900/max(len(m) for m in mean)))
         y=ctext(d,mean[0],ms,470,c['FG']);ctext(d,mean[1],ms,y+40,c['ACC'])
         ctext(d,sp['sub'][0],46,880,c['SUB'],R);ctext(d,sp['sub'][1],46,955,c['SUB'],R);S.append(im)
