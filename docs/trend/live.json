@@ -664,7 +664,7 @@
   {
    "kw": "서영교",
    "first": "05:01",
-   "last": "07:32",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -692,7 +692,7 @@
   {
    "kw": "정청래",
    "first": "05:31",
-   "last": "07:32",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -720,7 +720,7 @@
   {
    "kw": "황성빈",
    "first": "06:02",
-   "last": "07:32",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -748,7 +748,7 @@
   {
    "kw": "중앙일보",
    "first": "06:16",
-   "last": "07:32",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -776,7 +776,7 @@
   {
    "kw": "인테르 대 라치오",
    "first": "06:16",
-   "last": "07:32",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -804,7 +804,7 @@
   {
    "kw": "스페이스x 주가",
    "first": "06:31",
-   "last": "07:32",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -834,7 +834,7 @@
   {
    "kw": "연금",
    "first": "07:16",
-   "last": "07:32",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -862,7 +862,7 @@
   {
    "kw": "돼지",
    "first": "07:16",
-   "last": "07:32",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -18410,6 +18410,64 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
   },
+  "중앙일보": {
+   "why": "중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾는데요.",
+   "topic": "중앙일보 신입사원 채용",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "newspaper office building"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/21/744f2687-81f1-4505-9dfd-904e85e8a20d.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261220120038282",
+   "story": "공정거래위원회가 22일 다우키움그룹과 CJ그룹의 중앙일보 인수를 최종 승인했어요. 공정위는 이번 인수에 경쟁 제한성이 없다고 판단해 심사관 전결로 승인했어요. 다우-CJ 컨소시엄은 23일 5200억원의 투자금을 납입할 예정이에요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
+    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
+    "by": "born1945",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs"
+  },
+  "황성빈": {
+   "why": "윤동희와 함께 롯데 외야수 주전 경쟁이 치열해질 거래요.",
+   "topic": "황성빈 롯데 외야수 경쟁",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://db.kookje.co.kr/news2000/photo/2026/1222/L20261222.22013006822i1.jpg?12",
+   "imgs": "국제신문",
+   "imgu": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
+   "story": "롯데 자이언츠가 FA 중견수 영입을 포기하고 내부 육성에 집중하기로 했어요. 이에 따라 황성빈과 장두성 등이 외야 주전 자리를 두고 치열한 경쟁을 벌일 예정이에요. 외부 영입 대신 내부 경쟁으로 시너지를 낼 수 있을지 주목돼요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm2qPW3UViE5Vbck0mpcsWn9_WdNgfiOQIz_GqjpWZ46Ko5Anq9ThRBIo0Nus",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   }
+  },
   "돼지": {
    "why": "새벽 경기 용인의 대형 돈사에서 불이 나 돼지 6,780마리가 폐사했대요.",
    "topic": "용인 양돈농장 대형 화재",
@@ -18439,34 +18497,63 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
   },
-  "중앙일보": {
-   "why": "중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾는데요.",
-   "topic": "중앙일보 신입사원 채용",
+  "연금": {
+   "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
+   "topic": "한투증권 퇴직연금 ELB 중단",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "newspaper office building"
+    "q": "financial document chart"
    },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/21/744f2687-81f1-4505-9dfd-904e85e8a20d.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261220120038282",
-   "story": "공정거래위원회가 22일 다우키움그룹과 CJ그룹의 중앙일보 인수를 최종 승인했어요. 공정위는 이번 인수에 경쟁 제한성이 없다고 판단해 심사관 전결로 승인했어요. 다우-CJ 컨소시엄은 23일 5200억원의 투자금을 납입할 예정이에요.",
+   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/16/2026121680128_0.png",
+   "imgs": "인베스트조선",
+   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680129.html",
+   "story": "중소기업 퇴직연금기금제도 푸른씨앗의 적립금이 출범 4년 만에 2조원을 돌파했어요. 중소기업 노동자 22만 명의 노후를 함께 준비하는 푸른씨앗이 적립금 2조원을 넘겼대요. 정부는 위험직무 순직 공무원 유족연금과 사망조위금을 올릴 예정이래요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
-    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
-    "by": "born1945",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+    "u": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
+    "s": "https://api.openverse.org/v1/images/968a6081-50ec-418d-91da-3a8f0a8f16b8/thumb/?format=json",
+    "by": "kenteegardin",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/26373139@N08/6093690339"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
+  },
+  "정청래": {
+   "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
+   "topic": "정청래 탄핵 발언 공방",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "정청래"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135216057.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
+   "story": "더불어민주당이 최민희 의원의 당원권 정지 2년 중징계를 확정했어요. 이에 대해 정청래 의원은 울분을 토하며 최 의원과 함께 사찰을 찾는 등 반발했어요. 최민희 징계를 두고 당내 계파 간 대립이 격화하고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "델리민주 [더불어민주당]",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Jung_Chung-rae%27s_Portrait_(2026.6).png"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
   },
   "인테르 대 라치오": {
    "why": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌한대요.",
@@ -18528,35 +18615,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
   },
-  "연금": {
-   "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
-   "topic": "한투증권 퇴직연금 ELB 중단",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "financial document chart"
-   },
-   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/16/2026121680128_0.png",
-   "imgs": "인베스트조선",
-   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680129.html",
-   "story": "중소기업 퇴직연금기금제도 푸른씨앗의 적립금이 출범 4년 만에 2조원을 돌파했어요. 중소기업 노동자 22만 명의 노후를 함께 준비하는 푸른씨앗이 적립금 2조원을 넘겼대요. 정부는 위험직무 순직 공무원 유족연금과 사망조위금을 올릴 예정이래요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
-    "s": "https://api.openverse.org/v1/images/968a6081-50ec-418d-91da-3a8f0a8f16b8/thumb/?format=json",
-    "by": "kenteegardin",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/26373139@N08/6093690339"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
-  },
   "서영교": {
    "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
    "topic": "서영교 조희대 탄핵 비판",
@@ -18585,64 +18643,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
-  },
-  "정청래": {
-   "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
-   "topic": "정청래 탄핵 발언 공방",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "정청래"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135216057.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
-   "story": "더불어민주당이 최민희 의원의 당원권 정지 2년 중징계를 확정했어요. 이에 대해 정청래 의원은 울분을 토하며 최 의원과 함께 사찰을 찾는 등 반발했어요. 최민희 징계를 두고 당내 계파 간 대립이 격화하고 있어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "델리민주 [더불어민주당]",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Jung_Chung-rae%27s_Portrait_(2026.6).png"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
-  },
-  "황성빈": {
-   "why": "윤동희와 함께 롯데 외야수 주전 경쟁이 치열해질 거래요.",
-   "topic": "황성빈 롯데 외야수 경쟁",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
-   },
-   "img": "https://db.kookje.co.kr/news2000/photo/2026/1222/L20261222.22013006822i1.jpg?12",
-   "imgs": "국제신문",
-   "imgu": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
-   "story": "롯데 자이언츠가 FA 중견수 영입을 포기하고 내부 육성에 집중하기로 했어요. 이에 따라 황성빈과 장두성 등이 외야 주전 자리를 두고 치열한 경쟁을 벌일 예정이에요. 외부 영입 대신 내부 경쟁으로 시너지를 낼 수 있을지 주목돼요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm2qPW3UViE5Vbck0mpcsWn9_WdNgfiOQIz_GqjpWZ46Ko5Anq9ThRBIo0Nus",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
-   }
   }
  },
  "recent": [
@@ -19095,7 +19095,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSglATJuctxbC9NQ-uiF7WI3kFq5pI-YDqpvbR9qZGIK75DRYkQGV90JNZDn40"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "경제",
    "sec2": []
   },
@@ -23197,7 +23197,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC2KX0vFos7Dnn1Q_eVjbf-ck9DoBdSz0mpHgXkAzbkvl08PbyefkXelZovJM"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28462,7 +28462,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "정치",
    "sec2": []
   },
@@ -28488,7 +28488,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSORxvIWHa078lZCCvcd6o7VsPqHgfEaDwA1zpOVn2CImNJXfU84FhQ9iuTjto"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "정치",
    "sec2": []
   },
@@ -28514,7 +28514,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Af4K_8w9fBYZhIqmm43U_BOHpg5GE3Ym5A4jNtzk777PF6d8IKkWLm7eYmc"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28540,7 +28540,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAyR_44RYabS6f03yWfowMcZuI5_rJRqh5IPGa0wUmsGQJYPdvpTDNdx3nOz8"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28566,7 +28566,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhjRtieZJaENSup5Y1ZMhyrupRS4RQp_Wkttiuax-esADUlI36RL-RjPDkdcQ"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28594,7 +28594,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcmOQbNE9QGB9XsYjbtVl5CvVnzRvUa7ujI4p_WyIc1s3NwGIntfvHiRxito"
     }
    ],
-   "at": "2026-12-23 07:32",
+   "at": "2026-12-23 07:46",
    "sec": "사회",
    "sec2": []
   }
@@ -28602,7 +28602,7 @@
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 07:32",
+ "updated": "2026-12-23 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28752,7 +28752,7 @@
   },
   {
    "kw": "황성빈",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
