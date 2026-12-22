@@ -1159,7 +1159,7 @@
   {
    "kw": "김민재",
    "first": "09:16",
-   "last": "09:46",
+   "last": "10:01",
    "best": 1,
    "news": [
     {
@@ -1187,7 +1187,7 @@
   {
    "kw": "국가유공자",
    "first": "09:31",
-   "last": "09:46",
+   "last": "10:01",
    "best": 1,
    "news": [
     {
@@ -1215,7 +1215,7 @@
   {
    "kw": "백정현",
    "first": "09:31",
-   "last": "09:46",
+   "last": "10:01",
    "best": 2,
    "news": [
     {
@@ -1243,7 +1243,7 @@
   {
    "kw": "제주항공",
    "first": "09:31",
-   "last": "09:46",
+   "last": "10:01",
    "best": 3,
    "news": [
     {
@@ -1271,7 +1271,7 @@
   {
    "kw": "아리엘 후라도",
    "first": "09:46",
-   "last": "09:46",
+   "last": "10:01",
    "best": 1,
    "news": [
     {
@@ -1299,7 +1299,7 @@
   {
    "kw": "에일리",
    "first": "09:46",
-   "last": "09:46",
+   "last": "10:01",
    "best": 2,
    "news": [
     {
@@ -1318,7 +1318,7 @@
      "t": "'에일리와 이혼' 최시훈, 불과 3개월 전...\"자랑스러운 남편 될 것\"",
      "u": "https://www.mt.co.kr/entertainment/2026/12/22/2026122208512276243",
      "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzR-kiPeSMsWjscVTz5obER3L5EDHg6YfU7-wLn1ED0iMdtnWsCTOpqMAIMnA"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCMyceexvJifEILjvPN5vYCA3hHvcYvDxcKtKaaYx20K5qgGILxJcAURjr6Jw"
     }
    ],
    "sec": "연예",
@@ -1327,7 +1327,7 @@
   {
    "kw": "군산시",
    "first": "09:46",
-   "last": "09:46",
+   "last": "10:01",
    "best": 3,
    "news": [
     {
@@ -1357,7 +1357,7 @@
   {
    "kw": "수도권 광역급행철도",
    "first": "09:46",
-   "last": "09:46",
+   "last": "10:01",
    "best": 4,
    "news": [
     {
@@ -1385,7 +1385,7 @@
   {
    "kw": "랜스 헨릭슨",
    "first": "09:46",
-   "last": "09:46",
+   "last": "10:01",
    "best": 5,
    "news": [
     {
@@ -1413,7 +1413,7 @@
   {
    "kw": "에코프로",
    "first": "09:46",
-   "last": "09:46",
+   "last": "10:01",
    "best": 6,
    "news": [
     {
@@ -18974,6 +18974,66 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWaYge2ZPX-PCM4NwUKABP0pOKP5BPO4JV9UdLDg6bjCn2i2GvAwBd4J-zIRs"
   },
+  "군산시": {
+   "why": "군산항이 해상풍력 기자재 수송 기지로 1천200억 원의 민간 투자를 받는대요.",
+   "topic": "군산항 해상풍력 기지",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wind turbine port"
+   },
+   "img": "https://img6.yna.co.kr/photo/cms/2025/12/17/94/PCM20251217000094990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261221099400055",
+   "st": 0,
+   "sd": "2026-12-22",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/83/Wind_turbines%2C_Port_M%C3%B2r%2C_Muck_-_geograph.org.uk_-_8142543.jpg",
+    "s": "https://api.openverse.org/v1/images/4467b6f7-0338-42ae-99ae-c9adf4fab55b/thumb/?format=json",
+    "by": "habiloid",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=176474273"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwoj_zuC7v1uQ3E7He3vGU0wT3p3xUO6sYKRr7r0Te9hL0Q1WePvJ8HvY-eg0",
+   "story": "전북 군산항이 초대형 해상풍력 기자재를 바다로 실어 나르는 전용 항만으로 개발돼요. 이번 사업은 1천200억 원의 민간 투자를 받아 추진되는 거래요. 전북도와 군산시는 관련 민간업체와 함께 해상풍력 지원항만 개발 업무협약을 체결했어요."
+  },
+  "국가유공자": {
+   "why": "신안군에서 국가유공자 보훈수당을 세 배 올리고 배우자수당도 지급한대요.",
+   "topic": "신안군 국가유공자 보훈수당 인상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "veterans medal korea"
+   },
+   "img": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261221.75050cd0229b40b6a71418ace1df0f4f_P1.jpg",
+   "imgs": "에너지경제신문",
+   "imgu": "https://m.ekn.kr/view.php?key=20261221027586349",
+   "story": "신안군이 2027년 1월부터 국가유공자 보훈수당을 대폭 인상하고 배우자수당도 지급한대요. 경제적 지원을 확대하고 예우를 강화하기 위해서 관련 조례를 개정했어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3517/3259596500_9298b9ae04_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2a831667-f12d-47c9-8a67-22edf792debc/thumb/?format=json",
+    "by": "Tony Fischer Photography",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22714323@N06/3259596500"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcMprdhz-OKfvfuOK4j7VCevRiRadsN73ye7HgD5WA6UDWzFroosCIAJpPSGI"
+  },
   "에일리": {
    "why": "가수 에일리가 최시훈과 결혼 2년여 만에 이혼에 합의했대요.",
    "topic": "에일리 최시훈 이혼",
@@ -19002,35 +19062,6 @@
     "src": "https://www.flickr.com/photos/23206546@N04/6858102646"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyQAxaK-w1Xri4q7q0dfcKAQ0BlahbGbicCv-JiN4EfP-wEG56RnfcRMkYFFY"
-  },
-  "수도권 광역급행철도": {
-   "why": "GTX-D의 원주 연결 최종계획 반영과 광역교통시행계획안 편입에 탄력이 붙었대요.",
-   "topic": "GTX-D 원주 연결 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [],
-   "img": "https://scs-phinf.pstatic.net/MjAyNjEyMTNfMjA2/MDAxNzk3MTY1NTQ5NjE5.9yzraBYdU31tiI3Uzw7nr2KXQxMsftZ7FudJU7iAXagg.8NgcVQ5pfIZ27PFQDOZogajAqllqdOaPQj1TcYEc-cog.PNG/%EA%B0%91%EC%A7%80_%EC%95%84%EC%82%B0%EC%8B%9C_02%ED%9A%8C.png?type=w800",
-   "imgs": "네이버 프리미엄콘텐츠",
-   "imgu": "https://contents.premium.naver.com/plaform/bg/contents/261213222614757lh",
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSczVWAEDFMSuLshxSQwyHeIM2LQ0S5s5_JRoSlqcy8JdDyHeAG4ii5FuqIoNw",
-   "iqt": 1,
-   "story": "수도권광역급행철도 A노선이 내년 5~6월 전 구간 연결을 앞두고 있대요. 삼성역은 철거 대신 기둥 보강 방식으로 시공되면서 무정차 통과할 전망이래요. 한편 C노선 왕십리역은 지상 대합실 설치를 두고 주민 반발과 권익위 조정이 이어지고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "subway train station"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/52667635733_c8d9c52cb4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d359070e-9df6-42e3-8e06-7ad2d6dcfbdf/thumb/?format=json",
-    "by": "Joetography LLC",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/59398780@N00/52667635733"
-   }
   },
   "제주항공": {
    "why": "제주항공 여객기 참사 2년 만에 뒤늦게 돌아온 유해로 세 번째 장례를 치렀대요.",
@@ -19119,63 +19150,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5MYT6quz1hKmdsvHXSvMInFBSw-c3y3SDXyt2MCPGY3c_HSA_SQ4ArnwBxLs"
   },
-  "아리엘 후라도": {
-   "why": "프로야구 삼성 라이온즈가 후라도와 재계약을 맺었대요.",
-   "topic": "아리엘 후라도 삼성 재계약",
+  "수도권 광역급행철도": {
+   "why": "GTX-D의 원주 연결 최종계획 반영과 광역교통시행계획안 편입에 탄력이 붙었대요.",
+   "topic": "GTX-D 원주 연결 추진",
    "tag": "",
    "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player pitching"
-   },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110618090005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217090400007",
-   "story": "프로야구 삼성 라이온즈가 우승 주역인 외국인 투수 아리엘 후라도와 타자 르윈 디아즈를 붙잡았대요. 삼성은 후라도와 최대 총액 170만 달러에 재계약하며 2027시즌에도 동행을 이어간대요. 두 선수의 잔류로 삼성은 내년에도 탄탄한 전력을 구축할 것으로 보여요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/158/416097877_81840daa39_b.jpg",
-    "s": "https://api.openverse.org/v1/images/72d51f69-1543-4531-93b8-c03f9686b38e/thumb/?format=json",
-    "by": "pingnews.com",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/39735679@N00/416097877"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
-  },
-  "국가유공자": {
-   "why": "신안군에서 국가유공자 보훈수당을 세 배 올리고 배우자수당도 지급한대요.",
-   "topic": "신안군 국가유공자 보훈수당 인상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+   "ev": "발표",
    "sec": "사회",
    "sec2": [],
+   "img": "https://scs-phinf.pstatic.net/MjAyNjEyMTNfMjA2/MDAxNzk3MTY1NTQ5NjE5.9yzraBYdU31tiI3Uzw7nr2KXQxMsftZ7FudJU7iAXagg.8NgcVQ5pfIZ27PFQDOZogajAqllqdOaPQj1TcYEc-cog.PNG/%EA%B0%91%EC%A7%80_%EC%95%84%EC%82%B0%EC%8B%9C_02%ED%9A%8C.png?type=w800",
+   "imgs": "네이버 프리미엄콘텐츠",
+   "imgu": "https://contents.premium.naver.com/plaform/bg/contents/261213222614757lh",
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSczVWAEDFMSuLshxSQwyHeIM2LQ0S5s5_JRoSlqcy8JdDyHeAG4ii5FuqIoNw",
    "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "veterans medal korea"
-   },
-   "img": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261221.75050cd0229b40b6a71418ace1df0f4f_P1.jpg",
-   "imgs": "에너지경제신문",
-   "imgu": "https://m.ekn.kr/view.php?key=20261221027586349",
-   "story": "신안군이 2027년 1월부터 국가유공자 보훈수당을 대폭 인상하고 배우자수당도 지급한대요. 경제적 지원을 확대하고 예우를 강화하기 위해서 관련 조례를 개정했어요.",
+   "story": "수도권광역급행철도 A노선이 내년 5~6월 전 구간 연결을 앞두고 있대요. 삼성역은 철거 대신 기둥 보강 방식으로 시공되면서 무정차 통과할 전망이래요. 한편 C노선 왕십리역은 지상 대합실 설치를 두고 주민 반발과 권익위 조정이 이어지고 있어요.",
    "sd": "2026-12-22",
    "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "subway train station"
+   },
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3517/3259596500_9298b9ae04_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2a831667-f12d-47c9-8a67-22edf792debc/thumb/?format=json",
-    "by": "Tony Fischer Photography",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/22714323@N06/3259596500"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcMprdhz-OKfvfuOK4j7VCevRiRadsN73ye7HgD5WA6UDWzFroosCIAJpPSGI"
+    "u": "https://live.staticflickr.com/65535/52667635733_c8d9c52cb4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d359070e-9df6-42e3-8e06-7ad2d6dcfbdf/thumb/?format=json",
+    "by": "Joetography LLC",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/59398780@N00/52667635733"
+   }
   },
   "에코프로": {
    "why": "에코프로가 차세대 양극재와 반도체 등 5대 중점기술 사업화에 속도를 낸대요.",
@@ -19208,6 +19210,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRVYxPChZbU1K1ZbB8N176MBjCw4Ynd4_kyix8sLKIVCPH4x3f29LHa93uw4NE"
   },
+  "아리엘 후라도": {
+   "why": "프로야구 삼성 라이온즈가 후라도와 재계약을 맺었대요.",
+   "topic": "아리엘 후라도 삼성 재계약",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player pitching"
+   },
+   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110618090005300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261217090400007",
+   "story": "프로야구 삼성 라이온즈가 우승 주역인 외국인 투수 아리엘 후라도와 타자 르윈 디아즈를 붙잡았대요. 삼성은 후라도와 최대 총액 170만 달러에 재계약하며 2027시즌에도 동행을 이어간대요. 두 선수의 잔류로 삼성은 내년에도 탄탄한 전력을 구축할 것으로 보여요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/158/416097877_81840daa39_b.jpg",
+    "s": "https://api.openverse.org/v1/images/72d51f69-1543-4531-93b8-c03f9686b38e/thumb/?format=json",
+    "by": "pingnews.com",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/39735679@N00/416097877"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
+  },
   "백정현": {
    "why": "삼성 원클럽맨 백정현 선수가 지도자로서의 각오를 밝혔대요.",
    "topic": "백정현 지도자 새출발",
@@ -19236,36 +19267,6 @@
     "src": "https://www.flickr.com/photos/75683070@N00/14516808772"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrU5T4SjlJoMAmnsuABMDrDtE2RDrKz4VdXL2bJnGa0yhZXqBMILZ6ZCchO4I"
-  },
-  "군산시": {
-   "why": "군산항이 해상풍력 기자재 수송 기지로 1천200억 원의 민간 투자를 받는대요.",
-   "topic": "군산항 해상풍력 기지",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wind turbine port"
-   },
-   "img": "https://img6.yna.co.kr/photo/cms/2025/12/17/94/PCM20251217000094990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261221099400055",
-   "st": 1,
-   "sd": "2026-12-22",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/83/Wind_turbines%2C_Port_M%C3%B2r%2C_Muck_-_geograph.org.uk_-_8142543.jpg",
-    "s": "https://api.openverse.org/v1/images/4467b6f7-0338-42ae-99ae-c9adf4fab55b/thumb/?format=json",
-    "by": "habiloid",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=176474273"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwoj_zuC7v1uQ3E7He3vGU0wT3p3xUO6sYKRr7r0Te9hL0Q1WePvJ8HvY-eg0"
   }
  },
  "recent": [
@@ -19963,34 +19964,6 @@
    "at": "2026-12-21 17:01",
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "안재현",
-   "news": [
-    {
-     "t": "안재현도 “1년 넘게 안 먹어” 짜장면보다 더 위험…한국인 소울푸드인데 나트륨 ‘1위’ [헬시타임]",
-     "u": "https://www.sedaily.com/article/20127880",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2KXzvgIrX5J4l3Q9K8-Brj31ErltiUI9p00nogzCo3D1MfXwBYGDu9v5IXMs"
-    },
-    {
-     "t": "“나트륨 폭탄” 안재현이 체형 관리 위해, 1년 끊은 ‘한 가지 음식’",
-     "u": "https://health.chosun.com/site/data/html_dir/2026/12/17/2026121701015.html",
-     "s": "헬스조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0gb0z-FxtNKdsLrWZpw0TSHi8Ah6U0n42ltWPjMGKy1EL5fJodHFFI_7Yr0Q"
-    },
-    {
-     "t": "\"1년 넘게 안 먹었다\"…안재현이 짬뽕을 기피했던 이유",
-     "u": "https://www.fnnews.com/news/202612170004293986",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSylVZuGCWB8dCRLHQYNt51dop-v8pHJw-LaW1vPXWr3tFj68DXopfg8LAnlyI"
-    }
-   ],
-   "at": "2026-12-19 09:46",
-   "sec": "생활",
-   "sec2": [
-    "연예"
-   ]
   },
   {
    "kw": "2025 kbs 연예대상",
@@ -23218,7 +23191,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvOm7qFxoqV-J7L4ubwTEKtPtn1fsgODUV5Ggbs5QCvLRk-HYlpnQCyRlIRpU"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28947,7 +28920,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToy8mo6DSImfAJetLny1FPloEWN8wru2cj2f5dhtCZSdW3psPwVf-TQC4SUjc"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28973,7 +28946,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzWovgReEMceW56ATI7UBvhL7WRPJf3nfEDZofedLNI6wqV286_2py7jzQ-DE"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28999,7 +28972,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaM_nZBmHU2SixKkDrYj0DXPdwwp_KnI2EHN_wjmLxW6q3rVWwxYmuGx2dVaE"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29025,7 +28998,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFFdjs3byeBfAFf51kqBq5yiEdWe1SyHQJc7QsyUJFLM-huJKc80qtUYHX5i0"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "사회",
    "sec2": []
   },
@@ -29051,7 +29024,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF1hLJt1YusccS2Z0WzJJHirVvratxKT04gvpo9jZwSf1Uz6Mkhmvtfq4Q1TQ"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29074,10 +29047,10 @@
      "t": "'에일리와 이혼' 최시훈, 불과 3개월 전...\"자랑스러운 남편 될 것\"",
      "u": "https://www.mt.co.kr/entertainment/2026/12/22/2026122208512276243",
      "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzR-kiPeSMsWjscVTz5obER3L5EDHg6YfU7-wLn1ED0iMdtnWsCTOpqMAIMnA"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCMyceexvJifEILjvPN5vYCA3hHvcYvDxcKtKaaYx20K5qgGILxJcAURjr6Jw"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "연예",
    "sec2": []
   },
@@ -29103,7 +29076,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9jak5HP7Alcu9Bi2BPGG6ycC0kEcXGebylBHFgl3aZFL3LvFyEOXMYJ6OkNY"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29131,7 +29104,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgGuiR69k561Di4gdouzxwbnznk6a_ii5uEczCoJOLZUVYSM2tTwEAzwCu1s4"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "연예",
    "sec2": []
   },
@@ -29157,7 +29130,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCg6g89V-jKEsvK1HjU9SVs0GiRD64mPuBX64dGYeX87pdjRCAKz_gGflb7KY"
     }
    ],
-   "at": "2026-12-22 09:46",
+   "at": "2026-12-22 10:01",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29165,7 +29138,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-22 09:46",
+ "updated": "2026-12-22 10:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29194,14 +29167,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF1hLJt1YusccS2Z0WzJJHirVvratxKT04gvpo9jZwSf1Uz6Mkhmvtfq4Q1TQ"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "에일리",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "news": [
     {
      "t": "가수 에일리, 3세 연하 최시훈과 이혼",
@@ -29219,10 +29192,10 @@
      "t": "'에일리와 이혼' 최시훈, 불과 3개월 전...\"자랑스러운 남편 될 것\"",
      "u": "https://www.mt.co.kr/entertainment/2026/12/22/2026122208512276243",
      "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzR-kiPeSMsWjscVTz5obER3L5EDHg6YfU7-wLn1ED0iMdtnWsCTOpqMAIMnA"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCMyceexvJifEILjvPN5vYCA3hHvcYvDxcKtKaaYx20K5qgGILxJcAURjr6Jw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -29250,7 +29223,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9jak5HP7Alcu9Bi2BPGG6ycC0kEcXGebylBHFgl3aZFL3LvFyEOXMYJ6OkNY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -29259,7 +29232,7 @@
   },
   {
    "kw": "수도권 광역급행철도",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "성동구 \"GTX-C노선 왕십리역 대합실 지하화해야\"",
@@ -29280,7 +29253,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvOm7qFxoqV-J7L4ubwTEKtPtn1fsgODUV5Ggbs5QCvLRk-HYlpnQCyRlIRpU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -29308,7 +29281,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQgGuiR69k561Di4gdouzxwbnznk6a_ii5uEczCoJOLZUVYSM2tTwEAzwCu1s4"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -29336,7 +29309,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCg6g89V-jKEsvK1HjU9SVs0GiRD64mPuBX64dGYeX87pdjRCAKz_gGflb7KY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -29366,8 +29339,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzWovgReEMceW56ATI7UBvhL7WRPJf3nfEDZofedLNI6wqV286_2py7jzQ-DE"
     }
    ],
-   "mark": "down",
-   "d": -6,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29394,8 +29367,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaM_nZBmHU2SixKkDrYj0DXPdwwp_KnI2EHN_wjmLxW6q3rVWwxYmuGx2dVaE"
     }
    ],
-   "mark": "down",
-   "d": -6,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29422,8 +29395,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFFdjs3byeBfAFf51kqBq5yiEdWe1SyHQJc7QsyUJFLM-huJKc80qtUYHX5i0"
     }
    ],
-   "mark": "down",
-   "d": -6,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29450,8 +29423,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToy8mo6DSImfAJetLny1FPloEWN8wru2cj2f5dhtCZSdW3psPwVf-TQC4SUjc"
     }
    ],
-   "mark": "down",
-   "d": -6,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
