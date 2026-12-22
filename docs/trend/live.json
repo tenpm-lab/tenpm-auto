@@ -2873,7 +2873,7 @@
   {
    "kw": "lig 디펜스&에어로스페이스",
    "first": "16:16",
-   "last": "17:43",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -2989,7 +2989,7 @@
   {
    "kw": "여자 야구",
    "first": "16:32",
-   "last": "17:43",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3017,7 +3017,7 @@
   {
    "kw": "이승환",
    "first": "16:46",
-   "last": "17:43",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3047,7 +3047,7 @@
   {
    "kw": "삼성 엑시노스",
    "first": "16:46",
-   "last": "17:43",
+   "last": "17:46",
    "best": 4,
    "news": [
     {
@@ -3075,7 +3075,7 @@
   {
    "kw": "퇴직",
    "first": "17:17",
-   "last": "17:43",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3103,7 +3103,7 @@
   {
    "kw": "김혜성",
    "first": "17:17",
-   "last": "17:43",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -3131,7 +3131,7 @@
   {
    "kw": "은마아파트",
    "first": "17:31",
-   "last": "17:43",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3161,7 +3161,7 @@
   {
    "kw": "디 에이치 반포 124",
    "first": "17:31",
-   "last": "17:43",
+   "last": "17:46",
    "best": 4,
    "news": [
     {
@@ -3189,7 +3189,7 @@
   {
    "kw": "크릭앤리버엔터테인먼트",
    "first": "17:43",
-   "last": "17:43",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3219,7 +3219,7 @@
   {
    "kw": "빗썸",
    "first": "17:43",
-   "last": "17:43",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -20782,6 +20782,215 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxh4x8Ypfif0jXCvEOBt04kCN6PSj_aikgSGn7dRZQTX0AmofLQD7uUeeVfpk"
   },
+  "삼성 엑시노스": {
+   "why": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했대요.",
+   "topic": "삼성전자 엑시노스 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "computer processor chip"
+   },
+   "img": "https://image.zdnet.co.kr/2026/11/27/c0e143e9ae9431938b4862ce608b3c9c.png",
+   "imgs": "지디넷코리아",
+   "imgu": "https://zdnet.co.kr/view/?no=20261222083634",
+   "story": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했어요. SbS 패키징을 적용해 발열을 잡았다고 해요. 차세대 갤럭시S 시리즈 탑재 확대에도 관심이 쏠리고 있어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/64/153056995_5ef8b01016_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dcc887bf-f090-43f6-beb8-83c757b39023/thumb/?format=json",
+    "by": "Ioan Sameli",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/39698489@N00/153056995"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxpWmWihYl8beolBe_WLS3udU7f8-2inYBFw0APifYZtyFiTxWUImnPOqWKY"
+  },
+  "크릭앤리버엔터테인먼트": {
+   "why": "해킹으로 비밀번호와 주민번호 등이 털렸대요.",
+   "topic": "크릭앤리버엔터 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data breach cyber attack"
+   },
+   "img": "https://cdn.itdaily.kr/news/thumbnail/202612/243838_250062_3736_v150.jpg",
+   "imgs": "아이티데일리",
+   "imgu": "https://www.itdaily.kr/news/articleView.html?idxno=243838",
+   "story": "방송·콘텐츠 인력 파견 업체 크릭앤리버엔터테인먼트에서 개인정보가 유출됐대요. 해외 IP 주소를 통한 불법 접근으로 이름과 비밀번호, 주민등록번호 등이 털렸어요. 비밀번호와 주민번호는 암호화되지 않은 상태였대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
+    "by": "Visual Content",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe61MClSK6D5IIqYFqp0i3ud5zoMQnOiUxJ_AfH8IP_rrCWvAB0Y6x_EVKsNs"
+  },
+  "빗썸": {
+   "why": "비트코인과 업비트 등 가상자산 시장 소식이 전해졌대요.",
+   "topic": "빗썸 관련 가상자산 소식",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bitcoin cryptocurrency chart"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/854246_442122_4327_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=854246",
+   "story": "비트코인과 이더리움 등 주요 코인이 1%대 올랐대요. 업비트 등 거래소에서는 일부 알트코인이 급등세를 보였어요. 빗썸나눔은 난방 취약계층에 연탄을 지원하기도 했대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
+    "by": "Jim Makos",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0yFMsB4GzvRRQqOFiGS6cKgMneJWZ_sitDhh-AENH0-zmzLFuNcDJsAs_loA"
+  },
+  "이승환": {
+   "why": "가수 이승환이 자신을 조롱한 윤서인 상대로 낸 손해배상 소송 1심에서 패소했대요.",
+   "topic": "이승환 윤서인 소송 패소",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom trial"
+   },
+   "img": "https://img9.yna.co.kr/photo/cms/2025/03/06/07/PCM20250306000007050_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222120700004",
+   "story": "가수 이승환이 만화가 윤서인을 상대로 낸 손해배상 소송 1심에서 패소했어요. 윤서인의 발언이 정치적 의견 표명 범위에 있다고 보아 재판부가 청구를 기각했대요. 이 소송 비용도 원고가 부담하게 되었어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
+    "by": "lightest light",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCZRtIRmx5eoPxsxNpzVV6YrrInPtuJZQdNZSvz6o714JiHQWZI6xYt9b6R2Q"
+  },
+  "김혜성": {
+   "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
+   "topic": "김혜성 로스터 경쟁",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/19/77e76e40-4b2f-4c7e-a08f-37ea5e346579.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261218152148824",
+   "story": "메이저리그 직장폐쇄 여파로 KBO리그 복귀설이 나왔어요. 하지만 키움 히어로즈는 현역 빅리거의 일시적 복귀를 검토하지 않는다고 선을 그었어요. 한편 미국 매체는 삼진은 줄었지만 생산성이 하락했다고 지적했어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ-ocXDFm6iZA8M-ghuFZVWxjATPOZHuF9BWlWAKVxgsTzZ8RN_nzqpAXnDGs"
+  },
+  "디 에이치 반포 124": {
+   "why": "공공보행통로 지역권 설정 등이 걸림돌이 되어 분양 또 연기되었대요.",
+   "topic": "디에이치 반포124 분양 연기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern apartment complex"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248290.1.png",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261222/135248301/1",
+   "story": "디에이치 반포124가 일반분양가를 확정하고도 입주자모집공고를 내지 못하고 있어요. 공공보행통로 지역권 설정 등이 걸림돌이 되어 분양이 연기되었대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1384/1092862034_a7386321e4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3f612817-94e6-44fc-9aff-56b69bf4fc9b/thumb/?format=json",
+    "by": "kevin dooley",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12836528@N00/1092862034"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZv4XT7Piuo9Kvefz_cmou1MjT5l-WKVKFIfIzR5CSVTWKm_x6uRItZKP3J1Y"
+  },
+  "은마아파트": {
+   "why": "강남구에서 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요.",
+   "topic": "은마아파트 재건축 이주 분산",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "apartment building construction"
+   },
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfMTIy/MDAxNzk3NTU4MTQyOTI4.uq3r5hRqgXBQvrY0WuqJ-0rPT-idZlUuU8PFPLtJXTUg.qAlOT6zZdJwAuYaW06CJCkRf2YTUYyLebD7qOYAxcFQg.JPEG/%EC%83%81%EA%B0%80%EC%9D%98_%EC%A0%80%EC%A3%BC%E2%80%A6%EC%9D%80%EB%A7%88_%EC%9E%AC%EA%B1%B4%EC%B6%95_%27%EB%B9%A8%EA%B0%84%EB%B6%88%27.jpg",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4256_4_C10",
+   "story": "강남구가 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요. 전월세 시장 안정을 위해 내년 5월부터 이주를 진행할 계획이래요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Apartment_building_construction_site_Vuosaari_2.jpg",
+    "s": "https://api.openverse.org/v1/images/cf7a95c9-2d34-4883-8133-6899a53a3c7b/thumb/?format=json",
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=119425473"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
+  },
   "여자 야구": {
    "why": "여성 야구팬들이 KBO 심판학교에 다시 찾아온 이유를 보도했대요.",
    "topic": "KBO 심판학교 찾은 여성들",
@@ -20818,159 +21027,12 @@
    "g": 1,
    "ev": "",
    "topic": "",
-   "n": 5,
+   "n": 6,
    "ai": 3,
    "imgt": 1,
-   "img": "https://img.hankyung.com/photo/202612/01.46331165.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122245926"
-  },
-  "이승환": {
-   "why": "가수 이승환이 자신을 조롱한 윤서인 상대로 낸 손해배상 소송 1심에서 패소했대요.",
-   "topic": "이승환 윤서인 소송 패소",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom trial"
-   },
-   "img": "https://img9.yna.co.kr/photo/cms/2025/03/06/07/PCM20250306000007050_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222120700004",
-   "story": "가수 이승환이 만화가 윤서인을 상대로 낸 손해배상 소송 1심에서 패소했어요. 윤서인의 발언이 정치적 의견 표명 범위에 있다고 보아 재판부가 청구를 기각했대요. 이 소송 비용도 원고가 부담하게 되었어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
-    "by": "lightest light",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCZRtIRmx5eoPxsxNpzVV6YrrInPtuJZQdNZSvz6o714JiHQWZI6xYt9b6R2Q"
-  },
-  "디 에이치 반포 124": {
-   "why": "공공보행통로 지역권 설정 등이 걸림돌이 되어 분양 또 연기되었대요.",
-   "topic": "디에이치 반포124 분양 연기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern apartment complex"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248290.1.png",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261222/135248301/1",
-   "story": "디에이치 반포124가 일반분양가를 확정하고도 입주자모집공고를 내지 못하고 있어요. 공공보행통로 지역권 설정 등이 걸림돌이 되어 분양이 연기되었대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1384/1092862034_a7386321e4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3f612817-94e6-44fc-9aff-56b69bf4fc9b/thumb/?format=json",
-    "by": "kevin dooley",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12836528@N00/1092862034"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZv4XT7Piuo9Kvefz_cmou1MjT5l-WKVKFIfIzR5CSVTWKm_x6uRItZKP3J1Y"
-  },
-  "삼성 엑시노스": {
-   "why": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했대요.",
-   "topic": "삼성전자 엑시노스 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "computer processor chip"
-   },
-   "img": "https://image.zdnet.co.kr/2026/11/27/c0e143e9ae9431938b4862ce608b3c9c.png",
-   "imgs": "지디넷코리아",
-   "imgu": "https://zdnet.co.kr/view/?no=20261222083634",
-   "story": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했어요. SbS 패키징을 적용해 발열을 잡았다고 해요. 차세대 갤럭시S 시리즈 탑재 확대에도 관심이 쏠리고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/64/153056995_5ef8b01016_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dcc887bf-f090-43f6-beb8-83c757b39023/thumb/?format=json",
-    "by": "Ioan Sameli",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/39698489@N00/153056995"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxpWmWihYl8beolBe_WLS3udU7f8-2inYBFw0APifYZtyFiTxWUImnPOqWKY"
-  },
-  "빗썸": {
-   "why": "비트코인과 업비트 등 가상자산 시장 소식이 전해졌대요.",
-   "topic": "빗썸 관련 가상자산 소식",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bitcoin cryptocurrency chart"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/854246_442122_4327_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=854246",
-   "story": "비트코인과 이더리움 등 주요 코인이 1%대 올랐대요. 업비트 등 거래소에서는 일부 알트코인이 급등세를 보였어요. 빗썸나눔은 난방 취약계층에 연탄을 지원하기도 했대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
-    "by": "Jim Makos",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0yFMsB4GzvRRQqOFiGS6cKgMneJWZ_sitDhh-AENH0-zmzLFuNcDJsAs_loA"
-  },
-  "김혜성": {
-   "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
-   "topic": "김혜성 로스터 경쟁",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
-   },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/19/77e76e40-4b2f-4c7e-a08f-37ea5e346579.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261218152148824",
-   "story": "메이저리그 직장폐쇄 여파로 KBO리그 복귀설이 나왔어요. 하지만 키움 히어로즈는 현역 빅리거의 일시적 복귀를 검토하지 않는다고 선을 그었어요. 한편 미국 매체는 삼진은 줄었지만 생산성이 하락했다고 지적했어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ-ocXDFm6iZA8M-ghuFZVWxjATPOZHuF9BWlWAKVxgsTzZ8RN_nzqpAXnDGs"
+   "img": "https://stock.mk.co.kr/images/default.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1221700"
   },
   "퇴직": {
    "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
@@ -21000,68 +21062,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
-  },
-  "크릭앤리버엔터테인먼트": {
-   "why": "해킹으로 비밀번호와 주민번호 등이 털렸대요.",
-   "topic": "크릭앤리버엔터 개인정보 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "data breach cyber attack"
-   },
-   "img": "https://cdn.itdaily.kr/news/thumbnail/202612/243838_250062_3736_v150.jpg",
-   "imgs": "아이티데일리",
-   "imgu": "https://www.itdaily.kr/news/articleView.html?idxno=243838",
-   "story": "방송·콘텐츠 인력 파견 업체 크릭앤리버엔터테인먼트에서 개인정보가 유출됐대요. 해외 IP 주소를 통한 불법 접근으로 이름과 비밀번호, 주민등록번호 등이 털렸어요. 비밀번호와 주민번호는 암호화되지 않은 상태였대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
-    "by": "Visual Content",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe61MClSK6D5IIqYFqp0i3ud5zoMQnOiUxJ_AfH8IP_rrCWvAB0Y6x_EVKsNs"
-  },
-  "은마아파트": {
-   "why": "강남구에서 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요.",
-   "topic": "은마아파트 재건축 이주 분산",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment building construction"
-   },
-   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfMTIy/MDAxNzk3NTU4MTQyOTI4.uq3r5hRqgXBQvrY0WuqJ-0rPT-idZlUuU8PFPLtJXTUg.qAlOT6zZdJwAuYaW06CJCkRf2YTUYyLebD7qOYAxcFQg.JPEG/%EC%83%81%EA%B0%80%EC%9D%98_%EC%A0%80%EC%A3%BC%E2%80%A6%EC%9D%80%EB%A7%88_%EC%9E%AC%EA%B1%B4%EC%B6%95_%27%EB%B9%A8%EA%B0%84%EB%B6%88%27.jpg",
-   "imgs": "네이버페이 머니스토리",
-   "imgu": "https://story.pay.naver.com/content/4256_4_C10",
-   "story": "강남구가 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요. 전월세 시장 안정을 위해 내년 5월부터 이주를 진행할 계획이래요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Apartment_building_construction_site_Vuosaari_2.jpg",
-    "s": "https://api.openverse.org/v1/images/cf7a95c9-2d34-4883-8133-6899a53a3c7b/thumb/?format=json",
-    "by": "kallerna",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=119425473"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
   }
  },
  "recent": [
@@ -26333,7 +26333,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCFom8mxERpRFaBH7lHPfO8yIEkI-67IeyC1c2rfRguKfs0rTq6LPVBN__40Q"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30742,7 +30742,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJrRycwzsH6991ZobqiJ-STZakoVZQdtl9QFMJVLAXe7p5BRFWwAfrepl1I60"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "IT",
    "sec2": []
   },
@@ -30822,7 +30822,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrLk-JRf8Jbi179djeXa9jfECbFn85V-_uaEJ2Dvqgz2pQL1INauG6ArGJ_U"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30848,7 +30848,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6MOccS1PAQsBr8PgwKIAEQHDW9sEqkVs2T7-YDqNFPcTqlueuNzNZWZQkIls"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -30876,7 +30876,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qQlSf8lLj7dlBlcXFpoCT-xpFzmpHRFUQSjEIKO4FDDIh1G342rhs5m_5NM"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "IT",
    "sec2": []
   },
@@ -30902,7 +30902,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1QX4os75hMJoBtPeZbbdpw4RmtiXK5SlbFIryfHebci5xZwgnTOUJFPkM56Y"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "경제",
    "sec2": []
   },
@@ -30928,7 +30928,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFltK7Qn1vfIuOZm_tY5I1VG_go3NKCuR5qqc9TB4Mnf9Ui5hHwjvfMOwx_0"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30956,7 +30956,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7lQkTB4wRhhh05CJKPiv9PlzLmeRFj0FaD3PRZUoMz8SeEbPwSS_cOrfyUlU"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "경제",
    "sec2": []
   },
@@ -30982,7 +30982,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR92sJOlnTBuvPT2ZpgbUbG0JsmarzL2Zrjy5wkaRcmPDj6eDLFBrrasNE6lV0"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -31010,7 +31010,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4DvO6zvkXljnK1rge0pjrEfxySB5GayK3r35vZzdyX6xKvJbmHzPiY9a7cns"
     }
    ],
-   "at": "2026-12-22 17:43",
+   "at": "2026-12-22 17:46",
    "sec": "경제",
    "sec2": []
   }
@@ -31018,7 +31018,7 @@
  "hits": {
   "mrtrot": "미스터트롯"
  },
- "updated": "2026-12-22 17:43",
+ "updated": "2026-12-22 17:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31047,7 +31047,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR92sJOlnTBuvPT2ZpgbUbG0JsmarzL2Zrjy5wkaRcmPDj6eDLFBrrasNE6lV0"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "IT",
    "sec2": [
@@ -31077,7 +31077,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4DvO6zvkXljnK1rge0pjrEfxySB5GayK3r35vZzdyX6xKvJbmHzPiY9a7cns"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -31105,8 +31105,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFltK7Qn1vfIuOZm_tY5I1VG_go3NKCuR5qqc9TB4Mnf9Ui5hHwjvfMOwx_0"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -31135,8 +31135,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1QX4os75hMJoBtPeZbbdpw4RmtiXK5SlbFIryfHebci5xZwgnTOUJFPkM56Y"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -31163,8 +31163,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCFom8mxERpRFaBH7lHPfO8yIEkI-67IeyC1c2rfRguKfs0rTq6LPVBN__40Q"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31191,8 +31191,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7lQkTB4wRhhh05CJKPiv9PlzLmeRFj0FaD3PRZUoMz8SeEbPwSS_cOrfyUlU"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -31219,8 +31219,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6MOccS1PAQsBr8PgwKIAEQHDW9sEqkVs2T7-YDqNFPcTqlueuNzNZWZQkIls"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "연예"
@@ -31249,8 +31249,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrLk-JRf8Jbi179djeXa9jfECbFn85V-_uaEJ2Dvqgz2pQL1INauG6ArGJ_U"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31278,7 +31278,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "IT",
    "sec2": []
   },
