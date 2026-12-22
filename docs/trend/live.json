@@ -2873,7 +2873,7 @@
   {
    "kw": "lig 디펜스&에어로스페이스",
    "first": "16:16",
-   "last": "17:17",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2901,7 +2901,7 @@
   {
    "kw": "종합병원",
    "first": "16:16",
-   "last": "17:17",
+   "last": "17:31",
    "best": 2,
    "news": [
     {
@@ -2931,7 +2931,7 @@
   {
    "kw": "공원",
    "first": "16:16",
-   "last": "17:17",
+   "last": "17:31",
    "best": 3,
    "news": [
     {
@@ -2989,7 +2989,7 @@
   {
    "kw": "여자 야구",
    "first": "16:32",
-   "last": "17:17",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -3017,7 +3017,7 @@
   {
    "kw": "이승환",
    "first": "16:46",
-   "last": "17:17",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -3047,7 +3047,7 @@
   {
    "kw": "삼성 엑시노스",
    "first": "16:46",
-   "last": "17:01",
+   "last": "17:31",
    "best": 4,
    "news": [
     {
@@ -3075,7 +3075,7 @@
   {
    "kw": "퇴직",
    "first": "17:17",
-   "last": "17:17",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -3103,7 +3103,7 @@
   {
    "kw": "김혜성",
    "first": "17:17",
-   "last": "17:17",
+   "last": "17:31",
    "best": 2,
    "news": [
     {
@@ -3113,52 +3113,80 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyyDYKRBiOHorI4IWmokbg6sdnEhRo7HHShXXNDqNICCr4OwZ2CVRM9QOhmcE"
     },
     {
+     "t": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/22/G4YWMYTFMMYDMMZVGVSWGNTFGI/",
+     "s": "조선일보"
+    },
+    {
      "t": "키움, 이정후·김하성 등 빅리거 복귀설에 선 그어…\"검토 안 해\"",
      "u": "https://www.newsis.com/view/NISX20261222_0003918555",
      "s": "뉴시스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR61697E3lDOsYdytVYK2HF5AZ89MJ2Y7YJ6RoDide7GsGyjiwPq-V2hxRn_XY"
-    },
-    {
-     "t": "‘5년마다 뭐 하는 짓이야’ 소득 없던 노사협상→‘내년에 야구 안해?’",
-     "u": "https://sports.donga.com/sports/article/all/20261222/135243479/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCFom8mxERpRFaBH7lHPfO8yIEkI-67IeyC1c2rfRguKfs0rTq6LPVBN__40Q"
     }
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "은마아파트",
+   "first": "17:31",
+   "last": "17:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "상가의 저주?…은마 재건축 '빨간불'",
+     "u": "https://story.pay.naver.com/content/4256_4_C10",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
+    },
+    {
+     "t": "강남구, 은마아파트 이주 기간 10개월…\"대규모 재건축 수요 분산\"",
+     "u": "https://news.dlive.kr/news/articleView.html?idxno=30023",
+     "s": "딜라이브뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3OlF1VOr-FYZDRtJZARVBv3xEdiMsPNRqTxb6mVKvaEww26GJmf6dU7P3zo"
+    },
+    {
+     "t": "강남구, 재건축 6384세대 이주 분산…전월세 시장 안정 총력",
+     "u": "https://www.sankyungtoday.com/news/articleView.html?idxno=64837",
+     "s": "산경투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFltK7Qn1vfIuOZm_tY5I1VG_go3NKCuR5qqc9TB4Mnf9Ui5hHwjvfMOwx_0"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "디 에이치 반포 124",
+   "first": "17:31",
+   "last": "17:31",
+   "best": 4,
+   "news": [
+    {
+     "t": "분양가 확정 18일째 공고 못 낸 ‘반포124’…공공보행통로 지역권 설정 걸림돌",
+     "u": "https://www.donga.com/news/Economy/article/all/20261222/135248301/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZv4XT7Piuo9Kvefz_cmou1MjT5l-WKVKFIfIzR5CSVTWKm_x6uRItZKP3J1Y"
+    },
+    {
+     "t": "반포 124, 컨설팅사에 83억 내고 조합 6000억 잭팟…\"돈으로 만든 분양가\" 논란",
+     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/21/2026122102505.html",
+     "s": "땅집고",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF1WORHPXpkX1gGjTtLkNu_wvIvK4qIvLGQQHlPSRBdg-OFkS6e8VMv7u1jOA"
+    },
+    {
+     "t": "'디에이치 반포124' 분양 또 연기…연내 청약 불투명",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02971686645679832&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7lQkTB4wRhhh05CJKPiv9PlzLmeRFj0FaD3PRZUoMz8SeEbPwSS_cOrfyUlU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "박근형": {
-   "why": "86세 현역 배우 박근형이 앞으로 5년 정도 더 연기하고 싶다고 전했대요.",
-   "topic": "박근형 연극 향한 진심",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "theater stage spotlight"
-   },
-   "img": "https://www.chosun.com/resizer/v2/QQDK2NQXNBDUTEODFMBOZBZM6Q.jpg?auth=00e0cc76ab44b8b8616a63bab4e2963b5ab212b2a8c1db5fe4d7ec6ebb704c03&width=325&height=170&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/16/GVTGIMBXGY3WINBYMZQTGYJRHE/",
-   "story": "86세 현역 배우 박근형이 유튜브 채널에 출연해 앞으로 5년 정도 더 연기하고 싶다는 바람을 전했어요. 앞으로 8~10개의 작품을 더 하고 싶다는 구체적인 목표와 함께 건강 유지 비결을 털어놓았어요.",
-   "sd": "2026-12-17",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1022/1125019024_78380c1372_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2b869c1e-1762-4633-bc28-ba49718b486c/thumb/?format=json",
-    "by": "ToastyKen",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24226200@N00/1125019024"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGGtNGpaRcXisiGNP3MFe3Cp61e8D0uADKEgJaewoQL22ZnOQqrxXmakD1h7Y"
-  },
   "쿠키 영상": {
    "why": "어벤져스 관객 차별 논란으로 쿠키 영상을 보려면 웃돈을 내야 한대요.",
    "topic": "어벤져스 쿠키 영상 논란",
@@ -20635,35 +20663,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzUt9bLeqMtfZI9q7mJh7XIWf0pD6QKC4Xaiqpc_4TdPN9w0PqNW6c6nna6VI"
   },
-  "삼성 엑시노스": {
-   "why": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했대요.",
-   "topic": "삼성전자 엑시노스 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "computer processor chip"
-   },
-   "img": "https://image.zdnet.co.kr/2026/11/27/c0e143e9ae9431938b4862ce608b3c9c.png",
-   "imgs": "지디넷코리아",
-   "imgu": "https://zdnet.co.kr/view/?no=20261222083634",
-   "story": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했어요. SbS 패키징을 적용해 발열을 잡았다고 해요. 차세대 갤럭시S 시리즈 탑재 확대에도 관심이 쏠리고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/64/153056995_5ef8b01016_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dcc887bf-f090-43f6-beb8-83c757b39023/thumb/?format=json",
-    "by": "Ioan Sameli",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/39698489@N00/153056995"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxpWmWihYl8beolBe_WLS3udU7f8-2inYBFw0APifYZtyFiTxWUImnPOqWKY"
-  },
   "장동혁": {
    "why": "원로들의 대통합 촉구가 장동혁의 싸움 동력을 떨어뜨린대요.",
    "topic": "장동혁 리더십 비판",
@@ -20724,34 +20723,50 @@
    "sd": "2026-12-22",
    "st": 0
   },
-  "공원": {
-   "why": "새해 첫날 매봉산에서 해맞이 행사를 개최할 예정이래요.",
-   "topic": "구로구 매봉산 해맞이 행사",
+  "lig 디펜스&에어로스페이스": {
+   "why": "LIG디펜스앤에어로스페이스-우주항공산업 테마 상승세에 10.51% ↑",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 4,
+   "ai": 3,
+   "imgt": 1,
+   "img": "https://img.hankyung.com/photo/202612/01.46331165.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122245926"
+  },
+  "은마아파트": {
+   "why": "강남구에서 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요.",
+   "topic": "은마아파트 재건축 이주 분산",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
-   "sec2": [],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "sunrise mountain peak"
+    "q": "apartment building construction"
    },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222021000004_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222021000004",
-   "story": "새해 첫날 서울의 산과 공원 15곳에서 해맞이 행사가 열려요. 구로구는 매봉산에서 구민과 첫 일출을 감상할 예정이래요. 세종호수공원에서도 떡국 나눔과 해맞이 행사가 진행된대요.",
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfMTIy/MDAxNzk3NTU4MTQyOTI4.uq3r5hRqgXBQvrY0WuqJ-0rPT-idZlUuU8PFPLtJXTUg.qAlOT6zZdJwAuYaW06CJCkRf2YTUYyLebD7qOYAxcFQg.JPEG/%EC%83%81%EA%B0%80%EC%9D%98_%EC%A0%80%EC%A3%BC%E2%80%A6%EC%9D%80%EB%A7%88_%EC%9E%AC%EA%B1%B4%EC%B6%95_%27%EB%B9%A8%EA%B0%84%EB%B6%88%27.jpg",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4256_4_C10",
+   "story": "강남구가 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요. 전월세 시장 안정을 위해 내년 5월부터 이주를 진행할 계획이래요.",
    "sd": "2026-12-22",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7402/12560308663_82923856b0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f5a2c1c7-95a1-4841-8075-3503ee3681ee/thumb/?format=json",
-    "by": "Dimitry B",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/61533954@N00/12560308663"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Apartment_building_construction_site_Vuosaari_2.jpg",
+    "s": "https://api.openverse.org/v1/images/cf7a95c9-2d34-4883-8133-6899a53a3c7b/thumb/?format=json",
+    "by": "kallerna",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=119425473"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxh4x8Ypfif0jXCvEOBt04kCN6PSj_aikgSGn7dRZQTX0AmofLQD7uUeeVfpk"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
   },
   "종합병원": {
    "why": "부평세림병원과 손잡고 인천형 원격중환자실 협력망을 구축했대요.",
@@ -20784,6 +20799,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5wcuAU2ftfdDHJfuwDRgj6bskp-1MR-w2e6rso2ZP0IrFpTyU4ETNI0RVE-w"
   },
+  "공원": {
+   "why": "새해 첫날 매봉산에서 해맞이 행사를 개최할 예정이래요.",
+   "topic": "구로구 매봉산 해맞이 행사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sunrise mountain peak"
+   },
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222021000004_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222021000004",
+   "story": "새해 첫날 서울의 산과 공원 15곳에서 해맞이 행사가 열려요. 구로구는 매봉산에서 구민과 첫 일출을 감상할 예정이래요. 세종호수공원에서도 떡국 나눔과 해맞이 행사가 진행된대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7402/12560308663_82923856b0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f5a2c1c7-95a1-4841-8075-3503ee3681ee/thumb/?format=json",
+    "by": "Dimitry B",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/61533954@N00/12560308663"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxh4x8Ypfif0jXCvEOBt04kCN6PSj_aikgSGn7dRZQTX0AmofLQD7uUeeVfpk"
+  },
   "김혜성": {
    "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
    "topic": "김혜성 로스터 경쟁",
@@ -20813,19 +20857,63 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ-ocXDFm6iZA8M-ghuFZVWxjATPOZHuF9BWlWAKVxgsTzZ8RN_nzqpAXnDGs"
   },
-  "lig 디펜스&에어로스페이스": {
-   "why": "LIG디펜스앤에어로스페이스-우주항공산업 테마 상승세에 10.51% ↑",
+  "삼성 엑시노스": {
+   "why": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했대요.",
+   "topic": "삼성전자 엑시노스 공개",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "",
-   "n": 3,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://img.hankyung.com/photo/202612/01.46331165.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122245926"
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "computer processor chip"
+   },
+   "img": "https://image.zdnet.co.kr/2026/11/27/c0e143e9ae9431938b4862ce608b3c9c.png",
+   "imgs": "지디넷코리아",
+   "imgu": "https://zdnet.co.kr/view/?no=20261222083634",
+   "story": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했어요. SbS 패키징을 적용해 발열을 잡았다고 해요. 차세대 갤럭시S 시리즈 탑재 확대에도 관심이 쏠리고 있어요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/64/153056995_5ef8b01016_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dcc887bf-f090-43f6-beb8-83c757b39023/thumb/?format=json",
+    "by": "Ioan Sameli",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/39698489@N00/153056995"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxpWmWihYl8beolBe_WLS3udU7f8-2inYBFw0APifYZtyFiTxWUImnPOqWKY"
+  },
+  "디 에이치 반포 124": {
+   "why": "공공보행통로 지역권 설정 등이 걸림돌이 되어 분양 또 연기되었대요.",
+   "topic": "디에이치 반포124 분양 연기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern apartment complex"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135248290.1.png",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261222/135248301/1",
+   "story": "디에이치 반포124가 일반분양가를 확정하고도 입주자모집공고를 내지 못하고 있어요. 공공보행통로 지역권 설정 등이 걸림돌이 되어 분양이 연기되었대요.",
+   "sd": "2026-12-22",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1384/1092862034_a7386321e4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3f612817-94e6-44fc-9aff-56b69bf4fc9b/thumb/?format=json",
+    "by": "kevin dooley",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12836528@N00/1092862034"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZv4XT7Piuo9Kvefz_cmou1MjT5l-WKVKFIfIzR5CSVTWKm_x6uRItZKP3J1Y"
   },
   "이승환": {
    "why": "가수 이승환이 자신을 조롱한 윤서인 상대로 낸 손해배상 소송 1심에서 패소했대요.",
@@ -26256,19 +26344,18 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyyDYKRBiOHorI4IWmokbg6sdnEhRo7HHShXXNDqNICCr4OwZ2CVRM9QOhmcE"
     },
     {
+     "t": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/22/G4YWMYTFMMYDMMZVGVSWGNTFGI/",
+     "s": "조선일보"
+    },
+    {
      "t": "키움, 이정후·김하성 등 빅리거 복귀설에 선 그어…\"검토 안 해\"",
      "u": "https://www.newsis.com/view/NISX20261222_0003918555",
      "s": "뉴시스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR61697E3lDOsYdytVYK2HF5AZ89MJ2Y7YJ6RoDide7GsGyjiwPq-V2hxRn_XY"
-    },
-    {
-     "t": "‘5년마다 뭐 하는 짓이야’ 소득 없던 노사협상→‘내년에 야구 안해?’",
-     "u": "https://sports.donga.com/sports/article/all/20261222/135243479/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCFom8mxERpRFaBH7lHPfO8yIEkI-67IeyC1c2rfRguKfs0rTq6LPVBN__40Q"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30677,7 +30764,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJrRycwzsH6991ZobqiJ-STZakoVZQdtl9QFMJVLAXe7p5BRFWwAfrepl1I60"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
    "sec": "IT",
    "sec2": []
   },
@@ -30703,7 +30790,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0IvR8WE1iqY4Dlf6HM-94vTSsWX5KiqvWZxf-Trtgx0vOLYji7-ELxVtWWTA"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -30731,7 +30818,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlTAVd0U7dDXSXeTPShLHFbZCfUIg1MlhFcxfLdaATrmn4uTkRO9vmMC3UjM"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
    "sec": "생활",
    "sec2": []
   },
@@ -30757,7 +30844,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrLk-JRf8Jbi179djeXa9jfECbFn85V-_uaEJ2Dvqgz2pQL1INauG6ArGJ_U"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30783,7 +30870,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6MOccS1PAQsBr8PgwKIAEQHDW9sEqkVs2T7-YDqNFPcTqlueuNzNZWZQkIls"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -30811,7 +30898,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiMgP0VLl0B_q50mBTKPlB_n_eNB52HQ8gtQt-wI-FRhF9oagKiuEo2sKsVnQ"
     }
    ],
-   "at": "2026-12-22 17:01",
+   "at": "2026-12-22 17:31",
    "sec": "IT",
    "sec2": []
   },
@@ -30837,7 +30924,61 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQS9lx1nhC0oiCuM_OmqhRCpGAVjd0HEe2A2Y96MtgiMB7qkM5C6tTo32zDnyY"
     }
    ],
-   "at": "2026-12-22 17:17",
+   "at": "2026-12-22 17:31",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "은마아파트",
+   "news": [
+    {
+     "t": "상가의 저주?…은마 재건축 '빨간불'",
+     "u": "https://story.pay.naver.com/content/4256_4_C10",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
+    },
+    {
+     "t": "강남구, 은마아파트 이주 기간 10개월…\"대규모 재건축 수요 분산\"",
+     "u": "https://news.dlive.kr/news/articleView.html?idxno=30023",
+     "s": "딜라이브뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3OlF1VOr-FYZDRtJZARVBv3xEdiMsPNRqTxb6mVKvaEww26GJmf6dU7P3zo"
+    },
+    {
+     "t": "강남구, 재건축 6384세대 이주 분산…전월세 시장 안정 총력",
+     "u": "https://www.sankyungtoday.com/news/articleView.html?idxno=64837",
+     "s": "산경투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFltK7Qn1vfIuOZm_tY5I1VG_go3NKCuR5qqc9TB4Mnf9Ui5hHwjvfMOwx_0"
+    }
+   ],
+   "at": "2026-12-22 17:31",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "디 에이치 반포 124",
+   "news": [
+    {
+     "t": "분양가 확정 18일째 공고 못 낸 ‘반포124’…공공보행통로 지역권 설정 걸림돌",
+     "u": "https://www.donga.com/news/Economy/article/all/20261222/135248301/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZv4XT7Piuo9Kvefz_cmou1MjT5l-WKVKFIfIzR5CSVTWKm_x6uRItZKP3J1Y"
+    },
+    {
+     "t": "반포 124, 컨설팅사에 83억 내고 조합 6000억 잭팟…\"돈으로 만든 분양가\" 논란",
+     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/21/2026122102505.html",
+     "s": "땅집고",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF1WORHPXpkX1gGjTtLkNu_wvIvK4qIvLGQQHlPSRBdg-OFkS6e8VMv7u1jOA"
+    },
+    {
+     "t": "'디에이치 반포124' 분양 또 연기…연내 청약 불투명",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02971686645679832&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7lQkTB4wRhhh05CJKPiv9PlzLmeRFj0FaD3PRZUoMz8SeEbPwSS_cOrfyUlU"
+    }
+   ],
+   "at": "2026-12-22 17:31",
    "sec": "경제",
    "sec2": []
   }
@@ -30845,12 +30986,42 @@
  "hits": {
   "mrtrot": "미스터트롯"
  },
- "updated": "2026-12-22 17:17",
+ "updated": "2026-12-22 17:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "은마아파트",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "상가의 저주?…은마 재건축 '빨간불'",
+     "u": "https://story.pay.naver.com/content/4256_4_C10",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
+    },
+    {
+     "t": "강남구, 은마아파트 이주 기간 10개월…\"대규모 재건축 수요 분산\"",
+     "u": "https://news.dlive.kr/news/articleView.html?idxno=30023",
+     "s": "딜라이브뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3OlF1VOr-FYZDRtJZARVBv3xEdiMsPNRqTxb6mVKvaEww26GJmf6dU7P3zo"
+    },
+    {
+     "t": "강남구, 재건축 6384세대 이주 분산…전월세 시장 안정 총력",
+     "u": "https://www.sankyungtoday.com/news/articleView.html?idxno=64837",
+     "s": "산경투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUFltK7Qn1vfIuOZm_tY5I1VG_go3NKCuR5qqc9TB4Mnf9Ui5hHwjvfMOwx_0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "퇴직",
    "traffic": "2000+",
@@ -30874,8 +31045,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQS9lx1nhC0oiCuM_OmqhRCpGAVjd0HEe2A2Y96MtgiMB7qkM5C6tTo32zDnyY"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -30890,21 +31061,48 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyyDYKRBiOHorI4IWmokbg6sdnEhRo7HHShXXNDqNICCr4OwZ2CVRM9QOhmcE"
     },
     {
+     "t": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/22/G4YWMYTFMMYDMMZVGVSWGNTFGI/",
+     "s": "조선일보"
+    },
+    {
      "t": "키움, 이정후·김하성 등 빅리거 복귀설에 선 그어…\"검토 안 해\"",
      "u": "https://www.newsis.com/view/NISX20261222_0003918555",
      "s": "뉴시스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR61697E3lDOsYdytVYK2HF5AZ89MJ2Y7YJ6RoDide7GsGyjiwPq-V2hxRn_XY"
+    }
+   ],
+   "mark": "down",
+   "d": -1,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "디 에이치 반포 124",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "분양가 확정 18일째 공고 못 낸 ‘반포124’…공공보행통로 지역권 설정 걸림돌",
+     "u": "https://www.donga.com/news/Economy/article/all/20261222/135248301/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZv4XT7Piuo9Kvefz_cmou1MjT5l-WKVKFIfIzR5CSVTWKm_x6uRItZKP3J1Y"
     },
     {
-     "t": "‘5년마다 뭐 하는 짓이야’ 소득 없던 노사협상→‘내년에 야구 안해?’",
-     "u": "https://sports.donga.com/sports/article/all/20261222/135243479/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCFom8mxERpRFaBH7lHPfO8yIEkI-67IeyC1c2rfRguKfs0rTq6LPVBN__40Q"
+     "t": "반포 124, 컨설팅사에 83억 내고 조합 6000억 잭팟…\"돈으로 만든 분양가\" 논란",
+     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/21/2026122102505.html",
+     "s": "땅집고",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSF1WORHPXpkX1gGjTtLkNu_wvIvK4qIvLGQQHlPSRBdg-OFkS6e8VMv7u1jOA"
+    },
+    {
+     "t": "'디에이치 반포124' 분양 또 연기…연내 청약 불투명",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02971686645679832&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7lQkTB4wRhhh05CJKPiv9PlzLmeRFj0FaD3PRZUoMz8SeEbPwSS_cOrfyUlU"
     }
    ],
    "mark": "new",
    "d": 0,
-   "sec": "스포츠",
+   "sec": "경제",
    "sec2": []
   },
   {
@@ -30966,6 +31164,34 @@
    "sec2": []
   },
   {
+   "kw": "삼성 엑시노스",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "갤럭시S27 시리즈 중 가장 인기 끌 모델은?…울트라 압도적 1위",
+     "u": "https://zdnet.co.kr/view/?no=20261222083634",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqxpWmWihYl8beolBe_WLS3udU7f8-2inYBFw0APifYZtyFiTxWUImnPOqWKY"
+    },
+    {
+     "t": "삼성전자, 2세대 2나노 `엑시노스 2700` 공식 공개… SbS 패키징으로 발열 잡았다",
+     "u": "https://www.ddaily.co.kr/page/view/2026122215245914221",
+     "s": "디지털데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcmmEJrlYXJ63KV0GNHIl8czPx6FdKdkieucgzajYzRk30BPetb-XI9gJgh10"
+    },
+    {
+     "t": "갤럭시S28 엑시노스 전환에 힘 실리나…차세대 스냅드래곤 메모리 성능 후퇴설",
+     "u": "https://kbench.com/?q=node/284342",
+     "s": "케이벤치",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiMgP0VLl0B_q50mBTKPlB_n_eNB52HQ8gtQt-wI-FRhF9oagKiuEo2sKsVnQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": []
+  },
+  {
    "kw": "종합병원",
    "traffic": "500+",
    "news": [
@@ -30989,7 +31215,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -31019,43 +31245,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -4,
    "sec": "생활",
    "sec2": []
   },
   {
-   "kw": "공공기관",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "公기관 이전 발표·북항 돔 실사…23일 ‘운명의 날’",
-     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.22001007083",
-     "s": "국제신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgU9fzgC-8KVzy4QataIq6MzykKbAk3Ihw09IKFfLDqscbMh1Ac1MI_kfYOA"
-    },
-    {
-     "t": "제천범추위 \"균형 잡힌 배치 실현해 달라\"[공공기관 이전]",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919739",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFlzxyL9LNDzMMSUCGnkvAjHWJ_GK6DMiRMgHlHI-TvH_iGR-C-i5DSUEFBQ8"
-    },
-    {
-     "t": "[2027 경제정책] 2차 공공기관 이전 본격화…지방주도 성장 가속",
-     "u": "https://www.yna.co.kr/view/AKR20261221120100003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlda4BIGm5CyBNVkymFq-rwR-UjzzRRLQxEd1V9xkBmgD4A74L_JhWOp4_DFw"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
    "kw": "장동혁",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "“대통합 하라” 당 원로들 지적에 “어디까지?” 얼굴 붉힌 장동혁",
@@ -31077,52 +31273,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "김민우",
-   "traffic": "",
-   "news": [
-    {
-     "t": "한화가 기다리는 김민우 “한 이닝, 아니 공 한 개라도 던지고 싶다”",
-     "u": "https://www.joongang.co.kr/article/25489558",
-     "s": "중앙일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHvT0a1uTQ7nF_Ob35B795YCfytkSmMmImx1zYnTraYll_Y75R6Q9AeLWLh2I"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "다산정약용함",
-   "traffic": "",
-   "news": [
-    {
-     "t": "北 탄도미사일 요격한다... HD현대, 해군에 ‘다산정약용함’ 인도",
-     "u": "https://www.chosun.com/economy/industry-company/2026/12/22/GUKBX43HZFATHJZVSTU7NHTM6Q/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5NSsAcuecXBNSbXhUlcCCYrT7TEQnB1906E5qunS7x-rfMD40UBkGUF7elfM"
-    },
-    {
-     "t": "[쇼츠] 세종대왕함보다 강해졌다…'다산정약용함' 조기 인도",
-     "u": "https://www.yna.co.kr/view/AKR20261222154300704",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxC9XJs21aWUaJw_u7d2ZpqBVR96yIa_qWkZrYxvSMbsj1Ge13tLvdBkiQh7k"
-    },
-    {
-     "t": "HD현대중공업, 차세대 이지스구축함 ‘다산정약용함’ 해군에 조기 인도",
-     "u": "https://www.donga.com/news/Economy/article/all/20261222/135246585/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD5KXiOvt7Lx9W6j4AXRdwK1fR84Uq4uPjB015aeTo8m9ZvZ1PDnsx4Ex_-pE"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "사회"
+   "sec": "정치"
   }
  ]
 }
