@@ -5,6 +5,15 @@ P='/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
 R='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
 F=lambda s,p=P:ImageFont.truetype(p,s,index=1)
 W,H=1080,1350
+# ---- 이번에 만들 카드 (단어마다 이야기·제목·힌트를 새로 짠다. 디자인은 건드리지 않음) ----
+SPEC=dict(key='enmix',word='엔믹스하다',
+ title=("친구 카톡에","이 말이 왔다면?"),
+ chat=[("ㅋㅋ 너 방금 완전 엔믹스했다",False,'L'),("…뭐라고?",True,'R')],
+ hint="힌트  노래 · 갑자기 · 분위기",
+ mean=["갑자기 분위기를","확 바꾸는 것"],
+ sub=("노래 중간에 전혀 다른 곡처럼 바뀌는","아이돌 엔믹스 스타일에서 나온 말"),
+ ex=["회의 중에 갑자기 엔믹스함ㅋㅋ","분위기가 한순간에 바뀌었어"],
+ others=[("모깅","옆 사람보다 돋보여 기죽이는 것"),("책없쾌","책임 없는 쾌락, 즐거움만 누릴 때"),("난리자베스","'난리 났다'를 우아하게 비튼 말")])
 T={'light':dict(BG=(255,255,255),FG=(20,20,28),ACC=(255,61,110),ON=(255,255,255),SUR=(255,255,255),LINE=(20,20,28),SH=(20,20,28),SUB=(110,110,120)),
    'dark':dict(BG=(16,16,24),FG=(255,255,255),ACC=(255,224,0),ON=(16,16,24),SUR=(34,34,48),LINE=(255,255,255),SH=None,SUB=(170,170,185))}
 def run(name):
@@ -31,17 +40,18 @@ def run(name):
     def tag(d,t,y,s=48):
         f=F(s);b=d.textbbox((0,0),t,font=f);w=b[2]-b[0]+90;h=b[3]-b[1]+50
         d.rounded_rectangle((W/2-w/2,y,W/2+w/2,y+h),radius=h/2,fill=c['ACC']);d.text((W/2-(b[2]-b[0])/2-b[0],y+25-b[1]),t,font=f,fill=c['ON']);return y+h
-    def make(word,mean,ex,others,out):
-        S=[]
-        im,d=new(1);y=ctext(d,"이 말 모르면",88,300,c['FG']);y=ctext(d,"아재 판정입니다",88,y+24,c['ACC'])
-        y=bubble(d,"선배 저 요즘 완전 "+word+"예요",y+90,'L',s=54);y=bubble(d,"…뭐라고?",y,'R',True)
+    def make(sp,out):
+        word,mean,ex,others=sp['word'],sp['mean'],sp['ex'],sp['others'];S=[]
+        im,d=new(1);y=ctext(d,sp['title'][0],88,300,c['FG']);y=ctext(d,sp['title'][1],88,y+24,c['ACC'])
+        y+=90
+        for t,acc,side in sp['chat']: y=bubble(d,t,y,side,acc,s=54)
         ctext(d,"넘기면 뜻이 나와요  →",46,1180,c['ACC'],R);S.append(im)
         im,d=new(2);ctext(d,"이 말, 뭘까요?",72,330,c['FG'])
-        box(d,(80,470,W-80,830),c['ACC'],60,s=0,o=0);cmid(d,word,210,650,c['ON'])
-        ctext(d,"힌트  폰 · 쇼츠 · 새벽 2시",52,950,c['FG'],R);ctext(d,"정답은 다음 장  →",46,1180,c['ACC'],R);S.append(im)
-        im,d=new(3);ctext(d,"정답",64,300,c['ACC'])
-        y=ctext(d,mean[0],130,430,c['FG']);ctext(d,mean[1],130,y+40,c['ACC'])
-        ctext(d,"쇼츠 하나만 보려다가",50,900,c['SUB'],R);ctext(d,"끝도 없이 넘기게 되는 바로 그 상태",50,975,c['SUB'],R);S.append(im)
+        box(d,(80,470,W-80,830),c['ACC'],60,s=0,o=0);cmid(d,word,min(210,int(860/len(word))),650,c['ON'])
+        ctext(d,sp['hint'],52,950,c['FG'],R);ctext(d,"정답은 다음 장  →",46,1180,c['ACC'],R);S.append(im)
+        im,d=new(3);ctext(d,"정답",64,300,c['ACC']);ms=min(130,int(900/max(len(m) for m in mean)))
+        y=ctext(d,mean[0],ms,430,c['FG']);ctext(d,mean[1],ms,y+40,c['ACC'])
+        ctext(d,sp['sub'][0],46,900,c['SUB'],R);ctext(d,sp['sub'][1],46,975,c['SUB'],R);S.append(im)
         im,d=new(4);ctext(d,"이렇게 쓰면 돼요",64,330,c['ACC'])
         y=bubble(d,ex[0],470,'L');y=bubble(d,ex[1],y,'L');bubble(d,"아~ 그런 뜻이었어?",y+10,'R',True);S.append(im)
         im,d=new(5);ctext(d,"이런 말도 요즘 떠요",60,300,c['ACC']);ctext(d,"몇 개나 알아요?",104,400,c['FG'])
@@ -57,8 +67,8 @@ def run(name):
         box(d,(190,y+25,W-190,y+145),c['ACC'],60,s=0,o=0);cmid(d,"ttudung.com",64,y+85,c['ON'])
         ctext(d,"모르는 말은 뚜둥에 쳐보세요",44,y+190,c['FG'],R);S.append(im)
         for i,im in enumerate(S,1):im.save(f"{out}_{i}.png")
-    make("도파가키",["도파민에","푹 빠진 사람"],["나 요즘 숏폼 끊을 수가 없어","완전 도파가키 다 됐나 봐"],[("밤티","못생겼다, 엉성하다를 귀엽게 돌려 말하는 말"),("딸깍","힘 하나 안 들이고 뚝딱 해냈을 때"),("킹받다","엄청 열받는다는 뜻")],f"insta/card_out/ttudung{name}_dopagaki")
-    ims=[Image.open(f'insta/card_out/ttudung{name}_dopagaki_{i}.png').resize((360,450)) for i in range(1,7)]
-    s=Image.new('RGB',(1080,900));[s.paste(im,((i%3)*360,(i//3)*450)) for i,im in enumerate(ims)];s.save(f'insta/card_out/sheet{name}.png')
+        ims=[im.resize((360,450)) for im in S]
+        sh=Image.new('RGB',(1080,900));[sh.paste(im,((i%3)*360,(i//3)*450)) for i,im in enumerate(ims)];sh.save(f"{out}_sheet.png")
+    make(SPEC,f"insta/card_out/{SPEC['key']}")
 mkdir_p=__import__('os').makedirs('insta/card_out',exist_ok=True)
 run('light')
