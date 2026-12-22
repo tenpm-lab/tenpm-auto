@@ -64,8 +64,10 @@ def daily_note():
         rk = rank_top(items, 50)
         top = sorted(rk, key=lambda i: rk[i]) if isinstance(rk, dict) else list(rk)
         miss = lambda n: sum(1 for i in top[:n] if not any(is_tall(v) for v in (rel.get(i) or {}).get("v", [])))
+        zero = lambda n: sum(1 for i in top[:n] if not (rel.get(i) or {}).get("v"))
         msg = (f"어제 영상 붙은 말 {PREV.get('got', 0)}개 · 한도 {PREV.get('used', 0):,}/{CAP:,}\n"
-               f"아직 세로 영상 없는 말: TOP10 중 {miss(10)}개 · TOP50 중 {miss(50)}개 · TOP100 중 {miss(100)}개")
+               f"아직 세로 영상 없는 말: TOP10 중 {miss(10)}개 · TOP50 중 {miss(50)}개 · TOP100 중 {miss(100)}개\n"
+               f"영상이 하나도 없는 말(12/22~): TOP10 중 {zero(10)}개 · TOP50 중 {zero(50)}개 · 전체 {sum(1 for i in items if not (rel.get(i['id']) or {}).get('v'))}개")
         req = urllib.request.Request("https://ntfy.sh/" + topic, data=msg.encode("utf-8"),
                                      headers={"Title": "뚜둥 영상 하루 정리".encode("utf-8").decode("latin-1"), "Tags": "movie_camera"})
         urllib.request.urlopen(req, timeout=15)
@@ -170,6 +172,67 @@ def fits(it, name, title):
     return any(w in t for w in cw if w not in keys)
 
 
+GENERIC = set("유행 챌린지 팝업 밈 뜻 열풍 트렌드 신상 신제품 협업 콜라보 굿즈 역주행 논란 화제 인기 시즌 이벤트 전시 오픈런 소비 후기 리뷰 모음 귀환".split())
+
+
+def clean_q(it):
+    """12/22 따옴표·괄호·'역주행' 같은 꼬리를 뺀 검색어 (예: 리센느 'LOVE ATTACK' 역주행 → 리센느 LOVE ATTACK)"""
+    n = re.sub(r"\(.*?\)", " ", it["name"])
+    n = re.sub(r"[○'‘’\"“”]+", " ", n)
+    n = re.sub(r"\s*역주행\s*$", "", n.strip())
+    return re.sub(r"\s+", " ", n).strip()
+
+
+def core_tokens(it):
+    n = re.sub(r"\(.*?\)", " ", it["name"])
+    n = re.sub(r"[○'‘’\"“”·/→×:,.!?~\[\]]+", " ", n)
+    toks = [norm(t) for t in n.split() if len(norm(t)) >= 2]
+    keep = [t for t in toks if t not in GENERIC]
+    return list(dict.fromkeys(keep or toks))
+
+
+def fits_loose(it, name, title):
+    """12/22 사장님 "관련 영상이 0개인건 말이 안돼" → 이름 통째가 제목에 없어도, 이름의 핵심 낱말이 (60% 이상) 제목에 있으면 맞는 영상으로 봄.
+    흔한 낱말과 겹치는 짧은 이름·amb 표시 말은 예전 엄격한 규칙(fits)만 씀."""
+    if it.get("amb") or len(norm(name)) <= 2:
+        return fits(it, name, title)
+    t = norm(title)
+    n = re.sub(r"\(.*?\)", " ", it["name"])
+    alts = [norm(x) for x in re.split(r"\s*[·/]\s*", re.sub(r"[○'‘’\"“”]+", " ", n)) if len(norm(x)) >= 2]
+    keys = alts + [norm(x) for x in (it.get("aka") or []) if len(norm(x)) >= 2]
+    if any(k in t for k in keys):
+        return True
+    toks = core_tokens(it)
+    if not toks:
+        return False
+    hit = sum(1 for w in toks if w in t)
+    need = 1 if len(toks) == 1 else min(len(toks), max(2, -(-len(toks) * 6 // 10)))
+    return hit >= need
+
+
+def find_videos(it, name, q0, lvl):
+    """한 말의 영상을 단계별로 찾음(검색 1번 = 100점).
+    0 = 예전 방식(4분 미만, 이름이 제목에 통째로) · 1 = 따옴표·괄호 뺀 이름 + 느슨한 맞춤(영어 제목도)
+    2 = 4~20분 영상까지(가로 영상이라도) · 3 = 길이 상관없이(30분 이하) 핵심 낱말만으로"""
+    cq = clean_q(it)
+    if lvl == 0:
+        q, dur = q0, "short"
+    elif lvl == 1:
+        q, dur = cq, "short"
+    elif lvl == 2:
+        q, dur = cq, "medium"
+    else:
+        q, dur = " ".join(core_tokens(it)[:3]) or cq, "any"
+    r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
+            safeSearch="strict", videoEmbeddable="true", videoDuration=dur, maxResults=8)
+    ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
+    st = stats([i for i in ids if i]) if any(ids) else {}
+    if lvl == 0:
+        return [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
+    return [v for v in st.values() if v["ok"] and not SH_BAN.search(v["t"]) and (lvl < 3 or 0 < v["s"] <= 1800)
+            and fits_loose(it, name, v["t"])]
+
+
 def is_tall(x):
     """세로 영상인지: 유튜브 화면 비율(o)로, 모르면 1분 이하만 세로로 봄"""
     return x.get("o") == "v" if x.get("o") else 0 < (x.get("s") or 0) <= 60
@@ -216,14 +279,20 @@ def related():
     wiped = lambda i: (rel.get(i["id"]) or {}).get("at") == "2000-01-01"
     # 세로 영상이 아직 없고 세로 기준으로 다시 찾지 않은 말(e<3)도 다시 찾음 — 있는 영상은 그대로 둔 채
     needv = lambda i: i["id"] in rel and (rel[i["id"]].get("e") or 0) < 3 and not any(is_tall(v) for v in rel[i["id"]].get("v") or [])
-    todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old or needv(i)]
+    # 12/22 사장님 "항목별로 열었을 때 무조건 영상이 하나는 있어야" → 영상이 하나도 없는 말(검색은 했는데 0개)은 3일 기다리지 않고
+    # 검색 방법을 한 단계씩 바꿔 가며(find_videos 0→3) 계속 다시 찾음. 다 해도 없으면 q=3 으로 표시하고 29일 뒤 새로
+    empty = lambda i: i["id"] in rel and not rel[i["id"]].get("v") and (rel[i["id"]].get("q") or 0) < 3 and rel[i["id"]].get("at", "") != "2000-01-01"
+    todo = [i for i in d if i["id"] not in rel or rel[i["id"]].get("at", "") < old or needv(i) or empty(i)]
     hasv = lambda i: bool((rel.get(i["id"]) or {}).get("v"))
     top = rank_top(d)
     # 순위 쇼츠 TOP 50 안에서 세로 영상 없는 말이 맨 먼저(순위 높은 것부터)
     tneed = lambda i: i["id"] in top and not any(is_tall(v) for v in (rel.get(i["id"]) or {}).get("v") or [])
-    todo = [i for i in todo if not (tneed(i) and i["id"] in rel and (rel[i["id"]].get("e") or 0) >= 3 and rel[i["id"]].get("at", "") >= (NOW - timedelta(days=3)).strftime("%Y-%m-%d"))] + \
-           [i for i in d if tneed(i) and i not in todo and (rel.get(i["id"]) or {}).get("at", "") < (NOW - timedelta(days=3)).strftime("%Y-%m-%d")]
-    todo.sort(key=lambda i: (not tneed(i), top.get(i["id"], 999) if tneed(i) else 0, not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
+    lock = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
+    todo = [i for i in todo if not (tneed(i) and hasv(i) and (rel[i["id"]].get("e") or 0) >= 3 and rel[i["id"]].get("at", "") >= lock)] + \
+           [i for i in d if tneed(i) and i not in todo and (rel.get(i["id"]) or {}).get("at", "") < lock]
+    # 맨 먼저: 순위권인데 영상이 하나도 없는 말 → 그다음 순위권인데 세로만 없는 말 → 나머지
+    prio = lambda i: 0 if (i["id"] in top and not hasv(i)) else (1 if tneed(i) else 2)
+    todo.sort(key=lambda i: (prio(i), top.get(i["id"], 999) if i["id"] in top else 0, not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
     for it in todo[:RELN]:
@@ -236,22 +305,40 @@ def related():
             q = name
         else:   # 짧은 이름: 괄호 속 설명(온라인 절)이나 '밈·챌린지'를 붙여 찾음
             q = name + " " + (paren or ("챌린지" if "챌린지" in it["name"] else ("뜻" if it.get("cat") == "말" else "밈")))
-        try:
-            r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
-                    safeSearch="strict", videoEmbeddable="true", videoDuration="short", maxResults=8)
-        except urllib.error.HTTPError as e:
-            print("관련 영상 검색 멈춤", e.code)
+        cur = rel.get(it["id"]) or {}
+        stale = cur.get("at", "") < old
+        # 시작 단계: 영상이 하나도 없으면 지난번 다음 단계부터, 세로만 없는 순위권 말은 1단계(영어 제목·'쇼츠' 포함)부터, 아니면 0단계
+        if cur and not cur.get("v") and not stale and cur.get("at") != "2000-01-01":
+            start = min(3, (cur.get("q") or 0) + 1)
+        elif tneed(it) and hasv(it) and (cur.get("q") or 0) < 1:
+            start = 1
+        else:
+            start = 0
+        # 순위 TOP20 에 영상이 하나도 없는 말은 한 번에 끝 단계까지 내려가며 찾음(열자마자 빈 칸이 없게). 나머지는 한 번에 한 단계
+        last = 3 if (it["id"] in top and top[it["id"]] < 20 and not hasv(it)) else start
+        good, lvl, stop = [], start, False
+        for lvl in range(start, last + 1):
+            if Q.get("used", 0) + 100 > CAP - reserve:
+                print("오늘 유튜브 한도 다 씀", Q)
+                stop = True
+                break
+            try:
+                good = find_videos(it, name, q, lvl)
+            except urllib.error.HTTPError as e:
+                print("관련 영상 검색 멈춤", e.code)
+                stop = True
+                break
+            if good:
+                break
+        if stop and not good:
             break
-        ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
-        st = stats([i for i in ids if i]) if any(ids) else {}
-        # 12/16 사장님 "분수보다 오히려 세로영상 기준으로 잡는게 맞을거 같은데?", "영상을 받아오기 전까진 있는거로라도 써야되지않겠어?"
-        # → 길이 대신 세로 영상을 앞에, 예전 영상은 버리지 않고 뒤에 붙여 둠(세로를 못 찾으면 있는 걸로 보여줌)
-        good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and fits(it, name, v["t"])]
-        old_v = (rel.get(it["id"]) or {}).get("v") or []
+        old_v = cur.get("v") or []
         seen_ids = {v["v"] for v in good}
         allv = [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good] + [v for v in old_v if v["v"] not in seen_ids]
         allv.sort(key=lambda v: (not is_tall(v), -(v.get("n") or 0)))
-        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 3, "v": allv[:6]}
+        if lvl:
+            print(f"  {it['name'][:24]} → {lvl}단계에서 영상 {len(good)}개")
+        rel[it["id"]] = {"at": NOW.strftime("%Y-%m-%d"), "e": 3, "q": lvl, "v": allv[:6]}
         done += 1
         if any(is_tall(v) for v in allv[:6]):
             Q["got"] = Q.get("got", 0) + 1
