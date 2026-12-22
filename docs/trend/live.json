@@ -440,7 +440,7 @@
   {
    "kw": "국내총생산",
    "first": "01:46",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -468,7 +468,7 @@
   {
    "kw": "일본 지진",
    "first": "01:46",
-   "last": "06:46",
+   "last": "06:49",
    "best": 2,
    "news": [
     {
@@ -580,7 +580,7 @@
   {
    "kw": "푸바오",
    "first": "03:46",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -664,7 +664,7 @@
   {
    "kw": "서영교",
    "first": "05:01",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -692,7 +692,7 @@
   {
    "kw": "정청래",
    "first": "05:31",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -720,7 +720,7 @@
   {
    "kw": "황성빈",
    "first": "06:02",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -748,7 +748,7 @@
   {
    "kw": "중앙일보",
    "first": "06:16",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -776,7 +776,7 @@
   {
    "kw": "인테르 대 라치오",
    "first": "06:16",
-   "last": "06:46",
+   "last": "06:49",
    "best": 2,
    "news": [
     {
@@ -804,7 +804,7 @@
   {
    "kw": "스페이스x 주가",
    "first": "06:31",
-   "last": "06:46",
+   "last": "06:49",
    "best": 1,
    "news": [
     {
@@ -18345,35 +18345,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMzLojFtlqsABhjrYIEBCodJSDY4hvcVYQSWDau7AwkHy8eBwS3FULx9Ca3S0"
   },
-  "서영교": {
-   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
-   "topic": "서영교 조희대 탄핵 비판",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly hall"
-   },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
-   "story": "서영교 국회 탄핵소추단장이 기자간담회를 열었어요. 김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요. 헌법재판소는 초유의 대법원장 탄핵 심판 쟁점 검토에 들어갔어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
-    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
-    "by": "ScareCriterion12",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
-  },
   "황성빈": {
    "why": "윤동희와 함께 롯데 외야수 주전 경쟁이 치열해질 거래요.",
    "topic": "황성빈 롯데 외야수 경쟁",
@@ -18402,35 +18373,6 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
    }
-  },
-  "푸바오": {
-   "why": "중국으로 돌아간 푸바오 동생들이 새로운 환경에 적응하고 식욕이 늘었대요.",
-   "topic": "푸바오 동생들 근황 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "giant panda eating bamboo"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222185500083_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222185500083",
-   "story": "한국에서 태어나 중국으로 돌아간 쌍둥이 판다 루이바오와 후이바오의 현지 적응 영상이 공개됐어요. 귀국 일주일 만에 경계심이 줄고 식욕이 늘어난 모습이 담겼대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
-    "s": "https://api.openverse.org/v1/images/73fd3af5-e6c4-41f6-ab52-3e8f42af09cb/thumb/?format=json",
-    "by": "KQuhen",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192645977"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
   },
   "스페이스x 주가": {
    "why": "일론 머스크가 성탄 선물로 미국 아동들에게 스페이스X 주식을 쐈대요.",
@@ -18463,34 +18405,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
   },
-  "중앙일보": {
-   "why": "중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾는데요.",
-   "topic": "중앙일보 신입사원 채용",
+  "국내총생산": {
+   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
+   "topic": "일본 1인당 GDP 한국 추월",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "newspaper office building"
+    "q": "economic chart growth"
    },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/21/744f2687-81f1-4505-9dfd-904e85e8a20d.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261220120038282",
-   "story": "공정거래위원회가 22일 다우키움그룹과 CJ그룹의 중앙일보 인수를 최종 승인했어요. 공정위는 이번 인수에 경쟁 제한성이 없다고 판단해 심사관 전결로 승인했어요. 다우-CJ 컨소시엄은 23일 5200억원의 투자금을 납입할 예정이에요.",
+   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612222243001",
+   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
-    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
-    "by": "born1945",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
+    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
+    "by": "GiovanniMartin16",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
   },
   "정청래": {
    "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
@@ -18521,35 +18463,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
   },
-  "국내총생산": {
-   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
-   "topic": "일본 1인당 GDP 한국 추월",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "economic chart growth"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612222243001",
-   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
-    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
-    "by": "GiovanniMartin16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
-  },
   "일본 지진": {
    "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
    "topic": "일본 홋카이도 규모 7.2 지진",
@@ -18579,6 +18492,64 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
   },
+  "푸바오": {
+   "why": "중국으로 돌아간 푸바오 동생들이 새로운 환경에 적응하고 식욕이 늘었대요.",
+   "topic": "푸바오 동생들 근황 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "giant panda eating bamboo"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222185500083_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222185500083",
+   "story": "한국에서 태어나 중국으로 돌아간 쌍둥이 판다 루이바오와 후이바오의 현지 적응 영상이 공개됐어요. 귀국 일주일 만에 경계심이 줄고 식욕이 늘어난 모습이 담겼대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
+    "s": "https://api.openverse.org/v1/images/73fd3af5-e6c4-41f6-ab52-3e8f42af09cb/thumb/?format=json",
+    "by": "KQuhen",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192645977"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
+  },
+  "중앙일보": {
+   "why": "중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾는데요.",
+   "topic": "중앙일보 신입사원 채용",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "newspaper office building"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/21/744f2687-81f1-4505-9dfd-904e85e8a20d.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261220120038282",
+   "story": "공정거래위원회가 22일 다우키움그룹과 CJ그룹의 중앙일보 인수를 최종 승인했어요. 공정위는 이번 인수에 경쟁 제한성이 없다고 판단해 심사관 전결로 승인했어요. 다우-CJ 컨소시엄은 23일 5200억원의 투자금을 납입할 예정이에요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
+    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
+    "by": "born1945",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs"
+  },
   "인테르 대 라치오": {
    "why": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌한대요.",
    "topic": "인테르 라치오 수페르코파",
@@ -18607,6 +18578,35 @@
     "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm7facxHPUIp5Hbala2dM4LAjEXZOHZckYpeKS7qUp7mMfFex-dn7O4PTKLCo"
+  },
+  "서영교": {
+   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
+   "topic": "서영교 조희대 탄핵 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly hall"
+   },
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
+   "story": "서영교 국회 탄핵소추단장이 기자간담회를 열었어요. 김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요. 헌법재판소는 초유의 대법원장 탄핵 심판 쟁점 검토에 들어갔어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
+    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
+    "by": "ScareCriterion12",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
   }
  },
  "recent": [
@@ -23233,7 +23233,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC2KX0vFos7Dnn1Q_eVjbf-ck9DoBdSz0mpHgXkAzbkvl08PbyefkXelZovJM"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "사회",
    "sec2": []
   },
@@ -28290,7 +28290,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "경제",
    "sec2": []
   },
@@ -28316,7 +28316,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTLACLsEBd2iEL02wNc44XGxNljU7gMpnc_1FFB54z2AqymeeOMCUBaEr0Fo0"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "사회",
    "sec2": []
   },
@@ -28420,7 +28420,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRX0p-OvH1ouL19o7z3UPh2i2VdFOtGpTT1uisV8x-Ow5_Ok_2FvGkb5X6AG4"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "생활",
    "sec2": []
   },
@@ -28498,7 +28498,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "정치",
    "sec2": []
   },
@@ -28524,7 +28524,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwHdJoG4E128GJGDHM7ctuwEMnj1vQNj7TL04z_Q_igWZ7znSJZugNIEQI5Tg"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "정치",
    "sec2": []
   },
@@ -28550,7 +28550,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Af4K_8w9fBYZhIqmm43U_BOHpg5GE3Ym5A4jNtzk777PF6d8IKkWLm7eYmc"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28576,7 +28576,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmEA7w-0deyooGMy_afJM05nU-AKw3-SazRG5fi9atc6h3zkl6rHbFMLsUH8Y"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28602,7 +28602,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhjRtieZJaENSup5Y1ZMhyrupRS4RQp_Wkttiuax-esADUlI36RL-RjPDkdcQ"
     }
    ],
-   "at": "2026-12-23 06:46",
+   "at": "2026-12-23 06:49",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28612,7 +28612,7 @@
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 06:46",
+ "updated": "2026-12-23 06:49",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
