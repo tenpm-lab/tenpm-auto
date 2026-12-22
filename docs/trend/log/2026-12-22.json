@@ -983,7 +983,7 @@
 "kw": "여자 야구",
 "best": 1,
 "first": "16:32",
-"last": "17:31",
+"last": "17:43",
 "sec": "스포츠",
 "why": "여성 야구팬들이 KBO 심판학교에 다시 찾아온 이유를 보도했대요.",
 "ev": "",
@@ -1008,7 +1008,7 @@
 "kw": "이승환",
 "best": 1,
 "first": "16:46",
-"last": "17:31",
+"last": "17:43",
 "sec": "사회",
 "why": "가수 이승환이 자신을 조롱한 윤서인 상대로 낸 손해배상 소송 1심에서 패소했대요.",
 "ev": "",
@@ -1039,7 +1039,7 @@
 "kw": "퇴직",
 "best": 1,
 "first": "17:17",
-"last": "17:31",
+"last": "17:43",
 "sec": "경제",
 "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
 "ev": "",
@@ -1047,16 +1047,10 @@
 "story": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요. 상반기 DB에서 DC로 전환한 사람이 34만명을 넘었어요. 기업들은 희망퇴직으로 조기 대응에 나섰어요.",
 "news": [
 {
-"t": "퇴직연금 1억 '삼전닉스 몰빵' 했다가…40대 직장인 눈물 [머니팁]",
-"u": "https://www.hankyung.com/article/202612224900v",
-"s": "한국경제",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
-},
-{
-"t": "DC형 퇴직연금, 괜찮으세요? 상반기 전환 34만명 ‘울상’",
-"u": "https://www.kmib.co.kr/article/20261221502098",
-"s": "국민일보",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQS9lx1nhC0oiCuM_OmqhRCpGAVjd0HEe2A2Y96MtgiMB7qkM5C6tTo32zDnyY"
+"t": "신한은행, '신한 슈퍼SOL' 퇴직연금 로보어드바이저 일임서비스",
+"u": "https://www.yna.co.kr/view/AKR20261221060800002",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTpa46iSKH5jMPlXy6kCRKA5YfwEBwIMAmZABpWAQ0oUACaBPswveOCztcWkkM"
 }
 ]
 },
@@ -1064,7 +1058,7 @@
 "kw": "은마아파트",
 "best": 1,
 "first": "17:31",
-"last": "17:31",
+"last": "17:43",
 "sec": "경제",
 "why": "강남구에서 은마아파트 이주 기간을 10개월로 정해 대규모 재건축 수요를 분산시킨대요.",
 "ev": "",
@@ -1076,6 +1070,37 @@
 "u": "https://news.dlive.kr/news/articleView.html?idxno=30023",
 "s": "딜라이브뉴스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa3OlF1VOr-FYZDRtJZARVBv3xEdiMsPNRqTxb6mVKvaEww26GJmf6dU7P3zo"
+}
+]
+},
+{
+"kw": "크릭앤리버엔터테인먼트",
+"best": 1,
+"first": "17:43",
+"last": "17:43",
+"sec": "IT",
+"why": "해킹으로 비밀번호와 주민번호 등이 털렸대요.",
+"ev": "",
+"topic": "크릭앤리버엔터 개인정보 유출",
+"story": "방송·콘텐츠 인력 파견 업체 크릭앤리버엔터테인먼트에서 개인정보가 유출됐대요. 해외 IP 주소를 통한 불법 접근으로 이름과 비밀번호, 주민등록번호 등이 털렸어요. 비밀번호와 주민번호는 암호화되지 않은 상태였대요.",
+"news": [
+{
+"t": "크릭앤리버엔터테인먼트 해킹…비밀번호·주민번호 암호화도 안 됐다",
+"u": "https://www.itdaily.kr/news/articleView.html?idxno=243838",
+"s": "아이티데일리",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe61MClSK6D5IIqYFqp0i3ud5zoMQnOiUxJ_AfH8IP_rrCWvAB0Y6x_EVKsNs"
+},
+{
+"t": "크릭앤리버엔터테인먼트, 해킹으로 구인구직 개인정보 유출",
+"u": "http://www.newskr.kr/news/articleView.html?idxno=109109",
+"s": "센트럴경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGgolJrxegwFtgeyBWCmGALTIi-N_xCrtQ8-98g9RUFmQlWySh4IU8YAfAUbQ"
+},
+{
+"t": "[단독] “내 구인구직 정보 어쩌지?” 크릭앤리버엔터테인먼트, 이름·아이디·비밀번호·주민번호 다 털렸다",
+"u": "https://www.econovill.com/news/articleView.html?idxno=761753",
+"s": "ER 이코노믹리뷰",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR92sJOlnTBuvPT2ZpgbUbG0JsmarzL2Zrjy5wkaRcmPDj6eDLFBrrasNE6lV0"
 }
 ]
 },
@@ -1800,7 +1825,7 @@
 "kw": "김혜성",
 "best": 2,
 "first": "17:17",
-"last": "17:31",
+"last": "17:43",
 "sec": "스포츠",
 "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
 "ev": "이적",
@@ -1809,8 +1834,40 @@
 "news": [
 {
 "t": "日 언론도 주목한 이정후·김하성·김혜성·송성문 복귀설…중남미는 빅리거 모시기 나섰는데 키움은 단호했다",
-"u": "https://www.chosun.com/sports/baseball/2026/12/22/G4YWMYTFMMYDMMZVGVSWGNTFGI/",
-"s": "조선일보"
+"u": "https://www.mt.co.kr/sports/2026/12/22/202612221417779456O",
+"s": "머니투데이",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFNter1LIfsWHWRWhQiJ5jTJeCBVW_op4TuI6lUvWWb7KOyfld9Kn1uUsN0v8"
+}
+]
+},
+{
+"kw": "빗썸",
+"best": 2,
+"first": "17:43",
+"last": "17:43",
+"sec": "경제",
+"why": "비트코인과 업비트 등 가상자산 시장 소식이 전해졌대요.",
+"ev": "",
+"topic": "빗썸 관련 가상자산 소식",
+"story": "비트코인과 이더리움 등 주요 코인이 1%대 올랐대요. 업비트 등 거래소에서는 일부 알트코인이 급등세를 보였어요. 빗썸나눔은 난방 취약계층에 연탄을 지원하기도 했대요.",
+"news": [
+{
+"t": "버블맵스(BMT), 약세장 속 업비트 18% 급등…AI 결제 도입·밈코인 폭로 화제",
+"u": "https://www.jemin.com/news/articleView.html?idxno=854246",
+"s": "제민일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0yFMsB4GzvRRQqOFiGS6cKgMneJWZ_sitDhh-AENH0-zmzLFuNcDJsAs_loA"
+},
+{
+"t": "비트코인(BTC) 1.59% 오른 6,204만4,000원…인터폴드(FOLD) 46.06% 급등",
+"u": "https://www.coinreaders.com/280426",
+"s": "코인리더스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN43Dphvk3CZ8UppRWn4eapn1Cv9djfWE7_oqwJY2kMzch-qzX4CEDbCQjsAs"
+},
+{
+"t": "디파이앱(HOME), 하루 만에 두 배…업비트 거래대금 1위",
+"u": "https://www.jemin.com/news/articleView.html?idxno=854125",
+"s": "제민일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4DvO6zvkXljnK1rge0pjrEfxySB5GayK3r35vZzdyX6xKvJbmHzPiY9a7cns"
 }
 ]
 },
@@ -2373,7 +2430,7 @@
 "kw": "삼성 엑시노스",
 "best": 4,
 "first": "16:46",
-"last": "17:31",
+"last": "17:43",
 "sec": "IT",
 "why": "삼성전자가 2세대 2나노 엑시노스 2700을 공식 공개했대요.",
 "ev": "",
@@ -2387,10 +2444,10 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcmmEJrlYXJ63KV0GNHIl8czPx6FdKdkieucgzajYzRk30BPetb-XI9gJgh10"
 },
 {
-"t": "갤럭시S28 엑시노스 전환에 힘 실리나…차세대 스냅드래곤 메모리 성능 후퇴설",
-"u": "https://kbench.com/?q=node/284342",
-"s": "케이벤치",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiMgP0VLl0B_q50mBTKPlB_n_eNB52HQ8gtQt-wI-FRhF9oagKiuEo2sKsVnQ"
+"t": "삼성전자 차세대 AP '엑시노스2700' 공개, 이전 모델보다 CPU 성능 19% 향상",
+"u": "https://www.businesspost.co.kr/BP?command=article_view&num=455106",
+"s": "비즈니스포스트",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qQlSf8lLj7dlBlcXFpoCT-xpFzmpHRFUQSjEIKO4FDDIh1G342rhs5m_5NM"
 }
 ]
 },
@@ -2398,7 +2455,7 @@
 "kw": "디 에이치 반포 124",
 "best": 4,
 "first": "17:31",
-"last": "17:31",
+"last": "17:43",
 "sec": "경제",
 "why": "공공보행통로 지역권 설정 등이 걸림돌이 되어 분양 또 연기되었대요.",
 "ev": "",
