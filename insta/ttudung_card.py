@@ -11,9 +11,9 @@ SPEC=dict(key='enmix',word='엔믹스하다',
  chat=[("ㅋㅋ 너 방금 완전 엔믹스했다",False,'L'),("…뭐라고?",True,'R')],
  hint="힌트  노래 · 갑자기 · 분위기",
  mean=["갑자기 분위기를","확 바꾸는 것"],
- sub=("노래 중간에 전혀 다른 곡처럼 바뀌는","아이돌 엔믹스 스타일에서 나온 말"),
- ex=["회의 중에 갑자기 엔믹스함ㅋㅋ","분위기가 한순간에 바뀌었어"],
- ad=["요즘 뜨는 말, 영상으로 쏙쏙","눌러서 바로 뜻 확인","실검 + 왜 떴는지까지"])
+ sub=("한 노래 안에서 곡이 확 바뀌듯","분위기가 갑자기 바뀔 때 써요"),
+ origin=(("노래 중간에 전혀 다른 곡처럼","확 바뀌는 아이돌 엔믹스 스타일"),("2026 신조어 테스트","1번 문제로도 나왔어요")),
+ ex=["회의 중에 갑자기 엔믹스함ㅋㅋ","분위기가 한순간에 바뀌었어"])
 T={'light':dict(BG=(255,255,255),FG=(20,20,28),ACC=(255,61,110),ON=(255,255,255),SUR=(255,255,255),LINE=(20,20,28),SH=(20,20,28),SUB=(110,110,120)),
    'dark':dict(BG=(16,16,24),FG=(255,255,255),ACC=(255,224,0),ON=(16,16,24),SUR=(34,34,48),LINE=(255,255,255),SH=None,SUB=(170,170,185))}
 def run(name):
@@ -41,27 +41,29 @@ def run(name):
         f=F(s);b=d.textbbox((0,0),t,font=f);w=b[2]-b[0]+90;h=b[3]-b[1]+50
         d.rounded_rectangle((W/2-w/2,y,W/2+w/2,y+h),radius=h/2,fill=c['ACC']);d.text((W/2-(b[2]-b[0])/2-b[0],y+25-b[1]),t,font=f,fill=c['ON']);return y+h
     def make(sp,out):
-        word,mean,ex=sp['word'],sp['mean'],sp['ex'];S=[]
-        im,d=new(1,5);y=ctext(d,sp['title'][0],88,300,c['FG']);y=ctext(d,sp['title'][1],88,y+24,c['ACC'])
+        word,mean,ex=sp['word'],sp['mean'],sp['ex'];S=[];N=6
+        im,d=new(1,N);y=ctext(d,sp['title'][0],88,300,c['FG']);y=ctext(d,sp['title'][1],88,y+24,c['ACC'])
         y+=90
         for t,acc,side in sp['chat']: y=bubble(d,t,y,side,acc,s=54)
         ctext(d,"넘기면 뜻이 나와요  →",46,1180,c['ACC'],R);S.append(im)
-        im,d=new(2,5);ctext(d,"이 말, 뭘까요?",72,330,c['FG'])
+        im,d=new(2,N);ctext(d,"이 말, 뭘까요?",72,330,c['FG'])
         box(d,(80,470,W-80,830),c['ACC'],60,s=0,o=0);cmid(d,word,min(210,int(860/len(word))),650,c['ON'])
         ctext(d,sp['hint'],52,950,c['FG'],R);ctext(d,"정답은 다음 장  →",46,1180,c['ACC'],R);S.append(im)
-        im,d=new(3,5);ctext(d,"정답",64,340,c['ACC']);ms=min(130,int(900/max(len(m) for m in mean)))
+        im,d=new(3,N);ctext(d,"정답",64,340,c['ACC']);ms=min(130,int(900/max(len(m) for m in mean)))
         y=ctext(d,mean[0],ms,470,c['FG']);ctext(d,mean[1],ms,y+40,c['ACC'])
         ctext(d,sp['sub'][0],46,880,c['SUB'],R);ctext(d,sp['sub'][1],46,955,c['SUB'],R);S.append(im)
-        im,d=new(4,5);ctext(d,"이렇게 쓰면 돼요",64,330,c['ACC'])
+        im,d=new(4,N);ctext(d,"어디서 나온 말일까요?",64,300,c['ACC'])
+        box(d,(80,430,W-80,1010,),c['SUR'],60,o=12)
+        y=ctext(d,sp['origin'][0][0],58,500,c['FG'],R);y=ctext(d,sp['origin'][0][1],58,y+22,c['ACC'])
+        d.line((W/2-60,y+60,W/2+60,y+60),fill=c['SUB'],width=4)
+        y=ctext(d,sp['origin'][1][0],46,y+110,c['SUB'],R);ctext(d,sp['origin'][1][1],46,y+18,c['SUB'],R);S.append(im)
+        im,d=new(5,N);ctext(d,"이렇게 쓰면 돼요",64,330,c['ACC'])
         y=bubble(d,ex[0],470,'L');y=bubble(d,ex[1],y,'L');bubble(d,"아~ 그런 뜻이었어?",y+10,'R',True);S.append(im)
-        im,d=new(5,5)
-        box(d,(W/2-130,160,W/2+130,420),c['ACC'],70,s=0,o=0);cmid(d,"뚜둥",96,290,c['ON'])
-        y=ctext(d,"요즘 뭐 뜸?",96,490,c['FG']);ctext(d,"넘겨보면 앎",96,y+30,c['ACC'])
-        yy=770;fw=max(d.textbbox((0,0),t,font=F(50,R))[2] for t in sp['ad']);x0=(W-(fw+55))/2
-        for t in sp['ad']:
-            d.ellipse((x0,yy+16,x0+24,yy+40),fill=c['ACC']);d.text((x0+55,yy-2),t,font=F(50,R),fill=c['FG']);yy+=92
-        box(d,(190,1090,W-190,1220),c['ACC'],65,s=0,o=0);cmid(d,"ttudung.com",66,1155,c['ON'])
-        ctext(d,"프로필 링크에서 바로 가기",44,1260,c['SUB'],R);S.append(im)
+        im,d=new(6,N)
+        box(d,(W/2-160,200,W/2+160,520),c['ACC'],90,s=0,o=0);cmid(d,"뚜둥",120,360,c['ON'])
+        y=ctext(d,"요즘 뭐 뜸?",110,610,c['FG']);ctext(d,"넘겨보면 앎",110,y+30,c['ACC'])
+        box(d,(110,980,W-110,1150),c['ACC'],85,s=0,o=0);cmid(d,"ttudung.com",84,1065,c['ON'])
+        ctext(d,"프로필 링크에서 바로 가기",46,1210,c['SUB'],R);S.append(im)
         for i,im in enumerate(S,1):im.save(f"{out}_{i}.png")
         ims=[im.resize((360,450)) for im in S]
         sh=Image.new('RGB',(1080,900),(235,235,235));[sh.paste(im,((i%3)*360,(i//3)*450)) for i,im in enumerate(ims)];sh.save(f"{out}_sheet.png")
