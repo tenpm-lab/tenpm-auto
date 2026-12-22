@@ -4,7 +4,7 @@
   {
    "kw": "hlb이노베이션",
    "first": "00:01",
-   "last": "01:30",
+   "last": "01:31",
    "best": 1,
    "news": [
     {
@@ -34,7 +34,7 @@
   {
    "kw": "송지효",
    "first": "00:01",
-   "last": "01:30",
+   "last": "01:31",
    "best": 2,
    "news": [
     {
@@ -238,7 +238,7 @@
   {
    "kw": "자동차",
    "first": "00:17",
-   "last": "01:30",
+   "last": "01:31",
    "best": 1,
    "news": [
     {
@@ -266,7 +266,7 @@
   {
    "kw": "지휘관",
    "first": "00:17",
-   "last": "01:30",
+   "last": "01:31",
    "best": 2,
    "news": [
     {
@@ -296,7 +296,7 @@
   {
    "kw": "이차 전지",
    "first": "00:31",
-   "last": "01:30",
+   "last": "01:31",
    "best": 1,
    "news": [
     {
@@ -326,7 +326,7 @@
   {
    "kw": "강원랜드",
    "first": "00:31",
-   "last": "01:30",
+   "last": "01:31",
    "best": 2,
    "news": [
     {
@@ -356,7 +356,7 @@
   {
    "kw": "두번째 시그널",
    "first": "00:46",
-   "last": "01:30",
+   "last": "01:31",
    "best": 1,
    "news": [
     {
@@ -384,7 +384,7 @@
   {
    "kw": "서천 지진",
    "first": "01:01",
-   "last": "01:30",
+   "last": "01:31",
    "best": 1,
    "news": [
     {
@@ -412,7 +412,7 @@
   {
    "kw": "재난문자",
    "first": "01:01",
-   "last": "01:30",
+   "last": "01:31",
    "best": 2,
    "news": [
     {
@@ -17963,37 +17963,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwA7ASp_dKHwRFArHWAaspKAq7b-PtYyccnurUBwG1rekG8pNDk0uG--KV6Mo"
   },
-  "지휘관": {
-   "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
-   "topic": "이라크 차량 피격 대원 사망",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military convoy attack"
-   },
-   "img": "https://www.chosun.com/resizer/v2/TKGCZMCCVZEHJAETIK66S5BENQ.png?auth=ae3656e83fd03ffc86605f74331df73a6deec956079d66da868f9b6dac8695c6&width=1111&height=583&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
-   "story": "이라크 남부에서 발생한 차량 피격과 화재로 친이란 민병대 지휘관을 포함해 4명이 숨졌어요. 이란은 이번 사건의 배후로 미국을 지목하며 보복을 예고했어요. 미군은 21일 이라크에서 이란 측을 겨냥한 공습을 단행했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7119/7866220846_04a8461bbc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cc13727a-13a1-44a4-82bc-0d5925b626b2/thumb/?format=json",
-    "by": "archer10 (Dennis)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/22490717@N02/7866220846"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
-  },
   "hlb이노베이션": {
    "why": "치료제 개발이 순항 중이며 완전관해 기대감으로 목표가가 올랐대요.",
    "topic": "HLB이노베이션 치료제 호조",
@@ -18054,36 +18023,36 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
   },
-  "강원랜드": {
-   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
-   "topic": "강원랜드 오사카 유출",
+  "지휘관": {
+   "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
+   "topic": "이라크 차량 피격 대원 사망",
    "tag": "",
    "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
+   "ev": "",
+   "sec": "사회",
    "sec2": [
-    "사회"
+    "정치"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "casino slot machine"
+    "q": "military convoy attack"
    },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
-   "story": "일본 오사카에 복합리조트가 개장하면 강원랜드 고객이 연간 44만명 이탈하고 1조원 이상이 유출될 수 있대요. 김도균 강원랜드 대표는 국내 카지노 산업을 국가 전략산업으로 육성해야 한다고 강조했어요.",
+   "img": "https://www.chosun.com/resizer/v2/TKGCZMCCVZEHJAETIK66S5BENQ.png?auth=ae3656e83fd03ffc86605f74331df73a6deec956079d66da868f9b6dac8695c6&width=1111&height=583&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
+   "story": "이라크 남부에서 발생한 차량 피격과 화재로 친이란 민병대 지휘관을 포함해 4명이 숨졌어요. 이란은 이번 사건의 배후로 미국을 지목하며 보복을 예고했어요. 미군은 21일 이라크에서 이란 측을 겨냥한 공습을 단행했어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
-    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
-    "by": "huminbde",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
+    "u": "https://live.staticflickr.com/7119/7866220846_04a8461bbc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cc13727a-13a1-44a4-82bc-0d5925b626b2/thumb/?format=json",
+    "by": "archer10 (Dennis)",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/22490717@N02/7866220846"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
   },
   "이차 전지": {
    "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
@@ -18116,35 +18085,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
   },
-  "서천 지진": {
-   "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
-   "topic": "서천 규모 3.6 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "seismograph earthquake monitoring"
-   },
-   "img": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
-   "imgs": "파이낸셜뉴스",
-   "imgu": "https://www.fnnews.com/news/202612230000137192",
-   "story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
-  },
   "재난문자": {
    "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
    "topic": "포천 의류창고 화재",
@@ -18173,35 +18113,6 @@
     "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
-  },
-  "두번째 시그널": {
-   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
-   "topic": "두번째 시그널 김혜수 흔적",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tv drama script"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
   },
   "송지효": {
    "why": "송지효에게 9억 원을 안 준 전 대표가 고액 상습체납자에 올랐대요.",
@@ -18233,6 +18144,95 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=49611338"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAQ68CjB02qN4reDC8puoj0y3utV6GPQAehtNaZUD4lXduLfTTnUUE3XX_58"
+  },
+  "강원랜드": {
+   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
+   "topic": "강원랜드 오사카 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "casino slot machine"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
+   "story": "일본 오사카에 복합리조트가 개장하면 강원랜드 고객이 연간 44만명 이탈하고 1조원 이상이 유출될 수 있대요. 김도균 강원랜드 대표는 국내 카지노 산업을 국가 전략산업으로 육성해야 한다고 강조했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
+    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
+    "by": "huminbde",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
+  },
+  "두번째 시그널": {
+   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
+   "topic": "두번째 시그널 김혜수 흔적",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama script"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+  },
+  "서천 지진": {
+   "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
+   "topic": "서천 규모 3.6 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismograph earthquake monitoring"
+   },
+   "img": "https://image.fnnews.com/resource/media/image/2025/07/17/202507171045541058_e.jpg",
+   "imgs": "파이낸셜뉴스",
+   "imgu": "https://www.fnnews.com/news/202612230000137192",
+   "story": "22일 오후 11시 58분쯤 충남 서천군 동쪽 9㎞ 지역에서 지진이 발생했어요. 기상청은 당초 규모 4.2로 추정했던 지진 속보를 규모 3.6으로 하향 조정했어요. 이번 지진은 올해 한반도 최대 규모이며 현재까지 인명 및 재산 피해는 없대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
   }
  },
  "recent": [
@@ -27976,7 +27976,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJwH7im8ptNFRZ2eCU8Uh1VRLU-stxoIRYYTqcxtBiY_wHKxNN_IUJcQFCYWU"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -28030,7 +28030,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoC7mfP3X43MlLZboklEKG79fCotccfaXgri9I4OHhPVyspeXnesvt7F_Wvoo"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28058,7 +28058,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLpRgxeHhnqFrvtgpkUkwkQuNLWMvdRdLxPTCEZM31iQJX7TCF39HMlkTxlDQ"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28084,7 +28084,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2rAr6jL968THVDIF2D_7EWKfyDHygi8-xgIVCI8UdSWDfCzkTnEc3-b_unVo"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28112,7 +28112,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28140,7 +28140,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZAuSspguBUMWsXGamPkBrRA99I-8ej_8AXvXopYOSRrqsGDC5Fk95JgkaIJU"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28168,7 +28168,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28194,7 +28194,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT50xru5JqE9NrE8Mw6SHMMUWmRQPxdOtn7JWbQTMxiJ-s2bHyOTm3Uup2MxNo"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28220,7 +28220,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "at": "2026-12-23 01:30",
+   "at": "2026-12-23 01:31",
    "sec": "사회",
    "sec2": []
   }
@@ -28228,7 +28228,7 @@
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 01:30",
+ "updated": "2026-12-23 01:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
