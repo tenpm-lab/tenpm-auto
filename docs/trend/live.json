@@ -890,7 +890,7 @@
   {
    "kw": "추미애",
    "first": "08:01",
-   "last": "08:01",
+   "last": "08:16",
    "best": 1,
    "news": [
     {
@@ -918,7 +918,7 @@
   {
    "kw": "디지털타임스",
    "first": "08:01",
-   "last": "08:01",
+   "last": "08:16",
    "best": 2,
    "news": [
     {
@@ -972,96 +972,179 @@
    ],
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "오픈ai",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+     "u": "https://www.mk.co.kr/news/world/12240736",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7UyPqU4cBIv6dbuitN54dUau8Dq9eAn7JELaYd-F_wZw9hWdk71SQqaT-wzE"
+    },
+    {
+     "t": "차세대 게임 개발",
+     "u": "https://openai.com/ko-KR/index/next-generation-game-development/",
+     "s": "OpenAI",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDhEnA5Ap9M430ENm1Sc2KJ1KuyadWqAeJ2Y-wiDHl8MJD-Y3P8lqufbM-mmI"
+    },
+    {
+     "t": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTI2e8624cqfTqEw1XF2NEBLFpfke-DleHxtIkziTwL3hBRhN6jWoagiAGRkkk"
+    }
+   ],
+   "sec": "IT",
+   "sec2": []
+  },
+  {
+   "kw": "환태평양 조산대",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "u": "https://www.khan.co.kr/article/202612211501011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+    },
+    {
+     "t": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+     "u": "https://www.mk.co.kr/news/world/12240835",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSNtt53w1Btn8wJiKp_r2inuYk8mmMqzNmf6D5pVZOB6d4GXdNco6vWcOmPlc"
+    },
+    {
+     "t": "홋카이도 앞바다 규모 7.4 지진…‘후발 지진 주의 정보’ 세 번째 발표 [현장영상]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744216",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDrUk18kLTj5JLmHlsx9HCKNEaQU6u3PEhsrsCEvyu4zG75RbJWIaAqNmZua0"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "나스닥 100",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRQXVEkyb8XB8WnoIoggmwSDQfj13ipdY3pSt4szz4wKLt3EHalqbVtQM2XQw"
+    },
+    {
+     "t": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04136086645681144",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR49M5a-VO9aa1l2CBuTJ2hpYRn8R0YMfYxZ-isD5vRMvMb82D56ggHm8ny9sA"
+    },
+    {
+     "t": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+     "u": "https://stock.mk.co.kr/news/view/1220763",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTUucjqSZdo_FlgSu6z8N954IcE3moBLOVNwlTyeg9nFnGH4hDq_CLFjrARuc"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "한국은행",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 4,
+   "news": [
+    {
+     "t": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
+     "u": "https://www.yna.co.kr/view/AKR20261222168000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2BJXxvMgB8B8ikUuwcOQheyGL877vsgk8tGqWimlvkqoPjNnZaWG_5DFC4No"
+    },
+    {
+     "t": "한은 노조 '지방이전 내로남불' 비판에 반박‥\"말꼬리 잡기\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10002314_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5mVJVTNjmxOM9EkGRVUHekg3FUh-7952oG7u7ASnVwflWOlNe8_3HbuBG3M"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 5,
+   "news": [
+    {
+     "t": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락",
+     "u": "https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpgf1N-2fGDgk6hE-13Pib7cORWM31Tl76l56nijCXA9W3shB7crlMpCrwhS4"
+    },
+    {
+     "t": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450905",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwxuVu1Ppig6a6z5tJj2r8L5peTaJ0Sd65u-6gfBDw6dZZUbQ34e-AcmzJgDU"
+    },
+    {
+     "t": "[글로벌 마켓시황] 5거래일 만에 '동반 하락'…11월 개인소비지출 가격지수 발표",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905598",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3_J_h2lcnsvf4SGChukGGiE6kbiSKIxeFUXSrB9cJn5-DwGAqvPq5N6n-x-U"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "농협",
+   "first": "08:16",
+   "last": "08:16",
+   "best": 6,
+   "news": [
+    {
+     "t": "농협금융 수장 인선 임박…회장은 ‘잡음’·행장은 ‘연임 기류’",
+     "u": "https://edata.ekn.kr/article/view/ekn202612220034",
+     "s": "기후에너지데이터뱅크",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5IiUDi1c7BeCSXqmM035yT8vIgddbqsIeTnlKjxzk0cET6R2fiRaNoZYndto"
+    },
+    {
+     "t": "[길진홍의 See그널] 금융관료와 ‘낙하산을 기다리는 사람들’",
+     "u": "https://v.daum.net/v/H3DqSgNdgE",
+     "s": "Daum",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREPX9N8BRTzHqSlqcxDgqGL53zogAizKYvESMhejxCeFwiEwN3t0oPNL_KaP0"
+    },
+    {
+     "t": "\"시간이 애매해서\"…이찬진, NH농협금융 경영승계도 살펴볼까",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450718",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQqb4bSGvvaUET5tnGR4abNbV5lfrla4VSEzmMXWHUnvGCh3_wvl3fq-aepo"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "한경": {
-   "why": "외국인이 11월에 국내 주식을 20조원 가까이 팔았대요.",
-   "topic": "외국인 주식 20조 팔아",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market graph"
-   },
-   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/11/13/PYH2026111312290001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217176200002",
-   "story": "외국인 투자자들이 지난달 국내 주식을 20조원 가까이 팔았대요. 금융감독원이 발표한 증권투자 동향에 따르면 3개월째 순매도가 이어졌어요. 채권 시장에서는 순투자가 두 달 연속 유지됐어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbnMxODE5LWltYWdlLWt3dnduMWU2LmpwZw.jpg",
-    "s": "https://api.openverse.org/v1/images/a916f924-19e5-4f92-8bc1-fbfc2386e623/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/5916235/photo-image-public-domain-office-free"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbw8z_wRKQ5tVD_2UBYpTyvfZnBBbKCLD48CaK1NQSBYJUfgPdP-x8XqPNu5o"
-  },
-  "국방수권법": {
-   "why": "미 하원에서 국방수권법안이 부결되었대요.",
-   "topic": "미 하원 국방수권법 부결",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "us capitol building"
-   },
-   "img": "https://img1.yna.co.kr/photo/ap/2026/11/29/PAP20261129030201009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217130800009",
-   "story": "미국 하원에서 2027회계연도 국방수권법안이 부결되었대요. 1961년 이후 이어져 온 연례 입법 전통이 무산될 위기에 처했어요. 주한미군 감축과 전작권 전환 조항의 처리도 불확실해졌어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/81/281721387_35203b779e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c3dd7029-46b4-41ca-9014-f19ee4757a36/thumb/?format=json",
-    "by": "euthman",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/78147607@N00/281721387"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUEHo-l3IHi65s2vs7w_kmCw0ueA3oORa-JjumPNJO3A5zZvgW-KXOMFbApuU"
-  },
-  "드라마": {
-   "why": "SBS 새 금토드라마 각성의 첫 스틸이 공개됐대요.",
-   "topic": "이준혁 구마 사제 변신",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "priest cassock"
-   },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/17/30001106122_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898073",
-   "story": "SBS 새 금토드라마 '각성'의 첫 스틸이 공개됐어요. 배우 이준혁이 구마 사제 안토니오 신부로 변신해 눈길을 끌어요. 내년 1월 15일에 첫 방송될 예정이에요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL3djcGpzY3V3MmUtaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/779057b4-2197-4026-9806-7fa7b185e40f/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/13952065/image-cartoon-face-person"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVLDCEibt47NpVsAvWkEv6MI6A73FSRYkQW3N6jd00Ckc692oYuybZnhP2B9w"
-  },
   "xrp 레저": {
    "why": "XRP 레저 3.5.0 설치가 늘어도 거래 규칙은 그대로래요.",
    "topic": "XRP 레저 채택률 엇갈려",
@@ -1331,37 +1414,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdrum9eMvGXS4j2j1-kmV_fJKWjCCOmg2nU3o8wCpeJOIKuKVSIKoRheXootA"
   },
-  "필라델피아 반도체 지수": {
-   "why": "AI 반도체주 강세에 힘입어 지수가 6% 급등했대요.",
-   "topic": "필라델피아 반도체 지수 급등",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121507102424119_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/world/2026/12/15/2026121507102424119",
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZnQm_kN4-ZoZqlPmrAaBIsyKLz2aZu6Vfr1Ukdj_AlhspqOy6zwLP3hNYA4",
-   "iqt": 1,
-   "story": "AI 반도체주가 강세를 보이면서 뉴욕증시 3대 지수와 함께 필라델피아 반도체 지수가 급등했어요. 애플과 마이크론의 11조 원대 협력 소식도 투자심리 회복에 힘을 보탰대요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   }
-  },
   "대한민국 축구 국가대표팀": {
    "why": "한국 축구 사령탑인 모레노 감독이 입국해 18일 취임 기자회견을 준비한대요.",
    "topic": "모레노 축구대표팀 감독 입국",
@@ -1390,35 +1442,6 @@
     "src": "https://www.flickr.com/photos/31687107@N07/6206053114"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZcOt3RtU3aSQ3oa76R8xihWdIEOAsj2ReWYsBRg4736vVsLzdrBOW-HBcr9A"
-  },
-  "나스닥 100": {
-   "why": "나스닥 100지수 개편을 맞아 주목할 점들이 전해졌대요.",
-   "topic": "나스닥 100지수 개편",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nasdaq stock market chart"
-   },
-   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450096_364263_353_v150.jpg",
-   "imgs": "연합인포맥스",
-   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450096",
-   "story": "뉴욕증시 기술주를 대표하는 나스닥100 지수의 구성 종목이 오는 21일부터 크게 바뀌어요. 앤트로픽, 제너럴모터스, 힐튼 등 5개 종목이 새로 편입될 예정이에요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8260/28915010471_0ecbf0428a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/609ad72c-0fa8-4a3c-bbe1-1cde9d5bcadd/thumb/?format=json",
-    "by": "investmentzen",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/144551102@N07/28915010471"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfA_EwegBSIeiPks1swazYPd6WE7tnazMpwOsKHx3YfFotqE-o8Mesi7sLYpI"
   },
   "노동조합": {
    "why": "기아만 선물을 지급한 것에 반발해 현대차 노조가 사내 방송국 장비를 훼손했대요.",
@@ -8751,35 +8774,6 @@
     "src": "https://www.flickr.com/photos/81043308@N00/4792955249"
    }
   },
-  "한국은행": {
-   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
-   "topic": "한국은행 지방 이전설 반발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank headquarters building"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
-   "story": "한국은행의 지방 이전을 두고 정부와 노조가 강하게 대립하고 있어요. 이재명 대통령은 지방 이전에 예외를 둘 수 없다고 밝혔고, 한은 노조는 대대적인 반발 집회를 열었어요. 이번 주 안에 한국은행 지방 이전과 관련된 최종 결론이 나올 예정이에요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
-    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
-  },
   "청담르엘": {
    "why": "배달 오토바이 출입 금지 아파트를 두고 갈등이 이어져 정부와 플랫폼업계가 해법을 찾는대요.",
    "topic": "청담르엘 오토바이 갈등",
@@ -15024,34 +15018,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9mQ6MSMptGVtH6pvB1NmmFN3QOb_KpbLiLoK9xZxVxxtfbqlCuNyhMvZZkuw"
   },
-  "오픈ai": {
-   "why": "오픈AI가 반도체 설계와 GPU를 최적화하는 차세대 AI 에이다를 공개했대요.",
-   "topic": "오픈AI 차세대 AI 에이다 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "artificial intelligence chip"
-   },
-   "img": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
-   "imgs": "OpenAI",
-   "imgu": "https://openai.com/ko-KR/index/next-generation-game-development/",
-   "st": 2,
-   "sd": "2026-12-22",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7422/12369089904_166e8573d5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/68151eba-da87-4992-8d43-d41b35fafff3/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/12369089904"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3kweflEwM0WGHXThoi9r9aonlmt3mB4cYNHZBTsJj9ytyNNFkpaP1vYB7HU4"
-  },
   "마이너스 통장": {
    "why": "금리 상승과 대출 압박으로 직장인들이 비상금을 쓰며 난리가 났대요.",
    "topic": "마이너스통장 직장인 비상",
@@ -18525,37 +18491,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs"
   },
-  "디지털타임스": {
-   "why": "이 대통령이 내년에 민생에 50조원을 쏟아 국민 삶 대반전을 실현하겠다고 했대요.",
-   "topic": "민생 50조원 투입 예고",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly building seoul"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122201002652200278251.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
-   "story": "이재명 대통령이 내년에 민생에 50조원을 쏟아 국민 삶 대반전을 실현하겠다고 밝혔어요. 국가 간 관계에서 갈등은 불가피하므로 외교 과정에서 갈등 자체를 문제 삼아서는 안 된다고 말했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korea-Seoul-Yeouido-National_Assembly_Building-06.jpg",
-    "s": "https://api.openverse.org/v1/images/56ff01e8-cc79-4968-9e42-1a80ee1355c9/thumb/?format=json",
-    "by": "Alain Seguin at Flickr, from Ottawa, Can",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=7976231"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
-  },
   "인테르 대 라치오": {
    "why": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌한대요.",
    "topic": "인테르 라치오 수페르코파",
@@ -18732,6 +18667,93 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
   },
+  "오픈ai": {
+   "why": "오픈AI가 반도체 설계와 GPU를 최적화하는 차세대 AI 에이다를 공개했대요.",
+   "topic": "오픈AI 차세대 AI 에이다 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "artificial intelligence chip"
+   },
+   "img": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "imgs": "OpenAI",
+   "imgu": "https://openai.com/ko-KR/index/next-generation-game-development/",
+   "st": 0,
+   "sd": "2026-12-23",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7422/12369089904_166e8573d5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/68151eba-da87-4992-8d43-d41b35fafff3/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/12369089904"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3kweflEwM0WGHXThoi9r9aonlmt3mB4cYNHZBTsJj9ytyNNFkpaP1vYB7HU4",
+   "story": "오픈AI가 미공개 최첨단 AI 모델 에이다를 일부 고객사에 유료로 제공했어요. 최고 성능을 쓰려면 1억달러를 내야 한다는 소식에 AI 계급 사회라는 비판이 나와요. 이에 따라 빅테크 기업들의 신모델 경쟁에 관심이 쏠려요."
+  },
+  "나스닥 100": {
+   "why": "나스닥 100지수 개편을 맞아 주목할 점들이 전해졌대요.",
+   "topic": "나스닥 100지수 개편",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nasdaq stock market chart"
+   },
+   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450096_364263_353_v150.jpg",
+   "imgs": "연합인포맥스",
+   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450096",
+   "story": "인공지능 대표주 앤트로픽이 나스닥100 지수에 편입됐어요. 하지만 편입 첫날부터 주가가 4% 넘게 떨어졌어요. 데이터센터 붕괴 악재와 차익실현 매물이 겹쳤기 때문이에요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8260/28915010471_0ecbf0428a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/609ad72c-0fa8-4a3c-bbe1-1cde9d5bcadd/thumb/?format=json",
+    "by": "investmentzen",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/144551102@N07/28915010471"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfA_EwegBSIeiPks1swazYPd6WE7tnazMpwOsKHx3YfFotqE-o8Mesi7sLYpI"
+  },
+  "한국은행": {
+   "why": "한국은행이 지방 이전설에 대해 대외신인도에 부정적이라며 반기를 겼대요.",
+   "topic": "한국은행 지방 이전설 반발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank headquarters building"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/04/135143763.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261216/135211983/1",
+   "story": "정부가 서민금융 지원 재원으로 한국은행 발권력 활용을 검토했어요. 이에 한국은행은 난색을 표하며 대외신인도에 부정적이라고 밝혔어요. 한편 공공기관 2차 이전안 발표를 앞두고 노조가 반발하고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg",
+    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=133013747"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYN4GZlPC-VG650jx6SszoOBMJI2vJ31GYS7EWtsDDirydmmklcJgYtdvF4JQ"
+  },
   "추미애": {
    "why": "추미애 국회 지원 요청 11일 만에 민주당 경기 재정혁신TF가 출범했대요.",
    "topic": "추미애 경기 재정혁신TF 출범",
@@ -18760,6 +18782,126 @@
     "src": "https://commons.wikimedia.org/wiki/File:Choo_Mi-ae_20261002.jpg"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs8HI-qRa9nOSm1hsDReEVDufiSSLs9FP-Il_Bd9K8QKmxBHAIzctaEIynHDE"
+  },
+  "필라델피아 반도체 지수": {
+   "why": "AI 반도체주 강세에 힘입어 지수가 6% 급등했대요.",
+   "topic": "필라델피아 반도체 지수 급등",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121507102424119_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/world/2026/12/15/2026121507102424119",
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFZnQm_kN4-ZoZqlPmrAaBIsyKLz2aZu6Vfr1Ukdj_AlhspqOy6zwLP3hNYA4",
+   "iqt": 1,
+   "story": "미 의회의 대중국 반도체 수출 규제가 강화됐어요. S&P가 엔비디아의 신용등급을 한 단계 하향 조정했어요. 이 악재들로 인해 뉴욕증시의 반도체지수가 4.6% 급락했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   }
+  },
+  "디지털타임스": {
+   "why": "이 대통령이 내년에 민생에 50조원을 쏟아 국민 삶 대반전을 실현하겠다고 했대요.",
+   "topic": "민생 50조원 투입 예고",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly building seoul"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122201002652200278251.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
+   "story": "이재명 대통령이 내년에 민생에 50조원을 쏟아 국민 삶 대반전을 실현하겠다고 밝혔어요. 국가 간 관계에서 갈등은 불가피하므로 외교 과정에서 갈등 자체를 문제 삼아서는 안 된다고 말했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korea-Seoul-Yeouido-National_Assembly_Building-06.jpg",
+    "s": "https://api.openverse.org/v1/images/56ff01e8-cc79-4968-9e42-1a80ee1355c9/thumb/?format=json",
+    "by": "Alain Seguin at Flickr, from Ottawa, Can",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=7976231"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+  },
+  "환태평양 조산대": {
+   "why": "대지진 에너지 축적 가능성이 제기되면서 日 주민들이 대비하고 있어요.",
+   "topic": "일본 대지진 위험",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismic wave seismograph"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/21/news-p.v1.20261221.622cae85bd814428b9b535af4a2df0c6_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612211501011",
+   "story": "일본에서 80년 전 난카이 대지진보다 큰 지진 에너지가 이미 축적됐을 가능성이 제기됐어요. NHK 등은 규모 8.5 수준의 대비가 필요하다고 보도했어요. 이에 日 주민들이 휴대용 물품 사재기에 나섰어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Seismic_Wave_100_meter_mural_by_Carl_Krull_Copenhagen_2015.jpg",
+    "s": "https://api.openverse.org/v1/images/69767b20-5a97-4fa1-8211-c4ef9e2d690a/thumb/?format=json",
+    "by": "Carl Krull took the photograph and creat",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=77116374"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+  },
+  "농협": {
+   "why": "농협금융 수장 인선을 앞두고 회장은 잡음이 있고 행장은 연임 기류가 흘러요.",
+   "topic": "농협금융 수장 인선",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "financial building exterior"
+   },
+   "img": "https://edata.ekn.kr/data/ekn/image/2026/12/22/ekn20261222000062.jpg",
+   "imgs": "기후에너지데이터뱅크",
+   "imgu": "https://edata.ekn.kr/article/view/ekn202612220034",
+   "story": "NH농협금융지주 회장과 농협은행장 최종 후보 발표가 임박했어요. 회장 인선에는 잡음이 일고 행장은 연임 기류가 흐르고 있어요. 금융관료 출신 선임을 둘러싼 논란도 이어지고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7178/6874976161_9ffeb587bf_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e9846147-585c-4910-a7f9-279120c57c29/thumb/?format=json",
+    "by": "Balmain & Glebe Heritage",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/69965207@N03/6874976161"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5IiUDi1c7BeCSXqmM035yT8vIgddbqsIeTnlKjxzk0cET6R2fiRaNoZYndto"
   }
  },
  "recent": [
@@ -19001,32 +19143,6 @@
    ],
    "at": "2026-12-21 08:02",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "김연경",
-   "news": [
-    {
-     "t": "새로운 변화와 새로운 시작! 26-27시즌 여자 프로배구🏐 : 네이버 블로그",
-     "u": "https://blog.naver.com/mcstkorea/224509809877?fromRss=true&trackingCode=rss",
-     "s": "Naver Blog",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSmbvE2LCtP3ouY5KnfEv4JcNqnb7Aic5zgIPeeCuO2lC937lKMed-WOuvA6Y"
-    },
-    {
-     "t": "김연경, KOVO 샐러리캡·FA 개편 연일 비판…\"연봉 어디까지 낮추나\"",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853404",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIdZXD7jXUl8LvXSaTrsegm46-ZmdzqjGWyNNjP67eKrec2yNDNuGEoJnlGz8"
-    },
-    {
-     "t": "프로배구 FA 자격 강화, 여자 샐러리캡 줄이자 선수들 반발…연맹의 항변은?",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743011",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmpQGsRz0c480E2at5cyrTC_6NS7Uc7-emyr8monkaSlpY6llzif6qp2bUSpk"
-    }
-   ],
-   "at": "2026-12-20 08:01",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -19522,32 +19638,6 @@
    ],
    "at": "2026-12-20 08:16",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "와퍼",
-   "news": [
-    {
-     "t": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
-     "u": "https://www.etnews.com/20261219000004",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpy_JpQ39DudlGkdDKm6yjRG1oMSnDzdqq12KEzvanauF1eYmkPzBGYfqIuP8"
-    },
-    {
-     "t": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
-     "u": "https://www.hankyung.com/article/202612164610i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ0C-H6BWy7DMQQM7p5C5WlZgyGriYF6qiKLW4EQJgllHy7nZiV_CsfiNnk1A"
-    },
-    {
-     "t": "[데스크]“입점 방해라더니”…공정위 면담서 맥 못 춘 무신사, ‘노이즈 마케팅’ 역풍 부나 By 알파경제 alphabiz",
-     "u": "https://kr.investing.com/news/stock-market-news/article-2214109",
-     "s": "Investing.com 한국어",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQgN_9ilO_DcCQfikdLBFZ-PZLluLvSBEXTWO3355NdnXHKGvJ7-JCVdDhRgA"
-    }
-   ],
-   "at": "2026-12-20 08:01",
-   "sec": "경제",
    "sec2": []
   },
   {
@@ -20266,25 +20356,25 @@
    "kw": "한국은행",
    "news": [
     {
-     "t": "이 대통령 \"한은, 대구나 세종에서 독립 업무 안 되는 것 아냐\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10001861_36911.html",
+     "t": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
+     "u": "https://www.yna.co.kr/view/AKR20261222168000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2BJXxvMgB8B8ikUuwcOQheyGL877vsgk8tGqWimlvkqoPjNnZaWG_5DFC4No"
+    },
+    {
+     "t": "한은 노조 '지방이전 내로남불' 비판에 반박‥\"말꼬리 잡기\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10002314_36932.html",
      "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Od5beaebJL6Tx7vCd_7SH33ofMCQoJpdtK9A4dsSghwKlI1mrbqP_F7Gg20"
-    },
-    {
-     "t": "[경제뭔데]‘전 직원’이 지방이전 반대 목소리···한국은행은 반드시 서울에 남아야 할까?",
-     "u": "https://www.khan.co.kr/article/202612200800021",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4SG2niUZOFIpliPbN3nkffjyHZvZFOOsD0dhJ8FeWYcgkPr6DCIRiLNviyrM"
-    },
-    {
-     "t": "\"국가정책 협조\" 압박에…\"공개 토론하자\" 반발",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901415",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQk5xevnXz3OM03DcsFc0-om63k9Xm0rQF_dVYkE0vebXc9sRsQjDUfgnjURFg"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5mVJVTNjmxOM9EkGRVUHekg3FUh-7952oG7u7ASnVwflWOlNe8_3HbuBG3M"
     }
    ],
-   "at": "2026-12-20 13:31",
+   "at": "2026-12-23 08:16",
    "sec": "경제",
    "sec2": []
   },
@@ -25683,25 +25773,25 @@
    "kw": "오픈ai",
    "news": [
     {
-     "t": "KB금융, 오픈AI와 AX·보안 협력 맞손…보안특화 모델 도입",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02784726645681144",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR0JZRosK85jwN0hseAc6ju33pq-tv1d5NXZTK7obIBMwOwiHUCyMw_c2_xoqM"
+     "t": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+     "u": "https://www.mk.co.kr/news/world/12240736",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7UyPqU4cBIv6dbuitN54dUau8Dq9eAn7JELaYd-F_wZw9hWdk71SQqaT-wzE"
     },
     {
-     "t": "[김의석의 단상] AI 오케스트레이션, 이재근 KB의 승부수",
-     "u": "https://www.fntimes.com/html/view.php?ud=202612211031451882fa40c35055_18",
-     "s": "한국금융신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTVQNtDTeP2ppAaqRWkNqVU6VswHG_ec-25y8IEJaaHE39bB_gXjzrWnt_mlg"
+     "t": "차세대 게임 개발",
+     "u": "https://openai.com/ko-KR/index/next-generation-game-development/",
+     "s": "OpenAI",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDhEnA5Ap9M430ENm1Sc2KJ1KuyadWqAeJ2Y-wiDHl8MJD-Y3P8lqufbM-mmI"
     },
     {
-     "t": "이재근號 KB금융, 전 계열사 ‘AI 리딩 플랫폼' 전환 목표...자체 AI시스템 구축 박차",
-     "u": "https://www.consumernews.co.kr/news/articleView.html?idxno=770856",
-     "s": "소비자가 만드는 신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGBTcgksavk7FxSfg7dBDoY5bo-tt6XFspNAdOV4w0uY2EyveEiCvOD7e7cz8"
+     "t": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTI2e8624cqfTqEw1XF2NEBLFpfke-DleHxtIkziTwL3hBRhN6jWoagiAGRkkk"
     }
    ],
-   "at": "2026-12-22 09:31",
+   "at": "2026-12-23 08:16",
    "sec": "IT",
    "sec2": []
   },
@@ -28711,7 +28801,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD1s1-tUKgVJ6lwCsxi3vs0p9bmqfCwhaNqhiyHYFhb0yN4l8DkffOjcOMgIs"
     }
    ],
-   "at": "2026-12-23 08:01",
+   "at": "2026-12-23 08:16",
    "sec": "정치",
    "sec2": []
   },
@@ -28737,7 +28827,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOz7feUEqRjXbSivJ_ZUIqN0Q4hzs1B5aC90ttV3Kf5R4H0iKoOoJqYqS1yE"
     }
    ],
-   "at": "2026-12-23 08:01",
+   "at": "2026-12-23 08:16",
    "sec": "정치",
    "sec2": [
     "경제"
@@ -28768,17 +28858,323 @@
    "at": "2026-12-23 08:01",
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "환태평양 조산대",
+   "news": [
+    {
+     "t": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "u": "https://www.khan.co.kr/article/202612211501011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+    },
+    {
+     "t": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+     "u": "https://www.mk.co.kr/news/world/12240835",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSNtt53w1Btn8wJiKp_r2inuYk8mmMqzNmf6D5pVZOB6d4GXdNco6vWcOmPlc"
+    },
+    {
+     "t": "홋카이도 앞바다 규모 7.4 지진…‘후발 지진 주의 정보’ 세 번째 발표 [현장영상]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744216",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDrUk18kLTj5JLmHlsx9HCKNEaQU6u3PEhsrsCEvyu4zG75RbJWIaAqNmZua0"
+    }
+   ],
+   "at": "2026-12-23 08:16",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "나스닥 100",
+   "news": [
+    {
+     "t": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRQXVEkyb8XB8WnoIoggmwSDQfj13ipdY3pSt4szz4wKLt3EHalqbVtQM2XQw"
+    },
+    {
+     "t": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04136086645681144",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR49M5a-VO9aa1l2CBuTJ2hpYRn8R0YMfYxZ-isD5vRMvMb82D56ggHm8ny9sA"
+    },
+    {
+     "t": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+     "u": "https://stock.mk.co.kr/news/view/1220763",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTUucjqSZdo_FlgSu6z8N954IcE3moBLOVNwlTyeg9nFnGH4hDq_CLFjrARuc"
+    }
+   ],
+   "at": "2026-12-23 08:16",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "news": [
+    {
+     "t": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락",
+     "u": "https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpgf1N-2fGDgk6hE-13Pib7cORWM31Tl76l56nijCXA9W3shB7crlMpCrwhS4"
+    },
+    {
+     "t": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450905",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwxuVu1Ppig6a6z5tJj2r8L5peTaJ0Sd65u-6gfBDw6dZZUbQ34e-AcmzJgDU"
+    },
+    {
+     "t": "[글로벌 마켓시황] 5거래일 만에 '동반 하락'…11월 개인소비지출 가격지수 발표",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905598",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3_J_h2lcnsvf4SGChukGGiE6kbiSKIxeFUXSrB9cJn5-DwGAqvPq5N6n-x-U"
+    }
+   ],
+   "at": "2026-12-23 08:16",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "농협",
+   "news": [
+    {
+     "t": "농협금융 수장 인선 임박…회장은 ‘잡음’·행장은 ‘연임 기류’",
+     "u": "https://edata.ekn.kr/article/view/ekn202612220034",
+     "s": "기후에너지데이터뱅크",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5IiUDi1c7BeCSXqmM035yT8vIgddbqsIeTnlKjxzk0cET6R2fiRaNoZYndto"
+    },
+    {
+     "t": "[길진홍의 See그널] 금융관료와 ‘낙하산을 기다리는 사람들’",
+     "u": "https://v.daum.net/v/H3DqSgNdgE",
+     "s": "Daum",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREPX9N8BRTzHqSlqcxDgqGL53zogAizKYvESMhejxCeFwiEwN3t0oPNL_KaP0"
+    },
+    {
+     "t": "\"시간이 애매해서\"…이찬진, NH농협금융 경영승계도 살펴볼까",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450718",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQqb4bSGvvaUET5tnGR4abNbV5lfrla4VSEzmMXWHUnvGCh3_wvl3fq-aepo"
+    }
+   ],
+   "at": "2026-12-23 08:16",
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 08:01",
+ "updated": "2026-12-23 08:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "오픈ai",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "“최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로픽",
+     "u": "https://www.mk.co.kr/news/world/12240736",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7UyPqU4cBIv6dbuitN54dUau8Dq9eAn7JELaYd-F_wZw9hWdk71SQqaT-wzE"
+    },
+    {
+     "t": "차세대 게임 개발",
+     "u": "https://openai.com/ko-KR/index/next-generation-game-development/",
+     "s": "OpenAI",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDhEnA5Ap9M430ENm1Sc2KJ1KuyadWqAeJ2Y-wiDHl8MJD-Y3P8lqufbM-mmI"
+    },
+    {
+     "t": "수천억 낸 특권층에만 미공개 첨단 AI 서비스… ‘AI 계급 사회’ 열린다",
+     "u": "https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTI2e8624cqfTqEw1XF2NEBLFpfke-DleHxtIkziTwL3hBRhN6jWoagiAGRkkk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": []
+  },
+  {
+   "kw": "환태평양 조산대",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+     "u": "https://www.khan.co.kr/article/202612211501011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQX8QfHDtvly8VJT5CywcZfUlHZi7GluMlfZPHZokW3lRWJuC9SC-LRwrfOtzA"
+    },
+    {
+     "t": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+     "u": "https://www.mk.co.kr/news/world/12240835",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSNtt53w1Btn8wJiKp_r2inuYk8mmMqzNmf6D5pVZOB6d4GXdNco6vWcOmPlc"
+    },
+    {
+     "t": "홋카이도 앞바다 규모 7.4 지진…‘후발 지진 주의 정보’ 세 번째 발표 [현장영상]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744216",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDrUk18kLTj5JLmHlsx9HCKNEaQU6u3PEhsrsCEvyu4zG75RbJWIaAqNmZua0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "나스닥 100",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "나스닥100 들어가며 잘나가던 앤트로픽, 장중 11%대 급락 이유는",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450678",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRQXVEkyb8XB8WnoIoggmwSDQfj13ipdY3pSt4szz4wKLt3EHalqbVtQM2XQw"
+    },
+    {
+     "t": "아시아 증시 혼조세…투자자들 AI 랠리 지속성 저울질",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04136086645681144",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR49M5a-VO9aa1l2CBuTJ2hpYRn8R0YMfYxZ-isD5vRMvMb82D56ggHm8ny9sA"
+    },
+    {
+     "t": "이번 연말엔 ‘산타랠리’ 없을지도…수요일 밤 美 발표에 주목하는 이유",
+     "u": "https://stock.mk.co.kr/news/view/1220763",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTUucjqSZdo_FlgSu6z8N954IcE3moBLOVNwlTyeg9nFnGH4hDq_CLFjrARuc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "한국은행",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "(보도설명) 재경부는 한국은행 이전 법안 관련정부의 공공기관 이전계획과 연계하여검토가 필요하다는 의견을 낸 바 있습니다.",
+     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978435",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
+     "u": "https://www.yna.co.kr/view/AKR20261222168000002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2BJXxvMgB8B8ikUuwcOQheyGL877vsgk8tGqWimlvkqoPjNnZaWG_5DFC4No"
+    },
+    {
+     "t": "한은 노조 '지방이전 내로남불' 비판에 반박‥\"말꼬리 잡기\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10002314_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX5mVJVTNjmxOM9EkGRVUHekg3FUh-7952oG7u7ASnVwflWOlNe8_3HbuBG3M"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만에 하락",
+     "u": "https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpgf1N-2fGDgk6hE-13Pib7cORWM31Tl76l56nijCXA9W3shB7crlMpCrwhS4"
+    },
+    {
+     "t": "S&P, 엔비디아 신용등급 'AA-'로 한단계 하향…추가 강등 경고(종합)",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450905",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwxuVu1Ppig6a6z5tJj2r8L5peTaJ0Sd65u-6gfBDw6dZZUbQ34e-AcmzJgDU"
+    },
+    {
+     "t": "[글로벌 마켓시황] 5거래일 만에 '동반 하락'…11월 개인소비지출 가격지수 발표",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905598",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3_J_h2lcnsvf4SGChukGGiE6kbiSKIxeFUXSrB9cJn5-DwGAqvPq5N6n-x-U"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "농협",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "농협금융 수장 인선 임박…회장은 ‘잡음’·행장은 ‘연임 기류’",
+     "u": "https://edata.ekn.kr/article/view/ekn202612220034",
+     "s": "기후에너지데이터뱅크",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5IiUDi1c7BeCSXqmM035yT8vIgddbqsIeTnlKjxzk0cET6R2fiRaNoZYndto"
+    },
+    {
+     "t": "[길진홍의 See그널] 금융관료와 ‘낙하산을 기다리는 사람들’",
+     "u": "https://v.daum.net/v/H3DqSgNdgE",
+     "s": "Daum",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREPX9N8BRTzHqSlqcxDgqGL53zogAizKYvESMhejxCeFwiEwN3t0oPNL_KaP0"
+    },
+    {
+     "t": "\"시간이 애매해서\"…이찬진, NH농협금융 경영승계도 살펴볼까",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450718",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROQqb4bSGvvaUET5tnGR4abNbV5lfrla4VSEzmMXWHUnvGCh3_wvl3fq-aepo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "디지털타임스",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "민생에 50조원 쏟는다…李 “내년, 국민 삶 대반전 실현”(종합)",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+    },
+    {
+     "t": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상]",
+     "u": "https://ichannela.com/news/detail/000000565666.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0G6SkGVjVjdy4KFrzeQL8eCpBhUQfGI8hYGR3AGUUWUJd4d0e8an18EaX7hQ"
+    },
+    {
+     "t": "대학가 탄핵 규탄 확산에도 침묵 지킨 李…“어떤 가시밭길도 피하지 않겠다”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60971",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOz7feUEqRjXbSivJ_ZUIqN0Q4hzs1B5aC90ttV3Kf5R4H0iKoOoJqYqS1yE"
+    }
+   ],
+   "mark": "down",
+   "d": -5,
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
   {
    "kw": "추미애",
    "traffic": "200+",
@@ -28802,158 +29198,42 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD1s1-tUKgVJ6lwCsxi3vs0p9bmqfCwhaNqhiyHYFhb0yN4l8DkffOjcOMgIs"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -7,
    "sec": "정치",
    "sec2": []
   },
   {
-   "kw": "디지털타임스",
-   "traffic": "2000+",
+   "kw": "황성빈",
+   "traffic": "",
    "news": [
     {
-     "t": "민생에 50조원 쏟는다…李 “내년, 국민 삶 대반전 실현”(종합)",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+     "t": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm2qPW3UViE5Vbck0mpcsWn9_WdNgfiOQIz_GqjpWZ46Ko5Anq9ThRBIo0Nus"
     },
     {
-     "t": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상]",
-     "u": "https://ichannela.com/news/detail/000000565666.do",
-     "s": "채널A",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0G6SkGVjVjdy4KFrzeQL8eCpBhUQfGI8hYGR3AGUUWUJd4d0e8an18EaX7hQ"
+     "t": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
+     "u": "https://isplus.com/article/view/isp202612220057",
+     "s": "일간스포츠",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx1QIPjifnA64mUqkJUWqb0jbFmPD3eRqwCvq-X_qSWb9pIhfPInNnbT7QrRk"
     },
     {
-     "t": "대학가 탄핵 규탄 확산에도 침묵 지킨 李…“어떤 가시밭길도 피하지 않겠다”",
-     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60971",
-     "s": "주간조선",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOz7feUEqRjXbSivJ_ZUIqN0Q4hzs1B5aC90ttV3Kf5R4H0iKoOoJqYqS1yE"
+     "t": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
+     "u": "https://news.tf.co.kr/read/baseball/2403352.htm",
+     "s": "더팩트",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Af4K_8w9fBYZhIqmm43U_BOHpg5GE3Ym5A4jNtzk777PF6d8IKkWLm7eYmc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "대구광역시",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "대구어린이세상에 비수도권 첫 '단풍잎 놀이터' 조성",
-     "u": "https://www.yna.co.kr/view/AKR20261222130600053",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_gsV989ZgEArspYN5AtKMIJpQYDFJSCrbTscruPCubRuEC0a7DtaS1Vrkaf0"
-    },
-    {
-     "t": "대구어린이세상 '단풍잎 놀이터' 4호…넥슨재단 지원",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919647",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCD2tnNoWqA-q0vhwLCBKMa6yJyVJ0F2yIp2BZASiDs4HVdTI0EXMEljsO8Y"
-    },
-    {
-     "t": "넥슨재단, ‘단풍잎 놀이터’ 대구시에 조성…어린이 의견 반영",
-     "u": "https://game.mk.co.kr/news/all/12240257",
-     "s": "매경 게임진",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaE7Q1EFyPfy1OaI2J4PxFsyepDBgKi2IyCCwbVqprnraXOh1QQlJ3wO40Nhw"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "생활",
+   "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "연금",
-   "traffic": "5000+",
-   "news": [
-    {
-     "t": "중소기업 퇴직연금 '푸른씨앗' 적립금 4년만에 2조원 돌파",
-     "u": "https://www.yna.co.kr/view/AKR20261222043900530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOo-DSLZZm_-UQKFA_4TCqxBj-fP7OivEZJ789i3v4iP0-vi_2Q1hIL2slZe4"
-    },
-    {
-     "t": "중소기업 노동자 22만 명의 노후를 함께 준비하는 '푸른씨앗 ' 적립금 2조원 돌파, 2027년 더 큰 도약 시작...",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463649",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    },
-    {
-     "t": "[기고] 푸른씨앗, 작은 일터에도 존엄한 노후를",
-     "u": "https://www.fnnews.com/news/202612221815215892",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSglATJuctxbC9NQ-uiF7WI3kFq5pI-YDqpvbR9qZGIK75DRYkQGV90JNZDn40"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "돼지",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
-     "u": "https://www.pigpeople.net/news/article.html?no=20542",
-     "s": "돼지와사람",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
-    },
-    {
-     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
-     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
-    },
-    {
-     "t": "경기 용인 양돈농장에서 불‥돼지 6천7백여 마리 폐사",
-     "u": "https://imnews.imbc.com/news/2026/society/article/10001726_36918.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcmOQbNE9QGB9XsYjbtVl5CvVnzRvUa7ujI4p_WyIc1s3NwGIntfvHiRxito"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "스페이스x 주가",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
-     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
-    },
-    {
-     "t": "머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부",
-     "u": "https://www.voakorea.com/a/us-trump-accounts-spacex-/8238974.html",
-     "s": "VOA 한국어 홈페이지",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLHyz2Yvup-_oyWVuauVVaXqKOghXh87Pbvbu3-Ib1JFelQ7IuwMyIlitMbS4"
-    },
-    {
-     "t": "머스크, 성탄 선물로 26조원 ‘스페이스X 주식’ 쐈다",
-     "u": "https://www.khan.co.kr/article/202612222000005",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhjRtieZJaENSup5Y1ZMhyrupRS4RQp_Wkttiuax-esADUlI36RL-RjPDkdcQ"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
   },
   {
    "kw": "중앙일보",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
@@ -28977,90 +29257,6 @@
    "mark": "down",
    "d": -3,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "인테르 대 라치오",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "'이사크센 멀티골' 라치오, 인터 2-1 꺾고 슈퍼코파 우승…시즌 첫 트로피",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854417",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShRSZM-bp24hFR1e1-m9enzig2P_E9F4WxE6sfguEUJzGYz5Jcg_r-PihjWdg"
-    },
-    {
-     "t": "‘우승 확률 75%’ 크리스마스 무패…라치오, 27년 만의 우승 정조준",
-     "u": "https://sports.khan.co.kr/article/202612211604003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC1sdiv4CsylfmW18p5FxOaaXvsWGCxhd5-9zEK3hKlikCGaMxV40e9-c4QF8"
-    },
-    {
-     "t": "“이제 선수들에게 밥 한 번 사야겠다”… ‘유럽 5대 리그 유일 무패’ 가투소의 라치오, 개막 16경기 무패 행진에도 “겸손함 유지해야 한다”",
-     "u": "https://www.besteleven.com/news/articleView.html?idxno=315026",
-     "s": "베스트일레븐",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnHHByyonAGET5uUEkw4Hn8tMauw6g-VpbquCuEFpnEB_larlRpwUMy-1qWXs"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "황성빈",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
-     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
-     "s": "국제신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm2qPW3UViE5Vbck0mpcsWn9_WdNgfiOQIz_GqjpWZ46Ko5Anq9ThRBIo0Nus"
-    },
-    {
-     "t": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
-     "u": "https://isplus.com/article/view/isp202612220057",
-     "s": "일간스포츠",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx1QIPjifnA64mUqkJUWqb0jbFmPD3eRqwCvq-X_qSWb9pIhfPInNnbT7QrRk"
-    },
-    {
-     "t": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
-     "u": "https://news.tf.co.kr/read/baseball/2403352.htm",
-     "s": "더팩트",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Af4K_8w9fBYZhIqmm43U_BOHpg5GE3Ym5A4jNtzk777PF6d8IKkWLm7eYmc"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "서영교",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
-     "u": "https://news.jtbc.co.kr/article/NB12334289",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
-    },
-    {
-     "t": "탄핵심판 '입증계획' 제출‥'법관 증인채택' 충돌",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002512_37012.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQULlE_qR_AUz1yqheMSKABLSGbL5qTDEkm1ElhdpvcT8N3buPti-b4r9vcEs8"
-    },
-    {
-     "t": "조희대측, 답변서에 고서 인용... \"당 태종은 분노 참고 법 따랐다\"",
-     "u": "https://www.chosun.com/national/court_law/2026/12/22/6WVSFHGAFJBSRJK3KRW4BRIVGE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "정치",
    "sec2": []
   }
  ]
