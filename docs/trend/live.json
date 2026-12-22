@@ -384,7 +384,7 @@
   {
    "kw": "서천 지진",
    "first": "01:01",
-   "last": "05:17",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -412,7 +412,7 @@
   {
    "kw": "재난문자",
    "first": "01:01",
-   "last": "05:17",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -440,7 +440,7 @@
   {
    "kw": "국내총생산",
    "first": "01:46",
-   "last": "05:17",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -468,7 +468,7 @@
   {
    "kw": "일본 지진",
    "first": "01:46",
-   "last": "05:17",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -496,7 +496,7 @@
   {
    "kw": "한국 지진",
    "first": "01:46",
-   "last": "05:17",
+   "last": "05:31",
    "best": 4,
    "news": [
     {
@@ -524,7 +524,7 @@
   {
    "kw": "돌싱앤모솔2",
    "first": "02:16",
-   "last": "05:17",
+   "last": "05:31",
    "best": 5,
    "news": [
     {
@@ -580,7 +580,7 @@
   {
    "kw": "푸바오",
    "first": "03:46",
-   "last": "05:17",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -608,7 +608,7 @@
   {
    "kw": "청주",
    "first": "03:46",
-   "last": "05:17",
+   "last": "05:31",
    "best": 4,
    "news": [
     {
@@ -664,7 +664,7 @@
   {
    "kw": "서영교",
    "first": "05:01",
-   "last": "05:17",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -684,6 +684,34 @@
      "u": "https://www.chosun.com/national/court_law/2026/12/22/6WVSFHGAFJBSRJK3KRW4BRIVGE/",
      "s": "조선일보",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "정청래",
+   "first": "05:31",
+   "last": "05:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ4XBtUmcn302K7Vuk5Vapa_o2Gi8KwhebYM1wb1mhszNd4mzbo6z9A17ZuLY"
+    },
+    {
+     "t": "민주당 윤리심판원 “최민희 최고위원 징계 재심 기각”…‘당원권 정지 2년’ 확정",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744313",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwXwQYvM99NzgrVYU0VhGZuU6dy9gPLQ9AAjrPejox-qD3kUIeLeG8uEsTXs"
+    },
+    {
+     "t": "‘원칙론’ 고수하는 김민석… 뭉치는 친청 ‘계파전쟁’ 채비",
+     "u": "https://www.segye.com/newsView/20261222516329",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb26_zkJeKdLnjfDYT2e5dnnmU80ifv9uOlnihUpKFuCfjxbSdCLEDZ4mTRp4"
     }
    ],
    "sec": "정치",
@@ -7081,35 +7109,6 @@
     "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGqLLVBQU0CAS6AwOl4NV-INRgR5OLsJWb_u7Mh6UNDA0ixCIm7VSBWU8KbJg"
-  },
-  "정청래": {
-   "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
-   "topic": "정청래 탄핵 발언 공방",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "정청래"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135216057.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
-   "story": "더불어민주당 정청래 전 대표가 조희대 대법원장 탄핵 추진에 대해 당 분위기를 일신하는 데 도움이 될 것으로 생각해 강하게 주장했다고 발언해 논란이 일었어요. 헌법재판소에서 인용되지 않더라도 내부 결집용이었다는 취지의 발언을 두고 당내외에서 부적절하다는 비판이 이어졌어요. 향후 민주당 지도부가 이 논란을 어떻게 수습할지 주목돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "델리민주 [더불어민주당]",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Jung_Chung-rae%27s_Portrait_(2026.6).png"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
   },
   "한고은": {
    "why": "한고은의 남편이 촬영장에 구운계란 200개를 들고 찾아와 외조를 했대요.",
@@ -18207,126 +18206,10 @@
    "st": 0,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGg-wov6FvDW9cr0HRy9uo5PpWA_dlJ_g14ZMbjIJQiX5jQXO5PuxR5LENLHM"
   },
-  "서영교": {
-   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
-   "topic": "서영교 조희대 탄핵 비판",
+  "두번째 시그널": {
+   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
+   "topic": "두번째 시그널 김혜수 흔적",
    "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly hall"
-   },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
-   "story": "서영교 국회 탄핵소추단장이 기자간담회를 열었어요. 김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요. 헌법재판소는 초유의 대법원장 탄핵 심판 쟁점 검토에 들어갔어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
-    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
-    "by": "ScareCriterion12",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
-  },
-  "일본 지진": {
-   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
-   "topic": "일본 홋카이도 규모 7.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "earthquake damage ruins"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121897947",
-   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
-    "by": "Bernard Spragg",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
-  },
-  "한국 지진": {
-   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
-   "topic": "충남 서천 규모 4.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "seismograph earthquake monitoring"
-   },
-   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122265067",
-   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
-  },
-  "재난문자": {
-   "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
-   "topic": "포천 의류창고 화재",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "factory warehouse fire disaster"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/mvoice_20261222_163128_fe7c9358.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
-   "story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2906/33962925872_2e4df227c4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6ce6c6a5-d50f-46fd-8b1d-c6b7285a2ab7/thumb/?format=json",
-    "by": "infomatique",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
-  },
-  "돌싱앤모솔2": {
-   "why": "선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요.",
-   "topic": "돌싱앤모솔2 최종 선택",
-   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "연예",
@@ -18334,23 +18217,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "dating reality show"
+    "q": "tv drama script"
    },
-   "img": "https://biz.chosun.com/resizer/v2/MIYDCMRYMQ2TSNZRHFTDKZJTGI.jpg?auth=c4a6709892a518e498a8d4a1f9e5e60d5fd7aa1e0c89421a9f1999f5457cd8ec&width=900&height=472&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
-   "story": "연애기숙학교 2기-돌싱N모솔에서 최종 선택 결과 루팡·뉴욕쥐와 선장·까망콩 두 커플이 탄생했어요. 방송에서 선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요. MC들은 예상 밖의 최종 선택에 놀라움을 감추지 못했어요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Isha_Upanishad_Verses_1_to_3%2C_Shukla_Yajurveda%2C_Sanskrit%2C_Devanagari.jpg",
-    "s": "https://api.openverse.org/v1/images/009218ad-cefc-4528-9b84-79e631b42cf1/thumb/?format=json",
-    "by": "Ms Sarah Welch",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=73832484"
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
   },
   "푸바오": {
    "why": "중국으로 돌아간 푸바오 동생들이 새로운 환경에 적응하고 식욕이 늘었대요.",
@@ -18381,10 +18264,68 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
   },
-  "두번째 시그널": {
-   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
-   "topic": "두번째 시그널 김혜수 흔적",
+  "정청래": {
+   "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
+   "topic": "정청래 탄핵 발언 공방",
    "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "정청래"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135216057.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
+   "story": "더불어민주당이 최민희 의원의 당원권 정지 2년 중징계를 확정했어요. 이에 대해 정청래 의원은 울분을 토하며 최 의원과 함께 사찰을 찾는 등 반발했어요. 최민희 징계를 두고 당내 계파 간 대립이 격화하고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "델리민주 [더불어민주당]",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Jung_Chung-rae%27s_Portrait_(2026.6).png"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
+  },
+  "일본 지진": {
+   "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
+   "topic": "일본 홋카이도 규모 7.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "earthquake damage ruins"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46790546.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026121897947",
+   "story": "일본 홋카이도 동쪽 해역에서 규모 7.4의 강진이 발생했대요. 강추위 속 정전에 대비해 휴대용 난로를 찾는 주민이 늘었어요. 과거 대규모 지진 이력을 분석한 연구 결과도 보도됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48361660326_58ebca3c54_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7795aa4f-896b-4c04-9396-940730c2d561/thumb/?format=json",
+    "by": "Bernard Spragg",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/88123769@N02/48361660326"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
+  },
+  "돌싱앤모솔2": {
+   "why": "선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요.",
+   "topic": "돌싱앤모솔2 최종 선택",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "연예",
@@ -18392,23 +18333,81 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "tv drama script"
+    "q": "dating reality show"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "img": "https://biz.chosun.com/resizer/v2/MIYDCMRYMQ2TSNZRHFTDKZJTGI.jpg?auth=c4a6709892a518e498a8d4a1f9e5e60d5fd7aa1e0c89421a9f1999f5457cd8ec&width=900&height=472&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/tv/2026/12/22/GY4DCN3CMJQTSZTCHBQTIOJYMU/",
+   "story": "연애기숙학교 2기-돌싱N모솔에서 최종 선택 결과 루팡·뉴욕쥐와 선장·까망콩 두 커플이 탄생했어요. 방송에서 선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요. MC들은 예상 밖의 최종 선택에 놀라움을 감추지 못했어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Isha_Upanishad_Verses_1_to_3%2C_Shukla_Yajurveda%2C_Sanskrit%2C_Devanagari.jpg",
+    "s": "https://api.openverse.org/v1/images/009218ad-cefc-4528-9b84-79e631b42cf1/thumb/?format=json",
+    "by": "Ms Sarah Welch",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=73832484"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
+  },
+  "서영교": {
+   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
+   "topic": "서영교 조희대 탄핵 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly hall"
+   },
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
+   "story": "서영교 국회 탄핵소추단장이 기자간담회를 열었어요. 김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요. 헌법재판소는 초유의 대법원장 탄핵 심판 쟁점 검토에 들어갔어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
+    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
+    "by": "ScareCriterion12",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
+  },
+  "한국 지진": {
+   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
+   "topic": "충남 서천 규모 4.2 지진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismograph earthquake monitoring"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122265067",
+   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
   },
   "국내총생산": {
    "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
@@ -18467,6 +18466,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=70607312"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMzLojFtlqsABhjrYIEBCodJSDY4hvcVYQSWDau7AwkHy8eBwS3FULx9Ca3S0"
+  },
+  "재난문자": {
+   "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
+   "topic": "포천 의류창고 화재",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "factory warehouse fire disaster"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/mvoice_20261222_163128_fe7c9358.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+   "story": "경기 포천시 동교동의 의류 창고에서 불이 나 헬기 등이 투입되었어요. 창고 관계자 4명이 대피했고 다친 사람은 없대요. 한편 행정안전부는 위험지역에만 재난문자를 발송하는 등 AI 기반 재난관리 체계 구축에 나선대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2906/33962925872_2e4df227c4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6ce6c6a5-d50f-46fd-8b1d-c6b7285a2ab7/thumb/?format=json",
+    "by": "infomatique",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/80824546@N00/33962925872"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
   },
   "서천 지진": {
    "why": "충남 서천에서 한밤중에 규모 3.6의 지진이 발생했대요.",
@@ -28275,7 +28303,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08Mt84f-dkueF3qwQ3jSt0mW-2Mfl_snGc9I1x7nhYGabvMTfIBtvhSDyYCY"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28301,7 +28329,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxq_O2NZVFCW7uTKM2XJxLoLEBW75lnVLM9g5kX3bwS1wAQKHSqK829REKNKs"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28327,7 +28355,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28353,7 +28381,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28379,7 +28407,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28405,7 +28433,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28457,7 +28485,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRX0p-OvH1ouL19o7z3UPh2i2VdFOtGpTT1uisV8x-Ow5_Ok_2FvGkb5X6AG4"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28483,7 +28511,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKIOHubk96ui7OjyjHd1nq3O6f43ZzspWKIXqcrBDokQV7Cr1y7zGhqo6m8Y4"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28535,7 +28563,33 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
     }
    ],
-   "at": "2026-12-23 05:17",
+   "at": "2026-12-23 05:31",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "정청래",
+   "news": [
+    {
+     "t": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ4XBtUmcn302K7Vuk5Vapa_o2Gi8KwhebYM1wb1mhszNd4mzbo6z9A17ZuLY"
+    },
+    {
+     "t": "민주당 윤리심판원 “최민희 최고위원 징계 재심 기각”…‘당원권 정지 2년’ 확정",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744313",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwXwQYvM99NzgrVYU0VhGZuU6dy9gPLQ9AAjrPejox-qD3kUIeLeG8uEsTXs"
+    },
+    {
+     "t": "‘원칙론’ 고수하는 김민석… 뭉치는 친청 ‘계파전쟁’ 채비",
+     "u": "https://www.segye.com/newsView/20261222516329",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb26_zkJeKdLnjfDYT2e5dnnmU80ifv9uOlnihUpKFuCfjxbSdCLEDZ4mTRp4"
+    }
+   ],
+   "at": "2026-12-23 05:31",
    "sec": "정치",
    "sec2": []
   }
@@ -28543,12 +28597,40 @@
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 05:17",
+ "updated": "2026-12-23 05:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "정청래",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
+     "u": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ4XBtUmcn302K7Vuk5Vapa_o2Gi8KwhebYM1wb1mhszNd4mzbo6z9A17ZuLY"
+    },
+    {
+     "t": "민주당 윤리심판원 “최민희 최고위원 징계 재심 기각”…‘당원권 정지 2년’ 확정",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744313",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwXwQYvM99NzgrVYU0VhGZuU6dy9gPLQ9AAjrPejox-qD3kUIeLeG8uEsTXs"
+    },
+    {
+     "t": "‘원칙론’ 고수하는 김민석… 뭉치는 친청 ‘계파전쟁’ 채비",
+     "u": "https://www.segye.com/newsView/20261222516329",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb26_zkJeKdLnjfDYT2e5dnnmU80ifv9uOlnihUpKFuCfjxbSdCLEDZ4mTRp4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
   {
    "kw": "서영교",
    "traffic": "100+",
@@ -28572,8 +28654,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28600,8 +28682,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRX0p-OvH1ouL19o7z3UPh2i2VdFOtGpTT1uisV8x-Ow5_Ok_2FvGkb5X6AG4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28628,8 +28710,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -28656,8 +28738,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28684,8 +28766,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKIOHubk96ui7OjyjHd1nq3O6f43ZzspWKIXqcrBDokQV7Cr1y7zGhqo6m8Y4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28712,8 +28794,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08Mt84f-dkueF3qwQ3jSt0mW-2Mfl_snGc9I1x7nhYGabvMTfIBtvhSDyYCY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28740,8 +28822,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28768,8 +28850,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxq_O2NZVFCW7uTKM2XJxLoLEBW75lnVLM9g5kX3bwS1wAQKHSqK829REKNKs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28796,36 +28878,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "두번째 시그널",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "‘두번째 시그널’ 김혜수 흔적 없이 사라졌다",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
-    },
-    {
-     "t": "이제훈의 가치…'두번째 시그널' 박해영의 '분노와 오열'",
-     "u": "https://www.etnews.com/20261222000140",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP3pDIUFhWdKjq4qCIfjgNGufBnjrnhPdlTfZMoxFnjxBFP3PDcz1v3jUZ0dk"
-    },
-    {
-     "t": "'두번째 시그널' 김혜수·이제훈, 안재홍과 조우진의 연결고리 포착",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3788969",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   }
