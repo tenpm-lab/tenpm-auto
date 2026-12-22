@@ -13,7 +13,7 @@ SPEC=dict(key='enmix',word='엔믹스하다',
  mean=["갑자기 분위기를","확 바꾸는 것"],
  sub=("한 노래 안에서 곡이 확 바뀌듯","분위기가 갑자기 바뀔 때 써요"),
  origin=(("노래 중간에 전혀 다른 곡처럼","확 바뀌는 아이돌 엔믹스 스타일"),("2026 신조어 테스트","1번 문제로도 나왔어요")),
- ex=["회의 중에 갑자기 엔믹스함ㅋㅋ","분위기가 한순간에 바뀌었어"])
+ ex=[("회의 중에 갑자기 엔믹스함ㅋㅋ","L",False),("아 분위기 확 바뀌었다는 거야?","R",True),("ㅇㅇ 맞아ㅋㅋ","L",False)])
 T={'light':dict(BG=(255,255,255),FG=(20,20,28),ACC=(255,61,110),ON=(255,255,255),SUR=(255,255,255),LINE=(20,20,28),SH=(20,20,28),SUB=(110,110,120)),
    'dark':dict(BG=(16,16,24),FG=(255,255,255),ACC=(255,224,0),ON=(16,16,24),SUR=(34,34,48),LINE=(255,255,255),SH=None,SUB=(170,170,185))}
 def run(name):
@@ -62,7 +62,9 @@ def run(name):
         d.line((W/2-60,y+60,W/2+60,y+60),fill=c['SUB'],width=4)
         y=ctext(d,sp['origin'][1][0],46,y+110,c['SUB'],R);ctext(d,sp['origin'][1][1],46,y+18,c['SUB'],R);S.append(im)
         im,d=new(5,N);ctext(d,"이렇게 쓰면 돼요",64,330,c['ACC'])
-        y=bubble(d,ex[0],470,'L');y=bubble(d,ex[1],y,'L');bubble(d,"아~ 그런 뜻이었어?",y+10,'R',True);S.append(im)
+        y=470
+        for t,side,acc in ex: y=bubble(d,t,y,side,acc)
+        S.append(im)
         im,d=new(6,N)
         box(d,(W/2-160,200,W/2+160,520),c['ACC'],90,s=0,o=0);cmid(d,"뚜둥",120,360,c['ON'])
         y=ctext(d,"요즘 뭐 뜸?",110,610,c['FG']);ctext(d,"넘겨보면 앎",110,y+30,c['ACC'])
