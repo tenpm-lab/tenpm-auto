@@ -13,7 +13,7 @@ SPEC=dict(key='enmix',word='엔믹스하다',
  mean=["갑자기 분위기를","확 바꾸는 것"],
  sub=("한 노래 안에서 곡이 확 바뀌듯","분위기가 갑자기 바뀔 때 써요"),
  origin=(("노래 중간에 전혀 다른 곡처럼","확 바뀌는 아이돌 엔믹스 스타일"),("2026 신조어 테스트","1번 문제로도 나왔어요")),
- ex=[("회의 중에 갑자기 엔믹스함ㅋㅋ","L",False),("아 분위기 확 바뀌었다는 거야?","R",True),("ㅇㅇ 맞아ㅋㅋ","L",False)])
+ ex=[("아까 회의 중에\n팀장님 갑자기 엔믹스함ㅋㅋ","L",False),("엥 그게 뭔 말이야ㅋㅋ","R",True),("분위기 갑자기 확 바뀌었잖아\n그걸 엔믹스한다고 해ㅋㅋ","L",False)])
 T={'light':dict(BG=(255,255,255),FG=(20,20,28),ACC=(255,61,110),ON=(255,255,255),SUR=(255,255,255),LINE=(20,20,28),SH=(20,20,28),SUB=(110,110,120)),
    'dark':dict(BG=(16,16,24),FG=(255,255,255),ACC=(255,224,0),ON=(16,16,24),SUR=(34,34,48),LINE=(255,255,255),SH=None,SUB=(170,170,185))}
 def run(name):
@@ -33,10 +33,13 @@ def run(name):
             cx=W-70-(tot-1-i)*34;d.ellipse((cx-9,76,cx+9,94),fill=c['FG'] if i==n-1 else None,outline=c['FG'],width=3)
         return im,d
     def bubble(d,t,y,side,acc=False,s=60):
-        f=F(s);b=d.textbbox((0,0),t,font=f);w=b[2]-b[0]+100;h=b[3]-b[1]+84
+        f=F(s);L=t.split("\n");bs=[d.textbbox((0,0),l,font=f) for l in L]
+        lh=int(s*1.35);w=max(b[2]-b[0] for b in bs)+100;h=lh*(len(L)-1)+(bs[-1][3]-bs[-1][1])+84+(bs[0][1] if False else 0)
         x=70 if side=='L' else W-80-w
-        box(d,(x,y,x+w,y+h),c['ACC'] if acc else c['SUR'],50,o=8)
-        d.text((x+50-b[0],y+42-b[1]),t,font=f,fill=c['ON'] if acc else c['FG']);return y+h+70
+        box(d,(x,y,x+w,y+h),c['ACC'] if acc else c['SUR'],50 if len(L)==1 else 44,o=8)
+        for i,(l,b) in enumerate(zip(L,bs)):
+            d.text((x+50-b[0],y+42-bs[0][1]+i*lh),l,font=f,fill=c['ON'] if acc else c['FG'])
+        return y+h+70
     def tag(d,t,y,s=48):
         f=F(s);b=d.textbbox((0,0),t,font=f);w=b[2]-b[0]+90;h=b[3]-b[1]+50
         d.rounded_rectangle((W/2-w/2,y,W/2+w/2,y+h),radius=h/2,fill=c['ACC']);d.text((W/2-(b[2]-b[0])/2-b[0],y+25-b[1]),t,font=f,fill=c['ON']);return y+h
