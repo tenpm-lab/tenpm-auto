@@ -356,7 +356,7 @@
   {
    "kw": "두번째 시그널",
    "first": "00:46",
-   "last": "04:31",
+   "last": "04:47",
    "best": 1,
    "news": [
     {
@@ -384,20 +384,20 @@
   {
    "kw": "서천 지진",
    "first": "01:01",
-   "last": "04:31",
+   "last": "04:47",
    "best": 1,
    "news": [
+    {
+     "t": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
+    },
     {
      "t": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
      "u": "https://imnews.imbc.com/news/2026/society/article/10002491_36918.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREA8KnayOfWvwSOdJhjNboMkAGrHM18EEDO0I8WjgQ2_J96A0MMIGNM7cl6Nw"
-    },
-    {
-     "t": "충남 서천에서 규모 3.6 지진 발생",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463728",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     },
     {
      "t": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
@@ -412,26 +412,26 @@
   {
    "kw": "재난문자",
    "first": "01:01",
-   "last": "04:31",
+   "last": "04:47",
    "best": 2,
    "news": [
     {
-     "t": "기후재난 예측 AI 플랫폼 구축…드론 데이터 연계시스템 확대",
-     "u": "https://www.yna.co.kr/view/AKR20261222062700530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH8jM2U30ZSla7tLQzOG9f9SfHqFEIxNDNEQJWBNCe_2ly1ziTySf5wNPbATE"
+     "t": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
     },
     {
-     "t": "행안부, 새해 AI 기반 재난관리 시동…재난 예측 플랫폼 구축",
-     "u": "https://zdnet.co.kr/view/?no=20261222140600",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRlJ4mFPENZCkob0khNljgOc3JiErBqSGqQ8MCF77heJR5KzqZOQ9oCy1KtA8"
+     "t": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk-HU5JPG9S-PfftcJq8aoEJ8H9h7NXgLkb1Cjnyy_7nJksLnfwSq5toFa9B4"
     },
     {
-     "t": "위험지역에만 재난문자 발송…행안부, 기술 개발 착수",
-     "u": "https://www.newsis.com/view/NISX20261222_0003918725",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxq_O2NZVFCW7uTKM2XJxLoLEBW75lnVLM9g5kX3bwS1wAQKHSqK829REKNKs"
+     "t": "[속보] 경기 포천 동교동 공장 화재 발생",
+     "u": "https://www.etoday.co.kr/news/view/2664130",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
    "sec": "사회",
@@ -440,7 +440,7 @@
   {
    "kw": "국내총생산",
    "first": "01:46",
-   "last": "04:31",
+   "last": "04:47",
    "best": 1,
    "news": [
     {
@@ -451,8 +451,8 @@
     },
     {
      "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
-     "s": "마켓인",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
+     "s": "이데일리",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
     },
     {
@@ -468,7 +468,7 @@
   {
    "kw": "일본 지진",
    "first": "01:46",
-   "last": "04:31",
+   "last": "04:47",
    "best": 2,
    "news": [
     {
@@ -496,7 +496,7 @@
   {
    "kw": "한국 지진",
    "first": "01:46",
-   "last": "04:31",
+   "last": "04:47",
    "best": 4,
    "news": [
     {
@@ -524,7 +524,7 @@
   {
    "kw": "돌싱앤모솔2",
    "first": "02:16",
-   "last": "04:31",
+   "last": "04:47",
    "best": 5,
    "news": [
     {
@@ -580,7 +580,7 @@
   {
    "kw": "푸바오",
    "first": "03:46",
-   "last": "04:31",
+   "last": "04:47",
    "best": 1,
    "news": [
     {
@@ -608,7 +608,7 @@
   {
    "kw": "청주",
    "first": "03:46",
-   "last": "04:31",
+   "last": "04:47",
    "best": 4,
    "news": [
     {
@@ -632,38 +632,37 @@
    ],
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "스타필드 청라",
+   "first": "04:47",
+   "last": "04:47",
+   "best": 10,
+   "news": [
+    {
+     "t": "‘스타필드 청라’ 건립 속도⋯신세계, 내년 공사비 4000억원 투입",
+     "u": "https://www.etoday.co.kr/news/view/2664179",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGg-wov6FvDW9cr0HRy9uo5PpWA_dlJ_g14ZMbjIJQiX5jQXO5PuxR5LENLHM"
+    },
+    {
+     "t": "현대산업개발 “검토 중” vs 대우건설 “검토 안 해”…청라의료복합타운 시공사 선정 지연",
+     "u": "https://news.ifm.kr/news/articleView.html?idxno=487964",
+     "s": "경인방송 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4AdgWLSgFrgxQQsdBKM9s8hNAaQlVwB_KnjM7m9swCPt7sqGhvR5ZWBSm2SY"
+    },
+    {
+     "t": "서울아산청라병원 건물 시공사 선정, 내년으로",
+     "u": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801683.html",
+     "s": "헬스조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2NWR9XZDYWD_FK_qhPLTsh7AWiWOKzL4sNLcCJ5Vq72HS1oFQhK8et8w5lBk"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "김우석": {
-   "why": "배우 김우석과 강나언이 공개 열애 2년 만에 결별했다고 해요.",
-   "topic": "김우석 강나언 결별",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "broken heart sad couple"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.27186b6dd5c04cd8934d4b1f24efbf90_R.jpeg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/hot-issues/12236580",
-   "story": "가수 겸 배우 김우석과 배우 강나언이 공개 열애 2년 만에 연인 관계를 정리했어요. 17일 김우석의 소속사는 두 사람이 최근 결별한 것이 맞다고 밝혔어요. 두 사람은 서로를 응원하는 좋은 동료로 남기로 했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8384/28512360073_f17f80f386_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7dba51b9-8594-44d3-ae7c-54718fb55cb7/thumb/?format=json",
-    "by": "Jangra Works",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/46488122@N05/28512360073"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkPaBBk86yf6Nl0O9ApRpABagvpRDFhETfCqY1NcijuOmGvpa5HzYbmf84prY"
-  },
   "마이크론 실적발표": {
    "why": "메모리 풍향계인 마이크론의 실적 발표를 앞두고 고점론 시험대에 올랐대요.",
    "topic": "마이크론 실적발표 앞둬",
@@ -18159,34 +18158,36 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlUK6xKdfyjnoSJbntNWFCt-2UmSSHNKHMjadPxGN0yJQmUjta6SRbfLcGakI"
   },
-  "푸바오": {
-   "why": "중국으로 돌아간 푸바오 동생들이 새로운 환경에 적응하고 식욕이 늘었대요.",
-   "topic": "푸바오 동생들 근황 공개",
+  "이차 전지": {
+   "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
+   "topic": "경북도 이차전지 R&D",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
-   "sec2": [],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "giant panda eating bamboo"
+    "q": "battery manufacturing factory"
    },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222185500083_01_i_P4.jpg",
+   "img": "https://img0.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218930005300_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222185500083",
-   "story": "한국에서 태어나 중국으로 돌아간 쌍둥이 판다 루이바오와 후이바오의 현지 적응 영상이 공개됐어요. 귀국 일주일 만에 경계심이 줄고 식욕이 늘어난 모습이 담겼대요.",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222088300053",
+   "story": "산업용 전기료가 내려가면서 철강과 이차전지 산업에 숨통이 트였다고 해요. 인터지스는 반도체와 이차전지 맞춤 물류센터를 개소했어요. 지식재산처는 이차전지 등 10개 기술분야의 특허심사 기준을 정비한다고 해요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
-    "s": "https://api.openverse.org/v1/images/73fd3af5-e6c4-41f6-ab52-3e8f42af09cb/thumb/?format=json",
-    "by": "KQuhen",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192645977"
+    "u": "https://live.staticflickr.com/2537/4113210324_b61e01a9ed_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ace54763-2893-43f9-8998-47992db3f1c9/thumb/?format=json",
+    "by": "HTS Ultra-Rack",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/43070267@N08/4113210324"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
   },
   "일본 지진": {
    "why": "일본 홋카이도 인근 해역에서 규모 7.2의 지진이 발생했대요.",
@@ -18217,63 +18218,34 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvYtVi3vvDqQXCdald-CHqjUabH8TxyFyDm-aRF1mz6Tuslf5boNz9Fz_J_1Q"
   },
-  "두번째 시그널": {
-   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
-   "topic": "두번째 시그널 김혜수 흔적",
+  "한국 지진": {
+   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
+   "topic": "충남 서천 규모 4.2 지진",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "tv drama script"
+    "q": "seismograph earthquake monitoring"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
-   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122265067",
+   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
-  },
-  "국내총생산": {
-   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
-   "topic": "일본 1인당 GDP 한국 추월",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "economic chart growth"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612222243001",
-   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
-    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
-    "by": "GiovanniMartin16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
   },
   "재난문자": {
    "why": "경기 포천 의류창고에서 불이 나서 헬기를 투입해 진화했대요.",
@@ -18333,6 +18305,35 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxLgY6QBCUg5Oq2cfuoI_l5hbHrfgU3S1qh5gAJNtC4MKf9LHjDFi_UZnfGc0"
   },
+  "푸바오": {
+   "why": "중국으로 돌아간 푸바오 동생들이 새로운 환경에 적응하고 식욕이 늘었대요.",
+   "topic": "푸바오 동생들 근황 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "giant panda eating bamboo"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222185500083_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222185500083",
+   "story": "한국에서 태어나 중국으로 돌아간 쌍둥이 판다 루이바오와 후이바오의 현지 적응 영상이 공개됐어요. 귀국 일주일 만에 경계심이 줄고 식욕이 늘어난 모습이 담겼대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
+    "s": "https://api.openverse.org/v1/images/73fd3af5-e6c4-41f6-ab52-3e8f42af09cb/thumb/?format=json",
+    "by": "KQuhen",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192645977"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
+  },
   "청주": {
    "why": "청주공항에서 일본 구마모토 정기노선이 취항하며 일본 각지로 운항이 확대된대요.",
    "topic": "청주공항 일본 노선 확대",
@@ -18361,6 +18362,64 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=70607312"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMzLojFtlqsABhjrYIEBCodJSDY4hvcVYQSWDau7AwkHy8eBwS3FULx9Ca3S0"
+  },
+  "두번째 시그널": {
+   "why": "김혜수의 흔적이 없이 사라졌다고 하네요.",
+   "topic": "두번째 시그널 김혜수 흔적",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama script"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/22/news-p.v1.20261222.9b920c1e1e064de2818136edd00e25d2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12240448",
+   "story": "드라마 '두번째 시그널'에서 김혜수의 흔적이 없이 사라졌다고 해요. 과거를 바꾸려다 소멸한 현재와 뒤바뀐 과거 행적이 그려졌어요. 이제훈은 오열했고, 8부작으로 종영했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCWVSeYTmWHui7QGoM8a0Lr9EGg28YTAe7pQUxqT8oM7GpJiB1mrsWIrnMTQc"
+  },
+  "국내총생산": {
+   "why": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요.",
+   "topic": "일본 1인당 GDP 한국 추월",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "economic chart growth"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/22/news-p.v1.20261222.b74ea854af814c75ade8f4076ae68cb1_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612222243001",
+   "story": "일본의 1인당 GDP가 3년 만에 한국보다 6달러 많아졌대요. 일본 내각부 자료에 따르면 지난해 일본의 1인당 명목 GDP는 3만6414달러로 집계됐어요. 엔화 약세와 장기 저성장 영향으로 순위가 변동됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/89/Historical_GDP_growth_of_South_Korea.png",
+    "s": "https://api.openverse.org/v1/images/df752ea7-911c-445d-a529-1a804796a3bf/thumb/?format=json",
+    "by": "GiovanniMartin16",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=49595075"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
   },
   "돌싱앤모솔2": {
    "why": "선장이 까망콩을 선택해 포옹하자 사월이 눈물을 흘렸대요.",
@@ -18391,65 +18450,26 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBzXVbLL5sn9pInomGeAP63nCiCqclmUFytTPdjktQKEaQ3WDLEHg4Ikk_Cp0"
   },
-  "이차 전지": {
-   "why": "기업 맞춤형 커리큘럼과 R&D 로드맵을 추진한다고 해요.",
-   "topic": "경북도 이차전지 R&D",
+  "스타필드 청라": {
+   "why": "신세계가 내년에 공사비 4000억원을 투입한다고 밝혔대요.",
+   "topic": "스타필드 청라 건립 속도",
    "tag": "",
    "by": "AI",
-   "ev": "",
+   "ev": "큰돈",
    "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "battery manufacturing factory"
-   },
-   "img": "https://img0.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122218930005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222088300053",
-   "story": "산업용 전기료가 내려가면서 철강과 이차전지 산업에 숨통이 트였다고 해요. 인터지스는 반도체와 이차전지 맞춤 물류센터를 개소했어요. 지식재산처는 이차전지 등 10개 기술분야의 특허심사 기준을 정비한다고 해요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2537/4113210324_b61e01a9ed_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ace54763-2893-43f9-8998-47992db3f1c9/thumb/?format=json",
-    "by": "HTS Ultra-Rack",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/43070267@N08/4113210324"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
-  },
-  "한국 지진": {
-   "why": "기상청에 따르면 충남 서천 동쪽서 규모 4.2 지진이 발생했대요.",
-   "topic": "충남 서천 규모 4.2 지진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "seismograph earthquake monitoring"
+    "q": "shopping mall construction site"
    },
-   "img": "https://img.hankyung.com/photo/202612/01.46742439.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122265067",
-   "story": "충남 서천 동쪽에서 규모 4.2의 지진이 발생했대요. 기상청에 따르면 이번 지진은 해당 지역 인근에서 관측되었어요.",
+   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261222170753_2437664_1200_676.jpg",
+   "imgs": "이투데이",
+   "imgu": "https://www.etoday.co.kr/news/view/2664179",
+   "story": "신세계가 내년에 공사비 4000억원을 투입한다고 밝혔대요. 2028년 상반기 개장을 목표로 공사 중이에요. 서울아산청라병원 건물 시공사 선정은 내년으로 미뤄졌어요.",
    "sd": "2026-12-23",
    "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRD56Lv8ezMAE_zwuVH9pxLFY7HWLqSO9RXCL0QGmo28q-BFG-8TXctYki4IFo"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGg-wov6FvDW9cr0HRy9uo5PpWA_dlJ_g14ZMbjIJQiX5jQXO5PuxR5LENLHM"
   }
  },
  "recent": [
@@ -19283,58 +19303,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "토트넘",
-   "news": [
-    {
-     "t": "“손흥민은 진정한 전설이다” 외친 19살 토트넘 유망주, 독일에서 ‘잠재력 폭발’→바이에른 뮌헨 관심 “올리세 ...",
-     "u": "https://sports.khan.co.kr/article/202612190808003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGysPuyDJPhTTJvL75hnlorxbCD7mo3aWDWVRWr3yv-Xd46qQMPfIK6fC1lO0"
-    },
-    {
-     "t": "“손흥민 세리머니가 행운의 부적이라고 생각” 토트넘 팬들도 뿌듯한 시선, “어렸을 때 종종 하던 동작...진정한 전설”",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%89%E1%85%A9%E1%86%AB%E1%84%92%E1%85%B3%E1%86%BC%E1%84%86%E1%85%B5%E1%86%AB-%E1%84%89%E1%85%A6%E1%84%85%E1%85%B5%E1%84%86%E1%85%A5%E1%84%82%E1%85%B5%E1%84%80%E1%85%A1-%E1%84%92%E1%85%A2%E1%86%BC%E1%84%8B%E1%85%AE%E1%86%AB%E1%84%8B%E1%85%B4-%E1%84%87%E1%85%AE%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B5%E1%84%85%E1%85%A1%E1%84%80%E1%85%A9-%E1%84%89%E1%85%A2%E1%86%BC%E1%84%80%E1%85%A1%E1%86%A8-%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7-%E1%84%91%E1%85%A2%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AF%E1%84%83%E1%85%A9-%E1%84%88%E1%85%AE%E1%84%83%E1%85%B3%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%89%E1%85%A5%E1%86%AB--%E1%84%8B%E1%85%A5%E1%84%85%E1%85%A7%E1%86%BB%E1%84%8B%E1%85%B3%E1%86%AF-%E1%84%84%E1%85%A2-%E1%84%8C%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A9%E1%86%BC-%E1%84%92%E1%85%A1%E1%84%83%E1%85%A5%E1%86%AB-%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8C%E1%85%A1%E1%86%A8--%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%8C%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%89%E1%85%A5%E1%86%AF/blta817846f41962b79",
-     "s": "Goal.com",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWVBRp-GNHdtA2zEeVzH2v-zWWiLlZRRoQIVaXLkrQEvNeQw6lLEfb4cS7sYM"
-    },
-    {
-     "t": "\"손흥민이 경고\" 양민혁 희소식 찾아오나...'SON 후계자 1순위' 토트넘 유망주 이적 시그널, '김민재 소속팀' 뮌헨 영입 추진 가능성 점화",
-     "u": "https://www.sportschosun.com/football/2026-12-17/202612170100099730007673",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSCHn50Cq0tJoC4uv7DpmETRvOpK4VYqPmd4VZFQpw_DqQey4btHOqFaha12Y"
-    }
-   ],
-   "at": "2026-12-20 04:46",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "리버풀 토트넘",
-   "news": [
-    {
-     "t": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853358",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjX49qBIJQJYWi6Eobp-ACFjUKIrJv9ZImDM_lMFTx9EaW6dOAgs5OrgPsWuk"
-    },
-    {
-     "t": "“맨유는 매우 위험한 상대다” 아스널 아르테타, 방심은 없다...“작년에도 비슷하게 캐릭한테 졌잖아”",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102513",
-     "s": "포포투",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7wQeHEMl3dD93OJeAopoYiyScp21yOB9o2iJ0GQso4lelDBZp2yhT87xZkKc"
-    },
-    {
-     "t": "손흥민이 골 넣어준 그날 딱 한 번 이겼다… ‘꼴찌 추락 위기’ 포체티노 맨유 감독, 하필 악몽의 에미레이츠 원정",
-     "u": "https://www.besteleven.com/news/articleView.html?idxno=314990",
-     "s": "베스트일레븐",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShKWCs3fpfJfwZsWghq2HQS8j0-KGzSRy1XF75uWEoOWp8rmFlI7twmfaf9oU"
-    }
-   ],
-   "at": "2026-12-20 04:46",
-   "sec": "스포츠",
-   "sec2": []
   },
   {
    "kw": "밀란 대 코모",
@@ -28307,7 +28275,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMY-s6-JVpCyE0ZZCg3O1jZLZ40BloM37iB-I6jbX_JuS_duNspb-AvnciUU4"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "연예",
    "sec2": []
   },
@@ -28315,16 +28283,16 @@
    "kw": "서천 지진",
    "news": [
     {
+     "t": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
+    },
+    {
      "t": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
      "u": "https://imnews.imbc.com/news/2026/society/article/10002491_36918.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREA8KnayOfWvwSOdJhjNboMkAGrHM18EEDO0I8WjgQ2_J96A0MMIGNM7cl6Nw"
-    },
-    {
-     "t": "충남 서천에서 규모 3.6 지진 발생",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463728",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     },
     {
      "t": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
@@ -28333,7 +28301,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08Mt84f-dkueF3qwQ3jSt0mW-2Mfl_snGc9I1x7nhYGabvMTfIBtvhSDyYCY"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "사회",
    "sec2": []
   },
@@ -28341,25 +28309,25 @@
    "kw": "재난문자",
    "news": [
     {
-     "t": "기후재난 예측 AI 플랫폼 구축…드론 데이터 연계시스템 확대",
-     "u": "https://www.yna.co.kr/view/AKR20261222062700530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH8jM2U30ZSla7tLQzOG9f9SfHqFEIxNDNEQJWBNCe_2ly1ziTySf5wNPbATE"
+     "t": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
     },
     {
-     "t": "행안부, 새해 AI 기반 재난관리 시동…재난 예측 플랫폼 구축",
-     "u": "https://zdnet.co.kr/view/?no=20261222140600",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRlJ4mFPENZCkob0khNljgOc3JiErBqSGqQ8MCF77heJR5KzqZOQ9oCy1KtA8"
+     "t": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk-HU5JPG9S-PfftcJq8aoEJ8H9h7NXgLkb1Cjnyy_7nJksLnfwSq5toFa9B4"
     },
     {
-     "t": "위험지역에만 재난문자 발송…행안부, 기술 개발 착수",
-     "u": "https://www.newsis.com/view/NISX20261222_0003918725",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxq_O2NZVFCW7uTKM2XJxLoLEBW75lnVLM9g5kX3bwS1wAQKHSqK829REKNKs"
+     "t": "[속보] 경기 포천 동교동 공장 화재 발생",
+     "u": "https://www.etoday.co.kr/news/view/2664130",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "사회",
    "sec2": []
   },
@@ -28374,8 +28342,8 @@
     },
     {
      "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
-     "s": "마켓인",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
+     "s": "이데일리",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
     },
     {
@@ -28385,7 +28353,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "경제",
    "sec2": []
   },
@@ -28411,7 +28379,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnQ-wEXH8aWO4WQ8KguHszy4Fm2uPlQxcIP29PszZW7hqwXCHKEtDyNaYZkHA"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "사회",
    "sec2": []
   },
@@ -28437,7 +28405,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNE7CeNHi9lW_ESaZGOjdbqSxplGtrR8H3jEaJ30iOwa3CefWUUfHq9v4Aars"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "사회",
    "sec2": []
   },
@@ -28463,7 +28431,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDSLDTm3a00gQVwJ3wTPL6m3NmNWfMUZLM0V1QWTHGkEXsufIFFfNMJHxh6fc"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "연예",
    "sec2": []
   },
@@ -28515,7 +28483,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRX0p-OvH1ouL19o7z3UPh2i2VdFOtGpTT1uisV8x-Ow5_Ok_2FvGkb5X6AG4"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "생활",
    "sec2": []
   },
@@ -28541,15 +28509,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKIOHubk96ui7OjyjHd1nq3O6f43ZzspWKIXqcrBDokQV7Cr1y7zGhqo6m8Y4"
     }
    ],
-   "at": "2026-12-23 04:31",
+   "at": "2026-12-23 04:47",
    "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "스타필드 청라",
+   "news": [
+    {
+     "t": "‘스타필드 청라’ 건립 속도⋯신세계, 내년 공사비 4000억원 투입",
+     "u": "https://www.etoday.co.kr/news/view/2664179",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGg-wov6FvDW9cr0HRy9uo5PpWA_dlJ_g14ZMbjIJQiX5jQXO5PuxR5LENLHM"
+    },
+    {
+     "t": "현대산업개발 “검토 중” vs 대우건설 “검토 안 해”…청라의료복합타운 시공사 선정 지연",
+     "u": "https://news.ifm.kr/news/articleView.html?idxno=487964",
+     "s": "경인방송 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4AdgWLSgFrgxQQsdBKM9s8hNAaQlVwB_KnjM7m9swCPt7sqGhvR5ZWBSm2SY"
+    },
+    {
+     "t": "서울아산청라병원 건물 시공사 선정, 내년으로",
+     "u": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801683.html",
+     "s": "헬스조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2NWR9XZDYWD_FK_qhPLTsh7AWiWOKzL4sNLcCJ5Vq72HS1oFQhK8et8w5lBk"
+    }
+   ],
+   "at": "2026-12-23 04:47",
+   "sec": "경제",
    "sec2": []
   }
  ],
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 04:31",
+ "updated": "2026-12-23 04:47",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28595,8 +28589,8 @@
     },
     {
      "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=06179526645681144",
-     "s": "마켓인",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
+     "s": "이데일리",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
     },
     {
@@ -28672,16 +28666,16 @@
    "traffic": "10000+",
    "news": [
     {
+     "t": "[속보] 23시 58분, 충남 서천군 규모 3.6 지진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745880",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKYNYVDLeGkRjG-WWhyE1VenzEbZmC0oXBZJwk9A5nxzzC014aDuDYh5yhTro"
+    },
+    {
      "t": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
      "u": "https://imnews.imbc.com/news/2026/society/article/10002491_36918.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREA8KnayOfWvwSOdJhjNboMkAGrHM18EEDO0I8WjgQ2_J96A0MMIGNM7cl6Nw"
-    },
-    {
-     "t": "충남 서천에서 규모 3.6 지진 발생",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=463728",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     },
     {
      "t": "충남 서천 규모 3.6 지진, 올해 최대 규모 상주 지진과 타이(종합)",
@@ -28728,22 +28722,22 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "기후재난 예측 AI 플랫폼 구축…드론 데이터 연계시스템 확대",
-     "u": "https://www.yna.co.kr/view/AKR20261222062700530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRH8jM2U30ZSla7tLQzOG9f9SfHqFEIxNDNEQJWBNCe_2ly1ziTySf5wNPbATE"
+     "t": "경기 포천 의류창고서 불‥헬기 투입해 1시간 만에 초진",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002405_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInqEwj8BQH3gUoqGnWOA1gC0qSSaBOA4HaCnj1WEe98PH43530t6Xzk2zeAM"
     },
     {
-     "t": "행안부, 새해 AI 기반 재난관리 시동…재난 예측 플랫폼 구축",
-     "u": "https://zdnet.co.kr/view/?no=20261222140600",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRlJ4mFPENZCkob0khNljgOc3JiErBqSGqQ8MCF77heJR5KzqZOQ9oCy1KtA8"
+     "t": "경기 포천 의류창고서 화재…55분 만에 큰 불길 잡아",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905107",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk-HU5JPG9S-PfftcJq8aoEJ8H9h7NXgLkb1Cjnyy_7nJksLnfwSq5toFa9B4"
     },
     {
-     "t": "위험지역에만 재난문자 발송…행안부, 기술 개발 착수",
-     "u": "https://www.newsis.com/view/NISX20261222_0003918725",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxq_O2NZVFCW7uTKM2XJxLoLEBW75lnVLM9g5kX3bwS1wAQKHSqK829REKNKs"
+     "t": "[속보] 경기 포천 동교동 공장 화재 발생",
+     "u": "https://www.etoday.co.kr/news/view/2664130",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
    "mark": "same",
@@ -28808,34 +28802,32 @@
    "sec2": []
   },
   {
-   "kw": "이차 전지",
+   "kw": "스타필드 청라",
    "traffic": "100+",
    "news": [
     {
-     "t": "경북도, 새해 AI 기반 행정·산업 혁신…2조 규모 투자금융 추진",
-     "u": "https://www.yna.co.kr/view/AKR20261222088300053",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPjhbXOpy9kNuK3bTwXVTTNl9fb03YRv-dtw3678363wv0yZKPTn8DE4R7NN8"
+     "t": "‘스타필드 청라’ 건립 속도⋯신세계, 내년 공사비 4000억원 투입",
+     "u": "https://www.etoday.co.kr/news/view/2664179",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGg-wov6FvDW9cr0HRy9uo5PpWA_dlJ_g14ZMbjIJQiX5jQXO5PuxR5LENLHM"
     },
     {
-     "t": "[국립경국대 AX대학원 출범]단순 이론 교육 넘어 '현장 문제 해결형'으로…기업 맞춤형 커리큘럼·R&D 로드맵",
-     "u": "https://www.etnews.com/20261221000347",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZAae_bRMI_JhFoqEqfR4lRZzBI-ng_4t3X_mF5oLAVkRTF8Owd3P3Zdgqxv4"
+     "t": "현대산업개발 “검토 중” vs 대우건설 “검토 안 해”…청라의료복합타운 시공사 선정 지연",
+     "u": "https://news.ifm.kr/news/articleView.html?idxno=487964",
+     "s": "경인방송 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4AdgWLSgFrgxQQsdBKM9s8hNAaQlVwB_KnjM7m9swCPt7sqGhvR5ZWBSm2SY"
     },
     {
-     "t": "이철우 지사 \"내년 정책 화두는 AI·민생·세계화\"",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919562",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5t3D7smLf_8PVuSIGIZFwSXX3tGDIAjP54JRAn0ZbAvFfc2gA_Gk_M2SavmY"
+     "t": "서울아산청라병원 건물 시공사 선정, 내년으로",
+     "u": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801683.html",
+     "s": "헬스조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2NWR9XZDYWD_FK_qhPLTsh7AWiWOKzL4sNLcCJ5Vq72HS1oFQhK8et8w5lBk"
     }
    ],
-   "mark": "same",
+   "mark": "new",
    "d": 0,
    "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
+   "sec2": []
   }
  ]
 }
