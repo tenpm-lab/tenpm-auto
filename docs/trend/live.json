@@ -720,7 +720,7 @@
   {
    "kw": "황성빈",
    "first": "06:02",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -748,7 +748,7 @@
   {
    "kw": "중앙일보",
    "first": "06:16",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -776,9 +776,15 @@
   {
    "kw": "인테르 대 라치오",
    "first": "06:16",
-   "last": "07:46",
+   "last": "08:01",
    "best": 2,
    "news": [
+    {
+     "t": "'이사크센 멀티골' 라치오, 인터 2-1 꺾고 슈퍼코파 우승…시즌 첫 트로피",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854417",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShRSZM-bp24hFR1e1-m9enzig2P_E9F4WxE6sfguEUJzGYz5Jcg_r-PihjWdg"
+    },
     {
      "t": "‘우승 확률 75%’ 크리스마스 무패…라치오, 27년 만의 우승 정조준",
      "u": "https://sports.khan.co.kr/article/202612211604003",
@@ -786,16 +792,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC1sdiv4CsylfmW18p5FxOaaXvsWGCxhd5-9zEK3hKlikCGaMxV40e9-c4QF8"
     },
     {
-     "t": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=853086",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXd8f2o-AIQp6ktO8KvUC_yMOv7WAZ9YULWyzD-SrH_r2Obu5TOyBj3u6OfRM"
-    },
-    {
-     "t": "라치오, 유럽 5대 리그 유일한 무패팀…'로마 더비' 승리로 15경기 무패",
-     "u": "https://www.news1.kr/sports/overseas-soccer/6387300",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAyR_44RYabS6f03yWfowMcZuI5_rJRqh5IPGa0wUmsGQJYPdvpTDNdx3nOz8"
+     "t": "“이제 선수들에게 밥 한 번 사야겠다”… ‘유럽 5대 리그 유일 무패’ 가투소의 라치오, 개막 16경기 무패 행진에도 “겸손함 유지해야 한다”",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=315026",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnHHByyonAGET5uUEkw4Hn8tMauw6g-VpbquCuEFpnEB_larlRpwUMy-1qWXs"
     }
    ],
    "sec": "스포츠",
@@ -804,7 +804,7 @@
   {
    "kw": "스페이스x 주가",
    "first": "06:31",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -834,7 +834,7 @@
   {
    "kw": "연금",
    "first": "07:16",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -862,20 +862,20 @@
   {
    "kw": "돼지",
    "first": "07:16",
-   "last": "07:46",
+   "last": "08:01",
    "best": 2,
    "news": [
-    {
-     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
-     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
-    },
     {
      "t": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
      "u": "https://www.pigpeople.net/news/article.html?no=20542",
      "s": "돼지와사람",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
+    },
+    {
+     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
+     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
     },
     {
      "t": "경기 용인 양돈농장에서 불‥돼지 6천7백여 마리 폐사",
@@ -886,67 +886,95 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "추미애",
+   "first": "08:01",
+   "last": "08:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "민주당 경기도당 '재정혁신 TF' 첫발…4대 핵심과제 추진",
+     "u": "https://www.yna.co.kr/view/AKR20261222161300061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs8HI-qRa9nOSm1hsDReEVDufiSSLs9FP-Il_Bd9K8QKmxBHAIzctaEIynHDE"
+    },
+    {
+     "t": "경기도 내년 예산 42조2천억원…밤샘 논의 끝 새벽 의결",
+     "u": "https://www.kyeonggi.com/article/20261223580003",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoQYVzzbLVSt1Ukpdtr0pkF97B7Uf3in_g6L2_brKQDZlPdxmXuQ3nu4Qb7uw"
+    },
+    {
+     "t": "추미애 국회 지원 요청 11일 만에…민주당 경기 ‘재정혁신TF’ 출범",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339998",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD1s1-tUKgVJ6lwCsxi3vs0p9bmqfCwhaNqhiyHYFhb0yN4l8DkffOjcOMgIs"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "디지털타임스",
+   "first": "08:01",
+   "last": "08:01",
+   "best": 2,
+   "news": [
+    {
+     "t": "민생에 50조원 쏟는다…李 “내년, 국민 삶 대반전 실현”(종합)",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+    },
+    {
+     "t": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상]",
+     "u": "https://ichannela.com/news/detail/000000565666.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0G6SkGVjVjdy4KFrzeQL8eCpBhUQfGI8hYGR3AGUUWUJd4d0e8an18EaX7hQ"
+    },
+    {
+     "t": "대학가 탄핵 규탄 확산에도 침묵 지킨 李…“어떤 가시밭길도 피하지 않겠다”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60971",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOz7feUEqRjXbSivJ_ZUIqN0Q4hzs1B5aC90ttV3Kf5R4H0iKoOoJqYqS1yE"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "대구광역시",
+   "first": "08:01",
+   "last": "08:01",
+   "best": 3,
+   "news": [
+    {
+     "t": "대구어린이세상에 비수도권 첫 '단풍잎 놀이터' 조성",
+     "u": "https://www.yna.co.kr/view/AKR20261222130600053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_gsV989ZgEArspYN5AtKMIJpQYDFJSCrbTscruPCubRuEC0a7DtaS1Vrkaf0"
+    },
+    {
+     "t": "대구어린이세상 '단풍잎 놀이터' 4호…넥슨재단 지원",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919647",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCD2tnNoWqA-q0vhwLCBKMa6yJyVJ0F2yIp2BZASiDs4HVdTI0EXMEljsO8Y"
+    },
+    {
+     "t": "넥슨재단, ‘단풍잎 놀이터’ 대구시에 조성…어린이 의견 반영",
+     "u": "https://game.mk.co.kr/news/all/12240257",
+     "s": "매경 게임진",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaE7Q1EFyPfy1OaI2J4PxFsyepDBgKi2IyCCwbVqprnraXOh1QQlJ3wO40Nhw"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "why": {
-  "이다현": {
-   "why": "편한 환경을 벗어나 강해지려고 일본 배구 도전을 결심했대요.",
-   "topic": "배구선수 이다현 일본 진출",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "female volleyball player"
-   },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202612/1025687_2055063_7979.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025687",
-   "story": "한국 배구 국가대표 이다현이 일본 여자배구 무대에 도전장을 내밀었어요. 편한 환경을 벗어나 강해지려고 일본행을 결심했다고 밝혔어요. 수려한 외모와 소탈한 매력으로 현지 팬들의 시선도 사로잡고 있어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/5/57/A_volley_ball_match_between_male_and_female_Volleyball_players.jpg",
-    "s": "https://api.openverse.org/v1/images/71824065-6fed-4d2f-9eca-78b6873aba57/thumb/?format=json",
-    "by": "Mayor Daniel",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=183409274"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuglVRJBRdcbCE4OfduilEulQ5tgwJRqOymxfpXYUy42qlWyb2IPoAvRu07Tc"
-  },
-  "이준영": {
-   "why": "이준영이 펀덱스 어워드 2026 화제성 주연상을 받았대요.",
-   "topic": "이준영 펀덱스 주연상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.45d34e9b952a4dd6a6d05a35a2d15eaa_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/hot-issues/12236947",
-   "story": "군 복무 중인 이준영이 펀덱스어워드 2026에서 대상과 남자 주연상을 받았대요. 화제성 주연상과 대상을 거머쥐며 2관왕을 차지했어요. 시상식에는 아버지가 대신 참석해 자리를 빛냈어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf92crIGgF5hTkrYBdyfLOBd0CHL99fx8SCa2P8-h0zlskqHKaQcw_rp1IC6k"
-  },
   "한경": {
    "why": "외국인이 11월에 국내 주식을 20조원 가까이 팔았대요.",
    "topic": "외국인 주식 20조 팔아",
@@ -18410,6 +18438,64 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbmg1xsCiLM2n4eEMl9pPJiPI9iw6EwkxRIFagaRGNzlS_urLmzO7z6wQtX3c"
   },
+  "정청래": {
+   "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
+   "topic": "정청래 탄핵 발언 공방",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "정청래"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135216057.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
+   "story": "더불어민주당이 최민희 의원의 당원권 정지 2년 중징계를 확정했어요. 이에 대해 정청래 의원은 울분을 토하며 최 의원과 함께 사찰을 찾는 등 반발했어요. 최민희 징계를 두고 당내 계파 간 대립이 격화하고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "델리민주 [더불어민주당]",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Jung_Chung-rae%27s_Portrait_(2026.6).png"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
+  },
+  "서영교": {
+   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
+   "topic": "서영교 조희대 탄핵 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly hall"
+   },
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
+   "story": "서영교 국회 탄핵소추단장이 기자간담회를 열었어요. 김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요. 헌법재판소는 초유의 대법원장 탄핵 심판 쟁점 검토에 들어갔어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
+    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
+    "by": "ScareCriterion12",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
+  },
   "중앙일보": {
    "why": "중앙일보의 미래를 함께 개척해 나갈 패기와 열정을 지닌 인재를 찾는데요.",
    "topic": "중앙일보 신입사원 채용",
@@ -18438,6 +18524,66 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwCjZEySvH1i-XihFmPaXJ3JIfZYTSMPWRrXAphVBj_8v59DCDHcFnBlYnyTs"
+  },
+  "디지털타임스": {
+   "why": "이 대통령이 내년에 민생에 50조원을 쏟아 국민 삶 대반전을 실현하겠다고 했대요.",
+   "topic": "민생 50조원 투입 예고",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly building seoul"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122201002652200278251.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
+   "story": "이재명 대통령이 내년에 민생에 50조원을 쏟아 국민 삶 대반전을 실현하겠다고 밝혔어요. 국가 간 관계에서 갈등은 불가피하므로 외교 과정에서 갈등 자체를 문제 삼아서는 안 된다고 말했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Korea-Seoul-Yeouido-National_Assembly_Building-06.jpg",
+    "s": "https://api.openverse.org/v1/images/56ff01e8-cc79-4968-9e42-1a80ee1355c9/thumb/?format=json",
+    "by": "Alain Seguin at Flickr, from Ottawa, Can",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=7976231"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+  },
+  "인테르 대 라치오": {
+   "why": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌한대요.",
+   "topic": "인테르 라치오 수페르코파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "football stadium match"
+   },
+   "img": "https://img1.qunliao.info/fastdfs8/M00/47/22/1200x-/-/-/rBXRDGsq5QCAE-PLAA9cTSvK200029.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100101447",
+   "story": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌했어요. 인터 밀란의 주장 라우타로 마르티네스는 라치오전에서 수페르코파 이탈리아나 단독 최다 득점 기록에 도전해요. 한편 트랜스퍼마르크트가 발표한 세리에A 구단 가치에서 라치오는 9440만 유로 급증했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
+    "by": "Ludovic_P",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm7facxHPUIp5Hbala2dM4LAjEXZOHZckYpeKS7qUp7mMfFex-dn7O4PTKLCo"
   },
   "황성빈": {
    "why": "윤동희와 함께 롯데 외야수 주전 경쟁이 치열해질 거래요.",
@@ -18468,6 +18614,35 @@
     "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
    }
   },
+  "대구광역시": {
+   "why": "넥슨재단이 비수도권 최초로 대구어린이세상에 단풍잎 놀이터를 조성했대요.",
+   "topic": "대구어린이세상 단풍잎 놀이터",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "children playground slide"
+   },
+   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222130600053_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222130600053",
+   "story": "넥슨재단이 9억원을 지원해 비수도권 최초로 대구어린이세상에 단풍잎 놀이터를 조성하기로 했어요. 대구시는 넥슨재단, 초록우산과 함께 단풍잎 놀이터 4호 조성을 위한 업무협약을 맺었어요. 추경호 대구시장은 개인택시조합 예산 집행 사실관계를 철저히 규명하라고 지시했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c4/HK_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E5%8D%9C%E5%85%AC%E8%8A%B1%E5%9C%92_Blake_Garden_%E5%85%92%E7%AB%A5%E6%BB%91%E6%A2%AF_children_Playground_slide_June_2017_Lnv2_01.jpg",
+    "s": "https://api.openverse.org/v1/images/fc4e45c9-50e7-4f5b-a02f-44e9066a21cf/thumb/?format=json",
+    "by": "Hgodtueff",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=59794180"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_gsV989ZgEArspYN5AtKMIJpQYDFJSCrbTscruPCubRuEC0a7DtaS1Vrkaf0"
+  },
   "돼지": {
    "why": "새벽 경기 용인의 대형 돈사에서 불이 나 돼지 6,780마리가 폐사했대요.",
    "topic": "용인 양돈농장 대형 화재",
@@ -18496,93 +18671,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=20008544"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
-  },
-  "연금": {
-   "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
-   "topic": "한투증권 퇴직연금 ELB 중단",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "financial document chart"
-   },
-   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/16/2026121680128_0.png",
-   "imgs": "인베스트조선",
-   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680129.html",
-   "story": "중소기업 퇴직연금기금제도 푸른씨앗의 적립금이 출범 4년 만에 2조원을 돌파했어요. 중소기업 노동자 22만 명의 노후를 함께 준비하는 푸른씨앗이 적립금 2조원을 넘겼대요. 정부는 위험직무 순직 공무원 유족연금과 사망조위금을 올릴 예정이래요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
-    "s": "https://api.openverse.org/v1/images/968a6081-50ec-418d-91da-3a8f0a8f16b8/thumb/?format=json",
-    "by": "kenteegardin",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/26373139@N08/6093690339"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
-  },
-  "정청래": {
-   "why": "분위기 일신용 탄핵 관련 정청래 발언을 두고 당내외 비판이 나왔대요.",
-   "topic": "정청래 탄핵 발언 공방",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "정청래"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135216057.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Politics/article/all/20261217/135215972/1",
-   "story": "더불어민주당이 최민희 의원의 당원권 정지 2년 중징계를 확정했어요. 이에 대해 정청래 의원은 울분을 토하며 최 의원과 함께 사찰을 찾는 등 반발했어요. 최민희 징계를 두고 당내 계파 간 대립이 격화하고 있어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Jung_Chung-rae%27s_Portrait_%282026.6%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "델리민주 [더불어민주당]",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Jung_Chung-rae%27s_Portrait_(2026.6).png"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLKp8jFBUuTE-C7k0pC8GaF_ulCnq608HizoNV44TtS5m-3WfVrzonyfBjbWY"
-  },
-  "인테르 대 라치오": {
-   "why": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌한대요.",
-   "topic": "인테르 라치오 수페르코파",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://img1.qunliao.info/fastdfs8/M00/47/22/1200x-/-/-/rBXRDGsq5QCAE-PLAA9cTSvK200029.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100101447",
-   "story": "인터 밀란과 라치오가 22일 산시로서 수페르코파 이탈리아나에서 격돌했어요. 인터 밀란의 주장 라우타로 마르티네스는 라치오전에서 수페르코파 이탈리아나 단독 최다 득점 기록에 도전해요. 한편 트랜스퍼마르크트가 발표한 세리에A 구단 가치에서 라치오는 9440만 유로 급증했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm7facxHPUIp5Hbala2dM4LAjEXZOHZckYpeKS7qUp7mMfFex-dn7O4PTKLCo"
   },
   "스페이스x 주가": {
    "why": "일론 머스크가 성탄 선물로 미국 아동들에게 스페이스X 주식을 쐈대요.",
@@ -18615,9 +18703,38 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
   },
-  "서영교": {
-   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
-   "topic": "서영교 조희대 탄핵 비판",
+  "연금": {
+   "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
+   "topic": "한투증권 퇴직연금 ELB 중단",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "financial document chart"
+   },
+   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/16/2026121680128_0.png",
+   "imgs": "인베스트조선",
+   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680129.html",
+   "story": "중소기업 퇴직연금기금제도 푸른씨앗의 적립금이 출범 4년 만에 2조원을 돌파했어요. 중소기업 노동자 22만 명의 노후를 함께 준비하는 푸른씨앗이 적립금 2조원을 넘겼대요. 정부는 위험직무 순직 공무원 유족연금과 사망조위금을 올릴 예정이래요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6084/6093690339_a09493f126_b.jpg",
+    "s": "https://api.openverse.org/v1/images/968a6081-50ec-418d-91da-3a8f0a8f16b8/thumb/?format=json",
+    "by": "kenteegardin",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/26373139@N08/6093690339"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_nP6JT6WUJjReHvwDMiwVRma-XfXo8grO1uzJL88ykBF8bndgXQwG9-aZW4o"
+  },
+  "추미애": {
+   "why": "추미애 국회 지원 요청 11일 만에 민주당 경기 재정혁신TF가 출범했대요.",
+   "topic": "추미애 경기 재정혁신TF 출범",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18625,24 +18742,24 @@
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "national assembly hall"
+    "t": "person",
+    "q": "추미애"
    },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
-   "story": "서영교 국회 탄핵소추단장이 기자간담회를 열었어요. 김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요. 헌법재판소는 초유의 대법원장 탄핵 심판 쟁점 검토에 들어갔어요.",
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222161300061_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222161300061",
+   "story": "추미애 경기도지사가 지방재정 위기 극복을 위한 입법 지원을 요청한 지 11일 만에 민주당 경기도당 재정혁신TF가 출범했어요. 도의회는 밤샘 논의 끝에 42조2천653억원의 2027년 경기도 예산안을 수정 의결했대요. 추 지사는 안성의료복지사회적협동조합 등을 찾아 사회연대경제 현장을 점검했어요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
-    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
-    "by": "ScareCriterion12",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/31/Choo_Mi-ae_20261002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/3/31/Choo_Mi-ae_20261002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "경기도청",
+    "lic": "KOGL Type 1",
+    "src": "https://commons.wikimedia.org/wiki/File:Choo_Mi-ae_20261002.jpg"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs8HI-qRa9nOSm1hsDReEVDufiSSLs9FP-Il_Bd9K8QKmxBHAIzctaEIynHDE"
   }
  },
  "recent": [
@@ -19095,7 +19212,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSglATJuctxbC9NQ-uiF7WI3kFq5pI-YDqpvbR9qZGIK75DRYkQGV90JNZDn40"
     }
    ],
-   "at": "2026-12-23 07:46",
+   "at": "2026-12-23 08:01",
    "sec": "경제",
    "sec2": []
   },
@@ -19352,32 +19469,6 @@
     }
    ],
    "at": "2026-12-21 07:21",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "맨시티 대 헐 시티",
-   "news": [
-    {
-     "t": "‘홀란드 멀티골’ 맨시티, 헐 시티 2-1 제압…아스널 승점 3점 차 추격",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853371",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlAj8Di-gtjpgqjfwQ643czZh8d-QGEyhl4AvXcikBlPCbeZE9K45gXex9NLQ"
-    },
-    {
-     "t": "마레스카, 헐 시티전 앞두고 부상 현황 전해",
-     "u": "https://kr.mancity.com/news/mens/manchester-city-v-hull-city-enzo-maresca-provides-injury-update-63933197",
-     "s": "Manchester City FC",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAS1kl7gl9fs2B5HNF6fhzQzRqF6eacJmQf7PklTA0J4jPILe91q54eykwBjA"
-    },
-    {
-     "t": "선발 라인업 맨체스터 시티 대 헐 시티: 팀 소식·부상자 명단 | 프리미어리그",
-     "u": "https://m.dongqiudi.com/ko/lineups/54483778",
-     "s": "懂球帝",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2HzMib7QxR2QXziWw6Qk9GauGi2snNzyEI_O6-GSmS3A80EcEpzPORQ0yJ2g"
-    }
-   ],
-   "at": "2026-12-20 07:47",
    "sec": "스포츠",
    "sec2": []
   },
@@ -23197,7 +23288,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC2KX0vFos7Dnn1Q_eVjbf-ck9DoBdSz0mpHgXkAzbkvl08PbyefkXelZovJM"
     }
    ],
-   "at": "2026-12-23 07:46",
+   "at": "2026-12-23 08:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28514,7 +28605,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Af4K_8w9fBYZhIqmm43U_BOHpg5GE3Ym5A4jNtzk777PF6d8IKkWLm7eYmc"
     }
    ],
-   "at": "2026-12-23 07:46",
+   "at": "2026-12-23 08:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28522,25 +28613,25 @@
    "kw": "인테르 대 라치오",
    "news": [
     {
+     "t": "'이사크센 멀티골' 라치오, 인터 2-1 꺾고 슈퍼코파 우승…시즌 첫 트로피",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854417",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShRSZM-bp24hFR1e1-m9enzig2P_E9F4WxE6sfguEUJzGYz5Jcg_r-PihjWdg"
+    },
+    {
      "t": "‘우승 확률 75%’ 크리스마스 무패…라치오, 27년 만의 우승 정조준",
      "u": "https://sports.khan.co.kr/article/202612211604003",
      "s": "스포츠경향",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC1sdiv4CsylfmW18p5FxOaaXvsWGCxhd5-9zEK3hKlikCGaMxV40e9-c4QF8"
     },
     {
-     "t": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=853086",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXd8f2o-AIQp6ktO8KvUC_yMOv7WAZ9YULWyzD-SrH_r2Obu5TOyBj3u6OfRM"
-    },
-    {
-     "t": "라치오, 유럽 5대 리그 유일한 무패팀…'로마 더비' 승리로 15경기 무패",
-     "u": "https://www.news1.kr/sports/overseas-soccer/6387300",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAyR_44RYabS6f03yWfowMcZuI5_rJRqh5IPGa0wUmsGQJYPdvpTDNdx3nOz8"
+     "t": "“이제 선수들에게 밥 한 번 사야겠다”… ‘유럽 5대 리그 유일 무패’ 가투소의 라치오, 개막 16경기 무패 행진에도 “겸손함 유지해야 한다”",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=315026",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnHHByyonAGET5uUEkw4Hn8tMauw6g-VpbquCuEFpnEB_larlRpwUMy-1qWXs"
     }
    ],
-   "at": "2026-12-23 07:46",
+   "at": "2026-12-23 08:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28566,7 +28657,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhjRtieZJaENSup5Y1ZMhyrupRS4RQp_Wkttiuax-esADUlI36RL-RjPDkdcQ"
     }
    ],
-   "at": "2026-12-23 07:46",
+   "at": "2026-12-23 08:01",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28576,16 +28667,16 @@
    "kw": "돼지",
    "news": [
     {
-     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
-     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
-    },
-    {
      "t": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
      "u": "https://www.pigpeople.net/news/article.html?no=20542",
      "s": "돼지와사람",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
+    },
+    {
+     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
+     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
     },
     {
      "t": "경기 용인 양돈농장에서 불‥돼지 6천7백여 마리 폐사",
@@ -28594,20 +28685,186 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcmOQbNE9QGB9XsYjbtVl5CvVnzRvUa7ujI4p_WyIc1s3NwGIntfvHiRxito"
     }
    ],
-   "at": "2026-12-23 07:46",
+   "at": "2026-12-23 08:01",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "추미애",
+   "news": [
+    {
+     "t": "민주당 경기도당 '재정혁신 TF' 첫발…4대 핵심과제 추진",
+     "u": "https://www.yna.co.kr/view/AKR20261222161300061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs8HI-qRa9nOSm1hsDReEVDufiSSLs9FP-Il_Bd9K8QKmxBHAIzctaEIynHDE"
+    },
+    {
+     "t": "경기도 내년 예산 42조2천억원…밤샘 논의 끝 새벽 의결",
+     "u": "https://www.kyeonggi.com/article/20261223580003",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoQYVzzbLVSt1Ukpdtr0pkF97B7Uf3in_g6L2_brKQDZlPdxmXuQ3nu4Qb7uw"
+    },
+    {
+     "t": "추미애 국회 지원 요청 11일 만에…민주당 경기 ‘재정혁신TF’ 출범",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339998",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD1s1-tUKgVJ6lwCsxi3vs0p9bmqfCwhaNqhiyHYFhb0yN4l8DkffOjcOMgIs"
+    }
+   ],
+   "at": "2026-12-23 08:01",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "디지털타임스",
+   "news": [
+    {
+     "t": "민생에 50조원 쏟는다…李 “내년, 국민 삶 대반전 실현”(종합)",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+    },
+    {
+     "t": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상]",
+     "u": "https://ichannela.com/news/detail/000000565666.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0G6SkGVjVjdy4KFrzeQL8eCpBhUQfGI8hYGR3AGUUWUJd4d0e8an18EaX7hQ"
+    },
+    {
+     "t": "대학가 탄핵 규탄 확산에도 침묵 지킨 李…“어떤 가시밭길도 피하지 않겠다”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60971",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOz7feUEqRjXbSivJ_ZUIqN0Q4hzs1B5aC90ttV3Kf5R4H0iKoOoJqYqS1yE"
+    }
+   ],
+   "at": "2026-12-23 08:01",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "대구광역시",
+   "news": [
+    {
+     "t": "대구어린이세상에 비수도권 첫 '단풍잎 놀이터' 조성",
+     "u": "https://www.yna.co.kr/view/AKR20261222130600053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_gsV989ZgEArspYN5AtKMIJpQYDFJSCrbTscruPCubRuEC0a7DtaS1Vrkaf0"
+    },
+    {
+     "t": "대구어린이세상 '단풍잎 놀이터' 4호…넥슨재단 지원",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919647",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCD2tnNoWqA-q0vhwLCBKMa6yJyVJ0F2yIp2BZASiDs4HVdTI0EXMEljsO8Y"
+    },
+    {
+     "t": "넥슨재단, ‘단풍잎 놀이터’ 대구시에 조성…어린이 의견 반영",
+     "u": "https://game.mk.co.kr/news/all/12240257",
+     "s": "매경 게임진",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaE7Q1EFyPfy1OaI2J4PxFsyepDBgKi2IyCCwbVqprnraXOh1QQlJ3wO40Nhw"
+    }
+   ],
+   "at": "2026-12-23 08:01",
+   "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 07:46",
+ "updated": "2026-12-23 08:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "추미애",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "민주당 경기도당 '재정혁신 TF' 첫발…4대 핵심과제 추진",
+     "u": "https://www.yna.co.kr/view/AKR20261222161300061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSs8HI-qRa9nOSm1hsDReEVDufiSSLs9FP-Il_Bd9K8QKmxBHAIzctaEIynHDE"
+    },
+    {
+     "t": "경기도 내년 예산 42조2천억원…밤샘 논의 끝 새벽 의결",
+     "u": "https://www.kyeonggi.com/article/20261223580003",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoQYVzzbLVSt1Ukpdtr0pkF97B7Uf3in_g6L2_brKQDZlPdxmXuQ3nu4Qb7uw"
+    },
+    {
+     "t": "추미애 국회 지원 요청 11일 만에…민주당 경기 ‘재정혁신TF’ 출범",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1339998",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQD1s1-tUKgVJ6lwCsxi3vs0p9bmqfCwhaNqhiyHYFhb0yN4l8DkffOjcOMgIs"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "디지털타임스",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "민생에 50조원 쏟는다…李 “내년, 국민 삶 대반전 실현”(종합)",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03936006645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqJtcrUUSR-JzdEMZK7XUR-RjxNjbA7Qip2GAahSgNIoljTsTTvercLrhwRWI"
+    },
+    {
+     "t": "이 대통령 “외교엔 긴장 있기 마련…갈등 문제 삼는 것은 국익에 부합하지 못 해” [현장영상]",
+     "u": "https://ichannela.com/news/detail/000000565666.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0G6SkGVjVjdy4KFrzeQL8eCpBhUQfGI8hYGR3AGUUWUJd4d0e8an18EaX7hQ"
+    },
+    {
+     "t": "대학가 탄핵 규탄 확산에도 침묵 지킨 李…“어떤 가시밭길도 피하지 않겠다”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60971",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPOz7feUEqRjXbSivJ_ZUIqN0Q4hzs1B5aC90ttV3Kf5R4H0iKoOoJqYqS1yE"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "대구광역시",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "대구어린이세상에 비수도권 첫 '단풍잎 놀이터' 조성",
+     "u": "https://www.yna.co.kr/view/AKR20261222130600053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_gsV989ZgEArspYN5AtKMIJpQYDFJSCrbTscruPCubRuEC0a7DtaS1Vrkaf0"
+    },
+    {
+     "t": "대구어린이세상 '단풍잎 놀이터' 4호…넥슨재단 지원",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919647",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPCD2tnNoWqA-q0vhwLCBKMa6yJyVJ0F2yIp2BZASiDs4HVdTI0EXMEljsO8Y"
+    },
+    {
+     "t": "넥슨재단, ‘단풍잎 놀이터’ 대구시에 조성…어린이 의견 반영",
+     "u": "https://game.mk.co.kr/news/all/12240257",
+     "s": "매경 게임진",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSaE7Q1EFyPfy1OaI2J4PxFsyepDBgKi2IyCCwbVqprnraXOh1QQlJ3wO40Nhw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "연금",
    "traffic": "5000+",
@@ -28631,8 +28888,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSglATJuctxbC9NQ-uiF7WI3kFq5pI-YDqpvbR9qZGIK75DRYkQGV90JNZDn40"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": []
   },
@@ -28641,16 +28898,16 @@
    "traffic": "100+",
    "news": [
     {
-     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
-     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
-    },
-    {
      "t": "새벽 경기 용인서 대형 돈사 화재…돼지 6,780마리 폐사",
      "u": "https://www.pigpeople.net/news/article.html?no=20542",
      "s": "돼지와사람",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
+    },
+    {
+     "t": "찬바람 막아주려던 것인데…겨울마다 반복되는 돼지 떼죽음",
+     "u": "https://www.hani.co.kr/arti/area/honam/1293210.html",
+     "s": "한겨레",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlr7SxkM0Dhp36Wao4SV_axOgR71gCPIDRhb0VsXMu061qM5rlfo0xZt4h9Qg"
     },
     {
      "t": "경기 용인 양돈농장에서 불‥돼지 6천7백여 마리 폐사",
@@ -28659,8 +28916,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBcmOQbNE9QGB9XsYjbtVl5CvVnzRvUa7ujI4p_WyIc1s3NwGIntfvHiRxito"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
@@ -28687,8 +28944,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhjRtieZJaENSup5Y1ZMhyrupRS4RQp_Wkttiuax-esADUlI36RL-RjPDkdcQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28717,8 +28974,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC2KX0vFos7Dnn1Q_eVjbf-ck9DoBdSz0mpHgXkAzbkvl08PbyefkXelZovJM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
@@ -28727,26 +28984,26 @@
    "traffic": "1000+",
    "news": [
     {
+     "t": "'이사크센 멀티골' 라치오, 인터 2-1 꺾고 슈퍼코파 우승…시즌 첫 트로피",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854417",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShRSZM-bp24hFR1e1-m9enzig2P_E9F4WxE6sfguEUJzGYz5Jcg_r-PihjWdg"
+    },
+    {
      "t": "‘우승 확률 75%’ 크리스마스 무패…라치오, 27년 만의 우승 정조준",
      "u": "https://sports.khan.co.kr/article/202612211604003",
      "s": "스포츠경향",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC1sdiv4CsylfmW18p5FxOaaXvsWGCxhd5-9zEK3hKlikCGaMxV40e9-c4QF8"
     },
     {
-     "t": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=853086",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSXd8f2o-AIQp6ktO8KvUC_yMOv7WAZ9YULWyzD-SrH_r2Obu5TOyBj3u6OfRM"
-    },
-    {
-     "t": "라치오, 유럽 5대 리그 유일한 무패팀…'로마 더비' 승리로 15경기 무패",
-     "u": "https://www.news1.kr/sports/overseas-soccer/6387300",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAyR_44RYabS6f03yWfowMcZuI5_rJRqh5IPGa0wUmsGQJYPdvpTDNdx3nOz8"
+     "t": "“이제 선수들에게 밥 한 번 사야겠다”… ‘유럽 5대 리그 유일 무패’ 가투소의 라치오, 개막 16경기 무패 행진에도 “겸손함 유지해야 한다”",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=315026",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnHHByyonAGET5uUEkw4Hn8tMauw6g-VpbquCuEFpnEB_larlRpwUMy-1qWXs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28773,42 +29030,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3Af4K_8w9fBYZhIqmm43U_BOHpg5GE3Ym5A4jNtzk777PF6d8IKkWLm7eYmc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "정청래",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1293228.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA59Blqny7O6aE2huYHPg4TytwO9gc5o3CRBEnpx9GXaE8cjFrlIS9oJjr_00"
-    },
-    {
-     "t": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까",
-     "u": "https://www.newspim.com/news/view/20261222000979",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSrhAtq0B3QKIHIWPDheNZd1y0B0Ak7ucYea1hsYDa8ZvxEed_JJeAJ2KphCM"
-    },
-    {
-     "t": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
-     "u": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082",
-     "s": "YTN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSORxvIWHa078lZCCvcd6o7VsPqHgfEaDwA1zpOVn2CImNJXfU84FhQ9iuTjto"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
    "kw": "서영교",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
@@ -28829,65 +29058,9 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "푸바오",
-   "traffic": "",
-   "news": [
-    {
-     "t": "중국 돌아간 ‘푸바오’ 동생들 영상 공개…“식욕 늘고 경계심 줄어”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745885",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzZN7maP65mnBhBT5R98CVdlR4skWbZX4JNx5tsdVclg99SBWabnLcgMPgXdk"
-    },
-    {
-     "t": "중국 돌아간 '푸바오' 동생 판다들 영상 공개…\"새로운 환경 적응\"",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905576",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZDIaYtZA0MxqsENIDs-nhTKV43_s64IFVjJLAaBmCJ3u5z6Fpz_dSYFo1nXw"
-    },
-    {
-     "t": "중국 간 루이·후이바오 일주일…“식욕 되찾고 적응 중”",
-     "u": "https://www.koreadaily.com/article/20261222070345000",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRX0p-OvH1ouL19o7z3UPh2i2VdFOtGpTT1uisV8x-Ow5_Ok_2FvGkb5X6AG4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "국내총생산",
-   "traffic": "",
-   "news": [
-    {
-     "t": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmwDfd85OAjIl7Ebj44OJUOCIYeFJO1Y6FtmZ-yJTAQer6loDSh1yFkIxbMso"
-    },
-    {
-     "t": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
-     "u": "https://www.khan.co.kr/article/202612222243001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKwIHoxj79KHgMSclCvbUAZwysQQocoMHQjcw-EfzYMJ0pitkDYQ-nCetT5B8"
-    },
-    {
-     "t": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919910",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-zZ8pe773Jc14tsSdmoRnBvZgAEdlbFbzT_cFpgd4FXf0_75EySJXY5dg_KU"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
    "sec2": []
   }
  ]
