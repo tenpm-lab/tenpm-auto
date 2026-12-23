@@ -3454,7 +3454,7 @@
   {
    "kw": "kg모빌리티",
    "first": "20:46",
-   "last": "22:46",
+   "last": "23:02",
    "best": 1,
    "news": [
     {
@@ -3482,7 +3482,7 @@
   {
    "kw": "괴산군수",
    "first": "21:16",
-   "last": "22:46",
+   "last": "23:02",
    "best": 1,
    "news": [
     {
@@ -3538,7 +3538,7 @@
   {
    "kw": "파운드리",
    "first": "21:31",
-   "last": "22:46",
+   "last": "23:02",
    "best": 1,
    "news": [
     {
@@ -3568,7 +3568,7 @@
   {
    "kw": "김연경",
    "first": "21:46",
-   "last": "22:46",
+   "last": "23:02",
    "best": 1,
    "news": [
     {
@@ -3596,7 +3596,7 @@
   {
    "kw": "괴산사랑",
    "first": "22:16",
-   "last": "22:46",
+   "last": "23:02",
    "best": 1,
    "news": [
     {
@@ -3624,7 +3624,7 @@
   {
    "kw": "서현숙",
    "first": "22:16",
-   "last": "22:46",
+   "last": "23:02",
    "best": 2,
    "news": [
     {
@@ -3654,7 +3654,7 @@
   {
    "kw": "유기 발광 다이오드",
    "first": "22:46",
-   "last": "22:46",
+   "last": "23:02",
    "best": 1,
    "news": [
     {
@@ -3680,60 +3680,39 @@
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "유진 박",
+   "first": "23:02",
+   "last": "23:02",
+   "best": 2,
+   "news": [
+    {
+     "t": "‘천재 바이올리니스트’ 유진박, 제천 떡갈비집서 지내는 근황",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60995",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTejyI07u_de0_47MfgVFx-GAhY6xfOlcIohbTiuWAde7BbL6TUwMbF59tg_VM"
+    },
+    {
+     "t": "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
+     "u": "https://view.asiae.co.kr/article/2026122308175660857",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRNkPDzec0a-O_xlTzdu0_CZ7BBBAZEZBTpY2EdKxCm-BoNJRoofBAEpeVbGs"
+    },
+    {
+     "t": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
+     "u": "https://news.nate.com/view/20261222n21777",
+     "s": "네이트",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcosjUxGEJNSZpdyM5-4eWNxcZmGu_XXKPVmJciuoHyQx3vrO4UTbf44rXxo"
+    }
+   ],
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "why": {
-  "임은정": {
-   "why": "한준호 의원이 헌혈과 골수를 구별 못 한다고 직격했대요.",
-   "topic": "임은정 한준호 직격",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "임은정"
-   },
-   "img": "https://www.chosun.com/resizer/v2/YDGIEEHEQBG3LBHHZ3AKJSWW3M.png?auth=ccac301311dc15e2955acfaed3a73dbecc067077688c6f4eb9a258fca8e3fad6&width=1000&height=525&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/court_law/2026/12/18/PIUUI4EBWZANDIQJB2NNX6SSXE/",
-   "story": "임은정 광주지방중대범죄수사청장이 한준호 행정안전부 장관의 헌혈 관련 발언 오류를 공개적으로 지적했어요. 헌혈과 골수를 구별하지 못한다며 경찰청과 중수청을 제대로 구별하겠냐고 우려를 표명했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPsfS_BHZn7XLysQom4QEeIYn1p4r_d6lUZNm3yw3iAq6pbe6SKLqfytmGNIY"
-  },
-  "가요대축제": {
-   "why": "KBS 가요대축제에 등장해 개회사로 개막을 선포했대요.",
-   "topic": "이수만 KBS 가요대축제 등장",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "music festival stage"
-   },
-   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/10/12/PYH2026101217640001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218072800005",
-   "story": "이수만 A2O엔터테인먼트 키 프로듀서가 KBS 가요대축제 글로벌 페스티벌에 등장했어요. 직접 개회사를 맡아 축제의 개막을 선포하고 소속 아이돌 그룹 3팀과 함께 무대에 섰어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/Boston_Calling_Music_Festival_stage_in_2014.jpg",
-    "s": "https://api.openverse.org/v1/images/f00a279e-4aef-4630-b663-3031c976c359/thumb/?format=json",
-    "by": "Kenneth C. Zirkel",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=120296123"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi6oVt1F-PAji5M_E2LNH3tpWk8iEofO5hHXemUk7TH4IH5YVWaZhUzi1hZ9A"
-  },
   "천천히 강렬하게": {
    "why": "노희경 작가의 귀환과 송혜교, 김설현이 출연하는 파트2가 공개됐대요.",
    "topic": "드라마 천천히 강렬하게 공개",
@@ -21184,141 +21163,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz81ZF8remRKRG28bi2AbaDsnVMUUQDnLg372RlBsZByCZi3HOM6noD3hHkqE"
   },
-  "파운드리": {
-   "why": "경북도와 구미시 등이 5천억원 규모의 반도체 파운드리 구축을 추진한대요.",
-   "topic": "구미 반도체 파운드리 공장 건립",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "semiconductor fabrication plant"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223092700053_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223092700053",
-   "story": "경북도와 구미시 등이 5천억원 규모의 반도체 파운드리 구축을 추진해요. 중소 반도체 설계기업의 시제품 제작과 양산을 지원하기 위해서예요. 구미국가산업단지에 비메모리 반도체 위탁생산 시설을 만들 예정이랍니다.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pavlovsky_Posad_Exiton_2024-05_1716141622.jpg",
-    "s": "https://api.openverse.org/v1/images/b048bc2a-fe65-4d4f-b055-88082784e9f5/thumb/?format=json",
-    "by": "Artyom Svetlov",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=149789297"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI"
-  },
-  "김연경": {
-   "why": "여자배구 샐러리캡 축소에 쓴소리를 남겼대요.",
-   "topic": "김연경 여자배구 샐러리캡 쓴소리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김연경"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002135200223961.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04382086645679504&mediaCodeNo=257",
-   "story": "여자배구 샐러리캡 축소와 FA 규정 개편을 두고 김연경과 강소휘 등이 반발하고 나섰어요. 효율을 주장하는 구단과 선수들 사이에 갈등이 이어지고 있대요. 앞으로 배구계의 규정 논란이 어떻게 정리될지 지켜봐야 해요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "TV10",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfKXuWi6gIk6olLjj1bpAPkBZe1rAQQLEaoWoCGUf9Mgz5ilFUFFvvykni4Vk"
-  },
-  "유기 발광 다이오드": {
-   "why": "메모리 가격 상승으로 성장 둔화 우려가 제기됐대요.",
-   "topic": "LG디스플레이 OLED 전망",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "OLED display panel"
-   },
-   "img": "https://img.hankyung.com/photo/202612/AA.46833120.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122387511",
-   "story": "메모리 가격 상승으로 유기발광다이오드 패널의 성장 둔화 우려가 제기됐대요. 원가 부담 등으로 인해 길게 보고 접근해야 한다는 증권가 분석이 나왔어요. 중국 기업들은 한국산을 맹추격하며 관련 장비를 싹쓸이하고 있어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2026-04-02_MSI_MPG_272URX_QD-OLED_HOF3079-HDR_RAW-Export.png",
-    "s": "https://api.openverse.org/v1/images/2460c581-363c-449f-8026-4aa981719037/thumb/?format=json",
-    "by": "PantheraLeo1359531",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=187755096"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5U8cpdd5DyH4AsNsvbSXQo67R44WmgeReB59xhMyKcuaWHnkzqD9siBrOBv4"
-  },
-  "서현숙": {
-   "why": "서현숙 치어리더, 귀여운 산타걸",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 3,
-   "ai": 3,
-   "iqt": 1,
-   "imgt": 1,
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222181751007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222181751007"
-  },
-  "kg모빌리티": {
-   "why": "렉스턴 PHEV를 4390만원에 선보이며 글로벌 8만대에 도전한대요.",
-   "topic": "KGM 렉스턴 PHEV 출시",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "suv car driving"
-   },
-   "img": "https://image.zdnet.co.kr/2026/12/23/7d1d40871269da38787d22799580e720.jpg",
-   "imgs": "지디넷코리아",
-   "imgu": "https://zdnet.co.kr/view/?no=20261223124756",
-   "story": "KG모빌리티가 렉스턴 플러그인하이브리드를 4,390만 원부터 4,690만 원 가격으로 공개하고 사전 계약을 시작했어요. 25년 만에 선보이는 전동화 모델로 글로벌 시장에서 연간 8만 대 판매에 도전한대요. 전기차의 경제성과 내연기관의 장점을 결합해 새로운 시장을 공략할 예정이랍니다.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8486/8190954243_099f534ebb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/728c70e1-327c-452e-9e3d-8a697623ef15/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/8190954243"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlQr5yKtDDiX1RoHfcFXwng3DFO_LUAyzKpPTf56Oky_JXYcof18bmEGSgNsE"
-  },
   "윤정수": {
    "why": "원진서가 파산 직전이었던 윤정수를 처음 만났을 때를 고백했대요.",
    "topic": "원진서 윤정수 첫 만남",
@@ -21379,6 +21223,186 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGwts6EZIDXzNoAmS3NkSExLyz6FrRuVXNyLzyD04ZWHL9YkJK0a2rJeHrjQE"
   },
+  "파운드리": {
+   "why": "경북도와 구미시 등이 5천억원 규모의 반도체 파운드리 구축을 추진한대요.",
+   "topic": "구미 반도체 파운드리 공장 건립",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "semiconductor fabrication plant"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223092700053_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223092700053",
+   "story": "경북도와 구미시 등이 5천억원 규모의 반도체 파운드리 구축을 추진해요. 중소 반도체 설계기업의 시제품 제작과 양산을 지원하기 위해서예요. 구미국가산업단지에 비메모리 반도체 위탁생산 시설을 만들 예정이랍니다.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pavlovsky_Posad_Exiton_2024-05_1716141622.jpg",
+    "s": "https://api.openverse.org/v1/images/b048bc2a-fe65-4d4f-b055-88082784e9f5/thumb/?format=json",
+    "by": "Artyom Svetlov",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149789297"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI"
+  },
+  "유기 발광 다이오드": {
+   "why": "메모리 가격 상승으로 성장 둔화 우려가 제기됐대요.",
+   "topic": "LG디스플레이 OLED 전망",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "OLED display panel"
+   },
+   "img": "https://img.hankyung.com/photo/202612/AA.46833120.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122387511",
+   "story": "메모리 가격 상승으로 유기발광다이오드 패널의 성장 둔화 우려가 제기됐대요. 원가 부담 등으로 인해 길게 보고 접근해야 한다는 증권가 분석이 나왔어요. 중국 기업들은 한국산을 맹추격하며 관련 장비를 싹쓸이하고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4c/2026-04-02_MSI_MPG_272URX_QD-OLED_HOF3079-HDR_RAW-Export.png",
+    "s": "https://api.openverse.org/v1/images/2460c581-363c-449f-8026-4aa981719037/thumb/?format=json",
+    "by": "PantheraLeo1359531",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=187755096"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5U8cpdd5DyH4AsNsvbSXQo67R44WmgeReB59xhMyKcuaWHnkzqD9siBrOBv4"
+  },
+  "서현숙": {
+   "why": "서현숙 치어리더, 귀여운 산타걸",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 4,
+   "ai": 3,
+   "imgt": 1,
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222181751007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222181751007"
+  },
+  "kg모빌리티": {
+   "why": "렉스턴 PHEV를 4390만원에 선보이며 글로벌 8만대에 도전한대요.",
+   "topic": "KGM 렉스턴 PHEV 출시",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "suv car driving"
+   },
+   "img": "https://image.zdnet.co.kr/2026/12/23/7d1d40871269da38787d22799580e720.jpg",
+   "imgs": "지디넷코리아",
+   "imgu": "https://zdnet.co.kr/view/?no=20261223124756",
+   "story": "KG모빌리티가 렉스턴 플러그인하이브리드를 4,390만 원부터 4,690만 원 가격으로 공개하고 사전 계약을 시작했어요. 25년 만에 선보이는 전동화 모델로 글로벌 시장에서 연간 8만 대 판매에 도전한대요. 전기차의 경제성과 내연기관의 장점을 결합해 새로운 시장을 공략할 예정이랍니다.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8486/8190954243_099f534ebb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/728c70e1-327c-452e-9e3d-8a697623ef15/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/8190954243"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlQr5yKtDDiX1RoHfcFXwng3DFO_LUAyzKpPTf56Oky_JXYcof18bmEGSgNsE"
+  },
+  "김연경": {
+   "why": "여자배구 샐러리캡 축소에 쓴소리를 남겼대요.",
+   "topic": "김연경 여자배구 샐러리캡 쓴소리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "김연경"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121701002135200223961.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04382086645679504&mediaCodeNo=257",
+   "story": "여자배구 샐러리캡 축소와 FA 규정 개편을 두고 김연경과 강소휘 등이 반발하고 나섰어요. 효율을 주장하는 구단과 선수들 사이에 갈등이 이어지고 있대요. 앞으로 배구계의 규정 논란이 어떻게 정리될지 지켜봐야 해요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "TV10",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfKXuWi6gIk6olLjj1bpAPkBZe1rAQQLEaoWoCGUf9Mgz5ilFUFFvvykni4Vk"
+  },
+  "괴산사랑": {
+   "why": "괴산군에서 내년부터 걷기 보상을 연 최대 24만 원으로 상향했대요.",
+   "topic": "괴산사랑통장 인센티브 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "walking exercise smartphone app"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223058600064_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223058600064",
+   "story": "충북 괴산군은 내년부터 모바일 걷기 챌린지 인센티브를 두 배로 늘린다고 23일 밝혔어요. 이에 따라 걷기 보상은 연 최대 24만 원으로 상향 지급된대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_4L0SrPHcbckpbLz_VZCULeFwOzBhb_o3qzjmz4_rUWCHB6UZSefYygW8pgE"
+  },
+  "유진 박": {
+   "why": "제천의 한 떡갈비집에서 지내며 근황을 전했대요.",
+   "topic": "유진박 제천 떡갈비집 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "유진박"
+   },
+   "img": "https://cdn.weekly.chosun.com/news/photo/202612/60995_91130_2240.png",
+   "imgs": "주간조선",
+   "imgu": "https://weekly.chosun.com/news/articleView.html?idxno=60995",
+   "story": "천재 바이올리니스트 유진박이 충북 제천의 한 떡갈비 식당에서 지내는 근황이 공개됐어요. 식당에서 생활하며 27만 원짜리 바이올린으로 연주를 선보였대요. 1990년대 전자 바이올린 연주로 인기를 끌었던 그의 일상이 화제가 되고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTejyI07u_de0_47MfgVFx-GAhY6xfOlcIohbTiuWAde7BbL6TUwMbF59tg_VM"
+  },
   "괴산군수": {
    "why": "내년엔 지역경제 자립 기반 마련 정책에 집중한다고 밝혔대요.",
    "topic": "송인헌 괴산군수 정책 집중",
@@ -21407,28 +21431,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=109151549"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOrozPzZl0cJNejd9Yhc7wfl3N_JQnB65Uu-9skJXjMkrCRbvrFXTWxal1ftc"
-  },
-  "괴산사랑": {
-   "why": "괴산군에서 내년부터 걷기 보상을 연 최대 24만 원으로 상향했대요.",
-   "topic": "괴산사랑통장 인센티브 확대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "walking exercise smartphone app"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223058600064_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223058600064",
-   "story": "충북 괴산군은 내년부터 모바일 걷기 챌린지 인센티브를 두 배로 늘린다고 23일 밝혔어요. 이에 따라 걷기 보상은 연 최대 24만 원으로 상향 지급된대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_4L0SrPHcbckpbLz_VZCULeFwOzBhb_o3qzjmz4_rUWCHB6UZSefYygW8pgE"
   }
  },
  "recent": [
@@ -22122,110 +22124,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "딸기시루",
-   "news": [
-    {
-     "t": "딸기시루 4만9000원인데 '구매대행 20만원'…성심당 결국 긴급 공지",
-     "u": "https://www.news1.kr/society/general-society/6392678",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTkgwXjQNRS5q33MehxOaweFBrlZ-zlUhZvWBsygoQoe9h_YTf9Tu9S4eRPVI"
-    },
-    {
-     "t": "성심당 딸기시루, 21일엔 ‘막내’부터…2.3㎏은 23일 케익부띠끄 본점",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853724",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQg8joJA37rK6vclZHFXu_hLLZjZBfOb0vLbWDPJSJWqmI0w5YN9i_kr0QkN6M"
-    },
-    {
-     "t": "“작년에도 6시간 기다려 겨우 구해”…올해도 벌써 난리 난 성심당, 무슨 일?",
-     "u": "https://www.sedaily.com/article/20128780",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUWB9z7DajDlMaW-gPog1SciNtizSKPYCOY8hior1n3LIpgq2soO5vjpQV0nU"
-    }
-   ],
-   "at": "2026-12-20 23:01",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "국적",
-   "news": [
-    {
-     "t": "父 신청해 미국 시민권 받은 자녀…법원 \"한국 국적 유지 못해\"",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01252966645680488&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeQzIdzfzgUAmHwiSkVy9yycYfu_CZW9_o6OubGqW2jnaQmC6gQ-KS_N4xMiI"
-    },
-    {
-     "t": "부모가 신청해 외국 시민권 땄어도 한국 국적 상실",
-     "u": "https://www.khan.co.kr/article/202612202137005",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWZagQNjfj7GaOfG7jCwKUdgsqexFeIQrgZYXasIZNrHOCKxl-Twa8jbgwCCw"
-    },
-    {
-     "t": "부모 신청으로 미국 시민권 취득…법원 “한국 국적 상실”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8743474",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOtVXOhYPLhSwpXp6rTgiXNupZt7SXXF4XilOlYa04bmOP3b9dqt_LiRDBWLY"
-    }
-   ],
-   "at": "2026-12-20 22:46",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "상자",
-   "news": [
-    {
-     "t": "이사 상자 재사용부터 재활용까지…미시간 켄트 카운티 안내",
-     "u": "https://www.vegannews.co.kr/news/article.html?no=426325",
-     "s": "비건뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdjZGA3UsCTZTaVfxo5K1RVsGGb5cLtP-i3dukkdGd2wCascb0u99PVUUPdwo"
-    },
-    {
-     "t": "쿠팡 \"'딸기 전용 트레이'로 온실가스 연간 138.6t 감축 예상\"",
-     "u": "https://www.yna.co.kr/view/AKR20261220017500030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWu-dPldT1dymRsFk2oCPqznRdgx-aSj5u33k8QUXt0Ffj6U9orh4tnzcS0gg"
-    },
-    {
-     "t": "쿠팡, 딸기 운반상자 바꿨더니…트럭 한 대에 40% 더 싣는다",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008140",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2jEODaZfnFBoeDHhe13iJJLDXvxb1NycAkK-PNz3Hr34tucmplIW2209C8s0"
-    }
-   ],
-   "at": "2026-12-20 23:01",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "금정산",
-   "news": [
-    {
-     "t": "부산 올겨울 첫눈…금정산 국립공원에는 함박눈 내려",
-     "u": "https://www.yna.co.kr/view/AKR20261220040800051",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfu22rW50Qf4-qMJ7yERjh2NZonGLGamHZjVgPrI2_vpq30Pco67FV1jE-Ckk"
-    },
-    {
-     "t": "부산에 올겨울 첫눈 내렸다",
-     "u": "https://mobile.busan.com/view/busan/view.php?code=2026122016170508031",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDjSXIPuTPdcJK5ea1vsMdNi0uDulHwa_qHqCrTmM0CvEWMXQBFvErQCfdVkQ"
-    },
-    {
-     "t": "부산 금정산에 눈 펑펑…국립공원 지정 후 첫 함박눈",
-     "u": "https://www.news1.kr/local/busan-gyeongnam/6392824",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_8VcAvZeGV7y2MZKSfy2WY8JKgpSN_vv4BLfqRwoCRME9jrose7I1hEWwZNk"
-    }
-   ],
-   "at": "2026-12-20 23:01",
-   "sec": "생활",
-   "sec2": []
   },
   {
    "kw": "박보검",
@@ -31656,7 +31554,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQomGXWaa2DDuHwMxfQ23ojyfyQMpmMRo0ofo3SzI9stVBHgQWSKiEDJSUU290"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "경제",
    "sec2": []
   },
@@ -31682,7 +31580,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlKcGNq6c6UcJglqG0t75ZMJhFBZ4XWLXf22vw1MdVI4r5_6ko6E_bz5jh920"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "사회",
    "sec2": []
   },
@@ -31734,7 +31632,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF-09_-gNNNji5lofKcFGO7nhLBD1J7NM10sVWXbTI9RMso0hrmbkWucg2Yz4"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -31762,7 +31660,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlhfN2nTBrMNAY2SmsX-UyR8O-iCAWaOpbUvpe9wATeTuDHIKkSAKPyhL3XAM"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31788,7 +31686,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ2kbMHQniqM0uqVFZYLJGbDjOuH7YiL3T7NktAJqQsF_dK-i26kcqrI7YxPE"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "생활",
    "sec2": []
   },
@@ -31814,7 +31712,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFJyxOSUWmfkJaUcPYyPFkzv_nQvq_bwn-F7stYq4OizNSpFeJwhS9DF3OGEE"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "스포츠",
    "sec2": [
     "경제"
@@ -31842,10 +31740,38 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIwhiGPF2iQnPxhTG2HOMXyif9_xYAC_N3oZvl5i8KZrMIkp9g6l2w_tbtmP8"
     }
    ],
-   "at": "2026-12-23 22:46",
+   "at": "2026-12-23 23:02",
    "sec": "경제",
    "sec2": [
     "IT"
+   ]
+  },
+  {
+   "kw": "유진 박",
+   "news": [
+    {
+     "t": "‘천재 바이올리니스트’ 유진박, 제천 떡갈비집서 지내는 근황",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60995",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTejyI07u_de0_47MfgVFx-GAhY6xfOlcIohbTiuWAde7BbL6TUwMbF59tg_VM"
+    },
+    {
+     "t": "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
+     "u": "https://view.asiae.co.kr/article/2026122308175660857",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRNkPDzec0a-O_xlTzdu0_CZ7BBBAZEZBTpY2EdKxCm-BoNJRoofBAEpeVbGs"
+    },
+    {
+     "t": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
+     "u": "https://news.nate.com/view/20261222n21777",
+     "s": "네이트",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcosjUxGEJNSZpdyM5-4eWNxcZmGu_XXKPVmJciuoHyQx3vrO4UTbf44rXxo"
+    }
+   ],
+   "at": "2026-12-23 23:02",
+   "sec": "연예",
+   "sec2": [
+    "생활"
    ]
   }
  ],
@@ -31854,7 +31780,7 @@
   "signal2": "두번째 시그널",
   "a1f345f98": "삼전닉스"
  },
- "updated": "2026-12-23 22:46",
+ "updated": "2026-12-23 23:02",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31883,11 +31809,41 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIwhiGPF2iQnPxhTG2HOMXyif9_xYAC_N3oZvl5i8KZrMIkp9g6l2w_tbtmP8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
+   ]
+  },
+  {
+   "kw": "유진 박",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "‘천재 바이올리니스트’ 유진박, 제천 떡갈비집서 지내는 근황",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60995",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTejyI07u_de0_47MfgVFx-GAhY6xfOlcIohbTiuWAde7BbL6TUwMbF59tg_VM"
+    },
+    {
+     "t": "\"27만원 바이올린으로 이런 소리를\"…떡갈비 식당서 지내는 유진박",
+     "u": "https://view.asiae.co.kr/article/2026122308175660857",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRNkPDzec0a-O_xlTzdu0_CZ7BBBAZEZBTpY2EdKxCm-BoNJRoofBAEpeVbGs"
+    },
+    {
+     "t": "유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모)",
+     "u": "https://news.nate.com/view/20261222n21777",
+     "s": "네이트",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcosjUxGEJNSZpdyM5-4eWNxcZmGu_XXKPVmJciuoHyQx3vrO4UTbf44rXxo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": [
+    "생활"
    ]
   },
   {
@@ -32028,41 +31984,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
   {
-   "kw": "윤정수",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "원진서 “윤정수 처음 만났을 때 파산 직전…자신감 없었다”",
-     "u": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ssLzxadRj2YN1CDW8TW7DdbkXx-LpynpTG9EKMnHu5d0AZCq_leBTq7gt_I"
-    },
-    {
-     "t": "원진서, 파산 직전 ♥윤정수와 데이트…\"결혼 결심한 이유는\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/23/2026122307445291893",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqM4fa-AYHCCQHB10iEA3BOI2CgpditZw-GDg2EXrPwe8PQxFWzxA4Xr61_S0"
-    },
-    {
-     "t": "원진서 \"♥윤정수, 첫 만남 당시 파산 직전 상태..자신감 부족해 안 돼\"(보라이어티)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/22/GQ3TKY3EMM4DIZJXMM2GMYZSGE/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH3QqR-DwDiDzq_c0fWhG7qEz_JThdxdwYF17J8fYEkBiSFJpyve4gXmk11Xg"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "목사",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "공천 대가 금품 요구 혐의 전광훈 목사에 징역 5년 구형",
@@ -32091,6 +32019,34 @@
    ]
   },
   {
+   "kw": "윤정수",
+   "traffic": "",
+   "news": [
+    {
+     "t": "원진서 “윤정수 처음 만났을 때 파산 직전…자신감 없었다”",
+     "u": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ssLzxadRj2YN1CDW8TW7DdbkXx-LpynpTG9EKMnHu5d0AZCq_leBTq7gt_I"
+    },
+    {
+     "t": "원진서, 파산 직전 ♥윤정수와 데이트…\"결혼 결심한 이유는\"",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/23/2026122307445291893",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqM4fa-AYHCCQHB10iEA3BOI2CgpditZw-GDg2EXrPwe8PQxFWzxA4Xr61_S0"
+    },
+    {
+     "t": "원진서 \"♥윤정수, 첫 만남 당시 파산 직전 상태..자신감 부족해 안 돼\"(보라이어티)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/22/GQ3TKY3EMM4DIZJXMM2GMYZSGE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH3QqR-DwDiDzq_c0fWhG7qEz_JThdxdwYF17J8fYEkBiSFJpyve4gXmk11Xg"
+    }
+   ],
+   "mark": "down",
+   "d": -3,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "대탈출",
    "traffic": "",
    "news": [
@@ -32114,36 +32070,8 @@
     }
    ],
    "mark": "down",
-   "d": -5,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "중앙그룹",
-   "traffic": "",
-   "news": [
-    {
-     "t": "중앙일보, 인수 후 내일 첫 이사회…이석준 대표 선임 예정",
-     "u": "https://www.yna.co.kr/view/AKR20261223150400008",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-t_Ha-vxNm2Xp4vVhG64TFBsV5t1Jl-J9zhZHS1JhmW8qXbJ2Vt7_tSgLnOE"
-    },
-    {
-     "t": "다우·CJ 23일 5200억 납입… 중앙일보·중앙그룹 61년 관계 정리 수순",
-     "u": "https://www.journalist.or.kr/m/m_article.html?no=62359",
-     "s": "한국기자협회",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSA_nvU9oWN7mXKnzMJrymPHpDFP3epemSnprCASwh0qu19vvEOsSE7nKvkRTI"
-    },
-    {
-     "t": "공정위, '다우·CJ컨소시엄' 중앙일보 기업결합 승인",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10002422_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSNG4YWrH73GrCOeSddbfMbdu2zdke5r3cFQs2YhTBvreDJ3MW51HPbvBM3ug"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "경제"
+   "sec": "연예"
   }
  ]
 }
