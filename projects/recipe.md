@@ -9,8 +9,10 @@
 - 12/23 저녁: 폰 뒤로 가기 동작, 끼니픽 로고 누르면 홈, 요리 목록에 사진(조회수 1위 영상 썸네일), 대표이미지(icon.png·touch.png·og.jpg, 그리는 코드 recipe/brand/make_art.py). 대표이미지는 사장님 반응 보고 수정.
 - 비공개 시험판(Claude 아티팩트 1408d03f-43df-4d64-bdb5-97d49c4b2a0c): 캡처·영수증 사진 읽기(Claude) 있음, 영상 재생 안 됨. 웹주소 버전은 반대(사진 읽기 없음). 아티팩트는 사장님이 볼 때만 맞춰 올리면 됨.
 
-## 요리 사진
-- recipe/pick_photo.py(recipe_photo.yml, 매일 21:40)가 글자 없는 완성 요리 컷을 제미나이로 골라 docs/kkinipick/photos.json 에 저장. 안 고른 요리는 영상 썸네일, 맞는 게 없으면 글자 칸. 다시 고르려면 그 요리 줄을 지운다.
+## 요리 사진·묶음 (12/23)
+- recipe/pick_photo.py(recipe_photo.yml, 매일 21:40): 짤린 사진은 코드로 거르고, 제미나이가 고른 뒤 한 장씩 재검사(글자·합성·띠). docs/kkinipick/photos.json. 통과한 사진만 화면에 쓰고 나머지는 음식 그림(app.js ICON). 다시 고르려면 그 요리 줄을 지운다.
+- 확인용 모음 사진은 photo-check 브랜치(sheet.jpg, names.txt). `git fetch origin photo-check` 로 보고, 다 끝나면 브랜치를 지우고 pick_photo.py 의 sheet() 호출도 뺀다.
+- 비슷한 요리는 화면에서만 묶음(app.js groupDishes: 이름 끝이 같으면 대표 요리 아래로, 예외 APART). 509 → 391개.
 
 ## 다음
 1. 사장님이 폰에서 영상 재생 확인 → 피드백 반영. (12/23 배포 확인: 화면·랭킹·썸네일·재생기 뜸. Claude 확인용 브라우저에선 뚜둥 영상·설정까지 "Video unavailable"이 나와 재생 여부는 판정 못 함. 첫 접속은 data.json 3MB 때문에 몇 초 걸림 → 나눠 받기 검토.)
