@@ -8,8 +8,13 @@ const player = (r, auto) => EMBED
   : `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener">▶ 유튜브에서 영상 보기</a><p class="sub" style="margin:6px 0 0;text-align:center">시험 페이지에서는 영상을 화면 안에 띄울 수 없어요.</p>`;
 const thumb = r => EMBED ? `<img class="th" src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/mqdefault.jpg" alt="" loading="lazy">` : '';
 // 사진을 못 불러오면(시험 페이지 포함) 뒤에 깔린 첫 글자가 보인다
-// img: '영상id/mq2' 처럼 고른 사진. 아직 안 골랐으면 그 영상 썸네일, 맞는 게 없으면('') 글자 칸
-const photo = (id, letter, key, img = `${id}/mqdefault`) => `<span class="tile" style="background:${tint(key)}">${esc(letter)}${EMBED && img ? `<img src="https://i.ytimg.com/vi/${img.split('/').map(encodeURIComponent).join('/')}.jpg" alt="" loading="lazy">` : ''}</span>`;
+// 사진은 검사를 통과한 것만(photos.json). 없으면 음식 종류 그림 — 글자 있거나 잘린 썸네일은 안 씀
+const ICON = [[/라면|라멘|우동|국수|냉면|짬뽕|짜장면|쫄면|소바/, '🍜'], [/파스타|스파게티/, '🍝'], [/찌개|전골|탕|국$|짜글이|스튜|수프|수제비|만둣국/, '🍲'], [/죽$/, '🥣'],
+  [/김밥|주먹밥/, '🍙'], [/카레/, '🍛'], [/볶음밥|덮밥|비빔밥|솥밥|밥$/, '🍚'], [/토스트|샌드위치|빵/, '🍞'], [/피자/, '🍕'], [/치킨|닭|찜닭/, '🍗'],
+  [/갈비|스테이크|불고기|수육|삼겹|제육|고기|돈가스/, '🥩'], [/전$|부침|오믈렛|계란|달걀/, '🍳'], [/만두/, '🥟'], [/샐러드|무침|나물|겉절이/, '🥗'], [/새우|오징어|낙지|생선|고등어|갈치/, '🐟'], [/떡/, '🍢'], [/감자|고구마/, '🥔']];
+const icon = n => (ICON.find(([r]) => r.test(n)) || [0, '🍽️'])[1];
+const photo = (dish, img) => `<span class="tile" style="background:${tint(dish)}" aria-hidden="true">${icon(dish)}${EMBED && img ? `<img src="https://i.ytimg.com/vi/${img.split('/').map(encodeURIComponent).join('/')}.jpg" alt="" loading="lazy">` : ''}</span>`;
+const picked = d => [d.name, ...d.kinds].map(n => PICK[n]).find(Boolean);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* ---------- 재료 이름 맞추기 ---------- */
@@ -71,20 +76,28 @@ async function load() {
     byId[o.id] = o; return o;
   }) }));
   VOCAB = Object.keys(count).sort((a, b) => count[b] - count[a]);
+  groupDishes();
   DISH.forEach(d => d.pop = Math.max(...d.rs.map(r => r.views)));
-  pickPhotos();
 }
 
-// 요리마다 다른 사진: 제목에 그 요리 이름이 있는 영상부터(긴 이름 먼저), 남이 쓴 영상은 건너뛴다
-function pickPhotos() {
-  const used = new Set(), flat = s => s.replace(/\s/g, '');
-  const order = [...DISH].sort((a, b) => b.name.length - a.name.length || b.pop - a.pop);
-  for (const named of [true, false]) for (const d of order) {
-    if (d.top) continue;
-    const r = d.rs.filter(r => !used.has(r.id) && (!named || flat(r.title).includes(flat(d.name)))).sort((a, b) => b.views - a.views)[0];
-    if (r) { d.top = r.id; used.add(r.id); }
-  }
-  DISH.forEach(d => d.top ??= d.rs[0].id);
+// 이름 끝이 같은 요리는 한 묶음: 에그토스트·프렌치토스트 → 토스트
+const SAME = { '돈까스': '돈가스', '치즈돈까스': '치즈돈가스' };
+const APART = new Set(['탕수육>수육', '순두부찌개>두부찌개']);
+function groupDishes() {
+  const names = new Set(DISH.map(d => d.name));
+  const parent = n => {
+    if (SAME[n] && names.has(SAME[n])) return SAME[n];
+    const flat = n.replace(/ /g, '');
+    return [...names].filter(p => p !== n && flat.endsWith(p.replace(/ /g, '')) && !APART.has(`${n}>${p}`)).sort((a, b) => b.length - a.length)[0];
+  };
+  const root = n => { const p = parent(n); return p ? root(p) : n; };
+  const by = new Map();
+  for (const d of DISH) { const k = root(d.name); if (!by.has(k)) by.set(k, []); by.get(k).push(d); }
+  DISH = [...by].map(([name, ds]) => {
+    ds.sort((a, b) => (b.name === name) - (a.name === name));
+    const rs = [...new Map(ds.flatMap(d => d.rs).map(r => [r.id, r])).values()];
+    return { name, rs, kinds: ds.map(d => d.name).filter(n => n !== name && !SAME[n]) };
+  });
 }
 
 /* ---------- 맞춰보기 ---------- */
@@ -108,15 +121,15 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.top, f.d.name[0], f.d.name, PICK[f.d.name])}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}</span>${missText(f.m)}</span></button>`;
-const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.id, r.ch[0], r.dish)}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${showDish ? esc(r.dish) + ' · ' : ''}조회 ${man(r.views)} · 재료 ${r.ing.length}개 · ${r.steps.length ? r.steps.length + '단계' : '순서 준비 중'}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.name, picked(f.d))}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}${f.d.kinds.length ? '<br>' + esc(f.d.kinds.slice(0, 3).join(' · ')) + (f.d.kinds.length > 3 ? ' 외' : '') + ' 포함' : ''}</span>${missText(f.m)}</span></button>`;
+const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${showDish ? esc(r.dish) + ' · ' : ''}조회 ${man(r.views)} · 재료 ${r.ing.length}개 · ${r.steps.length ? r.steps.length + '단계' : '순서 준비 중'}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
 /* ---------- 화면 ---------- */
 // 화면 이동은 브라우저 방문 기록에 쌓는다 (폰 뒤로 가기·화살표가 같이 움직이게)
 let cur = { v: 'home' };
 const st = { q: '', limit: 20, sort: 'views', sf: 'all' };
 history.scrollRestoration = 'manual';
-const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, sort: st.sort });
+const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, sort: st.sort, kind: st.kind });
 const depth = () => history.state?.n || 0;
 function go(v, arg, replace = false) {
   const same = v === cur.v && arg === cur.arg;
@@ -126,7 +139,7 @@ function go(v, arg, replace = false) {
   render(); scrollTo(0, 0);
 }
 function show(p) {
-  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.sort = p.sort || 'views';
+  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.sort = p.sort || 'views'; st.kind = p.kind || '';
   if (cur.v === 'review' && !st.rv) st.rv = reviewForm(cur.arg);
   render(); scrollTo(0, p.y || 0);
 }
@@ -147,7 +160,7 @@ const V = {
     const q = st.q.replace(/\s/g, '');
     let body;
     if (q) {
-      const ds = DISH.filter(d => d.name.replace(/\s/g, '').includes(q));
+      const ds = DISH.filter(d => [d.name, ...d.kinds].some(n => n.replace(/\s/g, '').includes(q)));
       const rs = ds.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${ds.slice(0, 30).map(d => dishRow(fit(d))).join('')}${rs.map(r => recRow(r, true)).join('')}${ds.length || rs.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
     } else if (!S.fridge.length) {
@@ -181,12 +194,14 @@ const V = {
   },
   dish() {
     const d = DISH.find(d => d.name === cur.arg); if (!d) return V.home();
+    const kind = d.kinds.includes(st.kind) ? st.kind : '';
+    const pool = kind ? d.rs.filter(r => r.dish === kind) : d.rs;
     const sorts = { views: ['조회수 랭킹', r => r.views], likes: ['좋아요 랭킹', r => r.likes], chef: ['셰프 랭킹', r => r.views] };
     const [label, num] = sorts[st.sort] || sorts.views;
-    let rs = [...d.rs].sort((a, b) => num(b) - num(a)); if (st.sort === 'chef') rs = rs.filter(r => r.chef);
+    let rs = [...pool].sort((a, b) => num(b) - num(a)); if (st.sort === 'chef') rs = rs.filter(r => r.chef);
     const unit = st.sort === 'likes' ? '좋아요' : '조회';
     const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="rk n${k + 1}">${k + 1}<small>위</small></span>${thumb(r)}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${unit} ${man(num(r))}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)} 랭킹</h1><p class="sub" style="margin:4px 0 12px">유튜브 레시피 ${d.rs.length}개 · 순위는 유튜브 ${unit}수 기준이에요.</p><div class="chips" style="margin-bottom:12px">${Object.entries(sorts).map(([k, [t]]) => `<button class="chip${st.sort === k ? ' sel' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${EMBED && rs.length ? `<p style="margin:0 0 6px;font-weight:800">1위 · ${esc(rs[0].ch)}</p>${player(rs[0])}<div style="height:14px"></div>` : ''}${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)} 랭킹</h1><p class="sub" style="margin:4px 0 12px">유튜브 레시피 ${pool.length}개 · 순위는 유튜브 ${unit}수 기준이에요.</p>${d.kinds.length ? `<div class="chips" style="margin-bottom:10px">${['', ...d.kinds].map(k => `<button class="chip${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="chips" style="margin-bottom:12px">${Object.entries(sorts).map(([k, [t]]) => `<button class="chip${st.sort === k ? ' sel' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${EMBED && rs.length ? `<p style="margin:0 0 6px;font-weight:800">1위 · ${esc(rs[0].ch)}</p>${player(rs[0])}<div style="height:14px"></div>` : ''}${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
@@ -323,12 +338,13 @@ document.addEventListener('click', e => {
   else if (d.go) go(d.go);
   else if ('back' in d) back();
   else if ('more' in d) { st.limit += 20; render(); }
-  else if (d.dish) { st.sort = 'views'; go('dish', d.dish); }
+  else if (d.dish) { st.sort = 'views'; go('dish', d.dish); st.kind = ''; render(); }
   else if (d.rec) go('rec', d.rec);
   else if (d.pick) { addItem(d.pick); keep(); render(); }
   else if (d.del) { S.fridge = S.fridge.filter(f => f.n !== d.del); keep(); render(); }
   else if ('clear' in d) { if (t.dataset.sure) { S.fridge = []; keep(); render(); } else { t.dataset.sure = 1; t.textContent = '한 번 더 누르면 비워요'; } }
   else if (d.sort) { st.sort = d.sort; render(); }
+  else if ('kind' in d) { st.kind = d.kind; render(); }
   else if (d.sf) { st.sf = d.sf; render(); }
   else if (d.save) { const id = d.save; S.saved = S.saved.includes(id) ? S.saved.filter(x => x !== id) : [id, ...S.saved]; keep(); render(); }
   else if ('random' in d) { const ids = S.saved.filter(i => byId[i]); const id = ids[Math.floor(Math.random() * ids.length)]; toast('오늘은 ' + byId[id].dish + '!'); go('rec', id); }
