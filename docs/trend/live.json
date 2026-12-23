@@ -2934,7 +2934,7 @@
   {
    "kw": "hd현대중공업",
    "first": "17:17",
-   "last": "18:31",
+   "last": "18:48",
    "best": 1,
    "news": [
     {
@@ -2964,7 +2964,7 @@
   {
    "kw": "강동윤",
    "first": "17:17",
-   "last": "18:31",
+   "last": "18:48",
    "best": 2,
    "news": [
     {
@@ -3022,7 +3022,7 @@
   {
    "kw": "권한쟁의심판",
    "first": "17:39",
-   "last": "17:39",
+   "last": "18:48",
    "best": 2,
    "news": [
     {
@@ -3032,16 +3032,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTewt-TJyu30QuQkv1HpcCATpHf-wCIdhRLfu36EmodRvJbx6aVSyEyyPdTVsw"
     },
     {
-     "t": "헌재, 대법 판결 취소하며 꾸짖었다... \"공정 재판 훼손\"",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296850",
-     "s": "OhmyNews",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlTK7xcRv4QRWOubcGR60PzefK2-HLzRCh77U4-4Oxg09fWpy8gQYtC__g77M"
+     "t": "[결정] 헌재, 재판소원 도입 이후 첫 대법원 판결 취소",
+     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231646",
+     "s": "법률신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMn-I15obzx0O85-IMgMZxcZV4Hi0bH0Z6plN63-wqHm9lwsJzbVbfCW90gE"
     },
     {
-     "t": "헌법재판소, ‘재판소원’ 첫 인용…대법 판결 무효화했다",
-     "u": "https://news.jtbc.co.kr/article/NB12334477",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrvAEA_nEwzS6HB1YddEa7-08cjAXyBF8NLeVL_qbsZKJK6A2OBlhennMXgd4"
+     "t": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
+     "u": "https://www.chosun.com/national/court_law/2026/12/23/XAKP43EH7FAB5IT2L3TPXDHLMQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsF6lJbWTyf10020mBt-ywFBdguXSGqjvg6xLf-ylaU5VeddqoazHhoQwtEjU"
     }
    ],
    "sec": "사회",
@@ -3052,7 +3052,7 @@
   {
    "kw": "이재시",
    "first": "18:16",
-   "last": "18:31",
+   "last": "18:48",
    "best": 1,
    "news": [
     {
@@ -3080,7 +3080,7 @@
   {
    "kw": "푸바 오",
    "first": "18:16",
-   "last": "18:31",
+   "last": "18:48",
    "best": 2,
    "news": [
     {
@@ -3108,7 +3108,7 @@
   {
    "kw": "거창군",
    "first": "18:16",
-   "last": "18:31",
+   "last": "18:48",
    "best": 3,
    "news": [
     {
@@ -3131,12 +3131,14 @@
     }
    ],
    "sec": "IT",
-   "sec2": []
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "청년문화예술패스",
    "first": "18:31",
-   "last": "18:31",
+   "last": "18:48",
    "best": 1,
    "news": [
     {
@@ -3158,40 +3160,39 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8G7-qU7N72-H-N4BB7Cxiw3bchw8R5vO1GNgpAYIoiXqQ7mcb33-xk24yW08"
     }
    ],
-   "sec": "사회",
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "유강남",
+   "first": "18:48",
+   "last": "18:48",
+   "best": 1,
+   "news": [
+    {
+     "t": "‘핵심 전력’ 잃은 LG, 새 판짜기 시동",
+     "u": "https://www.segye.com/newsView/20261222516059",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSylN3vIySIfK2eJhB-gYIN6nGGR2Il7oG8ZXjUHhcs34AfUg1pxQIBm408IW4"
+    },
+    {
+     "t": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
+     "u": "https://www.yna.co.kr/view/AKR20261223134300007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKpvDcL30a7lmfP4PQxITZ4F4K-HYgid8-UEDg2dJQaPMa2onl6L8_yWS_4OM"
+    },
+    {
+     "t": "홍창기 이어 박동원까지…주전 떠나보낸 LG, 공백 메우기 숙제",
+     "u": "https://www.newsis.com/view/NISX20261223_0003921246",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtKsrN72M4qhzmJw5x8iWJag0uxVoqwP2UhnNlZ9zK_MGV1mGXqNaa2J75gPM"
+    }
+   ],
+   "sec": "스포츠",
    "sec2": []
   }
  ],
  "why": {
-  "이화여대": {
-   "why": "오세은 교수팀이 사이버보안 학술대회에서 우수논문상을 받았대요.",
-   "topic": "이화여대 오세은 교수팀 논문상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "academic conference presentation"
-   },
-   "img": "https://img1.newsis.com/2026/12/18/NISI20261218_0002323525_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261218_0003914562",
-   "story": "이화여대 오세은 컴퓨터공학과 교수 연구팀이 사이버보안 분야 국제학술대회에서 우수논문상을 받았어요. 수상작은 압박 속에서의 브루잉: 낮은 오탐률을 고려한 보다 현실적인 토르 트래픽 흐름 상관관계 분석이래요. 이번 수상으로 연구 역량을 인정받았어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Renzo_Piano_%282015%29.jpg",
-    "s": "https://api.openverse.org/v1/images/a0185e2c-7ce9-418e-a6bd-b9f18b83dd75/thumb/?format=json",
-    "by": "Columbia GSAPP",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=75463768"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXxDYIwDThy9c42yZJtJxt33O8gJrjBf5a1u9hPQSNW8bKBOY3R83I39tmhp8"
-  },
   "대만": {
    "why": "트럼프의 대만 지도자 지지 여부를 두고 중국 발표가 사실을 왜곡했다고 미국이 반박했대요.",
    "topic": "대만 지도자 지지 논란",
@@ -20529,37 +20530,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3Fln8gnNM0SehFWbcaC029X1_ekDw6dihavpuybXYOroIMMeQCdqquQM-OeM"
   },
-  "권한쟁의심판": {
-   "why": "헌법재판소가 제도 시행 9개월 만에 첫 선고를 내린대요.",
-   "topic": "헌재 재판소원 첫 선고",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "constitutional court building"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/sieun_20261222_105743_ed3baed2.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002298_36918.html",
-   "story": "헌법재판소가 국민의힘 의원들이 이 대통령을 상대로 낸 대법관 후보 재제청 요구 권한쟁의심판을 각하했어요. 헌재는 청구인 적격이 없다고 판단해 이같이 결정했대요. 이번 결정으로 국민의힘의 권한쟁의심판 청구는 최종 각하되었어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
-    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
-    "by": "Bobbyshabangu",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUriA31_1F2e5YI0mg64GguKgoryqqfh6IpF6uWdnryLRgzbqwiNSPnCmVxMw"
-  },
   "김수현": {
    "why": "60억 손배설 1년 만에 대만 벚꽃 축제 무대에 선대요.",
    "topic": "김수현 대만 팬미팅 개최",
@@ -20669,50 +20639,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3yg7jzhhIGeP0yy-ZIeydbGGz2Pk_S8h3qxIW3Cap4LP54wpaAu38VL8cUt4"
   },
-  "거창군": {
-   "why": "거창군, AI·드론·로봇 실증수도 조성 본격화",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "거창군 AI 드론 로봇",
-   "n": 2,
-   "ai": 2,
-   "iqt": 1,
-   "imgt": 1,
-   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/23/RPR20261223006600353_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/RPR20261223006600353"
-  },
-  "푸바 오": {
-   "why": "중국으로 간 푸바오의 쌍둥이 동생 루이·후이바오의 일주일 적응 영상이 공개됐대요.",
-   "topic": "푸바오 동생들 중국 적응기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "giant panda eating bamboo"
-   },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261223/AKR20261223132236DFb_02_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261223132236DFb",
-   "st": 0,
-   "sd": "2026-12-23",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
-    "s": "https://api.openverse.org/v1/images/73fd3af5-e6c4-41f6-ab52-3e8f42af09cb/thumb/?format=json",
-    "by": "KQuhen",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192645977"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXzNi80InNIrxBfZ-XJkMABoGAd2ZMi4hAaloxmc51eSPPBIciaSkAmUXHUcg",
-   "story": "중국으로 간 푸바오의 쌍둥이 동생 루이바오와 후이바오의 현지 적응 영상이 공개됐대요. 도착 후 일주일 동안 새로운 환경에 적응하며 경계심이 줄고 식욕이 늘었다고 해요. 죽순과 찐빵 등을 잘 먹으며 안정적인 모습을 보여줬어요."
-  },
   "이부진": {
    "why": "강유정 장관과 함께 국민의례를 했대요.",
    "topic": "이부진 위원장 국민의례",
@@ -20741,37 +20667,6 @@
     "src": "https://www.flickr.com/photos/44124348109@N01/2422304508"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyrXunNvEb2boNexRt9XcUYxVjg0FX3MLkLW92VBblVhCEUNlFMtQxlhM-nTQ"
-  },
-  "hd현대중공업": {
-   "why": "지역 아동들을 대상으로 산타원정대를 개최해 선물을 전달했대요.",
-   "topic": "HD현대중공업 산타원정대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas gift donation"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.5f0c19d2da344814a0011263b89765c0_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11640001",
-   "story": "HD현대중공업이 외국인 근로자들에게 올해 총 500억원 규모의 성과·격려금을 지급해요. 1인당 최대 660만원의 보상을 제공하고 기본급을 인상하는 등 처우를 개선하기로 했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2192/5705921982_d002320019_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e0820559-ef88-4d16-ae81-da39e8e5ab86/thumb/?format=json",
-    "by": "Dominic's pics",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64097751@N00/5705921982"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
   },
   "입원": {
    "why": "양산부산대병원이 절차를 간소화한 모바일 입원수속 서비스를 도입했대요.",
@@ -20804,20 +20699,36 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTVKYBcyI0hilfNldMWlBHeE1_tke0hqwkYMlgxVk8RbnjfG6xkQWy-sV-9pU"
   },
-  "청년문화예술패스": {
-   "why": "청년문화예술패스 사업 활성화 전국 우수기관 선정",
+  "hd현대중공업": {
+   "why": "지역 아동들을 대상으로 산타원정대를 개최해 선물을 전달했대요.",
+   "topic": "HD현대중공업 산타원정대",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "",
-   "n": 1,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img5.yna.co.kr/etc/inner/PR/2026/12/22/RPR20261222003600353_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/RPR20261222003600353"
+   "iq": {
+    "t": "thing",
+    "q": "christmas gift donation"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.5f0c19d2da344814a0011263b89765c0_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11640001",
+   "story": "HD현대중공업이 외국인 근로자들에게 올해 총 500억원 규모의 성과·격려금을 지급해요. 1인당 최대 660만원의 보상을 제공하고 기본급을 인상하는 등 처우를 개선하기로 했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2192/5705921982_d002320019_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e0820559-ef88-4d16-ae81-da39e8e5ab86/thumb/?format=json",
+    "by": "Dominic's pics",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64097751@N00/5705921982"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
   },
   "이재시": {
    "why": "이동국의 딸 이재시가 이승훈에게 관심을 보이며 사각 데이트가 예고됐대요.",
@@ -20847,6 +20758,64 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=129092220"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB8wdECMjgoulHsqDIlObCG8lDD45lIBEoFpb9wsP2nqWbALyA54SyfN5CBmU"
+  },
+  "유강남": {
+   "why": "주전 선수를 떠나보낸 LG가 새로운 판을 짜야 한대요.",
+   "topic": "LG 유강남 공백 메우기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball catcher gear"
+   },
+   "img": "https://www.segye.com/content/image/2026/12/22/20261222518663.jpg",
+   "imgs": "세계일보",
+   "imgu": "https://www.segye.com/newsView/20261222516059",
+   "story": "프로야구 LG 트윈스가 FA 시장에서 주전 선수인 외야수 홍창기와 포수 박동원을 떠나보냈어요. 이번 스토브리그에서 핵심 전력을 잃은 LG는 공백을 메워야 하는 숙제를 안게 되었대요. 앞으로 LG가 안방과 외야의 공백을 어떻게 채워나갈지 관심이 쏠려요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/431/18370682221_9c6613262a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/77cae9ef-6271-4d39-9d49-bcce939419bc/thumb/?format=json",
+    "by": "kennethkonica",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/38912465@N00/18370682221"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSylN3vIySIfK2eJhB-gYIN6nGGR2Il7oG8ZXjUHhcs34AfUg1pxQIBm408IW4"
+  },
+  "푸바 오": {
+   "why": "중국으로 간 푸바오의 쌍둥이 동생 루이·후이바오의 일주일 적응 영상이 공개됐대요.",
+   "topic": "푸바오 동생들 중국 적응기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "giant panda eating bamboo"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261223/AKR20261223132236DFb_02_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261223132236DFb",
+   "st": 0,
+   "sd": "2026-12-23",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Giant_panda_eating_bamboo_Taipei_Zoo.jpg",
+    "s": "https://api.openverse.org/v1/images/73fd3af5-e6c4-41f6-ab52-3e8f42af09cb/thumb/?format=json",
+    "by": "KQuhen",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192645977"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXzNi80InNIrxBfZ-XJkMABoGAd2ZMi4hAaloxmc51eSPPBIciaSkAmUXHUcg",
+   "story": "중국으로 간 푸바오의 쌍둥이 동생 루이바오와 후이바오의 현지 적응 영상이 공개됐대요. 도착 후 일주일 동안 새로운 환경에 적응하며 경계심이 줄고 식욕이 늘었다고 해요. 죽순과 찐빵 등을 잘 먹으며 안정적인 모습을 보여줬어요."
   },
   "강동윤": {
    "why": "바둑 세계 챔피언인 강동윤 9단과 오유진 9단이 내년 2월에 결혼한대요.",
@@ -20878,6 +20847,97 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=118205059"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJmsRqFAEDVdPftcVpgHkvcxItmYcZZIgN2nRwK69LlITecFWkEE5a63iRyKY"
+  },
+  "권한쟁의심판": {
+   "why": "헌법재판소가 제도 시행 9개월 만에 첫 선고를 내린대요.",
+   "topic": "헌재 재판소원 첫 선고",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "constitutional court building"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/22/sieun_20261222_105743_ed3baed2.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002298_36918.html",
+   "story": "헌법재판소가 국민의힘 의원들이 이 대통령을 상대로 낸 대법관 후보 재제청 요구 권한쟁의심판을 각하했어요. 헌재는 청구인 적격이 없다고 판단해 이같이 결정했대요. 이번 결정으로 국민의힘의 권한쟁의심판 청구는 최종 각하되었어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
+    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
+    "by": "Bobbyshabangu",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUriA31_1F2e5YI0mg64GguKgoryqqfh6IpF6uWdnryLRgzbqwiNSPnCmVxMw"
+  },
+  "청년문화예술패스": {
+   "why": "보은군이 청년문화예술패스 사업 활성화로 전국 우수기관에 선정되었대요.",
+   "topic": "청년문화예술패스 우수기관",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "culture ticket pass"
+   },
+   "img": "https://img5.yna.co.kr/etc/inner/PR/2026/12/22/RPR20261222003600353_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/RPR20261222003600353",
+   "story": "충북 보은군이 청년문화예술패스 사업 활성화 우수기관으로 선정되어 한국문화예술위원회 위원장 표창을 받았어요. 보은군은 적극적인 사업 홍보와 미사용 지원금 이용 독려 등에서 높은 평가를 받았대요. 이번 평가에서는 보은군을 비롯해 경북 영주시와 영양군 등 3곳이 전국 우수기관에 이름을 올렸어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2e/03082013--SpoCT-14_%288540278511%29.jpg",
+    "s": "https://api.openverse.org/v1/images/182227f0-6290-432b-bb70-e99346dc27b5/thumb/?format=json",
+    "by": "SpokaneFocus from USA",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=124589705"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9ZQUcl6wr2tFgbRk0ZMMCDSD__7JlyNKEokaBJq2c46fJ4q7Jwv-df3X18GI"
+  },
+  "거창군": {
+   "why": "거창군이 AI·드론·로봇 실증수도 조성을 본격화한다고 해요.",
+   "topic": "거창군 AI 실증 거점 조성",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "delivery drone robot"
+   },
+   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/23/RPR20261223006600353_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/RPR20261223006600353",
+   "story": "경남 거창군이 인공지능·드론·로봇 산업의 실증 거점 조성에 나섰어요. 연구실의 기술을 현장에서 시험하고 청년 일자리로 잇는 신산업 육성 구상이 본격화되었대요. 거창군은 이를 위해 AI·드론·로봇 자문단을 위촉하고 전문가들과 함께 실증 수도 조성을 추진해요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Connect_Robotics_Delivery_Drone.jpg",
+    "s": "https://api.openverse.org/v1/images/d501f081-1f11-4948-8f95-25e75d4eae0d/thumb/?format=json",
+    "by": "Eduardofamendes",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=55882367"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6USbe8dJI5t-0VgPNjMpDV60pBdmu_7tXLRRb767UX0nOTKj9jgHVswMWwBU"
   }
  },
  "recent": [
@@ -20959,32 +21019,6 @@
    ],
    "at": "2026-12-22 23:46",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "포항시",
-   "news": [
-    {
-     "t": "AI·첨단산업 품은 경북, 올해 13조 원 투자 확보",
-     "u": "https://www.sedaily.com/article/20128947",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6iWKltokrh_sOwP8p2pDQi9Wv9pHvroTBfenIyhylTMJF5dkZo3rGWYhBkkU"
-    },
-    {
-     "t": "구미시, 경북도 투자유치대상 6년 연속 수상",
-     "u": "https://www.newsis.com/view/NISX20261220_0003916296",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0CNDyrhrABhKObSfcFkgSrTXlkTRLplzZ0xlD8KHwFDVhcN0aDJUyld-SLAY"
-    },
-    {
-     "t": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
-     "u": "https://www.ajunews.com/view/20261220005059569",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPKecpufx4O7UqdGxuFGqwJnlsW3c72yJT7m2n7FL6diZJDRA8dAUaLYV3SJ0"
-    }
-   ],
-   "at": "2026-12-20 18:47",
-   "sec": "사회",
    "sec2": []
   },
   {
@@ -21561,32 +21595,6 @@
    "sec2": []
   },
   {
-   "kw": "황우여",
-   "news": [
-    {
-     "t": "\"李폭주 막을 야당이 없다\" 국힘 전직 대표들의 탄식",
-     "u": "https://www.chosun.com/politics/assembly/2026/12/20/ZG44E4LSEFDUDOWJFUKA3BTVQM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxGAPLSxfL61Bs77TD6Hg_306JP3earnEDwgfUTjN9nqM1Org-xJFdWhVeyaU"
-    },
-    {
-     "t": "신촌서 탄핵 반대한 장동혁…‘친한계 연대’엔 “생수에 흙탕물 넣겠나”",
-     "u": "https://www.seoul.co.kr/news/politics/2026/12/20/20261220500093",
-     "s": "서울신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-gU-uJuYIWDP1Zc4G5DC9sw7AGWpQxiDIgxuNAWBf1QEAJi5zLwud7KUxP0Y"
-    },
-    {
-     "t": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkqb5j0Kc4UmUBIDZUX4VtQ-LgyI_7XBjPMMD11T2jcvVW7bFEdIUy0QgrzQM"
-    }
-   ],
-   "at": "2026-12-20 18:31",
-   "sec": "정치",
-   "sec2": []
-  },
-  {
    "kw": "강원 fc",
    "news": [
     {
@@ -21611,34 +21619,6 @@
    "at": "2026-12-22 13:31",
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "실업",
-   "news": [
-    {
-     "t": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
-     "u": "https://www.yna.co.kr/view/AKR20261219052600002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBq2fSvN7uvsRcdg8W8ZSApncUByGI7xi2jjPLJHwifp8WAH3nmfYf-MUn4w8"
-    },
-    {
-     "t": "실업급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어",
-     "u": "https://www.newsis.com/view/NISX20261220_0003916529",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8x63y4FrRA03jayO4iUEpq4vPzCnmaM_5cAwhBACw3givE80ziHeXGrzQhuk"
-    },
-    {
-     "t": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
-     "u": "https://www.kyeonggi.com/article/20261220580159",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNn6V2y_34EV9KMJ3GaRJYu_y32efJRKLoK1ajGBl4V0yeJaLv19kTd03KQ-Q"
-    }
-   ],
-   "at": "2026-12-20 18:47",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "kbo 리그",
@@ -21978,7 +21958,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6RhNwNCxwuE4gebAtI02cnT-A1rFsY9pIadrfH0kgpf2FNxiLQ5HH6QpxibU"
     }
    ],
-   "at": "2026-12-23 18:31",
+   "at": "2026-12-23 18:48",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27254,19 +27234,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTewt-TJyu30QuQkv1HpcCATpHf-wCIdhRLfu36EmodRvJbx6aVSyEyyPdTVsw"
     },
     {
-     "t": "헌재, 대법 판결 취소하며 꾸짖었다... \"공정 재판 훼손\"",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296850",
-     "s": "OhmyNews",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlTK7xcRv4QRWOubcGR60PzefK2-HLzRCh77U4-4Oxg09fWpy8gQYtC__g77M"
+     "t": "[결정] 헌재, 재판소원 도입 이후 첫 대법원 판결 취소",
+     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231646",
+     "s": "법률신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMn-I15obzx0O85-IMgMZxcZV4Hi0bH0Z6plN63-wqHm9lwsJzbVbfCW90gE"
     },
     {
-     "t": "헌법재판소, ‘재판소원’ 첫 인용…대법 판결 무효화했다",
-     "u": "https://news.jtbc.co.kr/article/NB12334477",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrvAEA_nEwzS6HB1YddEa7-08cjAXyBF8NLeVL_qbsZKJK6A2OBlhennMXgd4"
+     "t": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
+     "u": "https://www.chosun.com/national/court_law/2026/12/23/XAKP43EH7FAB5IT2L3TPXDHLMQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsF6lJbWTyf10020mBt-ywFBdguXSGqjvg6xLf-ylaU5VeddqoazHhoQwtEjU"
     }
    ],
-   "at": "2026-12-23 17:39",
+   "at": "2026-12-23 18:48",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31141,7 +31121,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyU3HJeRlRcULUoW04ERJreXIA72E7xQ7zG2SRhi-nvaIlevAO64Tt8IbW2-o"
     }
    ],
-   "at": "2026-12-23 18:31",
+   "at": "2026-12-23 18:48",
    "sec": "스포츠",
    "sec2": [
     "생활"
@@ -31195,7 +31175,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8bEduy_UXl3AEFVeM_24MeGtC5yZMd7RRx6_Lpjh5ZK2cXsEN5b1cK3j6q-8"
     }
    ],
-   "at": "2026-12-23 18:31",
+   "at": "2026-12-23 18:48",
    "sec": "연예",
    "sec2": []
   },
@@ -31221,7 +31201,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQhjCbRCAw3PudzCe-2pDRaKsLOc3mPZSkLDW3wD-07wSXgUGKPtlfgs-gV_8"
     }
    ],
-   "at": "2026-12-23 18:31",
+   "at": "2026-12-23 18:48",
    "sec": "생활",
    "sec2": []
   },
@@ -31247,9 +31227,11 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGp06RHenqtGuItvmob5pvNLj3fsMPnOl0HxezveSonMWAIUNr8HmDe_KXzUk"
     }
    ],
-   "at": "2026-12-23 18:31",
+   "at": "2026-12-23 18:48",
    "sec": "IT",
-   "sec2": []
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "청년문화예술패스",
@@ -31273,8 +31255,34 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8G7-qU7N72-H-N4BB7Cxiw3bchw8R5vO1GNgpAYIoiXqQ7mcb33-xk24yW08"
     }
    ],
-   "at": "2026-12-23 18:31",
-   "sec": "사회",
+   "at": "2026-12-23 18:48",
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "유강남",
+   "news": [
+    {
+     "t": "‘핵심 전력’ 잃은 LG, 새 판짜기 시동",
+     "u": "https://www.segye.com/newsView/20261222516059",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSylN3vIySIfK2eJhB-gYIN6nGGR2Il7oG8ZXjUHhcs34AfUg1pxQIBm408IW4"
+    },
+    {
+     "t": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
+     "u": "https://www.yna.co.kr/view/AKR20261223134300007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKpvDcL30a7lmfP4PQxITZ4F4K-HYgid8-UEDg2dJQaPMa2onl6L8_yWS_4OM"
+    },
+    {
+     "t": "홍창기 이어 박동원까지…주전 떠나보낸 LG, 공백 메우기 숙제",
+     "u": "https://www.newsis.com/view/NISX20261223_0003921246",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtKsrN72M4qhzmJw5x8iWJag0uxVoqwP2UhnNlZ9zK_MGV1mGXqNaa2J75gPM"
+    }
+   ],
+   "at": "2026-12-23 18:48",
+   "sec": "스포츠",
    "sec2": []
   }
  ],
@@ -31282,12 +31290,68 @@
   "signal2": "두번째 시그널",
   "a1f345f98": "삼전닉스"
  },
- "updated": "2026-12-23 18:31",
+ "updated": "2026-12-23 18:48",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "유강남",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "‘핵심 전력’ 잃은 LG, 새 판짜기 시동",
+     "u": "https://www.segye.com/newsView/20261222516059",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSylN3vIySIfK2eJhB-gYIN6nGGR2Il7oG8ZXjUHhcs34AfUg1pxQIBm408IW4"
+    },
+    {
+     "t": "FA 1천억원 앞둔 프로야구 '쩐의 시대'…역대 최대 계약도 봇물",
+     "u": "https://www.yna.co.kr/view/AKR20261223134300007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKpvDcL30a7lmfP4PQxITZ4F4K-HYgid8-UEDg2dJQaPMa2onl6L8_yWS_4OM"
+    },
+    {
+     "t": "홍창기 이어 박동원까지…주전 떠나보낸 LG, 공백 메우기 숙제",
+     "u": "https://www.newsis.com/view/NISX20261223_0003921246",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtKsrN72M4qhzmJw5x8iWJag0uxVoqwP2UhnNlZ9zK_MGV1mGXqNaa2J75gPM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "청년문화예술패스",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "보은군, 청년문화예술패스 사업 활성화 전국 우수기관 선정",
+     "u": "https://www.yna.co.kr/view/RPR20261222003600353",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9ZQUcl6wr2tFgbRk0ZMMCDSD__7JlyNKEokaBJq2c46fJ4q7Jwv-df3X18GI"
+    },
+    {
+     "t": "20만원 문화비 '안 쓰면 손해', 보은군 청년 독려 전국 우수",
+     "u": "https://cc.newdaily.co.kr/site/data/html/2026/12/22/2026122250023.html",
+     "s": "뉴데일리 충청세종",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3QwHvFxAh0ki1t9ycPnJ0Mt41cFXC3B4YIdggrKI5b-_d0mQQNh54RWgAT4U"
+    },
+    {
+     "t": "[보은소식]군, 청년문화예술패스 사업 우수기관 선정 등",
+     "u": "https://www.newsis.com/view/NISX20261222_0003919432",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8G7-qU7N72-H-N4BB7Cxiw3bchw8R5vO1GNgpAYIoiXqQ7mcb33-xk24yW08"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "이재시",
    "traffic": "500+",
@@ -31312,7 +31376,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -31340,13 +31404,73 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "생활",
    "sec2": []
   },
   {
+   "kw": "거창군",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "거창군, AI·드론·로봇 실증수도 조성 본격화…항공우주·방산 전문가 총집결",
+     "u": "https://www.yna.co.kr/view/RPR20261223006600353",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6USbe8dJI5t-0VgPNjMpDV60pBdmu_7tXLRRb767UX0nOTKj9jgHVswMWwBU"
+    },
+    {
+     "t": "거창군, AI·드론·로봇 산업 실증 거점 조성…청년 일자리 창출",
+     "u": "https://www.newspim.com/news/view/20261223001073",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDmTJOT8EwQGDMhwZnngcrhM2OZcYMHkSmQpjpE6Iacxzlhuc_6BVHImGMakU"
+    },
+    {
+     "t": "경남도, AI 로봇산업 육성에 1조 3133억 투입… 성장전략 2.0 시동",
+     "u": "https://www.hankookilbo.com/news/article/A2026122222450004045",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGp06RHenqtGuItvmob5pvNLj3fsMPnOl0HxezveSonMWAIUNr8HmDe_KXzUk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "권한쟁의심판",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "[속보] 헌재, 첫 재판소원서 대법원 판결 취소‥\"재판받을 권리 침해\"",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002686_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTewt-TJyu30QuQkv1HpcCATpHf-wCIdhRLfu36EmodRvJbx6aVSyEyyPdTVsw"
+    },
+    {
+     "t": "[결정] 헌재, 재판소원 도입 이후 첫 대법원 판결 취소",
+     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231646",
+     "s": "법률신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMn-I15obzx0O85-IMgMZxcZV4Hi0bH0Z6plN63-wqHm9lwsJzbVbfCW90gE"
+    },
+    {
+     "t": "[속보] 헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
+     "u": "https://www.chosun.com/national/court_law/2026/12/23/XAKP43EH7FAB5IT2L3TPXDHLMQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQsF6lJbWTyf10020mBt-ywFBdguXSGqjvg6xLf-ylaU5VeddqoazHhoQwtEjU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
    "kw": "강동윤",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
@@ -31368,7 +31492,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "스포츠",
    "sec2": [
     "생활"
@@ -31398,43 +31522,15 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "사회"
    ]
   },
   {
-   "kw": "이부진",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "문체부, '2027 코리아그랜드세일' 개막…1천800개 기업 참여",
-     "u": "https://stock.mk.co.kr/news/view/1222396",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQph4vDGKaz55D-bUkHMLXvMMVqbe4lwArFTDTtds6W1kiERsRJ_n4kvPPTZU"
-    },
-    {
-     "t": "[보도사진] 강유정 문화체육관광부 장관 사진",
-     "u": "https://www.news1.kr/photos/8278355",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm234GkwSneEqupAlIpc0LmY1C36t7jHd3BVNBaf_RCtOkkDyH0C2JeR1lMQo"
-    },
-    {
-     "t": "1800개 기업 참여 '코리아그랜드세일' 개막…지역 관광·소비 확대",
-     "u": "https://www.etnews.com/20261223000353",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtgO0SPfi3V95xqswFAQlsfO802Kc1KR1VhMpjA6-MKjAMD0EzD8Z8ba-VUzc"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
    "kw": "입원",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "양산부산대병원, 모바일 입원수속 서비스…절차 간소화",
@@ -31456,121 +31552,39 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "생활",
    "sec2": [
     "IT"
    ]
   },
   {
-   "kw": "닛케이 평균주가",
+   "kw": "이부진",
    "traffic": "",
    "news": [
     {
-     "t": "日 증시, 반도체주 약세에 일제히 하락…닛케이 1.34%↓",
-     "u": "https://www.newsis.com/view/NISX20261223_0003921500",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3yg7jzhhIGeP0yy-ZIeydbGGz2Pk_S8h3qxIW3Cap4LP54wpaAu38VL8cUt4"
+     "t": "문체부, '2027 코리아그랜드세일' 개막…1천800개 기업 참여",
+     "u": "https://stock.mk.co.kr/news/view/1222396",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQph4vDGKaz55D-bUkHMLXvMMVqbe4lwArFTDTtds6W1kiERsRJ_n4kvPPTZU"
     },
     {
-     "t": "아시아증시, 반도체 규제 후폭풍 탓 혼조⋯日 닛케이 1.3%↓",
-     "u": "https://www.etoday.co.kr/news/view/2664737",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEmasMHycPX7BOucS887NnCboFZuXx_TQmnUpOX8jAdd8Aol0-xHL3y7hJrS4"
+     "t": "[보도사진] 강유정 문화체육관광부 장관 사진",
+     "u": "https://www.news1.kr/photos/8278355",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm234GkwSneEqupAlIpc0LmY1C36t7jHd3BVNBaf_RCtOkkDyH0C2JeR1lMQo"
     },
     {
-     "t": "대만 3%대 급락·홍콩 2%대 급등…엇갈린 亞 증시[Asia오전]",
-     "u": "https://www.mt.co.kr/world/2026/12/23/2026122311343195102",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcZsHPneIcxCQ0Kpg9GBgEd13HLhHUwvbCuKY5kox5JqnIZT0sS-ZYYALEa28"
+     "t": "1800개 기업 참여 '코리아그랜드세일' 개막…지역 관광·소비 확대",
+     "u": "https://www.etnews.com/20261223000353",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtgO0SPfi3V95xqswFAQlsfO802Kc1KR1VhMpjA6-MKjAMD0EzD8Z8ba-VUzc"
     }
    ],
    "mark": "down",
-   "d": -6,
-   "sec": "경제",
+   "d": -5,
+   "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "충남 혁신 도시",
-   "traffic": "",
-   "news": [
-    {
-     "t": "2차 공공기관 이전 결과에 충북 중부권 '웃고' 북부권 '반발'",
-     "u": "https://www.yna.co.kr/view/AKR20261223110600064",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT18g9hjZG-E9a7qSDrqd9DwKl9R0Ad7Py9wppS_zWmqrIDIBeYplofzGIfNtU"
-    },
-    {
-     "t": "충남에 공공기관 12곳 이전…환경·가족친화·국방 기능 배치",
-     "u": "https://www.ekn.kr/web/view.php?key=20261223021217303",
-     "s": "에너지경제신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZ-5cF69VGq6m8wLOXj-jtmbjqxbKve4iQB_26UcAPBksDUATwC1rhtYd2Vyg"
-    },
-    {
-     "t": "\"올것이 왔구나\"…식약처 산하 4곳 결국 '지방행'[공공기관 이전]",
-     "u": "https://www.newsis.com/view/NISX20261223_0003921486",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2QdVasiVErSLmm8cE2nVx1X04jnZ9CC4yV7YajV-aM_OEQ8qMIgIyPIdxebs"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "대통령",
-   "traffic": "",
-   "news": [
-    {
-     "t": "헌재, 첫 재판소원 모두 인용…대법원 판결 취소",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261223165303ZVz",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUZQ-wku1eTvpUYU2U_XsmcNj3hRonglKUI-qV88bV74ZAjynnCVhcTZ6LLUo"
-    },
-    {
-     "t": "사상 첫 대법판결 취소 … 헌재 \"자의적 해석으로 재판기회 박탈\"",
-     "u": "https://www.mk.co.kr/news/society/12241512",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa1bHM_X4N33sPFYJt4zkEYPXE-8s6C19iMvmiEBZ_odl0qODkcsvaOMKHrP0"
-    },
-    {
-     "t": "헌법재판소, ‘재판소원’ 첫 인용…대법 판결 무효화했다",
-     "u": "https://news.jtbc.co.kr/article/NB12334477",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrvAEA_nEwzS6HB1YddEa7-08cjAXyBF8NLeVL_qbsZKJK6A2OBlhennMXgd4"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "정치"
-  },
-  {
-   "kw": "김수현",
-   "traffic": "",
-   "news": [
-    {
-     "t": "김수현, 60억 손배설 1년 만에…대만 벚꽃 축제 무대 선다",
-     "u": "https://www.mk.co.kr/news/hot-issues/12241014",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSc6Mx1cM-BhDoI0ixFhNtG3rDYIbWt73oXCYZqQ_Qf6W74s__VricmPd8ZY5U"
-    },
-    {
-     "t": "‘60억 배상설’ 대만···김수현 다시 불렀다, 팬미팅 개최",
-     "u": "https://sports.khan.co.kr/article/202612230840003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_BpZmam9hN5s7Pk_RhdQ17g3DBED3YWZJGt9Yoy_oCR9qQcQ2kLzTE0DgeeE"
-    },
-    {
-     "t": "김수현, 다시 대만으로…내년 3월 무대 등판 [투데이픽]",
-     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529059",
-     "s": "iMBC 연예",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwEx9QNGmAnnjgAK-HaxWFy1pP7AKdcBUVBUcHu0UCIhZNnwkCFHUv8C-N3Bs"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "연예"
   }
  ]
 }
