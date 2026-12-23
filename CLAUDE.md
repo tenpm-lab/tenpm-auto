@@ -11,7 +11,7 @@
 | 부계정 쿠파스 (쿠팡 파트너스 살림 글) | projects/deal.md | projects/history/deal.md |
 | 네이버 블로그 tenpmlab | projects/blog.md | projects/history/blog.md |
 | 크몽 상품(자동화 서비스·키트·템플릿·프롬프트·퀴즈 PPT) | projects/kmong.md | projects/history/kmong.md |
-| 한끼픽 레시피 사이트 | projects/recipe.md | projects/history/recipe.md |
+| 끼니픽(옛 한끼픽) 레시피 사이트 | projects/recipe.md | projects/history/recipe.md |
 | 자동화 기반(post.yml·토큰·알림·파일 위치) | projects/auto.md | projects/history/auto.md |
 옛 '몰아서 하자' 계획·옛 다음 할 일: projects/history/common.md.
 새 프로젝트가 생기면 projects/<이름>.md 를 만들고 이 표에 한 줄 추가.

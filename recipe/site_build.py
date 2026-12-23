@@ -1,0 +1,23 @@
+"""recipe/data/*.json → docs/kkinipick/data.json (끼니픽 화면용). 자체 점수는 싣지 않고 유튜브 수치는 그대로만."""
+import json, glob, pathlib
+here = pathlib.Path(__file__).parent
+src = here / "data"
+out = here.parent / "docs" / "kkinipick" / "data.json"
+# 채널 이름이 본인 채널일 때만 유명 셰프 표시 (제목에 이름만 들어간 영상은 제외)
+CHEF = {"김대석 셰프TV", "백종원 PAIK JONG WON", "정호영의 오늘도 요리 Kitchen Caden", "이연복의 복주머니", "1분요리 뚝딱이형"}
+rows = []
+for f in sorted(glob.glob(str(src / "*.json"))):
+    d = json.load(open(f, encoding="utf-8"))
+    rs = []
+    for r in d["recipes"]:
+        ing = [[x.get("n", ""), x.get("q") or "", 0 if x.get("r") == 0 else 1, 1 if x.get("b") == 1 else 0] for x in r.get("ing") or []]
+        if not ing: continue
+        o = {"id": r["id"], "t": r["title"], "ch": r["ch"].strip(), "v": r.get("views") or 0, "l": r.get("likes") or 0,
+             "g": ing, "s": r.get("steps") or []}
+        if r.get("servings"): o["p"] = r["servings"]
+        if r.get("sv"): o["sv"] = 1
+        if o["ch"] in CHEF: o["c"] = 1
+        rs.append(o)
+    if rs: rows.append({"m": d["menu"], "u": d.get("updated", ""), "r": rs})
+out.write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in rows) + "\n]\n", encoding="utf-8")
+print(len(rows), "요리", sum(len(x["r"]) for x in rows), "레시피", sum(1 for x in rows for r in x["r"] if r.get("c")), "셰프")
