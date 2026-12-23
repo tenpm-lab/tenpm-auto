@@ -7,7 +7,9 @@
 import base64
 import io
 import json
+import os
 import re
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -51,6 +53,14 @@ def ask(mdl, dish, pics):
         j = json.loads(r.read())
     n = json.loads(re.search(r"\{.*\}", j["candidates"][0]["content"]["parts"][0]["text"], re.S).group(0))["n"]
     return n if isinstance(n, int) and 0 <= n < len(pics) else -1
+
+
+def save():
+    """로봇에서 돌 때는 중간중간 올려서 화면에 바로 반영(중간에 끊겨도 남게)."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    subprocess.run(f'git config user.name recipe-bot; git config user.email recipe-bot@users.noreply.github.com; git add "{OUT}"; '
+                   'git diff --cached --quiet || { git commit -qm "끼니픽 요리 사진 고르는 중" && git pull -q --rebase origin main && git push -q; }', shell=True)
 
 
 def main():
@@ -97,6 +107,8 @@ def main():
             used.add(done[dish].split("/")[0])
         n += 1
         OUT.write_text(json.dumps(done, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+        if n % 20 == 0:
+            save()
         time.sleep(4)
     print(f"이번에 {n}개 골랐음 · 전체 {len(done)}/{len(dishes)} · 맞는 사진 없음 {sum(1 for v in done.values() if not v)}")
 
