@@ -268,7 +268,7 @@
   {
    "kw": "김희애",
    "first": "00:46",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -296,7 +296,7 @@
   {
    "kw": "심형탁",
    "first": "01:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -380,7 +380,7 @@
   {
    "kw": "연세대",
    "first": "01:31",
-   "last": "05:16",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -438,7 +438,7 @@
   {
    "kw": "국가보안법 폐지",
    "first": "02:17",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
     {
@@ -468,7 +468,7 @@
   {
    "kw": "알아흘리 사우디 대 알나스르",
    "first": "02:17",
-   "last": "05:16",
+   "last": "05:31",
    "best": 2,
    "news": [
     {
@@ -552,15 +552,9 @@
   {
    "kw": "김민석",
    "first": "05:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 1,
    "news": [
-    {
-     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
-     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
-     "s": "시사IN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
-    },
     {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
      "u": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
@@ -572,6 +566,12 @@
      "u": "https://www.khan.co.kr/article/202612231710001",
      "s": "경향신문",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQH1A5ppJbQkkfSS59RDktwj_fJn7lxr-nOUkaRHVzc2KrbOjB2MdbD8KChQ"
+    },
+    {
+     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
     }
    ],
    "sec": "정치",
@@ -580,7 +580,7 @@
   {
    "kw": "고려대",
    "first": "05:16",
-   "last": "05:16",
+   "last": "05:31",
    "best": 4,
    "news": [
     {
@@ -603,6 +603,34 @@
     }
    ],
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "신유빈",
+   "first": "05:31",
+   "last": "05:31",
+   "best": 8,
+   "news": [
+    {
+     "t": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+     "u": "https://www.etoday.co.kr/news/view/2664449",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y"
+    },
+    {
+     "t": "전국남녀종합탁구선수권대회 제천서 23일 개막",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSivVeXIttmiE1ajxbtvAfNHCh8CHMMiGmZbWCz0kNUZ27ywPKQiIikVC73yxk"
+    },
+    {
+     "t": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459140",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR57-vagU-2__6kpXE78Gx34d67fY_6-Yg-g8xEJw5kuKVckGpPeObDwA9QAJY"
+    }
+   ],
+   "sec": "스포츠",
    "sec2": []
   }
  ],
@@ -18075,35 +18103,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTK0jEgRltSklQGX1dROVLrf6jwO6zR_GWyt54OlhUo4AavMHKwB2cBhbP5AkM"
   },
-  "알아흘리 사우디 대 알나스르": {
-   "why": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙는대요.",
-   "topic": "알아흘리 사우디 대 알나스르",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://www.sportschosun.com/article/html/2026/12/22/2026122201001279900096122_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
-   "story": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙어요. 알 나스르는 알 콜루드를 꺾고 결승에 진출했어요. 크리스티아누 호날두는 통산 1000골 기록을 앞두고 있어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   }
-  },
   "제주대 학생회장": {
    "why": "제주대 학생총회 파행 여파로 총학생회장 사퇴 요구와 탄핵이 추진되고 있대요.",
    "topic": "제주대 총학생회장 사퇴 요구",
@@ -18132,6 +18131,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0",
    "story": "제주대학교에서 21년 만에 대면 학생총회가 열려 조희대 대법원장 탄핵소추 규탄 결의안을 가결했어요. 하지만 공공기관 이전 안건 긴급 상정에 반발하며 극심한 갈등 끝에 총회가 파행으로 치달았어요. 이 후폭풍으로 총학생회장 사퇴 요구와 함께 탄핵 연서명이 추진되고 있대요."
+  },
+  "연세대": {
+   "why": "연세대 원주캠퍼스 학생들이 학력 누락 논란의 한준호에게 사과를 요구했대요.",
+   "topic": "연세대 원주캠 한준호 사과 요구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university campus building"
+   },
+   "img": "https://www.segye.com/content/image/2026/12/23/20261223516905.jpg",
+   "imgs": "세계일보",
+   "imgu": "https://www.segye.com/newsView/20261223516523",
+   "story": "연세대 미래캠퍼스 재학생들이 한준호 행정안전부 장관의 학력 기재 오류 논란과 관련해 공식 사과를 요구하는 안건을 학생총회에 상정했어요. 재학생들은 캠퍼스 간 차별 논쟁에 따른 정신적 부담을 지적하며 사과를 촉구하고 있어요. 한편 연세대 논술시험에서는 AI 안경을 쓴 수험생이 포착되어 경찰이 수사에 착수했어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/84/Former_Tennessee_Temple_University_campus_buildings_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/5145d5a2-17e9-41d8-afd9-65fe1f241b3e/thumb/?format=json",
+    "by": "Dclemens1971",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=186817289"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk"
   },
   "국가보안법 폐지": {
    "why": "범여권에서 안보 공백 우려에도 국가보안법 폐지를 추진하고 있대요.",
@@ -18164,6 +18194,64 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=35223301"
    }
   },
+  "김희애": {
+   "why": "골드디거 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했대요.",
+   "topic": "김희애 노상현 골드디거 포스터",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "movie poster drama romance"
+   },
+   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/23/135253232.1.jpg",
+   "imgs": "스포츠동아",
+   "imgu": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
+   "story": "배우 김희애가 드라마 '골드디거' 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했어요. 성공한 중년 여성과 베일에 싸인 젊은 남자의 위태로운 사랑을 담았다고 해요. 2027년 1월 23일 첫 방송될 예정이에요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7264/6914109730_d4400d5251_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d3df45c1-cc3a-44f8-8d91-e89dee6cf3ea/thumb/?format=json",
+    "by": "Eva Rinaldi Celebrity Photographer",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/58820009@N05/6914109730"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
+  },
+  "신유빈": {
+   "why": "신유빈과 임종훈이 종합탁구선수권 혼합복식 2연패에 도전한대요.",
+   "topic": "신유빈 탁구선수권 출격",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "table tennis racket"
+   },
+   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261223102915_2437917_960_640.jpg",
+   "imgs": "이투데이",
+   "imgu": "https://www.etoday.co.kr/news/view/2664449",
+   "story": "신유빈과 임종훈이 제80회 전국남녀종합탁구선수권대회 혼합복식 2연패에 도전해요. 이번 대회는 오는 23일부터 29일까지 충북 제천체육관에서 열려요. 선수 600여 명이 출전해 경기를 펼칠 예정이에요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjY4Mi0xNjBiLmpwZw.jpg",
+    "s": "https://api.openverse.org/v1/images/b88f1fac-376e-42bd-b57d-d767474b74ff/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/6478743/vector-sticker-public-domain-illustrations"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y"
+  },
   "심형탁": {
    "why": "방송에서 최초로 쌍둥이 임신 소식을 직접 고백했대요.",
    "topic": "심형탁 사야 쌍둥이 임신",
@@ -18192,6 +18280,35 @@
     "src": "https://commons.wikimedia.org/wiki/File:%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB(2).png"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTgcgD_NY5ycEmWE9MQv4lFaGTkuhZ0_PTGe_f91xtBt96QLhXOyQk705Qck"
+  },
+  "알아흘리 사우디 대 알나스르": {
+   "why": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙는대요.",
+   "topic": "알아흘리 사우디 대 알나스르",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://www.sportschosun.com/article/html/2026/12/22/2026122201001279900096122_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
+   "story": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙어요. 알 나스르는 알 콜루드를 꺾고 결승에 진출했어요. 크리스티아누 호날두는 통산 1000골 기록을 앞두고 있어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   }
   },
   "고려대": {
    "why": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요.",
@@ -18250,66 +18367,6 @@
     "src": "https://commons.wikimedia.org/wiki/File:Kim_Min-seok_in_April_2026.jpg"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjjqpc68zejgecV_YhNiSAvSmKh35DzUGtZmZEgW8GM_tf9zl4AGYkWIRtlU"
-  },
-  "연세대": {
-   "why": "연세대 원주캠퍼스 학생들이 학력 누락 논란의 한준호에게 사과를 요구했대요.",
-   "topic": "연세대 원주캠 한준호 사과 요구",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university campus building"
-   },
-   "img": "https://www.segye.com/content/image/2026/12/23/20261223516905.jpg",
-   "imgs": "세계일보",
-   "imgu": "https://www.segye.com/newsView/20261223516523",
-   "story": "연세대 미래캠퍼스 재학생들이 한준호 행정안전부 장관의 학력 기재 오류 논란과 관련해 공식 사과를 요구하는 안건을 학생총회에 상정했어요. 재학생들은 캠퍼스 간 차별 논쟁에 따른 정신적 부담을 지적하며 사과를 촉구하고 있어요. 한편 연세대 논술시험에서는 AI 안경을 쓴 수험생이 포착되어 경찰이 수사에 착수했어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/84/Former_Tennessee_Temple_University_campus_buildings_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/5145d5a2-17e9-41d8-afd9-65fe1f241b3e/thumb/?format=json",
-    "by": "Dclemens1971",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=186817289"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk"
-  },
-  "김희애": {
-   "why": "골드디거 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했대요.",
-   "topic": "김희애 노상현 골드디거 포스터",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie poster drama romance"
-   },
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/23/135253232.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
-   "story": "배우 김희애가 드라마 '골드디거' 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했어요. 성공한 중년 여성과 베일에 싸인 젊은 남자의 위태로운 사랑을 담았다고 해요. 2027년 1월 23일 첫 방송될 예정이에요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7264/6914109730_d4400d5251_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d3df45c1-cc3a-44f8-8d91-e89dee6cf3ea/thumb/?format=json",
-    "by": "Eva Rinaldi Celebrity Photographer",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/58820009@N05/6914109730"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
   }
  },
  "recent": [
@@ -28309,7 +28366,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28335,7 +28392,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28413,7 +28470,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfRCInhG1CDAudW9nRGkwPv44aCPjQceM3NLAlV7J0LwcXtjLsRgDchRm3dIo"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28467,7 +28524,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8d9iUlMMYXGeZ38qHi2Ukeph48WhSjIoMTMQEypQ0mbndg23KUN9LffRXUoU"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28495,7 +28552,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5M2l_jfVuuOlKNoEdMvFqeJR_wcNBAhmt30Rwl0QSVfzZmr3pNxnE-jCbOo"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28555,12 +28612,6 @@
    "kw": "김민석",
    "news": [
     {
-     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
-     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
-     "s": "시사IN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
-    },
-    {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
      "u": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
      "s": "동아일보",
@@ -28571,9 +28622,15 @@
      "u": "https://www.khan.co.kr/article/202612231710001",
      "s": "경향신문",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQH1A5ppJbQkkfSS59RDktwj_fJn7lxr-nOUkaRHVzc2KrbOjB2MdbD8KChQ"
+    },
+    {
+     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "정치",
    "sec2": []
   },
@@ -28599,13 +28656,39 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxZr-untSLQwMaUxFwP-0bxXrKl8l_dygBda47GjoTKVgGMIAxuH1mi7CXe14"
     }
    ],
-   "at": "2026-12-24 05:16",
+   "at": "2026-12-24 05:31",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "신유빈",
+   "news": [
+    {
+     "t": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+     "u": "https://www.etoday.co.kr/news/view/2664449",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y"
+    },
+    {
+     "t": "전국남녀종합탁구선수권대회 제천서 23일 개막",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSivVeXIttmiE1ajxbtvAfNHCh8CHMMiGmZbWCz0kNUZ27ywPKQiIikVC73yxk"
+    },
+    {
+     "t": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459140",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR57-vagU-2__6kpXE78Gx34d67fY_6-Yg-g8xEJw5kuKVckGpPeObDwA9QAJY"
+    }
+   ],
+   "at": "2026-12-24 05:31",
+   "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-24 05:16",
+ "updated": "2026-12-24 05:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28615,12 +28698,6 @@
    "kw": "김민석",
    "traffic": "200+",
    "news": [
-    {
-     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
-     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
-     "s": "시사IN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
-    },
     {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
      "u": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
@@ -28632,9 +28709,15 @@
      "u": "https://www.khan.co.kr/article/202612231710001",
      "s": "경향신문",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQH1A5ppJbQkkfSS59RDktwj_fJn7lxr-nOUkaRHVzc2KrbOjB2MdbD8KChQ"
+    },
+    {
+     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": []
@@ -28692,7 +28775,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5M2l_jfVuuOlKNoEdMvFqeJR_wcNBAhmt30Rwl0QSVfzZmr3pNxnE-jCbOo"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -28720,7 +28803,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxZr-untSLQwMaUxFwP-0bxXrKl8l_dygBda47GjoTKVgGMIAxuH1mi7CXe14"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -28748,8 +28831,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfRCInhG1CDAudW9nRGkwPv44aCPjQceM3NLAlV7J0LwcXtjLsRgDchRm3dIo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28778,8 +28861,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28806,14 +28889,42 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
   {
+   "kw": "신유빈",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+     "u": "https://www.etoday.co.kr/news/view/2664449",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y"
+    },
+    {
+     "t": "전국남녀종합탁구선수권대회 제천서 23일 개막",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSivVeXIttmiE1ajxbtvAfNHCh8CHMMiGmZbWCz0kNUZ27ywPKQiIikVC73yxk"
+    },
+    {
+     "t": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
+     "u": "https://www.newscj.com/news/articleView.html?idxno=3459140",
+     "s": "천지일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR57-vagU-2__6kpXE78Gx34d67fY_6-Yg-g8xEJw5kuKVckGpPeObDwA9QAJY"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
    "kw": "제주대 학생회장",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 심야 대치",
@@ -28863,36 +28974,8 @@
     }
    ],
    "mark": "down",
-   "d": -6,
+   "d": -1,
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "알나스르",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'호날두 통산 992골' 알나스르, 알아흘리 3-1 꺾고 사우디 슈퍼컵 우승…1000골까지 8골",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854694",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm9eWClczsc3rs7Qt5PKy9Kzmxo0y2qFybPtDSSazNsLNlFHg7IBLsOCeRV6Q"
-    },
-    {
-     "t": "호날두 향한 충격 폭언! \"누가 42세 선수를 원해\"…알나스르 레전드 소신 발언 \"우리 팀 아니면 1000골 불가능\"",
-     "u": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI"
-    },
-    {
-     "t": "Cristiano Ronaldo, Al Nassr과 5번째 공식 결승행…앞선 4번 결승 모두 패배",
-     "u": "https://m.dongqiudi.com/ko/news/482709",
-     "s": "懂球帝",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp5M2l_jfVuuOlKNoEdMvFqeJR_wcNBAhmt30Rwl0QSVfzZmr3pNxnE-jCbOo"
-    }
-   ],
-   "mark": "down",
-   "d": -9,
-   "sec": "스포츠",
    "sec2": []
   }
  ]
