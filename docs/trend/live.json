@@ -636,7 +636,7 @@
   {
    "kw": "현금",
    "first": "06:47",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -667,7 +667,7 @@
   {
    "kw": "복권",
    "first": "06:47",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -727,7 +727,7 @@
   {
    "kw": "택시",
    "first": "07:17",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -757,7 +757,7 @@
   {
    "kw": "인천광역시",
    "first": "07:17",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -787,7 +787,7 @@
   {
    "kw": "목적 기반 모빌리티",
    "first": "07:17",
-   "last": "07:31",
+   "last": "07:46",
    "best": 3,
    "news": [
     {
@@ -811,40 +811,125 @@
    ],
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "신인감독 김연경 2",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "u": "https://www.yna.co.kr/view/AKR20261223148500030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdzvCgcpDjfM9Cm3dIJmr99XiAAQRdLrSh087_23bVhBnNkJKM-lREmtMmODA"
+    },
+    {
+     "t": "김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다",
+     "u": "https://www.newsis.com/view/NISX20261223_0003921834",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTojX3tKM4PlM7kcxOuf25axN2b10DCPqG-ZqK0f1tLjXoOFu8RhDFofxewzxE"
+    },
+    {
+     "t": "신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다",
+     "u": "https://www.etoday.co.kr/news/view/2664782",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1lL-OpDbDaQG6wJTD1axlhfHpb4dYwd7cgoqYiqBv_9pNj3KvvW9mxIZEQfw"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "현대카드",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8746771",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
+    },
+    {
+     "t": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+     "u": "https://www.yna.co.kr/view/AKR20261222119400002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSHBLFGUX-eHz5shf1ckOwYM2Yafs2kbCLWPRmxGQw0Vy31NTzJx1Ou3he6SY"
+    },
+    {
+     "t": "정태영 현대카드 부회장, 해킹 2주 만에 직접 사과…'보안 쇄신' 의지",
+     "u": "https://v.daum.net/v/bRO4WJnQ4G",
+     "s": "Daum",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHdvEX7r9-Z8djbsC6P4i-rSjVxiZR_2R_SA_bCkAuJ8kSdVR95JtAKldKJEU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "전기 자동차",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "'전고체 배터리' 생산 준비 돌입... 토요타, 이르면 내년 첫 탑재 전기차 공개",
+     "u": "https://auto.danawa.com/news/6091138",
+     "s": "다나와 자동차",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
+    },
+    {
+     "t": "배터리 전문기업 비이아이, 전고체전지 263억원 국책과제 2단계 최종 선정",
+     "u": "https://www.mt.co.kr/living/2026/12/17/2026121709412113673",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMlb29sOdWN2-0p-_8xGJiGSfFdiN2ecf9h9jqPpuTEAops8tKsDS3N0iODyU"
+    },
+    {
+     "t": "日, 전고체 배터리 소재 생산능력 2배로…한·중·일 상용화 속도전",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03201286645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuPaMUuF1wcbP-rY_xx73rDK61P7ZmB6fhi27Yx3h9oW42UZd0DoO46yxHVPM"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "수익률",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 4,
+   "news": [
+    {
+     "t": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
+     "u": "https://stock.mk.co.kr/news/view/1223093",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
+    },
+    {
+     "t": "주식 사고팔기 바빴는데 수익률은 저조…고수익 투자자와 13배 차이",
+     "u": "https://www.fnnews.com/news/202612232219485946",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnHxO3kGYu1FXobUD-GxGNlpMszvaiRoER_eq9FskHlWunKEcIvegpwdHlqh4"
+    },
+    {
+     "t": "‘사팔사팔’은 주식투자 망치는 지름길…회전율 낮은 투자자가 더 벌었다",
+     "u": "https://stock.mk.co.kr/news/view/1222821",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS02twWVu73BP9S0Tz79-8XW9vMCiCyeM58x-Ph2lh9BGq7URvxpsVDK00xEaw"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "김포시": {
-   "why": "6억대 김포 아파트를 41억원에 낙찰받아 보증금 날릴 위기에 처했대요.",
-   "topic": "김포 아파트 경매 0 실수",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "real estate auction"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/HT6G6WVWBBHBTNDXAKWIZPFNXM.jpg?auth=f42548cc6e32888397bc2b02564d935466337a14f7f6c612e81fc2568ecf105e&width=720&height=378&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/JCEHIEDBPFARDKFVPVFDST3RBQ/",
-   "story": "경기 김포의 6억대 아파트가 법원 경매에서 41억원에 낙찰되었어요. 응찰 과정에서 0을 잘못 써서 수천만 원의 보증금을 날릴 위기에 처했다고 해요. 감정가의 6배를 넘는 금액으로 낙찰되면서 큰 화제가 되었어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3274/2852418300_8e3ddb6232_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d4bb7455-7dd9-41f7-973c-3ac1091038ee/thumb/?format=json",
-    "by": "aturkus",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/76345376@N00/2852418300"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReJuxKHAWlUnE_yUDHZJAfHnbmSocX4rD0TIaE2VLIipy4DF-8Yune4uY6DSM"
-  },
   "아들": {
    "why": "전인화와 유동근의 아들이 부모에게 손 벌리지 않고 알바를 했다고 밝혔대요.",
    "topic": "전인화 아들 알바 공개",
@@ -8883,35 +8968,6 @@
     "src": "https://www.flickr.com/photos/37390607@N02/13034504703"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0e3N7A3VRfIV75z5PSL6qnigBnuZZ6yw85i35LoDZC0ptVEMQSuBEWgyMnco"
-  },
-  "신인감독 김연경 2": {
-   "why": "신인감독 김연경의 원더독스가 수퍼스와 시즌2 마지막 직관 맞대결을 펼쳤대요.",
-   "topic": "김연경 감독 원더독스 맞대결",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball stadium match"
-   },
-   "img": "https://img.imbc.com/adams/Program/20269/134340982907338137.jpg",
-   "imgs": "MBC",
-   "imgu": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
-   "story": "MBC 예능 '신인감독 김연경2' 11회에서 김연경 감독이 이끄는 필승 원더독스가 SOOP 수퍼스와 시즌2 마지막 직관 경기를 치렀어요. 이번 대결은 프로 구단 창단을 목표로 하는 원더독스와 V리그 신생 프로 구단 수퍼스의 맞대결로 큰 관심을 모았어요. 두 팀이 마지막 승부에서 어떤 결과를 냈을지 주목되고 있어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6013/5897117697_d13618643d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/73362e8f-fa4a-477a-9d7d-9d1a58ba06ba/thumb/?format=json",
-    "by": "BrazilWomenBeach",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64746305@N05/5897117697"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
   },
   "가덕도신공항": {
    "why": "가덕신공항 본공사가 내년 6월께 착공될 예정이며 특별법 조속 입법을 촉구했대요.",
@@ -18342,40 +18398,40 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjjqpc68zejgecV_YhNiSAvSmKh35DzUGtZmZEgW8GM_tf9zl4AGYkWIRtlU"
   },
-  "택시": {
-   "why": "현대차와 정의선 회장이 로봇과 자율주행 등 미래사업 전략을 준비하고 있대요.",
-   "topic": "현대차 자율주행 미래전략",
+  "보험": {
+   "why": "내년에도 실손보험료가 8에서 9퍼센트 오른대요.",
+   "topic": "내년 실손보험료 9% 인상",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
    "sec2": [
-    "IT"
+    "생활"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "autonomous car technology"
+    "q": "health insurance card"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.8769c54380164e4097c24d6589387d56_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12241856",
-   "story": "정의선 현대자동차그룹 회장이 내년 CES 2027을 찾을 예정이래요. 로보틱스와 자율주행 등 미래 사업 전략을 구체화할 것으로 관측되고 있어요. 이번 행사에서는 로보 택시 상용화와 관련주들에도 관심이 쏠리고 있어요.",
+   "img": "https://img.khan.co.kr/news/2026/12/23/news-p.v1.20261222.2b0fb051654d44e9bf52ff4f376119d6_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612230600151",
+   "story": "보험개발원은 23일 임시총회를 열고 임주혁 손해보험부문장을 신임 부원장으로 선임했어요. 신임 부원장의 임기는 내년 1월 1일부터 3년 동안이래요.",
    "sd": "2026-12-24",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPReRMBnh1UIhFNjbc-XtSR5-W3dnH6GDe_Rl2J1r1Gakum8kF-VoOblrY-Y",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/9/12396787_506d30545a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c498bfed-64f6-4d5f-bfcf-5c64b894b4fd/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/12396787"
-   }
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tessera_Sanitaria_Italia-Fronte.jpg",
+    "s": "https://api.openverse.org/v1/images/a00a0ebc-3312-44f9-9546-0e2cbecc6cd0/thumb/?format=json",
+    "by": "Krdan",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=41440167"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp_Lpui9h5D3MNnjrTody9QwM90nxvxjAXznHPi0-93fzINdEChayfCG73vsk"
   },
-  "목적 기반 모빌리티": {
-   "why": "기아의 첫 전동화 목적 기반 모빌리티 PV5가 글로벌 누적 판매 7만 대를 돌파했대요.",
-   "topic": "기아 PV5 글로벌 판매",
+  "수익률": {
+   "why": "잦은 매매를 한 투자자들이 고수익 투자자보다 수익률이 크게 낮았대요.",
+   "topic": "주식 단타 매매 수익률 저조",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18384,22 +18440,46 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "electric delivery van"
+    "q": "stock market chart failure"
    },
-   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612231603432539_h.jpg",
-   "imgs": "YTN 사이언스",
-   "imgu": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612231603432539",
-   "story": "기아의 첫 전동화 목적기반차량 PV5가 글로벌 누적 판매 7만 대를 돌파했대요. 올해 말까지 누적 판매 8만 대를 넘어설 것으로 전망되고 있어요. 유럽 전기 밴 시장에서도 선두에 올랐답니다.",
+   "img": "https://wimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.6b08dee33ebb4c289fda0b3dbeb76bc1_P1.png",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1223093",
+   "story": "토스증권 개인투자자 보고서에 따르면 주식을 자주 사고판 투자자들이 회전율이 낮은 투자자보다 수익률이 크게 낮았대요. 최근 3년간 꾸준히 높은 수익률을 기록한 투자자들은 매매 빈도가 낮았다고 해요.",
    "sd": "2026-12-24",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSmEjajvZByqOxTP7kEkkUbf1dwRxiDablQdWCTYUb-6DaVh93GxO_FvDfGqg",
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
+  },
+  "인천광역시": {
+   "why": "인천 영종구와 교육청 도서관에서 내년도 평생학습 프로그램 강사를 공개 모집한대요.",
+   "topic": "인천 영종구 평생학습 강사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "community center classroom"
+   },
+   "img": "https://cdn.dtoday.co.kr/news/thumbnail/202612/812763_686622_651_v150.jpg",
+   "imgs": "일간투데이",
+   "imgu": "https://www.dtoday.co.kr/news/articleView.html?idxno=812763",
+   "story": "인천 영종구와 인천광역시교육청신트리도서관에서 내년도 평생학습 프로그램 강사를 공개 모집한대요. 영종구는 강사 77명을 모집해 양질의 학습 기회를 제공할 계획이에요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThc3CnqcwZqmsbQ2U16UyMLbzg96wBfGYNeD33VmlQ5Cc5bOqDFl17AOoUjCc",
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Brampton_ON_Purolator_BrightDrop-Zevo-600-All-Electric-Delivery-Van_2025-07-30.jpg",
-    "s": "https://api.openverse.org/v1/images/cfeb0282-a2b3-4314-8d0e-d343e6ed56cc/thumb/?format=json",
-    "by": "Milan Suvajac",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192530532"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e1/GD_%E5%BB%A3%E6%9D%B1_ZS_%E4%B8%AD%E5%B1%B1%E5%B8%82_Zhongshan_%E5%8D%97%E6%9C%97_NanLang_%E6%B5%B7%E6%B9%BE%E5%9F%8E_Hai_Wan_Cheng_%E9%BB%A8%E7%BE%A4_Dangqun_%E7%A4%BE%E5%8D%80%E4%B8%AD%E5%BF%83_Community_Center_classroom_July_2024_R12S_01.jpg",
+    "s": "https://api.openverse.org/v1/images/51aa4db0-d626-4d7e-a18a-e7bb7415bb22/thumb/?format=json",
+    "by": "RenRenKeiMok 2024",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=151031394"
    }
   },
   "현금": {
@@ -18434,6 +18514,90 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
   },
+  "택시": {
+   "why": "현대차와 정의선 회장이 로봇과 자율주행 등 미래사업 전략을 준비하고 있대요.",
+   "topic": "현대차 자율주행 미래전략",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "autonomous car technology"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.8769c54380164e4097c24d6589387d56_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12241856",
+   "story": "정의선 현대자동차그룹 회장이 내년 CES 2027을 찾을 예정이래요. 로보틱스와 자율주행 등 미래 사업 전략을 구체화할 것으로 관측되고 있어요. 이번 행사에서는 로보 택시 상용화와 관련주들에도 관심이 쏠리고 있어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIPReRMBnh1UIhFNjbc-XtSR5-W3dnH6GDe_Rl2J1r1Gakum8kF-VoOblrY-Y",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/9/12396787_506d30545a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c498bfed-64f6-4d5f-bfcf-5c64b894b4fd/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/12396787"
+   }
+  },
+  "전기 자동차": {
+   "why": "토요타가 내년에 전고체 배터리를 탑재한 전기차를 공개한대요.",
+   "topic": "토요타 전고체 전기차 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "electric car solid state battery"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121709412113673_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/living/2026/12/17/2026121709412113673",
+   "story": "토요타가 이르면 내년에 전고체 배터리를 탑재한 첫 전기차를 공개할 예정이래요. 차세대 배터리 상용화를 앞두고 한·중·일 기업들이 생산 능력 확충에 속도를 내고 있어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
+  },
+  "목적 기반 모빌리티": {
+   "why": "기아의 첫 전동화 목적 기반 모빌리티 PV5가 글로벌 누적 판매 7만 대를 돌파했대요.",
+   "topic": "기아 PV5 글로벌 판매",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "electric delivery van"
+   },
+   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612231603432539_h.jpg",
+   "imgs": "YTN 사이언스",
+   "imgu": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612231603432539",
+   "story": "기아의 첫 전동화 목적기반차량 PV5가 글로벌 누적 판매 7만 대를 돌파했대요. 올해 말까지 누적 판매 8만 대를 넘어설 것으로 전망되고 있어요. 유럽 전기 밴 시장에서도 선두에 올랐답니다.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSSmEjajvZByqOxTP7kEkkUbf1dwRxiDablQdWCTYUb-6DaVh93GxO_FvDfGqg",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Brampton_ON_Purolator_BrightDrop-Zevo-600-All-Electric-Delivery-Van_2025-07-30.jpg",
+    "s": "https://api.openverse.org/v1/images/cfeb0282-a2b3-4314-8d0e-d343e6ed56cc/thumb/?format=json",
+    "by": "Milan Suvajac",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192530532"
+   }
+  },
   "복권": {
    "why": "내년부터 로또 고액 당첨금도 은행에 가지 않고 온라인으로 받을 수 있게 된대요.",
    "topic": "내년부터 온라인 복권 수령",
@@ -18465,67 +18629,58 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
   },
-  "보험": {
-   "why": "내년에도 실손보험료가 8에서 9퍼센트 오른대요.",
-   "topic": "내년 실손보험료 9% 인상",
+  "현대카드": {
+   "why": "정태영 부회장이 해킹 2주 만에 직접 사과했대요.",
+   "topic": "현대카드 해킹 사고 사과",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
    "sec2": [
-    "생활"
+    "IT"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "health insurance card"
+    "q": "credit card cyber security"
    },
-   "img": "https://img.khan.co.kr/news/2026/12/23/news-p.v1.20261222.2b0fb051654d44e9bf52ff4f376119d6_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612230600151",
-   "story": "보험개발원은 23일 임시총회를 열고 임주혁 손해보험부문장을 신임 부원장으로 선임했어요. 신임 부원장의 임기는 내년 1월 1일부터 3년 동안이래요.",
+   "img": "https://img6.yna.co.kr/photo/cms/2021/04/13/17/PCM20210413000017002_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222119400002",
+   "story": "정태영 현대카드 부회장이 가맹점주 개인정보 약 80만 건이 유출된 해킹 사고와 관련해 2주 만에 직접 사과했어요. 정 부회장은 자신의 사회관계망서비스를 통해 고개를 숙이고 재발 방지를 위한 정보보호 체계 전면 재정비를 약속했어요.",
    "sd": "2026-12-24",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tessera_Sanitaria_Italia-Fronte.jpg",
-    "s": "https://api.openverse.org/v1/images/a00a0ebc-3312-44f9-9546-0e2cbecc6cd0/thumb/?format=json",
-    "by": "Krdan",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=41440167"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp_Lpui9h5D3MNnjrTody9QwM90nxvxjAXznHPi0-93fzINdEChayfCG73vsk"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
   },
-  "인천광역시": {
-   "why": "인천 영종구와 교육청 도서관에서 내년도 평생학습 프로그램 강사를 공개 모집한대요.",
-   "topic": "인천 영종구 평생학습 강사",
+  "신인감독 김연경 2": {
+   "why": "신인감독 김연경의 원더독스가 수퍼스와 시즌2 마지막 직관 맞대결을 펼쳤대요.",
+   "topic": "김연경 감독 원더독스 맞대결",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "스포츠",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "community center classroom"
+    "q": "volleyball stadium match"
    },
-   "img": "https://cdn.dtoday.co.kr/news/thumbnail/202612/812763_686622_651_v150.jpg",
-   "imgs": "일간투데이",
-   "imgu": "https://www.dtoday.co.kr/news/articleView.html?idxno=812763",
-   "story": "인천 영종구와 인천광역시교육청신트리도서관에서 내년도 평생학습 프로그램 강사를 공개 모집한대요. 영종구는 강사 77명을 모집해 양질의 학습 기회를 제공할 계획이에요.",
+   "img": "https://img.imbc.com/adams/Program/20269/134340982907338137.jpg",
+   "imgs": "MBC",
+   "imgu": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
+   "story": "신세계백화점이 인기 예능 프로그램 '신인감독 김연경 2'의 종영을 앞두고 부산 센텀시티점에서 팝업스토어를 연대요. 오는 26일부터 내년 1월 3일까지 지하 1층 이벤트홀에서 운영된대요. 프로그램 속 원더독스 라커룸이 재현되어 배구 팬들의 관심을 끌고 있어요.",
    "sd": "2026-12-24",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThc3CnqcwZqmsbQ2U16UyMLbzg96wBfGYNeD33VmlQ5Cc5bOqDFl17AOoUjCc",
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e1/GD_%E5%BB%A3%E6%9D%B1_ZS_%E4%B8%AD%E5%B1%B1%E5%B8%82_Zhongshan_%E5%8D%97%E6%9C%97_NanLang_%E6%B5%B7%E6%B9%BE%E5%9F%8E_Hai_Wan_Cheng_%E9%BB%A8%E7%BE%A4_Dangqun_%E7%A4%BE%E5%8D%80%E4%B8%AD%E5%BF%83_Community_Center_classroom_July_2024_R12S_01.jpg",
-    "s": "https://api.openverse.org/v1/images/51aa4db0-d626-4d7e-a18a-e7bb7415bb22/thumb/?format=json",
-    "by": "RenRenKeiMok 2024",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=151031394"
-   }
+    "u": "https://live.staticflickr.com/6013/5897117697_d13618643d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/73362e8f-fa4a-477a-9d7d-9d1a58ba06ba/thumb/?format=json",
+    "by": "BrazilWomenBeach",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64746305@N05/5897117697"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
   }
  },
  "recent": [
@@ -19221,32 +19376,6 @@
    "sec2": []
   },
   {
-   "kw": "데포르티보 대 레알 마드리드",
-   "news": [
-    {
-     "t": "데포르티보 라 코루냐 vs 레알 마드리드 예측: 좋은 컨디션을 유지하고 있는 두 팀의 맞대결.",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHku8rT6rgwFSa1e3SJCrZXkj-MI3PFKAUJkftQRrL-ksk3Gel4jreGWczMdM"
-    },
-    {
-     "t": "레알 마드리드, 데포르티보 3-0 완파…음바페 2골",
-     "u": "https://news.jkn.co.kr/post/1181848",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZsITLaU-l3yb7_ig4kUSZB2wrMw_TzGHUu-4U1xroX9wW9jIV5TSidPwFCfo"
-    },
-    {
-     "t": "경기 프리뷰: 데포르티보 vs 레알 마드리드, 12월 21일 새벽 3시: 실수는 용납되지 않는다.",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-deportivo-vs-real-madrid-3h00-ngay-21-12-khong-duoc-phep-buoc-hut",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaPCpnTLy_uX_bjlw-JD0SfDEHy0CrS3qKXtFr3JX_z2feSAuv1S4rErbpEqc"
-    }
-   ],
-   "at": "2026-12-21 07:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "로베르트 레반도프스키",
    "news": [
     {
@@ -19269,46 +19398,6 @@
     }
    ],
    "at": "2026-12-21 07:46",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "알라베스 대 엘체",
-   "news": [
-    {
-     "t": "알라베스, 엘체 2-0 제압…9경기 연속 무패",
-     "u": "https://news.jkn.co.kr/post/1181694",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGAJX-dbXXD0TfOj4aO2CwyuQOXecFBLzc2dhL54PNDdIz53Fo3pFK6OL3Sss"
-    }
-   ],
-   "at": "2026-12-21 07:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "아탈란타 대 나폴리",
-   "news": [
-    {
-     "t": "호펜하임, 우니온 베를린 5-1 대파…아탈란타·나폴리는 2-2 무승부",
-     "u": "https://news.jkn.co.kr/post/1181787",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiqhFILOjHaeGNHnCADm2iJtoiP6mY4Y3bf92my-4fspeqZD4iYuCryyLq11s"
-    },
-    {
-     "t": "우니온 베를린, 호펜하임에 1-5 대패…리그 6연패",
-     "u": "https://news.jkn.co.kr/post/1181674",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD2IETtD1npKbVM7z-acFdGVbZwFtTGzaU6PlmSjp8YEDnFM6RAMJs-RWAQbg"
-    },
-    {
-     "t": "우니온 베를린, 호펜하임에 1-5 완패…정우영 선발 출전",
-     "u": "https://news.jkn.co.kr/post/1181671",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ51sGJgfbyF2REXePUkk-2H7uDLe26GAYsY4nvGZ6ZJGZTq9pS4j-Y7u-IDRA"
-    }
-   ],
-   "at": "2026-12-21 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -20568,25 +20657,25 @@
    "kw": "신인감독 김연경 2",
    "news": [
     {
-     "t": "11회",
-     "u": "https://m.imbc.com/VOD/VodView?progCode=1006929100000100000&broadcastID=1006929100052100004&type=Clip",
-     "s": "MBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlhfN2nTBrMNAY2SmsX-UyR8O-iCAWaOpbUvpe9wATeTuDHIKkSAKPyhL3XAM"
+     "t": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "u": "https://www.yna.co.kr/view/AKR20261223148500030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdzvCgcpDjfM9Cm3dIJmr99XiAAQRdLrSh087_23bVhBnNkJKM-lREmtMmODA"
     },
     {
-     "t": "김연경 감독, V리그 신생 프로팀 ‘SOOP 슈퍼스’와 마지막 승부(‘신인감독2’)",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/21/GQZDKMLGG5SDQYRYMU3WIZRSMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ93iWkesdTGuaZx7TgwWCZrMlOngrWsCHesVReIgQY8tFeJ8jD-I_KtXVPNg4"
+     "t": "김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다",
+     "u": "https://www.newsis.com/view/NISX20261223_0003921834",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTojX3tKM4PlM7kcxOuf25axN2b10DCPqG-ZqK0f1tLjXoOFu8RhDFofxewzxE"
     },
     {
-     "t": "‘신인감독 김연경2’ 원더독스, 창단의 꿈을 먼저 이룬 수퍼스와 마주했다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853743",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxmP-SqbGlrXtSAKqIPW1B3fF9L4RbK7IX0KBmNRHICZOKrLeU2g_thUP8vPI"
+     "t": "신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다",
+     "u": "https://www.etoday.co.kr/news/view/2664782",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1lL-OpDbDaQG6wJTD1axlhfHpb4dYwd7cgoqYiqBv_9pNj3KvvW9mxIZEQfw"
     }
    ],
-   "at": "2026-12-21 14:16",
+   "at": "2026-12-24 07:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28717,7 +28806,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
     }
    ],
-   "at": "2026-12-24 07:31",
+   "at": "2026-12-24 07:46",
    "sec": "경제",
    "sec2": [
     "IT",
@@ -28746,7 +28835,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMODd95pFXIhB9BZlAX9pJ_zP7v_7A_DhTYV5q_YHMaZjT8OlNQotz0dkIQV8"
     }
    ],
-   "at": "2026-12-24 07:31",
+   "at": "2026-12-24 07:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28774,7 +28863,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4xEoyAAu-tHae3_cjIsspWeT-dzucDKnJPYS4h_-Rd2QLyzHPt_Ba3u0yZPo"
     }
    ],
-   "at": "2026-12-24 07:31",
+   "at": "2026-12-24 07:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28802,7 +28891,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlYvbC_4yjjcYNGWA-yBS6Nelio_XXYhnR-j-WX9eNtRNLKdgL7cliT6xRQ"
     }
    ],
-   "at": "2026-12-24 07:31",
+   "at": "2026-12-24 07:46",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28830,21 +28919,219 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zhEORBBZqAa6sdvI0tc-4MN3y_nHF2ciRCdBfZaP1k9rUYAjTPJGYWvamjE"
     }
    ],
-   "at": "2026-12-24 07:31",
+   "at": "2026-12-24 07:46",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "현대카드",
+   "news": [
+    {
+     "t": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8746771",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
+    },
+    {
+     "t": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+     "u": "https://www.yna.co.kr/view/AKR20261222119400002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSHBLFGUX-eHz5shf1ckOwYM2Yafs2kbCLWPRmxGQw0Vy31NTzJx1Ou3he6SY"
+    },
+    {
+     "t": "정태영 현대카드 부회장, 해킹 2주 만에 직접 사과…'보안 쇄신' 의지",
+     "u": "https://v.daum.net/v/bRO4WJnQ4G",
+     "s": "Daum",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHdvEX7r9-Z8djbsC6P4i-rSjVxiZR_2R_SA_bCkAuJ8kSdVR95JtAKldKJEU"
+    }
+   ],
+   "at": "2026-12-24 07:46",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "전기 자동차",
+   "news": [
+    {
+     "t": "'전고체 배터리' 생산 준비 돌입... 토요타, 이르면 내년 첫 탑재 전기차 공개",
+     "u": "https://auto.danawa.com/news/6091138",
+     "s": "다나와 자동차",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
+    },
+    {
+     "t": "배터리 전문기업 비이아이, 전고체전지 263억원 국책과제 2단계 최종 선정",
+     "u": "https://www.mt.co.kr/living/2026/12/17/2026121709412113673",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMlb29sOdWN2-0p-_8xGJiGSfFdiN2ecf9h9jqPpuTEAops8tKsDS3N0iODyU"
+    },
+    {
+     "t": "日, 전고체 배터리 소재 생산능력 2배로…한·중·일 상용화 속도전",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03201286645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuPaMUuF1wcbP-rY_xx73rDK61P7ZmB6fhi27Yx3h9oW42UZd0DoO46yxHVPM"
+    }
+   ],
+   "at": "2026-12-24 07:46",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "수익률",
+   "news": [
+    {
+     "t": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
+     "u": "https://stock.mk.co.kr/news/view/1223093",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
+    },
+    {
+     "t": "주식 사고팔기 바빴는데 수익률은 저조…고수익 투자자와 13배 차이",
+     "u": "https://www.fnnews.com/news/202612232219485946",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnHxO3kGYu1FXobUD-GxGNlpMszvaiRoER_eq9FskHlWunKEcIvegpwdHlqh4"
+    },
+    {
+     "t": "‘사팔사팔’은 주식투자 망치는 지름길…회전율 낮은 투자자가 더 벌었다",
+     "u": "https://stock.mk.co.kr/news/view/1222821",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS02twWVu73BP9S0Tz79-8XW9vMCiCyeM58x-Ph2lh9BGq7URvxpsVDK00xEaw"
+    }
+   ],
+   "at": "2026-12-24 07:46",
    "sec": "경제",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-24 07:31",
+ "updated": "2026-12-24 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "신인감독 김연경 2",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
+     "u": "https://www.yna.co.kr/view/AKR20261223148500030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdzvCgcpDjfM9Cm3dIJmr99XiAAQRdLrSh087_23bVhBnNkJKM-lREmtMmODA"
+    },
+    {
+     "t": "김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다",
+     "u": "https://www.newsis.com/view/NISX20261223_0003921834",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTojX3tKM4PlM7kcxOuf25axN2b10DCPqG-ZqK0f1tLjXoOFu8RhDFofxewzxE"
+    },
+    {
+     "t": "신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다",
+     "u": "https://www.etoday.co.kr/news/view/2664782",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1lL-OpDbDaQG6wJTD1axlhfHpb4dYwd7cgoqYiqBv_9pNj3KvvW9mxIZEQfw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "현대카드",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8746771",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
+    },
+    {
+     "t": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+     "u": "https://www.yna.co.kr/view/AKR20261222119400002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSHBLFGUX-eHz5shf1ckOwYM2Yafs2kbCLWPRmxGQw0Vy31NTzJx1Ou3he6SY"
+    },
+    {
+     "t": "정태영 현대카드 부회장, 해킹 2주 만에 직접 사과…'보안 쇄신' 의지",
+     "u": "https://v.daum.net/v/bRO4WJnQ4G",
+     "s": "Daum",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHdvEX7r9-Z8djbsC6P4i-rSjVxiZR_2R_SA_bCkAuJ8kSdVR95JtAKldKJEU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "전기 자동차",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "'전고체 배터리' 생산 준비 돌입... 토요타, 이르면 내년 첫 탑재 전기차 공개",
+     "u": "https://auto.danawa.com/news/6091138",
+     "s": "다나와 자동차",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
+    },
+    {
+     "t": "배터리 전문기업 비이아이, 전고체전지 263억원 국책과제 2단계 최종 선정",
+     "u": "https://www.mt.co.kr/living/2026/12/17/2026121709412113673",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMlb29sOdWN2-0p-_8xGJiGSfFdiN2ecf9h9jqPpuTEAops8tKsDS3N0iODyU"
+    },
+    {
+     "t": "日, 전고체 배터리 소재 생산능력 2배로…한·중·일 상용화 속도전",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03201286645680816",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuPaMUuF1wcbP-rY_xx73rDK61P7ZmB6fhi27Yx3h9oW42UZd0DoO46yxHVPM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "수익률",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "“그냥 단타나 칠 껄” 후회하는 개미들…‘사팔사팔’ 수익은 더 엉망",
+     "u": "https://stock.mk.co.kr/news/view/1223093",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
+    },
+    {
+     "t": "주식 사고팔기 바빴는데 수익률은 저조…고수익 투자자와 13배 차이",
+     "u": "https://www.fnnews.com/news/202612232219485946",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnHxO3kGYu1FXobUD-GxGNlpMszvaiRoER_eq9FskHlWunKEcIvegpwdHlqh4"
+    },
+    {
+     "t": "‘사팔사팔’은 주식투자 망치는 지름길…회전율 낮은 투자자가 더 벌었다",
+     "u": "https://stock.mk.co.kr/news/view/1222821",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS02twWVu73BP9S0Tz79-8XW9vMCiCyeM58x-Ph2lh9BGq7URvxpsVDK00xEaw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
    "kw": "택시",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인",
@@ -28865,8 +29152,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4xEoyAAu-tHae3_cjIsspWeT-dzucDKnJPYS4h_-Rd2QLyzHPt_Ba3u0yZPo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28874,7 +29161,7 @@
   },
   {
    "kw": "인천광역시",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "인천광역시교육청신트리도서관, 2027년 정규 평생학습 프로그램 강사 공개 모집",
@@ -28895,8 +29182,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPlYvbC_4yjjcYNGWA-yBS6Nelio_XXYhnR-j-WX9eNtRNLKdgL7cliT6xRQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28925,8 +29212,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3zhEORBBZqAa6sdvI0tc-4MN3y_nHF2ciRCdBfZaP1k9rUYAjTPJGYWvamjE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": []
   },
@@ -28953,8 +29240,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "IT",
@@ -28984,38 +29271,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMODd95pFXIhB9BZlAX9pJ_zP7v_7A_DhTYV5q_YHMaZjT8OlNQotz0dkIQV8"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
-   "kw": "보험",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "내년 실손보험료 평균 9.2% 오른다…1∼4세대 인상",
-     "u": "https://www.yna.co.kr/view/AKR20261223131400002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8usv56BplFO0Xdnb56sgG1xbgYrPrxnJ3WJc1JNjhJknhxRnTL1g2HI4ZNJA"
-    },
-    {
-     "t": "실손보험료 9% 오르는데…자동차보험료는 1% 내린다",
-     "u": "https://stock.mk.co.kr/news/view/1222733",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_JAMIemyLXd6kYmmf-aXRILHByyd6-fEQ6T-SLp-YZ_K4bNaLjdEjVz0fWG8"
-    },
-    {
-     "t": "금감원 \"실손보험료 부담되면 계약전환 적극 검토\"...업계 장기적 손해율 안정화 기대감↑",
-     "u": "https://www.greened.kr/news/articleView.html?idxno=358454",
-     "s": "녹색경제신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqoI4hj-BRkGf1MPF0e7QpJE4g7WDOAlEv5PeGeel5tN-fwxKi6P-6Gmi5gDg"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -29023,7 +29280,7 @@
   },
   {
    "kw": "김민석",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
@@ -29044,95 +29301,9 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWjsHRphFGU_OhIDUAnZa5eAF3e49bAfAzES5DBDJ52tF6XyFJZx7uzTAwgPo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "국가보안법 폐지",
-   "traffic": "",
-   "news": [
-    {
-     "t": "국가보안법 제정 78년, 경남에서 울려퍼빈 '아듀! 국가보안법'",
-     "u": "https://www.tongilnews.com/news/articleView.html?idxno=218640",
-     "s": "통일뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDNtUcYyklfbb1Iys3XKJidTKbRvXrP754kC6P92qulPt-_I6nPeaaHmlQ5qo"
-    },
-    {
-     "t": "[이슈] 안보공백 우려에도 국보법 폐지 추진하는 범여권",
-     "u": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369429",
-     "s": "시사포커스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQDoTca-lHUp5YI9MrdRGKYUQskgV4DxnRGgIq6abIhDFzWgYdLwFlI36mgwQ"
-    },
-    {
-     "t": "[국민청원] \"국가보안법 전면 폐지 반대\"",
-     "u": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325315",
-     "s": "전국매일신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8d9iUlMMYXGeZ38qHi2Ukeph48WhSjIoMTMQEypQ0mbndg23KUN9LffRXUoU"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "알아흘리 사우디 대 알나스르",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'호날두 통산 992골' 알나스르, 알아흘리 3-1 꺾고 사우디 슈퍼컵 우승…1000골까지 8골",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854694",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm9eWClczsc3rs7Qt5PKy9Kzmxo0y2qFybPtDSSazNsLNlFHg7IBLsOCeRV6Q"
-    },
-    {
-     "t": "[오피셜] ‘드디어 우승!’ 호날두 ‘두 번 결승 패배’ 설욕···개인 통산 ‘992호 골’ 작렬→알 나스르, ...",
-     "u": "https://sports.khan.co.kr/article/202612240557003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPgn9-xaVgubNfgK7Kip5m87vMRCWJo47rEPuSvTTDZyO1TBIzMM117yMYPqU"
-    },
-    {
-     "t": "호날두 향한 충격 폭언! \"누가 42세 선수를 원해\"…알나스르 레전드 소신 발언 \"우리 팀 아니면 1000골 불가능\"",
-     "u": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "고려대",
-   "traffic": "",
-   "news": [
-    {
-     "t": "고려대 총장에 유병현 법학전문대학원 교수",
-     "u": "https://www.donga.com/news/People/article/all/20261223/135251030/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBG6wsorvaokUVDCZAisxmJ0ufZYPIoTjPnHlVnK4CMzRRPUgQ3gMjK1IBilc"
-    },
-    {
-     "t": "고려대, 제22대 총장에 유병현 교수 선임",
-     "u": "https://m.ekn.kr/view.php?key=20261223023307360",
-     "s": "에너지경제신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBYBJ-1rW2EydPWCogMH50o0I8BQEZrN1XN0_7qwE7TSp1ohsIY2Mnvm6ej9s"
-    },
-    {
-     "t": "[속보] 고려대 총장 후보 최종 3인에 김재욱·박종훈·유병현 … 김동원 前 총장 연임 실패",
-     "u": "https://www.kunews.ac.kr/news/articleView.html?idxno=51996",
-     "s": "고대신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWJYab4OeKRrG4LzkUdCsByEgEwsqgnlWWKg7RM1AIoKOAaY26H49LNcJ3Ow8"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
    "sec2": []
   }
  ]
