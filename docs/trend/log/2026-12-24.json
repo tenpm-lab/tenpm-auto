@@ -5,7 +5,7 @@
 "kw": "보육",
 "best": 1,
 "first": "00:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "사회",
 "why": "인천 영종구와 서해구가 다함께돌봄센터를 열고 천안시가 아동보육 예산을 편성했대요.",
 "ev": "",
@@ -36,7 +36,7 @@
 "kw": "항공 승무원",
 "best": 1,
 "first": "00:16",
-"last": "01:01",
+"last": "01:16",
 "sec": "경제",
 "why": "대한항공과 아시아나의 통합을 두고 도약과 독점에 대한 우려가 나왔대요.",
 "ev": "",
@@ -61,7 +61,7 @@
 "kw": "김희애",
 "best": 1,
 "first": "00:46",
-"last": "01:01",
+"last": "01:16",
 "sec": "연예",
 "why": "골드디거 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했대요.",
 "ev": "",
@@ -89,10 +89,41 @@
 ]
 },
 {
+"kw": "심형탁",
+"best": 1,
+"first": "01:16",
+"last": "01:16",
+"sec": "연예",
+"why": "방송에서 최초로 쌍둥이 임신 소식을 직접 고백했대요.",
+"ev": "",
+"topic": "심형탁 사야 쌍둥이 임신",
+"story": "배우 심형탁의 아내 사야가 방송에서 쌍둥이 임신 소식을 직접 고백했어요. 임신 5개월이 지난 상태로, 첫째 하루에게 두 명의 동생이 생겨 다섯 식구가 된다고 해요. 소식을 전하며 심형탁은 오열했고, 내년 봄이 끝날 무렵 쌍둥이와 함께 인사하겠다고 전했어요.",
+"news": [
+{
+"t": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
+"u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/MQ4WEOLBHFQTCMBQGA3TKZJWMU/",
+"s": "Chosunbiz",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTgcgD_NY5ycEmWE9MQv4lFaGTkuhZ0_PTGe_f91xtBt96QLhXOyQk705Qck"
+},
+{
+"t": "[슈퍼맨이 돌아왔다] 심형탁, 방송 최초 쌍둥이 임신 발표~! ”다섯 가족 완성됐다\" 감격",
+"u": "https://kstar.kbs.co.kr/list_view.html?idx=417532",
+"s": "KBS연예",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF3diyLXczlxkaBRA_BVYFLSiTihZ1Zq-U8DBAmLJ6UujYaY-rimci0qPHrHk"
+},
+{
+"t": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
+"u": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
+"s": "국제뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
+}
+]
+},
+{
 "kw": "허경영",
 "best": 2,
 "first": "00:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "사회",
 "why": "악인취재기에서 허경영의 불로유와 구더기 실체를 다룬 방송이 방영된대요.",
 "ev": "",
@@ -123,7 +154,7 @@
 "kw": "배구",
 "best": 3,
 "first": "00:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "스포츠",
 "why": "한국전력이 우리카드를 5세트 접전 끝에 꺾고 선두를 탈환했대요.",
 "ev": "",
@@ -145,10 +176,35 @@
 ]
 },
 {
+"kw": "제주대 총학생회장",
+"best": 3,
+"first": "01:16",
+"last": "01:16",
+"sec": "사회",
+"why": "학생총회 파행 여파로 총학생회장 사퇴 요구와 탄핵이 추진되고 있대요.",
+"ev": "",
+"topic": "제주대 총학생회장 사퇴 요구",
+"story": "21년 만에 열린 제주대학교 전체학생총회가 의사진행 갈등 끝에 파행으로 마무리됐어요. 대법원장 탄핵소추 규탄 결의안을 채택한 뒤 공공기관 이전 안건 긴급 상정에 반발이 일었어요. 총학생회의 의사진행을 둘러싼 갈등으로 총학생회장 사퇴 요구와 탄핵이 추진되고 있어요.",
+"news": [
+{
+"t": "제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 심야 대치",
+"u": "https://www.jejusori.net/news/articleView.html?idxno=509604",
+"s": "제주의소리",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0"
+},
+{
+"t": "제주대 학생총회 파행 후폭풍…총학생회 탄핵 추진",
+"u": "https://www.news1.kr/local/jeju/6397275",
+"s": "뉴스1",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6xODQJjVzYdQ4BaGsQ_dFKEUCYD63kP7Rnu0tKD9oGhp00aUUdL7XR5tS_CI"
+}
+]
+},
+{
 "kw": "수지",
 "best": 4,
 "first": "00:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "연예",
 "why": "수지가 송혜교와 두바이에서 먼저 다가가 말을 걸어 친해졌다고 밝혔대요.",
 "ev": "",
@@ -179,7 +235,7 @@
 "kw": "유기 발광 다이오드",
 "best": 5,
 "first": "00:01",
-"last": "01:01",
+"last": "01:16",
 "sec": "경제",
 "why": "메모리 가격 상승으로 성장 둔화 우려가 제기됐대요.",
 "ev": "",
