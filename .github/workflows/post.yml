@@ -77,6 +77,14 @@ jobs:
           if [ -n "$THREADS_TOKEN" ]; then python post_queue.py; fi
           python ig_post.py
 
+      - name: 뚜둥 인스타 예약 글 올리기 (posts/ttudung/ig/*.json 에 시각 된 것만, 자동 글 만들기와 별개)
+        if: always()
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.INSTAGRAM_TOKEN_TTUDUNG }}
+        run: |
+          if [ -d posts/ttudung/ig ] && ls posts/ttudung/ig/*.json >/dev/null 2>&1; then python ig_post.py; else echo "인스타 예약 글 없음 - 건너뜀"; fi
+
       - name: 부계정 댓글 자동 답장 ("어디서 사요?" 같은 댓글에 링크)
         if: always()
         continue-on-error: true
