@@ -14,6 +14,8 @@ SPEC=dict(key='enmix',word='엔믹스하다',
  sub=("한 노래 안에서 곡이 확 바뀌듯","분위기가 갑자기 바뀔 때 써요"),
  origin=(("노래 중간에 전혀 다른 곡처럼","확 바뀌는 아이돌 엔믹스 스타일"),("2026 신조어 테스트","1번 문제로도 나왔어요")),
  ex=[("아까 회의 중에\n팀장님 갑자기 엔믹스함ㅋㅋ","L",False),("ㅋㅋㅋ 나도 봤어\n혼내다가 갑자기 웃더라","R",True),("점심 얘기 나오니까 바로ㅋㅋ","L",False)])
+SPECS=[SPEC]
+if len(sys.argv)>1:SPECS=__import__('runpy').run_path(sys.argv[1])['SPECS']  # 여러 편 한 번에: python3 insta/ttudung_card.py insta/specs_파일.py
 T={'light':dict(BG=(255,255,255),FG=(20,20,28),ACC=(255,61,110),ON=(255,255,255),SUR=(255,255,255),LINE=(20,20,28),SH=(20,20,28),SUB=(110,110,120)),
    'dark':dict(BG=(16,16,24),FG=(255,255,255),ACC=(255,224,0),ON=(16,16,24),SUR=(34,34,48),LINE=(255,255,255),SH=None,SUB=(170,170,185))}
 def run(name):
@@ -76,6 +78,6 @@ def run(name):
         for i,im in enumerate(S,1):im.save(f"{out}_{i}.png")
         ims=[im.resize((360,450)) for im in S]
         sh=Image.new('RGB',(1080,900),(235,235,235));[sh.paste(im,((i%3)*360,(i//3)*450)) for i,im in enumerate(ims)];sh.save(f"{out}_sheet.png")
-    make(SPEC,f"insta/card_out/{SPEC['key']}")
+    for sp in SPECS:make(sp,f"insta/card_out/{sp['key']}")
 mkdir_p=__import__('os').makedirs('insta/card_out',exist_ok=True)
 run('light')
