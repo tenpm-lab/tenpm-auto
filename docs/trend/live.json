@@ -3282,7 +3282,7 @@
   {
    "kw": "휴머노이드 로봇",
    "first": "19:31",
-   "last": "21:16",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3340,7 +3340,7 @@
   {
    "kw": "목사",
    "first": "20:01",
-   "last": "21:16",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3370,7 +3370,7 @@
   {
    "kw": "중앙그룹",
    "first": "20:01",
-   "last": "21:16",
+   "last": "21:31",
    "best": 2,
    "news": [
     {
@@ -3398,7 +3398,7 @@
   {
    "kw": "이재 시",
    "first": "20:01",
-   "last": "21:16",
+   "last": "21:31",
    "best": 3,
    "news": [
     {
@@ -3426,7 +3426,7 @@
   {
    "kw": "윤정수",
    "first": "20:16",
-   "last": "21:16",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3454,7 +3454,7 @@
   {
    "kw": "kg모빌리티",
    "first": "20:46",
-   "last": "21:16",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3482,7 +3482,7 @@
   {
    "kw": "괴산군수",
    "first": "21:16",
-   "last": "21:16",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3510,7 +3510,7 @@
   {
    "kw": "대탈출",
    "first": "21:16",
-   "last": "21:16",
+   "last": "21:31",
    "best": 2,
    "news": [
     {
@@ -3534,38 +3534,39 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "파운드리",
+   "first": "21:31",
+   "last": "21:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "경북도·구미시·KEC, 5천억원 규모 반도체 파운드리 구축",
+     "u": "https://www.yna.co.kr/view/AKR20261223092700053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI"
+    },
+    {
+     "t": "[패트롤]경북도-경북교육청",
+     "u": "https://edata.ekn.kr/article/view/ekn202612230031",
+     "s": "기후에너지데이터뱅크",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR87fQKH2I3XpyUaYpc4s5Qjf3zywptWCbWM2B05z7gqhXw5QqJr58wcatPpjc"
+    },
+    {
+     "t": "시제품부터 양산까지 지원···구미에 5000억원 반도체 공장 추진",
+     "u": "https://www.khan.co.kr/article/202612231045001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF-09_-gNNNji5lofKcFGO7nhLBD1J7NM10sVWXbTI9RMso0hrmbkWucg2Yz4"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "이청아": {
-   "why": "교통사고와 허리부상을 겪은 이청아가 10개월 만에 복귀했대요.",
-   "topic": "이청아 교통사고 후 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "actress resting hospital"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121809260318235_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/18/2026121809260318235",
-   "story": "배우 이청아가 두 차례 교통사고와 허리부상을 겪은 뒤 10개월 만에 복귀했어요. 허리를 다쳐 걷기도 어려웠으나 재활을 거쳐 지금은 혼자 걸을 만큼 건강을 회복했다고 밝혔어요. 휴식기 동안 운동을 꾸준히 해 근육과 체중을 다시 늘렸다고 전했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/46/Rita_Johnson_during_interview_after_release_from_hospital.jpg",
-    "s": "https://api.openverse.org/v1/images/1be0b85d-1df2-4d5f-ab10-9e1ee507ca97/thumb/?format=json",
-    "by": "Los Angeles Times",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=121331276"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb5nzpOIWBVIVX-Oo-CbmuTKG-wqgjkeN9KJ8tLMLvz1jGbhg3tORqbvu8uH4"
-  },
   "설날": {
    "why": "설날 연휴 기간 동안 가축을 안전하게 보호하고 생산성을 지원한대요.",
    "topic": "설날 가축 피해 예방 대책",
@@ -21036,95 +21037,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz81ZF8remRKRG28bi2AbaDsnVMUUQDnLg372RlBsZByCZi3HOM6noD3hHkqE"
   },
-  "윤정수": {
-   "why": "원진서가 파산 직전이었던 윤정수를 처음 만났을 때를 고백했대요.",
-   "topic": "원진서 윤정수 첫 만남",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding couple date"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135254028.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
-   "story": "원진서가 2013년 윤정수를 처음 만났던 당시를 고백했어요. 당시 윤정수는 파산 직전이라 자신감이 부족한 상태였다고 해요. 하지만 윤정수는 너 하나는 책임질 수 있다고 했고, 두 사람은 10여 년 뒤에 결혼했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5303/5578766623_542c91dfaa_b.jpg",
-    "s": "https://api.openverse.org/v1/images/38360e89-f48e-4609-b854-3f725e461dfc/thumb/?format=json",
-    "by": "hmomoy",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/53807034@N05/5578766623"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ssLzxadRj2YN1CDW8TW7DdbkXx-LpynpTG9EKMnHu5d0AZCq_leBTq7gt_I"
-  },
-  "kg모빌리티": {
-   "why": "렉스턴 PHEV를 4390만원에 선보이며 글로벌 8만대에 도전한대요.",
-   "topic": "KGM 렉스턴 PHEV 출시",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "suv car driving"
-   },
-   "img": "https://image.zdnet.co.kr/2026/12/23/7d1d40871269da38787d22799580e720.jpg",
-   "imgs": "지디넷코리아",
-   "imgu": "https://zdnet.co.kr/view/?no=20261223124756",
-   "story": "KG모빌리티가 렉스턴 플러그인하이브리드를 4,390만 원부터 4,690만 원 가격으로 공개하고 사전 계약을 시작했어요. 25년 만에 선보이는 전동화 모델로 글로벌 시장에서 연간 8만 대 판매에 도전한대요. 전기차의 경제성과 내연기관의 장점을 결합해 새로운 시장을 공략할 예정이랍니다.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8486/8190954243_099f534ebb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/728c70e1-327c-452e-9e3d-8a697623ef15/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/8190954243"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlQr5yKtDDiX1RoHfcFXwng3DFO_LUAyzKpPTf56Oky_JXYcof18bmEGSgNsE"
-  },
-  "목사": {
-   "why": "공천 대가 금품 요구 혐의로 징역 5년을 구형받았대요.",
-   "topic": "전광훈 목사 징역 구형",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom trial"
-   },
-   "img": "https://img6.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704300001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223154300004",
-   "story": "사랑제일교회 전광훈 목사가 비례대표 공천 대가로 금품을 요구한 혐의로 징역 5년을 구형받았어요. 공소청은 녹취록과 녹음파일을 통해 당시 정황을 구체적으로 확인했다고 밝혔어요. 함께 재판에 넘겨진 김학성 전 교수에게는 징역 10개월이 구형됐어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
-    "by": "lightest light",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGwts6EZIDXzNoAmS3NkSExLyz6FrRuVXNyLzyD04ZWHL9YkJK0a2rJeHrjQE"
-  },
   "이진숙": {
    "why": "헌재에서 자동면직 이진숙의 헌법소원을 각하했대요.",
    "topic": "이진숙 헌법소원 각하",
@@ -21185,6 +21097,37 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-t_Ha-vxNm2Xp4vVhG64TFBsV5t1Jl-J9zhZHS1JhmW8qXbJ2Vt7_tSgLnOE"
   },
+  "파운드리": {
+   "why": "경북도와 구미시 등이 5천억원 규모의 반도체 파운드리 구축을 추진한대요.",
+   "topic": "구미 반도체 파운드리 공장 건립",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "semiconductor fabrication plant"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223092700053_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223092700053",
+   "story": "경북도와 구미시 등이 5천억원 규모의 반도체 파운드리 구축을 추진해요. 중소 반도체 설계기업의 시제품 제작과 양산을 지원하기 위해서예요. 구미국가산업단지에 비메모리 반도체 위탁생산 시설을 만들 예정이랍니다.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pavlovsky_Posad_Exiton_2024-05_1716141622.jpg",
+    "s": "https://api.openverse.org/v1/images/b048bc2a-fe65-4d4f-b055-88082784e9f5/thumb/?format=json",
+    "by": "Artyom Svetlov",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149789297"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI"
+  },
   "괴산군수": {
    "why": "내년엔 지역경제 자립 기반 마련 정책에 집중한다고 밝혔대요.",
    "topic": "송인헌 괴산군수 정책 집중",
@@ -21213,6 +21156,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=109151549"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOrozPzZl0cJNejd9Yhc7wfl3N_JQnB65Uu-9skJXjMkrCRbvrFXTWxal1ftc"
+  },
+  "윤정수": {
+   "why": "원진서가 파산 직전이었던 윤정수를 처음 만났을 때를 고백했대요.",
+   "topic": "원진서 윤정수 첫 만남",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding couple date"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135254028.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Culture/article/all/20261223/135254027/1",
+   "story": "원진서가 2013년 윤정수를 처음 만났던 당시를 고백했어요. 당시 윤정수는 파산 직전이라 자신감이 부족한 상태였다고 해요. 하지만 윤정수는 너 하나는 책임질 수 있다고 했고, 두 사람은 10여 년 뒤에 결혼했어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5303/5578766623_542c91dfaa_b.jpg",
+    "s": "https://api.openverse.org/v1/images/38360e89-f48e-4609-b854-3f725e461dfc/thumb/?format=json",
+    "by": "hmomoy",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/53807034@N05/5578766623"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0ssLzxadRj2YN1CDW8TW7DdbkXx-LpynpTG9EKMnHu5d0AZCq_leBTq7gt_I"
   },
   "휴머노이드 로봇": {
    "why": "로봇 400대가 24시간 설거지 연습을 하는 모습을 공개했대요.",
@@ -21274,6 +21246,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB8wdECMjgoulHsqDIlObCG8lDD45lIBEoFpb9wsP2nqWbALyA54SyfN5CBmU"
   },
+  "kg모빌리티": {
+   "why": "렉스턴 PHEV를 4390만원에 선보이며 글로벌 8만대에 도전한대요.",
+   "topic": "KGM 렉스턴 PHEV 출시",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "suv car driving"
+   },
+   "img": "https://image.zdnet.co.kr/2026/12/23/7d1d40871269da38787d22799580e720.jpg",
+   "imgs": "지디넷코리아",
+   "imgu": "https://zdnet.co.kr/view/?no=20261223124756",
+   "story": "KG모빌리티가 렉스턴 플러그인하이브리드를 4,390만 원부터 4,690만 원 가격으로 공개하고 사전 계약을 시작했어요. 25년 만에 선보이는 전동화 모델로 글로벌 시장에서 연간 8만 대 판매에 도전한대요. 전기차의 경제성과 내연기관의 장점을 결합해 새로운 시장을 공략할 예정이랍니다.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8486/8190954243_099f534ebb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/728c70e1-327c-452e-9e3d-8a697623ef15/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/8190954243"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlQr5yKtDDiX1RoHfcFXwng3DFO_LUAyzKpPTf56Oky_JXYcof18bmEGSgNsE"
+  },
   "대탈출": {
    "why": "대탈출 시즌6 7화 저택 도시괴담 공개일 D-day라고 해요.",
    "topic": "대탈출 시즌6 도시괴담",
@@ -21302,6 +21303,37 @@
     "src": "https://www.flickr.com/photos/75557881@N06/36269514704"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz81ZF8remRKRG28bi2AbaDsnVMUUQDnLg372RlBsZByCZi3HOM6noD3hHkqE"
+  },
+  "목사": {
+   "why": "공천 대가 금품 요구 혐의로 징역 5년을 구형받았대요.",
+   "topic": "전광훈 목사 징역 구형",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom trial"
+   },
+   "img": "https://img6.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121704300001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223154300004",
+   "story": "사랑제일교회 전광훈 목사가 비례대표 공천 대가로 금품을 요구한 혐의로 징역 5년을 구형받았어요. 공소청은 녹취록과 녹음파일을 통해 당시 정황을 구체적으로 확인했다고 밝혔어요. 함께 재판에 넘겨진 김학성 전 교수에게는 징역 10개월이 구형됐어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
+    "by": "lightest light",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGwts6EZIDXzNoAmS3NkSExLyz6FrRuVXNyLzyD04ZWHL9YkJK0a2rJeHrjQE"
   }
  },
  "recent": [
@@ -31527,7 +31559,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6zzNnV4wq4ODPFv_0OtQrRy3xX2ejdvKRomYhGVGUBbEU_0N9zvF7qbLRHQo"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -31581,7 +31613,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_mELdP5m4rSSsreKTGeRz7hrgnX_HSYziWfr0LdldtQQkhy9RgrLjMtVPET0"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31609,7 +31641,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSNG4YWrH73GrCOeSddbfMbdu2zdke5r3cFQs2YhTBvreDJ3MW51HPbvBM3ug"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "경제",
    "sec2": []
   },
@@ -31635,7 +31667,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8bEduy_UXl3AEFVeM_24MeGtC5yZMd7RRx6_Lpjh5ZK2cXsEN5b1cK3j6q-8"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "연예",
    "sec2": []
   },
@@ -31661,7 +31693,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQH3QqR-DwDiDzq_c0fWhG7qEz_JThdxdwYF17J8fYEkBiSFJpyve4gXmk11Xg"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "연예",
    "sec2": []
   },
@@ -31687,7 +31719,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQomGXWaa2DDuHwMxfQ23ojyfyQMpmMRo0ofo3SzI9stVBHgQWSKiEDJSUU290"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "경제",
    "sec2": []
   },
@@ -31713,7 +31745,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlKcGNq6c6UcJglqG0t75ZMJhFBZ4XWLXf22vw1MdVI4r5_6ko6E_bz5jh920"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "사회",
    "sec2": []
   },
@@ -31739,9 +31771,37 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhAA91spNOBzEOm568ChGxJ8B1DcWVocwrvQJLyEyMCWNREKnKemWnyfxChlk"
     }
    ],
-   "at": "2026-12-23 21:16",
+   "at": "2026-12-23 21:31",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "파운드리",
+   "news": [
+    {
+     "t": "경북도·구미시·KEC, 5천억원 규모 반도체 파운드리 구축",
+     "u": "https://www.yna.co.kr/view/AKR20261223092700053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI"
+    },
+    {
+     "t": "[패트롤]경북도-경북교육청",
+     "u": "https://edata.ekn.kr/article/view/ekn202612230031",
+     "s": "기후에너지데이터뱅크",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR87fQKH2I3XpyUaYpc4s5Qjf3zywptWCbWM2B05z7gqhXw5QqJr58wcatPpjc"
+    },
+    {
+     "t": "시제품부터 양산까지 지원···구미에 5000억원 반도체 공장 추진",
+     "u": "https://www.khan.co.kr/article/202612231045001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF-09_-gNNNji5lofKcFGO7nhLBD1J7NM10sVWXbTI9RMso0hrmbkWucg2Yz4"
+    }
+   ],
+   "at": "2026-12-23 21:31",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {
@@ -31749,12 +31809,42 @@
   "signal2": "두번째 시그널",
   "a1f345f98": "삼전닉스"
  },
- "updated": "2026-12-23 21:16",
+ "updated": "2026-12-23 21:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "파운드리",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "경북도·구미시·KEC, 5천억원 규모 반도체 파운드리 구축",
+     "u": "https://www.yna.co.kr/view/AKR20261223092700053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiC-3RKMd3kHsJTZ0AJ15-eiKnECO2bwZ9awuu_sYelIkqfagR6egr9wU2vAI"
+    },
+    {
+     "t": "[패트롤]경북도-경북교육청",
+     "u": "https://edata.ekn.kr/article/view/ekn202612230031",
+     "s": "기후에너지데이터뱅크",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR87fQKH2I3XpyUaYpc4s5Qjf3zywptWCbWM2B05z7gqhXw5QqJr58wcatPpjc"
+    },
+    {
+     "t": "시제품부터 양산까지 지원···구미에 5000억원 반도체 공장 추진",
+     "u": "https://www.khan.co.kr/article/202612231045001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF-09_-gNNNji5lofKcFGO7nhLBD1J7NM10sVWXbTI9RMso0hrmbkWucg2Yz4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "괴산군수",
    "traffic": "1000+",
@@ -31778,8 +31868,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlKcGNq6c6UcJglqG0t75ZMJhFBZ4XWLXf22vw1MdVI4r5_6ko6E_bz5jh920"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -31806,8 +31896,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhAA91spNOBzEOm568ChGxJ8B1DcWVocwrvQJLyEyMCWNREKnKemWnyfxChlk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -31835,7 +31925,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -31863,13 +31953,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "목사",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "공천 대가 금품 요구 혐의 전광훈 목사에 징역 5년 구형",
@@ -31891,7 +31981,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31899,7 +31989,7 @@
   },
   {
    "kw": "중앙그룹",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "중앙일보, 인수 후 내일 첫 이사회…이석준 대표 선임 예정",
@@ -31921,7 +32011,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -31949,7 +32039,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -31985,7 +32075,7 @@
   },
   {
    "kw": "이진숙",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
@@ -32012,34 +32102,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "유강남",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'80억 포수' 였던 유강남 앞에 놓인 두 개의 길...1억원? 5000만원? 마지막 자존심 살릴 수 있을까",
-     "u": "https://mhnse.com/news/articleView.html?idxno=1737427",
-     "s": "MHN스포츠",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSvnMH7cgDOqtRHmDd1QF6woY1Ns8iaIka6JbVj3irPmGvunfDy3sGiuN6f6kE"
-    },
-    {
-     "t": "유강남, 롯데 포수진 중심에 선 베테랑…신인들의 높은 벽",
-     "u": "https://news.jkn.co.kr/post/1190159",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4cSjw6yTCsOsXaHzSAT5fhuB7v7VVgwSjq7sLQoiWUFU7O1Fs-9fx4tUaf1I"
-    },
-    {
-     "t": "‘핵심 전력’ 잃은 LG, 새 판짜기 시동",
-     "u": "https://www.segye.com/newsView/20261222516059",
-     "s": "세계일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSylN3vIySIfK2eJhB-gYIN6nGGR2Il7oG8ZXjUHhcs34AfUg1pxQIBm408IW4"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
   }
  ]
 }
