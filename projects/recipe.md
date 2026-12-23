@@ -13,6 +13,7 @@
 - recipe/pick_photo.py(recipe_photo.yml, 매일 21:40): 짤린 사진은 코드로 거르고, 제미나이가 고른 뒤 한 장씩 재검사(글자·합성·띠). docs/kkinipick/photos.json. 통과한 사진만 화면에 쓰고 나머지는 음식 그림(app.js ICON). 다시 고르려면 그 요리 줄을 지운다.
 - 확인용 모음 사진은 photo-check 브랜치(sheet.jpg, names.txt). `git fetch origin photo-check` 로 보고, 다 끝나면 브랜치를 지우고 pick_photo.py 의 sheet() 호출도 뺀다.
 - 비슷한 요리는 화면에서만 묶음(app.js groupDishes: 이름 끝이 같으면 대표 요리 아래로, 예외 APART). 509 → 391개.
+- 다음(12/23 사장님 결정): ① 식약처 조리식품 레시피 DB(COOKRCP01) 사진으로 빈 곳 채우기 — 사장님이 식품안전나라 인증키 발급 → Secrets `RECIPE_FOODSAFETY_KEY`. ② 그래도 부족하면 AI 음식 사진. 남의 사진 검색해 긁어오기는 안 함.
 
 ## 다음
 1. 사장님이 폰에서 영상 재생 확인 → 피드백 반영. (12/23 배포 확인: 화면·랭킹·썸네일·재생기 뜸. Claude 확인용 브라우저에선 뚜둥 영상·설정까지 "Video unavailable"이 나와 재생 여부는 판정 못 함. 첫 접속은 data.json 3MB 때문에 몇 초 걸림 → 나눠 받기 검토.)
