@@ -69,7 +69,20 @@ async function load() {
     byId[o.id] = o; return o;
   }) }));
   VOCAB = Object.keys(count).sort((a, b) => count[b] - count[a]);
-  DISH.forEach(d => { const best = d.rs.reduce((a, r) => r.views > a.views ? r : a); d.pop = best.views; d.top = best.id; });
+  DISH.forEach(d => d.pop = Math.max(...d.rs.map(r => r.views)));
+  pickPhotos();
+}
+
+// 요리마다 다른 사진: 제목에 그 요리 이름이 있는 영상부터(긴 이름 먼저), 남이 쓴 영상은 건너뛴다
+function pickPhotos() {
+  const used = new Set(), flat = s => s.replace(/\s/g, '');
+  const order = [...DISH].sort((a, b) => b.name.length - a.name.length || b.pop - a.pop);
+  for (const named of [true, false]) for (const d of order) {
+    if (d.top) continue;
+    const r = d.rs.filter(r => !used.has(r.id) && (!named || flat(r.title).includes(flat(d.name)))).sort((a, b) => b.views - a.views)[0];
+    if (r) { d.top = r.id; used.add(r.id); }
+  }
+  DISH.forEach(d => d.top ??= d.rs[0].id);
 }
 
 /* ---------- 맞춰보기 ---------- */
