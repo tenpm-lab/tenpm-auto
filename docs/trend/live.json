@@ -1641,7 +1641,7 @@
   {
    "kw": "박유천",
    "first": "11:16",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
     {
@@ -1669,7 +1669,7 @@
   {
    "kw": "정동영",
    "first": "11:16",
-   "last": "11:31",
+   "last": "11:46",
    "best": 2,
    "news": [
     {
@@ -1691,32 +1691,32 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaB3DnOMfrmPmHeUZWKLX1M9YEn4QL26-rxT2mAL_AiD8Q_8-ixCH1ISwDX_k"
     }
    ],
-   "sec": "사회",
+   "sec": "정치",
    "sec2": []
   },
   {
    "kw": "청년미래적금",
    "first": "11:16",
-   "last": "11:31",
+   "last": "11:46",
    "best": 3,
    "news": [
     {
-     "t": "투자 상품 이해: 청년미래적금 2차 가입기간에는 신청자 68.8만명 가운데 41.4만명이 계좌를 열었습니다",
-     "u": "https://contents.premium.naver.com/investmentsight/investmentsightkr/contents/261216071925391qz",
-     "s": "네이버 프리미엄콘텐츠",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJqkJpQOhRwWyR5xkdfbxoUFTKO0NxN10QkNMm3yPijlJyS5KsguroKJXE50"
+     "t": "청년미래적금, 내년부터 모든 청년 가입…기여금도 더 준다 [2027 경제정책]",
+     "u": "https://biz.sbs.co.kr/article/20000354290",
+     "s": "SBS Biz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7r9huzvHanJ9OsUesYBzZOjCQJb2Sq2K9Ts_vTsg97jfCbI-lz55RXKBxQX8"
+    },
+    {
+     "t": "[2027 경제정책] 조선업 AI 전환에 1.4조 투입…제조업 혁신만이 살길",
+     "u": "https://www.newspim.com/news/view/20261221000949",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEFOXIHVoyQ4C8spRdrO6uOdyzo7RQXzopDErSHaItPWEGoUlmjhU6y3025HQ"
     },
     {
      "t": "[2027년 경제정책] 청년적금 소득 문턱 없애고 아이 자립자금에 年 120만원 보탠다",
      "u": "https://www.viva100.com/article/20261222500319",
      "s": "브릿지경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQXMToaaKgjWZlCWZzgAEAhnOJTerxiDYORvMEJB7MuSooixGhljhfSKB7jRA"
-    },
-    {
-     "t": "조선업 상생 1호 추진…아동기본수당 월20만원, 우리아이자립펀드 신설[2027 경제정책]",
-     "u": "https://view.asiae.co.kr/article/2026122208430304323",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYyO9zKkyGOp06cb4gVlJs0BKVSz4DGLiBIpdUEDfdaJZdzdtKwiNmdSliYjM"
     }
    ],
    "sec": "경제",
@@ -1752,7 +1752,7 @@
   {
    "kw": "원자력",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
     {
@@ -1780,7 +1780,7 @@
   {
    "kw": "헌법",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 2,
    "news": [
     {
@@ -1804,133 +1804,125 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "클린트 이스트우드",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "[속보]‘거장’ 클린트 이스트우드 별세…향년 96세",
+     "u": "https://www.khan.co.kr/article/202612231050011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEmy0fkLcs18hEbeMOF6CvKbb870SpbI4Eiwy44SJu-GGgjV3OJoByy8GanGY"
+    },
+    {
+     "t": "아카데미 감독상 2번이나 수상... ‘할리우드의 거인’ 클린트 이스트우드 별세",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/23/YQEGSPHTPZEUXB6JWBK4LUP2HQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSs-IK8ZrWJbKFOKZM-1AZttlrLro7lM27Oll7BPEDakuobrM8H44UlTYE4o8"
+    },
+    {
+     "t": "[속보] 배우 겸 감독 클린트 이스트우드 별세…향년 96세 [NYT]",
+     "u": "https://www.hankyung.com/article/2026122374077",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRvRo12ccH2IRDTmFmtevZtOLztaifI2CDHIUmh1YAWu9FwxCiAYKgOUDVV2g"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "롯데리아",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "7년간 탈의실 불법 촬영‥'가족 관계'라 묵살?",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002225_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPxdvdc9731GmfB1bBfNAozoMSQDC7Da3bpY1QjxiAWtxDQ3e8H1W9M2lNgAw"
+    },
+    {
+     "t": "롯데리아, '7년 탈의실 몰카' 점포 전수조사…전국 매장 점검 나선다",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450806",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh0H2Zh5_gA6MnPMT4eZi-V0ON2GH-4hkxmo70nIq-OVosOa6RcsV-gJBJ40E"
+    },
+    {
+     "t": "알바생 탈의 장면 찍었는데…14년 함께한 점주가 봐줬나",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902174",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAQTweZUk4wqsxiUbF419dlCeBxA5XZq84Wg-UqwrPxBW7j2RQ_cF90Z8KHX0"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "사관학교",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "사관학교 공청회서 잇단 통합 반대 목소리 “역사 훼손 말라”",
+     "u": "https://www.idomin.com/news/articleView.html?idxno=2022765",
+     "s": "경남도민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1MBluA2veBnc72EZYN9Gq-0Run2wExEqfrbCSgBmEO6ILfXs8J-BxIoEuAts"
+    },
+    {
+     "t": "미래 전쟁의 승패, 사관학교에서 시작된다! [기고]",
+     "u": "https://www.hankookilbo.com/news/article/A2026122113360005745",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4ujJTnlvKgLSu22mzT7MYUq0ZZpIWr2fCa9j708JWKtdwSzmI3CNXtnOH5IU"
+    },
+    {
+     "t": "국방위, 국군사관학교 설치 공청회 '국민의힘 불참'",
+     "u": "https://www.news1.kr/photos/8274344",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbtNluR02uwYzMWx_Rfu9C2IomQ0jQ_y70Jbpll81loruTcmS6xnGnd-zqzQ"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "페어차일드",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 4,
+   "news": [
+    {
+     "t": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
+     "u": "https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMP7LJrlC-fcwwLGQSJYqayjjhqz69TDfPNISmUE9gjuRjJbt3AL8uYa-aBw"
+    },
+    {
+     "t": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입",
+     "u": "https://www.yna.co.kr/view/AKR20261223077600007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn32a0GUoomfvZLaKOhnYvPqOYDGouopwXw9ovUqCGjUb0uVxx-J7IH9wtQOQ"
+    },
+    {
+     "t": "20홈런 페라자도 결국 떠났다…한화의 마지막 퍼즐, 새 외국인 타자는 대체 누구?",
+     "u": "https://www.mt.co.kr/sports/2026/12/23/202612230958776205O",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN6uN2Ucw4NHoSz_uc-E2MwOhZVd1Mth3BIYla7-ommVOePKA4oqF1ztEwIg"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "자화전자": {
-   "why": "교보증권은 자화전자가 글로벌 휴머노이드 3사 공급망에 진입할 것으로 기대했대요.",
-   "topic": "자화전자 글로벌 공급망 진입",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://wimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261217.ee9b1873fb21423bbc66755fe26ffa9f_P1.png",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1218926",
-   "story": "자화전자가 글로벌 휴머노이드 3사 공급망에 진입할 것이라는 기대감이 나왔어요. 이 기대감에 힘입어 주가가 급등하며 상한가를 기록했어요. 증권가에서는 로봇 부품 공급 전망을 주목하고 있어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYpkfBuuxGBraE8fuo3D3SPv_UxliElOLwf5NTEspUwXO0Z7_lrKLMou3edYk"
-  },
-  "고용노동부": {
-   "why": "이트너스와 이지수능교육이 고용노동부 장관상을 받았대요.",
-   "topic": "이트너스 고용노동부 장관상 수상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/14/58d4135a7ce3240a1fd035e2bc9fa74e.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977880",
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7rCAKKyrATlzA8vRY4r7CCZBkDtkCMCfdVZWmFC-wwszfFm1CH6pHb3IVSgk",
-   "iqt": 1,
-   "story": "이트너스와 이지수능교육 등이 2026 고용노동부 장관상을 받았어요. 이들은 미래창조경영우수기업대상 시상식에서 수상의 영예를 안았어요. 한편 고용노동부는 장애인 고용 저조 사업장 267곳의 명단을 공개했어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "iq": {
-    "t": "thing",
-    "q": "government office building"
-   },
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
-    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
-   }
-  },
-  "독서로": {
-   "why": "AI 시대에 책상 위 한 쪽을 독서로 채우는 신간이 눈길을 끌었대요.",
-   "topic": "장성두 제이펍 대표 신간 출간",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "books on a desk"
-   },
-   "img": "https://cdn.kyosu.net/news/photo/202612/213957_217621_2812.jpg",
-   "imgs": "교수신문",
-   "imgu": "https://www.kyosu.net/news/articleView.html?idxno=213957",
-   "story": "AI 시대에 책상 위 한 쪽을 독서로 채우는 장성두 제이펍 대표의 신간이 눈길을 끌고 있어요. 강남구는 독서로 배우는 AI 질문력 수업을 성황리에 마쳤어요. 지역 내 17개 학교에서 총 1,576명의 학생들이 참여해 호응을 얻었어요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/52917148934_475bc6d102_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2081165a-1423-49d6-97bd-607419e81ce2/thumb/?format=json",
-    "by": "Avansa regio Brugge",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/137031314@N03/52917148934"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1hQvydiNCP1gbA4SsRpWTC2vXxFJGQg0ABqEUgaKd2jmgb7j2kLlq8Jjqcio"
-  },
-  "노소영": {
-   "why": "최태원 회장과 노소영 관장의 재산분할 재상고심 선고가 24일에 열린대요.",
-   "topic": "노소영 최태원 재산분할 재상고심",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "supreme court building korea"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/15/news-p.v1.20261118.7f184186f1f24d47bfb3a43c5777b6ac_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612151456001",
-   "story": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 재상고심 선고가 다가왔어요. 노 관장이 재산분할금 1조3800억원을 전액 기부한다는 소문이 퍼졌지만 사실무근이래요. 재산분할금은 아직 확정되지 않았다고 해요.",
-   "sd": "2026-12-18",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7216/7253749004_8c408c1f77_b.jpg",
-    "s": "https://api.openverse.org/v1/images/987d568d-eac8-41da-88e5-bcffae876d70/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/7253749004"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd14CWdngkOs9kSqv98oouJIUX88HYDu_xfaU_LnONO1fWUtRv-aYaThzRBts"
-  },
   "분리수거": {
    "why": "돈 내고 시간 사는 쓰레기 배출 대행 어플이 확산되고 있대요.",
    "topic": "쓰레기 대신 버려주는 어플",
@@ -19380,93 +19372,6 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSr6EsI44jADBelCoTvv8XztB6RKV4cZaphHIrUJmLOFkyOJaI708bZOPOR-RA"
   },
-  "원자력": {
-   "why": "이돈국 월성원자력본부장이 취임해 안전을 최우선으로 하겠다고 밝혔대요.",
-   "topic": "이돈국 월성원전 본부장 취임",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nuclear power plant"
-   },
-   "img": "https://cdn.electimes.com/news/thumbnail/202612/376400_590767_031_v150.jpg",
-   "imgs": "전기신문",
-   "imgu": "https://www.electimes.com/news/articleView.html?idxno=376400",
-   "story": "이돈국 월성원자력본부장이 신임 본부장으로 취임했어요. 안전을 최우선 가치로 두고 현장 경영을 하겠다고 밝혔대요. 원자력 기술 전문가로서 기술 혁신과 지역사회 소통을 약속해 화제예요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8208/8238698197_686fe7dbc7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/65cd8522-450d-4a60-8245-ca9b3ae10c43/thumb/?format=json",
-    "by": "Lennart Tange",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/77856868@N04/8238698197"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFWXNk9MXpQjcPld-DEIceSKeSu_wfqqJQ21vbNoUeMcZtsryU7mvXpghEWyw"
-  },
-  "박유천": {
-   "why": "국내 활동을 중단한 박유천이 일본에서 근황을 전했대요.",
-   "topic": "박유천 일본 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "japanese kimono traditional clothing"
-   },
-   "img": "https://img1.newsis.com/2026/12/22/NISI20261222_0002326363_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261222_0003918670",
-   "story": "가수 겸 배우 박유천이 일본에서 근황을 공개했어요. SNS를 통해 일본에서 지인들과 찍은 사진을 여러 장 올렸어요. 공개된 사진 속에서 박유천은 팔에 문신이 가득한 모습이었어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4096/4861025305_10a4d18c85_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1c3ff694-5df2-469e-b12b-43adf1f8483b/thumb/?format=json",
-    "by": "A.Davey",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/40595948@N00/4861025305"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd4D4h_BALHbSTMiC9RtsD-GcQn_o37jrvzV30HRQ34fR6dS5KDpkfJbH4GFs"
-  },
-  "헌법": {
-   "why": "조희대 대법원장 측이 최고 법관을 법정에서 공개 신문하는 것 자체가 부적절하다고 밝혔대요.",
-   "topic": "조희대 측 법정 공개 신문 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom gavel"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MFSDGZBXMJSGMYZZGIZDAMTCMQ.jpg?auth=06b280e03cb9915789b914fe134b558dad8aa9e4d4a097dcadad6fc6462b4687&width=1200&height=630&focal=2680,872",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/court_law/2026/12/23/24UXIDFLF5CBZDY2A5QDCYZAH4/",
-   "story": "조희대 대법원장 측이 국회의 탄핵심판 증인 신청에 대해 반발했어요. 한 나라의 최고 법관을 법정에서 공개 신문하는 것 자체가 부적절하다고 밝혔대요. 헌법재판관 기피 신청도 고심 중이라 앞으로의 심리 과정이 주목돼요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/51958051241_84722ecb68_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a29a3f48-d72a-487a-a0de-13e344efe053/thumb/?format=json",
-    "by": "advokatsmart.no",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/195273280@N04/51958051241"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6Z1nHy2cFROiFPao0RQErDJXk-GyLIX3fytM-wtkEiDvPXdGUOtvGnEL1XdA"
-  },
   "계약직": {
    "why": "내년 공공기관 총인건비가 3.9% 인상되면서 저임금과 비정규직 처우 개선이 강화된대요.",
    "topic": "공공기관 비정규직 처우 개선",
@@ -19498,20 +19403,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzCvhFZG18PxJod7shrMtGjjt5WRPPsrrcTHKG4vcSNl_yJewPHIW-p5KR2CY"
   },
-  "정동영": {
-   "why": "정동영 퇴임 하루만에, 하나재단 홍보물서 사라진 북향민",
+  "케이크": {
+   "why": "편의점과 업계에서 다양한 가격대의 크리스마스 케이크 판매를 실시한대요.",
+   "topic": "크리스마스 케이크 판매",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "",
-   "n": 2,
-   "ai": 2,
+   "sec": "생활",
+   "sec2": [],
    "iqt": 1,
-   "imgt": 1,
-   "img": "https://img2.yna.co.kr/photo/cms/2026/07/21/24/PCM20260721000124504_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222155051504"
+   "iq": {
+    "t": "thing",
+    "q": "christmas strawberry cake"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.ab74765df6a74fc28892954f65d0579f_P1.jpg",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261223000059",
+   "story": "크리스마스를 맞아 편의점과 업계에서 다양한 케이크 판매를 실시해요. 세븐일레븐은 1~2인 가구를 겨냥한 소용량 크리스마스 케이크 오프라인 현장 판매를 시작했어요. 올해 케이크 시장에서는 소비 양극화가 뚜렷하게 나타나고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7572/16100352965_324074f97a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bac70736-fbb4-4d86-a846-89757799c3a4/thumb/?format=json",
+    "by": "Japanexperterna.se",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/68532869@N08/16100352965"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1vn7AM0vM80YXz2B9My3nlFWEtP0ZVRQUgquZ23s_ZVc_aRBEWsoZr51Dt74"
   },
   "청년미래적금": {
    "why": "청년미래적금 2차 가입기간에 신청자 68.8만명 중 41.4만명이 계좌를 열었대요.",
@@ -19542,34 +19461,241 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJqkJpQOhRwWyR5xkdfbxoUFTKO0NxN10QkNMm3yPijlJyS5KsguroKJXE50"
   },
-  "케이크": {
-   "why": "편의점과 업계에서 다양한 가격대의 크리스마스 케이크 판매를 실시한대요.",
-   "topic": "크리스마스 케이크 판매",
+  "롯데리아": {
+   "why": "롯데리아는 7년간의 탈의실 불법 촬영 사건과 관련해 전국 매장 점검에 나섰대요.",
+   "topic": "롯데리아 탈의실 몰카",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "christmas strawberry cake"
+    "q": "fast food restaurant"
    },
-   "img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.ab74765df6a74fc28892954f65d0579f_P1.jpg",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261223000059",
-   "story": "크리스마스를 맞아 편의점과 업계에서 다양한 케이크 판매를 실시해요. 세븐일레븐은 1~2인 가구를 겨냥한 소용량 크리스마스 케이크 오프라인 현장 판매를 시작했어요. 올해 케이크 시장에서는 소비 양극화가 뚜렷하게 나타나고 있어요.",
+   "img": "https://image.imnews.imbc.com/replay/2026/nwtoday/article/__icsFiles/afieldfile/2026/12/22/today_20261222_064110_2_4_Large.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002225_37012.html",
+   "story": "서울의 한 롯데리아 매장 탈의실에서 7년 동안 불법 촬영이 이루어진 사실이 드러났어요. 아르바이트생들을 불법 촬영한 혐의로 30대 매니저가 입건되어 경찰 수사를 받고 있어요. 이에 롯데리아 본사는 해당 매장을 열흘간 휴점하고 전국 매장 점검에 나섰대요.",
    "sd": "2026-12-23",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7572/16100352965_324074f97a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bac70736-fbb4-4d86-a846-89757799c3a4/thumb/?format=json",
-    "by": "Japanexperterna.se",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/68532869@N08/16100352965"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/56/Fast_Food_Restaurant_in_Malinska_im_Hafen.jpg",
+    "s": "https://api.openverse.org/v1/images/abab6a33-0976-4548-81b9-54e161e6710f/thumb/?format=json",
+    "by": "Usien",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=15603263"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1vn7AM0vM80YXz2B9My3nlFWEtP0ZVRQUgquZ23s_ZVc_aRBEWsoZr51Dt74"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPxdvdc9731GmfB1bBfNAozoMSQDC7Da3bpY1QjxiAWtxDQ3e8H1W9M2lNgAw"
+  },
+  "클린트 이스트우드": {
+   "why": "할리우드의 거장 배우 겸 감독인 클린트 이스트우드가 향년 96세로 별세했대요.",
+   "topic": "클린트 이스트우드 별세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "film director"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/23/news-p.v1.20261223.b40f054a53664e1fb2aefb90b30198b1_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612231050011",
+   "story": "할리우드의 거장 배우 겸 감독인 클린트 이스트우드가 향년 96세로 별세했어요. 그는 캘리포니아 자택에서 사망했으며 서부극의 대명사이자 아카데미 감독상 2회 수상자로 명성이 높아요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Viktor_Ginzburg_%28film_director%29_in_2011.jpg",
+    "s": "https://api.openverse.org/v1/images/e0ad6317-fb6e-4729-8a61-8c3e79b0567a/thumb/?format=json",
+    "by": "A.Savin",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=23049183"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEmy0fkLcs18hEbeMOF6CvKbb870SpbI4Eiwy44SJu-GGgjV3OJoByy8GanGY"
+  },
+  "정동영": {
+   "why": "정동영 퇴임 하루 만에 하나재단 홍보물에서 북향민이 사라져 논란이 일었대요.",
+   "topic": "정동영 퇴임 후 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "정동영"
+   },
+   "img": "https://img2.yna.co.kr/photo/cms/2026/07/21/24/PCM20260721000124504_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222155051504",
+   "story": "정동영 전 통일부 장관이 추진했던 탈북민 대체 표현인 북향민 용어가 퇴임 하루 만에 남북하나재단 홍보물에서 사라졌어요. 재단 보도자료 등에서 다시 북한이탈주민 표현이 사용되면서 논란이 일고 있어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chung_Dong-young_20250822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/5/58/Chung_Dong-young_20250822.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "통일부 통일협력국 국제협력과",
+    "lic": "KOGL Type 1",
+    "src": "https://commons.wikimedia.org/wiki/File:Chung_Dong-young_20250822.jpg"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWw96fOu_aFqW_3eprM1Hrx3N1RXgMUuvdROOggVG5x2GZKVlF6a6YqfuLZRs"
+  },
+  "헌법": {
+   "why": "조희대 대법원장 측이 최고 법관을 법정에서 공개 신문하는 것 자체가 부적절하다고 밝혔대요.",
+   "topic": "조희대 측 법정 공개 신문 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom gavel"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MFSDGZBXMJSGMYZZGIZDAMTCMQ.jpg?auth=06b280e03cb9915789b914fe134b558dad8aa9e4d4a097dcadad6fc6462b4687&width=1200&height=630&focal=2680,872",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/court_law/2026/12/23/24UXIDFLF5CBZDY2A5QDCYZAH4/",
+   "story": "조희대 대법원장 측이 국회의 탄핵심판 증인 신청에 대해 반발했어요. 한 나라의 최고 법관을 법정에서 공개 신문하는 것 자체가 부적절하다고 밝혔대요. 헌법재판관 기피 신청도 고심 중이라 앞으로의 심리 과정이 주목돼요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/51958051241_84722ecb68_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a29a3f48-d72a-487a-a0de-13e344efe053/thumb/?format=json",
+    "by": "advokatsmart.no",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/195273280@N04/51958051241"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6Z1nHy2cFROiFPao0RQErDJXk-GyLIX3fytM-wtkEiDvPXdGUOtvGnEL1XdA"
+  },
+  "원자력": {
+   "why": "이돈국 월성원자력본부장이 취임해 안전을 최우선으로 하겠다고 밝혔대요.",
+   "topic": "이돈국 월성원전 본부장 취임",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nuclear power plant"
+   },
+   "img": "https://cdn.electimes.com/news/thumbnail/202612/376400_590767_031_v150.jpg",
+   "imgs": "전기신문",
+   "imgu": "https://www.electimes.com/news/articleView.html?idxno=376400",
+   "story": "이돈국 월성원자력본부장이 신임 본부장으로 취임했어요. 안전을 최우선 가치로 두고 현장 경영을 하겠다고 밝혔대요. 원자력 기술 전문가로서 기술 혁신과 지역사회 소통을 약속해 화제예요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8208/8238698197_686fe7dbc7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/65cd8522-450d-4a60-8245-ca9b3ae10c43/thumb/?format=json",
+    "by": "Lennart Tange",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/77856868@N04/8238698197"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFWXNk9MXpQjcPld-DEIceSKeSu_wfqqJQ21vbNoUeMcZtsryU7mvXpghEWyw"
+  },
+  "페어차일드": {
+   "why": "프로야구 한화가 WBC 한국전 홈런을 쳤던 외야수 페어차일드를 영입했대요.",
+   "topic": "한화 페어차일드 영입",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/sports/article/__icsFiles/afieldfile/2026/12/23/sieun_20261223_112048_9d26efb4.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html",
+   "story": "프로야구 한화 이글스가 외국인 타자 요나탄 페라자와 결별했어요. 대신 새 외국인 타자로 올해 WBC에 대만 대표로 출전했던 빅리그 출신 외야수 스튜어트 페어차일드를 영입했대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMP7LJrlC-fcwwLGQSJYqayjjhqz69TDfPNISmUE9gjuRjJbt3AL8uYa-aBw"
+  },
+  "박유천": {
+   "why": "국내 활동을 중단한 박유천이 일본에서 근황을 전했대요.",
+   "topic": "박유천 일본 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "japanese kimono traditional clothing"
+   },
+   "img": "https://img1.newsis.com/2026/12/22/NISI20261222_0002326363_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261222_0003918670",
+   "story": "가수 겸 배우 박유천이 일본에서 근황을 공개했어요. SNS를 통해 일본에서 지인들과 찍은 사진을 여러 장 올렸어요. 공개된 사진 속에서 박유천은 팔에 문신이 가득한 모습이었어요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4096/4861025305_10a4d18c85_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1c3ff694-5df2-469e-b12b-43adf1f8483b/thumb/?format=json",
+    "by": "A.Davey",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/40595948@N00/4861025305"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd4D4h_BALHbSTMiC9RtsD-GcQn_o37jrvzV30HRQ34fR6dS5KDpkfJbH4GFs"
+  },
+  "사관학교": {
+   "why": "사관학교 공청회에서 잇단 통합 반대 목소리와 역사 훼손 말라는 주장이 나왔대요.",
+   "topic": "사관학교 통합 반대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military academy"
+   },
+   "img": "https://cdn.idomin.com/news/photo/202612/2022765_737479_4519.png",
+   "imgs": "경남도민일보",
+   "imgu": "https://www.idomin.com/news/articleView.html?idxno=2022765",
+   "story": "육·해·공군 사관학교 통합 문제를 논의하는 국회 공청회가 열렸어요. 이 자리에서 잇단 통합 반대 목소리와 함께 역사 훼손을 하지 말라는 주장이 나왔대요.",
+   "sd": "2026-12-23",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4087/5148658497_b3d7759a48_b.jpg",
+    "s": "https://api.openverse.org/v1/images/55842489-ede0-47cc-9a20-f93c4f40ec61/thumb/?format=json",
+    "by": "DVIDSHUB",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28650594@N03/5148658497"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1MBluA2veBnc72EZYN9Gq-0Run2wExEqfrbCSgBmEO6ILfXs8J-BxIoEuAts"
   }
  },
  "recent": [
@@ -20281,32 +20407,6 @@
    "sec2": []
   },
   {
-   "kw": "키움 히어로즈",
-   "news": [
-    {
-     "t": "55억원에 응원가까지…FA 시장 외면했던 키움, 김호령 간절히 원했",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01384166645680488&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6PSkaVb-GKwPmVnhyeX5liXEAM3ghQjXXqESsAm3Q289xUf42QFsgADu1vgk"
-    },
-    {
-     "t": "FA 김호령, KIA 떠나 키움 유니폼 입는다…4년 55억원 계약",
-     "u": "https://www.newsis.com/view/NISX20261220_0003916243",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTE2okyYnn6wNLkAdQyGbHARdHEqdyGFcsLzi8wD-lLsCgdUUaMlYFjOrr7ztE"
-    },
-    {
-     "t": "프로야구 키움, FA 외야수 김호령과 4년 총액 55억 원에 계약",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901339",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJMR_Lp_4uJpa5HmXRqr7iTEOWqxZ-zmecHqp6RC3PygsojS4FFfR9ercC0GY"
-    }
-   ],
-   "at": "2026-12-20 11:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "윤석화",
    "news": [
     {
@@ -20330,84 +20430,6 @@
    ],
    "at": "2026-12-20 12:01",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "아틀레티코 마드리드",
-   "news": [
-    {
-     "t": "[오피셜]초대박 '공식발표'! 아틀레티코 마드리드, '역대급 유관력' 이강인 덕분에 꽃길 걷는다…코파 델 레이 16강서 3부 팀과 격돌",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/19/MI3DOYZXMVTGEODCMVQWCZRYMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRp5p6AHEXa5XGaKjdbJchVaxdpW_Rnj49xDcIvmjPb8e8U4JZhZxlVML373ko"
-    },
-    {
-     "t": "\"이강인, 그리즈만 축구화나 닦을 수준\" 선 넘은 스페인의 모욕...그런데 마냥 흘려들을 수만은 없는 이유",
-     "u": "https://www.mt.co.kr/sports/2026/12/19/202612181923774681O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQirAOQIDvr_Pw89GIK3KCNyDfUfbtB6bA4VnUhZW-R4l-Lc9_MO3pxh3dcCGI"
-    },
-    {
-     "t": "‘충격!’ 이강인 ‘홈런’ 날린 후 선발 제외 위기···西 매체 “깜짝 선발 명단 변화 준비” 셀타 비고전 벤치...",
-     "u": "https://sports.khan.co.kr/article/202612200606003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNt2Wg9SYxTE7N3_Muj7mlXSCOUBnmGFINac0l-4n7UiC3GOUoHnTgGq5pwRE"
-    }
-   ],
-   "at": "2026-12-20 11:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "lg에너지솔루션",
-   "news": [
-    {
-     "t": "LG에너지솔루션, 폴란드 ESS 1GWh 돌파…공정률 80% 시운전 돌입",
-     "u": "https://www.g-enews.com/article/World/2026/12/2026122007165118702bd56fbc3c_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH5ilDo2ch8krs-tzx7QLNmEI6uBwNQ1c1hfpOxN642jegpA3Th0Yr-ryK4lA"
-    },
-    {
-     "t": "LG에너지솔루션, 日 이스즈 배터리 공급액 3806억원 공개",
-     "u": "http://www.inews24.com/view/2039107",
-     "s": "아이뉴스24",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgIayeyW1d4D41a_VRwnKAshDQEIdDR0s1L08D1f83GtlR02u3THFf9IgiuSI"
-    },
-    {
-     "t": "김동명 LG에너지솔루션 사장, 이스즈 배터리 계약 3806억 공개",
-     "u": "https://www.ceojhn.com/news/articleView.html?idxno=11649",
-     "s": "CEO저널",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLvVRiUfedXMtxRBETo7U6MKo9IVmvmFj86C2tZGnHQmPtxHp-gAmrkfArc3s"
-    }
-   ],
-   "at": "2026-12-20 11:31",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "김길리",
-   "news": [
-    {
-     "t": "최민정·김길리 나선 성남시청, 회장배 쇼트트랙 여자 계주 2위",
-     "u": "https://www.yna.co.kr/view/AKR20261219057800007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThtFpQsAdwSjPT8YJWUYSaZgWWAymbbdRZqC0K0-7WOXzKmCH0enOFB-xA0es"
-    },
-    {
-     "t": "고양시청·화성시청, 회장배 전국쇼트트랙대회 동반 우승",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044638",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAp_R7QWP75QQjG8G-5f3-b6YpTkh0MRJn93QC8jJsiXfsw-Sd_OJuG4b_HRM"
-    },
-    {
-     "t": "‘김길리 3000m 우승’ 회장배 쇼트트랙…최민정은 1000m 동메달·계주 은메달",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853398",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThqrYCoUnxyiCO7CNoI5fssUfQrBPm_82jqt4sOaDKHjJfB3xIqKtVh2INxjc"
-    }
-   ],
-   "at": "2026-12-20 11:31",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -29610,7 +29632,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrX3ReMGLKr2iw2FfBc3sQ4XJ4SwXnJK536idUYmwn4FahPTmcwCuZzj9TDSA"
     }
    ],
-   "at": "2026-12-23 11:31",
+   "at": "2026-12-23 11:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29636,33 +29658,33 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaB3DnOMfrmPmHeUZWKLX1M9YEn4QL26-rxT2mAL_AiD8Q_8-ixCH1ISwDX_k"
     }
    ],
-   "at": "2026-12-23 11:31",
-   "sec": "사회",
+   "at": "2026-12-23 11:46",
+   "sec": "정치",
    "sec2": []
   },
   {
    "kw": "청년미래적금",
    "news": [
     {
-     "t": "투자 상품 이해: 청년미래적금 2차 가입기간에는 신청자 68.8만명 가운데 41.4만명이 계좌를 열었습니다",
-     "u": "https://contents.premium.naver.com/investmentsight/investmentsightkr/contents/261216071925391qz",
-     "s": "네이버 프리미엄콘텐츠",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJqkJpQOhRwWyR5xkdfbxoUFTKO0NxN10QkNMm3yPijlJyS5KsguroKJXE50"
+     "t": "청년미래적금, 내년부터 모든 청년 가입…기여금도 더 준다 [2027 경제정책]",
+     "u": "https://biz.sbs.co.kr/article/20000354290",
+     "s": "SBS Biz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7r9huzvHanJ9OsUesYBzZOjCQJb2Sq2K9Ts_vTsg97jfCbI-lz55RXKBxQX8"
+    },
+    {
+     "t": "[2027 경제정책] 조선업 AI 전환에 1.4조 투입…제조업 혁신만이 살길",
+     "u": "https://www.newspim.com/news/view/20261221000949",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEFOXIHVoyQ4C8spRdrO6uOdyzo7RQXzopDErSHaItPWEGoUlmjhU6y3025HQ"
     },
     {
      "t": "[2027년 경제정책] 청년적금 소득 문턱 없애고 아이 자립자금에 年 120만원 보탠다",
      "u": "https://www.viva100.com/article/20261222500319",
      "s": "브릿지경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQXMToaaKgjWZlCWZzgAEAhnOJTerxiDYORvMEJB7MuSooixGhljhfSKB7jRA"
-    },
-    {
-     "t": "조선업 상생 1호 추진…아동기본수당 월20만원, 우리아이자립펀드 신설[2027 경제정책]",
-     "u": "https://view.asiae.co.kr/article/2026122208430304323",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYyO9zKkyGOp06cb4gVlJs0BKVSz4DGLiBIpdUEDfdaJZdzdtKwiNmdSliYjM"
     }
    ],
-   "at": "2026-12-23 11:31",
+   "at": "2026-12-23 11:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29713,7 +29735,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtze21Y0Hf-DKqiDdqA0eXxUmhlz2wmrbjcFAH0fV2Emz4cwB42GlS-8Kze4c"
     }
    ],
-   "at": "2026-12-23 11:31",
+   "at": "2026-12-23 11:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29739,20 +29761,244 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKJliMS16Cges-xCx_a_nyKDsNdd1LsflBI9yhzSb1FcALNDiifVk0s3yIcNk"
     }
    ],
-   "at": "2026-12-23 11:31",
+   "at": "2026-12-23 11:46",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "클린트 이스트우드",
+   "news": [
+    {
+     "t": "[속보]‘거장’ 클린트 이스트우드 별세…향년 96세",
+     "u": "https://www.khan.co.kr/article/202612231050011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEmy0fkLcs18hEbeMOF6CvKbb870SpbI4Eiwy44SJu-GGgjV3OJoByy8GanGY"
+    },
+    {
+     "t": "아카데미 감독상 2번이나 수상... ‘할리우드의 거인’ 클린트 이스트우드 별세",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/23/YQEGSPHTPZEUXB6JWBK4LUP2HQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSs-IK8ZrWJbKFOKZM-1AZttlrLro7lM27Oll7BPEDakuobrM8H44UlTYE4o8"
+    },
+    {
+     "t": "[속보] 배우 겸 감독 클린트 이스트우드 별세…향년 96세 [NYT]",
+     "u": "https://www.hankyung.com/article/2026122374077",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRvRo12ccH2IRDTmFmtevZtOLztaifI2CDHIUmh1YAWu9FwxCiAYKgOUDVV2g"
+    }
+   ],
+   "at": "2026-12-23 11:46",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "롯데리아",
+   "news": [
+    {
+     "t": "7년간 탈의실 불법 촬영‥'가족 관계'라 묵살?",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002225_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPxdvdc9731GmfB1bBfNAozoMSQDC7Da3bpY1QjxiAWtxDQ3e8H1W9M2lNgAw"
+    },
+    {
+     "t": "롯데리아, '7년 탈의실 몰카' 점포 전수조사…전국 매장 점검 나선다",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450806",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh0H2Zh5_gA6MnPMT4eZi-V0ON2GH-4hkxmo70nIq-OVosOa6RcsV-gJBJ40E"
+    },
+    {
+     "t": "알바생 탈의 장면 찍었는데…14년 함께한 점주가 봐줬나",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902174",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAQTweZUk4wqsxiUbF419dlCeBxA5XZq84Wg-UqwrPxBW7j2RQ_cF90Z8KHX0"
+    }
+   ],
+   "at": "2026-12-23 11:46",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "사관학교",
+   "news": [
+    {
+     "t": "사관학교 공청회서 잇단 통합 반대 목소리 “역사 훼손 말라”",
+     "u": "https://www.idomin.com/news/articleView.html?idxno=2022765",
+     "s": "경남도민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1MBluA2veBnc72EZYN9Gq-0Run2wExEqfrbCSgBmEO6ILfXs8J-BxIoEuAts"
+    },
+    {
+     "t": "미래 전쟁의 승패, 사관학교에서 시작된다! [기고]",
+     "u": "https://www.hankookilbo.com/news/article/A2026122113360005745",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4ujJTnlvKgLSu22mzT7MYUq0ZZpIWr2fCa9j708JWKtdwSzmI3CNXtnOH5IU"
+    },
+    {
+     "t": "국방위, 국군사관학교 설치 공청회 '국민의힘 불참'",
+     "u": "https://www.news1.kr/photos/8274344",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbtNluR02uwYzMWx_Rfu9C2IomQ0jQ_y70Jbpll81loruTcmS6xnGnd-zqzQ"
+    }
+   ],
+   "at": "2026-12-23 11:46",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "페어차일드",
+   "news": [
+    {
+     "t": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
+     "u": "https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMP7LJrlC-fcwwLGQSJYqayjjhqz69TDfPNISmUE9gjuRjJbt3AL8uYa-aBw"
+    },
+    {
+     "t": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입",
+     "u": "https://www.yna.co.kr/view/AKR20261223077600007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn32a0GUoomfvZLaKOhnYvPqOYDGouopwXw9ovUqCGjUb0uVxx-J7IH9wtQOQ"
+    },
+    {
+     "t": "20홈런 페라자도 결국 떠났다…한화의 마지막 퍼즐, 새 외국인 타자는 대체 누구?",
+     "u": "https://www.mt.co.kr/sports/2026/12/23/202612230958776205O",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN6uN2Ucw4NHoSz_uc-E2MwOhZVd1Mth3BIYla7-ommVOePKA4oqF1ztEwIg"
+    }
+   ],
+   "at": "2026-12-23 11:46",
+   "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {
   "signal2": "두번째 시그널"
  },
- "updated": "2026-12-23 11:31",
+ "updated": "2026-12-23 11:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "클린트 이스트우드",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[속보]‘거장’ 클린트 이스트우드 별세…향년 96세",
+     "u": "https://www.khan.co.kr/article/202612231050011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEmy0fkLcs18hEbeMOF6CvKbb870SpbI4Eiwy44SJu-GGgjV3OJoByy8GanGY"
+    },
+    {
+     "t": "아카데미 감독상 2번이나 수상... ‘할리우드의 거인’ 클린트 이스트우드 별세",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/23/YQEGSPHTPZEUXB6JWBK4LUP2HQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSs-IK8ZrWJbKFOKZM-1AZttlrLro7lM27Oll7BPEDakuobrM8H44UlTYE4o8"
+    },
+    {
+     "t": "[속보] 배우 겸 감독 클린트 이스트우드 별세…향년 96세 [NYT]",
+     "u": "https://www.hankyung.com/article/2026122374077",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRvRo12ccH2IRDTmFmtevZtOLztaifI2CDHIUmh1YAWu9FwxCiAYKgOUDVV2g"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "롯데리아",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "7년간 탈의실 불법 촬영‥'가족 관계'라 묵살?",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002225_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPxdvdc9731GmfB1bBfNAozoMSQDC7Da3bpY1QjxiAWtxDQ3e8H1W9M2lNgAw"
+    },
+    {
+     "t": "롯데리아, '7년 탈의실 몰카' 점포 전수조사…전국 매장 점검 나선다",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450806",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQh0H2Zh5_gA6MnPMT4eZi-V0ON2GH-4hkxmo70nIq-OVosOa6RcsV-gJBJ40E"
+    },
+    {
+     "t": "알바생 탈의 장면 찍었는데…14년 함께한 점주가 봐줬나",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902174",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAQTweZUk4wqsxiUbF419dlCeBxA5XZq84Wg-UqwrPxBW7j2RQ_cF90Z8KHX0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "사관학교",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "사관학교 공청회서 잇단 통합 반대 목소리 “역사 훼손 말라”",
+     "u": "https://www.idomin.com/news/articleView.html?idxno=2022765",
+     "s": "경남도민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1MBluA2veBnc72EZYN9Gq-0Run2wExEqfrbCSgBmEO6ILfXs8J-BxIoEuAts"
+    },
+    {
+     "t": "미래 전쟁의 승패, 사관학교에서 시작된다! [기고]",
+     "u": "https://www.hankookilbo.com/news/article/A2026122113360005745",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4ujJTnlvKgLSu22mzT7MYUq0ZZpIWr2fCa9j708JWKtdwSzmI3CNXtnOH5IU"
+    },
+    {
+     "t": "국방위, 국군사관학교 설치 공청회 '국민의힘 불참'",
+     "u": "https://www.news1.kr/photos/8274344",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpbtNluR02uwYzMWx_Rfu9C2IomQ0jQ_y70Jbpll81loruTcmS6xnGnd-zqzQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "페어차일드",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
+     "u": "https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMP7LJrlC-fcwwLGQSJYqayjjhqz69TDfPNISmUE9gjuRjJbt3AL8uYa-aBw"
+    },
+    {
+     "t": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입",
+     "u": "https://www.yna.co.kr/view/AKR20261223077600007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn32a0GUoomfvZLaKOhnYvPqOYDGouopwXw9ovUqCGjUb0uVxx-J7IH9wtQOQ"
+    },
+    {
+     "t": "20홈런 페라자도 결국 떠났다…한화의 마지막 퍼즐, 새 외국인 타자는 대체 누구?",
+     "u": "https://www.mt.co.kr/sports/2026/12/23/202612230958776205O",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEN6uN2Ucw4NHoSz_uc-E2MwOhZVd1Mth3BIYla7-ommVOePKA4oqF1ztEwIg"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
   {
    "kw": "원자력",
    "traffic": "500+",
@@ -29776,8 +30022,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQtze21Y0Hf-DKqiDdqA0eXxUmhlz2wmrbjcFAH0fV2Emz4cwB42GlS-8Kze4c"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": []
   },
@@ -29804,8 +30050,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKJliMS16Cges-xCx_a_nyKDsNdd1LsflBI9yhzSb1FcALNDiifVk0s3yIcNk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": []
   },
@@ -29833,8 +30079,36 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -4,
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "정동영",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "정동영 퇴임 하루만에…하나재단 홍보물서 사라진 '북향민'(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261222155051504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWw96fOu_aFqW_3eprM1Hrx3N1RXgMUuvdROOggVG5x2GZKVlF6a6YqfuLZRs"
+    },
+    {
+     "t": "남북하나재단, 한전산업개발과 탈북 위기가구 지원",
+     "u": "https://www.newspim.com/news/view/20261222001015",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5oSHUSHqMtO9b9eqO2SYXs1Nz1vaWseHfZMoDj2cAFHVsrnr8Ht3c1qQtsrw"
+    },
+    {
+     "t": "정동영 퇴임하자 ‘북향민’도 퇴장?…하루 만에 사라진 이름",
+     "u": "https://www.mk.co.kr/news/politics/12240708",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaB3DnOMfrmPmHeUZWKLX1M9YEn4QL26-rxT2mAL_AiD8Q_8-ixCH1ISwDX_k"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
    "sec2": []
   },
   {
@@ -29842,117 +30116,32 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "투자 상품 이해: 청년미래적금 2차 가입기간에는 신청자 68.8만명 가운데 41.4만명이 계좌를 열었습니다",
-     "u": "https://contents.premium.naver.com/investmentsight/investmentsightkr/contents/261216071925391qz",
-     "s": "네이버 프리미엄콘텐츠",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfJqkJpQOhRwWyR5xkdfbxoUFTKO0NxN10QkNMm3yPijlJyS5KsguroKJXE50"
+     "t": "청년미래적금, 내년부터 모든 청년 가입…기여금도 더 준다 [2027 경제정책]",
+     "u": "https://biz.sbs.co.kr/article/20000354290",
+     "s": "SBS Biz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7r9huzvHanJ9OsUesYBzZOjCQJb2Sq2K9Ts_vTsg97jfCbI-lz55RXKBxQX8"
+    },
+    {
+     "t": "[2027 경제정책] 조선업 AI 전환에 1.4조 투입…제조업 혁신만이 살길",
+     "u": "https://www.newspim.com/news/view/20261221000949",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEFOXIHVoyQ4C8spRdrO6uOdyzo7RQXzopDErSHaItPWEGoUlmjhU6y3025HQ"
     },
     {
      "t": "[2027년 경제정책] 청년적금 소득 문턱 없애고 아이 자립자금에 年 120만원 보탠다",
      "u": "https://www.viva100.com/article/20261222500319",
      "s": "브릿지경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQXMToaaKgjWZlCWZzgAEAhnOJTerxiDYORvMEJB7MuSooixGhljhfSKB7jRA"
-    },
-    {
-     "t": "조선업 상생 1호 추진…아동기본수당 월20만원, 우리아이자립펀드 신설[2027 경제정책]",
-     "u": "https://view.asiae.co.kr/article/2026122208430304323",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYyO9zKkyGOp06cb4gVlJs0BKVSz4DGLiBIpdUEDfdaJZdzdtKwiNmdSliYjM"
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -5,
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "케이크",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "세븐일레븐, 1~2인 가구 겨냥 소용량 크리스마스 케이크 판매 실시",
-     "u": "https://www.etnews.com/20261223000059",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1vn7AM0vM80YXz2B9My3nlFWEtP0ZVRQUgquZ23s_ZVc_aRBEWsoZr51Dt74"
-    },
-    {
-     "t": "만년설 딸기로 쌓은 트리… 달콤한 연말 보내요",
-     "u": "https://www.chosun.com/special/special_section/2026/12/23/2QJ7ZAW2MJF67L3JF7UA5UR6HQ/",
-     "s": "조선일보"
-    },
-    {
-     "t": "‘1만원 미만 vs 11만원대’… 성탄절 케이크도 양극화",
-     "u": "https://www.donga.com/news/Economy/article/all/20261221/135241628/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWbxNnrlooG_X627YwemiYziLlCd_-iymfZtsSDq1WEays9NkIkn_nLiO7lVc"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "계약직",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "공공기관 무기계약직 ‘복지3종’ 총인건비서 빠진다",
-     "u": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377",
-     "s": "매일노동뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzCvhFZG18PxJod7shrMtGjjt5WRPPsrrcTHKG4vcSNl_yJewPHIW-p5KR2CY"
-    },
-    {
-     "t": "내년부터 공공기관 경영평가 때 `지방이전 노력` 들여다본다",
-     "u": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.99099007656&kid=0200",
-     "s": "국제신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmIGDzvcDark4U8OxZy6y61RQSILQff2WaW_ZcSI6uRQxq0MNu4Q5uA3LOxGg"
-    },
-    {
-     "t": "내년 공공기관 총인건비 3.9%↑…통폐합 직원 최대 480만원 수당",
-     "u": "https://www.yna.co.kr/view/AKR20261223040000002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsX3q7nLbNDydjS1keOgy_6scX1Gzr8Sa3TFCFP9nhjq5LCEl2Pi8jmScw8-g"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "성리",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "아이돌에서 '무명전설' 정상까지…성리, 팡스타에 '새 둥지'",
-     "u": "https://www.etnews.com/20261222000401",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSr6EsI44jADBelCoTvv8XztB6RKV4cZaphHIrUJmLOFkyOJaI708bZOPOR-RA"
-    },
-    {
-     "t": "아이돌에서 트로트 왕좌까지…성리, 팡스타엔터와 손잡았다",
-     "u": "https://www.mk.co.kr/news/hot-issues/12240438",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8qOoPRilvac-z7ex78t81AsxzM1PsR5ex_mA8QRXbK0e4AhkthaT5IlzIxkI"
-    },
-    {
-     "t": "성리, 팡스타엔터테인먼트와 전속계약 체결",
-     "u": "https://www.newsis.com/view/NISX20261222_0003919777",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjuPZi5y7uO98ao2iqwXbwR5hQxnFSnHwRzyZeR4WBG4GHD7A5hhDjR3SYFj4"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "연예",
    "sec2": []
   },
   {
    "kw": "히샬리송",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
@@ -29974,64 +30163,9 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "앤 트로픽",
-   "traffic": "",
-   "news": [
-    {
-     "t": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
-     "u": "https://news.hada.io/article/anthropic-kicking-away-the-ladder",
-     "s": "GeekNews",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScGNpE0eV2MhJzqStrCESVBI1hZ37mI6uQORRRJ_2PMTxGiqPeB85yLi86Bj4"
-    },
-    {
-     "t": "\"앤트로픽 안전 시스템, 에이전트의 이탈 탐지 불충분\"",
-     "u": "https://www.yna.co.kr/view/AKR20261223033700009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDINO9_o_bjNVLO6nJPcWPvAiCHLAwOLfXOLxz3vwRfmo93WGshavnRpRlP6M"
-    },
-    {
-     "t": "AI 일탈 사고 친 오픈AI, 다음날 치명적 등급 AI ‘에이다’ 공개",
-     "u": "https://www.donga.com/news/It/article/all/20261222/135245200/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2p17sB_i6G2X20sq8Gl3pZphktjBip-nJLmMDm9pgZnNx3GS7nMtGJmPiIbs"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "IT",
-   "sec2": []
-  },
-  {
-   "kw": "엠디에스코리아",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[특징주] 엠디에스코리아, 코스닥 입성 첫날 공모가 두 배 웃돌아",
-     "u": "https://edata.ekn.kr/article/view/ekn202612230003",
-     "s": "기후에너지데이터뱅크",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRlQhVm8qGMSIJegz_K7X4WiMDUC5q0uBkW620V_ecUqZBEZhQHBSTeDbK3KSs"
-    },
-    {
-     "t": "‘샐러드미인’ 엠디에스코리아, 상장 데뷔전 100%대 불기둥 [이런국장 저런주식]",
-     "u": "https://www.sedaily.com/article/20130074",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgV3aVZc8ec0JgH7Y8YQP56C5fsUaWa9QUwlyFDBw4FiwDu6OwqOVtDOjdUA"
-    },
-    {
-     "t": "제논, 코스닥 신규 상장…24일 거래 개시",
-     "u": "https://stock.mk.co.kr/news/view/1222137",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScLwSwvs5F4q09sNoWmGQnR6fMOnHGzQ6-Q6vDNRRraC-7g_mq1eWOLSFfTN0"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "경제"
   }
  ]
 }
