@@ -727,7 +727,7 @@
   {
    "kw": "택시",
    "first": "07:17",
-   "last": "08:16",
+   "last": "08:32",
    "best": 1,
    "news": [
     {
@@ -815,7 +815,7 @@
   {
    "kw": "신인감독 김연경 2",
    "first": "07:46",
-   "last": "08:16",
+   "last": "08:32",
    "best": 1,
    "news": [
     {
@@ -843,7 +843,7 @@
   {
    "kw": "현대카드",
    "first": "07:46",
-   "last": "08:16",
+   "last": "08:32",
    "best": 2,
    "news": [
     {
@@ -873,7 +873,7 @@
   {
    "kw": "전기 자동차",
    "first": "07:46",
-   "last": "08:16",
+   "last": "08:32",
    "best": 3,
    "news": [
     {
@@ -903,7 +903,7 @@
   {
    "kw": "수익률",
    "first": "07:46",
-   "last": "08:16",
+   "last": "08:32",
    "best": 4,
    "news": [
     {
@@ -931,7 +931,7 @@
   {
    "kw": "전환사채",
    "first": "08:01",
-   "last": "08:16",
+   "last": "08:32",
    "best": 1,
    "news": [
     {
@@ -959,7 +959,7 @@
   {
    "kw": "청년",
    "first": "08:01",
-   "last": "08:16",
+   "last": "08:32",
    "best": 4,
    "news": [
     {
@@ -987,7 +987,7 @@
   {
    "kw": "나스닥 100",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:32",
    "best": 1,
    "news": [
     {
@@ -18516,35 +18516,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=192530532"
    }
   },
-  "청년": {
-   "why": "순천시가 청년정책을 도시 성장전략으로 삼아 청년특별시 구상을 본격화했대요.",
-   "topic": "순천시 청년특별시 구상 본격화",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "city hall building"
-   },
-   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500993.jpg?v=20261224080156",
-   "imgs": "브릿지경제",
-   "imgu": "https://www.viva100.com/article/20261223501000",
-   "story": "순천시가 청년정책을 도시의 지속가능한 성장을 좌우할 핵심 전략으로 설정하고 청년특별시 구상에 나섰대요. 지난 22일 시청 대회의실에서 직원 200여 명이 참석한 가운데 청년정책 특별교육도 진행했어요. 지방소멸 위기에 대응해 청년이 살고 싶은 도시 조성을 위한 정책 기반을 강화할 예정이래요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
-    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
-    "by": "TheCatalyst31",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRcD2MkW2rcH0t97mUYa20ET6lOBZj0jKiNx4H-eegMmfItoqw4fYj37XNVPI"
-  },
   "택시": {
    "why": "현대차와 정의선 회장이 로봇과 자율주행 등 미래사업 전략을 준비하고 있대요.",
    "topic": "현대차 자율주행 미래전략",
@@ -18605,29 +18576,63 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnRGEb4pHc9u-cGIyjp3wGsfIV-Mwg8Sz5ocWmeCr05YejPKMiJithnFE0vPM"
   },
-  "현대카드": {
-   "why": "정태영 부회장이 해킹 2주 만에 직접 사과했대요.",
-   "topic": "현대카드 해킹 사고 사과",
+  "나스닥 100": {
+   "why": "나스닥 100지수 개편을 맞아 주목할 점들이 전해졌대요.",
+   "topic": "나스닥 100지수 개편",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "credit card cyber security"
+    "q": "nasdaq stock market chart"
    },
-   "img": "https://img6.yna.co.kr/photo/cms/2021/04/13/17/PCM20210413000017002_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222119400002",
-   "story": "정태영 현대카드 부회장이 가맹점주 개인정보 약 80만 건이 유출된 해킹 사고와 관련해 2주 만에 직접 사과했어요. 정 부회장은 자신의 사회관계망서비스를 통해 고개를 숙이고 재발 방지를 위한 정보보호 체계 전면 재정비를 약속했어요.",
+   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450096_364263_353_v150.jpg",
+   "imgs": "연합인포맥스",
+   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450096",
+   "story": "나스닥 100지수 개편을 맞아 주목할 점들이 전해졌대요. 인공지능 기업 앤트로픽이 나스닥100 지수 편입 이후 주가 등락을 거듭했어요. 뉴욕증시는 물가 상승 우려 속에서도 기술주 중심의 강세를 보였대요.",
    "sd": "2026-12-24",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
+   "fi": {
+    "u": "https://live.staticflickr.com/8260/28915010471_0ecbf0428a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/609ad72c-0fa8-4a3c-bbe1-1cde9d5bcadd/thumb/?format=json",
+    "by": "investmentzen",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/144551102@N07/28915010471"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfA_EwegBSIeiPks1swazYPd6WE7tnazMpwOsKHx3YfFotqE-o8Mesi7sLYpI"
+  },
+  "청년": {
+   "why": "순천시가 청년정책을 도시 성장전략으로 삼아 청년특별시 구상을 본격화했대요.",
+   "topic": "순천시 청년특별시 구상 본격화",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/23/.cache/512/20261223500993.jpg?v=20261224080156",
+   "imgs": "브릿지경제",
+   "imgu": "https://www.viva100.com/article/20261223501000",
+   "story": "순천시가 청년정책을 도시의 지속가능한 성장을 좌우할 핵심 전략으로 설정하고 청년특별시 구상에 나섰대요. 지난 22일 시청 대회의실에서 직원 200여 명이 참석한 가운데 청년정책 특별교육도 진행했어요. 지방소멸 위기에 대응해 청년이 살고 싶은 도시 조성을 위한 정책 기반을 강화할 예정이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRcD2MkW2rcH0t97mUYa20ET6lOBZj0jKiNx4H-eegMmfItoqw4fYj37XNVPI"
   },
   "전기 자동차": {
    "why": "토요타가 내년에 전고체 배터리를 탑재한 전기차를 공개한대요.",
@@ -18653,27 +18658,29 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
   },
-  "수익률": {
-   "why": "잦은 매매를 한 투자자들이 고수익 투자자보다 수익률이 크게 낮았대요.",
-   "topic": "주식 단타 매매 수익률 저조",
+  "현대카드": {
+   "why": "정태영 부회장이 해킹 2주 만에 직접 사과했대요.",
+   "topic": "현대카드 해킹 사고 사과",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
-   "sec2": [],
+   "sec2": [
+    "IT"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "stock market chart failure"
+    "q": "credit card cyber security"
    },
-   "img": "https://wimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.6b08dee33ebb4c289fda0b3dbeb76bc1_P1.png",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1223093",
-   "story": "토스증권 개인투자자 보고서에 따르면 주식을 자주 사고판 투자자들이 회전율이 낮은 투자자보다 수익률이 크게 낮았대요. 최근 3년간 꾸준히 높은 수익률을 기록한 투자자들은 매매 빈도가 낮았다고 해요.",
+   "img": "https://img6.yna.co.kr/photo/cms/2021/04/13/17/PCM20210413000017002_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222119400002",
+   "story": "정태영 현대카드 부회장이 가맹점주 개인정보 약 80만 건이 유출된 해킹 사고와 관련해 2주 만에 직접 사과했어요. 정 부회장은 자신의 사회관계망서비스를 통해 고개를 숙이고 재발 방지를 위한 정보보호 체계 전면 재정비를 약속했어요.",
    "sd": "2026-12-24",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRl2o6xeKrY87jD4qD5rriQElbyDGaOYYwyxGpr5ZndvDPTnTxr_wLHigPxzg"
   },
   "신인감독 김연경 2": {
    "why": "신인감독 김연경의 원더독스가 수퍼스와 시즌2 마지막 직관 맞대결을 펼쳤대요.",
@@ -18704,9 +18711,9 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFDsoFyTpKSOuwhFLbiBEPSc3UhAMQA0VdayOpr9QvHraX8987-H-EtEnmH1E"
   },
-  "나스닥 100": {
-   "why": "나스닥 100지수 개편을 맞아 주목할 점들이 전해졌대요.",
-   "topic": "나스닥 100지수 개편",
+  "수익률": {
+   "why": "잦은 매매를 한 투자자들이 고수익 투자자보다 수익률이 크게 낮았대요.",
+   "topic": "주식 단타 매매 수익률 저조",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18715,23 +18722,16 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "nasdaq stock market chart"
+    "q": "stock market chart failure"
    },
-   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450096_364263_353_v150.jpg",
-   "imgs": "연합인포맥스",
-   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450096",
-   "story": "나스닥 100지수 개편을 맞아 주목할 점들이 전해졌대요. 인공지능 기업 앤트로픽이 나스닥100 지수 편입 이후 주가 등락을 거듭했어요. 뉴욕증시는 물가 상승 우려 속에서도 기술주 중심의 강세를 보였대요.",
+   "img": "https://wimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261223.6b08dee33ebb4c289fda0b3dbeb76bc1_P1.png",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1223093",
+   "story": "토스증권 개인투자자 보고서에 따르면 주식을 자주 사고판 투자자들이 회전율이 낮은 투자자보다 수익률이 크게 낮았대요. 최근 3년간 꾸준히 높은 수익률을 기록한 투자자들은 매매 빈도가 낮았다고 해요.",
    "sd": "2026-12-24",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8260/28915010471_0ecbf0428a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/609ad72c-0fa8-4a3c-bbe1-1cde9d5bcadd/thumb/?format=json",
-    "by": "investmentzen",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/144551102@N07/28915010471"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfA_EwegBSIeiPks1swazYPd6WE7tnazMpwOsKHx3YfFotqE-o8Mesi7sLYpI"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShgN2qVVBnCq3qOehJJjrlpKLeTKY60ytf8TEdNXTaeoUz17AO8a37uFQeo4A"
   }
  },
  "recent": [
@@ -19401,140 +19401,6 @@
    "sec2": []
   },
   {
-   "kw": "삼성e&a",
-   "news": [
-    {
-     "t": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
-     "u": "https://www.hankyung.com/article/2026122010427",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRhv5eSaCKY-AuQD2_0aJFjLuvF4oTYeU6Hm-StIStR3VkaUhi_XF4DKEx03g"
-    },
-    {
-     "t": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
-     "u": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi-xrQ0egpdADASOqW80nV4cenIU491i0y3SUjiiQnI_yn9RH22PbyI4wMcpg"
-    },
-    {
-     "t": "\"삼성E&A, 그룹사 발주에 내년 매출 13조 추정\" 유안타證",
-     "u": "https://www.fnnews.com/news/202612201435109724",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUT9I67IZw8HJXdOuWdVDovhIQzTOkskdIshHLhtY2NIl3cgdXmFmNDml8Sl8"
-    }
-   ],
-   "at": "2026-12-21 08:16",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "유해란",
-   "news": [
-    {
-     "t": "희비 교차한 여자골프 윤이나·유해란·고진영 [LPGA]",
-     "u": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022906",
-     "s": "골프한국",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTIHzo31D6aZg_1pPkn4zC05l7deF4MZ6m9byENwtm6KzkXU6NpW0gMLrJt_Q"
-    },
-    {
-     "t": "요동친 女골프 ‘세계 톱100’ 일본 24명, 미국 12명 두 배…그래도 20년 지킨 1위 한국 ‘톱100 30명’ [오태식의 골프이야기]",
-     "u": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47100",
-     "s": "골프다이제스트코리아",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_HFnj3pA6DgaSn7R4moSPEUaaKeXi8wBNnKi7YykjYt6V1eicHYopq20wrfQ"
-    },
-    {
-     "t": "[롤렉스 랭킹-12월 15일] 여자골프 세계랭킹 톱10",
-     "u": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82455",
-     "s": "골프타임즈",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7NBYkJPAJFc3YMiKNKH71KBbk0s0mf6bXsZtn6lH1jPq_W1M7dyjprhmA6q0"
-    }
-   ],
-   "at": "2026-12-21 08:16",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "치어리더",
-   "news": [
-    {
-     "t": "야구선수·치어리더 커플 탄생…SSG 정동윤, 강지은과 열애",
-     "u": "https://www.newsis.com/view/NISX20261219_0003916023",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYdW0-HBzIOiefxiLkAv7m67QmJf8ED95vhKPmjLfK4iqg8f5HcJMrnz1D3_8"
-    },
-    {
-     "t": "SSG 정동윤, 치어리더 강지은과 열애…나란히 '스킨십 사진' 올렸다",
-     "u": "https://www.news1.kr/entertain/celebrity-topic/6392757",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUO6v267Zhah6XGAF5IrM7Q3NtCiWoRiKyKzmpsgNLPkPokvnIeXidWX0sLvE"
-    },
-    {
-     "t": "발표 대신 사진 한 장…강지은, SSG 투수 정동윤과 열애",
-     "u": "https://www.mk.co.kr/news/entertain/12238417",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2nUshghZuWuaJnxsUy9dVRd9Ckuq8JEZ3ZiVAIKrWF-4CZWO3r1LJUjVcu6Y"
-    }
-   ],
-   "at": "2026-12-21 08:31",
-   "sec": "스포츠",
-   "sec2": [
-    "연예"
-   ]
-  },
-  {
-   "kw": "유튜버",
-   "news": [
-    {
-     "t": "게임 펀딩으로 5,000만 엔 모은 日 유튜버, 개발 중단",
-     "u": "https://www.gamemeca.com/view.php?gid=1786032",
-     "s": "게임메카",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9Oxz5YHw8PNHoXMCIBm93ik35KLQ0iN2EBMoVmT6Rje1tB0_cX7Q5UPANJNQ"
-    },
-    {
-     "t": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
-     "u": "https://www.yna.co.kr/view/AKR20261219038900004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkBk3DXefFNndpiORkKDU-MikhO6BHS3FavQzGtv4Fl4dpeZZVCs_zNjuhO4o"
-    },
-    {
-     "t": "조희대 대법원장 탄핵 찬반 집회 대학가 확산…외부 정치세력 개입 우려",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3787700",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhWZB5IjEsgASge8G7nH0bFUnGO1fr9gTphF6aQvEJ02Ro6ekWQA1IvihgpoM"
-    }
-   ],
-   "at": "2026-12-21 08:16",
-   "sec": "IT",
-   "sec2": []
-  },
-  {
-   "kw": "이자",
-   "news": [
-    {
-     "t": "새해 은행 대출 숨통 트일 듯…한도 재설정",
-     "u": "https://www.yna.co.kr/view/MYH20261220004100038",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmAEeX5p_XcoIEH149k0CRietB4Xarkct7vsv4HcXIq88HRDLCPgCi2vmSPYE"
-    },
-    {
-     "t": "[목멱칼럼]대출을 묶었더니 이자가 뛰었다",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01105366645680816&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb4jM3tmFsY7HS_FYQLAgkg4WrzewdXQtWGo7wdZdUvVb_0D261Fof9jKAnL0"
-    },
-    {
-     "t": "새해 대출 한도 다시 받는 은행들…대출 숨통 트이나",
-     "u": "https://www.newsis.com/view/NISX20261220_0003916445",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt51XeY-Cv4R677OvW2yL9eIAoNnCeVqC5NjPfaHLjPFf9GRSETv2fORe2tBg"
-    }
-   ],
-   "at": "2026-12-21 08:16",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "뇌물",
    "news": [
     {
@@ -19669,32 +19535,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "최홍림",
-   "news": [
-    {
-     "t": "주식으로 수억 날린 최홍림, 여자 문제까지…아내 \"이혼 원해\"",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/20/2026122017412898178",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTstUeMtoM4dMuDZlumGOC9hhYNPoblOWxpF6LIe5m6YeDXP6r2bhnA0FqQDMo"
-    },
-    {
-     "t": "최홍림 아내 도경민, “80억 빚도 참았는데 300만원에 이혼 결심” ('동치미')",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MRQWMMBWGYYGEYJXMFRTAYJYHE/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1u1mY4yG_gJnWFXr7PSabCpjK1zHONgPPGTkGI-A73RyuyayRAfGQeApaxI8"
-    },
-    {
-     "t": "“새벽에 유부녀 지인과 통화” 유명 개그맨 아내, 결국 이혼 변호사 찾았다",
-     "u": "https://www.seoul.co.kr/news/entertainment/starinterN/2026/12/20/20261220500009",
-     "s": "서울신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHaAD3JJsNm-8aLjqLjNqM8KXOiTpaCtQtGhJthL2sFLoB6X86EBv-hjZzBxc"
-    }
-   ],
-   "at": "2026-12-21 08:31",
-   "sec": "연예",
-   "sec2": []
   },
   {
    "kw": "자영업",
@@ -20594,7 +20434,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTojX3tKM4PlM7kcxOuf25axN2b10DCPqG-ZqK0f1tLjXoOFu8RhDFofxewzxE"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "스포츠",
    "sec2": []
   },
@@ -25859,7 +25699,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU8FJBFSO0ycsUPMZd4P_lCEYiyg_LPO1hpqY-yUDyJyyj6eXCSsdm48NvEa8"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "경제",
    "sec2": []
   },
@@ -28782,7 +28622,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4xEoyAAu-tHae3_cjIsspWeT-dzucDKnJPYS4h_-Rd2QLyzHPt_Ba3u0yZPo"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28864,7 +28704,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHdvEX7r9-Z8djbsC6P4i-rSjVxiZR_2R_SA_bCkAuJ8kSdVR95JtAKldKJEU"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28892,7 +28732,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMlb29sOdWN2-0p-_8xGJiGSfFdiN2ecf9h9jqPpuTEAops8tKsDS3N0iODyU"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28920,7 +28760,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnHxO3kGYu1FXobUD-GxGNlpMszvaiRoER_eq9FskHlWunKEcIvegpwdHlqh4"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "경제",
    "sec2": []
   },
@@ -28946,7 +28786,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROC6U_F7f_8R0faPRZiuY2QewEjlvsLTgYItCudHDZ3Uv0ztRlJ_NqLi9VeYM"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "경제",
    "sec2": []
   },
@@ -28972,13 +28812,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlMey32iQlRVW5Z7w3uTbBXACULWyFUg3sMtAtx7JEWfPAt2ES-ZFLAHNz4wA"
     }
    ],
-   "at": "2026-12-24 08:16",
+   "at": "2026-12-24 08:32",
    "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-24 08:16",
+ "updated": "2026-12-24 08:32",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28986,7 +28826,7 @@
  "items": [
   {
    "kw": "나스닥 100",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "제프리스, 앤트로픽 '최선호주' 재확인…주가 10%↑",
@@ -29007,7 +28847,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU8FJBFSO0ycsUPMZd4P_lCEYiyg_LPO1hpqY-yUDyJyyj6eXCSsdm48NvEa8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -29035,7 +28875,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROC6U_F7f_8R0faPRZiuY2QewEjlvsLTgYItCudHDZ3Uv0ztRlJ_NqLi9VeYM"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -29063,8 +28903,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTojX3tKM4PlM7kcxOuf25axN2b10DCPqG-ZqK0f1tLjXoOFu8RhDFofxewzxE"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29091,8 +28931,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHdvEX7r9-Z8djbsC6P4i-rSjVxiZR_2R_SA_bCkAuJ8kSdVR95JtAKldKJEU"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29121,14 +28961,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlMey32iQlRVW5Z7w3uTbBXACULWyFUg3sMtAtx7JEWfPAt2ES-ZFLAHNz4wA"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "전기 자동차",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "EVAR(에바), 젠트로피·JR배터리시스템과 'BSS 기반 전기차 긴급출동 이동식 충전' MOU 체결",
@@ -29149,8 +28989,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMlb29sOdWN2-0p-_8xGJiGSfFdiN2ecf9h9jqPpuTEAops8tKsDS3N0iODyU"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29179,8 +29019,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnHxO3kGYu1FXobUD-GxGNlpMszvaiRoER_eq9FskHlWunKEcIvegpwdHlqh4"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -29207,8 +29047,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4xEoyAAu-tHae3_cjIsspWeT-dzucDKnJPYS4h_-Rd2QLyzHPt_Ba3u0yZPo"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29237,8 +29077,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_1WknDxy5bmUcLfZEsi5LhcuPNrM9NW9ELlAxdiu2vf4eUbd2ZbPLn5ng254"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -29267,8 +29107,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVCM-_midV3Ce5KRkw3t5nz_NNaMkG8GRJd3pFwG1RnT1ef1T0_Xxp8B-AUlQ"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   }
