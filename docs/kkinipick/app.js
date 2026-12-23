@@ -8,7 +8,8 @@ const player = (r, auto) => EMBED
   : `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener">▶ 유튜브에서 영상 보기</a><p class="sub" style="margin:6px 0 0;text-align:center">시험 페이지에서는 영상을 화면 안에 띄울 수 없어요.</p>`;
 const thumb = r => EMBED ? `<img class="th" src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/mqdefault.jpg" alt="" loading="lazy">` : '';
 // 사진을 못 불러오면(시험 페이지 포함) 뒤에 깔린 첫 글자가 보인다
-const photo = (id, letter, key) => `<span class="tile" style="background:${tint(key)}">${esc(letter)}${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg" alt="" loading="lazy">` : ''}</span>`;
+// img: '영상id/mq2' 처럼 고른 사진. 아직 안 골랐으면 그 영상 썸네일, 맞는 게 없으면('') 글자 칸
+const photo = (id, letter, key, img = `${id}/mqdefault`) => `<span class="tile" style="background:${tint(key)}">${esc(letter)}${EMBED && img ? `<img src="https://i.ytimg.com/vi/${img.split('/').map(encodeURIComponent).join('/')}.jpg" alt="" loading="lazy">` : ''}</span>`;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* ---------- 재료 이름 맞추기 ---------- */
@@ -58,9 +59,10 @@ function addItem(name, qty, date) {
 }
 
 /* ---------- 데이터 ---------- */
-let DISH = [], byId = {}, VOCAB = [];
+let DISH = [], byId = {}, VOCAB = [], PICK = {};
 async function load() {
   const rows = await (await fetch('data.json')).json();
+  try { PICK = await (await fetch('photos.json', { cache: 'no-cache' })).json(); } catch (e) {}
   const count = {};
   DISH = rows.map(d => ({ name: d.m, upd: d.u, rs: d.r.map(r => {
     const o = { id: r.id, title: r.t, ch: r.ch, views: r.v, likes: r.l, steps: r.s, serv: r.p, sv: r.sv, chef: r.c, dish: d.m,
@@ -106,7 +108,7 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.top, f.d.name[0], f.d.name)}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}</span>${missText(f.m)}</span></button>`;
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.top, f.d.name[0], f.d.name, PICK[f.d.name])}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}</span>${missText(f.m)}</span></button>`;
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.id, r.ch[0], r.dish)}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${showDish ? esc(r.dish) + ' · ' : ''}조회 ${man(r.views)} · 재료 ${r.ing.length}개 · ${r.steps.length ? r.steps.length + '단계' : '순서 준비 중'}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
 /* ---------- 화면 ---------- */

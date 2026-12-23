@@ -1,0 +1,39 @@
+name: 끼니픽 요리 사진 고르기
+
+on:
+  schedule:
+    - cron: "40 12 * * *"   # 매일 21:40 (한국) — 레시피 수집 뒤
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [recipe/pick_photo.py]
+permissions:
+  contents: write
+
+concurrency:
+  group: recipe-photo
+  cancel-in-progress: false
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: 사진 고르기
+        run: python recipe/pick_photo.py
+        env:
+          RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
+      - name: 저장
+        if: always()
+        run: |
+          git config user.name "recipe-bot"
+          git config user.email "recipe-bot@users.noreply.github.com"
+          git add docs/kkinipick/photos.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "끼니픽 요리 사진 $(TZ=Asia/Seoul date +%m/%d)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
