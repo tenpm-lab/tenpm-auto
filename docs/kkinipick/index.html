@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>끼니픽</title>
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="touch.png">
+<meta property="og:title" content="끼니픽 · 오늘 뭐 먹지?">
+<meta property="og:description" content="냉장고 재료로 되는 요리와 레시피 랭킹">
+<meta property="og:image" content="https://tenpm-lab.github.io/tenpm-auto/kkinipick/og.jpg">
 <meta name="robots" content="noindex, nofollow">
 <meta name="claude:search" content="냉장고 재료로 만들 수 있는 요리를 골라 주는 끼니픽. 장본 내역 캡처나 영수증 사진을 올리면 식재료를 읽어 냉장고에 담고, 유튜브 레시피를 비교해 저장·평가하고 단계별 타이머로 요리한다. 크림색 바탕에 토마토색 버튼의 폰 화면형 레시피 앱.">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -22,7 +27,9 @@ h2{font-size:17px;font-weight:800;margin:0}
 .sub{color:var(--sub);font-size:13px}
 .top{display:flex;align-items:center;gap:4px;padding:12px 8px 0;min-height:56px}
 .ib{width:44px;height:44px;flex:none;border:0;background:none;display:flex;align-items:center;justify-content:center;font-size:22px}
-.logo{font-size:22px;font-weight:800;color:var(--red);padding:20px 20px 0}
+.logo{display:flex;align-items:center;gap:8px;width:max-content;min-height:44px;border:0;background:none;font-size:22px;font-weight:800;color:var(--red);padding:0 20px;margin-top:12px}
+.logo img{width:32px;height:32px}
+.top .logo{margin:0;padding:0 12px;font-size:17px;gap:6px}.top .logo img{width:26px;height:26px}
 .sec{padding:22px 20px 0}
 .sh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:10px}
 .box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 16px}
@@ -35,7 +42,8 @@ h2{font-size:17px;font-weight:800;margin:0}
 .cta:disabled{opacity:.45;cursor:default}
 .line{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:48px;border-radius:24px;border:1.5px solid var(--ink);background:none;font-weight:700;font-size:14px;text-decoration:none;color:var(--ink);padding:6px 14px}
 .row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px 10px 10px;margin-bottom:10px}
-.tile{width:56px;height:56px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#7A3A2A}
+.tile{position:relative;overflow:hidden;width:72px;height:72px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;color:#7A3A2A}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .grow{flex:1;min-width:0;display:block}
 .t1{display:block;font-weight:700;overflow-wrap:anywhere}
 .t2{display:block;font-size:13px;color:var(--sub)}

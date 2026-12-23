@@ -7,6 +7,8 @@ const player = (r, auto) => EMBED
   ? `<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(r.id)}?playsinline=1&rel=0${auto ? '&autoplay=1&mute=1' : ''}" title="${esc(r.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`
   : `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener">▶ 유튜브에서 영상 보기</a><p class="sub" style="margin:6px 0 0;text-align:center">시험 페이지에서는 영상을 화면 안에 띄울 수 없어요.</p>`;
 const thumb = r => EMBED ? `<img class="th" src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/mqdefault.jpg" alt="" loading="lazy">` : '';
+// 사진을 못 불러오면(시험 페이지 포함) 뒤에 깔린 첫 글자가 보인다
+const photo = (id, letter, key) => `<span class="tile" style="background:${tint(key)}">${esc(letter)}${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/mqdefault.jpg" alt="" loading="lazy">` : ''}</span>`;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 /* ---------- 재료 이름 맞추기 ---------- */
@@ -67,7 +69,7 @@ async function load() {
     byId[o.id] = o; return o;
   }) }));
   VOCAB = Object.keys(count).sort((a, b) => count[b] - count[a]);
-  DISH.forEach(d => d.pop = Math.max(...d.rs.map(r => r.views)));
+  DISH.forEach(d => { const best = d.rs.reduce((a, r) => r.views > a.views ? r : a); d.pop = best.views; d.top = best.id; });
 }
 
 /* ---------- 맞춰보기 ---------- */
@@ -91,18 +93,36 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}"><span class="tile" style="background:${tint(f.d.name)}">${esc(f.d.name[0])}</span><span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}</span>${missText(f.m)}</span></button>`;
-const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}"><span class="tile" style="background:${tint(r.dish)}">${esc(r.ch[0])}</span><span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${showDish ? esc(r.dish) + ' · ' : ''}조회 ${man(r.views)} · 재료 ${r.ing.length}개 · ${r.steps.length ? r.steps.length + '단계' : '순서 준비 중'}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.top, f.d.name[0], f.d.name)}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}</span>${missText(f.m)}</span></button>`;
+const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.id, r.ch[0], r.dish)}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${showDish ? esc(r.dish) + ' · ' : ''}조회 ${man(r.views)} · 재료 ${r.ing.length}개 · ${r.steps.length ? r.steps.length + '단계' : '순서 준비 중'}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
 /* ---------- 화면 ---------- */
-let cur = { v: 'home' }, hist = [];
+// 화면 이동은 브라우저 방문 기록에 쌓는다 (폰 뒤로 가기·화살표가 같이 움직이게)
+let cur = { v: 'home' };
 const st = { q: '', limit: 20, sort: 'views', sf: 'all' };
-function go(v, arg, push = true) {
-  if (push) hist.push({ ...cur, y: scrollY });
-  cur = { v, arg }; st.limit = 20; render(); scrollTo(0, 0);
+history.scrollRestoration = 'manual';
+const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, sort: st.sort });
+const depth = () => history.state?.n || 0;
+function go(v, arg, replace = false) {
+  const same = v === cur.v && arg === cur.arg;
+  history.replaceState(entry(depth(), scrollY), '');
+  cur = { v, arg }; st.limit = 20;
+  history[replace || same ? 'replaceState' : 'pushState'](entry(depth() + (replace || same ? 0 : 1), 0), '');
+  render(); scrollTo(0, 0);
 }
-function back() { const p = hist.pop() || { v: 'home' }; cur = p; render(); scrollTo(0, p.y || 0); }
-const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div></div>`;
+function show(p) {
+  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.sort = p.sort || 'views';
+  if (cur.v === 'review' && !st.rv) st.rv = reviewForm(cur.arg);
+  render(); scrollTo(0, p.y || 0);
+}
+const back = () => depth() ? history.back() : go('home', null, true);
+addEventListener('popstate', e => {
+  // 요리 모드에서 뒤로 가기를 누르면 요리 모드만 닫는다
+  if (ck) { stopCook(); history.pushState(entry(depth() + 1, scrollY), ''); return; }
+  if (DISH.length) show(e.state || { v: 'home' });
+});
+const logo = `<button class="logo" data-tab="home" aria-label="끼니픽 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
+const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` · ${daysAgo(f.d)}일 전` : ''} ×</button>`;
 const importBox = () => EMBED ? `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">주문 목록 글자를 붙여넣으면 식재료 이름을 골라 담아요. 사진 읽기는 준비 중이에요.</p><button class="cta" data-go="paste">구매 내역 붙여넣기</button></div>` : `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">쿠팡 구매목록 캡처나 영수증 사진을 올리면 식재료만 읽어요. 이름·주소는 가리고 올려 주세요.</p><button class="cta" data-photo>캡처·영수증 올리기</button><button class="line" data-go="paste" style="margin-top:8px">구매 내역 글자로 붙여넣기</button></div>`;
 
@@ -124,11 +144,11 @@ const V = {
       <div class="sec"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${now.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${now.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
       <div class="sec"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${near.slice(0, 10).map(dishRow).join('') || '<div class="empty">없어요.</div>'}</div>`;
     }
-    return `<div class="logo">${NAME}</div><div class="pad"><h1>오늘 뭐 먹지?</h1><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리 이름 검색 (예: 김치찌개)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
+    return `${logo}<div class="pad"><h1>오늘 뭐 먹지?</h1><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리 이름 검색 (예: 김치찌개)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
   fridge() {
     const common = VOCAB.filter(n => !S.fridge.some(f => f.n === n)).slice(0, 30);
-    return `<div class="pad" style="padding-top:24px"><h1>내 냉장고</h1></div>
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>내 냉장고</h1></div>
     <div class="sec">${importBox()}</div>
     <div class="sec"><div class="sh"><h2>직접 넣기</h2></div><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist>
     <div class="chips" style="margin-top:12px">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('')}</div></div>
@@ -176,7 +196,7 @@ const V = {
   saved() {
     const rs = S.saved.map(id => byId[id]).filter(Boolean);
     const show = rs.filter(r => st.sf === 'all' || (st.sf === 'can' && !miss(r).length) || (st.sf === 'new' && !S.rev[r.id]));
-    return `<div class="pad" style="padding-top:24px"><h1>저장한 레시피</h1><div class="chips" style="margin:14px 0">${[['all','전체'],['can','지금 되는 것'],['new','안 만들어본 것']].map(([k, t]) => `<button class="chip${st.sf === k ? ' sel' : ''}" data-sf="${k}">${t}</button>`).join('')}</div>${show.map(r => recRow(r, true)).join('') || `<div class="empty">${rs.length ? '여기에 맞는 레시피가 없어요.' : "레시피에서 '저장'을 누르면 여기 모여요."}</div>`}${rs.length > 1 ? '<button class="cta" data-random>저장한 것 중에 하나 골라줘</button>' : ''}</div>`;
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>저장한 레시피</h1><div class="chips" style="margin:14px 0">${[['all','전체'],['can','지금 되는 것'],['new','안 만들어본 것']].map(([k, t]) => `<button class="chip${st.sf === k ? ' sel' : ''}" data-sf="${k}">${t}</button>`).join('')}</div>${show.map(r => recRow(r, true)).join('') || `<div class="empty">${rs.length ? '여기에 맞는 레시피가 없어요.' : "레시피에서 '저장'을 누르면 여기 모여요."}</div>`}${rs.length > 1 ? '<button class="cta" data-random>저장한 것 중에 하나 골라줘</button>' : ''}</div>`;
   }
 };
 const clean = s => String(s).replace(/^\s*\d+[.)]\s+/, '');
@@ -280,10 +300,11 @@ async function readItems(text, files) {
 }
 
 /* ---------- 누르기 ---------- */
+document.addEventListener('error', e => { if (e.target.matches?.('.tile img')) e.target.remove(); }, true);
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   const d = t.dataset;
-  if (d.tab) { hist = []; st.q = ''; go(d.tab, null, false); }
+  if (d.tab) { st.q = ''; go(d.tab); }
   else if (d.go) go(d.go);
   else if ('back' in d) back();
   else if ('more' in d) { st.limit += 20; render(); }
@@ -299,7 +320,7 @@ document.addEventListener('click', e => {
   else if ('photo' in d) $('#file').click();
   else if ('read' in d) { const v = $('#pt').value.trim(); if (v) readItems(v); else toast('먼저 구매 내역을 붙여넣어 주세요'); }
   else if (d.tog) { const x = cur.arg[+d.tog]; x.off = !x.off; render(); }
-  else if ('put' in d) { const on = cur.arg.filter(x => !x.off); on.forEach(x => addItem(x.n, x.q, x.date)); keep(); hist = []; go('home', null, false); toast(`${on.length}개를 담았어요`); }
+  else if ('put' in d) { const on = cur.arg.filter(x => !x.off); on.forEach(x => addItem(x.n, x.q, x.date)); keep(); go('home', null, true); toast(`${on.length}개를 담았어요`); }
   else if (d.cook) { try { actx ??= new AudioContext(); actx.resume(); } catch (er) {} startCook(d.cook); }
   else if ('stop' in d) stopCook();
   else if ('prev' in d) setStep(ck.i - 1);
@@ -318,7 +339,8 @@ document.addEventListener('click', e => {
   }
 });
 const saveTip = () => { const el = $('#tip'); if (el) st.rv.tip = el.value; };
-function openReview(id) { st.rv = Object.assign({ s: 0, lv: '보통', ag: '또 할래요', tip: '' }, S.rev[id], { gone: [] }); go('review', id); }
+const reviewForm = id => Object.assign({ s: 0, lv: '보통', ag: '또 할래요', tip: '' }, S.rev[id], { gone: [] });
+function openReview(id) { st.rv = reviewForm(id); go('review', id); }
 document.addEventListener('submit', e => {
   e.preventDefault();
   const i = $('#addi'); if (!i || !i.value.trim()) return;
@@ -334,4 +356,5 @@ document.addEventListener('change', e => {
   if (e.target.id === 'basic') { S.basic = e.target.checked; keep(); render(); }
   if (e.target.id === 'file') { const fs = [...e.target.files]; e.target.value = ''; if (fs.length) readItems(null, fs); }
 });
-load().then(render).catch(() => { $('#app').innerHTML = '<p class="pad" style="padding-top:40px">레시피를 불러오지 못했어요. 새로고침해 주세요.</p>'; });
+// 새로고침하면 보던 화면 그대로
+load().then(() => history.state ? show(history.state) : render()).catch(() => { $('#app').innerHTML = '<p class="pad" style="padding-top:40px">레시피를 불러오지 못했어요. 새로고침해 주세요.</p>'; });

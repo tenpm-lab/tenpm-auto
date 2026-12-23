@@ -6,6 +6,7 @@
 - 주소: https://tenpm-lab.github.io/tenpm-auto/kkinipick/ (검색 제외 noindex). 사장님이 써보면서 하나씩 고치는 방식 — 고친 뒤 바로 main 에 반영.
 - 화면: docs/kkinipick/index.html(스타일)·app.js(동작) 를 직접 고친다. data.json 은 recipe/site_build.py 가 recipe/data 로 만들고 recipe.yml 이 수집 뒤 매일 갱신.
 - 되는 것: 냉장고 담기(직접·구매내역 글자 붙여넣기), 지금 되는 요리/1~2개만 사면 되는 요리, 요리별 랭킹(조회수·좋아요·셰프)+영상 화면 안 재생, 저장·평가(이 기기에만), 요리 모드 타이머.
+- 12/23 저녁: 폰 뒤로 가기 동작, 끼니픽 로고 누르면 홈, 요리 목록에 사진(조회수 1위 영상 썸네일), 대표이미지(icon.png·touch.png·og.jpg, 그리는 코드 recipe/brand/make_art.py). 대표이미지는 사장님 반응 보고 수정.
 - 비공개 시험판(Claude 아티팩트 1408d03f-43df-4d64-bdb5-97d49c4b2a0c): 캡처·영수증 사진 읽기(Claude) 있음, 영상 재생 안 됨. 웹주소 버전은 반대(사진 읽기 없음). 아티팩트는 사장님이 볼 때만 맞춰 올리면 됨.
 
 ## 다음
