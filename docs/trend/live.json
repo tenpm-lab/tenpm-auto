@@ -4,7 +4,7 @@
   {
    "kw": "보육",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:20",
    "best": 1,
    "news": [
     {
@@ -34,7 +34,7 @@
   {
    "kw": "허경영",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:20",
    "best": 2,
    "news": [
     {
@@ -64,7 +64,7 @@
   {
    "kw": "배구",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:20",
    "best": 3,
    "news": [
     {
@@ -92,7 +92,7 @@
   {
    "kw": "수지",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:20",
    "best": 4,
    "news": [
     {
@@ -120,7 +120,7 @@
   {
    "kw": "유기 발광 다이오드",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:20",
    "best": 5,
    "news": [
     {
@@ -238,7 +238,7 @@
   {
    "kw": "항공 승무원",
    "first": "00:16",
-   "last": "01:16",
+   "last": "01:20",
    "best": 1,
    "news": [
     {
@@ -268,7 +268,7 @@
   {
    "kw": "김희애",
    "first": "00:46",
-   "last": "01:16",
+   "last": "01:20",
    "best": 1,
    "news": [
     {
@@ -296,7 +296,7 @@
   {
    "kw": "심형탁",
    "first": "01:16",
-   "last": "01:16",
+   "last": "01:20",
    "best": 1,
    "news": [
     {
@@ -324,7 +324,7 @@
   {
    "kw": "제주대 총학생회장",
    "first": "01:16",
-   "last": "01:16",
+   "last": "01:20",
    "best": 3,
    "news": [
     {
@@ -340,10 +340,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6xODQJjVzYdQ4BaGsQ_dFKEUCYD63kP7Rnu0tKD9oGhp00aUUdL7XR5tS_CI"
     },
     {
-     "t": "'탄핵규탄' 대학생 등 5천여명, 애국가 부르며 국회로 행진(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261223177151004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UFh66unY0zsYr-2gncxXZnrzVx-7Je2E7CXJpjLn4SBBkqlP1AMLzpOYJW0"
+     "t": "학생들 앞서고, 시민들 따르고... \"탄핵 규탄\" 8500명 국회 집결",
+     "u": "https://www.chosun.com/national/national_general/2026/12/23/MTWNIFPIEVH2ZPNULE5GYTRVEQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSKkxdvPg4e2SzK30X6eMTQWtejDR3plO_3ORLKE_K8gk1AdmPA6EvYfuwgac"
     }
    ],
    "sec": "사회",
@@ -17833,11 +17833,71 @@
    "ev": "",
    "topic": "",
    "iqt": 1,
-   "ai": 2,
+   "ai": 3,
    "imgt": 1,
    "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222181751007_01_i_P4.jpg",
    "imgs": "연합뉴스",
    "imgu": "https://www.yna.co.kr/view/AKR20261222181751007"
+  },
+  "허경영": {
+   "why": "악인취재기에서 허경영의 불로유와 구더기 실체를 다룬 방송이 방영된대요.",
+   "topic": "허경영 불로유 실체 방송",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "glass bottle milk"
+   },
+   "img": "https://www.jejutwn.com/data/photos/20261252/art_17980327738196.jpg",
+   "imgs": "제주교통복지신문",
+   "imgu": "https://www.jejutwn.com/news/article.html?no=465862",
+   "story": "다큐멘터리 '악인취재기'에서 허경영의 불로유와 구더기 실체를 다룬 방송이 방영돼요. 국가혁명당 명예대표인 허경영의 기행 뒤에 숨겨진 의혹을 집중 취재했어요. 충격적인 현장과 금전 관련 의문이 공개될 예정이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E4%B8%AD_Queen%27s_Road_Central_MarketPlace_Supermarket_goods_glass_bottle_milk_February_2021_SS2_06.jpg",
+    "s": "https://api.openverse.org/v1/images/6580f753-79a2-4357-95fb-77ad4e7e6826/thumb/?format=json",
+    "by": "CHOTDUCKSHAO Leigeea",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=100297734"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ27mQDq_zl2iXBUMwwV1lmawx4RXfVVRDeLYwCrxNUFXzOnn4ITOwxl7YURBg"
+  },
+  "김희애": {
+   "why": "골드디거 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했대요.",
+   "topic": "김희애 노상현 골드디거 포스터",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "movie poster drama romance"
+   },
+   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/23/135253232.1.jpg",
+   "imgs": "스포츠동아",
+   "imgu": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
+   "story": "배우 김희애가 드라마 '골드디거' 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했어요. 성공한 중년 여성과 베일에 싸인 젊은 남자의 위태로운 사랑을 담았다고 해요. 2027년 1월 23일 첫 방송될 예정이에요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7264/6914109730_d4400d5251_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d3df45c1-cc3a-44f8-8d91-e89dee6cf3ea/thumb/?format=json",
+    "by": "Eva Rinaldi Celebrity Photographer",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/58820009@N05/6914109730"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
   },
   "항공 승무원": {
    "why": "대한항공과 아시아나의 통합을 두고 도약과 독점에 대한 우려가 나왔대요.",
@@ -17870,92 +17930,36 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9R2xceq5WhhmOJdkPCiFHSY3B5u8c4GRcdl1wMOC47Vpumx89LgJimSb7xaU"
   },
-  "제주대 총학생회장": {
-   "why": "학생총회 파행 여파로 총학생회장 사퇴 요구와 탄핵이 추진되고 있대요.",
-   "topic": "제주대 총학생회장 사퇴 요구",
+  "보육": {
+   "why": "인천 영종구와 서해구가 다함께돌봄센터를 열고 천안시가 아동보육 예산을 편성했대요.",
+   "topic": "지자체 아동보육 및 돌봄 강화",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
-   "sec2": [],
+   "sec2": [
+    "생활"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "university student protest"
+    "q": "child care center"
    },
-   "img": "https://cdn.jejusori.net/news/photo/202612/509604_516441_403.jpg",
-   "imgs": "제주의소리",
-   "imgu": "https://www.jejusori.net/news/articleView.html?idxno=509604",
-   "story": "21년 만에 열린 제주대학교 전체학생총회가 의사진행 갈등 끝에 파행으로 마무리됐어요. 대법원장 탄핵소추 규탄 결의안을 채택한 뒤 공공기관 이전 안건 긴급 상정에 반발이 일었어요. 총학생회의 의사진행을 둘러싼 갈등으로 총학생회장 사퇴 요구와 탄핵이 추진되고 있어요.",
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/23/.cache/512/20261223580151.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261223580150",
+   "story": "인천 영종구와 서해구가 다함께돌봄센터를 각각 열고 초등 돌봄망을 확충했어요. 천안시는 내년 아동보육 예산을 3210억 원으로 늘려 돌봄 지원을 확대하기로 했대요. 지역 내 양육 부담을 줄이기 위한 조치예요.",
    "sd": "2026-12-24",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bangladesh_private_University_students_protests_against_the_imposition_of_vat.JPG",
-    "s": "https://api.openverse.org/v1/images/f6fc82d8-d7ad-416e-ac52-e221c5f0f883/thumb/?format=json",
-    "by": "Mushfiqur Rahman Himel",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=43197519"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Takeno_Child_Care_Center.jpg",
+    "s": "https://api.openverse.org/v1/images/01792fd8-41c1-4bb9-866b-c79d90bca4cf/thumb/?format=json",
+    "by": "Gpwitteveen",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=130815884"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0"
-  },
-  "김희애": {
-   "why": "골드디거 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했대요.",
-   "topic": "김희애 노상현 골드디거 포스터",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie poster drama romance"
-   },
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/23/135253232.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/ent/article/all/20261223/135253247/1",
-   "story": "배우 김희애가 드라마 '골드디거' 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했어요. 성공한 중년 여성과 베일에 싸인 젊은 남자의 위태로운 사랑을 담았다고 해요. 2027년 1월 23일 첫 방송될 예정이에요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7264/6914109730_d4400d5251_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d3df45c1-cc3a-44f8-8d91-e89dee6cf3ea/thumb/?format=json",
-    "by": "Eva Rinaldi Celebrity Photographer",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/58820009@N05/6914109730"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH0BAZ7_snXtmo4A1O5_XBoWJpe_rjOytEqKWdgJqoLE6bKalJcGDi_hnQEOw"
-  },
-  "심형탁": {
-   "why": "방송에서 최초로 쌍둥이 임신 소식을 직접 고백했대요.",
-   "topic": "심형탁 사야 쌍둥이 임신",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "심형탁"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GIYTANJUGZSWCY3FMIYGENBQMQ.jpg?auth=3e7217e07bffdd9db7eea46f10a0f501c643832a3aec8f66636cc940f6235f4b&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/MQ4WEOLBHFQTCMBQGA3TKZJWMU/",
-   "story": "배우 심형탁의 아내 사야가 방송에서 쌍둥이 임신 소식을 직접 고백했어요. 임신 5개월이 지난 상태로, 첫째 하루에게 두 명의 동생이 생겨 다섯 식구가 된다고 해요. 소식을 전하며 심형탁은 오열했고, 내년 봄이 끝날 무렵 쌍둥이와 함께 인사하겠다고 전했어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/17/%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/1/17/%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "디스패치 / Dispatch",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB(2).png"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTgcgD_NY5ycEmWE9MQv4lFaGTkuhZ0_PTGe_f91xtBt96QLhXOyQk705Qck"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVkP7hY481XghfRWYUaJQsKwgfhaz4CIDx5DCs5PQT4oWEWDzVNrd4KyMXgKY"
   },
   "유기 발광 다이오드": {
    "why": "메모리 가격 상승으로 성장 둔화 우려가 제기됐대요.",
@@ -17987,6 +17991,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=187755096"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5U8cpdd5DyH4AsNsvbSXQo67R44WmgeReB59xhMyKcuaWHnkzqD9siBrOBv4"
+  },
+  "제주대 총학생회장": {
+   "why": "학생총회 파행 여파로 총학생회장 사퇴 요구와 탄핵이 추진되고 있대요.",
+   "topic": "제주대 총학생회장 사퇴 요구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university student protest"
+   },
+   "img": "https://cdn.jejusori.net/news/photo/202612/509604_516441_403.jpg",
+   "imgs": "제주의소리",
+   "imgu": "https://www.jejusori.net/news/articleView.html?idxno=509604",
+   "story": "21년 만에 열린 제주대학교 전체학생총회가 의사진행 갈등 끝에 파행으로 마무리됐어요. 대법원장 탄핵소추 규탄 결의안을 채택한 뒤 공공기관 이전 안건 긴급 상정에 반발이 일었어요. 총학생회의 의사진행을 둘러싼 갈등으로 총학생회장 사퇴 요구와 탄핵이 추진되고 있어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bangladesh_private_University_students_protests_against_the_imposition_of_vat.JPG",
+    "s": "https://api.openverse.org/v1/images/f6fc82d8-d7ad-416e-ac52-e221c5f0f883/thumb/?format=json",
+    "by": "Mushfiqur Rahman Himel",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=43197519"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0"
   },
   "배구": {
    "why": "한국전력이 우리카드를 5세트 접전 끝에 꺾고 선두를 탈환했대요.",
@@ -18039,67 +18072,34 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIGjTOFBm_QIuLIFp4nsEO8Dx8RRJKCUX8n1Z05bLfZ4b98LS7Uiz9llmY7pk"
   },
-  "보육": {
-   "why": "인천 영종구와 서해구가 다함께돌봄센터를 열고 천안시가 아동보육 예산을 편성했대요.",
-   "topic": "지자체 아동보육 및 돌봄 강화",
-   "tag": "",
+  "심형탁": {
+   "why": "방송에서 최초로 쌍둥이 임신 소식을 직접 고백했대요.",
+   "topic": "심형탁 사야 쌍둥이 임신",
+   "tag": "연예",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "연예",
+   "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "child care center"
+    "t": "person",
+    "q": "심형탁"
    },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/23/.cache/512/20261223580151.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261223580150",
-   "story": "인천 영종구와 서해구가 다함께돌봄센터를 각각 열고 초등 돌봄망을 확충했어요. 천안시는 내년 아동보육 예산을 3210억 원으로 늘려 돌봄 지원을 확대하기로 했대요. 지역 내 양육 부담을 줄이기 위한 조치예요.",
+   "img": "https://biz.chosun.com/resizer/v2/GIYTANJUGZSWCY3FMIYGENBQMQ.jpg?auth=3e7217e07bffdd9db7eea46f10a0f501c643832a3aec8f66636cc940f6235f4b&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/MQ4WEOLBHFQTCMBQGA3TKZJWMU/",
+   "story": "배우 심형탁의 아내 사야가 방송에서 쌍둥이 임신 소식을 직접 고백했어요. 임신 5개월이 지난 상태로, 첫째 하루에게 두 명의 동생이 생겨 다섯 식구가 된다고 해요. 소식을 전하며 심형탁은 오열했고, 내년 봄이 끝날 무렵 쌍둥이와 함께 인사하겠다고 전했어요.",
    "sd": "2026-12-24",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/73/Takeno_Child_Care_Center.jpg",
-    "s": "https://api.openverse.org/v1/images/01792fd8-41c1-4bb9-866b-c79d90bca4cf/thumb/?format=json",
-    "by": "Gpwitteveen",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=130815884"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/17/%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/1/17/%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB%282%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "디스패치 / Dispatch",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:%EC%8B%AC%ED%98%95%ED%83%81_%EB%A0%88%EB%93%9C%EC%B9%B4%ED%8E%AB(2).png"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVkP7hY481XghfRWYUaJQsKwgfhaz4CIDx5DCs5PQT4oWEWDzVNrd4KyMXgKY"
-  },
-  "허경영": {
-   "why": "악인취재기에서 허경영의 불로유와 구더기 실체를 다룬 방송이 방영된대요.",
-   "topic": "허경영 불로유 실체 방송",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "glass bottle milk"
-   },
-   "img": "https://www.jejutwn.com/data/photos/20261252/art_17980327738196.jpg",
-   "imgs": "제주교통복지신문",
-   "imgu": "https://www.jejutwn.com/news/article.html?no=465862",
-   "story": "다큐멘터리 '악인취재기'에서 허경영의 불로유와 구더기 실체를 다룬 방송이 방영돼요. 국가혁명당 명예대표인 허경영의 기행 뒤에 숨겨진 의혹을 집중 취재했어요. 충격적인 현장과 금전 관련 의문이 공개될 예정이래요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c0/HK_SW_%E4%B8%8A%E7%92%B0_Sheung_Wan_%E7%9A%87%E5%90%8E%E5%A4%A7%E9%81%93%E4%B8%AD_Queen%27s_Road_Central_MarketPlace_Supermarket_goods_glass_bottle_milk_February_2021_SS2_06.jpg",
-    "s": "https://api.openverse.org/v1/images/6580f753-79a2-4357-95fb-77ad4e7e6826/thumb/?format=json",
-    "by": "CHOTDUCKSHAO Leigeea",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=100297734"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ27mQDq_zl2iXBUMwwV1lmawx4RXfVVRDeLYwCrxNUFXzOnn4ITOwxl7YURBg"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTgcgD_NY5ycEmWE9MQv4lFaGTkuhZ0_PTGe_f91xtBt96QLhXOyQk705Qck"
   }
  },
  "recent": [
@@ -18818,32 +18818,6 @@
    ],
    "at": "2026-12-22 13:01",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "선덜랜드 대 크리스털 팰리스",
-   "news": [
-    {
-     "t": "토트넘 출신 작심 발언, 프리미어리그 향해 정면 항의…\"이건 재앙, 작은 구단들만 피해\" 프랭크 감독, 자료 6장 꺼냈다",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025881",
-     "s": "SPOTV NEWS",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm16aOoZ4BbCXhOjNj14OnuEF-bObv_dDMWnE-DD6XjA69CzSas7EIpJHYYsI"
-    },
-    {
-     "t": "토트넘서 못한 우승까지 단 두 걸음…팰리스 이끌고 준결승 오른 프랑크의 결연한 각오 \"승리 위해 전력 다할 것\"",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add",
-     "s": "Goal.com",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSm9dCPW1Dc8cUx7NpcWssLQlbLkKnw6Fd7cUruHhde-1ljGJLLk05tgK6c0AQ"
-    },
-    {
-     "t": "‘팀버 결승골’ 크리스털 팰리스, 선덜랜드 꺾고 리그컵 4강",
-     "u": "https://www.etoday.co.kr/news/view/2662117",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDLX3RJgvCbfqmDPe3ywHLwsNL2fMxf9Gkk9d4FKcs1pCx4bfar_J6lEwxHqs"
-    }
-   ],
-   "at": "2026-12-21 01:16",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -28117,7 +28091,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuLs-pOFyulpmzVK4mpW1alW9ZOnyJMVYCXp0sqX9PYWhY43KprVHqbvU3jMk"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28173,7 +28147,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh5PF357eglYsllE1QpOOcTeOVyt7F3q8LZFM3mRCjhOl4YVis7jxGOaIqps4"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28199,7 +28173,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmRqtywp1qyXIPzIpYGrO7R73DLvc5uWXWP2-qfGyUjfxGeKQBmsfZJRVTWks"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "연예",
    "sec2": []
   },
@@ -28225,7 +28199,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUegMBMmueOi-wUCxJ9p-BpeAQ2W7rxuCj03TtM8Yr2yTEnFpGiqcf4Y5lptY"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28253,7 +28227,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBriR4JtTqz6tAR7QcFi9VmrKxrMvpLbWiRL-cizCK69a-rIuFQBoZ8cSXgJY"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -28281,7 +28255,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9R2xceq5WhhmOJdkPCiFHSY3B5u8c4GRcdl1wMOC47Vpumx89LgJimSb7xaU"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28309,7 +28283,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUVzQs0O8JgG-FiwQky-hXQO7ogCGD27HF3MugntusQzNHXx2FLUOA887vzEE"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "연예",
    "sec2": []
   },
@@ -28335,7 +28309,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "연예",
    "sec2": []
   },
@@ -28355,19 +28329,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6xODQJjVzYdQ4BaGsQ_dFKEUCYD63kP7Rnu0tKD9oGhp00aUUdL7XR5tS_CI"
     },
     {
-     "t": "'탄핵규탄' 대학생 등 5천여명, 애국가 부르며 국회로 행진(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261223177151004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UFh66unY0zsYr-2gncxXZnrzVx-7Je2E7CXJpjLn4SBBkqlP1AMLzpOYJW0"
+     "t": "학생들 앞서고, 시민들 따르고... \"탄핵 규탄\" 8500명 국회 집결",
+     "u": "https://www.chosun.com/national/national_general/2026/12/23/MTWNIFPIEVH2ZPNULE5GYTRVEQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSKkxdvPg4e2SzK30X6eMTQWtejDR3plO_3ORLKE_K8gk1AdmPA6EvYfuwgac"
     }
    ],
-   "at": "2026-12-24 01:16",
+   "at": "2026-12-24 01:20",
    "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-24 01:16",
+ "updated": "2026-12-24 01:20",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28396,7 +28370,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -28424,8 +28398,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUVzQs0O8JgG-FiwQky-hXQO7ogCGD27HF3MugntusQzNHXx2FLUOA887vzEE"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28446,13 +28420,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6xODQJjVzYdQ4BaGsQ_dFKEUCYD63kP7Rnu0tKD9oGhp00aUUdL7XR5tS_CI"
     },
     {
-     "t": "'탄핵규탄' 대학생 등 5천여명, 애국가 부르며 국회로 행진(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261223177151004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UFh66unY0zsYr-2gncxXZnrzVx-7Je2E7CXJpjLn4SBBkqlP1AMLzpOYJW0"
+     "t": "학생들 앞서고, 시민들 따르고... \"탄핵 규탄\" 8500명 국회 집결",
+     "u": "https://www.chosun.com/national/national_general/2026/12/23/MTWNIFPIEVH2ZPNULE5GYTRVEQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSKkxdvPg4e2SzK30X6eMTQWtejDR3plO_3ORLKE_K8gk1AdmPA6EvYfuwgac"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -28480,8 +28454,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9R2xceq5WhhmOJdkPCiFHSY3B5u8c4GRcdl1wMOC47Vpumx89LgJimSb7xaU"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28510,8 +28484,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBriR4JtTqz6tAR7QcFi9VmrKxrMvpLbWiRL-cizCK69a-rIuFQBoZ8cSXgJY"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "연예"
@@ -28540,8 +28514,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUegMBMmueOi-wUCxJ9p-BpeAQ2W7rxuCj03TtM8Yr2yTEnFpGiqcf4Y5lptY"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28570,8 +28544,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh5PF357eglYsllE1QpOOcTeOVyt7F3q8LZFM3mRCjhOl4YVis7jxGOaIqps4"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28598,8 +28572,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmRqtywp1qyXIPzIpYGrO7R73DLvc5uWXWP2-qfGyUjfxGeKQBmsfZJRVTWks"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28626,8 +28600,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuLs-pOFyulpmzVK4mpW1alW9ZOnyJMVYCXp0sqX9PYWhY43KprVHqbvU3jMk"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28656,8 +28630,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcosjUxGEJNSZpdyM5-4eWNxcZmGu_XXKPVmJciuoHyQx3vrO4UTbf44rXxo"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "생활"
