@@ -438,7 +438,7 @@
   {
    "kw": "국가보안법 폐지",
    "first": "02:17",
-   "last": "06:32",
+   "last": "06:47",
    "best": 1,
    "news": [
     {
@@ -468,7 +468,7 @@
   {
    "kw": "알아흘리 사우디 대 알나스르",
    "first": "02:17",
-   "last": "06:32",
+   "last": "06:47",
    "best": 2,
    "news": [
     {
@@ -552,9 +552,15 @@
   {
    "kw": "김민석",
    "first": "05:16",
-   "last": "06:32",
+   "last": "06:47",
    "best": 1,
    "news": [
+    {
+     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
+    },
     {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
      "u": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
@@ -566,12 +572,6 @@
      "u": "https://www.yna.co.kr/view/AKR20261223078651001",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWjsHRphFGU_OhIDUAnZa5eAF3e49bAfAzES5DBDJ52tF6XyFJZx7uzTAwgPo"
-    },
-    {
-     "t": "대학가 '탄핵 반대' 확산에‥민주당 의총서 \"가볍게 봐선 안 돼\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10002703_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJvSH3f0cuOFT6pB_2w_LEbq46it37up189V3GXWCf6Tm_hTqVNWYWXA3Bpyg"
     }
    ],
    "sec": "정치",
@@ -580,7 +580,7 @@
   {
    "kw": "고려대",
    "first": "05:16",
-   "last": "06:32",
+   "last": "06:47",
    "best": 4,
    "news": [
     {
@@ -632,96 +632,100 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "현금",
+   "first": "06:47",
+   "last": "06:47",
+   "best": 1,
+   "news": [
+    {
+     "t": "“집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
+    },
+    {
+     "t": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745758",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YtYO9ryjU17naLYwKVAKjjh-SgTd8yaMs1vYX4jymSmwwV8zqr5ng_Sbou4"
+    },
+    {
+     "t": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102123252",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT",
+    "사회"
+   ]
+  },
+  {
+   "kw": "복권",
+   "first": "06:47",
+   "last": "06:47",
+   "best": 2,
+   "news": [
+    {
+     "t": "\"로또 당첨, 은행 안 가도 된다?\"…내년부터 달라지는 복권",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
+    },
+    {
+     "t": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
+     "u": "https://www.etnews.com/20261223000162",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSOtpYDNfr-eQDQiJSN9DLVOtFxeK4cz0xFlez4Zw6Jl4BpKvcggrbxAZXxSk"
+    },
+    {
+     "t": "국가는 복권을 팔면서 국민의 절망까지 팔아서는 안 된다",
+     "u": "https://www.sisamagazine.co.kr/article/1000000001893",
+     "s": "시사매거진",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTieT8X2-shDxYqjXFiFZbShBhI3N0UkfNqeK0FMTUE66b-DGK_FmANgfigj4U"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "보험",
+   "first": "06:47",
+   "last": "06:47",
+   "best": 3,
+   "news": [
+    {
+     "t": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+     "u": "https://bravo.etoday.co.kr/view/atc_view/20802",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-MLQ3V10_CgmjffSwnTcgqZWMENWSPVAVJc7rsXZrpQkRyWI6QzeWdRRE5cw"
+    },
+    {
+     "t": "보험개발원, 신임 부원장에 임주혁 상무 선임",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451001",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP9r-xVZ4kglTHND2hjnsv4pVmbSt_zbrJuR30wUg1YXrC9zBDfl0k7cZ2hFI"
+    },
+    {
+     "t": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+     "u": "https://www.newsis.com/view/NISX20261223_0003920772",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyrTOP4_vCra7ZQzMB89blXoqiZzzSYXD8dUBJ2GGl0uAz6GrWLO0MYwjq4Qs"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "why": {
-  "보그": {
-   "why": "보그에서 비 오는 겨울 날 청바지와 어울리는 신발과 코트 스타일링을 제안했대요.",
-   "topic": "보그 추천 겨울 코트와 청바지",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "winter fashion coat"
-   },
-   "img": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b24a5ca112f7-1920x1080.jpg?x=1601&y=1227&ver=1.1.99",
-   "imgs": "Vogue korea",
-   "imgu": "https://www.vogue.co.kr/2026/12/18/%EC%A0%9C%EB%8B%88%ED%8D%BC-%EB%A1%9C%EB%A0%8C%EC%8A%A4%EA%B0%80-%EB%B9%84-%EC%98%A4%EB%8A%94-%EB%82%A0-%EC%B2%AD%EB%B0%94%EC%A7%80%EC%97%90-%EC%8B%A0%EC%9D%80-%EC%9D%98%EC%99%B8%EC%9D%98-%EC%8B%A0/",
-   "story": "보그에서 비 오는 겨울날 청바지와 어울리는 신발 스타일링을 제안했어요. 롱 코트와 카멜 코트 등 겨울철 패션 아이템도 함께 소개했대요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8677/16130472948_1378de4ed1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d2202c8f-cef8-41c9-aa83-4f68b1edd15d/thumb/?format=json",
-    "by": "^Joe",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/66239816@N08/16130472948"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_e98w3q_ENvY7wEBhTI0oWO6-03XlsENA5mPt3mEiZc5tARhoE-S-Oo8S1Wg"
-  },
-  "소방서": {
-   "why": "소방본부와 각 소방서에서 의용소방대 성과와 비전을 발표했대요.",
-   "topic": "의용소방대 성과 보고",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fire station building"
-   },
-   "img": "https://img1.newsis.com/2026/12/17/NISI20261217_0002322989_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261217_0003913733",
-   "story": "소방본부와 각 소방서에서 의용소방대 성과와 비전을 발표했어요. 인천소방본부와 울산소방본부 등은 의용소방대 활동성과 보고회와 발표회를 개최했어요. 논산소방서는 신규 의용소방대원 13명에 대한 임명장 수여식을 열었어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/81/Brandon_Central_Fire_Station_building.jpg",
-    "s": "https://api.openverse.org/v1/images/4c52af9b-1b9b-4fa2-ae96-f3e7d5e15d0a/thumb/?format=json",
-    "by": "Words in the Wind",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=120969116"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWDXjIAGtqXh7Pn5TpXFLmEvkvnYXoDd7rRTcCo56wEaVf8pef6YO_twfUWG4"
-  },
-  "경상북도": {
-   "why": "경상북도가 올해 13조 원에 달하는 투자유치를 달성해 7개사를 시상했대요.",
-   "topic": "경북도 올해 투자유치 13조 달성",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "business investment meeting"
-   },
-   "img": "https://img1.newsis.com/2026/12/18/NISI20261218_0002324267_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261218_0003914236",
-   "story": "경상북도가 올해 12조9656억 원의 투자유치 실적을 기록했어요. 18일 도청에서 2026 경상북도 투자유치대상 시상식을 열고 7개사를 시상했대요. 반도체와 방산 등 미래산업 중심의 투자유치 성과를 이어갈 예정이에요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2745/4418263942_a12fe066d8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0e0af5bf-2578-48a9-85d5-0f48d28ff9aa/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/4418263942"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjCUuoC151G4i-et2iLUMixe60QH-ew2QWxwLYndH5VJIRCkWb-ubThbbfsj4"
-  },
   "이하늬": {
    "why": "이하늬가 둘째 임신 중인 D라인을 드러내며 촬영 현장을 공개했대요.",
    "topic": "이하늬 둘째 임신 D라인",
@@ -15262,37 +15266,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsLFz5C6hqu4p-z0naMA456NuvXUk6P7TrvpfbzX7R1FEUO3ojveBVtcGyfrQ"
   },
-  "보험": {
-   "why": "내년에도 실손보험료가 8에서 9퍼센트 오른대요.",
-   "topic": "내년 실손보험료 9% 인상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "health insurance card"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/23/news-p.v1.20261222.2b0fb051654d44e9bf52ff4f376119d6_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612230600151",
-   "story": "내년 실손보험료가 평균 8에서 9퍼센트 오를 전망이래요. 보험사들이 누적된 적자를 이유로 인상을 추진하고 있는 건데요. 기존 계약을 5세대 실손보험으로 전환하면 보험료를 할인받을 수 있대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tessera_Sanitaria_Italia-Fronte.jpg",
-    "s": "https://api.openverse.org/v1/images/a00a0ebc-3312-44f9-9546-0e2cbecc6cd0/thumb/?format=json",
-    "by": "Krdan",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=41440167"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp_Lpui9h5D3MNnjrTody9QwM90nxvxjAXznHPi0-93fzINdEChayfCG73vsk"
-  },
   "강소휘": {
    "why": "강소휘 선수가 FA 규정 개편에 대해 소신 발언을 했대요.",
    "topic": "강소휘 FA 규정 개편 소신",
@@ -18161,64 +18134,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrTgcgD_NY5ycEmWE9MQv4lFaGTkuhZ0_PTGe_f91xtBt96QLhXOyQk705Qck"
   },
-  "알아흘리 사우디 대 알나스르": {
-   "why": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙는대요.",
-   "topic": "알아흘리 사우디 대 알나스르",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://www.sportschosun.com/article/html/2026/12/22/2026122201001279900096122_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
-   "story": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙어요. 알 나스르는 알 콜루드를 꺾고 결승에 진출했어요. 크리스티아누 호날두는 통산 1000골 기록을 앞두고 있어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   }
-  },
-  "고려대": {
-   "why": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요.",
-   "topic": "고려대 장학기금 1억 기부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university donation ceremony"
-   },
-   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261223202104076760204ead079118023320059.jpg&nmt=12",
-   "imgs": "로이슈",
-   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612232020179541204ead0791_12",
-   "story": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요. 고려대는 지난 22일 본관 총장실에서 기부식을 열고 장학기금을 전달받았어요. 이 기금은 경제학과 학생들을 위한 박해숙 장학기금으로 쓰일 예정이에요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/54686423850_bb792dcbdb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/68ee41cb-6017-4f74-b0d1-702fe966364d/thumb/?format=json",
-    "by": "exit78",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/28826830@N00/54686423850"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTubo47D25NSMRpY8WPDpgccNDpD3yYl8b2CIVG4MssreDuhJq73CAX6GNWKW8"
-  },
   "김희애": {
    "why": "골드디거 포스터에서 노상현과 치명적인 분위기의 로맨스를 예고했대요.",
    "topic": "김희애 노상현 골드디거 포스터",
@@ -18308,6 +18223,126 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk"
   },
+  "알아흘리 사우디 대 알나스르": {
+   "why": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙는대요.",
+   "topic": "알아흘리 사우디 대 알나스르",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://www.sportschosun.com/article/html/2026/12/22/2026122201001279900096122_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
+   "story": "사우디아라비아 슈퍼컵 결승전에서 알 아흘리와 알 나스르가 맞붙어요. 알 나스르는 알 콜루드를 꺾고 결승에 진출했어요. 크리스티아누 호날두는 통산 1000골 기록을 앞두고 있어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   }
+  },
+  "복권": {
+   "why": "내년부터 로또 고액 당첨금도 은행에 가지 않고 온라인으로 받을 수 있게 된대요.",
+   "topic": "내년부터 온라인 복권 수령",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lotto lottery ticket"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122201002646300277631.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
+   "story": "내년부터 인터넷으로 구매한 로또복권의 고액 당첨금을 은행에 가지 않고 온라인 계좌로 받을 수 있게 돼요. 정부는 기존 전자복권 7종을 폐지하고 내년 9월 신규 전자복권을 출시할 예정이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/61/A_Super_lotto_Lottery_Ticket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c03a70cc-4c56-4ce2-93a2-ef49187ff117/thumb/?format=json",
+    "by": "彩色琪子",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=125839497"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
+  },
+  "보험": {
+   "why": "내년에도 실손보험료가 8에서 9퍼센트 오른대요.",
+   "topic": "내년 실손보험료 9% 인상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "health insurance card"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/23/news-p.v1.20261222.2b0fb051654d44e9bf52ff4f376119d6_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612230600151",
+   "story": "보험개발원은 23일 임시총회를 열고 임주혁 손해보험부문장을 신임 부원장으로 선임했어요. 신임 부원장의 임기는 내년 1월 1일부터 3년 동안이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/79/Tessera_Sanitaria_Italia-Fronte.jpg",
+    "s": "https://api.openverse.org/v1/images/a00a0ebc-3312-44f9-9546-0e2cbecc6cd0/thumb/?format=json",
+    "by": "Krdan",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=41440167"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTp_Lpui9h5D3MNnjrTody9QwM90nxvxjAXznHPi0-93fzINdEChayfCG73vsk"
+  },
+  "고려대": {
+   "why": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요.",
+   "topic": "고려대 장학기금 1억 기부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university donation ceremony"
+   },
+   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261223202104076760204ead079118023320059.jpg&nmt=12",
+   "imgs": "로이슈",
+   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612232020179541204ead0791_12",
+   "story": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요. 고려대는 지난 22일 본관 총장실에서 기부식을 열고 장학기금을 전달받았어요. 이 기금은 경제학과 학생들을 위한 박해숙 장학기금으로 쓰일 예정이에요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/54686423850_bb792dcbdb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/68ee41cb-6017-4f74-b0d1-702fe966364d/thumb/?format=json",
+    "by": "exit78",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/28826830@N00/54686423850"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTubo47D25NSMRpY8WPDpgccNDpD3yYl8b2CIVG4MssreDuhJq73CAX6GNWKW8"
+  },
   "김민석": {
    "why": "어려운 시기를 DJ 같은 지혜와 단단함으로 헤쳐나가야 한다고 했대요.",
    "topic": "김민석 어려운 시기 지혜 강조",
@@ -18336,6 +18371,38 @@
     "src": "https://commons.wikimedia.org/wiki/File:Kim_Min-seok_in_April_2026.jpg"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbjjqpc68zejgecV_YhNiSAvSmKh35DzUGtZmZEgW8GM_tf9zl4AGYkWIRtlU"
+  },
+  "현금": {
+   "why": "유럽 세무당국과 은행 해킹 확산으로 비상시 현금을 챙겨두라는 경고가 나왔대요.",
+   "topic": "유럽 해킹 확산에 현금 권고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT",
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "euro banknotes and coins"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122301002793600293261.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
+   "story": "유럽에서 세무당국과 은행 등 해킹 피해가 잇따라 발생했어요. 인공지능을 활용한 사이버 공격 위협이 커지면서 집에 비상용 현금을 마련하라는 유럽중앙은행 고위 관계자의 권고가 나왔대요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2819/11817477546_61bcbb8463_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dfc3d6f0-395e-4fed-94bb-ec95b2c43596/thumb/?format=json",
+    "by": "Janitors",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65265630@N03/11817477546"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
   },
   "국가보안법 폐지": {
    "why": "범여권에서 안보 공백 우려에도 국가보안법 폐지를 추진하고 있대요.",
@@ -25858,25 +25925,25 @@
    "kw": "보험",
    "news": [
     {
-     "t": "코트라, DB손해보험과 수출기업 해외 기술분쟁 소송보험료 지원",
-     "u": "https://www.yna.co.kr/view/AKR20261223024500003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyNX1GJRcMsjmWhgr2rWEv5oyOJnWrar7A17U71rk1VYde2I0T1FDhYVEFq6E"
+     "t": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+     "u": "https://bravo.etoday.co.kr/view/atc_view/20802",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-MLQ3V10_CgmjffSwnTcgqZWMENWSPVAVJc7rsXZrpQkRyWI6QzeWdRRE5cw"
     },
     {
-     "t": "DB손해보험, 코트라와 해외 진출 중소기업 기술분쟁 소송보험 지원",
-     "u": "https://www.etnews.com/20261223000051",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3MvB1fBnvSjmJE69LVLGTkKaD9rv7Urdde67iD6nrl2RJBx96zWFcdsK-_Dw"
+     "t": "보험개발원, 신임 부원장에 임주혁 상무 선임",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451001",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP9r-xVZ4kglTHND2hjnsv4pVmbSt_zbrJuR30wUg1YXrC9zBDfl0k7cZ2hFI"
     },
     {
-     "t": "DB손보, 코트라와 수출 중소기업 기술분쟁 소송보험 지원",
-     "u": "https://news.tf.co.kr/read/economy/2404560.htm",
-     "s": "더팩트",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRmYpb3EHyvpc6e3t0hK9AxNlR31YTRDcOEdFdcypjm3_yPWb27rxSLZa1jYI"
+     "t": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+     "u": "https://www.newsis.com/view/NISX20261223_0003920772",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyrTOP4_vCra7ZQzMB89blXoqiZzzSYXD8dUBJ2GGl0uAz6GrWLO0MYwjq4Qs"
     }
    ],
-   "at": "2026-12-23 10:02",
+   "at": "2026-12-24 06:47",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28478,7 +28545,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8d9iUlMMYXGeZ38qHi2Ukeph48WhSjIoMTMQEypQ0mbndg23KUN9LffRXUoU"
     }
    ],
-   "at": "2026-12-24 06:32",
+   "at": "2026-12-24 06:47",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28506,7 +28573,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI"
     }
    ],
-   "at": "2026-12-24 06:32",
+   "at": "2026-12-24 06:47",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28566,6 +28633,12 @@
    "kw": "김민석",
    "news": [
     {
+     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
+    },
+    {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
      "u": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
      "s": "동아일보",
@@ -28576,15 +28649,9 @@
      "u": "https://www.yna.co.kr/view/AKR20261223078651001",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWjsHRphFGU_OhIDUAnZa5eAF3e49bAfAzES5DBDJ52tF6XyFJZx7uzTAwgPo"
-    },
-    {
-     "t": "대학가 '탄핵 반대' 확산에‥민주당 의총서 \"가볍게 봐선 안 돼\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10002703_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJvSH3f0cuOFT6pB_2w_LEbq46it37up189V3GXWCf6Tm_hTqVNWYWXA3Bpyg"
     }
    ],
-   "at": "2026-12-24 06:32",
+   "at": "2026-12-24 06:47",
    "sec": "정치",
    "sec2": []
   },
@@ -28610,7 +28677,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRstMBNRH6y44Fxa8_bNl5yEZLrFJWZMESl_-hHm3m39ZtAtwaoAxP6DcvqTQ"
     }
    ],
-   "at": "2026-12-24 06:32",
+   "at": "2026-12-24 06:47",
    "sec": "사회",
    "sec2": []
   },
@@ -28639,19 +28706,173 @@
    "at": "2026-12-24 06:32",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "현금",
+   "news": [
+    {
+     "t": "“집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
+    },
+    {
+     "t": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745758",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YtYO9ryjU17naLYwKVAKjjh-SgTd8yaMs1vYX4jymSmwwV8zqr5ng_Sbou4"
+    },
+    {
+     "t": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102123252",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
+    }
+   ],
+   "at": "2026-12-24 06:47",
+   "sec": "경제",
+   "sec2": [
+    "IT",
+    "사회"
+   ]
+  },
+  {
+   "kw": "복권",
+   "news": [
+    {
+     "t": "\"로또 당첨, 은행 안 가도 된다?\"…내년부터 달라지는 복권",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
+    },
+    {
+     "t": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
+     "u": "https://www.etnews.com/20261223000162",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSOtpYDNfr-eQDQiJSN9DLVOtFxeK4cz0xFlez4Zw6Jl4BpKvcggrbxAZXxSk"
+    },
+    {
+     "t": "국가는 복권을 팔면서 국민의 절망까지 팔아서는 안 된다",
+     "u": "https://www.sisamagazine.co.kr/article/1000000001893",
+     "s": "시사매거진",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTieT8X2-shDxYqjXFiFZbShBhI3N0UkfNqeK0FMTUE66b-DGK_FmANgfigj4U"
+    }
+   ],
+   "at": "2026-12-24 06:47",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-24 06:32",
+ "updated": "2026-12-24 06:47",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "현금",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "“집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
+    },
+    {
+     "t": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745758",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YtYO9ryjU17naLYwKVAKjjh-SgTd8yaMs1vYX4jymSmwwV8zqr5ng_Sbou4"
+    },
+    {
+     "t": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102123252",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT",
+    "사회"
+   ]
+  },
+  {
+   "kw": "복권",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "\"로또 당첨, 은행 안 가도 된다?\"…내년부터 달라지는 복권",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
+    },
+    {
+     "t": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
+     "u": "https://www.etnews.com/20261223000162",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSOtpYDNfr-eQDQiJSN9DLVOtFxeK4cz0xFlez4Zw6Jl4BpKvcggrbxAZXxSk"
+    },
+    {
+     "t": "국가는 복권을 팔면서 국민의 절망까지 팔아서는 안 된다",
+     "u": "https://www.sisamagazine.co.kr/article/1000000001893",
+     "s": "시사매거진",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTieT8X2-shDxYqjXFiFZbShBhI3N0UkfNqeK0FMTUE66b-DGK_FmANgfigj4U"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "보험",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+     "u": "https://bravo.etoday.co.kr/view/atc_view/20802",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-MLQ3V10_CgmjffSwnTcgqZWMENWSPVAVJc7rsXZrpQkRyWI6QzeWdRRE5cw"
+    },
+    {
+     "t": "보험개발원, 신임 부원장에 임주혁 상무 선임",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451001",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP9r-xVZ4kglTHND2hjnsv4pVmbSt_zbrJuR30wUg1YXrC9zBDfl0k7cZ2hFI"
+    },
+    {
+     "t": "보험개발원 부원장에 임주혁 손해보험부문장 선임",
+     "u": "https://www.newsis.com/view/NISX20261223_0003920772",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyrTOP4_vCra7ZQzMB89blXoqiZzzSYXD8dUBJ2GGl0uAz6GrWLO0MYwjq4Qs"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
    "kw": "김민석",
    "traffic": "500+",
    "news": [
+    {
+     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
+    },
     {
      "t": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
      "u": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
@@ -28663,16 +28884,10 @@
      "u": "https://www.yna.co.kr/view/AKR20261223078651001",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWjsHRphFGU_OhIDUAnZa5eAF3e49bAfAzES5DBDJ52tF6XyFJZx7uzTAwgPo"
-    },
-    {
-     "t": "대학가 '탄핵 반대' 확산에‥민주당 의총서 \"가볍게 봐선 안 돼\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10002703_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJvSH3f0cuOFT6pB_2w_LEbq46it37up189V3GXWCf6Tm_hTqVNWYWXA3Bpyg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "정치",
    "sec2": []
   },
@@ -28699,8 +28914,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8d9iUlMMYXGeZ38qHi2Ukeph48WhSjIoMTMQEypQ0mbndg23KUN9LffRXUoU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28729,8 +28944,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQpbKnnZRlnl82E6oys3fsiJqhBC2_DtX4QC9vZm8NmoQKb59-Q1m0h2pj3cI"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28757,72 +28972,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRstMBNRH6y44Fxa8_bNl5yEZLrFJWZMESl_-hHm3m39ZtAtwaoAxP6DcvqTQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "연세대",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
-     "u": "https://www.segye.com/newsView/20261223516523",
-     "s": "세계일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk"
-    },
-    {
-     "t": "연세대 미래캠 학생들, ‘학력 논란’ 한준호에 공식 사과 요구 추진",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=05316886645681472&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQLYKnUP80BrwWppqQKKiwVUBJfLJwRlkGg3-lE9NUX3KSKZS2TMZUrsLyKA4"
-    },
-    {
-     "t": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
-     "u": "https://www.busan.com/view/busan/view.php?code=2026122209305955205",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfRCInhG1CDAudW9nRGkwPv44aCPjQceM3NLAlV7J0LwcXtjLsRgDchRm3dIo"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "심형탁",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
-     "u": "https://www.donga.com/news/Culture/article/all/20261224/135259692/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhUA7Tl0kQKRQ4q1KXofspnhEHR1-jM2hWbthV6SwKD9gXdbDTN1JIZQE-mQ"
-    },
-    {
-     "t": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
-    },
-    {
-     "t": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/23/GJQTOZBRMEZGGOBRMYYDGNBZGQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCE5Xp7VQyP3KwGeQfTI29BPC6B7n9NNoJp7J91hX7xtgkmXff-DfEE8m50-g"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
    "sec2": []
   },
   {
    "kw": "김희애",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "김희애 목에 밀착한 노상현, 단추 풀어내며 치명적 무드…'골드디거' 포스터 공개",
@@ -28843,94 +29000,68 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3VQRxSNRhCEzc8t-Y17I0GC1QXKTQFZCdVPVL8a5alAU6Bs3DO4E-XSZ9EC0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
-   "kw": "신유빈",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
-     "u": "https://www.etoday.co.kr/news/view/2664449",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y"
-    },
-    {
-     "t": "전국남녀종합탁구선수권대회 제천서 23일 개막",
-     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158",
-     "s": "충청매일",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSivVeXIttmiE1ajxbtvAfNHCh8CHMMiGmZbWCz0kNUZ27ywPKQiIikVC73yxk"
-    },
-    {
-     "t": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3459140",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR57-vagU-2__6kpXE78Gx34d67fY_6-Yg-g8xEJw5kuKVckGpPeObDwA9QAJY"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "제주대 학생회장",
+   "kw": "심형탁",
    "traffic": "",
    "news": [
     {
-     "t": "제주대 학생총회 후폭풍...총학생회장 사퇴 요구에 심야 대치",
-     "u": "https://www.jejusori.net/news/articleView.html?idxno=509604",
-     "s": "제주의소리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0"
+     "t": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
+     "u": "https://www.donga.com/news/Culture/article/all/20261224/135259692/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWhUA7Tl0kQKRQ4q1KXofspnhEHR1-jM2hWbthV6SwKD9gXdbDTN1JIZQE-mQ"
     },
     {
-     "t": "[사설] 탄핵소추 '규탄' 놓고 제주대 학생총회 파행…'원칙' 어기면 민주주의는 없다",
-     "u": "http://www.weeklytoday.com/news/articleView.html?idxno=806777",
-     "s": "위클리오늘",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8FiALx8ubmeFr0P9O0Ewcj8n7D0m_exEyYhOXeqPWoj46FyrCamegoMILk6E"
+     "t": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4W_0LNvsjOlGJqFdVosKAALItiE9-q5xysIe3beTOxToOcKW1LkCgKLCmHU"
     },
     {
-     "t": "제주대 학생총회 파행 후폭풍…총학생회 탄핵 추진",
-     "u": "https://www.news1.kr/local/jeju/6397275",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6xODQJjVzYdQ4BaGsQ_dFKEUCYD63kP7Rnu0tKD9oGhp00aUUdL7XR5tS_CI"
+     "t": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/23/GJQTOZBRMEZGGOBRMYYDGNBZGQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQCE5Xp7VQyP3KwGeQfTI29BPC6B7n9NNoJp7J91hX7xtgkmXff-DfEE8m50-g"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "연세대",
+   "traffic": "",
+   "news": [
+    {
+     "t": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
+     "u": "https://www.segye.com/newsView/20261223516523",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5ny-AxdJRI56VVQx6Nsd-LEBpavIh57v9BAR8nQ1JXdOz6Ugi-nt6iS8d5yk"
+    },
+    {
+     "t": "연세대 미래캠 학생들, ‘학력 논란’ 한준호에 공식 사과 요구 추진",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=05316886645681472&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQLYKnUP80BrwWppqQKKiwVUBJfLJwRlkGg3-lE9NUX3KSKZS2TMZUrsLyKA4"
+    },
+    {
+     "t": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122209305955205",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfRCInhG1CDAudW9nRGkwPv44aCPjQceM3NLAlV7J0LwcXtjLsRgDchRm3dIo"
+    }
+   ],
+   "mark": "down",
+   "d": -5,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "이언주",
-   "traffic": "",
-   "news": [
-    {
-     "t": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
-     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
-     "s": "시사IN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxPTFA8ZJnZOyy9hTxDmg31a6sXu4GBb1A0_Pe4JqNVro-6ItiI8bDYkQqMxc"
-    },
-    {
-     "t": "‘집권당 오만’ 외치는 청년들, ‘탄핵 정당성’만 외치는 민주당…총궐기 전 만남도 불발",
-     "u": "https://www.khan.co.kr/article/202612231710001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnQH1A5ppJbQkkfSS59RDktwj_fJn7lxr-nOUkaRHVzc2KrbOjB2MdbD8KChQ"
-    },
-    {
-     "t": "\"이 정도일 줄은\" 민주당 자성론 속 겸허한 자세로",
-     "u": "https://news.jtbc.co.kr/article/NB12334503",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqEEIFw1D0m2bZ3kpyBbNWpFArx1jtU-kXgTMApnZkW61KFA1GRwVfxp0k0G4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": []
+   "sec2": [
+    "정치"
+   ]
   }
  ]
 }
