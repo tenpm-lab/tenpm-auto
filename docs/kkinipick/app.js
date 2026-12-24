@@ -274,33 +274,54 @@ function spinList() {
   return list.filter(f => !SIDE.test(f.d.name) && (sp.cat === '전체' || cuisine(f.d.name) === sp.cat));
 }
 function openSpin() {
-  sp = { pool: S.fridge.length ? 'near' : 'all', cat: '전체', hit: null, t: 0 };
+  sp = { pool: S.fridge.length ? 'near' : 'all', cat: '전체', hit: null, t: 0, state: 'ready' };
   history.pushState(entry(depth() + 1, scrollY), '');
-  roll();
+  drawSpin();
 }
 function hideSpin() { if (!sp) return; clearTimeout(sp.t); sp = null; $('#spin').innerHTML = ''; }
 function closeSpin() { if (sp) history.back(); }
+function pickSpin(key, v) { if (sp.state === 'spinning') return; sp[key] = v; sp.state = 'ready'; sp.hit = null; drawSpin(); }
+const ROW = 104;   // 돌아가는 칸 높이(index.html 의 .slot 과 같아야 함)
+const slot = f => `<div class="slot">${photo(f.d.name, picked(f.d)).replace(' loading="lazy"', '')}<b>${esc(f.d.name)}</b></div>`;
+const any = l => l[Math.floor(Math.random() * l.length)];
+// 칸이 지나갈 때 '딱' 소리
+function tickSound() { try { if (!actx) return; const o = actx.createOscillator(), g = actx.createGain(), t = actx.currentTime; o.type = 'triangle'; o.frequency.value = 620; g.gain.setValueAtTime(.12, t); g.gain.exponentialRampToValueAtTime(.001, t + .05); o.connect(g).connect(actx.destination); o.start(t); o.stop(t + .06); } catch (e) {} }
 function roll() {
-  clearTimeout(sp.t);
-  const list = spinList(), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const last = sp.hit?.d.name, pool = list.length > 1 ? list.filter(f => f.d.name !== last) : list;
-  sp.hit = pool[Math.floor(Math.random() * pool.length)] || null;
-  let i = 0;
-  const tick = () => {
-    if (!sp) return;
-    if (!sp.hit || i >= 18 || still) return drawSpin(sp.hit, true);
-    drawSpin(list[Math.floor(Math.random() * list.length)], false);
-    sp.t = setTimeout(tick, 55 + i * i * .9); i++;
+  if (!sp || sp.state === 'spinning') return;
+  const list = spinList(); if (!list.length) return;
+  try { actx ??= new AudioContext(); actx.resume(); } catch (e) {}
+  const last = sp.hit?.d.name;
+  sp.hit = any(list.length > 1 ? list.filter(f => f.d.name !== last) : list);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { sp.state = 'done'; return drawSpin(); }
+  sp.state = 'spinning';
+  const N = 36, strip = Array.from({ length: N + 2 }, () => any(list));
+  strip[N] = sp.hit;   // 가운데 칸에 멈춘다
+  drawSpin(strip);
+  const el = $('#strip'), from = 0, to = -(N - 1) * ROW, dur = 4200, t0 = performance.now();
+  let seen = 0;
+  const step = now => {
+    if (!sp || sp.state !== 'spinning' || !el.isConnected) return;
+    const k = Math.min(1, (now - t0) / dur), y = from + (to - from) * (1 - Math.pow(1 - k, 3.4));
+    el.style.transform = `translateY(${y}px)`;
+    const i = Math.round(-y / ROW); if (i !== seen) { seen = i; tickSound(); }
+    if (k < 1) return void requestAnimationFrame(step);
+    el.parentNode.classList.add('hit');
+    sp.t = setTimeout(() => { if (!sp) return; sp.state = 'done'; drawSpin(); try { navigator.vibrate?.(120); } catch (e) {} }, 650);
   };
-  tick();
+  requestAnimationFrame(step);
 }
-function drawSpin(f, done) {
+function drawSpin(strip) {
   const chip = (on, attr, label) => `<button class="tab${on ? ' on' : ''}" ${attr}>${label}</button>`;
+  const f = sp.hit, state = sp.state, n = spinList().length;
+  const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
+    : state === 'ready' ? `<button class="reel dicebtn" data-again><span class="dice" aria-hidden="true">🎲</span><strong>눌러서 돌리기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
+    : state === 'spinning' ? `<div class="slots" aria-label="돌아가는 중"><div id="strip">${strip.map(slot).join('')}</div></div>`
+    : `<div class="reel stop" aria-live="polite"><span class="sub">🎉 오늘은 이거!</span>${photo(f.d.name, picked(f.d))}<strong>${esc(f.d.name)}</strong>${missText(f.m)}<span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#E0452B', '#F0A52F', '#24704F', '#3B7DD8'][i % 4]}"></i>`).join('')}</span></div>`;
   $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="메뉴 룰렛"><div class="sh mid"><h2>🎲 오늘 메뉴 룰렛</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
   <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
   <div class="tabs">${['전체', ...KINDS].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
-  <div class="reel${done ? ' stop' : ''}" aria-live="polite">${f ? `${photo(f.d.name, picked(f.d))}<strong>${done ? esc(f.d.name) : esc(f.d.name)}</strong>${done ? missText(f.m) : '<span class="sub">고르는 중…</span>'}` : '<span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span>'}</div>
-  <div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${done && f ? esc(f.d.name) : ''}" ${done && f ? '' : 'disabled'}>이 요리 보기</button></div></div></div>`;
+  ${stage}
+  ${state === 'done' ? `<div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta" data-again ${state === 'spinning' || !n ? 'disabled' : ''}>${state === 'spinning' ? '두구두구…' : '돌리기!'}</button>`}</div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */
@@ -421,8 +442,8 @@ document.addEventListener('click', e => {
   else if (d.cat) { st[d.cat] = d.v; if (d.cat === 'now') st.limit = 20; else st.near = 10; render(); }
   else if ('morenear' in d) { st.near += 10; render(); }
   else if ('spin' in d) openSpin();
-  else if (d.spool) { sp.pool = d.spool; roll(); }
-  else if (d.scat) { sp.cat = d.scat; roll(); }
+  else if (d.spool) pickSpin('pool', d.spool);
+  else if (d.scat) pickSpin('cat', d.scat);
   else if ('again' in d) roll();
   else if ('shut' in d) closeSpin();
   else if (d.go2) { hideSpin(); st.sort = 'views'; go('dish', d.go2, true); st.kind = ''; render(); }   // 룰렛 칸의 방문 기록을 요리 화면으로 바꿈

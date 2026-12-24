@@ -125,8 +125,25 @@ form.srch input{background:#fff}
 .nav{box-shadow:0 -4px 16px rgba(40,25,10,.05);border-top:0}
 .toast.act{pointer-events:auto;display:flex;align-items:center;gap:14px}
 .toast button{border:0;background:none;color:#FFB39F;font-weight:800;padding:4px 0}
+.reel{position:relative;overflow:hidden;width:100%;height:312px;border:0}
+.slots,.dicebtn{margin:6px 0 14px}
+.dicebtn{cursor:pointer}
+.dicebtn .dice{font-size:110px;line-height:1.1;animation:wob 1.6s ease-in-out infinite}
+.dicebtn:active .dice{transform:scale(.9)}
+.slots{position:relative;height:312px;overflow:hidden;background:#fff;border-radius:22px}
+.slots::before{content:'';position:absolute;left:10px;right:10px;top:104px;height:104px;border:3px solid var(--red);border-radius:18px;z-index:1}
+.slots::after{content:'';position:absolute;inset:0;background:linear-gradient(#fff 2%,rgba(255,255,255,0) 34%,rgba(255,255,255,0) 66%,#fff 98%);z-index:1}
+.slots.hit::before{background:rgba(224,69,43,.1);animation:blink .22s 3}
+.slot{height:104px;display:flex;align-items:center;gap:14px;padding:0 26px}
+.slot b{font-size:21px;font-weight:800;letter-spacing:-.5px}
+.reel.stop strong{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+.confetti i{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:fall 1.5s ease-in forwards}
+@keyframes wob{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg) translateY(-6px)}}
+@keyframes blink{50%{background:rgba(224,69,43,.3)}}
+@keyframes pop{0%{transform:scale(.5)}100%{transform:scale(1)}}
+@keyframes fall{to{transform:translateY(330px) rotate(520deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.dicebtn .dice,.confetti i{animation:none}.confetti{display:none}}
 </style>
-</head>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
 <div id="cook"></div>
@@ -134,6 +151,6 @@ form.srch input{background:#fff}
 <nav class="nav" aria-label="메뉴"><button data-tab="home">홈</button><button data-tab="fridge">내 냉장고</button><button data-tab="saved">저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261224c"></script>
+<script src="app.js?v=20261224d"></script>
 </body>
 </html>
