@@ -2,7 +2,7 @@
 const NAME = '끼니픽'; // 임시 이름. 바꿀 때 여기와 index.html 의 <title>
 const $ = s => document.querySelector(s);
 const EMBED = !window.claude;
-const SCAN_URL = '';   // 사진 읽기 서버(recipe/scan) 주소. 비어 있으면 사진 올리기를 숨긴다
+const SCAN_URL = 'https://kkinipick-scan.kkinipick.workers.dev';   // 사진 읽기 서버(recipe/scan) 주소. 비어 있으면 사진 올리기를 숨긴다
 const watch = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
 const player = (r, auto) => EMBED
   ? `<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(r.id)}?playsinline=1&rel=0${auto ? '&autoplay=1&mute=1' : ''}" title="${esc(r.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`
