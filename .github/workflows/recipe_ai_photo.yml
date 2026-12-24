@@ -1,24 +1,29 @@
-name: 끼니픽 AI 사진 그리기
+name: 끼니픽 AI 사진 채우기
 
 on:
+  schedule:
+    - cron: "5 8 * * *"   # 매일 17:05 (한국) — 제미나이 하루 한도가 새로 찬 직후
   workflow_dispatch:
 permissions:
   contents: write
 
+concurrency:
+  group: recipe-ai-photo
+  cancel-in-progress: false
+
 jobs:
   draw:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: 그리기
-        run: |
-          git config user.name recipe-bot; git config user.email recipe-bot@users.noreply.github.com
-          python recipe/ai_photo.py
+      - name: 그리고 검사하기
+        run: python recipe/ai_photo.py
         env:
+          RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
