@@ -1,0 +1,22 @@
+name: 끼니픽 사진 읽기 서버 올리기
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: recipe/scan
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_DEPLOY_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: npx --yes wrangler@4 deploy
+      - name: 제미나이 열쇠 넣기
+        env:
+          KEY: ${{ secrets.SCAN_GEMINI_KEY }}
+        run: printf '%s' "$KEY" | npx --yes wrangler@4 secret put GEMINI_KEY

@@ -2,6 +2,7 @@
 const NAME = '끼니픽'; // 임시 이름. 바꿀 때 여기와 index.html 의 <title>
 const $ = s => document.querySelector(s);
 const EMBED = !window.claude;
+const SCAN_URL = '';   // 사진 읽기 서버(recipe/scan) 주소. 비어 있으면 사진 올리기를 숨긴다
 const watch = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
 const player = (r, auto) => EMBED
   ? `<div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(r.id)}?playsinline=1&rel=0${auto ? '&autoplay=1&mute=1' : ''}" title="${esc(r.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`
@@ -152,7 +153,7 @@ addEventListener('popstate', e => {
 const logo = `<button class="logo" data-tab="home" aria-label="끼니픽 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` · ${daysAgo(f.d)}일 전` : ''} ×</button>`;
-const importBox = () => EMBED ? `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">주문 목록 글자를 붙여넣으면 식재료 이름을 골라 담아요. 사진 읽기는 준비 중이에요.</p><button class="cta" data-go="paste">구매 내역 붙여넣기</button></div>` : `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">쿠팡 구매목록 캡처나 영수증 사진을 올리면 식재료만 읽어요. 이름·주소는 가리고 올려 주세요.</p><button class="cta" data-photo>캡처·영수증 올리기</button><button class="line" data-go="paste" style="margin-top:8px">구매 내역 글자로 붙여넣기</button></div>`;
+const importBox = () => EMBED && !SCAN_URL ? `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">주문 목록 글자를 붙여넣으면 식재료 이름을 골라 담아요. 사진 읽기는 준비 중이에요.</p><button class="cta" data-go="paste">구매 내역 붙여넣기</button></div>` : `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">쿠팡 구매목록 캡처나 영수증 사진을 올리면 식재료만 읽어요. 이름·주소는 가리고 올려 주세요.${EMBED ? ' 사진은 읽으려고 Google AI로 보내며, 끼니픽은 저장하지 않아요.' : ''}</p><button class="cta" data-photo>캡처·영수증 올리기</button><button class="line" data-go="paste" style="margin-top:8px">구매 내역 글자로 붙여넣기</button></div>`;
 
 const FOOT = `<p class="sub" style="padding:28px 20px 0;text-align:center">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.</p>`;
 const V = {
@@ -305,10 +306,19 @@ async function readItems(text, files) {
       if (found.size) { $('#toast').classList.remove('show'); go('confirm', [...found.values()]); } else toast('식재료 이름을 찾지 못했어요.');
       return;
     }
-    const sample = await getSample();
-    if (!sample) throw { code: 'none' };
+    const sample = EMBED ? null : await getSample();
+    if (!sample && !EMBED) throw { code: 'none' };
     let out = [];
-    if (files) {
+    if (EMBED) {
+      let parts = [];
+      for (const f of files.slice(0, 5)) parts = parts.concat(await shrink(f));
+      const over = parts.length > 8;
+      const images = await Promise.all(parts.slice(0, 8).map(b => new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result.split(',')[1]); fr.readAsDataURL(b); })));
+      const res = await fetch(SCAN_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ images, vocab: VOCAB.slice(0, 250) }) });
+      if (!res.ok) throw { code: res.status === 429 ? 'rate_limited' : 'fail' };
+      out = (await res.json()).items;
+      if (over) setTimeout(() => toast('사진이 길어서 앞부분만 읽었어요. 나머지는 따로 올려 주세요.'), 100);
+    } else if (files) {
       const lim = await sample.limits();
       if (!lim.images) throw { code: 'noimg' };
       let parts = [];
