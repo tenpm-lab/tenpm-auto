@@ -5,7 +5,7 @@
 "kw": "이상민",
 "best": 1,
 "first": "00:01",
-"last": "02:31",
+"last": "02:46",
 "sec": "연예",
 "why": "채권자들을 확인한 결과 묵묵히 채무를 대위변제한 사실이 없대요.",
 "ev": "",
@@ -36,7 +36,7 @@
 "kw": "서장훈",
 "best": 1,
 "first": "00:16",
-"last": "02:31",
+"last": "02:46",
 "sec": "경제",
 "why": "서장훈이 양재역 빌딩에 이어 홍대 건물도 200억 원에 매각을 추진하고 있대요.",
 "ev": "",
@@ -55,7 +55,7 @@
 "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
 "best": 1,
 "first": "00:47",
-"last": "02:31",
+"last": "02:46",
 "sec": "연예",
 "why": "성시경이 겨울 감성을 담은 새 발라드 곡을 발표했대요.",
 "ev": "발표",
@@ -111,7 +111,7 @@
 "kw": "fc온라인",
 "best": 1,
 "first": "02:01",
-"last": "02:31",
+"last": "02:46",
 "sec": "IT",
 "why": "서비스 종료 우려가 제기되자 운영진이 나섰으나 차가운 시선이 계속되고 있대요.",
 "ev": "",
@@ -161,7 +161,7 @@
 "kw": "소방",
 "best": 2,
 "first": "00:47",
-"last": "02:31",
+"last": "02:46",
 "sec": "사회",
 "why": "전남광주소방학교에서 신임 소방관 155명이 졸업식을 가졌대요.",
 "ev": "",
@@ -220,6 +220,37 @@
 ]
 },
 {
+"kw": "에어버스 a321neo",
+"best": 3,
+"first": "02:46",
+"last": "02:46",
+"sec": "생활",
+"why": "대한항공이 일본 히로시마와 기타큐슈 직항편을 띄웠대요.",
+"ev": "",
+"topic": "대한항공 일본 직항 확대",
+"story": "대한항공이 일본 히로시마 노선을 새로 열고 매일 운항을 시작했어요. 내년 2월부터 3월까지는 인천발 기타큐슈 노선도 매일 운항할 예정이래요. 국내 항공사들은 좌석당 비용을 낮추기 위해 해당 기종인 A321neo 도입을 확대하고 있어요.",
+"news": [
+{
+"t": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+"u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+"s": "인천일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
+},
+{
+"t": "대한항공, 내년 2∼3월 인천∼기타큐슈 직항편 운항",
+"u": "https://www.yna.co.kr/view/AKR20261223055500003",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRerd7qEFz5ZcxFDaPpMwRQtvkxk-2VmAdSevLTkyQEb3UEv_jGCj9Xtm_5ljg"
+},
+{
+"t": "일본 찾는 한국인 연간 1100만 명 육박…대한항공, 히로시마 이어 기타큐슈 취항",
+"u": "https://www.donga.com/news/Economy/article/all/20261223/135254740/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZuUcYIwiWbexL4GKBw7ZIFCLZJCw2cLS7Y87hErD52kUZTQDEhPbVF66mGuI"
+}
+]
+},
+{
 "kw": "물류",
 "best": 4,
 "first": "00:01",
@@ -242,7 +273,7 @@
 "kw": "유럽 중앙은행",
 "best": 4,
 "first": "00:47",
-"last": "02:31",
+"last": "02:46",
 "sec": "경제",
 "why": "유럽 등에서 AI 해킹 등에 대비해 현금을 챙겨두라고 권고했대요.",
 "ev": "",

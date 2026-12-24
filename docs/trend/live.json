@@ -4,7 +4,7 @@
   {
    "kw": "이상민",
    "first": "00:01",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -177,7 +177,7 @@
   {
    "kw": "서장훈",
    "first": "00:16",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -235,7 +235,7 @@
   {
    "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
    "first": "00:47",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -263,7 +263,7 @@
   {
    "kw": "소방",
    "first": "00:47",
-   "last": "02:31",
+   "last": "02:46",
    "best": 2,
    "news": [
     {
@@ -291,7 +291,7 @@
   {
    "kw": "유럽 중앙은행",
    "first": "00:47",
-   "last": "02:31",
+   "last": "02:46",
    "best": 4,
    "news": [
     {
@@ -347,7 +347,7 @@
   {
    "kw": "fc온라인",
    "first": "02:01",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -371,38 +371,39 @@
    ],
    "sec": "IT",
    "sec2": []
+  },
+  {
+   "kw": "에어버스 a321neo",
+   "first": "02:46",
+   "last": "02:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
+    },
+    {
+     "t": "대한항공, 내년 2∼3월 인천∼기타큐슈 직항편 운항",
+     "u": "https://www.yna.co.kr/view/AKR20261223055500003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRerd7qEFz5ZcxFDaPpMwRQtvkxk-2VmAdSevLTkyQEb3UEv_jGCj9Xtm_5ljg"
+    },
+    {
+     "t": "일본 찾는 한국인 연간 1100만 명 육박…대한항공, 히로시마 이어 기타큐슈 취항",
+     "u": "https://www.donga.com/news/Economy/article/all/20261223/135254740/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZuUcYIwiWbexL4GKBw7ZIFCLZJCw2cLS7Y87hErD52kUZTQDEhPbVF66mGuI"
+    }
+   ],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "밀란 대 코모": {
-   "why": "AC밀란이 코모와 1-1 무승부를 거뒀대요.",
-   "topic": "AC밀란 코모 무승부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football match action"
-   },
-   "img": "https://cdn.slist.kr/news/thumbnail/202612/790759_1206167_3756_v150.jpg",
-   "imgs": "싱글리스트",
-   "imgu": "https://www.slist.kr/news/articleView.html?idxno=790759",
-   "story": "AC밀란과 코모가 이탈리아 세리에A 16라운드에서 맞붙었어요. AC밀란은 풀리식의 선제골을 지키지 못하고 코모와 1-1 무승부를 거뒀대요. 세스크 파브레가스 코모 감독은 루카 모드리치를 위험 요소로 평가했어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdlQiCpG5Fobc7B2Q3v1EvackeMW867JV4nRwwlNhmU3CsN5O2wd0HoJqS3BU"
-  },
   "티비": {
    "why": "2026년형 가성비 TV로 가격별 최적의 선택지 가이드를 소개했대요.",
    "topic": "2026년형 가성비 TV 추천",
@@ -17879,35 +17880,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6WdPj3OAgqqljg1CqDsxX9Z4keBmEJH2aukH1aVdPsnudi5f8ydJwDmnsd-Y"
   },
-  "성시경 사랑이 눈에 보이는 것보다 가까이 있음": {
-   "why": "성시경이 겨울 감성을 담은 새 발라드 곡을 발표했대요.",
-   "topic": "성시경 신곡 발표",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "microphone recording studio"
-   },
-   "img": "https://img.sbs.co.kr/newimg/news/20261224/202253098_1280.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
-   "story": "가수 성시경이 오늘 새 발라드곡을 발매했어요. 싱어송라이터 적재가 작곡에 참여한 노래예요. 마음속 깊이 자리 잡은 사랑의 감정을 그렸대요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMjA4NzU5LXdpa2ltZWRpYS1pbWFnZS1rb3duNjMyYy5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/b607acbb-05e1-40a4-8076-d13331af6309/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/3296562/free-photo-image-recording-studio-session-podcast"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ"
-  },
   "소방": {
    "why": "전남광주소방학교에서 신임 소방관 155명이 졸업식을 가졌대요.",
    "topic": "전남광주 새내기 소방관 졸업식",
@@ -17936,6 +17908,95 @@
     "src": "https://www.flickr.com/photos/156869144@N02/52234665925"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEsVF1kKsXjNDAreISpobRpD_Y5NDvSldzLCPnKjMCc8MDInthJ0s2AhiiRpI"
+  },
+  "fc온라인": {
+   "why": "서비스 종료 우려가 제기되자 운영진이 나섰으나 차가운 시선이 계속되고 있대요.",
+   "topic": "FC온라인 서비스 종료 우려",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "video game gameplay"
+   },
+   "img": "https://cdn.ggilbo.com/news/photo/202612/1200731_1054358_448.png",
+   "imgs": "금강일보",
+   "imgu": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+   "story": "FC온라인을 둘러싸고 서비스 종료 우려가 커지면서 운영진이 나섰지만 유저들의 차가운 시선이 계속되고 있대요. 한편 넥슨은 대한축구협회와 공식 파트너십을 2030년까지 연장해 국가대표팀 라이선스를 확보했어요. 앞으로 크리스마스와 새해 버닝 일정 및 보상에 관심이 쏠려요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Action-Max-System.jpg",
+    "s": "https://api.openverse.org/v1/images/3431841c-60a4-4d74-bab9-8438bce7d83d/thumb/?format=json",
+    "by": "Evan-Amos",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=18874474"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
+  },
+  "이상민": {
+   "why": "채권자들을 확인한 결과 묵묵히 채무를 대위변제한 사실이 없대요.",
+   "topic": "이상민 채무 대위변제 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "microphone interview"
+   },
+   "img": "https://img.khan.co.kr/weekly/2026/12/24/news-p.v1.20261224.b37d1f644f844edc8a7022b82aeaa2ac_P1.png",
+   "imgs": "주간경향",
+   "imgu": "https://weekly.khan.co.kr/article/202612241944001",
+   "story": "방송인 이상민이 전처 이혜영과의 40억 빚 대위변제 논란을 두고 채권자들을 직접 만나 확인했어요. 확인 결과 과거 누군가 빚을 대신 갚아준 사실은 없다고 재반박했어요. 이번 입장을 끝으로 논란을 마무리하겠다고 전했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4153/5036393063_0b09f1c5d0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aa8f3002-d93a-45e2-bcfc-6b4f54c2b15e/thumb/?format=json",
+    "by": "Incase.",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/62021300@N00/5036393063"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkjcSoncjxYNuIXK2cSZFvesx9waLSeQir2eziI1_rYVcEfH_k4jEG56NcClM"
+  },
+  "에어버스 a321neo": {
+   "why": "대한항공이 일본 히로시마와 기타큐슈 직항편을 띄웠대요.",
+   "topic": "대한항공 일본 직항 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "airbus a321neo airplane"
+   },
+   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1340061_684332_1015_v150.jpg",
+   "imgs": "인천일보",
+   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+   "story": "대한항공이 일본 히로시마 노선을 새로 열고 매일 운항을 시작했어요. 내년 2월부터 3월까지는 인천발 기타큐슈 노선도 매일 운항할 예정이래요. 국내 항공사들은 좌석당 비용을 낮추기 위해 해당 기종인 A321neo 도입을 확대하고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4912/31698508797_4d4f0e0828_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b0e4ba88-7645-405d-a897-907058541d24/thumb/?format=json",
+    "by": "Doug Letterman",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/47335827@N00/31698508797"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
   },
   "서장훈": {
    "why": "서장훈이 양재역 빌딩에 이어 홍대 건물도 200억 원에 매각을 추진하고 있대요.",
@@ -17968,35 +18029,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTja7J-AM2qYZtNxHg9sn58FffWo3jCHWtDyW4nIm7oxIWDkAny_6LSO3aY3ew"
   },
-  "이상민": {
-   "why": "채권자들을 확인한 결과 묵묵히 채무를 대위변제한 사실이 없대요.",
-   "topic": "이상민 채무 대위변제 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "microphone interview"
-   },
-   "img": "https://img.khan.co.kr/weekly/2026/12/24/news-p.v1.20261224.b37d1f644f844edc8a7022b82aeaa2ac_P1.png",
-   "imgs": "주간경향",
-   "imgu": "https://weekly.khan.co.kr/article/202612241944001",
-   "story": "방송인 이상민이 전처 이혜영과의 40억 빚 대위변제 논란을 두고 채권자들을 직접 만나 확인했어요. 확인 결과 과거 누군가 빚을 대신 갚아준 사실은 없다고 재반박했어요. 이번 입장을 끝으로 논란을 마무리하겠다고 전했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4153/5036393063_0b09f1c5d0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/aa8f3002-d93a-45e2-bcfc-6b4f54c2b15e/thumb/?format=json",
-    "by": "Incase.",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/62021300@N00/5036393063"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkjcSoncjxYNuIXK2cSZFvesx9waLSeQir2eziI1_rYVcEfH_k4jEG56NcClM"
-  },
   "유럽 중앙은행": {
    "why": "유럽 등에서 AI 해킹 등에 대비해 현금을 챙겨두라고 권고했대요.",
    "topic": "유럽 현금 보유 권고",
@@ -18026,34 +18058,34 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_G7JPQex9bIMg5O9T6x2MfGA0bRrEMyi9MPaK-V0XVhLMz7YxK3jCMBP9GoY"
   },
-  "fc온라인": {
-   "why": "서비스 종료 우려가 제기되자 운영진이 나섰으나 차가운 시선이 계속되고 있대요.",
-   "topic": "FC온라인 서비스 종료 우려",
-   "tag": "스포츠",
+  "성시경 사랑이 눈에 보이는 것보다 가까이 있음": {
+   "why": "성시경이 겨울 감성을 담은 새 발라드 곡을 발표했대요.",
+   "topic": "성시경 신곡 발표",
+   "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "IT",
+   "ev": "발표",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "video game gameplay"
+    "q": "microphone recording studio"
    },
-   "img": "https://cdn.ggilbo.com/news/photo/202612/1200731_1054358_448.png",
-   "imgs": "금강일보",
-   "imgu": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
-   "story": "FC온라인을 둘러싸고 서비스 종료 우려가 커지면서 운영진이 나섰지만 유저들의 차가운 시선이 계속되고 있대요. 한편 넥슨은 대한축구협회와 공식 파트너십을 2030년까지 연장해 국가대표팀 라이선스를 확보했어요. 앞으로 크리스마스와 새해 버닝 일정 및 보상에 관심이 쏠려요.",
+   "img": "https://img.sbs.co.kr/newimg/news/20261224/202253098_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
+   "story": "가수 성시경이 오늘 새 발라드곡을 발매했어요. 싱어송라이터 적재가 작곡에 참여한 노래예요. 마음속 깊이 자리 잡은 사랑의 감정을 그렸대요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Action-Max-System.jpg",
-    "s": "https://api.openverse.org/v1/images/3431841c-60a4-4d74-bab9-8438bce7d83d/thumb/?format=json",
-    "by": "Evan-Amos",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=18874474"
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMjA4NzU5LXdpa2ltZWRpYS1pbWFnZS1rb3duNjMyYy5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/b607acbb-05e1-40a4-8076-d13331af6309/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/3296562/free-photo-image-recording-studio-session-podcast"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ"
   }
  },
  "recent": [
@@ -18590,32 +18622,6 @@
    ]
   },
   {
-   "kw": "술",
-   "news": [
-    {
-     "t": "“어제 마신 술인데”…출근길 음주운전 단속 줄줄이 적발",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8744276",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPG0nTiE02aMW0Q1qXftlcIVRW6rWweGPzCcY_NvyPFhwlTsgq5UXJYWg4Uug"
-    },
-    {
-     "t": "제주, 연말 출근길 숙취운전 단속했더니...줄줄이 적발",
-     "u": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604161",
-     "s": "헤드라인제주",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHI78fZq1Ph0cdrfStDtwgDr5NcRlIoNItyZrf3lQx-546Fil6YiX87Wo7MhQ"
-    },
-    {
-     "t": "[사설] 송년 술자리엔 반드시 차를 두고 갈 것",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044783",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwKt1m_JVzjNTT3MmzMxPWzgLoIySPEkiw8-SPuzOC_cIyPr2J9yJvBcyaAlg"
-    }
-   ],
-   "at": "2026-12-22 02:31",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
    "kw": "말자쇼",
    "news": [
     {
@@ -19067,7 +19073,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0p_ZD0X6axEnHMwdyE707h5NTTNXBsXAd_vuV-EZjAmFsE82d5xGWp9aPP40"
     }
    ],
-   "at": "2026-12-25 02:31",
+   "at": "2026-12-25 02:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28387,7 +28393,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWSPjF2b_HLsMpQqQmGKle2SPgMUOOnGvas88vCEQTVG-9Rum8YHfs3kb84Tw"
     }
    ],
-   "at": "2026-12-25 02:31",
+   "at": "2026-12-25 02:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28522,7 +28528,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1FkPCuvu1RK9ckxsx4JVZuuTYEgyW2kqapJCY0AqvNMU84zDhmdBKV7ciVXk"
     }
    ],
-   "at": "2026-12-25 02:31",
+   "at": "2026-12-25 02:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28548,7 +28554,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9xYxUOLYHIb4ha5lXtDTuR8b00PGyftix2jorOPxjqdJxTjyiSFxFA9juDM0"
     }
    ],
-   "at": "2026-12-25 02:31",
+   "at": "2026-12-25 02:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28574,7 +28580,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBvRHP76cF26OrhAmXAtOX2MZg0-eep-F13D60wS8R0jgK32cqjoZfOUJwO1k"
     }
    ],
-   "at": "2026-12-25 02:31",
+   "at": "2026-12-25 02:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28626,13 +28632,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
     }
    ],
-   "at": "2026-12-25 02:31",
+   "at": "2026-12-25 02:46",
    "sec": "IT",
    "sec2": []
+  },
+  {
+   "kw": "에어버스 a321neo",
+   "news": [
+    {
+     "t": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
+    },
+    {
+     "t": "대한항공, 내년 2∼3월 인천∼기타큐슈 직항편 운항",
+     "u": "https://www.yna.co.kr/view/AKR20261223055500003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRerd7qEFz5ZcxFDaPpMwRQtvkxk-2VmAdSevLTkyQEb3UEv_jGCj9Xtm_5ljg"
+    },
+    {
+     "t": "일본 찾는 한국인 연간 1100만 명 육박…대한항공, 히로시마 이어 기타큐슈 취항",
+     "u": "https://www.donga.com/news/Economy/article/all/20261223/135254740/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZuUcYIwiWbexL4GKBw7ZIFCLZJCw2cLS7Y87hErD52kUZTQDEhPbVF66mGuI"
+    }
+   ],
+   "at": "2026-12-25 02:46",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-25 02:31",
+ "updated": "2026-12-25 02:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28640,7 +28674,7 @@
  "items": [
   {
    "kw": "fc온라인",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
@@ -28667,34 +28701,6 @@
    "sec2": []
   },
   {
-   "kw": "천천히 강렬하게 파트3",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
-     "u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
-     "s": "미디어오늘",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc"
-    },
-    {
-     "t": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj3w7X4auLBRI5DlDrek7Di4HHSKuuk25SzR2LyPbX08hLZEtEJl43rQ2XWo4"
-    },
-    {
-     "t": "'천천히 강렬하게', 공개 2주차에도 2위…시청자 빨아 당기지 못했다",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6WdPj3OAgqqljg1CqDsxX9Z4keBmEJH2aukH1aVdPsnudi5f8ydJwDmnsd-Y"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
    "traffic": "500+",
    "news": [
@@ -28717,10 +28723,40 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1FkPCuvu1RK9ckxsx4JVZuuTYEgyW2kqapJCY0AqvNMU84zDhmdBKV7ciVXk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "에어버스 a321neo",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
+    },
+    {
+     "t": "대한항공, 내년 2∼3월 인천∼기타큐슈 직항편 운항",
+     "u": "https://www.yna.co.kr/view/AKR20261223055500003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRerd7qEFz5ZcxFDaPpMwRQtvkxk-2VmAdSevLTkyQEb3UEv_jGCj9Xtm_5ljg"
+    },
+    {
+     "t": "일본 찾는 한국인 연간 1100만 명 육박…대한항공, 히로시마 이어 기타큐슈 취항",
+     "u": "https://www.donga.com/news/Economy/article/all/20261223/135254740/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZuUcYIwiWbexL4GKBw7ZIFCLZJCw2cLS7Y87hErD52kUZTQDEhPbVF66mGuI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "소방",
@@ -28837,6 +28873,34 @@
    "sec2": []
   },
   {
+   "kw": "천천히 강렬하게 파트3",
+   "traffic": "",
+   "news": [
+    {
+     "t": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+     "u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
+     "s": "미디어오늘",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc"
+    },
+    {
+     "t": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj3w7X4auLBRI5DlDrek7Di4HHSKuuk25SzR2LyPbX08hLZEtEJl43rQ2XWo4"
+    },
+    {
+     "t": "'천천히 강렬하게', 공개 2주차에도 2위…시청자 빨아 당기지 못했다",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6WdPj3OAgqqljg1CqDsxX9Z4keBmEJH2aukH1aVdPsnudi5f8ydJwDmnsd-Y"
+    }
+   ],
+   "mark": "down",
+   "d": -6,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "나홀로집에2",
    "traffic": "",
    "news": [
@@ -28859,8 +28923,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbyUZm55VzuggkycjSSj0A3mO6E9gpjLppWiGmtf5mQQ7D3iLrNO7p3A2xNg4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -28888,38 +28952,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
-   "kw": "물류",
-   "traffic": "",
-   "news": [
-    {
-     "t": "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
-     "u": "https://www.yna.co.kr/view/AKR20261224147100030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-07imn_B9npjX-SjdRIyZnPAPP89hideS3xxmB_S7tvnJEvOToWwEnymEyXM"
-    },
-    {
-     "t": "동원그룹, 임원 16명 인사…물류·글로벌 사업에 힘",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=04477206645681800&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUGVg18sSlobPQiBT4wRXXLXo0JR7hRQnMQFG1_hA7y9oISpLHQh74o2m7TE4"
-    },
-    {
-     "t": "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사",
-     "u": "https://www.donga.com/news/Economy/article/all/20261224/135263490/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBwDe8av0X-tZN9LS1B6iZYMVNcJ311_0JU1M6_CZqxTbiPW5vBhNgfsNQ-is"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "경제"
+   "sec": "사회"
   }
  ]
 }
