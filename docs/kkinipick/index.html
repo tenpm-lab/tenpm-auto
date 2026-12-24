@@ -143,6 +143,7 @@ form.srch input{background:#fff}
 @keyframes pop{0%{transform:scale(.5)}100%{transform:scale(1)}}
 @keyframes fall{to{transform:translateY(330px) rotate(520deg);opacity:0}}
 @media (prefers-reduced-motion:reduce){.dicebtn .dice,.confetti i{animation:none}.confetti{display:none}}
+.tile .ai{position:absolute;right:3px;bottom:3px;z-index:2;font:700 9px/1.4 sans-serif;font-style:normal;color:#fff;background:rgba(0,0,0,.45);border-radius:4px;padding:0 4px}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -151,6 +152,6 @@ form.srch input{background:#fff}
 <nav class="nav" aria-label="메뉴"><button data-tab="home">홈</button><button data-tab="fridge">내 냉장고</button><button data-tab="saved">저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261224d"></script>
+<script src="app.js?v=20261224e"></script>
 </body>
 </html>
