@@ -27,8 +27,8 @@ def describe(models, d):
     while models:
         try:
             return p.gem(models[0], [{"text": ASK.format(dish=d["menu"], ing=ing)}])["d"]
-        except urllib.error.HTTPError as e:
-            print("  제미나이", models.pop(0), e.code, flush=True)
+        except Exception as e:
+            print("  제미나이", models.pop(0), getattr(e, "code", type(e).__name__), flush=True)
     return None
 
 
