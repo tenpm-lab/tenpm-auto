@@ -5,7 +5,7 @@
 "kw": "이상민",
 "best": 1,
 "first": "00:01",
-"last": "00:31",
+"last": "00:47",
 "sec": "연예",
 "why": "채권자들을 확인한 결과 묵묵히 채무를 대위변제한 사실이 없대요.",
 "ev": "",
@@ -36,7 +36,7 @@
 "kw": "서장훈",
 "best": 1,
 "first": "00:16",
-"last": "00:31",
+"last": "00:47",
 "sec": "경제",
 "why": "서장훈이 양재역 빌딩에 이어 홍대 건물도 200억 원에 매각을 추진하고 있대요.",
 "ev": "",
@@ -52,10 +52,41 @@
 ]
 },
 {
+"kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+"best": 1,
+"first": "00:47",
+"last": "00:47",
+"sec": "연예",
+"why": "성시경이 겨울 감성을 담은 새 발라드 곡을 발표했대요.",
+"ev": "발표",
+"topic": "성시경 신곡 발표",
+"story": "가수 성시경이 오늘 새 발라드곡을 발매했어요. 싱어송라이터 적재가 작곡에 참여한 노래예요. 마음속 깊이 자리 잡은 사랑의 감정을 그렸대요.",
+"news": [
+{
+"t": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8747069",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ"
+},
+{
+"t": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmd0cgQG-Hvdh52AQffIVxQIwKhk2DSCrobzwVyycu0D8BSHM-2REx2gWzTqs"
+},
+{
+"t": "성시경, 24일 감성 발라드로 컴백…발라드 황태자의 귀환",
+"u": "https://www.donga.com/news/Entertainment/article/all/20261223/135252824/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1FkPCuvu1RK9ckxsx4JVZuuTYEgyW2kqapJCY0AqvNMU84zDhmdBKV7ciVXk"
+}
+]
+},
+{
 "kw": "나홀로집에2",
 "best": 2,
 "first": "00:01",
-"last": "00:31",
+"last": "00:47",
 "sec": "생활",
 "why": "영화 속 케빈의 털모자가 경매에서 1억 3000만 원에 낙찰됐대요.",
 "ev": "",
@@ -79,6 +110,37 @@
 "u": "https://sports.donga.com/ent/article/all/20261223/135254316/1",
 "s": "스포츠동아",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbyUZm55VzuggkycjSSj0A3mO6E9gpjLppWiGmtf5mQQ7D3iLrNO7p3A2xNg4"
+}
+]
+},
+{
+"kw": "소방",
+"best": 2,
+"first": "00:47",
+"last": "00:47",
+"sec": "사회",
+"why": "전남광주소방학교에서 신임 소방관 155명이 졸업식을 가졌대요.",
+"ev": "",
+"topic": "전남광주 새내기 소방관 졸업식",
+"story": "전남광주소방학교에서 신임 소방관 155명이 졸업식을 가졌대요. 24주간의 교육을 마친 새내기 소방관들이 재난 대응 현장에 배치돼요. 이들은 시민의 생명과 재산을 지키겠다고 선서했어요.",
+"news": [
+{
+"t": "\"국민 생명·재산 지킨다\"…전남광주시 새내기 소방관 155명 졸업식 - 보도자료 | 기사",
+"u": "https://news.tf.co.kr/read/releasecopy/2405511.htm",
+"s": "더팩트",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEsVF1kKsXjNDAreISpobRpD_Y5NDvSldzLCPnKjMCc8MDInthJ0s2AhiiRpI"
+},
+{
+"t": "전남광주통합특별시 소방학교, 신임 소방관 155명 배출",
+"u": "https://www.thepowernews.co.kr/view.php?ud=202612241705308683caa2b7671d_7",
+"s": "m.thepowernews.co.kr",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTej08fjjlEPHlVdjnT4yI_ShvCP8NkpWw-U1adDaJPLAlfhuQut52PJ-Cw2PQ"
+},
+{
+"t": "전남광주 새내기 소방관 155명 \"시민 생명 지킨다\" 엄숙 선서",
+"u": "https://www.news1.kr/local/gwangju-jeonnam/6398492",
+"s": "뉴스1",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSW3dfSqFVOgKyLreBHXxT0_lPi77Y-WmUaVc42s4v9rMPtjDnVb6yA8PuV58I"
 }
 ]
 },
@@ -129,6 +191,25 @@
 "u": "https://www.edaily.co.kr/News/Read?newsId=04477206645681800&mediaCodeNo=257",
 "s": "이데일리",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUGVg18sSlobPQiBT4wRXXLXo0JR7hRQnMQFG1_hA7y9oISpLHQh74o2m7TE4"
+}
+]
+},
+{
+"kw": "유럽 중앙은행",
+"best": 4,
+"first": "00:47",
+"last": "00:47",
+"sec": "경제",
+"why": "유럽 등에서 AI 해킹 등에 대비해 현금을 챙겨두라고 권고했대요.",
+"ev": "",
+"topic": "유럽 현금 보유 권고",
+"story": "유럽 금융당국이 비상용 현금 보유를 권고하고 나섰어요. AI 해킹 등 사이버 공격으로 결제와 금융망이 멈출 상황을 우려해서예요. 캐나다 정부도 최신 공격에 대비해 현금 보유를 당부했어요.",
+"news": [
+{
+"t": "AI 해킹에 현금 챙기라는 유럽 … '지갑 없는 한국'의 금융망은 안전한가",
+"u": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450198.html",
+"s": "뉴데일리 경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBUNSw20tNGE2bFZIfNVuJowvwiXjhPfezTx1WvHOfGZwhQMjssxPLnKnFfv0"
 }
 ]
 },
