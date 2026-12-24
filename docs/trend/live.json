@@ -3553,7 +3553,7 @@
   {
    "kw": "나솔",
    "first": "19:01",
-   "last": "20:02",
+   "last": "20:17",
    "best": 1,
    "news": [
     {
@@ -3581,7 +3581,7 @@
   {
    "kw": "고경표",
    "first": "19:01",
-   "last": "20:02",
+   "last": "20:17",
    "best": 2,
    "news": [
     {
@@ -3641,7 +3641,7 @@
   {
    "kw": "시위",
    "first": "19:16",
-   "last": "20:02",
+   "last": "20:17",
    "best": 1,
    "news": [
     {
@@ -3669,7 +3669,7 @@
   {
    "kw": "부산 kcc 대 원주 db",
    "first": "19:46",
-   "last": "20:02",
+   "last": "20:17",
    "best": 1,
    "news": [
     {
@@ -3697,7 +3697,7 @@
   {
    "kw": "sll 결승",
    "first": "19:46",
-   "last": "20:02",
+   "last": "20:17",
    "best": 2,
    "news": [
     {
@@ -3727,7 +3727,7 @@
   {
    "kw": "조영남",
    "first": "20:02",
-   "last": "20:02",
+   "last": "20:17",
    "best": 1,
    "news": [
     {
@@ -3751,67 +3751,95 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "수원 kt 대 안양 정관장",
+   "first": "20:17",
+   "last": "20:17",
+   "best": 1,
+   "news": [
+    {
+     "t": "프로농구 정관장, 리드 내보내고 KCC서 뛴 에르난데스 영입",
+     "u": "https://www.yna.co.kr/view/AKR20261223173800007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyEoik-lNwZRN0dX1jYOrCMTYkDDuF-NV2t0gOa35sbQD2HAokQX-MsqJ9kRY"
+    },
+    {
+     "t": "[사진]오효정 치어리더, '크리스마스 이브에 찾아온 산타걸'",
+     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/24/GA3GGYRVG4YWEMZQHA3WGNRQHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_s0Xctc3MP0W8L_iSxC2tNmHDjO1PQ4dX8--JMxNEWy6jlE0dCIVTbCHBUBE"
+    },
+    {
+     "t": "[AI프리뷰] 24일 KBL 수원 KT-안양 정관장전, 에르난데스 영입한 정관장 3연패 탈출할까",
+     "u": "https://www.newspim.com/news/view/20261223001320",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcBOqmkzD1Da0wX_ESCLevA1Ukbsp1S87AXm084MQMi6AuLOceocM7ADleno"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "김태규",
+   "first": "20:17",
+   "last": "20:17",
+   "best": 2,
+   "news": [
+    {
+     "t": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
+     "u": "https://www.yna.co.kr/view/AKR20261224078800001",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQ9J2b_k-buOyjdvxms9heM5fajw8ALFKPzdNydHG-MZV1MCbVZXhXdFy52o"
+    },
+    {
+     "t": "국회 ‘탄핵 대치’에 예금자보험법 등 연내 처리 무산 우려",
+     "u": "https://www.donga.com/news/Politics/article/all/20261224/135262872/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZcSBuEHutvnh_vAlS6Sdlg2DciTF8bwuRZuVLWCBARBZy-GLHPeUxR_rK2V8"
+    },
+    {
+     "t": "워크아웃 제도 4년 더 연장…기업구조조정 촉진법 국무회의 통과",
+     "u": "https://stock.mk.co.kr/news/view/1223307",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJNxfOMtBLekCoj8RfxozgJxMimv3MRog0U-XmbvwtRBwEzEU0gNHG44McfXk"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "트로트",
+   "first": "20:17",
+   "last": "20:17",
+   "best": 3,
+   "news": [
+    {
+     "t": "박선주 \"제2의 임영웅\"→붐 눈물 쏟게 한 참가자까지…'미스터트롯4', 역대급 무대 예고",
+     "u": "https://biz.chosun.com/entertainment/tv/2026/12/24/GI4TGNDEMU3TCNLGG44GKMDCMY/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXSScxN2Bq6c8u2BiD_wqhzUxdrY4YT_qHkd2Hn9SXj976PV72Deog5ZsUDFU"
+    },
+    {
+     "t": "박시환·V.O.S 김경록, 트로트 도전…“수입 끊겨 배달” (미스터트롯4)",
+     "u": "https://sports.donga.com/ent/article/all/20261224/135260412/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRREzWwbQuPkkaX-MZEU_5UMG7kk0xlG0SxQOyKfJ3mMF9cybMKdSsZXZKJsk"
+    },
+    {
+     "t": "7세 최연소부터 설운도 아들까지 올하트 9명 폭발…‘미스터트롯4’ 첫방 10.6% 1위",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854358",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQMP1AvPzJYONzaQk6EfhNZGOvnfyXIjP3GIMgAwR6SlWk3P8MToj3FUuu1g"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "구성환": {
-   "why": "구성환이 13살 차이 나는 노재원과 친구가 되었대요.",
-   "topic": "구성환 노재원 친구",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "television studio"
-   },
-   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
-   "imgs": "MBC",
-   "imgu": "https://m.imbc.com/enews/view/528611",
-   "story": "배우 구성환이 '나 혼자 산다'에서 13살 차이 나는 노재원과 나이를 초월한 친구가 되었대요. 고흥 촬영장에서 아침부터 혈압약과 식도염약을 챙겨 먹고 피부 관리를 하는 일상을 공개했어요. 늘 텀블러로 알았던 물건이 노재원이 준 도시락통이었다는 사실도 밝혀져 화제를 모았어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5330/7432171056_48b21b5bc9_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f38c942f-1c87-49f3-89a9-41060d4893fd/thumb/?format=json",
-    "by": "futureshape",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/55231259@N00/7432171056"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCqO9N2zB_vnS5awTL95cQGyAR1TIP6LWF4q10xYqZF4Q7GELFkieob7KY9gk"
-  },
-  "장재인": {
-   "why": "하석진과 안희연이 주연인 드라마 '사랑이 온다'의 OST인 '눈빛'을 부르며 가창에 참여했대요.",
-   "topic": "장재인 드라마 OST 발매",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sheet music microphone"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26121901002327900244091.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
-   "story": "싱어송라이터 장재인이 KBS 2TV 주말드라마 '사랑이 온다'의 OST '눈빛'을 발매했어요. 이번 곡은 담백한 피아노와 따뜻한 기타 사운드를 바탕으로 상대의 슬픔을 위로하는 진심을 담았대요. 장재인과 유용호가 공동으로 작사에 참여해 곡의 서정적인 감성을 극대화했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcbwm1SgbpGXaxK-PxRPBLt7cyLMFJW-nRLizB1c2lUaBXt3bknjZ1RWbJK6c",
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTEyL2xyL21vbnoxNzI1NTktaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/339213b5-ba37-48c0-9631-3c1cbf298120/thumb/?format=json",
-    "by": "museumofnewzealand",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/13029643/senior-orchestra-group-1930-william-oakley"
-   }
-  },
   "김정현 아나운서": {
    "why": "고려대 탄핵 규탄 보도를 언급하며 MBC 보도를 향해 소신 있는 작심 발언을 했대요.",
    "topic": "김정현 아나운서 소신 발언",
@@ -16355,35 +16383,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVy6viZu0owj9qIOFsNRwDZzHqBnGhpHbSxbvhaq4Y_gSyA3MOPqTbcV7ZJxw"
   },
-  "트로트": {
-   "why": "트로트 가수 성민지가 사랑나눔 종이비행기 후원의 밤에서 열창했대요.",
-   "topic": "트로트 가수 성민지 열창",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trot singer concert"
-   },
-   "img": "https://cdn.thepublic.kr/news/photo/202612/332856_337529_5945.jpg",
-   "imgs": "더퍼블릭",
-   "imgu": "https://www.thepublic.kr/news/articleView.html?idxno=332856",
-   "story": "트로트 가수 성민지가 사랑나눔 종이비행기 후원의 밤에서 열창했어요. 가수 신성은 단양 여행 근황을 공개했고, 2AM 창민은 트로트에 도전해 TOP7에 진입했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5616/15588994087_87c6894a59_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bc3a7c90-8c77-4cd0-9e5b-6cd0b6df3e22/thumb/?format=json",
-    "by": "Infrogmation",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/29350288@N06/15588994087"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfptpl2qblu66ezGHULvXD8sf6HDb6XVE1l_G5DJq9Z46R8YL7RURBeahXMPA"
-  },
   "뮤즈": {
    "why": "메타에서 AI 에이전트끼리 대화해 약속 잡는 뮤즈 네트워크를 출시했대요.",
    "topic": "메타 뮤즈 네트워크 출시",
@@ -21254,35 +21253,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe8kobtDpYVLVmkcdJt7v9Ii7s4Y63IezUej1tVNTQWhNQn9DU7X41M2rvvJk"
   },
-  "부산 kcc 대 원주 db": {
-   "why": "오늘 KBL 부산 KCC와 원주 DB의 경기가 열린대요.",
-   "topic": "KCC DB 농구 경기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game stadium"
-   },
-   "img": "https://img.newspim.com/news/2026/12/23/2612231537400680_924_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20261223001067",
-   "story": "오늘 부산 KCC와 원주 DB의 KBL 경기가 열렸대요. 원주 DB는 부산 원정에서 KCC를 상대하며, 헨리 엘런슨은 출전하고 이유진과 이채영은 결장해요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZybWF0aGV3aGVucnkwMDAwNy1pbWFnZS1rd3Z3eDc2YS5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/710dd12e-8bf1-49cc-9f0d-79b5973bd17f/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/5917673/image-lights-public-domain-people"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtNt3LGBzKRUBKwMwdevuEeP4uo9HZUrEAQbC2IUfN3tnKhI-GHUUGsb4690"
-  },
   "kf-21 보라매": {
    "why": "미국산 심장 문제와 트럼프의 수출 반대 가능성으로 발목이 잡힐 수 있대요.",
    "topic": "KF-21 전투기 수출",
@@ -21343,6 +21313,93 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpYIF9qmnteFJeg9X5B4WXxnObqqi0_-KOPYNQZ7kNiamGwlw7nRvb-VtJFuI"
   },
+  "가비": {
+   "why": "댄서 가비가 3세 연하 싱어송라이터와의 결혼과 임신을 깜짝 발표했대요.",
+   "topic": "댄서 가비 결혼 및 임신 발표",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding ring bouquet"
+   },
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224161700005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224161700005",
+   "story": "댄서 가비가 3세 연하 싱어송라이터 로브와의 결혼과 임신 소식을 깜짝 발표했어요. 2년 열애 끝에 결혼과 함께 임신 사실을 고백하면서 겹경사로 화제가 되었어요. 내년 5월 출산을 앞두고 있으며 출산 후 결혼식을 올릴 예정이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3038/2420103611_8c18fc57dd_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3435cda1-024f-4172-ac27-480da782c132/thumb/?format=json",
+    "by": "apdk",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/62337512@N00/2420103611"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx474FRuQcEaHD2KnpgPYP_NAsG6jQQzFHA7HsFCgdaip2gq0WKI35-sp0IJs"
+  },
+  "부산 kcc 대 원주 db": {
+   "why": "오늘 KBL 부산 KCC와 원주 DB의 경기가 열린대요.",
+   "topic": "KCC DB 농구 경기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball game stadium"
+   },
+   "img": "https://img.newspim.com/news/2026/12/23/2612231537400680_924_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261223001067",
+   "story": "오늘 부산 KCC와 원주 DB의 KBL 경기가 열렸대요. 원주 DB는 부산 원정에서 KCC를 상대하며, 헨리 엘런슨은 출전하고 이유진과 이채영은 결장해요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2ZybWF0aGV3aGVucnkwMDAwNy1pbWFnZS1rd3Z3eDc2YS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/710dd12e-8bf1-49cc-9f0d-79b5973bd17f/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/5917673/image-lights-public-domain-people"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQMtNt3LGBzKRUBKwMwdevuEeP4uo9HZUrEAQbC2IUfN3tnKhI-GHUUGsb4690"
+  },
+  "트로트": {
+   "why": "트로트 가수 성민지가 사랑나눔 종이비행기 후원의 밤에서 열창했대요.",
+   "topic": "트로트 가수 성민지 열창",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trot singer concert"
+   },
+   "img": "https://cdn.thepublic.kr/news/photo/202612/332856_337529_5945.jpg",
+   "imgs": "더퍼블릭",
+   "imgu": "https://www.thepublic.kr/news/articleView.html?idxno=332856",
+   "story": "TV조선 미스터트롯4가 첫 방송에서 시청률 10.6%를 기록하며 목요 예능 1위를 차지했어요. 박시환과 V.O.S 김경록 등 타장르부 참가자들의 무대가 예고되었어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5616/15588994087_87c6894a59_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bc3a7c90-8c77-4cd0-9e5b-6cd0b6df3e22/thumb/?format=json",
+    "by": "Infrogmation",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/29350288@N06/15588994087"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfptpl2qblu66ezGHULvXD8sf6HDb6XVE1l_G5DJq9Z46R8YL7RURBeahXMPA"
+  },
   "sll 결승": {
    "why": "SOOP SLL 윈터 결승전이 오는 27일에 개최된다고 해요.",
    "topic": "SOOP SLL 결승전 개최",
@@ -21374,122 +21431,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
   },
-  "시위": {
-   "why": "서강대교에서 고공 시위를 벌인 50대 남성이 구속됐대요.",
-   "topic": "서강대교 고공시위 50대 구속",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police arrest"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224057251004_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224057251004",
-   "story": "서강대교 남단 도로 표지판 위에서 고공 시위를 벌인 50대 남성 전모씨가 구속됐어요. 전씨는 국민명령서발표 현수막을 내걸고 5시간 넘게 농성을 벌였어요. 도주 및 증거 인멸 우려가 있다는 이유로 구속 영장이 발부됐어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1291/534998096_9619c51078_b.jpg",
-    "s": "https://api.openverse.org/v1/images/54d0565a-0a0e-46ba-90f6-743e2ec95b12/thumb/?format=json",
-    "by": "Richard Masoner / Cyclelicious",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/99247795@N00/534998096"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcug7C_-lj3hadE4NLZ2SZYtglrOO03WsqbC6Ucpi04dWZ6iIhcFOcU7g6lq8"
-  },
-  "조영남": {
-   "why": "조영남이 101명의 스타 중 전처 윤여정을 가장 빛나는 천재였다고 고백했대요.",
-   "topic": "조영남 전처 윤여정 언급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "painter art exhibition"
-   },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224108800005_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224108800005",
-   "story": "조영남이 자신에게 영향을 준 인물 101명을 담은 신간을 출간했어요. 책의 마지막 인물로 전처인 윤여정을 꼽았어요. 윤여정을 자신에게 가장 빛나는 천재였다고 고백했대요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7382/9433423871_ec9ee21924_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b69d3a69-9919-42a3-9e6f-84028be4dc5a/thumb/?format=json",
-    "by": "Dimitry B",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/61533954@N00/9433423871"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzFMc-L9GRybzGeqFtUZ-b1tUedj5BPo8-0ztRkHlsMtpMZUK2QYrtnx0tSxg"
-  },
-  "가비": {
-   "why": "댄서 가비가 3세 연하 싱어송라이터와의 결혼과 임신을 깜짝 발표했대요.",
-   "topic": "댄서 가비 결혼 및 임신 발표",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ring bouquet"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224161700005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224161700005",
-   "story": "댄서 가비가 3세 연하 싱어송라이터 로브와의 결혼과 임신 소식을 깜짝 발표했어요. 2년 열애 끝에 결혼과 함께 임신 사실을 고백하면서 겹경사로 화제가 되었어요. 내년 5월 출산을 앞두고 있으며 출산 후 결혼식을 올릴 예정이래요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3038/2420103611_8c18fc57dd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3435cda1-024f-4172-ac27-480da782c132/thumb/?format=json",
-    "by": "apdk",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/62337512@N00/2420103611"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx474FRuQcEaHD2KnpgPYP_NAsG6jQQzFHA7HsFCgdaip2gq0WKI35-sp0IJs"
-  },
-  "나솔": {
-   "why": "나는 솔로 32기 옥순과 광수가 오늘 재혼한다고 발표했대요.",
-   "topic": "나솔 32기 옥순 광수 결혼",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ceremony celebration"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GEZDCMJRHAYDMNBTGUYTIYTDHE.png?auth=b3ad7532586abfe8b75a8a49af1f851b6c03ea689ace58633e7d843285222872&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MMZDGZRTGIYTMYJXGJRDENBSGE/",
-   "story": "나는 솔로 32기 돌싱 특집 최종 커플인 옥순과 광수가 오늘 결혼을 발표했어요. 실패를 또 할 수는 없기에 결혼한다고 밝혔대요. 크리스마스이브에 전해진 깜짝 소식으로 많은 이들의 관심을 받고 있어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3874/14451152538_3a8a60c3cf_b.jpg",
-    "s": "https://api.openverse.org/v1/images/751f8591-8310-4fba-a2e4-65015251746b/thumb/?format=json",
-    "by": "be creator",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/119678691@N02/14451152538"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4kr50d47TLM6FTMCDbebv2jRe58exNAmyYyMhtv5BY1xAnFAXtmIBlLmykFA"
-  },
   "고경표": {
    "why": "음주운전을 하다가 청소차를 들이받아 약식기소되었대요.",
    "topic": "배우 고경표 음주운전 약식기소",
@@ -21520,6 +21461,134 @@
     "src": "https://www.flickr.com/photos/96083563@N00/144775508"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjeQ_b_n8FMTRAYQwZQf55M6JW2ieEGTzk7bjm95n_p9qXamANwd6O6q1tfKg"
+  },
+  "조영남": {
+   "why": "조영남이 101명의 스타 중 전처 윤여정을 가장 빛나는 천재였다고 고백했대요.",
+   "topic": "조영남 전처 윤여정 언급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "painter art exhibition"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224108800005_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224108800005",
+   "story": "조영남이 자신에게 영향을 준 인물 101명을 담은 신간을 출간했어요. 책의 마지막 인물로 전처인 윤여정을 꼽았어요. 윤여정을 자신에게 가장 빛나는 천재였다고 고백했대요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7382/9433423871_ec9ee21924_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b69d3a69-9919-42a3-9e6f-84028be4dc5a/thumb/?format=json",
+    "by": "Dimitry B",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/61533954@N00/9433423871"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzFMc-L9GRybzGeqFtUZ-b1tUedj5BPo8-0ztRkHlsMtpMZUK2QYrtnx0tSxg"
+  },
+  "시위": {
+   "why": "서강대교에서 고공 시위를 벌인 50대 남성이 구속됐대요.",
+   "topic": "서강대교 고공시위 50대 구속",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police arrest"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224057251004_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224057251004",
+   "story": "서강대교 남단 도로 표지판 위에서 고공 시위를 벌인 50대 남성 전모씨가 구속됐어요. 전씨는 국민명령서발표 현수막을 내걸고 5시간 넘게 농성을 벌였어요. 도주 및 증거 인멸 우려가 있다는 이유로 구속 영장이 발부됐어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1291/534998096_9619c51078_b.jpg",
+    "s": "https://api.openverse.org/v1/images/54d0565a-0a0e-46ba-90f6-743e2ec95b12/thumb/?format=json",
+    "by": "Richard Masoner / Cyclelicious",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/99247795@N00/534998096"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcug7C_-lj3hadE4NLZ2SZYtglrOO03WsqbC6Ucpi04dWZ6iIhcFOcU7g6lq8"
+  },
+  "김태규": {
+   "why": "",
+   "tag": "",
+   "by": "기사",
+   "topic": "",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122317480001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224078800001"
+  },
+  "나솔": {
+   "why": "나는 솔로 32기 옥순과 광수가 오늘 재혼한다고 발표했대요.",
+   "topic": "나솔 32기 옥순 광수 결혼",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding ceremony celebration"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GEZDCMJRHAYDMNBTGUYTIYTDHE.png?auth=b3ad7532586abfe8b75a8a49af1f851b6c03ea689ace58633e7d843285222872&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MMZDGZRTGIYTMYJXGJRDENBSGE/",
+   "story": "나는 솔로 32기 돌싱 특집 최종 커플인 옥순과 광수가 오늘 결혼을 발표했어요. 실패를 또 할 수는 없기에 결혼한다고 밝혔대요. 크리스마스이브에 전해진 깜짝 소식으로 많은 이들의 관심을 받고 있어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3874/14451152538_3a8a60c3cf_b.jpg",
+    "s": "https://api.openverse.org/v1/images/751f8591-8310-4fba-a2e4-65015251746b/thumb/?format=json",
+    "by": "be creator",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/119678691@N02/14451152538"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4kr50d47TLM6FTMCDbebv2jRe58exNAmyYyMhtv5BY1xAnFAXtmIBlLmykFA"
+  },
+  "수원 kt 대 안양 정관장": {
+   "why": "에르난데스를 영입한 정관장이 3연패를 탈출할지 주목된대요.",
+   "topic": "수원 KT 안양 정관장전",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball game court"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223173800007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223173800007",
+   "story": "안양 정관장이 데이본 리드와 결별하고 드완 에르난데스를 영입했어요. 24일 열리는 수원 KT와의 경기에서 정관장이 3연패를 탈출할지 주목돼요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7632/16811802575_1d4da90950_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fa1036ca-6aa9-43bd-bdd3-0db78afc6d1b/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/16811802575"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyEoik-lNwZRN0dX1jYOrCMTYkDDuF-NV2t0gOa35sbQD2HAokQX-MsqJ9kRY"
   }
  },
  "recent": [
@@ -27562,25 +27631,25 @@
    "kw": "트로트",
    "news": [
     {
-     "t": "[단독]V.O.S 리더 박지헌, 사랑나눔 위해 창원까지 달려갔다",
-     "u": "https://www.thepublic.kr/news/articleView.html?idxno=332894",
-     "s": "더퍼블릭",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwgt9GyKxEIKcSN08RpCHMUTBnGrZqeZT3yguEQaZB8DR2OoD1orn-NmpT7BI"
+     "t": "박선주 \"제2의 임영웅\"→붐 눈물 쏟게 한 참가자까지…'미스터트롯4', 역대급 무대 예고",
+     "u": "https://biz.chosun.com/entertainment/tv/2026/12/24/GI4TGNDEMU3TCNLGG44GKMDCMY/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXSScxN2Bq6c8u2BiD_wqhzUxdrY4YT_qHkd2Hn9SXj976PV72Deog5ZsUDFU"
     },
     {
-     "t": "트로트 가수 배진아, ‘사랑나눔 종이비행기 후원의 밤’서 열창",
-     "u": "https://www.thepublic.kr/news/articleView.html?idxno=332862",
-     "s": "더퍼블릭",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSn9Wi4daCPdGDlFUqrLZQGu3MsXEJ_VDmZmpiVdTRfRtgGb5_3J0XkhB6oTL4"
+     "t": "박시환·V.O.S 김경록, 트로트 도전…“수입 끊겨 배달” (미스터트롯4)",
+     "u": "https://sports.donga.com/ent/article/all/20261224/135260412/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRREzWwbQuPkkaX-MZEU_5UMG7kk0xlG0SxQOyKfJ3mMF9cybMKdSsZXZKJsk"
     },
     {
-     "t": "트로트 가수 성민지, ‘사랑나눔 종이비행기 후원의 밤’서 열창",
-     "u": "https://www.thepublic.kr/news/articleView.html?idxno=332856",
-     "s": "더퍼블릭",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfptpl2qblu66ezGHULvXD8sf6HDb6XVE1l_G5DJq9Z46R8YL7RURBeahXMPA"
+     "t": "7세 최연소부터 설운도 아들까지 올하트 9명 폭발…‘미스터트롯4’ 첫방 10.6% 1위",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854358",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQMP1AvPzJYONzaQk6EfhNZGOvnfyXIjP3GIMgAwR6SlWk3P8MToj3FUuu1g"
     }
    ],
-   "at": "2026-12-23 14:46",
+   "at": "2026-12-24 20:17",
    "sec": "연예",
    "sec2": []
   },
@@ -31793,7 +31862,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbWgzGwu1dzGUix_1wx95caIlEkrjEeKXNssTHOqvPE0ttNp0SR6dT6RoFhTU"
     }
    ],
-   "at": "2026-12-24 20:02",
+   "at": "2026-12-24 20:17",
    "sec": "연예",
    "sec2": []
   },
@@ -31819,7 +31888,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkq0Y1I6TJ7eNRLUbuBvDzNBas5R11Lu0yVzTUSggIJMm2cM7hlRX1F0vGXX8"
     }
    ],
-   "at": "2026-12-24 20:02",
+   "at": "2026-12-24 20:17",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -31875,7 +31944,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH0P5z7znsQTdK0uebSdRSjMkl4f9frQhxekeAhRGYQJr7d_DVyIOdMSFnqp4"
     }
    ],
-   "at": "2026-12-24 20:02",
+   "at": "2026-12-24 20:17",
    "sec": "사회",
    "sec2": []
   },
@@ -31901,7 +31970,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSst6MNs-eSF7LV0B2KNJ0BSqR81jRmrKH7uYpPSX5V7RMNgOJQmhZl6iHcG5k"
     }
    ],
-   "at": "2026-12-24 20:02",
+   "at": "2026-12-24 20:17",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31927,7 +31996,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUHB4mPpt8yX7JWAWCl756q4J7dJSrxIBGJJQ0ghci4dshybfv0j6QC0t7gaE"
     }
    ],
-   "at": "2026-12-24 20:02",
+   "at": "2026-12-24 20:17",
    "sec": "스포츠",
    "sec2": [
     "IT"
@@ -31955,23 +32024,133 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5MeMTv395U-IVyHOU8prQT-ogkLz8hZ-RCbpUsRO9TDY9ir4tdRpU0wQ06JU"
     }
    ],
-   "at": "2026-12-24 20:02",
+   "at": "2026-12-24 20:17",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "수원 kt 대 안양 정관장",
+   "news": [
+    {
+     "t": "프로농구 정관장, 리드 내보내고 KCC서 뛴 에르난데스 영입",
+     "u": "https://www.yna.co.kr/view/AKR20261223173800007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyEoik-lNwZRN0dX1jYOrCMTYkDDuF-NV2t0gOa35sbQD2HAokQX-MsqJ9kRY"
+    },
+    {
+     "t": "[사진]오효정 치어리더, '크리스마스 이브에 찾아온 산타걸'",
+     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/24/GA3GGYRVG4YWEMZQHA3WGNRQHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_s0Xctc3MP0W8L_iSxC2tNmHDjO1PQ4dX8--JMxNEWy6jlE0dCIVTbCHBUBE"
+    },
+    {
+     "t": "[AI프리뷰] 24일 KBL 수원 KT-안양 정관장전, 에르난데스 영입한 정관장 3연패 탈출할까",
+     "u": "https://www.newspim.com/news/view/20261223001320",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcBOqmkzD1Da0wX_ESCLevA1Ukbsp1S87AXm084MQMi6AuLOceocM7ADleno"
+    }
+   ],
+   "at": "2026-12-24 20:17",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "김태규",
+   "news": [
+    {
+     "t": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
+     "u": "https://www.yna.co.kr/view/AKR20261224078800001",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJQ9J2b_k-buOyjdvxms9heM5fajw8ALFKPzdNydHG-MZV1MCbVZXhXdFy52o"
+    },
+    {
+     "t": "국회 ‘탄핵 대치’에 예금자보험법 등 연내 처리 무산 우려",
+     "u": "https://www.donga.com/news/Politics/article/all/20261224/135262872/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZcSBuEHutvnh_vAlS6Sdlg2DciTF8bwuRZuVLWCBARBZy-GLHPeUxR_rK2V8"
+    },
+    {
+     "t": "워크아웃 제도 4년 더 연장…기업구조조정 촉진법 국무회의 통과",
+     "u": "https://stock.mk.co.kr/news/view/1223307",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJNxfOMtBLekCoj8RfxozgJxMimv3MRog0U-XmbvwtRBwEzEU0gNHG44McfXk"
+    }
+   ],
+   "at": "2026-12-24 20:17",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {
   "a1f345f98": "삼전닉스"
  },
- "updated": "2026-12-24 20:02",
+ "updated": "2026-12-24 20:17",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "조영남",
+   "kw": "수원 kt 대 안양 정관장",
    "traffic": "200+",
+   "news": [
+    {
+     "t": "프로농구 정관장, 리드 내보내고 KCC서 뛴 에르난데스 영입",
+     "u": "https://www.yna.co.kr/view/AKR20261223173800007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyEoik-lNwZRN0dX1jYOrCMTYkDDuF-NV2t0gOa35sbQD2HAokQX-MsqJ9kRY"
+    },
+    {
+     "t": "[사진]오효정 치어리더, '크리스마스 이브에 찾아온 산타걸'",
+     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/24/GA3GGYRVG4YWEMZQHA3WGNRQHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_s0Xctc3MP0W8L_iSxC2tNmHDjO1PQ4dX8--JMxNEWy6jlE0dCIVTbCHBUBE"
+    },
+    {
+     "t": "[AI프리뷰] 24일 KBL 수원 KT-안양 정관장전, 에르난데스 영입한 정관장 3연패 탈출할까",
+     "u": "https://www.newspim.com/news/view/20261223001320",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdcBOqmkzD1Da0wX_ESCLevA1Ukbsp1S87AXm084MQMi6AuLOceocM7ADleno"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "트로트",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "박선주 \"제2의 임영웅\"→붐 눈물 쏟게 한 참가자까지…'미스터트롯4', 역대급 무대 예고",
+     "u": "https://biz.chosun.com/entertainment/tv/2026/12/24/GI4TGNDEMU3TCNLGG44GKMDCMY/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXSScxN2Bq6c8u2BiD_wqhzUxdrY4YT_qHkd2Hn9SXj976PV72Deog5ZsUDFU"
+    },
+    {
+     "t": "박시환·V.O.S 김경록, 트로트 도전…“수입 끊겨 배달” (미스터트롯4)",
+     "u": "https://sports.donga.com/ent/article/all/20261224/135260412/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRREzWwbQuPkkaX-MZEU_5UMG7kk0xlG0SxQOyKfJ3mMF9cybMKdSsZXZKJsk"
+    },
+    {
+     "t": "7세 최연소부터 설운도 아들까지 올하트 9명 폭발…‘미스터트롯4’ 첫방 10.6% 1위",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=854358",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZQMP1AvPzJYONzaQk6EfhNZGOvnfyXIjP3GIMgAwR6SlWk3P8MToj3FUuu1g"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "조영남",
+   "traffic": "500+",
    "news": [
     {
      "t": "조영남이 본 101명의 스타들…\"윤여정이 내겐 가장 빛나는 천재\"",
@@ -31992,8 +32171,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5MeMTv395U-IVyHOU8prQT-ogkLz8hZ-RCbpUsRO9TDY9ir4tdRpU0wQ06JU"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -32021,7 +32200,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
@@ -32049,7 +32228,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "스포츠",
    "sec2": [
     "IT"
@@ -32078,14 +32257,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH0P5z7znsQTdK0uebSdRSjMkl4f9frQhxekeAhRGYQJr7d_DVyIOdMSFnqp4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "나솔",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "news": [
     {
      "t": "[속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼..\"또 실패할 순 없기에\"",
@@ -32107,7 +32286,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -32135,45 +32314,15 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "연예"
    ]
   },
   {
-   "kw": "kf-21 보라매",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "KF-21 전투기, ‘미국산 심장’에 발목 잡히나…트럼프가 수출 반대할 가능성 [밀리터리+]",
-     "u": "https://nownews.seoul.co.kr/news/newsView.php?id=20261223601020",
-     "s": "나우뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs5t3SkKwNGwxqr9IYCy1vo-AxY4p6JIIqoef9jVBJw5MWJ86l6iBa-nHt170"
-    },
-    {
-     "t": "KAI, 내년 동남아·중동 수출 집중..KF-21 해외진출 시험대",
-     "u": "https://www.fnnews.com/news/202612231456135626",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREYSf4SfzYRyVj7YULAMDO-nL1EDD6dse_8Q9O3Hjj3V4zh2TIz0H6LicoiSs"
-    },
-    {
-     "t": "스텔스 못 만들어도 괜찮다?…드론 시대, 한국 전투기엔 기회 [Focus 인사이드]",
-     "u": "https://www.koreadaily.com/article/20261223120051639",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xD6f3EItGUpaJSvi0K-0EG19xCxu4hjnaz2tKTCHwpYvV59GL7GjKtnedVM"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "경찰",
-   "traffic": "10000+",
+   "traffic": "",
    "news": [
     {
      "t": "숙환 별세 아니었나···경찰, ‘고 조석래 효성 명예회장 살인 혐의’ 서울대병원 의료진 압수수색",
@@ -32201,7 +32350,7 @@
   },
   {
    "kw": "가비",
-   "traffic": "5000+",
+   "traffic": "",
    "news": [
     {
      "t": "댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터",
@@ -32223,39 +32372,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "고등법원 판사",
-   "traffic": "",
-   "news": [
-    {
-     "t": "‘전국 최대’ 서울중앙지법 “탄핵 유감”…고법 판사 첫 사직",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746765",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRe8kobtDpYVLVmkcdJt7v9Ii7s4Y63IezUej1tVNTQWhNQn9DU7X41M2rvvJk"
-    },
-    {
-     "t": "법원장·고법판사 잇단 사의…'曺 탄핵' 속 재판 업무 부담 가중 우려",
-     "u": "https://www.newspim.com/news/view/20261224000903",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcReWWzLTGv8Q_FdUZr_QaPK9n3gE71OIK_FqQSUA4GdGCaIvgTBb5KuupadCwQ"
-    },
-    {
-     "t": "국회 증인 지목 부장판사도 사직서 제출… 재판연구관 출신 3명 사의",
-     "u": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231654",
-     "s": "법률신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMrtttaNnfnJ_gIQZ4hk9bVlCbPFMSOtiWp5vBVkFZ-5-i4sRJchaqccGGo_8"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
+   "d": 0,
+   "sec": "연예"
   }
  ]
 }
