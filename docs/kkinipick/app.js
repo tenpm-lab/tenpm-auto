@@ -101,6 +101,27 @@ function groupDishes() {
   });
 }
 
+/* ---------- 음식 종류 ---------- */
+// 이름으로 나눈다. 여기 안 걸리면 한식
+const CUISINE = [
+  ['중식', /짜장|짬뽕|탕수|깐쇼|깐풍|꿔바로우|유린기|마파|마라|누룽지탕|울면|우육면|탄탄면|중화|잡채밥|칠리새우|짜계치|짜파게티|짜조^/],
+  ['일식', /가라아게|가츠|규동|규카츠|돈가스|돈까스|돈부리|라멘|냉소바|메밀소바|야끼소바|야키토리|오코노미|타코야끼|텐동|사케동|연어덮밥|장어덮밥|스키야키|샤브|밀푀유|연어장|유부초밥|생선까스/],
+  ['양식', /파스타|스파게티|알리오|봉골레|까르보|라자냐|리조또|피자|그라탕|스테이크|샐러드|수프|스튜|샌드위치|토스트|감바스|미트볼|리코타|샥슈카|에그인헬|스크램블|오믈렛|오므라이스|하이라이스|콘치즈|치즈스틱|치즈볼|핫도그|부리또|퀘사디아|^타코$|버터갈릭|전복버터|치킨너겟|그릭요거트|오트밀/],
+  ['아시안', /카레|똠얌|나시고랭|미고랭|팟타이|쌀국수|분짜|반미|월남쌈|짜조|카오팟/],
+  ['분식·간식', /떡볶이|라볶이|떡꼬치|순대볶음|김밥|라면|쫄면|주먹밥|김말이|어묵꼬치|튀김$|호떡|붕어빵|와플|팬케이크|핫케이크|맛탕|^만두$|무스비|비빔면/],
+];
+const KINDS = ['한식', '중식', '일식', '양식', '아시안', '분식·간식'];
+const kindMemo = {};
+const cuisine = n => kindMemo[n] ??= /장어구이|연어구이|새우튀김|야채튀김/.test(n) ? (n.endsWith('튀김') ? '분식·간식' : '한식') : /잡채$|^짜조$/.test(n) ? (n === '짜조' ? '아시안' : '한식') : (CUISINE.find(([, r]) => r.test(n)) || ['한식'])[0];
+// 룰렛에서는 반찬을 뺀다
+const SIDE = /(무침|나물|장아찌|겉절이|깍두기|동치미|콩자반|김자반|무생채|계란후라이|계란장|마약계란)$|^(김치|누룽지|장조림|멸치볶음|꽈리고추볶음|진미채볶음|땅콩조림|연근조림|우엉조림|검은콩조림|메추리알조림|미역줄기볶음|마늘쫑볶음)$/;
+const kindChips = (list, key) => {
+  const n = {}; for (const f of list) { const k = cuisine(f.d.name); n[k] = (n[k] || 0) + 1; }
+  const have = KINDS.filter(k => n[k]);
+  return have.length < 2 ? '' : `<div class="tabs">${['전체', ...have].map(k => `<button class="tab${(st[key] || '전체') === k ? ' on' : ''}" data-cat="${key}" data-v="${k}">${k} <i>${k === '전체' ? list.length : n[k]}</i></button>`).join('')}</div>`;
+};
+const byKind = (list, key) => { const k = st[key]; const out = !k || k === '전체' ? list : list.filter(f => cuisine(f.d.name) === k); return out.length ? out : list; };
+
 /* ---------- 맞춰보기 ---------- */
 const have = x => (S.basic && x.b) || S.fridge.some(f => covers(f.n, x.c));
 const miss = r => [...new Set(r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c))];
@@ -128,31 +149,32 @@ const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${p
 /* ---------- 화면 ---------- */
 // 화면 이동은 브라우저 방문 기록에 쌓는다 (폰 뒤로 가기·화살표가 같이 움직이게)
 let cur = { v: 'home' };
-const st = { q: '', limit: 20, sort: 'views', sf: 'all' };
+const st = { q: '', limit: 20, near: 10, sort: 'views', sf: 'all' };
 history.scrollRestoration = 'manual';
-const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, sort: st.sort, kind: st.kind });
+const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, near: st.near, now: st.now, soon: st.soon, sort: st.sort, kind: st.kind });
 const depth = () => history.state?.n || 0;
 function go(v, arg, replace = false) {
   const same = v === cur.v && arg === cur.arg;
   history.replaceState(entry(depth(), scrollY), '');
-  cur = { v, arg }; st.limit = 20;
+  cur = { v, arg }; st.limit = 20; st.near = 10;
   history[replace || same ? 'replaceState' : 'pushState'](entry(depth() + (replace || same ? 0 : 1), 0), '');
   render(); scrollTo(0, 0);
 }
 function show(p) {
-  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.sort = p.sort || 'views'; st.kind = p.kind || '';
+  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.near = p.near || 10; st.now = p.now; st.soon = p.soon; st.sort = p.sort || 'views'; st.kind = p.kind || '';
   if (cur.v === 'review' && !st.rv) st.rv = reviewForm(cur.arg);
   render(); scrollTo(0, p.y || 0);
 }
 const back = () => depth() ? history.back() : go('home', null, true);
 addEventListener('popstate', e => {
+  if (sp) { hideSpin(); if (e.state && DISH.length) show(e.state); return; }
   // 요리 모드에서 뒤로 가기를 누르면 요리 모드만 닫는다
   if (ck) { stopCook(); history.pushState(entry(depth() + 1, scrollY), ''); return; }
   if (DISH.length) show(e.state || { v: 'home' });
 });
 const logo = `<button class="logo" data-tab="home" aria-label="끼니픽 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
-const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` · ${daysAgo(f.d)}일 전` : ''} ×</button>`;
+const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importBox = () => EMBED && !SCAN_URL ? `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">주문 목록 글자를 붙여넣으면 식재료 이름을 골라 담아요. 사진 읽기는 준비 중이에요.</p><button class="cta" data-go="paste">구매 내역 붙여넣기</button></div>` : `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">쿠팡 구매목록 캡처나 영수증 사진을 올리면 식재료만 읽어요. 이름·주소는 가리고 올려 주세요.${EMBED ? ' 사진은 읽으려고 Google AI로 보내며, 끼니픽은 저장하지 않아요.' : ''}</p><button class="cta" data-photo>캡처·영수증 올리기</button><button class="line" data-go="paste" style="margin-top:8px">구매 내역 글자로 붙여넣기</button></div>`;
 
 const FOOT = `<p class="sub" style="padding:28px 20px 0;text-align:center">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.</p>`;
@@ -165,15 +187,17 @@ const V = {
       const rs = ds.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${ds.slice(0, 30).map(d => dishRow(fit(d))).join('')}${rs.map(r => recRow(r, true)).join('')}${ds.length || rs.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
     } else if (!S.fridge.length) {
-      body = `<div class="sec">${importBox()}<button class="line" data-tab="fridge" style="margin-top:10px">재료를 직접 고르기</button></div>
+      body = `${spinBanner()}<div class="sec">${importBox()}<button class="line" data-tab="fridge" style="margin-top:10px">재료를 직접 고르기</button></div>
       <div class="sec"><div class="sh"><h2>많이 찾는 요리</h2><span class="sub">${DISH.length}개 요리</span></div>${[...DISH].sort((a, b) => b.pop - a.pop).slice(0, 8).map(d => dishRow(fit(d))).join('')}</div>`;
     } else {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
-      body = `<div class="sec"><div class="box"><div class="sh"><b class="sub">내 냉장고 ${S.fridge.length}</b><button class="chip dash" data-tab="fridge">+ 재료 추가</button></div><div class="chips">${S.fridge.slice(-10).map(f => `<button class="chip on" data-tab="fridge">${esc(f.n)}</button>`).join('')}</div></div></div>
-      <div class="sec"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${now.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${now.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
-      <div class="sec"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${near.slice(0, 10).map(dishRow).join('') || '<div class="empty">없어요.</div>'}</div>`;
+      const nowIn = byKind(now, 'now'), nearIn = byKind(near, 'soon');
+      const mine = [...S.fridge].reverse(), shown = mine.slice(0, 14);
+      body = `${spinBanner()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div></div></div>
+      <div class="sec"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
+      <div class="sec"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>`;
     }
-    return `${logo}<div class="pad"><h1>오늘 뭐 먹지?</h1><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리 이름 검색 (예: 김치찌개)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
+    return `${logo}<div class="pad hero"><h1>오늘 뭐 먹지?</h1><p class="sub">냉장고에 있는 걸로 골라 드려요</p><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리 이름 검색 (예: 김치찌개)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
   fridge() {
     const common = VOCAB.filter(n => !S.fridge.some(f => f.n === n)).slice(0, 30);
@@ -235,7 +259,49 @@ function render() {
   $('#app').innerHTML = V[cur.v]();
   document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === cur.v));
 }
-function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show'), 2600); }
+function toast(t, undo) {
+  const el = $('#toast'); el.textContent = t;
+  if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); undo(); }; el.append(b); }
+  el.classList.toggle('act', !!undo); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), undo ? 4000 : 2600);
+}
+
+/* ---------- 오늘 뭐 먹지 룰렛 ---------- */
+let sp = null;
+const spinBanner = () => `<div class="sec"><button class="spinbn" data-spin><span class="die" aria-hidden="true">🎲</span><span class="grow"><b>못 고르겠으면 룰렛</b><small>오늘 메뉴를 대신 정해 드려요</small></span><span aria-hidden="true">›</span></button></div>`;
+function spinList() {
+  let list = S.fridge.length ? fits().filter(f => f.m.length <= (sp.pool === 'now' ? 0 : 2)) : [];
+  if (sp.pool === 'all' || !S.fridge.length) list = [...DISH].sort((a, b) => b.pop - a.pop).slice(0, 150).map(fit);
+  return list.filter(f => !SIDE.test(f.d.name) && (sp.cat === '전체' || cuisine(f.d.name) === sp.cat));
+}
+function openSpin() {
+  sp = { pool: S.fridge.length ? 'near' : 'all', cat: '전체', hit: null, t: 0 };
+  history.pushState(entry(depth() + 1, scrollY), '');
+  roll();
+}
+function hideSpin() { if (!sp) return; clearTimeout(sp.t); sp = null; $('#spin').innerHTML = ''; }
+function closeSpin() { if (sp) history.back(); }
+function roll() {
+  clearTimeout(sp.t);
+  const list = spinList(), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const last = sp.hit?.d.name, pool = list.length > 1 ? list.filter(f => f.d.name !== last) : list;
+  sp.hit = pool[Math.floor(Math.random() * pool.length)] || null;
+  let i = 0;
+  const tick = () => {
+    if (!sp) return;
+    if (!sp.hit || i >= 18 || still) return drawSpin(sp.hit, true);
+    drawSpin(list[Math.floor(Math.random() * list.length)], false);
+    sp.t = setTimeout(tick, 55 + i * i * .9); i++;
+  };
+  tick();
+}
+function drawSpin(f, done) {
+  const chip = (on, attr, label) => `<button class="tab${on ? ' on' : ''}" ${attr}>${label}</button>`;
+  $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="메뉴 룰렛"><div class="sh mid"><h2>🎲 오늘 메뉴 룰렛</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
+  <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
+  <div class="tabs">${['전체', ...KINDS].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
+  <div class="reel${done ? ' stop' : ''}" aria-live="polite">${f ? `${photo(f.d.name, picked(f.d))}<strong>${done ? esc(f.d.name) : esc(f.d.name)}</strong>${done ? missText(f.m) : '<span class="sub">고르는 중…</span>'}` : '<span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span>'}</div>
+  <div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${done && f ? esc(f.d.name) : ''}" ${done && f ? '' : 'disabled'}>이 요리 보기</button></div></div></div>`;
+}
 
 /* ---------- 요리 모드 ---------- */
 let ck = null;
@@ -351,7 +417,15 @@ document.addEventListener('click', e => {
   else if (d.dish) { st.sort = 'views'; go('dish', d.dish); st.kind = ''; render(); }
   else if (d.rec) go('rec', d.rec);
   else if (d.pick) { addItem(d.pick); keep(); render(); }
-  else if (d.del) { S.fridge = S.fridge.filter(f => f.n !== d.del); keep(); render(); }
+  else if (d.del) { const i = S.fridge.findIndex(f => f.n === d.del); if (i < 0) return; const [gone] = S.fridge.splice(i, 1); keep(); render(); toast(`${gone.n} 뺐어요`, () => { S.fridge.splice(i, 0, gone); keep(); render(); }); }
+  else if (d.cat) { st[d.cat] = d.v; if (d.cat === 'now') st.limit = 20; else st.near = 10; render(); }
+  else if ('morenear' in d) { st.near += 10; render(); }
+  else if ('spin' in d) openSpin();
+  else if (d.spool) { sp.pool = d.spool; roll(); }
+  else if (d.scat) { sp.cat = d.scat; roll(); }
+  else if ('again' in d) roll();
+  else if ('shut' in d) closeSpin();
+  else if (d.go2) { hideSpin(); st.sort = 'views'; go('dish', d.go2, true); st.kind = ''; render(); }   // 룰렛 칸의 방문 기록을 요리 화면으로 바꿈
   else if ('clear' in d) { if (t.dataset.sure) { S.fridge = []; keep(); render(); } else { t.dataset.sure = 1; t.textContent = '한 번 더 누르면 비워요'; } }
   else if (d.sort) { st.sort = d.sort; render(); }
   else if ('kind' in d) { st.kind = d.kind; render(); }

@@ -9,6 +9,9 @@
 - 12/23 저녁: 폰 뒤로 가기 동작, 끼니픽 로고 누르면 홈, 요리 목록에 사진(조회수 1위 영상 썸네일), 대표이미지(icon.png·touch.png·og.jpg, 그리는 코드 recipe/brand/make_art.py). 대표이미지는 사장님 반응 보고 수정.
 - 비공개 시험판(Claude 아티팩트 1408d03f-43df-4d64-bdb5-97d49c4b2a0c): 캡처·영수증 사진 읽기(Claude) 있음, 영상 재생 안 됨. 웹주소 버전은 반대(사진 읽기 없음). 아티팩트는 사장님이 볼 때만 맞춰 올리면 됨.
 
+## 홈 화면 (12/24 저녁)
+- 냉장고 칩 × 로 바로 삭제(되돌리기), "✎ 추가·수정" 버튼. 음식 종류 탭(app.js CUISINE: 이름 규칙, 안 걸리면 한식). 룰렛(반찬 제외 SIDE, 지금 되는 것/1~2개/인기 전체 + 종류). 디자인 손질은 index.html 끝의 "12/24 디자인 손질" 블록(Pretendard). 사장님 반응 보고 수정.
+
 ## 요리 사진·묶음 (12/23)
 - recipe/pick_photo.py(recipe_photo.yml, 매일 21:40): 짤린 사진은 코드로 거르고, 제미나이가 고른 뒤 한 장씩 재검사(글자·합성·띠). docs/kkinipick/photos.json. 통과한 사진만 화면에 쓰고 나머지는 음식 그림(app.js ICON). 다시 고르려면 그 요리 줄을 지운다.
 - 확인용 모음 사진은 photo-check 브랜치(sheet.jpg, names.txt). `git fetch origin photo-check` 로 보고, 다 끝나면 브랜치를 지우고 pick_photo.py 의 sheet() 호출도 뺀다.
