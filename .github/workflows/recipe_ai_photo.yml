@@ -16,7 +16,9 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow
       - name: 시험 10장
-        run: python recipe/ai_photo.py
+        run: |
+          git config user.name recipe-bot; git config user.email recipe-bot@users.noreply.github.com
+          python recipe/ai_photo.py
         env:
           RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
