@@ -122,7 +122,8 @@
    "minutes": null,
    "level": 1,
    "score": 64,
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-19",
+   "vt": 1
   },
   {
    "id": "_3psUTwPA3I",
@@ -181,9 +182,10 @@
     },
     {
      "n": "후추",
-     "q": "",
+     "q": "0.5스푼",
      "r": 0,
-     "b": 1
+     "b": 1,
+     "qv": 1
     }
    ],
    "steps": [
@@ -197,7 +199,8 @@
    "minutes": null,
    "level": 2,
    "score": 63,
-   "fetched": "2026-12-19"
+   "fetched": "2026-12-19",
+   "vt": 1
   },
   {
    "id": "Izb6W6mhfHs",
