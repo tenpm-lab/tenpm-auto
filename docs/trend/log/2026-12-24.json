@@ -814,7 +814,7 @@
 "kw": "장기 기증",
 "best": 1,
 "first": "13:16",
-"last": "13:31",
+"last": "13:46",
 "sec": "사회",
 "why": "40대 아빠가 장기기증으로 5명을 살리고 떠났대요.",
 "ev": "",
@@ -822,16 +822,16 @@
 "story": "40대 아빠 이상현 씨가 뇌출혈로 세상을 떠나며 장기기증으로 5명에게 새 삶을 선물했어요. 아빠를 그리워하는 10살 아들의 사연이 전해져 안타까움을 더하고 있어요.",
 "news": [
 {
-"t": "\"우주 최강만큼 사랑해\"…장기기증 아빠에게 전한 10살 아들의 작별 인사",
-"u": "https://www.yonhapnewstv.co.kr/news/AKR20261224111604OHW",
-"s": "연합뉴스TV",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAU0MY1DPt4OGogxSjud_GzTfTJ_qsI7oOW3XyWH8JDykMeTBj_Sgo8e8zpU"
-},
-{
 "t": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
 "u": "https://www.yna.co.kr/view/AKR20261224047500530",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7XnX9irLZAsRq6c-1KMadybCb-AckPAPs27Tkt3isqCPVpYwiAZaB6e2fMbg"
+},
+{
+"t": "\"우주 최강만큼 사랑해\"…장기기증 아빠에게 전한 10살 아들의 작별 인사",
+"u": "https://www.yonhapnewstv.co.kr/news/AKR20261224111604OHW",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIAU0MY1DPt4OGogxSjud_GzTfTJ_qsI7oOW3XyWH8JDykMeTBj_Sgo8e8zpU"
 }
 ]
 },
@@ -839,7 +839,7 @@
 "kw": "kgm 렉스턴",
 "best": 1,
 "first": "13:31",
-"last": "13:31",
+"last": "13:46",
 "sec": "경제",
 "why": "KGM이 렉스턴 PHEV를 4390만원에 내놓고 글로벌 8만대 도전에 나섰대요.",
 "ev": "",
@@ -857,6 +857,25 @@
 "u": "https://www.greened.kr/news/articleView.html?idxno=358552",
 "s": "녹색경제신문",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJkBKLb5KdySKO3LFa8zuK3V9Yt5nvH6dWfmhL0wK5SgQRY6xDzNi6oSguVOk"
+}
+]
+},
+{
+"kw": "삼성중공업",
+"best": 1,
+"first": "13:46",
+"last": "13:46",
+"sec": "경제",
+"why": "울산 산업 AX 속도에 맞춰 고용안정대책을 서둘러야 한대요.",
+"ev": "",
+"topic": "삼성중공업 울산 산업AX",
+"story": "고양시가 한국항공대, 딥엑스, 삼성중공업과 손잡고 글로벌 AI 허브 유치에 나섰대요. 삼성중공업은 FLNG 기술유출 의혹과 거제시 체육관 건립 이행 건의안 부결 등의 소식도 함께 전해졌어요.",
+"news": [
+{
+"t": "고양시 ‘AI 허브’ 유치 위해 한국항공대·딥엑스·삼성중공업과 맞손",
+"u": "https://www.mk.co.kr/news/society/12241996",
+"s": "매일경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFXCGWqsGi3YnbroW4KRBi62fH_uPlSneLEGWhJ9ZhDlU0IQqH7MJhS6gaNbo"
 }
 ]
 },
@@ -1386,7 +1405,7 @@
 "kw": "박영수",
 "best": 2,
 "first": "13:16",
-"last": "13:31",
+"last": "13:46",
 "sec": "사회",
 "why": "가짜 수산업자로부터 금품을 수수해 벌금 1000만원이 확정되었대요.",
 "ev": "발표",
@@ -1410,6 +1429,37 @@
 "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008177",
 "s": "국제신문",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUWNST-sX1sA8IlahEzZUvWRqB0XZ9TgpImnforoCVAAZ04q6RAERNpCk6RGQ"
+}
+]
+},
+{
+"kw": "광주광역시",
+"best": 2,
+"first": "13:46",
+"last": "13:46",
+"sec": "사회",
+"why": "강진과 광주를 잇는 고속도로가 개통되어 30분대 생활권이 되었대요.",
+"ev": "",
+"topic": "강진광주고속도로 개통",
+"story": "강진군과 광주 도심을 30분대 생활점으로 연결하는 강진-광주 고속도로가 개통되었대요. 이 고속도로의 주요 나들목 간 승용차 통행료는 1천100~1천400원으로 책정되었어요.",
+"news": [
+{
+"t": "강진-광주고속도로 통행료 구간별 1천100~1천400원대",
+"u": "https://www.yna.co.kr/view/AKR20261224063400054",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCVsa3gpnvL7j3MWAiOeqkGkF-e2giPoVaWtBCA2FyiddLbdtk4NqIFi38I7M"
+},
+{
+"t": "정의경 국토부 차관 인사말",
+"u": "https://mobile.newsis.com/photo/NISI20261223_0021578249",
+"s": "뉴시스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkDxs0QAQ2gcXqFq_EzKNUmxZUJlIt0NgmAeIwc10xwg4boDiiSWC5ZICFmzM"
+},
+{
+"t": "강진~광주 고속도로 개통…‘30분대’ 생활권",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8746648",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBhTRHvCiE6ViBpnRuoaEgYxgos99UpIAV-BdMC8T-Qm-UsmCG2umKCEoEtG8"
 }
 ]
 },
@@ -1797,7 +1847,7 @@
 "kw": "경찰관",
 "best": 3,
 "first": "13:16",
-"last": "13:31",
+"last": "13:46",
 "sec": "사회",
 "why": "해양경찰에 무료 커피를 제공하고 5000만원을 기부했대요.",
 "ev": "",
@@ -1809,6 +1859,43 @@
 "u": "https://www.yna.co.kr/view/AKR20261224025900030",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVK-KIByTciXi2IQ4wi38hQZ9XNnlE0jMG_HrkK5FeVibqQKW6CgJ8DuWe2ng"
+},
+{
+"t": "스타벅스, 해양경찰관에 커피 나눔…유자녀 장학금 등 5000만원 기부",
+"u": "https://www.etnews.com/20261224000130",
+"s": "전자신문",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-1F57S1sEbwHCxVAVXqDVMA5kGe_QRkgPPMbaScJEhlQYNE91Q-zpAP1j_wA"
+}
+]
+},
+{
+"kw": "강성형",
+"best": 3,
+"first": "13:46",
+"last": "13:46",
+"sec": "스포츠",
+"why": "조던이 30점을 넣은 현대건설이 IBK기업은행을 3-1로 제압했대요.",
+"ev": "",
+"topic": "현대건설 IBK기업은행 제압",
+"story": "현대건설이 조던의 30점 활약에 힘입어 IBK기업은행을 3-1로 제압하고 2연패에서 탈출했대요. 강성형 감독이 이끄는 현대건설은 이번 승리로 승점 18을 기록하며 4위로 도약했어요.",
+"news": [
+{
+"t": "‘조던 30점’ 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약",
+"u": "https://www.jemin.com/news/articleView.html?idxno=854674",
+"s": "제민일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEVsXXpsV3PRmDSceKRv3_kMmMTcllZcOSxA_OM9plbgRRtmxZBQHx2ZPrmfA"
+},
+{
+"t": "[사진]박성은 치어리더, 상큼 발랄 산타걸",
+"u": "https://biz.chosun.com/sports/sports_photo/2026/12/24/MM3TIMJWHAYDQYJRMNQTIMBWMQ/",
+"s": "Chosunbiz",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA3RbuLqRIHmaWyCLsq5mjOziKn2jjT0IdL4rZStngvLmvJgCeSA294lg5fv4"
+},
+{
+"t": "‘범실 12개’ 빅토리아에 마나베 감독 “사이드 공격수는 본인이 해결해야” [쿠키 현장]",
+"u": "https://www.kukinews.com/article/view/kuk202612230220",
+"s": "쿠키뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Wi_EXJc4CXBwgNkhdYCPCoTyzVACfTFoAYXg8lHOtdTjXtxz01N9CQ0FEcU"
 }
 ]
 },
@@ -2046,7 +2133,7 @@
 "kw": "안랩",
 "best": 4,
 "first": "13:16",
-"last": "13:31",
+"last": "13:46",
 "sec": "경제",
 "why": "보안 수요 확대 기대에 힘입어 안랩 주가가 13%대 급등했대요.",
 "ev": "큰돈",
@@ -2375,7 +2462,7 @@
 "kw": "대한민국 공무원상",
 "best": 6,
 "first": "13:31",
-"last": "13:31",
+"last": "13:46",
 "sec": "사회",
 "why": "돼지열병 방역체계 개편과 할당관세 손질 등을 한 농식품부 공무원 2명 등이 대한민국 공무원상을 받았대요.",
 "ev": "",
@@ -2389,16 +2476,16 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw4hs-Lq2T69UzNXr0PLo78aVVMwKvkbBmClgspCT9TI98KaZbb97NKirZYzI"
 },
 {
+"t": "화상병 줄이고 로봇착유기 수출…농진청 연구진 4명 '대한민국 공무원상'",
+"u": "https://www.newspim.com/news/view/20261224000452",
+"s": "뉴스핌",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS10yz-ZB2Nl45M17UDr4tMOPcmPJ0ZM2JN7xQa1i28iwwOcE0wpObWxDC8c1w"
+},
+{
 "t": "가축전염병 확산 조기 차단 공로… 김정원씨 등 ‘대한민국 공무원상’",
 "u": "https://www.segye.com/newsView/20261223516286",
 "s": "세계일보",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAU7w0eW0xjJ4Tq1pNG70_uVCoWdMN6u9pFq8jsWs8AvijaR1OM5ZK04UqsZU"
-},
-{
-"t": "ASF 확산 막고 농축산물 할당관세 개선…농식품부 공무원 2명 공무원상",
-"u": "https://www.news1.kr/economy/trend/6395840",
-"s": "뉴스1",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSTm2m0KxRd7gJ4MPgW0q7RgZOB--IIvxcark03AMyAX00xqDwb0aXFD8Oiw"
 }
 ]
 },
