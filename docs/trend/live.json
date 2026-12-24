@@ -177,7 +177,7 @@
   {
    "kw": "서장훈",
    "first": "00:16",
-   "last": "07:01",
+   "last": "07:16",
    "best": 1,
    "news": [
     {
@@ -235,7 +235,7 @@
   {
    "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
    "first": "00:47",
-   "last": "07:01",
+   "last": "07:16",
    "best": 1,
    "news": [
     {
@@ -375,7 +375,7 @@
   {
    "kw": "에어버스 a321neo",
    "first": "02:46",
-   "last": "07:01",
+   "last": "07:16",
    "best": 3,
    "news": [
     {
@@ -435,7 +435,7 @@
   {
    "kw": "엘레나 리바키나",
    "first": "06:04",
-   "last": "07:01",
+   "last": "07:16",
    "best": 1,
    "news": [
     {
@@ -463,7 +463,7 @@
   {
    "kw": "피파",
    "first": "06:46",
-   "last": "07:01",
+   "last": "07:16",
    "best": 2,
    "news": [
     {
@@ -490,67 +490,95 @@
     "스포츠",
     "IT"
    ]
+  },
+  {
+   "kw": "표승주",
+   "first": "07:16",
+   "last": "07:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "흥국생명, ‘최하위’ SOOP 꺾고 2연패 탈출…5위 도약",
+     "u": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
+    },
+    {
+     "t": "‘킨델란 27점·서채현 교체 적중’ 흥국생명, SOOP 3-1 제압…2연패 탈출·5위 도약",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855012",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZsm8pz5Wp1st4LZJCc5mdp_VEJ0uVNf5rxdkTRqtSHH5ZinKbbn01tMzvo70"
+    },
+    {
+     "t": "[사진]아쉬운 김세진 감독",
+     "u": "https://www.chosun.com/sports/sports_photo/2026/12/24/MU3TCY3BGJTDQY3GGFTDMM3DHE/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKIfB0GMEkF6WnJH80RpMLh8Seg0T_GA8QdTyFFh0Xoo4rsaSkPHrdPRruP4A"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "대구날씨",
+   "first": "07:16",
+   "last": "07:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
+     "u": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
+    },
+    {
+     "t": "대구·경북, 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+     "u": "https://www.yna.co.kr/view/AKR20261225008800053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwt1x-m2332tpmFe0Be0-kCSrSgl7s8klwYthl2NcQBalC9duBi7NWVSCCAE"
+    },
+    {
+     "t": "성탄 연휴 ‘영하 16도’ 꽁꽁…충청·전라권 폭설",
+     "u": "https://www.khan.co.kr/article/202612242107015",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnu78RAj5IjRu506MhOImyM1sdHtUDSNdm_LicPk7NtAfm8Ko-eZbrOToLHqw"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "네이버 시계",
+   "first": "07:16",
+   "last": "07:16",
+   "best": 5,
+   "news": [
+    {
+     "t": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
+     "u": "https://story.pay.naver.com/content/4045",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
+    },
+    {
+     "t": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
+     "u": "https://www.sentv.co.kr/article/view/sentv202612240079",
+     "s": "서울경제TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsOmXhJsEgBZYq0-0KB5OEkJz_6DRL8PwT9K31l8tnnjv_ykd6u_WxF7P4S8"
+    },
+    {
+     "t": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
+     "u": "https://www.mt.co.kr/living/2026/12/22/2026122213562817571",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDHVBznYGXwaZoAK3yucrzzpaHavr4Qxjs3mxVzHeDSI9zENRkB9AZLFMK7YU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "why": {
-  "바르셀로나 대 레알 소시에다드": {
-   "why": "52경기 연속 무승부가 없어서 유럽 5대 리그 신기록을 경신했대요.",
-   "topic": "바르셀로나 무승부 신기록",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "우승",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football stadium match"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/19/1797693429172_match_thumb_1570495_f2fe5183.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-barcelona-vs-real-sociedad-chu-nha-noi-dai-mach-thang-hoa",
-   "story": "FC바르셀로나가 52경기 연속 무승부가 없어서 134년 만에 유럽 5대 리그 신기록을 경신했어요. 바르셀로나는 최근 5경기 5연승으로 리그 선두를 달리며 레알 소시에다드와 경기를 앞두고 있어요. 한지 플릭 감독은 방심하지 않고 경기를 준비하고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNTm0cwuSH73Jd5VzhFuyzVz3RVXkpCZten-lFCqVxb6GGkTL6e9WGo0iYiNI"
-  },
-  "로마 대 유벤투스": {
-   "why": "세리에A 16라운드 경기가 연속으로 생중계된대요.",
-   "topic": "AS로마 유벤투스 생중계",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://cdn.slist.kr/news/thumbnail/202612/790759_1206167_3756_v150.jpg",
-   "imgs": "싱글리스트",
-   "imgu": "https://www.slist.kr/news/articleView.html?idxno=790759",
-   "story": "세리에A 16라운드 AS로마와 유벤투스의 경기가 예정되었어요. 부상당한 두 팀의 맞대결로 유벤투스의 일디즈는 출전이 불투명해요. 스포티비 프라임과 스포티비 나우에서 연속 생중계돼요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdlQiCpG5Fobc7B2Q3v1EvackeMW867JV4nRwwlNhmU3CsN5O2wd0HoJqS3BU"
-  },
   "맨시티 대 헐 시티": {
    "why": "홀란드가 멀티골을 넣으며 맨시티가 헐 시티를 2-1로 제압했대요.",
    "topic": "맨시티 헐 시티 경기",
@@ -17971,6 +17999,126 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
   },
+  "유럽 중앙은행": {
+   "why": "유럽 등에서 AI 해킹 등에 대비해 현금을 챙겨두라고 권고했대요.",
+   "topic": "유럽 현금 보유 권고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "euro banknotes and coins"
+   },
+   "img": "https://image.newdaily.co.kr/site/data/img/2026/12/24/2026122450198_0.jpg?u=20261224144827",
+   "imgs": "뉴데일리 경제",
+   "imgu": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450198.html",
+   "story": "유럽 금융당국이 비상용 현금 보유를 권고하고 나섰어요. AI 해킹 등 사이버 공격으로 결제와 금융망이 멈출 상황을 우려해서예요. 캐나다 정부도 최신 공격에 대비해 현금 보유를 당부했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2819/11817477546_61bcbb8463_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dfc3d6f0-395e-4fed-94bb-ec95b2c43596/thumb/?format=json",
+    "by": "Janitors",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65265630@N03/11817477546"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_G7JPQex9bIMg5O9T6x2MfGA0bRrEMyi9MPaK-V0XVhLMz7YxK3jCMBP9GoY"
+  },
+  "천천히 강렬하게 파트3": {
+   "why": "공개 2주차에 2위를 기록한 천천히 강렬하게 파트3의 예고가 공개되었대요.",
+   "topic": "천천히 강렬하게 파트3 예고",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "streaming video poster"
+   },
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/23/30001107686_16v9.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
+   "story": "넷플릭스 시리즈 '천천히 강렬하게'가 공개 2주 차에 글로벌 톱10 비영어 쇼 2위를 기록했어요. 파트3의 예고편과 보도스틸이 공개되며 마지막 이야기에 대한 기대감을 높였어요. 파트3는 오는 25일 오후 5시에 공개될 예정이에요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/ff/New_Space_News_%289369634509%29.jpg",
+    "s": "https://api.openverse.org/v1/images/616b8f9c-1e32-4fda-b6ac-0a1d4ae12e70/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=158826866"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6WdPj3OAgqqljg1CqDsxX9Z4keBmEJH2aukH1aVdPsnudi5f8ydJwDmnsd-Y"
+  },
+  "에어버스 a321neo": {
+   "why": "대한항공이 일본 히로시마와 기타큐슈 직항편을 띄웠대요.",
+   "topic": "대한항공 일본 직항 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "airbus a321neo airplane"
+   },
+   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1340061_684332_1015_v150.jpg",
+   "imgs": "인천일보",
+   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+   "story": "대한항공이 일본 히로시마 노선을 새로 열고 매일 운항을 시작했어요. 내년 2월부터 3월까지는 인천발 기타큐슈 노선도 매일 운항할 예정이래요. 국내 항공사들은 좌석당 비용을 낮추기 위해 해당 기종인 A321neo 도입을 확대하고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4912/31698508797_4d4f0e0828_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b0e4ba88-7645-405d-a897-907058541d24/thumb/?format=json",
+    "by": "Doug Letterman",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/47335827@N00/31698508797"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
+  },
+  "서장훈": {
+   "why": "서장훈이 양재역 빌딩에 이어 홍대 건물도 200억 원에 매각을 추진하고 있대요.",
+   "topic": "서장훈 홍대 빌딩 매각 추진",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "commercial building Seoul"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/21/135242611.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261221/135242610/1",
+   "story": "JTBC '이혼숙려캠프'에서 서장훈이 아내의 임신 중과 출산 당일에도 외도 상대를 찾고 만취 폭행을 한 남편의 사연에 분노하며 일침을 가했어요. 남편의 충격적인 과거 행적이 공개되면서 서장훈을 비롯한 출연진이 경악했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6152/6196398785_56fc4dab83_b.jpg",
+    "s": "https://api.openverse.org/v1/images/85a8129e-064e-4c55-aade-6c371da7178b/thumb/?format=json",
+    "by": "InSapphoWeTrust",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/56619626@N05/6196398785"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTja7J-AM2qYZtNxHg9sn58FffWo3jCHWtDyW4nIm7oxIWDkAny_6LSO3aY3ew"
+  },
   "엘레나 리바키나": {
    "why": "세계 최정상 선수들과 함께 인천에서 테니스 축제에 참여한다고 해요.",
    "topic": "엘레나 리바키나 인천 격돌",
@@ -17999,6 +18147,95 @@
     "src": "https://www.flickr.com/photos/45776673@N04/21179862676"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWC3Tj-1phFkqZd0BKBFuIRYZuYlnnvyPogAU2iR3kss_2VaHXDBHwzTdVoS0"
+  },
+  "표승주": {
+   "why": "흥국생명이 SOOP을 꺾고 2연패에서 탈출했대요.",
+   "topic": "표승주 흥국생명 2연패 탈출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball match"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265183.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
+   "story": "여자 프로배구 흥국생명이 SOOP을 3-1로 꺾고 2연패에서 탈출했어요. 1세트를 내줬으나 역전승을 거두며 리그 5위로 올라섰대요. 표승주는 경기에 출전해 팀의 승리에 함께했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Linping_Sports_Centre_Gymnasium_-_Iran_vs_Thailand_volleyball_match_3.jpg",
+    "s": "https://api.openverse.org/v1/images/86a6bb5b-6470-4cab-a16b-21a4920c2746/thumb/?format=json",
+    "by": "farsnews.ir",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=138530343"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
+  },
+  "네이버 시계": {
+   "why": "5060 세대의 재취업을 위한 필수 질문과 해법이 소개됐대요.",
+   "topic": "중장년 재취업 해법",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "job interview resume"
+   },
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMDhfMTA3/MDAxNzk2NzEyMTgxNTM2.84ZlzWGSpOgGHkyrUZBRltOcD1ieMKSzuFaUUlGYbggg.d0R8j22zKRKGzo_EBzSNNx6YyszJRewncguGR42lukAg.PNG/%EA%B2%BD%EB%A0%A5_%EC%A0%84%ED%99%98%EC%9D%84_%EA%B3%A0%EB%AF%BC%ED%95%98%EB%8A%94_%EC%8B%9C%EB%8B%88%EC%96%B4_%EC%A7%81%EC%9E%A5%EC%9D%B8.png",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4045",
+   "story": "5060 세대의 재취업을 위한 필수 질문과 해법이 소개됐대요. 퇴직한 중장년층이 기존 경력을 확장해 재취업에 성공하는 사례가 나오고 있어요. 중장년내일센터를 통해 무료 상담과 취업 지원을 받을 수 있대요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2861/12439324954_bf1438a4c6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/310a5930-03ee-44f3-879e-d9d612bd6ee6/thumb/?format=json",
+    "by": "COD Newsroom",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/41431665@N07/12439324954"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
+  },
+  "성시경 사랑이 눈에 보이는 것보다 가까이 있음": {
+   "why": "성시경이 겨울 감성을 담은 새 발라드 곡을 발표했대요.",
+   "topic": "성시경 신곡 발표",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "microphone recording studio"
+   },
+   "img": "https://img.sbs.co.kr/newimg/news/20261224/202253098_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
+   "story": "가수 성시경이 오늘 새 발라드곡을 발매했어요. 싱어송라이터 적재가 작곡에 참여한 노래예요. 마음속 깊이 자리 잡은 사랑의 감정을 그렸대요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMjA4NzU5LXdpa2ltZWRpYS1pbWFnZS1rb3duNjMyYy5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/b607acbb-05e1-40a4-8076-d13331af6309/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/3296562/free-photo-image-recording-studio-session-podcast"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ"
   },
   "피파": {
    "why": "넥슨이 대한축구협회와 공식 파트너십을 2030년까지 연장했대요.",
@@ -18032,154 +18269,34 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
   },
-  "유럽 중앙은행": {
-   "why": "유럽 등에서 AI 해킹 등에 대비해 현금을 챙겨두라고 권고했대요.",
-   "topic": "유럽 현금 보유 권고",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "euro banknotes and coins"
-   },
-   "img": "https://image.newdaily.co.kr/site/data/img/2026/12/24/2026122450198_0.jpg?u=20261224144827",
-   "imgs": "뉴데일리 경제",
-   "imgu": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450198.html",
-   "story": "유럽 금융당국이 비상용 현금 보유를 권고하고 나섰어요. AI 해킹 등 사이버 공격으로 결제와 금융망이 멈출 상황을 우려해서예요. 캐나다 정부도 최신 공격에 대비해 현금 보유를 당부했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2819/11817477546_61bcbb8463_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dfc3d6f0-395e-4fed-94bb-ec95b2c43596/thumb/?format=json",
-    "by": "Janitors",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65265630@N03/11817477546"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_G7JPQex9bIMg5O9T6x2MfGA0bRrEMyi9MPaK-V0XVhLMz7YxK3jCMBP9GoY"
-  },
-  "에어버스 a321neo": {
-   "why": "대한항공이 일본 히로시마와 기타큐슈 직항편을 띄웠대요.",
-   "topic": "대한항공 일본 직항 확대",
+  "대구날씨": {
+   "why": "대구와 경북 지역에 흐리고 비 또는 눈이 내린대요.",
+   "topic": "대구 경북 비 또는 눈",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "airbus a321neo airplane"
-   },
-   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1340061_684332_1015_v150.jpg",
-   "imgs": "인천일보",
-   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
-   "story": "대한항공이 일본 히로시마 노선을 새로 열고 매일 운항을 시작했어요. 내년 2월부터 3월까지는 인천발 기타큐슈 노선도 매일 운항할 예정이래요. 국내 항공사들은 좌석당 비용을 낮추기 위해 해당 기종인 A321neo 도입을 확대하고 있어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4912/31698508797_4d4f0e0828_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b0e4ba88-7645-405d-a897-907058541d24/thumb/?format=json",
-    "by": "Doug Letterman",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/47335827@N00/31698508797"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
-  },
-  "성시경 사랑이 눈에 보이는 것보다 가까이 있음": {
-   "why": "성시경이 겨울 감성을 담은 새 발라드 곡을 발표했대요.",
-   "topic": "성시경 신곡 발표",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "microphone recording studio"
+    "q": "snowy winter weather"
    },
-   "img": "https://img.sbs.co.kr/newimg/news/20261224/202253098_1280.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
-   "story": "가수 성시경이 오늘 새 발라드곡을 발매했어요. 싱어송라이터 적재가 작곡에 참여한 노래예요. 마음속 깊이 자리 잡은 사랑의 감정을 그렸대요.",
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122417275069759_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+   "story": "대구와 경북 지역은 대체로 흐리고 비 또는 눈이 내린대요. 낮 기온은 3~9도를 기록할 것으로 예상됐어요. 크리스마스인 오늘 오후부터는 찬 공기가 내려오며 기온이 급락할 거래요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMjA4NzU5LXdpa2ltZWRpYS1pbWFnZS1rb3duNjMyYy5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/b607acbb-05e1-40a4-8076-d13331af6309/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/3296562/free-photo-image-recording-studio-session-podcast"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ"
-  },
-  "천천히 강렬하게 파트3": {
-   "why": "공개 2주차에 2위를 기록한 천천히 강렬하게 파트3의 예고가 공개되었대요.",
-   "topic": "천천히 강렬하게 파트3 예고",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "streaming video poster"
-   },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/23/30001107686_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
-   "story": "넷플릭스 시리즈 '천천히 강렬하게'가 공개 2주 차에 글로벌 톱10 비영어 쇼 2위를 기록했어요. 파트3의 예고편과 보도스틸이 공개되며 마지막 이야기에 대한 기대감을 높였어요. 파트3는 오는 25일 오후 5시에 공개될 예정이에요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/ff/New_Space_News_%289369634509%29.jpg",
-    "s": "https://api.openverse.org/v1/images/616b8f9c-1e32-4fda-b6ac-0a1d4ae12e70/thumb/?format=json",
-    "by": "jurvetson",
+    "u": "https://live.staticflickr.com/2865/13235831263_1607417d8c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/482313c5-fc9b-4b4c-b002-db86a939c803/thumb/?format=json",
+    "by": "Grand Canyon NPS",
     "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=158826866"
+    "src": "https://www.flickr.com/photos/50693818@N08/13235831263"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6WdPj3OAgqqljg1CqDsxX9Z4keBmEJH2aukH1aVdPsnudi5f8ydJwDmnsd-Y"
-  },
-  "서장훈": {
-   "why": "서장훈이 양재역 빌딩에 이어 홍대 건물도 200억 원에 매각을 추진하고 있대요.",
-   "topic": "서장훈 홍대 빌딩 매각 추진",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "commercial building Seoul"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/21/135242611.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261221/135242610/1",
-   "story": "JTBC '이혼숙려캠프'에서 서장훈이 아내의 임신 중과 출산 당일에도 외도 상대를 찾고 만취 폭행을 한 남편의 사연에 분노하며 일침을 가했어요. 남편의 충격적인 과거 행적이 공개되면서 서장훈을 비롯한 출연진이 경악했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6152/6196398785_56fc4dab83_b.jpg",
-    "s": "https://api.openverse.org/v1/images/85a8129e-064e-4c55-aade-6c371da7178b/thumb/?format=json",
-    "by": "InSapphoWeTrust",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/56619626@N05/6196398785"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTja7J-AM2qYZtNxHg9sn58FffWo3jCHWtDyW4nIm7oxIWDkAny_6LSO3aY3ew"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
   }
  },
  "recent": [
@@ -18714,32 +18831,6 @@
    "sec2": []
   },
   {
-   "kw": "첼시 대 애스턴 빌라",
-   "news": [
-    {
-     "t": "‘승점 1점 차’ 첼시·애스턴 빌라, 22일 새벽 스탬퍼드 브리지 격돌",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854081",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6weGaYvFNeH7FoEWVDMIzU9ZuH2IHkDzowXUNJ7Y8vN8qMuHlODkNML9putM"
-    },
-    {
-     "t": "첼시 vs 아스톤 빌라 예측: 골 잔치",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-chelsea-vs-aston-villa-thet-dai-tiec-ban-thang",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5UsFhYHNL8FTtvKbn4J3n1ixivhtDP2tK89dEIaoIHvQHglb_rQV0x6HyPcw"
-    },
-    {
-     "t": "6경기 5골 3도움 찍고 쓰러졌던 골잡이… 첼시가 두 달간 애타게 기다린 주앙 페드루가 돌아온다",
-     "u": "https://www.besteleven.com/news/articleView.html?idxno=315008",
-     "s": "베스트일레븐",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTICNagoR7fpGMNj_ZuZ0Xh1VgZjCAM5HgpsEJGMaWjKvQyPdNoiMn_0U11UAE"
-    }
-   ],
-   "at": "2026-12-22 07:01",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "유재석",
    "news": [
     {
@@ -18792,87 +18883,6 @@
    "sec2": []
   },
   {
-   "kw": "광화문 마켓",
-   "news": [
-    {
-     "t": "퇴근했더니 회사 앞이 산타마을…외국인 직장인 둘의 광화문 크리스마스",
-     "u": "https://www.wikitree.co.kr/articles/1185077",
-     "s": "위키트리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHVwJbeMYg93tdyL7PV35EEdpx93VVBxxInoB6GWhBnsSxnwMbEv396al60T0"
-    },
-    {
-     "t": "[거기 가봤어] 연말 분위기 사라진 줄 알았다, 광화문에 가기 전까지는…",
-     "u": "https://bizhankook.com/articles/gwanghwamun-year-end-atmosphere.html",
-     "s": "비즈한국",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThjYBApQyERq2KGVEwxB2oM6fB0LdqJWzmC5_xdvwj-mVCQ-VX3pTl33Jvo8s"
-    },
-    {
-     "t": "회전목마는 공짜인데 내 지갑은 왜? – RFA 자유아시아방송",
-     "u": "https://www.rfa.org/korean/listen/2026/12/20/gwanghwamun-christmas-market/",
-     "s": "Radio Free Asia",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSU7Z4aLxB8PQBGvqCdsrIVJeqXd7-Sqp1JM1ImRgXrW566AYGvzzIU-nJ5QkM"
-    }
-   ],
-   "at": "2026-12-22 07:01",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "억만장자",
-   "news": [
-    {
-     "t": "32세에 숨진 ‘1조4700억 자산가’…유언장 한 장 없이 떠나자 벌어진 일",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02168086645680816&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcOd62W3cVMeIshiRzhEVYd3MUs1NSDzeGqmSdZ9NwhDhkFYIM9R6CVO4nY0A"
-    },
-    {
-     "t": "32세에 숨진 美 코인 갑부…1조4700억 유산이 골칫거리 된 이유",
-     "u": "https://www.donga.com/news/Inter/article/all/20261222/135243404/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUdgBEZHgD2PfupROP-EyjDPH50pcAY07x09QWrwstpiQluWo_qMWTG89xsHU"
-    },
-    {
-     "t": "델라웨어 법원, 온도파이낸스(ONDO) 창업자 모친 CEO 선임 인정…토큰 15% 급락",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853842",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2eq9XhrI-hfaNiqDczZZ3tmx6Iyg0GkngF-imPJK_cCyo2tVlSKQdRgm8ink"
-    }
-   ],
-   "at": "2026-12-22 07:01",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "경마장",
-   "news": [
-    {
-     "t": "[사설] 공공기관 제주 이전, 끝까지 사활 걸어야",
-     "u": "https://app.ihalla.com/article.php?aid=1797865200794247043",
-     "s": "한라일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIUtdZBRayxR2LtDovoRY94Cy9DOUyyEoBtbzyjnz0MtSErijsKwkvSuaBGK0"
-    },
-    {
-     "t": "[단독] 마사회 이전 법리 검토…2차 공공이전 본격화",
-     "u": "https://www.fnnews.com/news/202612201817021096",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmd53vbJZYr3KrtoiP9fEBGZZJ7NdjlaVpPurkGEPcZXW8hmkaoL3-ZsBgzR0"
-    },
-    {
-     "t": "[무공침] “진짜 마사회 오나?”",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=853598",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLSPGcYkxrcHIu5vh6Uh4YLXAgQ5-KLXanwUk7K3vHTvxhUmzF_AZr5gv6yhc"
-    }
-   ],
-   "at": "2026-12-22 07:01",
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "사회"
-   ]
-  },
-  {
    "kw": "서장훈",
    "news": [
     {
@@ -18894,7 +18904,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1aZbWyid0efsjwe0lQ23qlv4DZSr7Li7JJGt_3KxNLEixVFmGYlf1T0RRolY"
     }
    ],
-   "at": "2026-12-25 07:01",
+   "at": "2026-12-25 07:16",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28349,7 +28359,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1FkPCuvu1RK9ckxsx4JVZuuTYEgyW2kqapJCY0AqvNMU84zDhmdBKV7ciVXk"
     }
    ],
-   "at": "2026-12-25 07:01",
+   "at": "2026-12-25 07:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28479,7 +28489,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-53dW6M8HAKS3T7kg4IdAA3-QJ69YUG4dVxJM5nMHYd_SXr1e-6eHrvXMdZY"
     }
    ],
-   "at": "2026-12-25 07:01",
+   "at": "2026-12-25 07:16",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -28535,7 +28545,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvfEseSQMvsoobY4nRJWIPZaqSPqnVnCkosgkL4KlBA64xkKptfI5h_7rVUFk"
     }
    ],
-   "at": "2026-12-25 07:01",
+   "at": "2026-12-25 07:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28561,21 +28571,157 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
     }
    ],
-   "at": "2026-12-25 07:01",
+   "at": "2026-12-25 07:16",
    "sec": "경제",
    "sec2": [
     "스포츠",
     "IT"
    ]
+  },
+  {
+   "kw": "표승주",
+   "news": [
+    {
+     "t": "흥국생명, ‘최하위’ SOOP 꺾고 2연패 탈출…5위 도약",
+     "u": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
+    },
+    {
+     "t": "‘킨델란 27점·서채현 교체 적중’ 흥국생명, SOOP 3-1 제압…2연패 탈출·5위 도약",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855012",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZsm8pz5Wp1st4LZJCc5mdp_VEJ0uVNf5rxdkTRqtSHH5ZinKbbn01tMzvo70"
+    },
+    {
+     "t": "[사진]아쉬운 김세진 감독",
+     "u": "https://www.chosun.com/sports/sports_photo/2026/12/24/MU3TCY3BGJTDQY3GGFTDMM3DHE/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKIfB0GMEkF6WnJH80RpMLh8Seg0T_GA8QdTyFFh0Xoo4rsaSkPHrdPRruP4A"
+    }
+   ],
+   "at": "2026-12-25 07:16",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "대구날씨",
+   "news": [
+    {
+     "t": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
+     "u": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
+    },
+    {
+     "t": "대구·경북, 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+     "u": "https://www.yna.co.kr/view/AKR20261225008800053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwt1x-m2332tpmFe0Be0-kCSrSgl7s8klwYthl2NcQBalC9duBi7NWVSCCAE"
+    },
+    {
+     "t": "성탄 연휴 ‘영하 16도’ 꽁꽁…충청·전라권 폭설",
+     "u": "https://www.khan.co.kr/article/202612242107015",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnu78RAj5IjRu506MhOImyM1sdHtUDSNdm_LicPk7NtAfm8Ko-eZbrOToLHqw"
+    }
+   ],
+   "at": "2026-12-25 07:16",
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "네이버 시계",
+   "news": [
+    {
+     "t": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
+     "u": "https://story.pay.naver.com/content/4045",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
+    },
+    {
+     "t": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
+     "u": "https://www.sentv.co.kr/article/view/sentv202612240079",
+     "s": "서울경제TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsOmXhJsEgBZYq0-0KB5OEkJz_6DRL8PwT9K31l8tnnjv_ykd6u_WxF7P4S8"
+    },
+    {
+     "t": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
+     "u": "https://www.mt.co.kr/living/2026/12/22/2026122213562817571",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDHVBznYGXwaZoAK3yucrzzpaHavr4Qxjs3mxVzHeDSI9zENRkB9AZLFMK7YU"
+    }
+   ],
+   "at": "2026-12-25 07:16",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-25 07:01",
+ "updated": "2026-12-25 07:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "표승주",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "흥국생명, ‘최하위’ SOOP 꺾고 2연패 탈출…5위 도약",
+     "u": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
+    },
+    {
+     "t": "‘킨델란 27점·서채현 교체 적중’ 흥국생명, SOOP 3-1 제압…2연패 탈출·5위 도약",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855012",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZsm8pz5Wp1st4LZJCc5mdp_VEJ0uVNf5rxdkTRqtSHH5ZinKbbn01tMzvo70"
+    },
+    {
+     "t": "[사진]아쉬운 김세진 감독",
+     "u": "https://www.chosun.com/sports/sports_photo/2026/12/24/MU3TCY3BGJTDQY3GGFTDMM3DHE/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKIfB0GMEkF6WnJH80RpMLh8Seg0T_GA8QdTyFFh0Xoo4rsaSkPHrdPRruP4A"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "대구날씨",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
+     "u": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
+    },
+    {
+     "t": "대구·경북, 흐리고 비 또는 눈 내려…낮 기온 3~9도",
+     "u": "https://www.yna.co.kr/view/AKR20261225008800053",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWwt1x-m2332tpmFe0Be0-kCSrSgl7s8klwYthl2NcQBalC9duBi7NWVSCCAE"
+    },
+    {
+     "t": "성탄 연휴 ‘영하 16도’ 꽁꽁…충청·전라권 폭설",
+     "u": "https://www.khan.co.kr/article/202612242107015",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnu78RAj5IjRu506MhOImyM1sdHtUDSNdm_LicPk7NtAfm8Ko-eZbrOToLHqw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "엘레나 리바키나",
    "traffic": "100+",
@@ -28599,8 +28745,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvfEseSQMvsoobY4nRJWIPZaqSPqnVnCkosgkL4KlBA64xkKptfI5h_7rVUFk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28627,8 +28773,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "스포츠",
@@ -28636,32 +28782,34 @@
    ]
   },
   {
-   "kw": "천천히 강렬하게 파트3",
-   "traffic": "100+",
+   "kw": "네이버 시계",
+   "traffic": "500+",
    "news": [
     {
-     "t": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
-     "u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
-     "s": "미디어오늘",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc"
+     "t": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
+     "u": "https://story.pay.naver.com/content/4045",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
     },
     {
-     "t": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj3w7X4auLBRI5DlDrek7Di4HHSKuuk25SzR2LyPbX08hLZEtEJl43rQ2XWo4"
+     "t": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
+     "u": "https://www.sentv.co.kr/article/view/sentv202612240079",
+     "s": "서울경제TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsOmXhJsEgBZYq0-0KB5OEkJz_6DRL8PwT9K31l8tnnjv_ykd6u_WxF7P4S8"
     },
     {
-     "t": "\"민자-동구-재관-민희, 그리고 석길여\"... '천천히 강렬하게' 파트3 예고",
-     "u": "https://kstar.kbs.co.kr/list_view.html?idx=417501",
-     "s": "KBS연예",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrDuqy5vaVamSRukS3frsgCzt0pku8mVgktE-8I-9Sdd5EiPK1_Wzv-8M56B8"
+     "t": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
+     "u": "https://www.mt.co.kr/living/2026/12/22/2026122213562817571",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDHVBznYGXwaZoAK3yucrzzpaHavr4Qxjs3mxVzHeDSI9zENRkB9AZLFMK7YU"
     }
    ],
-   "mark": "same",
+   "mark": "new",
    "d": 0,
-   "sec": "연예",
-   "sec2": []
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   },
   {
    "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
@@ -28686,8 +28834,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1FkPCuvu1RK9ckxsx4JVZuuTYEgyW2kqapJCY0AqvNMU84zDhmdBKV7ciVXk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -28714,8 +28862,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-53dW6M8HAKS3T7kg4IdAA3-QJ69YUG4dVxJM5nMHYd_SXr1e-6eHrvXMdZY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -28744,16 +28892,44 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1aZbWyid0efsjwe0lQ23qlv4DZSr7Li7JJGt_3KxNLEixVFmGYlf1T0RRolY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
   },
   {
+   "kw": "천천히 강렬하게 파트3",
+   "traffic": "",
+   "news": [
+    {
+     "t": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+     "u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
+     "s": "미디어오늘",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc"
+    },
+    {
+     "t": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj3w7X4auLBRI5DlDrek7Di4HHSKuuk25SzR2LyPbX08hLZEtEJl43rQ2XWo4"
+    },
+    {
+     "t": "\"민자-동구-재관-민희, 그리고 석길여\"... '천천히 강렬하게' 파트3 예고",
+     "u": "https://kstar.kbs.co.kr/list_view.html?idx=417501",
+     "s": "KBS연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrDuqy5vaVamSRukS3frsgCzt0pku8mVgktE-8I-9Sdd5EiPK1_Wzv-8M56B8"
+    }
+   ],
+   "mark": "down",
+   "d": -6,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "유럽 중앙은행",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
@@ -28774,95 +28950,9 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwplbUSYpvqe8RUebtmSJ1BMQr4EaGKPbw2ZMQZua8eY8OkEvI6BJWO8LeXQs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "피파온라인4",
-   "traffic": "",
-   "news": [
-    {
-     "t": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-     "u": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
-     "s": "금강일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
-    },
-    {
-     "t": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
-     "u": "https://www.osen.co.kr/article/G1112927098",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpwMiCdiaue6G0rlZ_1BXEhbkKhyPt_Gio4o-0sinUIzoCZQFQzm7Kpe_iL6I"
-    },
-    {
-     "t": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
-     "u": "https://www.etoday.co.kr/news/view/2663961",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "이상민",
-   "traffic": "",
-   "news": [
-    {
-     "t": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
-     "u": "https://weekly.khan.co.kr/article/202612241944001",
-     "s": "주간경향",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkjcSoncjxYNuIXK2cSZFvesx9waLSeQir2eziI1_rYVcEfH_k4jEG56NcClM"
-    },
-    {
-     "t": "\"이거 왜 빼냐고\"…현직 변호사, 이혜영 40억 주장에 20년 전 고소 소환→제작진까지 직격 비판 [Oh!쎈 이슈]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/24/MQZDOYZXMEZTAMRTMNSGMZTFGM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM95MZ2g4XOLzL6q7u31UWdUqfehUW6QkAr-e0QVK8WslDKDDed7drXidmlzE"
-    },
-    {
-     "t": "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]",
-     "u": "https://www.koreadaily.com/article/20261224031307577",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq-6UFoxK0vezRtcyUSFoFb-iSuZHm48ZjU-oJzPrhhF0Sf-fcQZp9HbhfuLs"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "fc온라인",
-   "traffic": "",
-   "news": [
-    {
-     "t": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-     "u": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
-     "s": "금강일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
-    },
-    {
-     "t": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
-     "u": "https://www.osen.co.kr/article/G1112927098",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpwMiCdiaue6G0rlZ_1BXEhbkKhyPt_Gio4o-0sinUIzoCZQFQzm7Kpe_iL6I"
-    },
-    {
-     "t": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
-     "u": "https://www.etoday.co.kr/news/view/2663961",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "IT",
    "sec2": []
   }
  ]
