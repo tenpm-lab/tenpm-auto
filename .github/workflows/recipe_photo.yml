@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "recipe-bot"
           git config user.email "recipe-bot@users.noreply.github.com"
-          git add docs/kkinipick/photos.json 2>/dev/null || true
+          git add docs/kkinipick/photos.json recipe/photo_wide.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "끼니픽 요리 사진 $(TZ=Asia/Seoul date +%m/%d)"
           for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done

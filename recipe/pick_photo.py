@@ -20,6 +20,7 @@ from PIL import Image, ImageDraw
 import collect as c
 
 OUT = c.ROOT.parent / "docs" / "kkinipick" / "photos.json"
+WIDE = c.ROOT / "photo_wide.json"   # 영상을 넓게(12개까지) 본 요리. 사진 없던 요리는 한 번 더 본다(12/24 사장님 "여러 개 중에 하나는 쓸만한 게 있지 않을까")
 PROMPT = """'{dish}' 대표 사진을 고른다. 사진마다 번호가 있다.
 모두 맞아야 한다: ① 완성된 '{dish}' 음식이 화면을 크게 채운다 ② 글자·자막·로고가 전혀 없다 ③ 사람 얼굴·손이 주인공이 아니다 ④ 양옆이나 위아래에 흐리거나 검은 띠가 없다 ⑤ 화면이 여러 칸으로 나뉘지 않았다.
 조리 중인 재료나 빈 그릇은 안 된다. 가장 먹음직스러운 것 하나의 번호를, 조건에 맞는 게 없으면 -1.
@@ -128,7 +129,7 @@ def save():
     """로봇에서 돌 때는 중간중간 올려서 화면에 바로 반영(중간에 끊겨도 남게)."""
     if not os.environ.get("GITHUB_ACTIONS"):
         return
-    subprocess.run(f'git config user.name recipe-bot; git config user.email recipe-bot@users.noreply.github.com; git add "{OUT}"; '
+    subprocess.run(f'git config user.name recipe-bot; git config user.email recipe-bot@users.noreply.github.com; git add "{OUT}" "{WIDE}"; '
                    'git diff --cached --quiet || { git commit -qm "끼니픽 요리 사진 고르는 중" && git pull -q --rebase origin main && git push -q; }', shell=True)
     sheet()
 
@@ -139,21 +140,24 @@ def main():
     names = {d["menu"] for d in dishes}
     sub = {n for n in names if any(p != n and n.replace(" ", "").endswith(p.replace(" ", "")) for p in names)}
     dishes.sort(key=lambda d: (d["menu"] in sub, -max(r["views"] for r in d["recipes"])))   # 묶음 대표·인기 요리부터   # 화면 위에 뜨는 인기 요리부터
+    wide = set(json.loads(WIDE.read_text(encoding="utf-8"))) if WIDE.exists() else set()
     used = {v.split("/")[0] for v in done.values() if v}
     models = [m for m in c._alts() if "flash" in m]
     models = models[2:] + models[:2]
     t0, n, errors = time.time(), 0, 0
     for d in dishes:
         dish = d["menu"]
-        if dish in done:
+        if done.get(dish) or dish in wide:
             continue
         if not models or time.time() - t0 > 150 * 60:
             break
         flat = dish.replace(" ", "")
         rs = sorted(d["recipes"], key=lambda r: (flat not in r["title"].replace(" ", ""), -r["views"]))
-        urls = [f"{r['id']}/{k}" for r in [r for r in rs if r["id"] not in used][:6] for k in ("mqdefault", "mq3", "mq2", "mq1")]
+        rs = [r for r in rs if r["id"] not in used]
+        rs = rs[3:15] if dish in done else rs[:12]   # 다시 보는 요리는 앞에서 본 영상 3개를 건너뜀
+        urls = [f"{r['id']}/{k}" for r in rs for k in ("mqdefault", "mq3", "mq2", "mq1")]
         found = [(u, square(f"https://i.ytimg.com/vi/{u}.jpg")) for u in urls]
-        found = [x for x in found if x[1]][:12]
+        found = [x for x in found if x[1]][:24]   # 한 번 묻는 데 24장까지(요청 수는 그대로)
         if not found:
             continue
         pick = None
@@ -175,6 +179,8 @@ def main():
             continue
         errors = 0
         done[dish] = pick[0]
+        wide.add(dish)
+        WIDE.write_text(json.dumps(sorted(wide), ensure_ascii=False), encoding="utf-8")
         if pick[0]:
             used.add(pick[0].split("/")[0])
             SHOTS.append((dish, pick[1]))
