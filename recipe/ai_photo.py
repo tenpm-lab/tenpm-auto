@@ -23,7 +23,7 @@ OUT = Path("/tmp/ai")
 def draw(prompt):
     req = urllib.request.Request(
         URL.format(os.environ["CF_ACCOUNT_ID"].strip()),
-        data=json.dumps({"prompt": prompt, "steps": 6}).encode(),
+        data=json.dumps({"prompt": prompt, "steps": 4}).encode(),
         headers={"Authorization": "Bearer " + os.environ["CF_AI_TOKEN"].strip(), "Content-Type": "application/json"},
         method="POST")
     with urllib.request.urlopen(req, timeout=120) as r:
