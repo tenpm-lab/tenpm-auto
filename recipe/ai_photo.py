@@ -6,6 +6,7 @@ import base64
 import io
 import json
 import os
+import urllib.error
 import urllib.request
 
 from PIL import Image
@@ -20,9 +21,15 @@ Answer only as JSON: {{"d":"..."}}"""
 STYLE = "Realistic food photograph of {d} Korean home cooking, 45 degree angle, dish fills the frame, soft window light, no text, no hands, no people."
 
 
-def describe(mdl, d):
+def describe(models, d):
+    """제미나이에게 요리 생김새를 영어 한 문장으로. 한도가 찬 모델은 빼고 다음 모델, 다 차면 None."""
     ing = ", ".join(dict.fromkeys(str(i) for r in d["recipes"][:3] for i in r["ing"]))[:300]
-    return p.gem(mdl, [{"text": ASK.format(dish=d["menu"], ing=ing)}])["d"]
+    while models:
+        try:
+            return p.gem(models[0], [{"text": ASK.format(dish=d["menu"], ing=ing)}])["d"]
+        except urllib.error.HTTPError as e:
+            print("  제미나이", models.pop(0), e.code, flush=True)
+    return None
 
 
 def draw(prompt):
@@ -39,12 +46,16 @@ def main(limit=10):
     done = json.loads(p.OUT.read_text(encoding="utf-8"))
     dishes = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(c.DATA.glob("*.json"))]
     empty = sorted((d for d in dishes if done.get(d["menu"]) == ""), key=lambda d: -max(r["views"] for r in d["recipes"]))
-    mdl = [m for m in c._alts() if "flash" in m][-1]
+    models = [m for m in c._alts() if "flash" in m]
     for d in empty[:limit]:
+        desc = describe(models, d)
+        if not desc:
+            print("실패: 제미나이 모델이 모두 한도")
+            break
         try:
-            im = Image.open(io.BytesIO(draw(STYLE.format(d=describe(mdl, d))))).convert("RGB").resize((180, 180))
-        except Exception as e:
-            print("실패", d["menu"], type(e).__name__, getattr(e, "code", ""))
+            im = Image.open(io.BytesIO(draw(STYLE.format(d=desc)))).convert("RGB").resize((180, 180))
+        except urllib.error.HTTPError as e:
+            print("실패 Cloudflare", d["menu"], e.code, e.read()[:300].decode("utf-8", "replace"))
             continue
         b = io.BytesIO()
         im.save(b, "JPEG", quality=90)
