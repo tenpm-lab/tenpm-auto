@@ -2781,7 +2781,7 @@
   {
    "kw": "손해배상",
    "first": "15:16",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -2809,7 +2809,7 @@
   {
    "kw": "위례신도시",
    "first": "15:16",
-   "last": "16:16",
+   "last": "16:31",
    "best": 2,
    "news": [
     {
@@ -2867,7 +2867,7 @@
   {
    "kw": "나 홀로 집에",
    "first": "15:46",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -2883,10 +2883,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3abxZBs4NwN-aqWVusP5jgKB9i0938zfVWvRGH8-Mxq8jYa5PdDd4Gg9Lex8"
     },
     {
-     "t": "크리스마스 안방극장 잡아라…OTT, 특별관부터 독점 신작까지",
-     "u": "https://www.news1.kr/it-science/internet-platform/6396905",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfcvFovpYHkIOK9dkXpywnyGp7nSoBgEiFarfBIVp-AhimvYPDnVy3BMkj1go"
+     "t": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+     "u": "https://www.jejutwn.com/news/article.html?no=465882",
+     "s": "제주교통복지신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_LaAAWTUndMkDIWDT54f2chvLWfy40kLPwsaD3bHOY8Em5yz-5HuUAKOOhY"
     }
    ],
    "sec": "생활",
@@ -2895,7 +2895,7 @@
   {
    "kw": "김지민",
    "first": "15:46",
-   "last": "16:16",
+   "last": "16:31",
    "best": 2,
    "news": [
     {
@@ -2923,7 +2923,7 @@
   {
    "kw": "처방전",
    "first": "15:46",
-   "last": "16:16",
+   "last": "16:31",
    "best": 3,
    "news": [
     {
@@ -2983,20 +2983,20 @@
   {
    "kw": "윤석열 무죄",
    "first": "16:02",
-   "last": "16:02",
+   "last": "16:31",
    "best": 1,
    "news": [
+    {
+     "t": "윤석열, '명태균 무상 여론조사' 무죄 확정",
+     "u": "https://imnews.imbc.com/replay/2026/nw1200/article/10002924_36967.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8fthVtVBZ4PTc7QNK_-U42ql8sU-rCvyGefspQEH5fNRZDRMPfnMEClIm5E"
+    },
     {
      "t": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
      "u": "https://news.jtbc.co.kr/article/NB12334637",
      "s": "JTBC",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
-    },
-    {
-     "t": "윤석열, 김건희 이어 ‘명태균 여론조사 무상수수’ 무죄 확정 外 [오늘의 주요뉴스]",
-     "u": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252302",
-     "s": "시선뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSUej2zvIaNntCc5P1p64-BgRrF6DCXEk86fLGu0qxP0x-ehklNiJWMDVJ8DU"
     },
     {
      "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
@@ -3013,7 +3013,7 @@
   {
    "kw": "압구정 현대아파트",
    "first": "16:16",
-   "last": "16:16",
+   "last": "16:31",
    "best": 1,
    "news": [
     {
@@ -3037,69 +3037,39 @@
    ],
    "sec": "경제",
    "sec2": []
-  }
- ],
- "why": {
-  "포로": {
-   "why": "젤렌스키가 트럼프의 우크라이나 종전 안 주장에 대해 터무니없다고 밝혔대요.",
-   "topic": "우크라이나 종전 관련 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "ukraine war battlefield"
-   },
-   "img": "https://img7.yna.co.kr/photo/etc/epa/2025/08/19/PEP20250819050401009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218033600009",
-   "story": "볼로디미르 젤렌스키 우크라이나 대통령이 트럼프의 종전 안 주장에 대해 터무니없다고 밝혔어요. 한편 러시아와 우크라이나는 성탄절과 새해 연휴 기간에 임시 휴전에 합의했어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/51939489510_3dfd4a1fba_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3152b7a7-f3df-4946-a3ac-fb1b9fb23fc2/thumb/?format=json",
-    "by": "President Of Ukraine",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/165930373@N06/51939489510"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIcEhJYDy2xZBSQd82NK_nJNAWmDjoqE4z_GADl9AMc5IK7HQsTscvjcXfuxk"
   },
-  "테라 노스": {
-   "why": "엘리자베스 홈스가 유죄판결 취소를 신청했대요.",
-   "topic": "테라노스 홈스 유죄 취소 신청",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+  {
+   "kw": "조석래",
+   "first": "16:31",
+   "last": "16:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkJnYZOKWbxxOFaB0fhklpBzAnep68okyyCWbs4rfGzCod-R0VK8dR2dvFMGY"
+    },
+    {
+     "t": "숙환 별세인 줄 알았는데 살해?…서울대병원 의료진 효성 조석래 명예회장 살인혐의 입건",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008358",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa5TL0Gx24zNU_Xiu6o_aZi3h_bUs3v3GZbwvMvxOshsQoWaKClcMfLHtPnVA"
+    },
+    {
+     "t": "조석래 효성 명예회장 사인, 경찰 수사 돌입…서울대병원 의료진 입건",
+     "u": "https://www.mk.co.kr/news/society/12242316",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ20zESH96UR2jvAciwdP0IBhIV44JnrZRb8enZnOXWSalVk0vEg-Rqw8i0g3w"
+    }
+   ],
    "sec": "사회",
    "sec2": [
     "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom gavel law"
-   },
-   "img": "https://img2.yna.co.kr/photo/ap/2026/12/18/PAP20261218133301009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261219013100075",
-   "story": "피 몇 방울로 질병을 진단한다고 속여 수감 중인 테라노스 창업자 엘리자베스 홈스가 유죄판결 취소를 신청했대요. 수감 3년 만에 무죄를 주장하며 2800만 건의 데이터로 기술의 정확성을 입증하겠다고 나섰어요. 검찰이 자료를 숨겼다고 주장하며 유죄판결을 뒤집으려는 내용이 다뤄졌어요.",
-   "sd": "2026-12-19",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7301/26682691294_385a8a19c4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/27b6c0b8-9791-4182-9682-edef9a305871/thumb/?format=json",
-    "by": "weiss_paarz_photos",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/141290938@N03/26682691294"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7MgetHsm1sX5JWQ7ZWewT2gRvvxrqCMRqUg9LjohhYAauexdlM3AGqS2Rb1c"
-  },
+   ]
+  }
+ ],
+ "why": {
   "칼 루이스": {
    "why": "육상 전설 칼 루이스가 IOC의 올림픽 무상금 원칙은 한심하고 시대착오적이라고 지적했대요.",
    "topic": "칼 루이스 올림픽 상금 비판",
@@ -20515,6 +20485,126 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaynWWxOQDxchJ1MFc2Ou3HTsen6n6gJjxF5dbbvcrZP9B6V00-rYdKSMK6Bk"
   },
+  "명태균": {
+   "why": "윤석열 대통령과 명태균의 무상 여론조사 건이 무죄 확정되었대요.",
+   "topic": "윤석열 명태균 무죄 확정",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "supreme court gavel"
+   },
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/24/20261224145143154001.png",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12334637",
+   "story": "정치 브로커 명태균 씨로부터 무상 여론조사를 제공받은 혐의로 재판에 넘겨진 윤석열 전 대통령에게 무죄가 확정되었어요. 대법원은 상고를 기각했어요. 김건희에 이어 윤석열도 무죄가 확정되었대요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bd/North_Plaza_of_the_Ohio_Judicial_Center_with_Stainless_Steel_Gavel.jpg",
+    "s": "https://api.openverse.org/v1/images/613e5dab-54df-452a-887a-7ac51e2e80a0/thumb/?format=json",
+    "by": "Mtfarr24",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=72683262"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
+  },
+  "신현 송": {
+   "why": "한국은행의 세종행과 관련해 야당에서 질의가 나왔대요.",
+   "topic": "신현송 한은 세종행 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank headquarters building"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46833278.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612238532i",
+   "story": "한국은행의 세종행과 관련해 야당에서 질의가 나왔어요. 한은의 세종 이전을 두고 중앙은행 독립성 논란과 갈등이 격화되고 있는데요. 신현송 한은 총재는 긴급 간부회의를 주재했어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133013747"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1GB7EKvyuJNWZcoB_uwsuqpV-ggsc_-rWwl0dH2fEVWZ7JWHYvOXHr6-MMso"
+  },
+  "풍자": {
+   "why": "풍자가 37kg를 감량한 후 잇몸 치료가 끝나자마자 술 먹방을 하다가 쓰러졌대요.",
+   "topic": "풍자 37kg 감량 후 술 먹방",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "person drinking alcohol"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/HAYDAZDBG4YGEMDGGY4TKZTEHA.png?auth=a1cc8becbaf3cda1f6af4fb3d40cb95b2948f2fb6578a0e385e33f675f97035b&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/",
+   "story": "풍자가 37kg을 감량한 후 잇몸 치료가 끝나자마자 술 먹방을 하다가 쓰러졌대요. 혈당스파이크 때문에 쓰러진 것으로 전해졌어요. 이와 함께 이중턱 관리와 포토샵 의혹 등도 함께 화제가 되었어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8405/8676775193_9f60af1f63_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d6dfeb9e-4365-40bc-8545-9b451180426c/thumb/?format=json",
+    "by": "Terence l.s.m",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/83680270@N03/8676775193"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6633MjtyePI0H-M4GEihmjUpV73ku03Nz-DT7IgoKjqlHO9DZVDRxmjYqQ-w"
+  },
+  "손해배상": {
+   "why": "가수 이승환이 윤서인을 상대로 낸 명예훼손 손해배상 소송에서 패소했대요.",
+   "topic": "이승환 윤서인 손배소 패소",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom trial"
+   },
+   "img": "https://img9.yna.co.kr/photo/cms/2025/03/06/07/PCM20250306000007050_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222120700004",
+   "story": "가수 이승환이 윤서인을 상대로 낸 명예훼손 손해배상 소송에서 패소했어요. 법원은 이승환의 청구를 기각했는데요. 승소한 윤서인은 이기고도 씁쓸하다는 소회를 밝혔어요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
+    "by": "lightest light",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCZRtIRmx5eoPxsxNpzVV6YrrInPtuJZQdNZSvz6o714JiHQWZI6xYt9b6R2Q"
+  },
   "윤석열 무죄": {
    "why": "명태균 여론조사 무상수수 혐의 등으로 재판에서 무죄가 확정되었대요.",
    "topic": "윤석열 대통령 무죄 확정",
@@ -20545,6 +20635,97 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=72683262"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
+  },
+  "조석래": {
+   "why": "서울대병원 의료진이 효성그룹 조석래 명예회장을 살인 혐의로 입건했대요.",
+   "topic": "조석래 명예회장 살인 혐의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police investigation"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/24/jm003l_20261224_145956_f7c727c2.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+   "story": "경찰이 고 조석래 효성그룹 명예회장의 사망과 관련해 서울대병원 의료진을 살인 혐의로 입건했어요. 당초 숙환으로 별세했다고 알려졌으나 의료진의 치사량 이상 약물 투입 혐의로 수사와 병원 압수수색이 진행 중이에요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
+    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
+    "by": "KOMUnews",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkJnYZOKWbxxOFaB0fhklpBzAnep68okyyCWbs4rfGzCod-R0VK8dR2dvFMGY"
+  },
+  "처방전": {
+   "why": "비대면진료가 7년 만에 정식 시행되면서 환경이 달라진대요.",
+   "topic": "비대면진료 정식 시행",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "smartphone medical consultation"
+   },
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMjJfNzYg/MDAxNzk3OTAzNjAxNjg2.1XjI7X5vsCy1iTfPawLoR2Zw3gZk7nnHAyeADR3QP54g.6WM9N957eAqf0NE_bgXD0d5j9xFRBKu5b6oXYiFnXWIg.JPEG/pexels-tima-miroshnichenko-8376216.jpg",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4289",
+   "story": "코로나19 확산 때 한시적으로 허용됐던 비대면진료가 약 7년 만에 정식 제도권에 편입됐어요. 비대면진료 본사업이 오늘 본격 시행되었는데요. 약국의 처방전 접수와 조제 업무에도 새로운 절차가 적용된대요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/54551165240_d78ebe3906_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5004b7bc-bf3c-4fbe-99e0-9283235c4333/thumb/?format=json",
+    "by": "nenadstojkovicart",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/202846129@N03/54551165240"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqwvqc25flxReQcoiFW00d7LmmobKqbzj1nDiU4EoIzeO1XMB0KNYyy749EsI"
+  },
+  "나 홀로 집에": {
+   "why": "크리스마스 시즌을 맞아 영화 나홀로 집에는 36년째 방영된다고 해요.",
+   "topic": "나홀로집에 크리스마스 편성",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "christmas movie poster"
+   },
+   "img": "https://www.chosun.com/resizer/v2/YSVOOK2JBZADPLYD7WIF5FPDDU.jpg?auth=bcf5952b259a2625bb8a073a6b48896d57ca4089375992f4c329eb913863cc07&width=894&height=469&focal=534,162",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
+   "story": "개봉 36년이 지난 영화 '나 홀로 집에'가 크리스마스 인기 콘텐츠로 사랑받고 있어요. 디즈니+ 차트 역주행과 4K 복원 상영 소식을 전했어요. 올해 크리스마스 연휴 동안 안방극장을 찾을 예정이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8357/8310811969_49139cd13e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5c87dfc5-5d9f-42ef-889c-26b8aa710e9d/thumb/?format=json",
+    "by": "InSapphoWeTrust",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/56619626@N05/8310811969"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKyWPg1o5P0f4Vl13eBMFmY1KUabLmRfFpSUBJjR0FSrzEm85G-7PTjhyUkJQ"
   },
   "압구정 현대아파트": {
    "why": "강남권 집값이 바닥을 찍었다는 전망과 함께 급매물이 늘고 있대요.",
@@ -20596,186 +20777,6 @@
    "st": 0,
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpEiiav35NvnKNGQFTPAv1eVrX4MfDhsL0C6QO1RzDvWh5l-aV7EUJyL6kMpo"
-  },
-  "명태균": {
-   "why": "윤석열 대통령과 명태균의 무상 여론조사 건이 무죄 확정되었대요.",
-   "topic": "윤석열 명태균 무죄 확정",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "supreme court gavel"
-   },
-   "img": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/24/20261224145143154001.png",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12334637",
-   "story": "정치 브로커 명태균 씨로부터 무상 여론조사를 제공받은 혐의로 재판에 넘겨진 윤석열 전 대통령에게 무죄가 확정되었어요. 대법원은 상고를 기각했어요. 김건희에 이어 윤석열도 무죄가 확정되었대요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/bd/North_Plaza_of_the_Ohio_Judicial_Center_with_Stainless_Steel_Gavel.jpg",
-    "s": "https://api.openverse.org/v1/images/613e5dab-54df-452a-887a-7ac51e2e80a0/thumb/?format=json",
-    "by": "Mtfarr24",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=72683262"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
-  },
-  "처방전": {
-   "why": "비대면진료가 7년 만에 정식 시행되면서 환경이 달라진대요.",
-   "topic": "비대면진료 정식 시행",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "smartphone medical consultation"
-   },
-   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMjJfNzYg/MDAxNzk3OTAzNjAxNjg2.1XjI7X5vsCy1iTfPawLoR2Zw3gZk7nnHAyeADR3QP54g.6WM9N957eAqf0NE_bgXD0d5j9xFRBKu5b6oXYiFnXWIg.JPEG/pexels-tima-miroshnichenko-8376216.jpg",
-   "imgs": "네이버페이 머니스토리",
-   "imgu": "https://story.pay.naver.com/content/4289",
-   "story": "코로나19 확산 때 한시적으로 허용됐던 비대면진료가 약 7년 만에 정식 제도권에 편입됐어요. 비대면진료 본사업이 오늘 본격 시행되었는데요. 약국의 처방전 접수와 조제 업무에도 새로운 절차가 적용된대요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/54551165240_d78ebe3906_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5004b7bc-bf3c-4fbe-99e0-9283235c4333/thumb/?format=json",
-    "by": "nenadstojkovicart",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/202846129@N03/54551165240"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqwvqc25flxReQcoiFW00d7LmmobKqbzj1nDiU4EoIzeO1XMB0KNYyy749EsI"
-  },
-  "신현 송": {
-   "why": "한국은행의 세종행과 관련해 야당에서 질의가 나왔대요.",
-   "topic": "신현송 한은 세종행 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank headquarters building"
-   },
-   "img": "https://img.hankyung.com/photo/202612/01.46833278.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612238532i",
-   "story": "한국은행의 세종행과 관련해 야당에서 질의가 나왔어요. 한은의 세종 이전을 두고 중앙은행 독립성 논란과 갈등이 격화되고 있는데요. 신현송 한은 총재는 긴급 간부회의를 주재했어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Tohoku_Bank_headquarters_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/3197a30f-382d-494f-8abe-8795ad8781c1/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/133013747"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1GB7EKvyuJNWZcoB_uwsuqpV-ggsc_-rWwl0dH2fEVWZ7JWHYvOXHr6-MMso"
-  },
-  "손해배상": {
-   "why": "가수 이승환이 윤서인을 상대로 낸 명예훼손 손해배상 소송에서 패소했대요.",
-   "topic": "이승환 윤서인 손배소 패소",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom trial"
-   },
-   "img": "https://img9.yna.co.kr/photo/cms/2025/03/06/07/PCM20250306000007050_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222120700004",
-   "story": "가수 이승환이 윤서인을 상대로 낸 명예훼손 손해배상 소송에서 패소했어요. 법원은 이승환의 청구를 기각했는데요. 승소한 윤서인은 이기고도 씁쓸하다는 소회를 밝혔어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
-    "by": "lightest light",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCZRtIRmx5eoPxsxNpzVV6YrrInPtuJZQdNZSvz6o714JiHQWZI6xYt9b6R2Q"
-  },
-  "풍자": {
-   "why": "풍자가 37kg를 감량한 후 잇몸 치료가 끝나자마자 술 먹방을 하다가 쓰러졌대요.",
-   "topic": "풍자 37kg 감량 후 술 먹방",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "person drinking alcohol"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/HAYDAZDBG4YGEMDGGY4TKZTEHA.png?auth=a1cc8becbaf3cda1f6af4fb3d40cb95b2948f2fb6578a0e385e33f675f97035b&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/",
-   "story": "풍자가 37kg을 감량한 후 잇몸 치료가 끝나자마자 술 먹방을 하다가 쓰러졌대요. 혈당스파이크 때문에 쓰러진 것으로 전해졌어요. 이와 함께 이중턱 관리와 포토샵 의혹 등도 함께 화제가 되었어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8405/8676775193_9f60af1f63_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d6dfeb9e-4365-40bc-8545-9b451180426c/thumb/?format=json",
-    "by": "Terence l.s.m",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/83680270@N03/8676775193"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6633MjtyePI0H-M4GEihmjUpV73ku03Nz-DT7IgoKjqlHO9DZVDRxmjYqQ-w"
-  },
-  "나 홀로 집에": {
-   "why": "크리스마스 시즌을 맞아 영화 나홀로 집에는 36년째 방영된다고 해요.",
-   "topic": "나홀로집에 크리스마스 편성",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas movie poster"
-   },
-   "img": "https://www.chosun.com/resizer/v2/YSVOOK2JBZADPLYD7WIF5FPDDU.jpg?auth=bcf5952b259a2625bb8a073a6b48896d57ca4089375992f4c329eb913863cc07&width=894&height=469&focal=534,162",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
-   "story": "개봉 36년이 지난 영화 '나 홀로 집에'가 크리스마스 인기 콘텐츠로 사랑받고 있어요. 디즈니+ 차트 역주행과 4K 복원 상영 소식을 전했어요. 올해 크리스마스 연휴 동안 안방극장을 찾을 예정이래요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8357/8310811969_49139cd13e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5c87dfc5-5d9f-42ef-889c-26b8aa710e9d/thumb/?format=json",
-    "by": "InSapphoWeTrust",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/56619626@N05/8310811969"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKyWPg1o5P0f4Vl13eBMFmY1KUabLmRfFpSUBJjR0FSrzEm85G-7PTjhyUkJQ"
   },
   "위례신도시": {
    "why": "철도 호재가 있는 위례신도시의 트램 개통일이 내년으로 연기됐대요.",
@@ -21392,60 +21393,6 @@
    "sec": "경제",
    "sec2": [
     "IT"
-   ]
-  },
-  {
-   "kw": "이찬원",
-   "news": [
-    {
-     "t": "이찬원, 그가 롱런하는 이유",
-     "u": "http://topclass.chosun.com/news/articleView.html?idxno=37216",
-     "s": "톱클래스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRflQitOT8VeVYzUaXk6K_WY1E4wpivOUKCvuhnAl_ZrpgXhuyYhj8K2l7SPAo"
-    },
-    {
-     "t": "이찬원, 트로트부터 팝·국악까지…230분 꽉 채운 연말 콘서트",
-     "u": "https://sports.donga.com/ent/article/all/20261221/135235818/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM4IDN8vo9H9oSoikEEjpwWVYAPArMvzjeliqEpYPrtC9O5Zk2XmUawBFzuE8"
-    },
-    {
-     "t": "“7년을 함께한 팬들 위해” 이찬원, 230분 꽉 채운 ‘찬스 감사제’ 성료",
-     "u": "https://www.mk.co.kr/news/musics/12239174",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBzlC6lyU1ZNqqxMSNZNtL8DY5U1hDT4x8xpA6ZSU_69HpZUirsXp9qttmYXs"
-    }
-   ],
-   "at": "2026-12-21 16:16",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "이삭토스트",
-   "news": [
-    {
-     "t": "이순채 열풍에 뜻밖의 ‘피해자’…“팀장님이 이순채처럼 일하래요”",
-     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60934",
-     "s": "주간조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVgZ31wav5T1E0l0hEgRGGKzt1GaRHleHwpyhVbtABjFuCSdnndFFxdpOPTxU"
-    },
-    {
-     "t": "\"이순채처럼 일하라\"는 팀장…직원들 주 3일 야근에도 혼자 '칼퇴근'",
-     "u": "https://www.newsis.com/view/NISX20261221_0003916781",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNcPhZRT4L3Yu7GXuB3HLbGZ7GpSvm7_If2JBkqpyHXygpXeCi9NW6uhDRdt4"
-    },
-    {
-     "t": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
-     "u": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ9SlYA-1oCAR2a6yPpwlbrq-lIqhVtXmLF6pUNH8AT4t9fdKT_09E_4ZtVVeI"
-    }
-   ],
-   "at": "2026-12-21 16:16",
-   "sec": "생활",
-   "sec2": [
-    "경제"
    ]
   },
   {
@@ -30928,7 +30875,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvIU1sQBGAA97tgYMntSA9e_C9ONZlWqVcJ2Izpljawez0pCnRAQ9V5KEq1fw"
     }
    ],
-   "at": "2026-12-24 16:16",
+   "at": "2026-12-24 16:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30954,7 +30901,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUo4sdaLrUwyWPd2Tq396COSK8BYlRPxIKqjpg6Nc8Bigz7y9hPc8nf-WCnbM"
     }
    ],
-   "at": "2026-12-24 16:16",
+   "at": "2026-12-24 16:31",
    "sec": "경제",
    "sec2": []
   },
@@ -31002,13 +30949,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3abxZBs4NwN-aqWVusP5jgKB9i0938zfVWvRGH8-Mxq8jYa5PdDd4Gg9Lex8"
     },
     {
-     "t": "크리스마스 안방극장 잡아라…OTT, 특별관부터 독점 신작까지",
-     "u": "https://www.news1.kr/it-science/internet-platform/6396905",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfcvFovpYHkIOK9dkXpywnyGp7nSoBgEiFarfBIVp-AhimvYPDnVy3BMkj1go"
+     "t": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+     "u": "https://www.jejutwn.com/news/article.html?no=465882",
+     "s": "제주교통복지신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_LaAAWTUndMkDIWDT54f2chvLWfy40kLPwsaD3bHOY8Em5yz-5HuUAKOOhY"
     }
    ],
-   "at": "2026-12-24 16:16",
+   "at": "2026-12-24 16:31",
    "sec": "생활",
    "sec2": []
   },
@@ -31034,7 +30981,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm_AMz0bRr_mNIXh05ii5jlPFriL0cwAO5rzrnbP9oTyh-CNZxPboJVmdevmw"
     }
    ],
-   "at": "2026-12-24 16:16",
+   "at": "2026-12-24 16:31",
    "sec": "연예",
    "sec2": []
   },
@@ -31060,7 +31007,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0n1gY9C22Uo18yVRCpWRMh72AJdcbtB1cJgIlGXwS0RASFikKENoVTKg8ces"
     }
    ],
-   "at": "2026-12-24 16:16",
+   "at": "2026-12-24 16:31",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -31098,16 +31045,16 @@
    "kw": "윤석열 무죄",
    "news": [
     {
+     "t": "윤석열, '명태균 무상 여론조사' 무죄 확정",
+     "u": "https://imnews.imbc.com/replay/2026/nw1200/article/10002924_36967.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8fthVtVBZ4PTc7QNK_-U42ql8sU-rCvyGefspQEH5fNRZDRMPfnMEClIm5E"
+    },
+    {
      "t": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
      "u": "https://news.jtbc.co.kr/article/NB12334637",
      "s": "JTBC",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
-    },
-    {
-     "t": "윤석열, 김건희 이어 ‘명태균 여론조사 무상수수’ 무죄 확정 外 [오늘의 주요뉴스]",
-     "u": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252302",
-     "s": "시선뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSUej2zvIaNntCc5P1p64-BgRrF6DCXEk86fLGu0qxP0x-ehklNiJWMDVJ8DU"
     },
     {
      "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
@@ -31116,7 +31063,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEUWERA7pETdnvxiwb2wZhTLV61_quSdXmSWPYCzwCPQgFiDj8j_v037C-EtI"
     }
    ],
-   "at": "2026-12-24 16:02",
+   "at": "2026-12-24 16:31",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -31144,18 +31091,76 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmnuVfpymRA0mG9slT2TZ6vL_rUh9K7OXAy9YdP4yCe5nkYwL1-fZGJQj9j0E"
     }
    ],
-   "at": "2026-12-24 16:16",
+   "at": "2026-12-24 16:31",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "조석래",
+   "news": [
+    {
+     "t": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkJnYZOKWbxxOFaB0fhklpBzAnep68okyyCWbs4rfGzCod-R0VK8dR2dvFMGY"
+    },
+    {
+     "t": "숙환 별세인 줄 알았는데 살해?…서울대병원 의료진 효성 조석래 명예회장 살인혐의 입건",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008358",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa5TL0Gx24zNU_Xiu6o_aZi3h_bUs3v3GZbwvMvxOshsQoWaKClcMfLHtPnVA"
+    },
+    {
+     "t": "조석래 효성 명예회장 사인, 경찰 수사 돌입…서울대병원 의료진 입건",
+     "u": "https://www.mk.co.kr/news/society/12242316",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ20zESH96UR2jvAciwdP0IBhIV44JnrZRb8enZnOXWSalVk0vEg-Rqw8i0g3w"
+    }
+   ],
+   "at": "2026-12-24 16:31",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-24 16:16",
+ "updated": "2026-12-24 16:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "조석래",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkJnYZOKWbxxOFaB0fhklpBzAnep68okyyCWbs4rfGzCod-R0VK8dR2dvFMGY"
+    },
+    {
+     "t": "숙환 별세인 줄 알았는데 살해?…서울대병원 의료진 효성 조석래 명예회장 살인혐의 입건",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008358",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQa5TL0Gx24zNU_Xiu6o_aZi3h_bUs3v3GZbwvMvxOshsQoWaKClcMfLHtPnVA"
+    },
+    {
+     "t": "조석래 효성 명예회장 사인, 경찰 수사 돌입…서울대병원 의료진 입건",
+     "u": "https://www.mk.co.kr/news/society/12242316",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ20zESH96UR2jvAciwdP0IBhIV44JnrZRb8enZnOXWSalVk0vEg-Rqw8i0g3w"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
   {
    "kw": "압구정 현대아파트",
    "traffic": "10000+",
@@ -31179,10 +31184,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmnuVfpymRA0mG9slT2TZ6vL_rUh9K7OXAy9YdP4yCe5nkYwL1-fZGJQj9j0E"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "윤석열 무죄",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "윤석열, '명태균 무상 여론조사' 무죄 확정",
+     "u": "https://imnews.imbc.com/replay/2026/nw1200/article/10002924_36967.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8fthVtVBZ4PTc7QNK_-U42ql8sU-rCvyGefspQEH5fNRZDRMPfnMEClIm5E"
+    },
+    {
+     "t": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
+     "u": "https://news.jtbc.co.kr/article/NB12334637",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
+    },
+    {
+     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
+     "u": "https://www.yna.co.kr/view/AKR20261224100200011",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEUWERA7pETdnvxiwb2wZhTLV61_quSdXmSWPYCzwCPQgFiDj8j_v037C-EtI"
+    }
+   ],
+   "mark": "up",
+   "d": 7,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "나 홀로 집에",
@@ -31201,14 +31236,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3abxZBs4NwN-aqWVusP5jgKB9i0938zfVWvRGH8-Mxq8jYa5PdDd4Gg9Lex8"
     },
     {
-     "t": "크리스마스 안방극장 잡아라…OTT, 특별관부터 독점 신작까지",
-     "u": "https://www.news1.kr/it-science/internet-platform/6396905",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfcvFovpYHkIOK9dkXpywnyGp7nSoBgEiFarfBIVp-AhimvYPDnVy3BMkj1go"
+     "t": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
+     "u": "https://www.jejutwn.com/news/article.html?no=465882",
+     "s": "제주교통복지신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_LaAAWTUndMkDIWDT54f2chvLWfy40kLPwsaD3bHOY8Em5yz-5HuUAKOOhY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": []
   },
@@ -31235,8 +31270,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRm_AMz0bRr_mNIXh05ii5jlPFriL0cwAO5rzrnbP9oTyh-CNZxPboJVmdevmw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -31263,41 +31298,11 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0n1gY9C22Uo18yVRCpWRMh72AJdcbtB1cJgIlGXwS0RASFikKENoVTKg8ces"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "생활"
-   ]
-  },
-  {
-   "kw": "명태균",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "윤석열, '명태균 무상 여론조사' 무죄 확정",
-     "u": "https://imnews.imbc.com/replay/2026/nw1200/article/10002924_36967.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG8fthVtVBZ4PTc7QNK_-U42ql8sU-rCvyGefspQEH5fNRZDRMPfnMEClIm5E"
-    },
-    {
-     "t": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
-     "u": "https://news.jtbc.co.kr/article/NB12334637",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
-    },
-    {
-     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
-     "u": "https://www.yna.co.kr/view/AKR20261224100200011",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEUWERA7pETdnvxiwb2wZhTLV61_quSdXmSWPYCzwCPQgFiDj8j_v037C-EtI"
-    }
-   ],
-   "mark": "up",
-   "d": 4,
-   "sec": "정치",
-   "sec2": [
-    "사회"
    ]
   },
   {
@@ -31357,8 +31362,36 @@
    "sec2": []
   },
   {
+   "kw": "풍자",
+   "traffic": "",
+   "news": [
+    {
+     "t": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “혈당스파이크로 쓰러져” (풍자테레비)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6633MjtyePI0H-M4GEihmjUpV73ku03Nz-DT7IgoKjqlHO9DZVDRxmjYqQ-w"
+    },
+    {
+     "t": "“뒤에 창문이 안 울잖아요”… 풍자, 이중턱 관리 전후 포토샵 부인",
+     "u": "https://www.diarypoint.com/news/articleView.html?idxno=8553",
+     "s": "https://www.diarypoint.com/",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVMRw41A2cJBs4lWsc0ZG2qLb3HPkGJ7YJYygkGPN6cBw8_rMmEwZSdmEhFU8"
+    },
+    {
+     "t": "'시술 5천만원' 풍자, '이중턱 삭제' 적나라한 비포·애프터..포토샵 의혹까지",
+     "u": "https://www.sportschosun.com/entertainment/2026-12-22/202612220100125470009451",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrrd_GA8epvntnUOhIQlCkvocXt9MpeaDNKg-L-2tI7F--duHGZ2xrEh-ep5I"
+    }
+   ],
+   "mark": "same",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "신현 송",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "정부, 서민금융 지원에 ‘달러처럼 원화 찍는 것’ 검토…한국은행 ‘난색’",
@@ -31380,68 +31413,10 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "정치",
    "sec2": [
     "경제"
-   ]
-  },
-  {
-   "kw": "풍자",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “혈당스파이크로 쓰러져” (풍자테레비)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/21/MMYDIMRVGVSTCMLBMQ2TAZBYMU/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6633MjtyePI0H-M4GEihmjUpV73ku03Nz-DT7IgoKjqlHO9DZVDRxmjYqQ-w"
-    },
-    {
-     "t": "“뒤에 창문이 안 울잖아요”… 풍자, 이중턱 관리 전후 포토샵 부인",
-     "u": "https://www.diarypoint.com/news/articleView.html?idxno=8553",
-     "s": "https://www.diarypoint.com/",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVMRw41A2cJBs4lWsc0ZG2qLb3HPkGJ7YJYygkGPN6cBw8_rMmEwZSdmEhFU8"
-    },
-    {
-     "t": "'시술 5천만원' 풍자, '이중턱 삭제' 적나라한 비포·애프터..포토샵 의혹까지",
-     "u": "https://www.sportschosun.com/entertainment/2026-12-22/202612220100125470009451",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQrrd_GA8epvntnUOhIQlCkvocXt9MpeaDNKg-L-2tI7F--duHGZ2xrEh-ep5I"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "윤석열 무죄",
-   "traffic": "",
-   "news": [
-    {
-     "t": "김건희 이어 윤석열도 무죄…변호인단 \"단돈 1원도 유죄 인정 안 돼\"",
-     "u": "https://news.jtbc.co.kr/article/NB12334637",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR11eer9Vewc_sUmh3St-S4HtR2kSuVAn07mI1VDHPdpoGw16Fa3zj4AX1ju4Q"
-    },
-    {
-     "t": "윤석열, 김건희 이어 ‘명태균 여론조사 무상수수’ 무죄 확정 外 [오늘의 주요뉴스]",
-     "u": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252302",
-     "s": "시선뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSUej2zvIaNntCc5P1p64-BgRrF6DCXEk86fLGu0qxP0x-ehklNiJWMDVJ8DU"
-    },
-    {
-     "t": "[연합뉴스 이 시각 헤드라인] - 14:30",
-     "u": "https://www.yna.co.kr/view/AKR20261224100200011",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEUWERA7pETdnvxiwb2wZhTLV61_quSdXmSWPYCzwCPQgFiDj8j_v037C-EtI"
-    }
-   ],
-   "mark": "down",
-   "d": -9,
-   "sec": "정치",
-   "sec2": [
-    "사회"
    ]
   }
  ]
