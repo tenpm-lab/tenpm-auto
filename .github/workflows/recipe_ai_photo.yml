@@ -1,0 +1,23 @@
+name: 끼니픽 AI 사진 시험
+
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: 시험 10장
+        run: python recipe/ai_photo.py
+        env:
+          RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
