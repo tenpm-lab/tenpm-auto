@@ -435,7 +435,7 @@
   {
    "kw": "엘레나 리바키나",
    "first": "06:04",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -463,7 +463,7 @@
   {
    "kw": "피파",
    "first": "06:46",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -494,7 +494,7 @@
   {
    "kw": "표승주",
    "first": "07:16",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -580,7 +580,7 @@
   {
    "kw": "이마트",
    "first": "07:31",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -606,65 +606,67 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "키움 히어로즈",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745197",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDn8vmulBF9AtcaaFP5sv02nz6zGNpRWrndO67NWhwFjjsmkCNX3RQ7WeEiNI"
+    },
+    {
+     "t": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkoh89ujIhhG8fu92XkPjikbZrzGWMkYealv3L58h2SjJmIUY2Fe1VRlIdQNo"
+    },
+    {
+     "t": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
+     "u": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGCkGkKyxMgizv78kSQpH5qxsYyq-ds_zSa3a-2MT4_Y4r_doS-0p9PbTdV48"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "스페이스x 주가",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
+     "u": "https://www.mk.co.kr/news/it/12242503",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLrlmIXaLBFyTAzNfMYsMXAshw2SCpqjTAyUbJLKUG_B6mr4Bu37R0Sg4sd1s"
+    },
+    {
+     "t": "NYT \"스페이스X, 내년 엔비디아 칩 334조 원어치 구매\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612241106130468",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrIG9O88fWMeScDVzAuWR55TC_ByRyAF8XwBAQJWM06UF36HkvFk6QnO3jqvw"
+    },
+    {
+     "t": "[특징주] 스페이스X 관련주 강세⋯아주IB 18%·미래에셋벤처 6%↑",
+     "u": "https://www.etoday.co.kr/news/view/2665019",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7YGIu-XpuHzl5gU_4pJUgvM6l5fnwbAdq5Lc-2NFo8wNZEjUZ8lxmiVw6xo"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "와퍼": {
-   "why": "맥도날드에 가면 버거킹 와퍼가 13원이라는 기사가 나왔대요.",
-   "topic": "버거킹 와퍼 맥도날드 가격",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "hamburger fast food"
-   },
-   "story": "맥도날드에 가면 버거킹 와퍼가 13원이라는 기사가 나왔대요. 무신사도 작정했다는 내용이 함께 보이고 있어요. 버거킹은 와퍼 3900원 첫날 판매량이 765% 급증했다고 해요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "imgt": 1,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Wendy%27s_Hamburger_Fast_Food_Restaurant_%2814054243779%29.jpg",
-    "s": "https://api.openverse.org/v1/images/a6db63c9-6716-4e69-91d1-6371a15b318b/thumb/?format=json",
-    "by": "Mike Mozart from Funny YouTube, USA",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=89197195"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpy_JpQ39DudlGkdDKm6yjRG1oMSnDzdqq12KEzvanauF1eYmkPzBGYfqIuP8"
-  },
-  "부동산": {
-   "why": "KB국민은행 조사에서 서울 아파트값이 97주 만에 하락 전환했대요.",
-   "topic": "서울 아파트값 하락 전환",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment buildings Seoul"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/19/news-p.v1.20261218.688c8ae2416b4814b3b60034854cac89_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/economy/12238348",
-   "story": "서울 아파트값이 KB국민은행 조사에서 97주 만에 하락 전환했어요. 한국부동산원 조사에 이어 민간 통계에서도 하락세가 확인됐어요. 반면 서울 아파트 월세는 1년 새 15% 올랐어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ttukseom_apartment_buildings_seoul.jpg",
-    "s": "https://api.openverse.org/v1/images/e0f61927-0bed-4a7b-b561-891c50906aba/thumb/?format=json",
-    "by": "Sgroey",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=154549551"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ35ocqAeNBOxJ0L98IdYyqIaPJ1jgrqmNXNrwVVKwtFkHbfxe9NtCzE7N7dt8"
-  },
   "라이언 와이스": {
    "why": "한화 복귀 대신 미국 메이저리그 샌디에이고에서 반등을 노린대요.",
    "topic": "라이언 와이스 샌디에이고 도전",
@@ -1204,35 +1206,6 @@
     "lic": "CC0 1.0",
     "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
    }
-  },
-  "키움 히어로즈": {
-   "why": "KIA 구애 속 김호령의 거취와 관련된 기사가 보도되었대요.",
-   "topic": "키움 김호령 영입 불발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball uniform"
-   },
-   "img": "https://img7.yna.co.kr/mpic/YH/2026/12/19/MYH20261219011500038_P1.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/MYH20261219011500038",
-   "story": "키움 히어로즈가 FA 시장에 나온 김호령 영입전에 뛰어들었어요. KIA 타이거즈의 구애 속에서 김호령 선수가 어떤 팀을 찾게 될지 관심이 쏠리고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9e/2024_Major_League_Baseball_uniform_controversy_%28cropped%29.jpg",
-    "s": "https://api.openverse.org/v1/images/fdd494f8-cda3-419c-a15d-77c4bf5d6326/thumb/?format=json",
-    "by": "BullDawg2021",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=147149088"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0"
   },
   "김길리": {
    "why": "회장배 쇼트트랙 3000m에서 우승을 차지했대요.",
@@ -10888,37 +10861,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTlh-WgDChi8VG0vtbKy_iqYrqsaUYPeGaP3mFGTjVoShB95_HVIXCQ0qu5pg"
   },
-  "스페이스x 주가": {
-   "why": "일론 머스크가 성탄 선물로 미국 아동들에게 스페이스X 주식을 쐈대요.",
-   "topic": "일론 머스크 스페이스X 주식 선물",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "spacex rocket launch"
-   },
-   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612221102443685_h.jpg",
-   "imgs": "YTN 사이언스",
-   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685",
-   "story": "일론 머스크 스페이스X 최고경영자가 미국 아동과 청소년들을 위해 스페이스X 주식을 성탄 선물로 기부했어요. 미 아동 920만 명의 트럼프 계좌에 스페이스X 주식을 2주씩 선물하는 방식이에요. 기부 규모는 200억 달러를 넘어설 것으로 예상돼요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1935/44468090934_86da6be5e0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7bda022b-3f83-4853-b3ce-c17e5bb8f559/thumb/?format=json",
-    "by": "Harold Litwiler, Poppy",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/116337886@N07/44468090934"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
-  },
   "연금": {
    "why": "한국투자증권이 공정위 조사를 고려해 퇴직연금 ELB 발행을 중단한대요.",
    "topic": "한투증권 퇴직연금 ELB 중단",
@@ -18089,37 +18031,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTja7J-AM2qYZtNxHg9sn58FffWo3jCHWtDyW4nIm7oxIWDkAny_6LSO3aY3ew"
   },
-  "이마트": {
-   "why": "크리스마스와 연말을 맞아 홈파티 먹거리전을 열고 최대 50% 할인한대요.",
-   "topic": "이마트 연말 홈파티 할인",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas party food"
-   },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223144400030_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223144400030",
-   "story": "크리스마스와 연말을 맞아 이마트를 비롯한 유통 업계가 홈파티 먹거리 할인 행사를 열어요. 과일과 소고기, 간편식 등을 최대 50%까지 저렴하게 살 수 있대요. 다가오는 연말 식탁을 준비하는 소비자들에게 좋은 기회가 될 거예요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Christmas_Party_food_17-12-2015%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/5d2e4a52-23cc-4fa6-baf1-606d38af9aa3/thumb/?format=json",
-    "by": "LN9267",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192815085"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQo2f-zOlisnxGCMkEq9rAzWHKv1wnB5nZCTJJgmqaqIpq4tMPTRwb4dPC7Oaw"
-  },
   "대구날씨": {
    "why": "대구와 경북 지역에 흐리고 비 또는 눈이 내린대요.",
    "topic": "대구 경북 비 또는 눈",
@@ -18209,63 +18120,36 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
   },
-  "표승주": {
-   "why": "흥국생명이 SOOP을 꺾고 2연패에서 탈출했대요.",
-   "topic": "표승주 흥국생명 2연패 탈출",
+  "에어버스 a321neo": {
+   "why": "대한항공이 일본 히로시마와 기타큐슈 직항편을 띄웠대요.",
+   "topic": "대한항공 일본 직항 확대",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "volleyball match"
+    "q": "airbus a321neo airplane"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265183.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
-   "story": "여자 프로배구 흥국생명이 SOOP을 3-1로 꺾고 2연패에서 탈출했어요. 1세트를 내줬으나 역전승을 거두며 리그 5위로 올라섰대요. 표승주는 경기에 출전해 팀의 승리에 함께했어요.",
+   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1340061_684332_1015_v150.jpg",
+   "imgs": "인천일보",
+   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+   "story": "대한항공이 일본 히로시마 노선을 새로 열고 매일 운항을 시작했어요. 내년 2월부터 3월까지는 인천발 기타큐슈 노선도 매일 운항할 예정이래요. 국내 항공사들은 좌석당 비용을 낮추기 위해 해당 기종인 A321neo 도입을 확대하고 있어요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Linping_Sports_Centre_Gymnasium_-_Iran_vs_Thailand_volleyball_match_3.jpg",
-    "s": "https://api.openverse.org/v1/images/86a6bb5b-6470-4cab-a16b-21a4920c2746/thumb/?format=json",
-    "by": "farsnews.ir",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=138530343"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
-  },
-  "엘레나 리바키나": {
-   "why": "세계 최정상 선수들과 함께 인천에서 테니스 축제에 참여한다고 해요.",
-   "topic": "엘레나 리바키나 인천 격돌",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tennis court match"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122414440006100_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/PYH20261224144400061",
-   "story": "세계 최정상 여자 테니스 선수 6명이 한국을 찾아 크리스마스 연휴에 경기를 펼쳐요. 엘레나 리바키나를 비롯한 상위 랭커들이 인천 영종도에서 이벤트 매치 '더 식스'에 출전해요. 이번 대회는 크리스마스 연휴 동안 테니스 팬들의 큰 관심을 받고 있어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/621/21179862676_1285534b1d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/34b4a710-f28a-4ecc-b239-b0d8bda3a0b6/thumb/?format=json",
-    "by": "Steven Pisano",
+    "u": "https://live.staticflickr.com/4912/31698508797_4d4f0e0828_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b0e4ba88-7645-405d-a897-907058541d24/thumb/?format=json",
+    "by": "Doug Letterman",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/45776673@N04/21179862676"
+    "src": "https://www.flickr.com/photos/47335827@N00/31698508797"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWC3Tj-1phFkqZd0BKBFuIRYZuYlnnvyPogAU2iR3kss_2VaHXDBHwzTdVoS0"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
   },
   "피파": {
    "why": "넥슨이 대한축구협회와 공식 파트너십을 2030년까지 연장했대요.",
@@ -18299,9 +18183,69 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
   },
-  "에어버스 a321neo": {
-   "why": "대한항공이 일본 히로시마와 기타큐슈 직항편을 띄웠대요.",
-   "topic": "대한항공 일본 직항 확대",
+  "엘레나 리바키나": {
+   "why": "세계 최정상 선수들과 함께 인천에서 테니스 축제에 참여한다고 해요.",
+   "topic": "엘레나 리바키나 인천 격돌",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tennis court match"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122414440006100_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/PYH20261224144400061",
+   "story": "세계 최정상 여자 테니스 선수 6명이 한국을 찾아 크리스마스 연휴에 경기를 펼쳐요. 엘레나 리바키나를 비롯한 상위 랭커들이 인천 영종도에서 이벤트 매치 '더 식스'에 출전해요. 이번 대회는 크리스마스 연휴 동안 테니스 팬들의 큰 관심을 받고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/621/21179862676_1285534b1d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/34b4a710-f28a-4ecc-b239-b0d8bda3a0b6/thumb/?format=json",
+    "by": "Steven Pisano",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/45776673@N04/21179862676"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWC3Tj-1phFkqZd0BKBFuIRYZuYlnnvyPogAU2iR3kss_2VaHXDBHwzTdVoS0"
+  },
+  "스페이스x 주가": {
+   "why": "일론 머스크가 성탄 선물로 미국 아동들에게 스페이스X 주식을 쐈대요.",
+   "topic": "일론 머스크 스페이스X 주식 선물",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "spacex rocket launch"
+   },
+   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612221102443685_h.jpg",
+   "imgs": "YTN 사이언스",
+   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685",
+   "story": "스페이스X가 내년에 엔비디아 칩 334조 원어치를 구매할 것이라는 전망이 나왔어요. 스타십 더블캐치 성공 소식까지 겹치며 주가가 두 달 만에 최고치를 기록했어요. 향후 대규모 구매 계획과 우주 테마 관련 변동성이 주목받고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1935/44468090934_86da6be5e0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7bda022b-3f83-4853-b3ce-c17e5bb8f559/thumb/?format=json",
+    "by": "Harold Litwiler, Poppy",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/116337886@N07/44468090934"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
+  },
+  "이마트": {
+   "why": "크리스마스와 연말을 맞아 홈파티 먹거리전을 열고 최대 50% 할인한대요.",
+   "topic": "이마트 연말 홈파티 할인",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18312,23 +18256,81 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "airbus a321neo airplane"
+    "q": "christmas party food"
    },
-   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1340061_684332_1015_v150.jpg",
-   "imgs": "인천일보",
-   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
-   "story": "대한항공이 일본 히로시마 노선을 새로 열고 매일 운항을 시작했어요. 내년 2월부터 3월까지는 인천발 기타큐슈 노선도 매일 운항할 예정이래요. 국내 항공사들은 좌석당 비용을 낮추기 위해 해당 기종인 A321neo 도입을 확대하고 있어요.",
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223144400030_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223144400030",
+   "story": "크리스마스와 연말을 맞아 이마트를 비롯한 유통 업계가 홈파티 먹거리 할인 행사를 열어요. 과일과 소고기, 간편식 등을 최대 50%까지 저렴하게 살 수 있대요. 다가오는 연말 식탁을 준비하는 소비자들에게 좋은 기회가 될 거예요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4912/31698508797_4d4f0e0828_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b0e4ba88-7645-405d-a897-907058541d24/thumb/?format=json",
-    "by": "Doug Letterman",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/47335827@N00/31698508797"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Christmas_Party_food_17-12-2015%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/5d2e4a52-23cc-4fa6-baf1-606d38af9aa3/thumb/?format=json",
+    "by": "LN9267",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=192815085"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGDfCeyr1hgRnxMZRtxhWiDFExJvayLoWWjmbEYck_5_bsPiFGYyNO2QY8S_Y"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQo2f-zOlisnxGCMkEq9rAzWHKv1wnB5nZCTJJgmqaqIpq4tMPTRwb4dPC7Oaw"
+  },
+  "표승주": {
+   "why": "흥국생명이 SOOP을 꺾고 2연패에서 탈출했대요.",
+   "topic": "표승주 흥국생명 2연패 탈출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball match"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265183.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
+   "story": "여자 프로배구 흥국생명이 SOOP을 3-1로 꺾고 2연패에서 탈출했어요. 1세트를 내줬으나 역전승을 거두며 리그 5위로 올라섰대요. 표승주는 경기에 출전해 팀의 승리에 함께했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Linping_Sports_Centre_Gymnasium_-_Iran_vs_Thailand_volleyball_match_3.jpg",
+    "s": "https://api.openverse.org/v1/images/86a6bb5b-6470-4cab-a16b-21a4920c2746/thumb/?format=json",
+    "by": "farsnews.ir",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=138530343"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
+  },
+  "키움 히어로즈": {
+   "why": "KIA 구애 속 김호령의 거취와 관련된 기사가 보도되었대요.",
+   "topic": "키움 김호령 영입 불발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball uniform"
+   },
+   "img": "https://img7.yna.co.kr/mpic/YH/2026/12/19/MYH20261219011500038_P1.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/MYH20261219011500038",
+   "story": "키움 히어로즈가 4년 연속 최하위를 탈출하기 위해 68억 원을 투자하며 전력을 보강했어요. 김호령 영입과 트레이드 가능성 등이 화제예요. 남은 시즌 동안 이 투자가 실제 성적으로 이어질지 지켜봐야 해요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9e/2024_Major_League_Baseball_uniform_controversy_%28cropped%29.jpg",
+    "s": "https://api.openverse.org/v1/images/fdd494f8-cda3-419c-a15d-77c4bf5d6326/thumb/?format=json",
+    "by": "BullDawg2021",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=147149088"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTihHaM4OUHtxHibYYVxY0NfONfh_bFf8_7wmCjgNBHD9ZO6yoztEHQfYlc9X0"
   }
  },
  "recent": [
@@ -18859,32 +18861,6 @@
     }
    ],
    "at": "2026-12-24 17:31",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "유재석",
-   "news": [
-    {
-     "t": "폐업 위기 반찬가게서 매주 50만원어치 산 유재석, 그 많은 반찬은 어디로?",
-     "u": "https://weekly.chosun.com/news/articleView.html?idxno=60952",
-     "s": "주간조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpBHM_g5XY75HhlgUvM_r0GLjiQRBb9tKS3PyjsFDCo2cXKjIEQ1ECWbB5Vwk"
-    },
-    {
-     "t": "유재석, 반찬가게 '큰손'?...\"매주 50만원 주문\" 미담 퍼졌다",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/21/2026122117085257059",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6JpbYO-njXxrxvx28_87yOfbUNEgIbnhAbiK1oc6Q-Kb4eAU_Fx5CItvEK1M"
-    },
-    {
-     "t": "폐업 직전 반찬가게 살린 유느님…\"매주 50만원어치 사 가\"",
-     "u": "https://mobile.newsis.com/view.html?ar_id=NISX20261221_0003918071",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLswJsXY8Jdh5n1RZLo2ctaiaPBPs-FgI1gn3xUAXe2ZMcCZ1J8CJpSA5wlrI"
-    }
-   ],
-   "at": "2026-12-22 07:31",
    "sec": "연예",
    "sec2": []
   },
@@ -22173,25 +22149,25 @@
    "kw": "스페이스x 주가",
    "news": [
     {
-     "t": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
-     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685",
+     "t": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
+     "u": "https://www.mk.co.kr/news/it/12242503",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLrlmIXaLBFyTAzNfMYsMXAshw2SCpqjTAyUbJLKUG_B6mr4Bu37R0Sg4sd1s"
+    },
+    {
+     "t": "NYT \"스페이스X, 내년 엔비디아 칩 334조 원어치 구매\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612241106130468",
      "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuPCTe5t2wTKpGStdGJDeLHSxpB5ZfDD5-VUVhCCXsIeZ2qoMWybqFBmAgzN8"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrIG9O88fWMeScDVzAuWR55TC_ByRyAF8XwBAQJWM06UF36HkvFk6QnO3jqvw"
     },
     {
-     "t": "머스크·스페이스X, 미국 어린이 투자 계좌에 28억 달러 상당 주식 기부",
-     "u": "https://www.voakorea.com/a/us-trump-accounts-spacex-/8238974.html",
-     "s": "VOA 한국어 홈페이지",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLHyz2Yvup-_oyWVuauVVaXqKOghXh87Pbvbu3-Ib1JFelQ7IuwMyIlitMbS4"
-    },
-    {
-     "t": "머스크, 성탄 선물로 26조원 ‘스페이스X 주식’ 쐈다",
-     "u": "https://www.khan.co.kr/article/202612222000005",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhjRtieZJaENSup5Y1ZMhyrupRS4RQp_Wkttiuax-esADUlI36RL-RjPDkdcQ"
+     "t": "[특징주] 스페이스X 관련주 강세⋯아주IB 18%·미래에셋벤처 6%↑",
+     "u": "https://www.etoday.co.kr/news/view/2665019",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7YGIu-XpuHzl5gU_4pJUgvM6l5fnwbAdq5Lc-2NFo8wNZEjUZ8lxmiVw6xo"
     }
    ],
-   "at": "2026-12-23 08:01",
+   "at": "2026-12-25 07:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28551,7 +28527,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvfEseSQMvsoobY4nRJWIPZaqSPqnVnCkosgkL4KlBA64xkKptfI5h_7rVUFk"
     }
    ],
-   "at": "2026-12-25 07:31",
+   "at": "2026-12-25 07:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28577,7 +28553,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
     }
    ],
-   "at": "2026-12-25 07:31",
+   "at": "2026-12-25 07:46",
    "sec": "경제",
    "sec2": [
     "스포츠",
@@ -28606,7 +28582,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKIfB0GMEkF6WnJH80RpMLh8Seg0T_GA8QdTyFFh0Xoo4rsaSkPHrdPRruP4A"
     }
    ],
-   "at": "2026-12-25 07:31",
+   "at": "2026-12-25 07:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28686,23 +28662,107 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh37ruluV8pNwgvM-58a_eV-huc15kbTDi7locHPjuwPcXSNrCdVc8Q4oaXPc"
     }
    ],
-   "at": "2026-12-25 07:31",
+   "at": "2026-12-25 07:46",
    "sec": "생활",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "키움 히어로즈",
+   "news": [
+    {
+     "t": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745197",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDn8vmulBF9AtcaaFP5sv02nz6zGNpRWrndO67NWhwFjjsmkCNX3RQ7WeEiNI"
+    },
+    {
+     "t": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkoh89ujIhhG8fu92XkPjikbZrzGWMkYealv3L58h2SjJmIUY2Fe1VRlIdQNo"
+    },
+    {
+     "t": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
+     "u": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGCkGkKyxMgizv78kSQpH5qxsYyq-ds_zSa3a-2MT4_Y4r_doS-0p9PbTdV48"
+    }
+   ],
+   "at": "2026-12-25 07:46",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-25 07:31",
+ "updated": "2026-12-25 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "키움 히어로즈",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745197",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDn8vmulBF9AtcaaFP5sv02nz6zGNpRWrndO67NWhwFjjsmkCNX3RQ7WeEiNI"
+    },
+    {
+     "t": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkoh89ujIhhG8fu92XkPjikbZrzGWMkYealv3L58h2SjJmIUY2Fe1VRlIdQNo"
+    },
+    {
+     "t": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
+     "u": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGCkGkKyxMgizv78kSQpH5qxsYyq-ds_zSa3a-2MT4_Y4r_doS-0p9PbTdV48"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "스페이스x 주가",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "“반도체 334조원어치 살게요”…젠슨황 진짜 깐부의 통큰 결제",
+     "u": "https://www.mk.co.kr/news/it/12242503",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLrlmIXaLBFyTAzNfMYsMXAshw2SCpqjTAyUbJLKUG_B6mr4Bu37R0Sg4sd1s"
+    },
+    {
+     "t": "NYT \"스페이스X, 내년 엔비디아 칩 334조 원어치 구매\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612241106130468",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrIG9O88fWMeScDVzAuWR55TC_ByRyAF8XwBAQJWM06UF36HkvFk6QnO3jqvw"
+    },
+    {
+     "t": "[특징주] 스페이스X 관련주 강세⋯아주IB 18%·미래에셋벤처 6%↑",
+     "u": "https://www.etoday.co.kr/news/view/2665019",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7YGIu-XpuHzl5gU_4pJUgvM6l5fnwbAdq5Lc-2NFo8wNZEjUZ8lxmiVw6xo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
    "kw": "이마트",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "대형마트·이커머스, 연말 홈파티 먹거리전…\"최대 50% 할인\"",
@@ -28723,8 +28783,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh37ruluV8pNwgvM-58a_eV-huc15kbTDi7locHPjuwPcXSNrCdVc8Q4oaXPc"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -28754,36 +28814,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "대구날씨",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
-     "u": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
-    },
-    {
-     "t": "강원 흐리다가 차차 맑아져…낮 최고 9도",
-     "u": "https://www.yna.co.kr/view/AKR20261225009200062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHh5_nuXUTHbfWdqcNPXw00_jx7ZBpFASpuU77drXklQbUptDxDDFhrCW7yHE"
-    },
-    {
-     "t": "[날씨] 크리스마스 최저기온 0~6도‥충청·전라·제주 많은 눈",
-     "u": "https://imnews.imbc.com/news/2026/society/article/10003086_36918.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw68mRRrM9YVqRfZ_S77YEpZFBzaUPsHOavZbHuukNPC3mYfEsk8WOj33xyuo"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "생활",
    "sec2": []
   },
   {
@@ -28846,38 +28878,8 @@
    ]
   },
   {
-   "kw": "네이버 시계",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
-     "u": "https://story.pay.naver.com/content/4045",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
-    },
-    {
-     "t": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
-     "u": "https://www.sentv.co.kr/article/view/sentv202612240079",
-     "s": "서울경제TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsOmXhJsEgBZYq0-0KB5OEkJz_6DRL8PwT9K31l8tnnjv_ykd6u_WxF7P4S8"
-    },
-    {
-     "t": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
-     "u": "https://www.mt.co.kr/living/2026/12/22/2026122213562817571",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDHVBznYGXwaZoAK3yucrzzpaHavr4Qxjs3mxVzHeDSI9zENRkB9AZLFMK7YU"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
    "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
@@ -28898,14 +28900,42 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmo2uUprdb0F-F5S1nweO5rZu5bnvS70n628YY5hC5zU_vzTmVhYuX8duysCE"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
   {
+   "kw": "대구날씨",
+   "traffic": "",
+   "news": [
+    {
+     "t": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
+     "u": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
+    },
+    {
+     "t": "강원 흐리다가 차차 맑아져…낮 최고 9도",
+     "u": "https://www.yna.co.kr/view/AKR20261225009200062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHh5_nuXUTHbfWdqcNPXw00_jx7ZBpFASpuU77drXklQbUptDxDDFhrCW7yHE"
+    },
+    {
+     "t": "[날씨] 크리스마스 최저기온 0~6도‥충청·전라·제주 많은 눈",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003086_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw68mRRrM9YVqRfZ_S77YEpZFBzaUPsHOavZbHuukNPC3mYfEsk8WOj33xyuo"
+    }
+   ],
+   "mark": "down",
+   "d": -5,
+   "sec": "생활",
+   "sec2": []
+  },
+  {
    "kw": "에어버스 a321neo",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
@@ -28934,62 +28964,34 @@
    ]
   },
   {
-   "kw": "서장훈",
+   "kw": "네이버 시계",
    "traffic": "",
    "news": [
     {
-     "t": "이동건 \"수치심 느낄 것\"…경차 무시에 '충격' [RE:TV]",
-     "u": "https://www.news1.kr/entertain/broadcast-tv/6398449",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGrtP-v4GIbPv4VvTxtCsaJpWyb5Hk5id-BT8LFLlH-B229wcdB_sDd_AhM6c"
+     "t": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
+     "u": "https://story.pay.naver.com/content/4045",
+     "s": "네이버페이 머니스토리",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
     },
     {
-     "t": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
-     "u": "https://sports.donga.com/ent/article/all/20261224/135260512/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEceIO9I3hstZnFkiTE33x3QeBk6ZQd9CUMSPtv9g3-_P-tgy3QNjfFUy_Jkk"
+     "t": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
+     "u": "https://www.sentv.co.kr/article/view/sentv202612240079",
+     "s": "서울경제TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsOmXhJsEgBZYq0-0KB5OEkJz_6DRL8PwT9K31l8tnnjv_ykd6u_WxF7P4S8"
     },
     {
-     "t": "‘이혼숙려캠프’ 규칙 부부 외도 인정·출산일 만취 장면 예고",
-     "u": "https://www.jejutwn.com/news/article.html?no=465897",
-     "s": "제주교통복지신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1aZbWyid0efsjwe0lQ23qlv4DZSr7Li7JJGt_3KxNLEixVFmGYlf1T0RRolY"
+     "t": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
+     "u": "https://www.mt.co.kr/living/2026/12/22/2026122213562817571",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDHVBznYGXwaZoAK3yucrzzpaHavr4Qxjs3mxVzHeDSI9zENRkB9AZLFMK7YU"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "천천히 강렬하게 파트3",
-   "traffic": "",
-   "news": [
-    {
-     "t": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
-     "u": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
-     "s": "미디어오늘",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc"
-    },
-    {
-     "t": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSj3w7X4auLBRI5DlDrek7Di4HHSKuuk25SzR2LyPbX08hLZEtEJl43rQ2XWo4"
-    },
-    {
-     "t": "\"민자-동구-재관-민희, 그리고 석길여\"... '천천히 강렬하게' 파트3 예고",
-     "u": "https://kstar.kbs.co.kr/list_view.html?idx=417501",
-     "s": "KBS연예",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrDuqy5vaVamSRukS3frsgCzt0pku8mVgktE-8I-9Sdd5EiPK1_Wzv-8M56B8"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
   }
  ]
 }
