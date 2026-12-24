@@ -4,7 +4,7 @@
   {
    "kw": "이상민",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "나홀로집에2",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 2,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "치매",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 3,
    "news": [
     {
@@ -90,7 +90,7 @@
   {
    "kw": "물류",
    "first": "00:01",
-   "last": "00:16",
+   "last": "00:31",
    "best": 4,
    "news": [
     {
@@ -168,13 +168,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1GsyAIWz4pBNYBIUWE98D2mEVy_AyGbPO3P8z0_GUdEjVlcPJoKZLm9n_CGg"
     }
    ],
-   "sec": "생활",
-   "sec2": []
+   "sec": "연예",
+   "sec2": [
+    "IT",
+    "생활"
+   ]
   },
   {
    "kw": "서장훈",
    "first": "00:16",
-   "last": "00:16",
+   "last": "00:31",
    "best": 1,
    "news": [
     {
@@ -200,38 +203,37 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "박시환",
+   "first": "00:31",
+   "last": "00:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "택배 뛰던 슈스케 준우승자, ‘두 딸 아빠’ V.O.S 김경록... 성탄전야 달궈",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/24/UEPOMBNZ6JFLZKZ6R4PYWFCQFU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6IIYCwY10UvoBNkx1ATaZkuWZg8dZDZWwst2qnvd7wKZHkhCNXfvJ8cMS620"
+    },
+    {
+     "t": "'미스터트롯4' 김용빈 \"전혀 몰라\"…'구로 김용빈' 누구?[노컷트롯]",
+     "u": "https://m.nocutnews.co.kr/news/6626690?page=1",
+     "s": "노컷뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwEUkm0wtKS87MzfxiPraHV1FbmYsiJwk-NL5rj4YqCi_FbJnG2ZjpW1P4X1Y"
+    },
+    {
+     "t": "'미스터트롯4' 박선주 \"감히 제2의 임영웅 봤다\" 극찬 누구?",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3792592",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFSqbGKNJTuhmMe7gFbQR6zHQaEfFAFvKt0HeQpQW9xZihoOkb1Iac7i1OSeo"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "이영애": {
-   "why": "배우 이영애가 구찌의 새로운 브랜드 앰버서더로 발탁되었대요.",
-   "topic": "이영애 구찌 앰버서더 선정",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "이영애"
-   },
-   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/18/AKR20261218164000030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261218164000030",
-   "story": "배우 이영애가 구찌의 새로운 브랜드 앰버서더로 발탁되었대요. 18일 구찌는 이영애를 새 앰버서더로 선정했다고 밝혔어요. 그동안 한국 문화유산 보전과 한식의 세계화 등을 통해 인연을 이어온 양측이 협력을 확대해요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lee_Young-ae_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/1/14/Lee_Young-ae_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "TV10",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Lee_Young-ae_in_December_2025.png"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTB8_29nxSGUQf1qQ1jkjNxIaMjd-Si5lQAjBMwWnfL2WpxR_Qk1boMca0tr4"
-  },
   "리즈 유나이티드 대 풀럼": {
    "why": "리즈 유나이티드가 풀럼을 3대 0으로 완파하며 홈 강세를 이어갔대요.",
    "topic": "리즈 유나이티드 풀럼 완파",
@@ -17662,18 +17664,36 @@
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTq2xym5D6o53c1Kh6xay2zjuU5CnYNDKuFSiP6Xuhc-cw3cJnp0o_dPn26EC0"
   },
   "해리포터 ott": {
-   "why": "쿠팡, 해리포터 기획전 구매 고객에 기프트카드 증정",
+   "why": "크리스마스에 맞춰 HBO 해리포터 시리즈가 공개된대요.",
+   "topic": "HBO 해리포터 시리즈 공개",
    "tag": "스포츠",
-   "by": "기사",
-   "g": 0,
+   "by": "AI",
    "ev": "",
-   "topic": "",
+   "sec": "연예",
+   "sec2": [
+    "IT",
+    "생활"
+   ],
    "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "harry potter castle"
+   },
    "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223031500030_01_i_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223031500030"
+   "imgu": "https://www.yna.co.kr/view/AKR20261223031500030",
+   "story": "크리스마스에 맞춰 HBO 해리포터 시리즈가 공개된대요. 쿠팡플레이에서 국내 독점 스트리밍으로 만날 수 있어요. 쿠팡은 25일까지 해리포터 상품 구매 고객에게 기프트카드를 증정하는 이벤트도 진행해요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/Harry_Potter_Castle_in_Universal_Studio_Japan_on_June_17th%2C_2016.jpg",
+    "s": "https://api.openverse.org/v1/images/ca1d7035-79d1-487e-919c-4ce06473d3df/thumb/?format=json",
+    "by": "Choi2451",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=81433729"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyGNOQd4W7fTiY0RNqYpzLl8tR1cxPsKGccFd5viZKIRkHHZsMq1jRGw-MIzA"
   },
   "서태지": {
    "why": "기억을 잃어가는 부모님을 돌보느라 새 앨범이 지연되고 있대요.",
@@ -17732,6 +17752,52 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=96188891"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-07imn_B9npjX-SjdRIyZnPAPP89hideS3xxmB_S7tvnJEvOToWwEnymEyXM"
+  },
+  "박시환": {
+   "why": "박시환, 슈스케5 준우승 수식어 떼고 트로트 도전",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "우승",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://www.chosun.com/resizer/v2/LKVPXGTHWBGNXNX2HXESBTRZYU.png?auth=f4f9b87441f0a26b01f57997bbe59348757eada86e46167c626bb90531d3e48b&width=1000&height=525&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/24/UEPOMBNZ6JFLZKZ6R4PYWFCQFU/"
+  },
+  "치매": {
+   "why": "한 달에 한 번 맞는 알츠하이머 신약 키썬라가 국내 허가를 받았대요.",
+   "topic": "치매 신약 키썬라 국내 허가",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "medical pill bottle"
+   },
+   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004137_504765_2256.png",
+   "imgs": "IT조선",
+   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004137",
+   "story": "미국 제약사 일라이릴리의 알츠하이머병 치료제 키썬라가 국내 품목허가를 획득했어요. 한 달에 한 번 맞는 아밀로이드 베타 표적 항체치료제예요. 뇌에 쌓인 아밀로이드 플라크를 제거해 질병 진행을 늦춰요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7172/6556949031_fc30e025eb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3c83c799-10e1-41c4-91f2-f896a57efd6b/thumb/?format=json",
+    "by": "The Javorac",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/63976515@N05/6556949031"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrz3krNQLnMNjJssJeggEmKZQgO4ZgxwMEFnDvT2ZTrZFAEV1rYfAahuWvcRs"
   },
   "나홀로집에2": {
    "why": "영화 속 케빈의 털모자가 경매에서 1억 3000만 원에 낙찰됐대요.",
@@ -17821,37 +17887,6 @@
     "src": "https://www.flickr.com/photos/62021300@N00/5036393063"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkjcSoncjxYNuIXK2cSZFvesx9waLSeQir2eziI1_rYVcEfH_k4jEG56NcClM"
-  },
-  "치매": {
-   "why": "한 달에 한 번 맞는 알츠하이머 신약 키썬라가 국내 허가를 받았대요.",
-   "topic": "치매 신약 키썬라 국내 허가",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "medical pill bottle"
-   },
-   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004137_504765_2256.png",
-   "imgs": "IT조선",
-   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004137",
-   "story": "미국 제약사 일라이릴리의 알츠하이머병 치료제 키썬라가 국내 품목허가를 획득했어요. 한 달에 한 번 맞는 아밀로이드 베타 표적 항체치료제예요. 뇌에 쌓인 아밀로이드 플라크를 제거해 질병 진행을 늦춰요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7172/6556949031_fc30e025eb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3c83c799-10e1-41c4-91f2-f896a57efd6b/thumb/?format=json",
-    "by": "The Javorac",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/63976515@N05/6556949031"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrz3krNQLnMNjJssJeggEmKZQgO4ZgxwMEFnDvT2ZTrZFAEV1rYfAahuWvcRs"
   }
  },
  "recent": [
@@ -18440,32 +18475,6 @@
    "sec2": []
   },
   {
-   "kw": "농구",
-   "news": [
-    {
-     "t": "여자농구 신한은행, 하나은행 25점 차 완파…단독 선두 도약",
-     "u": "https://www.donga.com/news/Sports/article/all/20261221/135242664/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRIsvgNynOSgkOXijiZaqCcbUxktJerGV4M3c_pupLIhXxfYPHzTHdByObQZw"
-    },
-    {
-     "t": "'새 얼굴' 델라로사 12점 6리바운드…여자농구 신한은행, 단독 선두",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903576",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3b0y2uw918QaB0PifxcWbtheE2XIhim0CpmrpwGDeT4j-hJNRQrNqUl70NKI"
-    },
-    {
-     "t": "'25점차 대패' 이상범 감독 쓴소리 \"2점 성공률 30%대, 이러면 시즌 내내 힘들어→부상 복귀도 무소용\" [부천 현장]",
-     "u": "https://www.mt.co.kr/sports/2026/12/21/2026122121321947327",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpsNEk2tlJNxR3jJSpc85WlD3IDDwiNygOLxmutDjWkxI3KcNqlPqlytXB66E"
-    }
-   ],
-   "at": "2026-12-22 00:16",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "말자쇼",
    "news": [
     {
@@ -18917,7 +18926,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0p_ZD0X6axEnHMwdyE707h5NTTNXBsXAd_vuV-EZjAmFsE82d5xGWp9aPP40"
     }
    ],
-   "at": "2026-12-25 00:16",
+   "at": "2026-12-25 00:31",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28211,7 +28220,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBwDe8av0X-tZN9LS1B6iZYMVNcJ311_0JU1M6_CZqxTbiPW5vBhNgfsNQ-is"
     }
    ],
-   "at": "2026-12-25 00:16",
+   "at": "2026-12-25 00:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28237,7 +28246,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq-6UFoxK0vezRtcyUSFoFb-iSuZHm48ZjU-oJzPrhhF0Sf-fcQZp9HbhfuLs"
     }
    ],
-   "at": "2026-12-25 00:16",
+   "at": "2026-12-25 00:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28263,7 +28272,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbyUZm55VzuggkycjSSj0A3mO6E9gpjLppWiGmtf5mQQ7D3iLrNO7p3A2xNg4"
     }
    ],
-   "at": "2026-12-25 00:16",
+   "at": "2026-12-25 00:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28289,7 +28298,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3DEkTQ6_4ZUj-ktqjxM9HtreeqlFcVKly5HqqtIJTLhtvNhrkK5okNXanQ84"
     }
    ],
-   "at": "2026-12-25 00:16",
+   "at": "2026-12-25 00:31",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28318,12 +28327,41 @@
     }
    ],
    "at": "2026-12-25 00:01",
-   "sec": "생활",
+   "sec": "연예",
+   "sec2": [
+    "IT",
+    "생활"
+   ]
+  },
+  {
+   "kw": "박시환",
+   "news": [
+    {
+     "t": "택배 뛰던 슈스케 준우승자, ‘두 딸 아빠’ V.O.S 김경록... 성탄전야 달궈",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/24/UEPOMBNZ6JFLZKZ6R4PYWFCQFU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6IIYCwY10UvoBNkx1ATaZkuWZg8dZDZWwst2qnvd7wKZHkhCNXfvJ8cMS620"
+    },
+    {
+     "t": "'미스터트롯4' 김용빈 \"전혀 몰라\"…'구로 김용빈' 누구?[노컷트롯]",
+     "u": "https://m.nocutnews.co.kr/news/6626690?page=1",
+     "s": "노컷뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwEUkm0wtKS87MzfxiPraHV1FbmYsiJwk-NL5rj4YqCi_FbJnG2ZjpW1P4X1Y"
+    },
+    {
+     "t": "'미스터트롯4' 박선주 \"감히 제2의 임영웅 봤다\" 극찬 누구?",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3792592",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFSqbGKNJTuhmMe7gFbQR6zHQaEfFAFvKt0HeQpQW9xZihoOkb1Iac7i1OSeo"
+    }
+   ],
+   "at": "2026-12-25 00:31",
+   "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-25 00:16",
+ "updated": "2026-12-25 00:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28352,7 +28390,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0p_ZD0X6axEnHMwdyE707h5NTTNXBsXAd_vuV-EZjAmFsE82d5xGWp9aPP40"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -28475,7 +28513,7 @@
   },
   {
    "kw": "서태지",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "‘은퇴 부인’ 서태지, 직접 전한 안타까운 근황…“부모님 기억 조금씩 잃어가셔”",
@@ -28500,6 +28538,37 @@
    "d": -1,
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "해리포터 ott",
+   "traffic": "",
+   "news": [
+    {
+     "t": "쿠팡, 해리포터 기획전 구매 고객에 기프트카드 증정",
+     "u": "https://www.yna.co.kr/view/AKR20261223031500030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyGNOQd4W7fTiY0RNqYpzLl8tR1cxPsKGccFd5viZKIRkHHZsMq1jRGw-MIzA"
+    },
+    {
+     "t": "크리스마스에 맞춰 돌아온 '해리포터'…\"머글 말고 덕후 모여라\" [트렌드+]",
+     "u": "https://www.hankyung.com/article/202612237946g",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQriDL3Zkq-rqAyW1wPRWUP7479qtTAT3dsEzOMXb8QwUfQ6sB8vrQGXN3hhYs"
+    },
+    {
+     "t": "크리스마스에 다시 열리는 호그와트…HBO ‘해리포터’ 시리즈 공개",
+     "u": "https://sports.donga.com/ent/article/all/20261223/135253639/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1GsyAIWz4pBNYBIUWE98D2mEVy_AyGbPO3P8z0_GUdEjVlcPJoKZLm9n_CGg"
+    }
+   ],
+   "mark": "down",
+   "d": 0,
+   "sec": "연예",
+   "sec2": [
+    "IT",
+    "생활"
+   ]
   },
   {
    "kw": "원희",
@@ -28558,34 +28627,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "임혜진",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[사진]고예지 '뛰어'",
-     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/23/MQYWGMZRGYYWIZDGGMYTEYZRGQ/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF56Y3560OWlMJirwBPCQnZ2P89mg1EQK843Vtz2py33NzGTSLhb6bLmtbwFY"
-    },
-    {
-     "t": "[사진]신서윤 치어리더 '응원봉 들고 종횡무진'",
-     "u": "https://www.osen.co.kr/article/G1112926662",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2ZyOBE-52DqvU7U5TIs4rzpQCF131WjmieiNzcFXGDvgXoN5kPC3nfzI0Wc"
-    },
-    {
-     "t": "[사진]이서우 치어리더 '빛이 나는 미소'",
-     "u": "https://www.mt.co.kr/sports/2026/12/23/202612231816770382O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO56OwoJYBgoAInKs6SwMI_vUDXX2UoU20YOOCms1MnSmWPvPfCytlTB5ZgEE"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
   }
  ]
 }
