@@ -1,4 +1,4 @@
-name: 끼니픽 AI 사진 시험
+name: 끼니픽 AI 사진 그리기
 
 on:
   workflow_dispatch:
@@ -8,18 +8,17 @@ permissions:
 jobs:
   draw:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install pillow
-      - name: 시험 10장
+      - name: 그리기
         run: |
           git config user.name recipe-bot; git config user.email recipe-bot@users.noreply.github.com
           python recipe/ai_photo.py
         env:
-          RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
