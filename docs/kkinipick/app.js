@@ -14,7 +14,7 @@ const ICON = [[/라면|라멘|우동|국수|냉면|짬뽕|짜장면|쫄면|소�
   [/김밥|주먹밥/, '🍙'], [/카레/, '🍛'], [/볶음밥|덮밥|비빔밥|솥밥|밥$/, '🍚'], [/토스트|샌드위치|빵/, '🍞'], [/피자/, '🍕'], [/치킨|닭|찜닭/, '🍗'],
   [/갈비|스테이크|불고기|수육|삼겹|제육|고기|돈가스/, '🥩'], [/전$|부침|오믈렛|계란|달걀/, '🍳'], [/만두/, '🥟'], [/샐러드|무침|나물|겉절이/, '🥗'], [/새우|오징어|낙지|생선|고등어|갈치/, '🐟'], [/떡/, '🍢'], [/감자|고구마/, '🥔']];
 const icon = n => (ICON.find(([r]) => r.test(n)) || [0, '🍽️'])[1];
-const photo = (dish, img) => `<span class="tile" style="background:${tint(dish)}" aria-hidden="true">${icon(dish)}${!img ? '' : img.startsWith('ai/') ? `<img src="ai/${encodeURIComponent(img.slice(3))}.jpg" alt="" loading="lazy"><em class="ai">AI</em>` : EMBED ? `<img src="https://i.ytimg.com/vi/${img.split('/').map(encodeURIComponent).join('/')}.jpg" alt="" loading="lazy">` : ''}</span>`;
+const photo = (dish, img) => `<span class="tile" style="background:${tint(dish)}" aria-hidden="true">${icon(dish)}${!img ? '' : img.startsWith('ai/') ? `<img src="ai/${encodeURIComponent(img.slice(3))}.jpg" alt="" loading="lazy">` : EMBED ? `<img src="https://i.ytimg.com/vi/${img.split('/').map(encodeURIComponent).join('/')}.jpg" alt="" loading="lazy">` : ''}</span>`;
 // 영상에서 고른 사진이 먼저, 없으면 AI로 그려 눈으로 검수한 그림(ai.json)
 const picked = d => { const l = [d.name, ...d.kinds], a = l.find(n => AI.has(n)); return l.map(n => PICK[n]).find(Boolean) || (a ? 'ai/' + a : undefined); };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
