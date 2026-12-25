@@ -3290,9 +3290,15 @@
   {
    "kw": "해커",
    "first": "21:16",
-   "last": "22:46",
+   "last": "23:01",
    "best": 1,
    "news": [
+    {
+     "t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+     "u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+     "s": "AI타임스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
+    },
     {
      "t": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
      "u": "https://www.hankyung.com/article/2026122524151",
@@ -3304,12 +3310,6 @@
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
-    },
-    {
-     "t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
-     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
-     "s": "IT조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
    "sec": "정치",
@@ -3406,7 +3406,7 @@
   {
    "kw": "허인서",
    "first": "22:16",
-   "last": "22:46",
+   "last": "23:01",
    "best": 1,
    "news": [
     {
@@ -3434,7 +3434,7 @@
   {
    "kw": "한강 벨트",
    "first": "22:46",
-   "last": "22:46",
+   "last": "23:01",
    "best": 1,
    "news": [
     {
@@ -3462,7 +3462,7 @@
   {
    "kw": "카이",
    "first": "22:46",
-   "last": "22:46",
+   "last": "23:01",
    "best": 2,
    "news": [
     {
@@ -3490,7 +3490,7 @@
   {
    "kw": "류효영",
    "first": "22:46",
-   "last": "22:46",
+   "last": "23:01",
    "best": 3,
    "news": [
     {
@@ -21015,35 +21015,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9ed9hf-C_g3opXCeZgDdsyyN5QBTWdFz9W95F4o-HhgZugrR4T5hfC4LD-K8"
   },
-  "허인서": {
-   "why": "골든글러브를 수상한 허인서 선수의 연봉이 얼마나 오를지 관심을 모으고 있어요.",
-   "topic": "허인서 연봉 인상",
-   "tag": "",
-   "by": "AI",
-   "ev": "우승",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball catcher gear"
-   },
-   "img": "https://www.chosun.com/resizer/v2/GZSDENLFGBQWKMJRGAZWCNZWGY.jpg?auth=6d631a9682b890d487f814f87b56c6516ded017d65732671bf459ef70125ffb6&width=530&height=278&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/25/MEYDAYZRHFSWKMRZMI4DON3CGU/",
-   "story": "한화 이글스 포수 허인서 선수가 올 시즌 신인왕과 골든글러브를 동시에 석권했어요. 기존 연봉 3600만 원을 받던 선수가 핵심 주전으로 성장하면서 몸값이 얼마나 오를지 관심을 모으고 있어요. 앞으로 대폭적인 연봉 인상이 이루어질 것으로 보여요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/431/18370682221_9c6613262a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/77cae9ef-6271-4d39-9d49-bcce939419bc/thumb/?format=json",
-    "by": "kennethkonica",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/38912465@N00/18370682221"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgjaecQrPPvsMW94ZcDV3LDnt1Ul5iGaD-ErXU7Tc79MjZG82epGSzf-LtsaQ"
-  },
   "해커": {
    "why": "청와대에서 해커 무력화 협의체를 발족하고 해킹 위협에 범정부로 대응하기로 했대요.",
    "topic": "정부 해커 무력화 협의체 발족",
@@ -21076,9 +21047,9 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXjbBky3sLsdh6gtync4FwLhwiDufn03epYqTiy6aVwMhq0L1bsCtv6_1q9L0"
   },
-  "카이": {
-   "why": "산타셰프 최종회에 세훈, 인탁, 지웅과 함께 출연한대요.",
-   "topic": "엑소 카이 산타셰프 출연",
+  "류효영": {
+   "why": "고백 7주 만에 썸을 넘어 다음 단계로 나아간대요.",
+   "topic": "이태성 류효영 결혼 결심",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -21087,23 +21058,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "cooking show studio"
+    "q": "wedding proposal ring"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.32f33483c25546e98f0be5da8355ec55_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12242191",
-   "story": "산타셰프 최종회에 엑소 카이가 출연해요. 세훈, 인탁, 지웅과 함께 합류해요. 환아 가족을 위한 한 끼를 준비해요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135257286.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261223/135257285/1",
+   "story": "고백 7주 만에 이태성과 다음 단계로 나아간대요. 신랑수업의 스핀오프 프로그램에 출연해요. 만남에서 결혼으로 나아가는 과정을 보여줘요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3866/14320503679_2db6cf5a70_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e97c3ebf-df38-492d-938c-af0914d7564d/thumb/?format=json",
-    "by": "NASA Goddard Photo and Video",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24662369@N07/14320503679"
+    "u": "https://live.staticflickr.com/5141/5675396849_8a94357fba_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a50cad29-fc35-4b81-b043-013b6b257d4f/thumb/?format=json",
+    "by": "Malakhi Helel",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/43048964@N06/5675396849"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdO1wacaAe6KJGDA7NpBhdj2rLrQBl01gXZfokHSL9objkPALHUebJvfUDUX4"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEsBFAjlHliOuSczMhGvKqMQfdzHAV9v12adIGC9nPh-wVoeTwHByLRcDZL7Y"
+  },
+  "허인서": {
+   "why": "골든글러브를 수상한 허인서 선수의 연봉이 얼마나 오를지 관심을 모으고 있어요.",
+   "topic": "허인서 연봉 인상",
+   "tag": "",
+   "by": "AI",
+   "ev": "우승",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball catcher gear"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GZSDENLFGBQWKMJRGAZWCNZWGY.jpg?auth=6d631a9682b890d487f814f87b56c6516ded017d65732671bf459ef70125ffb6&width=530&height=278&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/baseball/2026/12/25/MEYDAYZRHFSWKMRZMI4DON3CGU/",
+   "story": "한화 이글스 포수 허인서 선수가 올 시즌 신인왕과 골든글러브를 동시에 석권했어요. 기존 연봉 3600만 원을 받던 선수가 핵심 주전으로 성장하면서 몸값이 얼마나 오를지 관심을 모으고 있어요. 앞으로 대폭적인 연봉 인상이 이루어질 것으로 보여요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/431/18370682221_9c6613262a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/77cae9ef-6271-4d39-9d49-bcce939419bc/thumb/?format=json",
+    "by": "kennethkonica",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/38912465@N00/18370682221"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgjaecQrPPvsMW94ZcDV3LDnt1Ul5iGaD-ErXU7Tc79MjZG82epGSzf-LtsaQ"
   },
   "한강 벨트": {
    "why": "강남권 매도 쏠림 현상으로 균형에 근접했대요.",
@@ -21134,9 +21134,9 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiQDgiWeWfAmz81j-Ba-rJf_nhgj9ABHdgckeszVJgFaqDjZ7DYtBwlXWdZVY"
   },
-  "류효영": {
-   "why": "고백 7주 만에 썸을 넘어 다음 단계로 나아간대요.",
-   "topic": "이태성 류효영 결혼 결심",
+  "카이": {
+   "why": "산타셰프 최종회에 세훈, 인탁, 지웅과 함께 출연한대요.",
+   "topic": "엑소 카이 산타셰프 출연",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -21145,23 +21145,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "wedding proposal ring"
+    "q": "cooking show studio"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135257286.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261223/135257285/1",
-   "story": "고백 7주 만에 이태성과 다음 단계로 나아간대요. 신랑수업의 스핀오프 프로그램에 출연해요. 만남에서 결혼으로 나아가는 과정을 보여줘요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/24/news-p.v1.20261224.32f33483c25546e98f0be5da8355ec55_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12242191",
+   "story": "산타셰프 최종회에 엑소 카이가 출연해요. 세훈, 인탁, 지웅과 함께 합류해요. 환아 가족을 위한 한 끼를 준비해요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5141/5675396849_8a94357fba_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a50cad29-fc35-4b81-b043-013b6b257d4f/thumb/?format=json",
-    "by": "Malakhi Helel",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/43048964@N06/5675396849"
+    "u": "https://live.staticflickr.com/3866/14320503679_2db6cf5a70_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e97c3ebf-df38-492d-938c-af0914d7564d/thumb/?format=json",
+    "by": "NASA Goddard Photo and Video",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24662369@N07/14320503679"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEsBFAjlHliOuSczMhGvKqMQfdzHAV9v12adIGC9nPh-wVoeTwHByLRcDZL7Y"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdO1wacaAe6KJGDA7NpBhdj2rLrQBl01gXZfokHSL9objkPALHUebJvfUDUX4"
   }
  },
  "recent": [
@@ -31168,6 +31168,12 @@
    "kw": "해커",
    "news": [
     {
+     "t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+     "u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+     "s": "AI타임스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
+    },
+    {
      "t": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
      "u": "https://www.hankyung.com/article/2026122524151",
      "s": "한국경제",
@@ -31178,15 +31184,9 @@
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
-    },
-    {
-     "t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
-     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
-     "s": "IT조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
-   "at": "2026-12-25 22:46",
+   "at": "2026-12-25 23:01",
    "sec": "정치",
    "sec2": [
     "사회",
@@ -31294,7 +31294,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFgMLz4qjxxIHA-5aj5LCq_qEoBv8w_9QX6r8lyLbjJXEuPzJIKrnhlVqDW7E"
     }
    ],
-   "at": "2026-12-25 22:46",
+   "at": "2026-12-25 23:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31320,7 +31320,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbGEaI80dTft6eCBJXn8irD7hpW7rv1i05RiRP1sCXIxcUn9gG0j-BYDNO_q8"
     }
    ],
-   "at": "2026-12-25 22:46",
+   "at": "2026-12-25 23:01",
    "sec": "경제",
    "sec2": []
   },
@@ -31346,7 +31346,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDDRLZi3_t5jZFO6wYde9shx8qoNdJt1jMgO4wZFakLzaHtEVla1NqknvoUCU"
     }
    ],
-   "at": "2026-12-25 22:46",
+   "at": "2026-12-25 23:01",
    "sec": "연예",
    "sec2": []
   },
@@ -31372,13 +31372,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd2A-A86WW3c3e1SJXwRwCUYztrhwcxIG7HCJCnckl_lipDesPJvJyLpvEAeI"
     }
    ],
-   "at": "2026-12-25 22:46",
+   "at": "2026-12-25 23:01",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-25 22:46",
+ "updated": "2026-12-25 23:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31407,7 +31407,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbGEaI80dTft6eCBJXn8irD7hpW7rv1i05RiRP1sCXIxcUn9gG0j-BYDNO_q8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -31435,7 +31435,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDDRLZi3_t5jZFO6wYde9shx8qoNdJt1jMgO4wZFakLzaHtEVla1NqknvoUCU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -31463,7 +31463,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSd2A-A86WW3c3e1SJXwRwCUYztrhwcxIG7HCJCnckl_lipDesPJvJyLpvEAeI"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -31491,8 +31491,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFgMLz4qjxxIHA-5aj5LCq_qEoBv8w_9QX6r8lyLbjJXEuPzJIKrnhlVqDW7E"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31500,6 +31500,12 @@
    "kw": "해커",
    "traffic": "2000+",
    "news": [
+    {
+     "t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+     "u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+     "s": "AI타임스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
+    },
     {
      "t": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
      "u": "https://www.hankyung.com/article/2026122524151",
@@ -31511,16 +31517,10 @@
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
-    },
-    {
-     "t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
-     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
-     "s": "IT조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회",
@@ -31550,8 +31550,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCi-1kP12DbQsJpNilNtT3x4w2oyY1IYCIRXH3O5_zN9wHehVP6GijDOVxnpg"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -31578,8 +31578,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWUquZpt-m9L6K3XL7ujqIW0LYJcfvyBz8JLI05XvQjBEda0V0DGVoMYDCFVk"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31606,8 +31606,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ76WsZ173PEq3Z-KFmk6X0fHvS5DPqjqVbfhUVKCUBsgfC5APiNh-REk7oJHU"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -31636,8 +31636,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjJ5j8GZoNAlS6Ha7zoSDsgpt0vAuB0YZbsMIZdhi_fz1ej75VlEcv-eWiq8g"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31666,8 +31666,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDzg7-44c7YQM4wbUNRk1y_e3pPOji5ANHmjY1lNeHimahRaKB2gzdIOzXtp8"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
