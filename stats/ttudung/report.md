@@ -1,7 +1,7 @@
-# 뚜둥 방문자 (12/25 19:03 기준)
+# 뚜둥 방문자 (12/25 20:02 기준)
 
-- 오늘 4명 · 어제 4명
-- 최근 7일 93명 (그 전 7일 232명)
+- 오늘 5명 · 어제 4명
+- 최근 7일 94명 (그 전 7일 232명)
 
 ## 날짜별
 
@@ -18,7 +18,7 @@
 - 2026-12-22 13
 - 2026-12-23 8
 - 2026-12-24 4
-- 2026-12-25 4
+- 2026-12-25 5
 
 ## 많이 본 페이지 (7일)
 
@@ -36,7 +36,7 @@
 - 2 · rank-cat/rank/챌린지 순위 쇼츠 분류
 - 2 · shorts-cat/먹거리 쇼츠 분류 먹거리
 - 2 · /log 실검 기록장 — 날짜별 실시간 검색어 | 뚜둥
-- 1 · /w/siseongbi.html 시성비 뜻 — 가격 대비가 아니라 '시간 대비' 성능을 따지는 것 | 뚜둥
+- 1 · /w/dupe.html 듀프 소비 뜻 — 비싼 제품과 비슷한 대체품을 '현명한 선택'으로 당당하게 | 뚜둥
 
 ## 뚜둥에 없어서 못 찾은 검색어 (7일, 2번 이상)
 
@@ -50,3 +50,4 @@
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/nmixhada.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/chaekeopkwae.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/siseongbi.html
+- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/dupe.html
