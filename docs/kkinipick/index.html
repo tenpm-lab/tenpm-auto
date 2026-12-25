@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>끼니픽</title>
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="touch.png">
@@ -172,14 +172,40 @@ body:has(.stick) .toast{bottom:146px}
 @keyframes beat{50%{transform:scale(1.04)}}
 .slots.hit{animation:shake .4s}
 @keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+.one-line{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.two-line{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.35}
+.chev{flex:none;color:#C4BBAF;font-size:24px;line-height:1}
+.row:active,.rank:active,.cta:active,.chip:active,.tab:active{transform:scale(.97)}
+.rank{border:0;box-shadow:var(--shadow);border-radius:20px;padding:10px;gap:12px}
+.rank .t1{font-size:15px;margin-bottom:2px}
+.shot{position:relative;width:112px;flex:none;align-self:flex-start;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--soft)}
+.shot img{width:100%;height:100%;object-fit:cover}
+.shot i{position:absolute;left:0;top:0;min-width:26px;padding:2px 8px;border-radius:0 0 10px 0;background:rgba(31,27,23,.82);color:#fff;font-style:normal;font-weight:800;font-size:13px;text-align:center}
+.rank.first{display:block;border:0;background:#fff;padding:0 0 12px;overflow:hidden}
+.rank.first .shot{display:block;width:100%;aspect-ratio:16/9;border-radius:0}
+.rank.first .shot i{background:var(--red);font-size:15px;padding:5px 14px}
+.rank.first .grow{padding:10px 14px 0}
+.rank.first .t1{font-size:18px}
+.segs{display:flex;gap:4px;background:#EDE9E3;border-radius:14px;padding:4px;margin-bottom:14px}
+.segs button{flex:1;min-height:36px;border:0;border-radius:11px;background:none;font-size:13px;font-weight:700;color:var(--sub)}
+.segs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(40,25,10,.12)}
+.txt{border:0;background:none;color:var(--sub);font-size:13px;text-decoration:underline;padding:6px 0}
+.check{display:flex;gap:10px;align-items:center;margin-top:20px;font-size:13px;color:var(--sub)}
+.check input{width:20px;height:20px;accent-color:var(--red)}
+.nav{padding-bottom:env(safe-area-inset-bottom)}
+.nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;height:62px;font-size:11px}
+.nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.stick{bottom:calc(76px + env(safe-area-inset-bottom))}
+.foot{padding:36px 24px 0;text-align:center;font-size:11px;line-height:1.7;color:#A59C91}
+.foot a{color:inherit}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
 <div id="cook"></div>
 <div id="spin"></div>
-<nav class="nav" aria-label="메뉴"><button data-tab="home">홈</button><button data-tab="fridge">내 냉장고</button><button data-tab="saved">저장</button></nav>
+<nav class="nav" aria-label="메뉴"><button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button><button data-tab="fridge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v1M9 13v3"/></svg>내 냉장고</button><button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261225e"></script>
+<script src="app.js?v=20261225f"></script>
 </body>
 </html>

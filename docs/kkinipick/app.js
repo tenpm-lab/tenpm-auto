@@ -128,6 +128,16 @@ const kindChips = (list, key) => {
 };
 const byKind = (list, key) => { const k = st[key]; const out = !k || k === '전체' ? list : list.filter(f => cuisine(f.d.name) === k); return out.length ? out : list; };
 
+// 냉장고 화면의 재료 묶음. 위에서부터 먼저 걸리는 곳으로
+const GROUPS = [
+  ['계란·두부·유제품', /계란|달걀|우유|치즈|두부|버터|생크림|요거트|유부/],
+  ['양념', /장$|소스|액$|젓$|가루$|청$|즙$|기름|오일|올리브|식용유|식초|물엿|올리고|케[첩찹]|마요|설탕|원당|소금|천일염|후추|생강|미원|다시다|스톡|육수|조청|알룰로스|꿀$|맛술|미림|청주|소주|겨자|파슬리|월계수|깨$|깨소금|마늘/],
+  ['고기·해산물', /고기|삼겹|목살|앞다리|갈비|닭|오리|베이컨|스팸|햄$|소시지|새우|오징어|낙지|주꾸미|쭈꾸미|문어|바지락|조개|홍합|전복|^굴$|게$|생선|고등어|갈치|연어|참치|멸치|어묵|맛살|꽁치|명란|황태|북어|차돌|안심|등심|항정/],
+  ['채소', /파$|고추|당근|^무$|감자$|고구마|호박|버섯|오이|배추|깻잎|콩나물|숙주|부추|상추|시금치|미나리|쑥갓|청경채|가지$|토마토|파프리카|피망|브로콜리|연근|우엉|^배$|사과|레몬|김치|나물|고사리|옥수수/],
+];
+const ORDER = ['채소', '고기·해산물', '계란·두부·유제품', '밥·면·기타', '양념'];
+const groupOf = n => (GROUPS.find(([, r]) => r.test(n)) || ['밥·면·기타'])[0];
+
 /* ---------- 맞춰보기 ---------- */
 const have = x => (S.basic && x.b) || S.fridge.some(f => covers(f.n, x.c));
 const miss = r => [...new Set(r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c))];
@@ -149,13 +159,17 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.name, picked(f.d))}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 레시피 있음' : ''}${f.d.kinds.length ? '<br>' + esc(f.d.kinds.slice(0, 3).join(' · ')) + (f.d.kinds.length > 3 ? ' 외' : '') + ' 포함' : ''}</span>${missText(f.m)}</span></button>`;
-const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${showDish ? esc(r.dish) + ' · ' : ''}조회 ${man(r.views)} · 재료 ${r.ing.length}개 · ${r.steps.length ? r.steps.length + '단계' : '순서 준비 중'}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}">${photo(f.d.name, picked(f.d))}<span class="grow"><span class="t1">${esc(f.d.name)}</span><span class="t2 one-line">레시피 ${f.d.rs.length}개${f.d.rs.some(r => r.chef) ? ' · 셰프 있음' : ''}</span>${f.d.kinds.length ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
+// 영상 제목에서 해시태그·그림글자·뒤에 붙은 홍보 문구를 걷어 낸다
+const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{Extended_Pictographic}\uFE0F]/gu, ' ').replace(/\s+/g, ' ').trim(); const head = c.split(/\s*[|ㅣ│]\s*|\s+\/\s+/)[0].trim(); return head.length >= 6 ? head : c || String(t); };
+const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
+const gist = r => { const m = mains(r); return `재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
+const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${showDish ? ' · ' + esc(r.dish) : ''} · 조회 ${man(r.views)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
 /* ---------- 화면 ---------- */
 // 화면 이동은 브라우저 방문 기록에 쌓는다 (폰 뒤로 가기·화살표가 같이 움직이게)
 let cur = { v: 'home' };
-const st = { q: '', limit: 20, near: 10, sort: 'views', sf: 'all' };
+const st = { q: '', limit: 20, near: 10, sort: '', group: '채소', sf: 'all' };
 history.scrollRestoration = 'manual';
 const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, near: st.near, now: st.now, soon: st.soon, sort: st.sort, kind: st.kind });
 const depth = () => history.state?.n || 0;
@@ -167,7 +181,7 @@ function go(v, arg, replace = false) {
   render(); scrollTo(0, 0);
 }
 function show(p) {
-  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.near = p.near || 10; st.now = p.now; st.soon = p.soon; st.sort = p.sort || 'views'; st.kind = p.kind || '';
+  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 20; st.near = p.near || 10; st.now = p.now; st.soon = p.soon; st.sort = p.sort || ''; st.kind = p.kind || '';
   if (cur.v === 'review' && !st.rv) st.rv = reviewForm(cur.arg);
   render(); scrollTo(0, p.y || 0);
 }
@@ -186,7 +200,7 @@ const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' m
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
 const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고 채우기</h2></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
 
-const FOOT = `<p class="sub" style="padding:28px 20px 0;text-align:center">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
+const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
 const V = {
   home() {
     const q = st.q.replace(/\s/g, '');
@@ -209,13 +223,14 @@ const V = {
     return `${logo}<div class="pad hero"><h1>오늘 뭐 먹지?</h1><p class="sub">냉장고에 있는 걸로 골라 드려요</p><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리 이름 검색 (예: 김치찌개)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
   fridge() {
-    const common = VOCAB.filter(n => !S.fridge.some(f => f.n === n)).slice(0, 30);
+    const common = VOCAB.filter(n => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => f.n === n)).slice(0, 18);
     return `${logo}<div class="pad fh"><h1>내 냉장고</h1>${CAN_PHOTO ? '<button class="pill" data-photo>📸 사진으로 담기</button>' : ''}</div>
-    <div class="sec"><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist>
-    <div class="chips" style="margin-top:12px">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('')}</div></div>
-    <div class="sec"><div class="sh"><h2>담긴 재료 ${S.fridge.length}</h2>${S.fridge.length ? '<button class="chip dash" data-clear>모두 비우기</button>' : ''}</div>
-    ${S.fridge.length ? `<div class="chips">${S.fridge.map(chipItem).join('')}</div>` : '<div class="empty">아직 비어 있어요.</div>'}
-    <label style="display:flex;gap:10px;align-items:center;margin-top:16px;font-size:14px"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''} style="width:22px;height:22px;accent-color:var(--red)">기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
+    <div class="sec" style="padding-top:12px"><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist></div>
+    <div class="sec" style="padding-top:18px"><div class="box"><div class="sh mid"><h2>담긴 재료 <em>${S.fridge.length}</em></h2>${S.fridge.length ? '<button class="txt" data-clear>모두 비우기</button>' : ''}</div>
+    ${S.fridge.length ? `<div class="chips">${[...S.fridge].reverse().map(chipItem).join('')}</div>` : '<p class="sub" style="margin:0">아래에서 눌러 담아 보세요.</p>'}</div></div>
+    <div class="sec" style="padding-top:22px"><div class="sh"><h2>자주 쓰는 재료</h2></div><div class="tabs">${ORDER.map(g => `<button class="tab${st.group === g ? ' on' : ''}" data-group="${g}">${g}</button>`).join('')}</div>
+    <div class="chips">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('') || '<span class="sub">이 묶음은 다 담았어요.</span>'}</div>
+    <label class="check"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''}>기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
     </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   confirm() {
@@ -226,12 +241,15 @@ const V = {
     const d = DISH.find(d => d.name === cur.arg); if (!d) return V.home();
     const kind = d.kinds.includes(st.kind) ? st.kind : '';
     const pool = kind ? d.rs.filter(r => r.dish === kind) : d.rs;
-    const sorts = { views: ['조회수 랭킹', r => r.views], likes: ['좋아요 랭킹', r => r.likes], chef: ['셰프 랭킹', r => r.views] };
-    const [label, num] = sorts[st.sort] || sorts.views;
-    let rs = [...pool].sort((a, b) => num(b) - num(a)); if (st.sort === 'chef') rs = rs.filter(r => r.chef);
-    const unit = st.sort === 'likes' ? '좋아요' : '조회';
-    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="rk n${k + 1}">${k + 1}<small>위</small></span>${thumb(r)}<span class="grow"><span class="t1">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}</span><span class="t2">${unit} ${man(num(r))}${myStar(r) ? ' · 내 평가 ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)} 랭킹</h1><p class="sub" style="margin:4px 0 12px">유튜브 레시피 ${pool.length}개 · 순위는 유튜브 ${unit}수 기준이에요.</p>${d.kinds.length ? `<div class="chips" style="margin-bottom:10px">${['', ...d.kinds].map(k => `<button class="chip${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="chips" style="margin-bottom:12px">${Object.entries(sorts).map(([k, [t]]) => `<button class="chip${st.sort === k ? ' sel' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${EMBED && rs.length ? `<p style="margin:0 0 6px;font-weight:800">1위 · ${esc(rs[0].ch)}</p>${player(rs[0])}<div style="height:14px"></div>` : ''}${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
+    const mine = S.fridge.length > 0;
+    const byMine = (a, b) => miss(a).length - miss(b).length || used(b).length - used(a).length || b.views - a.views;
+    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '조회순', likes: '좋아요순', chef: '셰프' };
+    const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
+    const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort(sort === 'mine' ? byMine : sort === 'likes' ? (a, b) => b.likes - a.likes : (a, b) => b.views - a.views);
+    const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
+    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
+    const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 14px">레시피 ${pool.length}개 · ${how}</p>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
@@ -244,8 +262,8 @@ const V = {
     <div class="stats"><div><b>${man(r.views)}</b><span>유튜브 조회</span></div><div><b>${man(r.likes)}</b><span>유튜브 좋아요</span></div><div><b>${my ? '★' + my.s : '–'}</b><span>내 평가</span></div></div>
     <div style="display:flex;gap:8px;margin-top:12px">${EMBED ? `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener">유튜브에서 열기</a>` : ''}<button class="line" data-save="${esc(r.id)}" aria-pressed="${sv}" style="${sv ? 'background:var(--ink);color:#fff' : ''}">${sv ? '저장됨' : '저장'}</button></div></div>
     ${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
-    <div class="sec"><div class="sh"><h2>만드는 순서</h2></div>${r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}</span></div>`).join('') + `<p class="sub">${r.sv ? '영상' : '영상 설명'}을 보고 AI가 정리한 순서라 틀릴 수 있어요. 원본 영상도 확인해 주세요.</p><button class="cta" data-cook="${esc(r.id)}">요리 시작하기</button>` : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
-    <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div>${my ? `<div class="box">★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : '<div class="empty">아직 평가가 없어요.</div>'}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">지금은 평가가 이 기기에만 저장돼요.</p></div>`;
+    <div class="sec"><div class="sh"><h2>만드는 순서</h2></div>${r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}</span></div>`).join('') + `<p class="sub">${r.sv ? '영상' : '영상 설명'}을 보고 AI가 정리한 순서라 틀릴 수 있어요. 원본 영상도 확인해 주세요.</p>` : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
+    <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div>${my ? `<div class="box">★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : '<div class="empty">아직 평가가 없어요.</div>'}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">지금은 평가가 이 기기에만 저장돼요.</p></div>${r.steps.length ? `<div class="stick"><button class="cta" data-cook="${esc(r.id)}">👩‍🍳 요리 시작하기</button></div>` : ''}`;
   },
   review() {
     const r = byId[cur.arg], f = st.rv, u = used(r);
@@ -471,8 +489,9 @@ document.addEventListener('click', e => {
   else if (d.go) go(d.go);
   else if ('back' in d) back();
   else if ('more' in d) { st.limit += 20; render(); }
-  else if (d.dish) { st.sort = 'views'; go('dish', d.dish); st.kind = ''; render(); }
+  else if (d.dish) { st.sort = ''; go('dish', d.dish); st.kind = ''; render(); }
   else if (d.rec) go('rec', d.rec);
+  else if (d.group) { st.group = d.group; render(); }
   else if (d.pick) { addItem(d.pick); keep(); render(); }
   else if (d.del) { const i = S.fridge.findIndex(f => f.n === d.del); if (i < 0) return; const [gone] = S.fridge.splice(i, 1); keep(); render(); toast(`${gone.n} 뺐어요`, () => { S.fridge.splice(i, 0, gone); keep(); render(); }); }
   else if (d.cat) { st[d.cat] = d.v; if (d.cat === 'now') st.limit = 20; else st.near = 10; render(); }
@@ -483,7 +502,7 @@ document.addEventListener('click', e => {
   else if (d.fast) setFast(d.fast === '1');
   else if ('again' in d) roll();
   else if ('shut' in d) closeSpin();
-  else if (d.go2) { hideSpin(); st.sort = 'views'; go('dish', d.go2, true); st.kind = ''; render(); }   // 룰렛 칸의 방문 기록을 요리 화면으로 바꿈
+  else if (d.go2) { hideSpin(); st.sort = ''; go('dish', d.go2, true); st.kind = ''; render(); }   // 룰렛 칸의 방문 기록을 요리 화면으로 바꿈
   else if ('clear' in d) { if (t.dataset.sure) { S.fridge = []; keep(); render(); } else { t.dataset.sure = 1; t.textContent = '한 번 더 누르면 비워요'; } }
   else if (d.sort) { st.sort = d.sort; render(); }
   else if ('kind' in d) { st.kind = d.kind; render(); }
