@@ -79,6 +79,7 @@ def draw(prompt):
             raw = base64.b64decode(json.loads(r.read())["result"]["image"])
     except urllib.error.HTTPError as e:
         if e.code == 429:
+            print("  Cloudflare 429:", e.read()[:300].decode("utf-8", "replace"), flush=True)
             raise Quota()
         raise
     b = io.BytesIO()
