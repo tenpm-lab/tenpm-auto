@@ -1,6 +1,8 @@
 name: 끼니픽 쿠팡 링크
 
 on:
+  schedule:
+    - cron: "10 11 * * *"   # 매일 20:10 (한국) — 레시피 수집 뒤 새 재료만
   workflow_dispatch:
 permissions:
   contents: write
