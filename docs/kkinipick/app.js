@@ -356,9 +356,8 @@ function drawSpin(strip) {
   $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="메뉴 룰렛"><div class="sh mid"><h2>🎲 오늘 메뉴 룰렛</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
   <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
   <div class="tabs">${['전체', ...KINDS].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
-  <div class="seg" role="group" aria-label="뽑는 방식">${[[false, '🎰 손맛 있게'], [true, '⚡ 바로 뽑기']].map(([v, t]) => `<button data-fast="${+v}" class="${FAST === v ? 'on' : ''}" aria-pressed="${FAST === v}">${t}</button>`).join('')}</div>
   ${stage}
-  ${state === 'done' ? `<div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '돌리기!'}</button>`}</div></div>`;
+  ${state === 'done' ? `<div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '돌리기!'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */
