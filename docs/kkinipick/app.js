@@ -67,11 +67,12 @@ function addItem(name, qty, date) {
 
 /* ---------- 데이터 ---------- */
 let DISH = [], byId = {}, VOCAB = [], PICK = {};
-let AI = new Set(), META = {};
+let AI = new Set(), META = {}, CP = {};
 async function load() {
   const rows = await (await fetch('data.json')).json();
   try { PICK = await (await fetch('photos.json', { cache: 'no-cache' })).json(); } catch (e) {}
   try { AI = new Set(await (await fetch('ai.json', { cache: 'no-cache' })).json()); } catch (e) {}
+  try { CP = await (await fetch('coupang.json', { cache: 'no-cache' })).json(); } catch (e) {}
   try { META = await (await fetch('meta.json', { cache: 'no-cache' })).json(); } catch (e) {}
   const count = {};
   DISH = rows.map(d => ({ name: d.m, upd: d.u, rs: d.r.map(r => {
@@ -277,7 +278,7 @@ const V = {
     </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   buy() {
-    return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p>${S.buy.length ? `<div class="box" style="padding:0">${S.buy.map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}</span><a href="https://www.coupang.com/np/search?q=${encodeURIComponent(n)}" target="_blank" rel="noopener" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">📤 목록 보내기</button>` : '<div class="empty">레시피에서 부족한 재료를 담으면 여기 모여요.</div>'}</div>`;
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p>${S.buy.some(n => CP[n]) ? '<p class="sub" style="margin:-6px 0 12px;font-size:12px">쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>' : ''}${S.buy.length ? `<div class="box" style="padding:0">${S.buy.map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}</span><a href="${esc(CP[n] || 'https://www.coupang.com/np/search?q=' + encodeURIComponent(n))}" target="_blank" rel="noopener sponsored nofollow" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">📤 목록 보내기</button>` : '<div class="empty">레시피에서 부족한 재료를 담으면 여기 모여요.</div>'}</div>`;
   },
   confirm() {
     const c = cur.arg;
