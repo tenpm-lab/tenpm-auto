@@ -3178,7 +3178,7 @@
   {
    "kw": "무안군",
    "first": "20:16",
-   "last": "21:46",
+   "last": "22:01",
    "best": 1,
    "news": [
     {
@@ -3290,7 +3290,7 @@
   {
    "kw": "해커",
    "first": "21:16",
-   "last": "21:46",
+   "last": "22:01",
    "best": 1,
    "news": [
     {
@@ -3300,16 +3300,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaLCXPD4Qt9VI7LNZKaheR4KExfHJJeNhq9fSyG5a8-Sn_NIerHLJAo4ZJe-s"
     },
     {
-     "t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
-     "s": "AI타임스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
-    },
-    {
      "t": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
+    },
+    {
+     "t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
+     "s": "IT조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
    "sec": "정치",
@@ -3348,7 +3348,7 @@
   {
    "kw": "필릭스",
    "first": "21:16",
-   "last": "21:46",
+   "last": "22:01",
    "best": 2,
    "news": [
     {
@@ -3376,7 +3376,7 @@
   {
    "kw": "야구선수",
    "first": "21:46",
-   "last": "21:46",
+   "last": "22:01",
    "best": 4,
    "news": [
     {
@@ -3405,37 +3405,6 @@
   }
  ],
  "why": {
-  "hd현대": {
-   "why": "지역 아동을 대상으로 이지스함 블록 조립과 선물을 전달했대요.",
-   "topic": "HD현대중공업 산타원정대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas gift box children"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/20/news-p.v1.20261220.5f0c19d2da344814a0011263b89765c0_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11640001",
-   "story": "HD현대중공업이 울산 동구 지역아동센터 어린이 100여 명을 초청해 산타원정대 행사를 열었어요. 어린이들은 이지스함 블록 조립을 체험하고 크리스마스 선물을 받았대요. 군함을 더 친숙하게 접하도록 마련된 자리예요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2006/2094189727_df762df30a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/afde8ce6-16c3-4de0-bcb9-a7f2687549a2/thumb/?format=json",
-    "by": "mil8",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/61237118@N00/2094189727"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6FXX8UY0hn0_7tFCIB1i2bFJ3wFPNZyWLbNxhWiD-eyTSFK8_jYId65x-xI"
-  },
   "선덜랜드 대 크리스털 팰리스": {
    "why": "크리스털 팰리스가 선덜랜드에 승리하며 리그컵 4강에 올랐대요.",
    "topic": "크리스털 팰리스 리그컵 4강 진출",
@@ -20939,6 +20908,28 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_brjz7sEJ2byKMYmZgyQP-H0x88nDnq0zdHPMCTVXR6vw5UceBe4J0b08jtI"
   },
+  "필릭스": {
+   "why": "스키즈 필릭스가 독감으로 인해 가요대전에 불참했대요.",
+   "topic": "필릭스 독감 가요대전 불참",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "flu symptom sick bed"
+   },
+   "img": "https://www.chosun.com/resizer/v2/ME4GIOJTGYYGKYRQHE3DKZRVGQ.png?auth=87f13387d6778c82199506aa6d92be430ff53863c084783252576e438fdc734c&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
+   "story": "스트레이 키즈 필릭스가 독감 확진으로 SBS 가요전에 불참했어요. 필릭스는 의료진 처방에 따라 휴식을 취하며 회복에 전념하고 있대요. 이로 인해 스트레이 키즈는 7인 체제로 일정을 소화했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmhcSV5VDp-umjtG6uiZm5yn0GZ8Tjz7Ew9349QbxHm3yaFw3J0XQ_t_ZZSsI"
+  },
   "무안군": {
    "why": "무안군이 토지행정 종합평가에서 대상을 수상했대요.",
    "topic": "무안군 토지행정 대상",
@@ -20967,59 +20958,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9ed9hf-C_g3opXCeZgDdsyyN5QBTWdFz9W95F4o-HhgZugrR4T5hfC4LD-K8"
-  },
-  "야구선수": {
-   "why": "박재현, 나성범, 황성빈 등 야구선수들이 1박 2일 속초 윈터 캠프에 출격한대요.",
-   "topic": "1박2일 야구선수 특집",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "스포츠"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball players"
-   },
-   "img": "https://www.chosun.com/resizer/v2/GA2TMMBXMIYDEYJZGEZTKZLFGM.jpg?auth=d1a3c22bcce1a70bcb14c4d44c54c21b4714b587c5140fef662d237d43646bee&width=700&height=367&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GY3WIYZUMZRTKOBZG44DMOJQMI/",
-   "story": "KBO리그 현역 선수 8명이 1박 2일 속초 윈터 캠프에 출연해요. 박재현, 나성범, 황성빈 등 야구 스타들이 예능에 도전해 미션을 수행해요. 특히 2006년생 신인 박재현의 입담이 큰 화제를 모으고 있어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3729/12547187543_22846286c9_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d1e8fbc7-630d-46e9-96e5-d0342f402969/thumb/?format=json",
-    "by": "Thomson20192",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/93558439@N05/12547187543"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9no8sWTRKBHN-GbNmQGdOMxZTAu-Et1-N0SOLieRdRj1Y-IiUVtQ6_VvP0B8"
-  },
-  "필릭스": {
-   "why": "스키즈 필릭스가 독감으로 인해 가요대전에 불참했대요.",
-   "topic": "필릭스 독감 가요대전 불참",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "flu symptom sick bed"
-   },
-   "img": "https://www.chosun.com/resizer/v2/ME4GIOJTGYYGKYRQHE3DKZRVGQ.png?auth=87f13387d6778c82199506aa6d92be430ff53863c084783252576e438fdc734c&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
-   "story": "스트레이 키즈 필릭스가 독감 확진으로 SBS 가요전에 불참했어요. 필릭스는 의료진 처방에 따라 휴식을 취하며 회복에 전념하고 있대요. 이로 인해 스트레이 키즈는 7인 체제로 일정을 소화했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmhcSV5VDp-umjtG6uiZm5yn0GZ8Tjz7Ew9349QbxHm3yaFw3J0XQ_t_ZZSsI"
   },
   "해커": {
    "why": "청와대에서 해커 무력화 협의체를 발족하고 해킹 위협에 범정부로 대응하기로 했대요.",
@@ -21052,6 +20990,37 @@
     "src": "https://www.flickr.com/photos/111692634@N04/15327739193"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXjbBky3sLsdh6gtync4FwLhwiDufn03epYqTiy6aVwMhq0L1bsCtv6_1q9L0"
+  },
+  "야구선수": {
+   "why": "박재현, 나성범, 황성빈 등 야구선수들이 1박 2일 속초 윈터 캠프에 출격한대요.",
+   "topic": "1박2일 야구선수 특집",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "스포츠"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball players"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GA2TMMBXMIYDEYJZGEZTKZLFGM.jpg?auth=d1a3c22bcce1a70bcb14c4d44c54c21b4714b587c5140fef662d237d43646bee&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GY3WIYZUMZRTKOBZG44DMOJQMI/",
+   "story": "KBO리그 현역 선수 8명이 1박 2일 속초 윈터 캠프에 출연해요. 박재현, 나성범, 황성빈 등 야구 스타들이 예능에 도전해 미션을 수행해요. 특히 2006년생 신인 박재현의 입담이 큰 화제를 모으고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3729/12547187543_22846286c9_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d1e8fbc7-630d-46e9-96e5-d0342f402969/thumb/?format=json",
+    "by": "Thomson20192",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/93558439@N05/12547187543"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9no8sWTRKBHN-GbNmQGdOMxZTAu-Et1-N0SOLieRdRj1Y-IiUVtQ6_VvP0B8"
   }
  },
  "recent": [
@@ -21536,32 +21505,6 @@
    "sec2": []
   },
   {
-   "kw": "실종자",
-   "news": [
-    {
-     "t": "2022년 ‘잠옷 실종’ 10대女, 46개월 만에 찾았다…타인 명의로 생활",
-     "u": "https://www.donga.com/news/Society/article/all/20261222/135248351/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_kKSAl4o0k488ZUMIupvipCnPQucKKHx5qOuMZy5oodjZoEcipTY5oqVSneY"
-    },
-    {
-     "t": "10대 때 잠옷 차림으로 실종 여성 3년 10개월 만에 부산서 찾아",
-     "u": "https://www.yna.co.kr/view/AKR20261222118400060",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3MmsGVqOj08GgHNBYo3a-QlM7XBc2XBUvpfgc1trJ7y5_NlO6IbS-GM6ohDM"
-    },
-    {
-     "t": "잠옷 차림으로 사라진 10대…부산서 3년 10개월 만에 찾아",
-     "u": "https://m.busan.com/view/busan/view.php?code=2026122214302742533",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV1rykrdFgj5E4oDEDDvelgy3YAQEsMRTOBpqsA-RtH8uvjwC_7AVjJrznHgo"
-    }
-   ],
-   "at": "2026-12-22 21:46",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
    "kw": "배임죄",
    "news": [
     {
@@ -21613,34 +21556,6 @@
    "sec": "스포츠",
    "sec2": [
     "사회"
-   ]
-  },
-  {
-   "kw": "이화 여대 학생 총회",
-   "news": [
-    {
-     "t": "서울대도 '총회' 학생들 속속‥\"내일 5천 명 국회로\"",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002444_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMbbvSjpUp9pIgJ_xTgQTlAJg8Z7AAfDzKEjfErYvO2AOKiv7Gaa57dCmAj1o"
-    },
-    {
-     "t": "내일 오후 2시부터 신촌-연세로 교통통제…탄핵 규탄 대학생 거리행진",
-     "u": "https://www.donga.com/news/Society/article/all/20261222/135249620/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XlSOFgm_Zv69Ahe2W9wo9W10PqW7rXqDVgLj0pG9tk4IZf4RCeo6gEU26X8"
-    },
-    {
-     "t": "[속보] 서울대도 학생총회 개의...1642명 모였다",
-     "u": "https://www.chosun.com/national/national_general/2026/12/22/JJYBDCAIQ5EPNNAOE3IA35OBIQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqNBePvYR0pvh_zXsPPmnpXldaunU09mNc_Rl-cY29rVdDEDlglpy1CqIczB0"
-    }
-   ],
-   "at": "2026-12-22 21:46",
-   "sec": "사회",
-   "sec2": [
-    "정치"
    ]
   },
   {
@@ -31158,7 +31073,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIP9Em67AqdbR2zxH-YHEizLYRqn1-ZilwAEkC8OXqdpG6GI9kuKopsoKf9_E"
     }
    ],
-   "at": "2026-12-25 21:46",
+   "at": "2026-12-25 22:01",
    "sec": "사회",
    "sec2": []
   },
@@ -31250,19 +31165,19 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaLCXPD4Qt9VI7LNZKaheR4KExfHJJeNhq9fSyG5a8-Sn_NIerHLJAo4ZJe-s"
     },
     {
-     "t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
-     "s": "AI타임스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
-    },
-    {
      "t": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
+    },
+    {
+     "t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
+     "s": "IT조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
-   "at": "2026-12-25 21:46",
+   "at": "2026-12-25 22:01",
    "sec": "정치",
    "sec2": [
     "사회",
@@ -31316,7 +31231,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWUquZpt-m9L6K3XL7ujqIW0LYJcfvyBz8JLI05XvQjBEda0V0DGVoMYDCFVk"
     }
    ],
-   "at": "2026-12-25 21:46",
+   "at": "2026-12-25 22:01",
    "sec": "연예",
    "sec2": []
   },
@@ -31342,7 +31257,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ76WsZ173PEq3Z-KFmk6X0fHvS5DPqjqVbfhUVKCUBsgfC5APiNh-REk7oJHU"
     }
    ],
-   "at": "2026-12-25 21:46",
+   "at": "2026-12-25 22:01",
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -31350,7 +31265,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-25 21:46",
+ "updated": "2026-12-25 22:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31367,16 +31282,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaLCXPD4Qt9VI7LNZKaheR4KExfHJJeNhq9fSyG5a8-Sn_NIerHLJAo4ZJe-s"
     },
     {
-     "t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
-     "s": "AI타임스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
-    },
-    {
      "t": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
      "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
      "s": "YTN 사이언스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
+    },
+    {
+     "t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
+     "s": "IT조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
    "mark": "same",
@@ -31410,8 +31325,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWUquZpt-m9L6K3XL7ujqIW0LYJcfvyBz8JLI05XvQjBEda0V0DGVoMYDCFVk"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31438,8 +31353,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIP9Em67AqdbR2zxH-YHEizLYRqn1-ZilwAEkC8OXqdpG6GI9kuKopsoKf9_E"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -31466,7 +31381,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ76WsZ173PEq3Z-KFmk6X0fHvS5DPqjqVbfhUVKCUBsgfC5APiNh-REk7oJHU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": [
@@ -31475,7 +31390,7 @@
   },
   {
    "kw": "민생회복 소비쿠폰",
-   "traffic": "20000+",
+   "traffic": "",
    "news": [
     {
      "t": "울산 동구, 정부 평가 2건서 재정 인센티브 2억원 확보",
@@ -31553,8 +31468,8 @@
      "s": "조선일보"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31581,8 +31496,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR9tOnJvyqDSm2QslKofEGSyGpsPTVIZT0dmQiq0GuPchEbSVEe2V9598B5HQ"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31611,8 +31526,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFHbOAe_F7rR7wgYZcZDu-_dBtpxmyicbRwAQK6h56BnaqspDewDPDJT7WuJ8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31639,8 +31554,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLC7-SQfrCtlgPLCX83NSIhQaK5RT-NxrwdXTpIHMLhjZR9TdSmB-hfsxzN_Y"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   }
