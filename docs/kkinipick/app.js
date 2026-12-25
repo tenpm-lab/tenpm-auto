@@ -180,7 +180,8 @@ const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
 // pick = true 면 '직접 고르기'까지 (홈에서 냉장고가 빈 화면). 개인정보 안내는 화면 맨 아래(FOOT)
-const importBox = pick => `<div class="imp"><div class="imph"><h2>냉장고 채우기</h2><span class="sub">${SCAN_URL || !EMBED ? '사진 한 장이면 끝!' : '한 번에 담기'}</span></div><div class="itiles">${!EMBED || SCAN_URL ? importTile('data-photo', '📸', '영수증·캡처', true) : ''}${importTile('data-go="paste"', '📋', '붙여넣기')}${pick ? importTile('data-tab="fridge"', '🥕', '직접 고르기') : ''}</div></div>`;
+const CAN_PHOTO = !EMBED || !!SCAN_URL;
+const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고 채우기</h2></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="sub" style="padding:28px 20px 0;text-align:center">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
 const V = {
@@ -192,7 +193,7 @@ const V = {
       const rs = ds.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${ds.slice(0, 30).map(d => dishRow(fit(d))).join('')}${rs.map(r => recRow(r, true)).join('')}${ds.length || rs.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
     } else if (!S.fridge.length) {
-      body = `${spinBanner()}<div class="sec">${importBox(true)}</div>
+      body = `${spinBanner()}<div class="sec">${importBox()}</div>
       <div class="sec"><div class="sh"><h2>많이 찾는 요리</h2><span class="sub">${DISH.length}개 요리</span></div>${[...DISH].sort((a, b) => b.pop - a.pop).slice(0, 8).map(d => dishRow(fit(d))).join('')}</div>`;
     } else {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
@@ -206,17 +207,13 @@ const V = {
   },
   fridge() {
     const common = VOCAB.filter(n => !S.fridge.some(f => f.n === n)).slice(0, 30);
-    return `${logo}<div class="pad" style="padding-top:12px"><h1>내 냉장고</h1></div>
-    <div class="sec">${importBox()}</div>
-    <div class="sec"><div class="sh"><h2>직접 넣기</h2></div><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist>
+    return `${logo}<div class="pad fh"><h1>내 냉장고</h1>${CAN_PHOTO ? '<button class="pill" data-photo>📸 사진으로 담기</button>' : ''}</div>
+    <div class="sec"><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist>
     <div class="chips" style="margin-top:12px">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('')}</div></div>
     <div class="sec"><div class="sh"><h2>담긴 재료 ${S.fridge.length}</h2>${S.fridge.length ? '<button class="chip dash" data-clear>모두 비우기</button>' : ''}</div>
     ${S.fridge.length ? `<div class="chips">${S.fridge.map(chipItem).join('')}</div>` : '<div class="empty">아직 비어 있어요.</div>'}
     <label style="display:flex;gap:10px;align-items:center;margin-top:16px;font-size:14px"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''} style="width:22px;height:22px;accent-color:var(--red)">기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
-    ${S.fridge.length ? '<button class="cta" data-tab="home" style="margin-top:16px">되는 요리 보기</button>' : ''}</div>`;
-  },
-  paste() {
-    return head('구매 내역 붙여넣기') + `<div class="pad"><h1 style="font-size:22px">주문 목록 글자를 붙여넣어 주세요</h1><textarea class="field" id="pt" style="height:200px;margin:12px 0" placeholder="예) 국산콩 두부 300g 2개&#10;한돈 앞다리살 600g&#10;주방세제 1L"></textarea><button class="cta" data-read>식재료만 골라 읽기</button></div>`;
+    </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   confirm() {
     const c = cur.arg;
@@ -459,7 +456,7 @@ document.addEventListener('click', e => {
   else if (d.save) { const id = d.save; S.saved = S.saved.includes(id) ? S.saved.filter(x => x !== id) : [id, ...S.saved]; keep(); render(); }
   else if ('random' in d) { const ids = S.saved.filter(i => byId[i]); const id = ids[Math.floor(Math.random() * ids.length)]; toast('오늘은 ' + byId[id].dish + '!'); go('rec', id); }
   else if ('photo' in d) $('#file').click();
-  else if ('read' in d) { const v = $('#pt').value.trim(); if (v) readItems(v); else toast('먼저 구매 내역을 붙여넣어 주세요'); }
+
   else if (d.tog) { const x = cur.arg[+d.tog]; x.off = !x.off; render(); }
   else if ('put' in d) { const on = cur.arg.filter(x => !x.off); on.forEach(x => addItem(x.n, x.q, x.date)); keep(); go('home', null, true); toast(`${on.length}개를 담았어요`); }
   else if (d.cook) { try { actx ??= new AudioContext(); actx.resume(); } catch (er) {} startCook(d.cook); }

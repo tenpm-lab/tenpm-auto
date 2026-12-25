@@ -155,6 +155,12 @@ form.srch input{background:#fff}
 .itile.main{background:#E0452B;color:#fff}
 .itile:active{transform:scale(.96)}
 @media (prefers-reduced-motion:reduce){.spinbn .die{animation:none}}
+.fh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px}
+.fh h1{margin:0}
+.pill{flex:none;min-height:42px;border:0;border-radius:999px;background:#E0452B;color:#fff;font-weight:800;font-size:14px;padding:0 15px}
+.stick{position:sticky;bottom:76px;z-index:4;padding:14px 20px 0}
+.stick .cta{box-shadow:0 8px 20px rgba(224,69,43,.3)}
+body:has(.stick) .toast{bottom:146px}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -163,6 +169,6 @@ form.srch input{background:#fff}
 <nav class="nav" aria-label="메뉴"><button data-tab="home">홈</button><button data-tab="fridge">내 냉장고</button><button data-tab="saved">저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261225a"></script>
+<script src="app.js?v=20261225b"></script>
 </body>
 </html>
