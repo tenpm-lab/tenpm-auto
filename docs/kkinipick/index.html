@@ -198,6 +198,34 @@ body:has(.stick) .toast{bottom:146px}
 .stick{bottom:calc(76px + env(safe-area-inset-bottom))}
 .foot{padding:36px 24px 0;text-align:center;font-size:11px;line-height:1.7;color:#A59C91}
 .foot a{color:inherit}
+/* 시험용 '사진 크게' 홈 (?a) */
+body.dark{background:#141110;color:#fff}
+body.dark #app{--bg:#141110;--card:#221D1A;--ink:#fff;--sub:#A89F97;--line:#332C27;--soft:#2A2421;--shadow:none;--grn:#6FD3A6;--warn:#FFC27A;color:#fff}
+body.dark #app .logo{color:#fff}
+body.dark .nav{background:#141110;box-shadow:none;border-top:1px solid #2C2724}
+body.dark .nav button{color:#A39A93}body.dark .nav button.on{color:#fff}
+.pick{position:relative;height:min(62vh,520px);min-height:420px}
+.pick>img{width:100%;height:100%;object-fit:cover}
+.pick::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.55),rgba(0,0,0,0) 28%,rgba(0,0,0,0) 52%,#141110)}
+.pick .bar{position:absolute;z-index:1;left:20px;right:20px;top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:20px;font-weight:900}
+.pick .bar input{width:150px;height:40px;border:0;border-radius:20px;background:rgba(0,0,0,.5);color:#fff;padding:0 16px;font-size:16px}
+.pick .bar input::placeholder{color:#D8D0C9}
+.pick .info{position:absolute;z-index:1;left:20px;right:20px;bottom:10px}
+.pick small{display:block;font-size:13px;font-weight:700;color:#FFB39F}
+.pick h1{font-size:36px;margin:2px 0 12px}
+.pick .info div{display:flex;gap:8px}
+.pick .yes,.pick .no{height:52px;border-radius:16px;font-weight:800}
+.pick .yes{flex:1;border:0;background:#FF5636;color:#141110}
+.pick .no{width:116px;border:1px solid #8A817B;background:rgba(0,0,0,.35);color:#fff}
+.pick.searching{height:76px;min-height:0}.pick.searching>img,.pick.searching .info,.pick.searching::after{display:none}
+.pick.searching .bar input{width:100%;background:#2A2421}
+.tools{display:flex;gap:8px;padding-top:14px}
+.tools button{flex:1;height:48px;border:0;border-radius:14px;background:#2A2421;color:#fff;font-weight:700;font-size:14px}
+.shelf{display:flex;gap:10px;overflow-x:auto;margin:0 -20px 12px;padding:0 20px;scrollbar-width:none}
+.shelf::-webkit-scrollbar{display:none}
+.card{flex:none;width:150px;border:0;background:none;padding:0;text-align:left}
+.card img{width:150px;height:184px;object-fit:cover;border-radius:18px;display:block}
+.card b{display:block;margin-top:6px}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -206,6 +234,6 @@ body:has(.stick) .toast{bottom:146px}
 <nav class="nav" aria-label="메뉴"><button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button><button data-tab="fridge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v1M9 13v3"/></svg>내 냉장고</button><button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261225f"></script>
+<script src="app.js?v=20261225g"></script>
 </body>
 </html>

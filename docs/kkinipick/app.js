@@ -166,6 +166,32 @@ const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
 const gist = r => { const m = mains(r); return `재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${showDish ? ' · ' + esc(r.dish) : ''} · 조회 ${man(r.views)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
+/* ---------- 시험용 홈: '사진 크게' (주소 뒤에 ?a 를 붙였을 때만. 12/25 사장님이 써보고 정하기로) ---------- */
+const TRY = new URLSearchParams(location.search).has('a');
+// 큰 자리에는 눈으로 검수한 AI 사진만 쓴다
+const big = d => [d.name, ...d.kinds].find(n => AI.has(n));
+const bigImg = d => `<img src="ai/${encodeURIComponent(big(d))}.jpg" alt="${esc(d.name)}">`;
+const card = f => `<button class="card" data-dish="${esc(f.d.name)}">${bigImg(f.d)}<b class="one-line">${esc(f.d.name)}</b></button>`;
+const shelf = (title, list) => { const a = list.filter(f => big(f.d)).slice(0, 12), rest = list.filter(f => !big(f.d)).slice(0, 4);
+  return list.length ? `<div class="sec"><div class="sh"><h2>${title}</h2><span class="sub">${list.length}개</span></div>${a.length ? `<div class="shelf">${a.map(card).join('')}</div>` : ''}${rest.map(dishRow).join('')}</div>` : ''; };
+function tryBody() {
+  const q = st.q.replace(/\s/g, '');
+  if (q) { const ds = DISH.filter(d => [d.name, ...d.kinds].some(n => n.replace(/\s/g, '').includes(q))); return `<div class="sec">${ds.slice(0, 30).map(d => dishRow(fit(d))).join('') || '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`; }
+  const tools = `<div class="sec tools"><button data-spin>🎲 메뉴 룰렛</button>${CAN_PHOTO ? '<button data-photo>📸 사진으로 담기</button>' : ''}</div>`;
+  if (!S.fridge.length) return tools + shelf('많이 찾는 요리', [...DISH].sort((a, b) => b.pop - a.pop).slice(0, 60).map(fit));
+  const list = fits();
+  return tools + shelf('지금 바로 되는 요리', list.filter(f => !f.m.length)) + shelf('1~2개만 사면 되는 요리', list.filter(f => f.m.length >= 1 && f.m.length <= 2));
+}
+function tryHome() {
+  const main = d => big(d) && isMain(d.name);
+  // 냉장고 재료로 되는 것부터, 없으면 인기 요리. 날마다 다른 것부터 보여준다
+  let pool = S.fridge.length ? fits().filter(f => main(f.d) && f.m.length <= 2) : [];
+  if (pool.length < 3) pool = [...pool, ...DISH.filter(d => main(d) && !pool.some(f => f.d === d)).sort((a, b) => b.pop - a.pop).slice(0, 20).map(fit)];
+  const f = pool.length ? pool[(Math.floor(Date.now() / 864e5) + (st.pk || 0)) % pool.length] : null;
+  const why = !f ? '' : !S.fridge.length || f.m.length > 2 ? '오늘의 한 끼' : f.m.length ? `${f.m.length}개만 사면 돼요 · ${esc(f.m.join(', '))}` : '오늘의 한 끼 · 재료 다 있어요';
+  return `<div class="pick${st.q ? ' searching' : ''}">${f ? bigImg(f.d) : ''}<div class="bar"><span>${NAME}</span><input id="q" value="${esc(st.q)}" placeholder="요리 검색" autocomplete="off" aria-label="요리 검색"></div>${f ? `<div class="info"><small>${why}</small><h1>${esc(f.d.name)}</h1><div><button class="yes" data-dish="${esc(f.d.name)}">이거 먹을래</button><button class="no" data-other>다른 거</button></div></div>` : ''}</div><div id="body">${tryBody()}</div>${FOOT}`;
+}
+
 /* ---------- 화면 ---------- */
 // 화면 이동은 브라우저 방문 기록에 쌓는다 (폰 뒤로 가기·화살표가 같이 움직이게)
 let cur = { v: 'home' };
@@ -203,6 +229,7 @@ const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고 채우
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
 const V = {
   home() {
+    if (TRY) return tryHome();
     const q = st.q.replace(/\s/g, '');
     let body;
     if (q) {
@@ -279,6 +306,8 @@ const V = {
 };
 const clean = s => String(s).replace(/^\s*\d+[.)]\s+/, '');
 function render() {
+  document.body.classList.toggle('try', TRY);
+  document.body.classList.toggle('dark', TRY && cur.v === 'home');
   $('#app').innerHTML = V[cur.v]();
   document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === cur.v));
 }
@@ -496,6 +525,7 @@ document.addEventListener('click', e => {
   else if (d.del) { const i = S.fridge.findIndex(f => f.n === d.del); if (i < 0) return; const [gone] = S.fridge.splice(i, 1); keep(); render(); toast(`${gone.n} 뺐어요`, () => { S.fridge.splice(i, 0, gone); keep(); render(); }); }
   else if (d.cat) { st[d.cat] = d.v; if (d.cat === 'now') st.limit = 20; else st.near = 10; render(); }
   else if ('morenear' in d) { st.near += 10; render(); }
+  else if ('other' in d) { st.pk = (st.pk || 0) + 1; const y = scrollY; render(); scrollTo(0, y); }
   else if ('spin' in d) openSpin();
   else if (d.spool) pickSpin('pool', d.spool);
   else if (d.scat) pickSpin('cat', d.scat);
@@ -541,6 +571,7 @@ document.addEventListener('submit', e => {
 document.addEventListener('input', e => {
   if (e.target.id !== 'q') return;
   st.q = e.target.value;
+  if (TRY) { $('.pick').classList.toggle('searching', !!st.q); $('#body').innerHTML = tryBody(); return; }
   // 입력칸은 그대로 두고 아래 결과만 바꾼다 (한글 조합이 끊기지 않게)
   const tmp = document.createElement('div'); tmp.innerHTML = V.home(); $('#body').replaceWith(tmp.querySelector('#body'));
 });
