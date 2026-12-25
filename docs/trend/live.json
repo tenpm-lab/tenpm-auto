@@ -1576,7 +1576,7 @@
   {
    "kw": "해군 부사관",
    "first": "11:01",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1632,7 +1632,7 @@
   {
    "kw": "개",
    "first": "11:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1690,7 +1690,7 @@
   {
    "kw": "수수료",
    "first": "11:31",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1718,7 +1718,7 @@
   {
    "kw": "탁구",
    "first": "11:31",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -1748,7 +1748,7 @@
   {
    "kw": "주거",
    "first": "11:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1776,7 +1776,7 @@
   {
    "kw": "세종경찰청",
    "first": "11:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -1804,7 +1804,7 @@
   {
    "kw": "차승원",
    "first": "12:01",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1832,7 +1832,7 @@
   {
    "kw": "마산해양신도시",
    "first": "12:01",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -1860,9 +1860,15 @@
   {
    "kw": "주일 미군",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
+    {
+     "t": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+     "u": "https://www.yna.co.kr/view/AKR20261225029800073",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0jr1ekh9n_nhsGLBBO5D9DO1pF3N_MMH6IPIjOh1Vtt8f6OXVMiojI4PzUPg"
+    },
     {
      "t": "美·日, 주일미군 분담금 57% 증액 사실상 합의…새 사령부 건설에만 1.9조원",
      "u": "https://www.koreadaily.com/article/20261223221827777",
@@ -1874,50 +1880,45 @@
      "u": "https://www.donga.com/news/Inter/article/all/20261223/135250919/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpi03evELmWMQKZqUyow2nuLdSKk8ruGFIlY0zQWTF_OBhA-KATjYvo_a083M"
-    },
-    {
-     "t": "주일미군 부담금 1.6조 엔대…美 3배 요구 속 큰 틀 합의",
-     "u": "https://www.g-enews.com/article/World/2026/12/20261224134414594e7e8286d56_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4SByZdc_JrWP2V3npluEbKWraqu0NrvPuBAu_8IKM2zAzpvKvYFfnAsCEXCQ"
     }
    ],
    "sec": "정치",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "안도 미키",
+   "first": "12:31",
+   "last": "12:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "김연아 1.29점 차로 꺾었던 日 피겨 스타, 미혼 출산한 딸이 벌써 13살...39세 안도 미키 근황 공개",
+     "u": "https://www.chosun.com/sports/sports_general/2026/12/24/MEYDKMBTGU3TEMTEGEZTEMJUMQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuwO70E1x4b124_k9EwFAFN2l7TY5MQ3IPovrr5TLtxLLG1RkviISjHRp575U"
+    },
+    {
+     "t": "'피겨 스타에서 엄마로' 안도 미키, 어느덧 39세…여전한 미모로 전한 근황",
+     "u": "https://www.newsis.com/view/NISX20261224_0003922257",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQDq_YgqOSiOhPxGXkd5-wzwQVKY5XoDuDUNLYG7UynWnO_7F0oX3ODIda-EY"
+    },
+    {
+     "t": "'김연아 라이벌의 현재' 미혼모 안도 미키, 어느덧 39세... 스페인 남자와 낳은 '엄마 판박이 딸' 화제 속 근황 공개",
+     "u": "https://www.mt.co.kr/sports/2026/12/24/2026122323103245291",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmWO5-YItJTkY6-Ov8pKKDTnDQcpD8gd5Mk3iM_bzMvXr3tGAkyzrZ7aodkr8"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ]
   }
  ],
  "why": {
-  "송혜교": {
-   "why": "데뷔 30주년 만에 핑계고 신인상을 받았대요.",
-   "topic": "송혜교 핑계고 신인상 수상",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/853497_441310_1538_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=853497",
-   "story": "배우 송혜교가 제4회 핑계고 시상식에서 신인상을 받았대요. 데뷔 30주년 만에 처음으로 받는 신인상이라 큰 화제가 되었어요. 수상 소감으로 공유에게 영광을 돌렸다고 해요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ94TYw_Mhws_F0-8OFZuVu0cMULdjzr2x34c6J4NvgCNujOOsoLt52_QIVQvI"
-  },
   "탄핵": {
    "why": "더불어민주당의 조희대 대법원장 탄핵 추진을 두고 여야가 공방을 벌였대요.",
    "topic": "조희대 대법원장 탄핵",
@@ -19378,196 +19379,6 @@
    "imgs": "연합뉴스",
    "imgu": "https://www.yna.co.kr/view/RPR20261224003900353"
   },
-  "마산해양신도시": {
-   "why": "창원시가 마산해양신도시 개발 전략을 새로 짠대요.",
-   "topic": "마산해양신도시 개발 재검토",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "coastal city development"
-   },
-   "img": "https://db.kookje.co.kr/news2000/photo/2026/1223/L20261223.22006007564i1.jpg?51",
-   "imgs": "국제신문",
-   "imgu": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007564",
-   "story": "창원시가 마산해양신도시 개발 전략을 새로 짠대요. 20년 넘게 표류해 온 사업의 개발 방향을 처음부터 다시 검토하고 있어요. 주변 관광자원과 연계한 개발 방안을 마련할 예정이래요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3828/9452346719_3b515e3878_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0bcc8bc1-6368-4e13-9fcf-35dae47679bf/thumb/?format=json",
-    "by": "Nicola since 1972",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/15216811@N06/9452346719"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY9GASUvy3OnYjmACeMCS50BV9wP85wJvdZ_SFbnE8z7Iqe3a9oyDDKijUwEA"
-  },
-  "해군 부사관": {
-   "why": "쌍둥이 자매가 나란히 해군 부사관으로 임관했대요.",
-   "topic": "쌍둥이 자매 해군 부사관 임관",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "naval military uniform"
-   },
-   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413510005201_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/PYH20261224135100052",
-   "story": "쌍둥이 자매가 나란히 해군 부사관으로 임관했어요. 24일 경남 창원시 진해구 해군교육사령부에서 제294기 부사관후보생 수료 및 임관식이 열렸어요. 총 124명의 신임 부사관이 9주간의 교육을 마치고 임관해 대한민국 바다를 지키는 임무에 나선대요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4071/4567195293_1be8181893_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ff48edf7-cbad-4e0e-b257-17ca27b00278/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4567195293"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0no5Hw25oIG6vGHFMxBcHPVrJY-7k2PL74Ep3ojVJYobo9kNkSTaIqpGE0"
-  },
-  "세종경찰청": {
-   "why": "세종시와 교육청, 경찰청이 학교안전 공동 대응체계를 구축하기로 했대요.",
-   "topic": "세종 학교안전 공동 대응체계 구축",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police station building"
-   },
-   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224165000053_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224165000053",
-   "story": "세종시와 교육청, 세종경찰청이 학교안전 공동 대응체계를 구축하기로 협약을 맺었어요. 세종시는 학교 주변 방범용 CCTV를 지능형으로 전환해 침입 감지 시 경찰청 등과 정보를 공유하기로 했어요. 이번 협약은 학교 안전 강화 방안의 후속 조치로 진행됐어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Former_Windsor_Police_Station_-_Building_2.jpg",
-    "s": "https://api.openverse.org/v1/images/56f255ae-2dff-485b-aab4-c7fff292dae3/thumb/?format=json",
-    "by": "Collywolly",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=98805980"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqIEhVOXwH98eevHccGVkm4exc-IvOlvKPa0bKzxBTrTiJgS-XpEBcpKRYE9o"
-  },
-  "개": {
-   "why": "통합 첫해 직원 격려 위한 소통 행사 개최",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "격려 소통 행사 개",
-   "n": 5,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/24/202612241709126095_0.jpg",
-   "imgs": "광주노컷",
-   "imgu": "https://gj.nocutnews.co.kr/news/6627045"
-  },
-  "차승원": {
-   "why": "고추장 없이 양념 20겹 입힌 요리를 선보였대요.",
-   "topic": "차승원 극한의 레이어드 요리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "korean food cooking"
-   },
-   "img": "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/24/6b2d0cf122c35d2cf90e0d07/thumbnail/6b2d0cf122c35d2cf90e0d07_upload_1798117210595.jpg",
-   "imgs": "대한민국 대표 공영미디어 KBS",
-   "imgu": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-   "story": "차승원이 고추장 없이 양념 20겹을 입힌 요리를 선보였대요. 방송에서 김설현의 연기를 극찬하며 최대 수혜자가 될 것이라고 말했어요. 또한 짜장 라면을 3년째 안 먹고 하루에 헬스를 두 번 한다고 밝혔어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2823/9933948566_744ba71fb6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a6634f23-828c-48ce-8791-e961d17c150e/thumb/?format=json",
-    "by": "KFoodaddict",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/61056459@N05/9933948566"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT10vbw-f2_mPgCjVRHMACoyx6VBcH4Lscdpo6nBd7xcy3dBY7AqBZedVg12aQ"
-  },
-  "주일 미군": {
-   "why": "미국과 일본이 주일미군 분담금을 57% 증액하는 것에 사실상 합의했대요.",
-   "topic": "주일미군 분담금 57% 증액 합의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military base contract signing"
-   },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/24/946198e4-0af4-4d10-875a-8ed13620c92c.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261223221827777",
-   "story": "미국과 일본이 내년부터 5년간 주일미군 주둔비를 현행보다 57.3% 늘어난 총 1조6600억엔으로 책정하는 데 사실상 합의했어요. 도널드 트럼프 미국 대통령의 인상 압박 속에 이뤄진 조치예요. 양국이 합의 사항을 조만간 발표할 예정이래요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3844/14794519100_e468e1ea67_b.jpg",
-    "s": "https://api.openverse.org/v1/images/eb6c44c3-a17a-4b09-b46c-ba4b53c6d9a2/thumb/?format=json",
-    "by": "afaloon",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/66150974@N07/14794519100"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHI2LNlgexkEwm4wuhaSlTj_Evz27w_4PwhCSVM8aI1kZojqrAstTl2A6XtAA"
-  },
-  "수수료": {
-   "why": "보험설계사 수수료를 4년에 나눠 준대요.",
-   "topic": "보험설계사 수수료 분할 지급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "insurance agent contract"
-   },
-   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/22/.cache/512/20261222500678.jpg?v=20261225113159",
-   "imgs": "브릿지경제",
-   "imgu": "https://www.viva100.com/article/20261222500858",
-   "story": "내년 1월 보험설계사 판매수수료 분급제가 시행돼요. 수수료 개편을 앞두고 보험사들은 영업통을 전진 배치하고 있어요. 금융당국은 세부 적용기준 안내를 위한 설명회를 열 예정이에요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4187/34632281685_9c3ef68275_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ce446097-7187-428b-a25f-ddf13e6e2921/thumb/?format=json",
-    "by": "Carol (vanhookc)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/97651299@N00/34632281685"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROwhrDMyPhJt2KgiEH1yS9JO7lA4NwrFG-EkrHZYjU6Jagu1yMdq3Y1942Q5U"
-  },
   "독도 방어훈련": {
    "why": "일본의 영유권 주장 나흘 뒤 우리 해군이 독도 방어훈련을 실시했대요.",
    "topic": "해군 독도 방어훈련 실시",
@@ -19598,6 +19409,35 @@
     "src": "https://www.rawpixel.com/image/8752644/photo-image-public-domain-ice-travel"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk8NsrXhWWez_GaclLH6j0XyldnIwFacMct3R-7t3MgJowf4SgvP1QvxBpoLE"
+  },
+  "해군 부사관": {
+   "why": "쌍둥이 자매가 나란히 해군 부사관으로 임관했대요.",
+   "topic": "쌍둥이 자매 해군 부사관 임관",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "naval military uniform"
+   },
+   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413510005201_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/PYH20261224135100052",
+   "story": "쌍둥이 자매가 나란히 해군 부사관으로 임관했어요. 24일 경남 창원시 진해구 해군교육사령부에서 제294기 부사관후보생 수료 및 임관식이 열렸어요. 총 124명의 신임 부사관이 9주간의 교육을 마치고 임관해 대한민국 바다를 지키는 임무에 나선대요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4071/4567195293_1be8181893_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ff48edf7-cbad-4e0e-b257-17ca27b00278/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4567195293"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0no5Hw25oIG6vGHFMxBcHPVrJY-7k2PL74Ep3ojVJYobo9kNkSTaIqpGE0"
   },
   "탁구": {
    "why": "94세에 세계 탁구 준우승을 하고 신혼생활을 즐기고 있대요.",
@@ -19630,6 +19470,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRELKTsybd2DnpMmLRHck93BLxMy-FphWvxyEc-tY66zzba1xXq3HtljYaLvVE"
   },
+  "마산해양신도시": {
+   "why": "창원시가 마산해양신도시 개발 전략을 새로 짠대요.",
+   "topic": "마산해양신도시 개발 재검토",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "coastal city development"
+   },
+   "img": "https://db.kookje.co.kr/news2000/photo/2026/1223/L20261223.22006007564i1.jpg?51",
+   "imgs": "국제신문",
+   "imgu": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22006007564",
+   "story": "창원시가 마산해양신도시 개발 전략을 새로 짠대요. 20년 넘게 표류해 온 사업의 개발 방향을 처음부터 다시 검토하고 있어요. 주변 관광자원과 연계한 개발 방안을 마련할 예정이래요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3828/9452346719_3b515e3878_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0bcc8bc1-6368-4e13-9fcf-35dae47679bf/thumb/?format=json",
+    "by": "Nicola since 1972",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/15216811@N06/9452346719"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY9GASUvy3OnYjmACeMCS50BV9wP85wJvdZ_SFbnE8z7Iqe3a9oyDDKijUwEA"
+  },
   "주거": {
    "why": "인천 광역주거복지센터 등이 주거복지 공로를 인정받아 국토부 장관표창을 수상했대요.",
    "topic": "인천 광역주거복지센터 장관표창",
@@ -19658,6 +19527,169 @@
     "lic": "CC BY-SA 4.0",
     "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
    }
+  },
+  "안도 미키": {
+   "why": "여전한 미모를 자랑하는 일본 피겨 스타 안도 미키의 근황이 공개됐대요.",
+   "topic": "안도 미키 39세 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "figure skater"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GUYTOMZVMI2TOYZTMVSDMMDBMU.jpg?auth=21c89fa121f7edd5d4fd734092be90b567b368a2dc888de36770cba391b679e4&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/sports_general/2026/12/24/MEYDKMBTGU3TEMTEGEZTEMJUMQ/",
+   "story": "일본의 전 피겨스케이팅 선수 안도 미키가 39번째 생일을 맞아 근황을 공개했어요. 소셜미디어를 통해 생일 기념 꽃다발과 13살이 된 딸과의 일상을 공유해 화제가 됐어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2166/2418440742_485305205c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/032f4b29-9e3f-4e13-9bf4-42b41b15e954/thumb/?format=json",
+    "by": "isla_yelo",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/25497080@N06/2418440742"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuwO70E1x4b124_k9EwFAFN2l7TY5MQ3IPovrr5TLtxLLG1RkviISjHRp575U"
+  },
+  "차승원": {
+   "why": "고추장 없이 양념 20겹 입힌 요리를 선보였대요.",
+   "topic": "차승원 극한의 레이어드 요리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean food cooking"
+   },
+   "img": "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/24/6b2d0cf122c35d2cf90e0d07/thumbnail/6b2d0cf122c35d2cf90e0d07_upload_1798117210595.jpg",
+   "imgs": "대한민국 대표 공영미디어 KBS",
+   "imgu": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
+   "story": "차승원이 고추장 없이 양념 20겹을 입힌 요리를 선보였대요. 방송에서 김설현의 연기를 극찬하며 최대 수혜자가 될 것이라고 말했어요. 또한 짜장 라면을 3년째 안 먹고 하루에 헬스를 두 번 한다고 밝혔어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2823/9933948566_744ba71fb6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a6634f23-828c-48ce-8791-e961d17c150e/thumb/?format=json",
+    "by": "KFoodaddict",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/61056459@N05/9933948566"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT10vbw-f2_mPgCjVRHMACoyx6VBcH4Lscdpo6nBd7xcy3dBY7AqBZedVg12aQ"
+  },
+  "세종경찰청": {
+   "why": "세종시와 교육청, 경찰청이 학교안전 공동 대응체계를 구축하기로 했대요.",
+   "topic": "세종 학교안전 공동 대응체계 구축",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police station building"
+   },
+   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224165000053_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224165000053",
+   "story": "세종시와 교육청, 세종경찰청이 학교안전 공동 대응체계를 구축하기로 협약을 맺었어요. 세종시는 학교 주변 방범용 CCTV를 지능형으로 전환해 침입 감지 시 경찰청 등과 정보를 공유하기로 했어요. 이번 협약은 학교 안전 강화 방안의 후속 조치로 진행됐어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Former_Windsor_Police_Station_-_Building_2.jpg",
+    "s": "https://api.openverse.org/v1/images/56f255ae-2dff-485b-aab4-c7fff292dae3/thumb/?format=json",
+    "by": "Collywolly",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=98805980"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqIEhVOXwH98eevHccGVkm4exc-IvOlvKPa0bKzxBTrTiJgS-XpEBcpKRYE9o"
+  },
+  "수수료": {
+   "why": "보험설계사 수수료를 4년에 나눠 준대요.",
+   "topic": "보험설계사 수수료 분할 지급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "insurance agent contract"
+   },
+   "img": "https://stqnq5ux4599.edge.naverncp.com/data2//content/image/2026/12/22/.cache/512/20261222500678.jpg?v=20261225113159",
+   "imgs": "브릿지경제",
+   "imgu": "https://www.viva100.com/article/20261222500858",
+   "story": "내년 1월 보험설계사 판매수수료 분급제가 시행돼요. 수수료 개편을 앞두고 보험사들은 영업통을 전진 배치하고 있어요. 금융당국은 세부 적용기준 안내를 위한 설명회를 열 예정이에요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4187/34632281685_9c3ef68275_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ce446097-7187-428b-a25f-ddf13e6e2921/thumb/?format=json",
+    "by": "Carol (vanhookc)",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/97651299@N00/34632281685"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROwhrDMyPhJt2KgiEH1yS9JO7lA4NwrFG-EkrHZYjU6Jagu1yMdq3Y1942Q5U"
+  },
+  "개": {
+   "why": "통합 첫해 직원 격려 위한 소통 행사 개최",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "격려 소통 행사 개",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/24/202612241709126095_0.jpg",
+   "imgs": "광주노컷",
+   "imgu": "https://gj.nocutnews.co.kr/news/6627045"
+  },
+  "주일 미군": {
+   "why": "미국과 일본이 주일미군 분담금을 57% 증액하는 것에 사실상 합의했대요.",
+   "topic": "주일미군 분담금 57% 증액 합의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military base contract signing"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/24/946198e4-0af4-4d10-875a-8ed13620c92c.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20261223221827777",
+   "story": "미국과 일본이 내년부터 5년간 주일미군 주둔비를 현행보다 57.3% 늘어난 총 1조6600억엔으로 책정하는 데 사실상 합의했어요. 도널드 트럼프 미국 대통령의 인상 압박 속에 이뤄진 조치예요. 양국이 합의 사항을 조만간 발표할 예정이래요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3844/14794519100_e468e1ea67_b.jpg",
+    "s": "https://api.openverse.org/v1/images/eb6c44c3-a17a-4b09-b46c-ba4b53c6d9a2/thumb/?format=json",
+    "by": "afaloon",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/66150974@N07/14794519100"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHI2LNlgexkEwm4wuhaSlTj_Evz27w_4PwhCSVM8aI1kZojqrAstTl2A6XtAA"
   }
  },
  "recent": [
@@ -19765,32 +19797,6 @@
    ],
    "at": "2026-12-23 08:01",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "주한 미군",
-   "news": [
-    {
-     "t": "트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자”",
-     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/22/KN6XY2VIFNHYTKQQTJVY2IFTBQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq22eGP-1f9OC3MGiOqt-S4nzIgXdIRBTFnMcAfCndGSwj8mHM10WJ1OJg2p0"
-    },
-    {
-     "t": "靑, 트럼프 주한미군 철수 언급 “돈 문제 얘기 과정서 나온 것”",
-     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261222.99099007176",
-     "s": "국제신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc8YmWwmYgQg3pRdhyTY0LfdWInpIcuh82MLINKKhltGx-UoMewVQhyPyaDoc"
-    },
-    {
-     "t": "한·미 정상회담 - 사진 | 멀티미디어",
-     "u": "https://www.korea.kr/news/policyPhotoView.do?bbsKey=74895",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRoAoxnEi-BJhd2rAwiDgdSBQy3Exq8Tv9GmG6nUzS_BFDa3Q5-JUFF1Wsd2A"
-    }
-   ],
-   "at": "2026-12-22 12:16",
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -20190,35 +20196,6 @@
    "at": "2026-12-24 15:31",
    "sec": "경제",
    "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "새벽배송",
-   "news": [
-    {
-     "t": "[사설] 기사도 소비자도 싫다는 새벽 배송 규제, 민노총 때문인가",
-     "u": "https://www.chosun.com/opinion/editorial/2026/12/22/CYL2ZT46ZZCQZIACSN7PH6A4MU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQieOwDlhZe2QUehUH-AtM4N4bvu0WbgN4rdspJvi4eGiwKI04OJepJ5T3J-Ck"
-    },
-    {
-     "t": "국힘, 정부 '연속 야간근무 제한' 추진에 \"국민 생계 뒷전\"",
-     "u": "https://www.yna.co.kr/view/AKR20261221115300001",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy3pXH9ubjzUscxyy92tqZObRkwqCab8jIqZv2hgtDn7XTDf8eA42pRaNwSwk"
-    },
-    {
-     "t": "이언주 “배송기사는 새벽배송 원하는데 정부가 규제…‘건강에 이롭다’ 강변 말라”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261220/135232185/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZZjjim_eOR236d5MInEuxpSwejOhzKsZDh33sxl7VJ9tCAWIg1oJYV9E4Mec"
-    }
-   ],
-   "at": "2026-12-22 12:16",
-   "sec": "정치",
-   "sec2": [
-    "경제",
     "사회"
    ]
   },
@@ -29906,7 +29883,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyaPAZASI4XhmGx-kb_8Vpo5cNwq39-k8jp_7VwyMfORpVzBP9fRzFjxFwNKM"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29958,7 +29935,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKNRK_cO2hAPPnrAF5yAf-lD9scwui_kCOogQc7A5gulFWRr_thtYHi3sdR3I"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30012,7 +29989,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0bM1ZuEVyzlgq2hxp3Fa8njQq5K8-vHo3ZqP2FO05WwT4ZLtPq_3B6CHoXIg"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30038,7 +30015,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJtrOxcQaGxLZvRjYYQi_IYS_Q6IhK36wdkAlLX-G07nv1IQBKgrst2zn6c6Y"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "스포츠",
    "sec2": [
     "생활"
@@ -30066,7 +30043,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3uXb00j10vbPUb-P7qZZOZwVrZrXiYumCebGcfR4sWE4rVTk8Js_RtLf1dg4"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30092,7 +30069,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUS1rFwEvVyEy6hOme1u5hUbATJU8vK0c0DFT7RI0pw4vX_3qamAlndHaGVUk"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30118,7 +30095,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzAJolrsRS_E_PjjGWRgeqF2E5IQCwGMYA_svlaMs5-rMJ8EAPine7L-Ytdw"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "생활",
    "sec2": []
   },
@@ -30144,7 +30121,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD76o7HDCJllLH_ecJim7Slv6JzNOlzGDxt5lWdKQkJrAY-NC4zB9hOL3w46I"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30152,6 +30129,12 @@
    "kw": "주일 미군",
    "news": [
     {
+     "t": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+     "u": "https://www.yna.co.kr/view/AKR20261225029800073",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0jr1ekh9n_nhsGLBBO5D9DO1pF3N_MMH6IPIjOh1Vtt8f6OXVMiojI4PzUPg"
+    },
+    {
      "t": "美·日, 주일미군 분담금 57% 증액 사실상 합의…새 사령부 건설에만 1.9조원",
      "u": "https://www.koreadaily.com/article/20261223221827777",
      "s": "미주중앙일보",
@@ -30162,32 +30145,90 @@
      "u": "https://www.donga.com/news/Inter/article/all/20261223/135250919/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpi03evELmWMQKZqUyow2nuLdSKk8ruGFIlY0zQWTF_OBhA-KATjYvo_a083M"
-    },
-    {
-     "t": "주일미군 부담금 1.6조 엔대…美 3배 요구 속 큰 틀 합의",
-     "u": "https://www.g-enews.com/article/World/2026/12/20261224134414594e7e8286d56_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4SByZdc_JrWP2V3npluEbKWraqu0NrvPuBAu_8IKM2zAzpvKvYFfnAsCEXCQ"
     }
    ],
-   "at": "2026-12-25 12:16",
+   "at": "2026-12-25 12:31",
    "sec": "정치",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "안도 미키",
+   "news": [
+    {
+     "t": "김연아 1.29점 차로 꺾었던 日 피겨 스타, 미혼 출산한 딸이 벌써 13살...39세 안도 미키 근황 공개",
+     "u": "https://www.chosun.com/sports/sports_general/2026/12/24/MEYDKMBTGU3TEMTEGEZTEMJUMQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuwO70E1x4b124_k9EwFAFN2l7TY5MQ3IPovrr5TLtxLLG1RkviISjHRp575U"
+    },
+    {
+     "t": "'피겨 스타에서 엄마로' 안도 미키, 어느덧 39세…여전한 미모로 전한 근황",
+     "u": "https://www.newsis.com/view/NISX20261224_0003922257",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQDq_YgqOSiOhPxGXkd5-wzwQVKY5XoDuDUNLYG7UynWnO_7F0oX3ODIda-EY"
+    },
+    {
+     "t": "'김연아 라이벌의 현재' 미혼모 안도 미키, 어느덧 39세... 스페인 남자와 낳은 '엄마 판박이 딸' 화제 속 근황 공개",
+     "u": "https://www.mt.co.kr/sports/2026/12/24/2026122323103245291",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmWO5-YItJTkY6-Ov8pKKDTnDQcpD8gd5Mk3iM_bzMvXr3tGAkyzrZ7aodkr8"
+    }
+   ],
+   "at": "2026-12-25 12:31",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-25 12:16",
+ "updated": "2026-12-25 12:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "안도 미키",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "김연아 1.29점 차로 꺾었던 日 피겨 스타, 미혼 출산한 딸이 벌써 13살...39세 안도 미키 근황 공개",
+     "u": "https://www.chosun.com/sports/sports_general/2026/12/24/MEYDKMBTGU3TEMTEGEZTEMJUMQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTuwO70E1x4b124_k9EwFAFN2l7TY5MQ3IPovrr5TLtxLLG1RkviISjHRp575U"
+    },
+    {
+     "t": "'피겨 스타에서 엄마로' 안도 미키, 어느덧 39세…여전한 미모로 전한 근황",
+     "u": "https://www.newsis.com/view/NISX20261224_0003922257",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQDq_YgqOSiOhPxGXkd5-wzwQVKY5XoDuDUNLYG7UynWnO_7F0oX3ODIda-EY"
+    },
+    {
+     "t": "'김연아 라이벌의 현재' 미혼모 안도 미키, 어느덧 39세... 스페인 남자와 낳은 '엄마 판박이 딸' 화제 속 근황 공개",
+     "u": "https://www.mt.co.kr/sports/2026/12/24/2026122323103245291",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmWO5-YItJTkY6-Ov8pKKDTnDQcpD8gd5Mk3iM_bzMvXr3tGAkyzrZ7aodkr8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ]
+  },
+  {
    "kw": "주일 미군",
    "traffic": "100+",
    "news": [
+    {
+     "t": "美日, 5년간 주일미군 분담금 1조6천600억엔 합의…57% 증가",
+     "u": "https://www.yna.co.kr/view/AKR20261225029800073",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0jr1ekh9n_nhsGLBBO5D9DO1pF3N_MMH6IPIjOh1Vtt8f6OXVMiojI4PzUPg"
+    },
     {
      "t": "美·日, 주일미군 분담금 57% 증액 사실상 합의…새 사령부 건설에만 1.9조원",
      "u": "https://www.koreadaily.com/article/20261223221827777",
@@ -30199,16 +30240,10 @@
      "u": "https://www.donga.com/news/Inter/article/all/20261223/135250919/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpi03evELmWMQKZqUyow2nuLdSKk8ruGFIlY0zQWTF_OBhA-KATjYvo_a083M"
-    },
-    {
-     "t": "주일미군 부담금 1.6조 엔대…美 3배 요구 속 큰 틀 합의",
-     "u": "https://www.g-enews.com/article/World/2026/12/20261224134414594e7e8286d56_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4SByZdc_JrWP2V3npluEbKWraqu0NrvPuBAu_8IKM2zAzpvKvYFfnAsCEXCQ"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "경제"
@@ -30321,8 +30356,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUS1rFwEvVyEy6hOme1u5hUbATJU8vK0c0DFT7RI0pw4vX_3qamAlndHaGVUk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30350,7 +30385,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -30378,7 +30413,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": [
     "생활"
@@ -30408,13 +30443,13 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "독도 방어훈련",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "日 영유권 주장 나흘 뒤 우리 해군 ‘독도 방어훈련’ 실시…李정부 4번째",
@@ -30436,38 +30471,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "이규한",
-   "traffic": "",
-   "news": [
-    {
-     "t": "이규한 “난 루틴 정확한 사람”…솔비와 극과 극 아침",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRedxP2S5l4F_ipHgXryQHSJMWQLt3P7Q525u1WqPIM8EgSpnTHplz6paE_Jc8"
-    },
-    {
-     "t": "46세 이규한♥42세 솔비, 결혼 전부터 양가 2세 압박… “벌써 기도 들어가셔”",
-     "u": "https://www.sedaily.com/article/20130846",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDc36Z6spUvEALIP2IrZF9vSNek_eMP1dZKspdLm8Q2f945RTov-4_AVS5l9s"
-    },
-    {
-     "t": "'끼리끼리2' 솔비·이규한, 양가 어머니와 이시가키 여행 시작",
-     "u": "https://enter.etoday.co.kr/news/view/307140",
-     "s": "비즈엔터",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQncjafhkt4LtUahZsGdSKptRMzraVHf-j6mg86cBkEbMwzNGcgftUPrMMRMMA"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "연예"
+   "sec": "정치"
   }
  ]
 }
