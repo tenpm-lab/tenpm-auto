@@ -21,5 +21,15 @@ print("graph.facebook.com IG 계정:", r.get("username") or r.get("error"))
 ok |= r.get("username") == "ttudung.official"
 r = get("https://graph.facebook.com/v21.0/17841444223934956/content_publishing_limit", fields="quota_usage,config")
 print("게시 한도:", r.get("data") or r.get("error"))
+# 게시물별 숫자 (12/26 사장님 "올린 두개는 아예 조회수 0")
+G = "https://graph.instagram.com/v21.0"
+m = get(G + "/me", fields="account_type,followers_count,follows_count,media_count")
+print("계정:", {k: v for k, v in m.items() if k != "id"})
+r = get(G + "/me/media", fields="id,timestamp,media_type,media_product_type,like_count,comments_count,permalink", limit=15)
+print("게시물 목록:", r.get("error") or len(r.get("data", [])))
+for x in r.get("data", []):
+    i = get(G + f"/{x['id']}/insights", metric="views,reach")
+    nums = i.get("error") or {d["name"]: d["values"][0]["value"] for d in i.get("data", [])}
+    print(x["timestamp"][:16], x["media_type"], x.get("media_product_type"), "좋아요", x.get("like_count"), "댓글", x.get("comments_count"), nums, x.get("permalink"))
 print("✅ 뚜둥 인스타 토큰 정상" if ok else "❌ 토큰 확인 실패")
 raise SystemExit(0 if ok else 1)
