@@ -2950,12 +2950,12 @@
   {
    "kw": "가요대전 라인업",
    "first": "18:47",
-   "last": "20:16",
+   "last": "20:32",
    "best": 1,
    "news": [
     {
-     "t": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 1부",
-     "u": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611",
+     "t": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 2부",
+     "u": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641624",
      "s": "programs.sbs.co.kr",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyTJ850g_G31kO2j7wHFJ3rH_JzvjlrSZYzy4H6J2Hlv3VrzgQpKCWAFOZrdc"
     },
@@ -2978,7 +2978,7 @@
   {
    "kw": "불",
    "first": "18:47",
-   "last": "20:16",
+   "last": "20:32",
    "best": 2,
    "news": [
     {
@@ -2994,10 +2994,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReZiA6-6qUT2g5ie2ZEAzSh3eabLzXYql4YGI740KnWCg2UBvpZwMX5IcyisI"
     },
     {
-     "t": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련(종합2보)",
-     "u": "https://www.yna.co.kr/view/AKR20261225050452004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7wumoxix8X72Myz2q-hKAZVGGtq87igZIacr0aQlm7WP8gg6YM1UDbv4JQQ"
+     "t": "송파구 다세대 화재 7명 부상…필로티 주차장서 발화 추정",
+     "u": "https://www.donga.com/news/Society/article/all/20261225/135267516/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTZj0KhywOG1DErJ9MamgoP0k83c9_KEOY3fN1JZcaYLwOxy00og3_TMno1ig"
     }
    ],
    "sec": "사회",
@@ -3006,7 +3006,7 @@
   {
    "kw": "제이크 폴",
    "first": "19:01",
-   "last": "20:16",
+   "last": "20:32",
    "best": 1,
    "news": [
     {
@@ -3034,7 +3034,7 @@
   {
    "kw": "채소",
    "first": "19:16",
-   "last": "20:16",
+   "last": "20:32",
    "best": 1,
    "news": [
     {
@@ -3120,7 +3120,7 @@
   {
    "kw": "민생회복 소비쿠폰",
    "first": "20:01",
-   "last": "20:16",
+   "last": "20:32",
    "best": 1,
    "news": [
     {
@@ -3150,7 +3150,7 @@
   {
    "kw": "더불어민주당",
    "first": "20:01",
-   "last": "20:16",
+   "last": "20:32",
    "best": 4,
    "news": [
     {
@@ -3178,7 +3178,7 @@
   {
    "kw": "무안군",
    "first": "20:16",
-   "last": "20:16",
+   "last": "20:32",
    "best": 1,
    "news": [
     {
@@ -3206,7 +3206,7 @@
   {
    "kw": "제주공항",
    "first": "20:16",
-   "last": "20:16",
+   "last": "20:32",
    "best": 6,
    "news": [
     {
@@ -20752,63 +20752,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReZiA6-6qUT2g5ie2ZEAzSh3eabLzXYql4YGI740KnWCg2UBvpZwMX5IcyisI"
   },
-  "불": {
-   "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
-   "topic": "군산 아파트 화재 부상",
+  "제이크 폴": {
+   "why": "유튜버 제이크 폴이 1년 만의 복귀전에서 턱을 맞고 KO패를 당했대요.",
+   "topic": "제이크 폴 복귀전 KO패",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "apartment building fire"
+    "q": "boxing match knockout"
    },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222001100055_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222001100055",
-   "story": "성탄절에 서울 송파구 삼전동 다세대주택에서 불이 났대요. 소방 당국이 대응 1단계를 발령하고 주민들을 구조했어요. 이 화재로 부상자가 발생해 병원으로 이송되었어요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266264.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261225/135266245/1",
+   "story": "유튜버 출신 복서 제이크 폴이 1년 만의 복귀전에서 세드릭 둠베에게 6라운드 KO패를 당했어요. 지면 은퇴하겠다던 약속과 관련해 경기 직후 입장이 엇갈리며 주목받고 있어요. 앞으로 은퇴 선언을 실제로 이행할지 관심이 쏠리고 있어요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA3NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3dqcTV0YS5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/93bd9dee-7cd2-40f6-b113-4150de256496/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/3290189/free-photo-image-poland-castle-ruin-graffiti"
+    "u": "https://live.staticflickr.com/1/2192587_b1e726bd58_b.jpg",
+    "s": "https://api.openverse.org/v1/images/16451548-d524-4c56-8b00-dd6b273e1529/thumb/?format=json",
+    "by": "moron noodle",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/29105233@N00/2192587"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyryPo7KDmQkKcgEdU7l8kVjyqPbywdS5DCj3mwTHJd7h23fnPVhN2U6GHWU8"
-  },
-  "무안군": {
-   "why": "무안군이 토지행정 종합평가에서 대상을 수상했대요.",
-   "topic": "무안군 토지행정 대상",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "government office building"
-   },
-   "img": "https://cdn.greened.kr/news/photo/202612/358557_411249_1335.jpg",
-   "imgs": "녹색경제신문",
-   "imgu": "https://www.greened.kr/news/articleView.html?idxno=358557",
-   "story": "무안군이 2026년 토지행정 종합평가에서 대상을 받았대요. 지난해 최우수상에 이어 올해 대상을 차지하며 우수기관 선정 기록이 13회가 되었어요. 토지 경계 관리와 공간정보 구축 등에서 성과를 인정받았답니다.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
-    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
-    "by": "掬茶",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9ed9hf-C_g3opXCeZgDdsyyN5QBTWdFz9W95F4o-HhgZugrR4T5hfC4LD-K8"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmlEZNUKSaSOWmqCmT2NE1xaKQST8Ctyy8fELICwmILFlj2i5OxXfr-4hOhdQ"
   },
   "민생회복 소비쿠폰": {
    "why": "울산 동구와 보성군 등이 정부 평가에서 우수한 성적을 거둬 특별교부세 등 재정 인센티브를 확보했대요.",
@@ -20841,6 +20812,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_brjz7sEJ2byKMYmZgyQP-H0x88nDnq0zdHPMCTVXR6vw5UceBe4J0b08jtI"
   },
+  "가요대전 라인업": {
+   "why": "아이브와 보이넥스트도어 등 화려한 출연진이 공개됐대요.",
+   "topic": "SBS 가요대전 라인업",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "music festival stage"
+   },
+   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503430001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
+   "story": "SBS 2026 가요대전에서 화려한 출연진과 무대가 공개됐대요. 아이브와 보이넥스트도어 등 인기 그룹이 크리스마스 이브를 꽉 채웠어요. 아이브는 산타 같은 의상과 다채로운 무대를 선보였어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/Boston_Calling_Music_Festival_stage_in_2014.jpg",
+    "s": "https://api.openverse.org/v1/images/f00a279e-4aef-4630-b663-3031c976c359/thumb/?format=json",
+    "by": "Kenneth C. Zirkel",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=120296123"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCmyvrVewnG9OofzqdF3x-qlq0rJIK6yp12oV231Kd4OSmqxbR_uGjnYtbqU4"
+  },
   "제주공항": {
    "why": "악천후로 인해 제주공항 항공기들이 결항 및 지연되었대요.",
    "topic": "제주공항 악천후 결항",
@@ -20870,35 +20870,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV8unZuyZUUzez-wsW49Ab2wmhNsGb_UIiDc88bYBPSwfuVsAXV1z7bBkVB8Q"
   },
-  "제이크 폴": {
-   "why": "유튜버 제이크 폴이 1년 만의 복귀전에서 턱을 맞고 KO패를 당했대요.",
-   "topic": "제이크 폴 복귀전 KO패",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "boxing match knockout"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266264.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261225/135266245/1",
-   "story": "유튜버 출신 복서 제이크 폴이 1년 만의 복귀전에서 세드릭 둠베에게 6라운드 KO패를 당했어요. 지면 은퇴하겠다던 약속과 관련해 경기 직후 입장이 엇갈리며 주목받고 있어요. 앞으로 은퇴 선언을 실제로 이행할지 관심이 쏠리고 있어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1/2192587_b1e726bd58_b.jpg",
-    "s": "https://api.openverse.org/v1/images/16451548-d524-4c56-8b00-dd6b273e1529/thumb/?format=json",
-    "by": "moron noodle",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/29105233@N00/2192587"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmlEZNUKSaSOWmqCmT2NE1xaKQST8Ctyy8fELICwmILFlj2i5OxXfr-4hOhdQ"
-  },
   "더불어민주당": {
    "why": "성찰론 속에서 잇단 설화가 이어지며 집중심리 여론전의 고삐를 죄고 있대요.",
    "topic": "더불어민주당 성찰론 속 설화",
@@ -20927,6 +20898,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=35223301"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe4wh7QVGGbEoYim_3meVsdbc4zsk8I1Gs30ftNu_KrRtTpCGd7XY4onXUDIw"
+  },
+  "무안군": {
+   "why": "무안군이 토지행정 종합평가에서 대상을 수상했대요.",
+   "topic": "무안군 토지행정 대상",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "government office building"
+   },
+   "img": "https://cdn.greened.kr/news/photo/202612/358557_411249_1335.jpg",
+   "imgs": "녹색경제신문",
+   "imgu": "https://www.greened.kr/news/articleView.html?idxno=358557",
+   "story": "무안군이 2026년 토지행정 종합평가에서 대상을 받았대요. 지난해 최우수상에 이어 올해 대상을 차지하며 우수기관 선정 기록이 13회가 되었어요. 토지 경계 관리와 공간정보 구축 등에서 성과를 인정받았답니다.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/67/Akita_Prefectural_Government_Office_building_No.1_20180520n.jpg",
+    "s": "https://api.openverse.org/v1/images/099dc245-4c38-4cc6-8c7d-c95209fdf2c2/thumb/?format=json",
+    "by": "掬茶",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9ed9hf-C_g3opXCeZgDdsyyN5QBTWdFz9W95F4o-HhgZugrR4T5hfC4LD-K8"
   },
   "채소": {
    "why": "채소를 많이 먹으면 혈압이 낮아질 수 있는 이유를 찾았대요.",
@@ -20959,34 +20959,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyBLrR-jKW-vgv0Z9niimcDCB_IGirox5nIgmKbpcOmh7V4miwZhywtOIUeug"
   },
-  "가요대전 라인업": {
-   "why": "아이브와 보이넥스트도어 등 화려한 출연진이 공개됐대요.",
-   "topic": "SBS 가요대전 라인업",
+  "불": {
+   "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
+   "topic": "군산 아파트 화재 부상",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "music festival stage"
+    "q": "apartment building fire"
    },
-   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/12/25/PYH2026122503430001300_P4.jpg",
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222001100055_02_i_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
-   "story": "SBS 2026 가요대전에서 화려한 출연진과 무대가 공개됐대요. 아이브와 보이넥스트도어 등 인기 그룹이 크리스마스 이브를 꽉 채웠어요. 아이브는 산타 같은 의상과 다채로운 무대를 선보였어요.",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222001100055",
+   "story": "성탄절에 서울 송파구 삼전동 다세대주택에서 불이 났대요. 소방 당국이 대응 1단계를 발령하고 주민들을 구조했어요. 이 화재로 부상자가 발생해 병원으로 이송되었어요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/Boston_Calling_Music_Festival_stage_in_2014.jpg",
-    "s": "https://api.openverse.org/v1/images/f00a279e-4aef-4630-b663-3031c976c359/thumb/?format=json",
-    "by": "Kenneth C. Zirkel",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=120296123"
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA3NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3dqcTV0YS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/93bd9dee-7cd2-40f6-b113-4150de256496/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/3290189/free-photo-image-poland-castle-ruin-graffiti"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCmyvrVewnG9OofzqdF3x-qlq0rJIK6yp12oV231Kd4OSmqxbR_uGjnYtbqU4"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyryPo7KDmQkKcgEdU7l8kVjyqPbywdS5DCj3mwTHJd7h23fnPVhN2U6GHWU8"
   }
  },
  "recent": [
@@ -22820,13 +22820,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReZiA6-6qUT2g5ie2ZEAzSh3eabLzXYql4YGI740KnWCg2UBvpZwMX5IcyisI"
     },
     {
-     "t": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련(종합2보)",
-     "u": "https://www.yna.co.kr/view/AKR20261225050452004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7wumoxix8X72Myz2q-hKAZVGGtq87igZIacr0aQlm7WP8gg6YM1UDbv4JQQ"
+     "t": "송파구 다세대 화재 7명 부상…필로티 주차장서 발화 추정",
+     "u": "https://www.donga.com/news/Society/article/all/20261225/135267516/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTZj0KhywOG1DErJ9MamgoP0k83c9_KEOY3fN1JZcaYLwOxy00og3_TMno1ig"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "사회",
    "sec2": []
   },
@@ -30997,8 +30997,8 @@
    "kw": "가요대전 라인업",
    "news": [
     {
-     "t": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 1부",
-     "u": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611",
+     "t": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 2부",
+     "u": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641624",
      "s": "programs.sbs.co.kr",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyTJ850g_G31kO2j7wHFJ3rH_JzvjlrSZYzy4H6J2Hlv3VrzgQpKCWAFOZrdc"
     },
@@ -31015,7 +31015,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjWuexOCpzJ9p1SNuqyoo5XnmXjXLtfu7vEKxqpAF_MKLgehDSdBXAY1C3pvo"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "연예",
    "sec2": []
   },
@@ -31041,7 +31041,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFHbOAe_F7rR7wgYZcZDu-_dBtpxmyicbRwAQK6h56BnaqspDewDPDJT7WuJ8"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31067,7 +31067,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR9tOnJvyqDSm2QslKofEGSyGpsPTVIZT0dmQiq0GuPchEbSVEe2V9598B5HQ"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31147,7 +31147,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjJ5j8GZoNAlS6Ha7zoSDsgpt0vAuB0YZbsMIZdhi_fz1ej75VlEcv-eWiq8g"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31175,7 +31175,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLC7-SQfrCtlgPLCX83NSIhQaK5RT-NxrwdXTpIHMLhjZR9TdSmB-hfsxzN_Y"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "정치",
    "sec2": []
   },
@@ -31201,7 +31201,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeWVBHQaqbk9uP8FnoxWjZwnEjZOOo_No-9CMNYkhPaGXnMhWZKQ6dGZxdhyY"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "사회",
    "sec2": []
   },
@@ -31227,13 +31227,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc9GhEHLvlGISubIG8_iAJ2Xxk-I4u8lr0NXM4PxjUuD5C1NvUDketsmiizzY"
     }
    ],
-   "at": "2026-12-25 20:16",
+   "at": "2026-12-25 20:32",
    "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-25 20:16",
+ "updated": "2026-12-25 20:32",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31241,7 +31241,7 @@
  "items": [
   {
    "kw": "무안군",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "지적재조사·공간정보 관리 성과 인정···무안군, 토지행정 '최우수' 평가",
@@ -31262,7 +31262,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeWVBHQaqbk9uP8FnoxWjZwnEjZOOo_No-9CMNYkhPaGXnMhWZKQ6dGZxdhyY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -31290,8 +31290,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjJ5j8GZoNAlS6Ha7zoSDsgpt0vAuB0YZbsMIZdhi_fz1ej75VlEcv-eWiq8g"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31320,8 +31320,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR9tOnJvyqDSm2QslKofEGSyGpsPTVIZT0dmQiq0GuPchEbSVEe2V9598B5HQ"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31350,8 +31350,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLC7-SQfrCtlgPLCX83NSIhQaK5RT-NxrwdXTpIHMLhjZR9TdSmB-hfsxzN_Y"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -31378,8 +31378,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFHbOAe_F7rR7wgYZcZDu-_dBtpxmyicbRwAQK6h56BnaqspDewDPDJT7WuJ8"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31406,7 +31406,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc9GhEHLvlGISubIG8_iAJ2Xxk-I4u8lr0NXM4PxjUuD5C1NvUDketsmiizzY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -31416,8 +31416,8 @@
    "traffic": "500+",
    "news": [
     {
-     "t": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 1부",
-     "u": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641611",
+     "t": "2026 SBS 가요대전 30th 2회 다시보기 : 2026 SBS 가요대전 30주년 DAY2 2부",
+     "u": "https://programs.sbs.co.kr/enter/2026sbsgayo/vod/90854/22000641624",
      "s": "programs.sbs.co.kr",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyTJ850g_G31kO2j7wHFJ3rH_JzvjlrSZYzy4H6J2Hlv3VrzgQpKCWAFOZrdc"
     },
@@ -31441,7 +31441,7 @@
   },
   {
    "kw": "불",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "한준호 행안장관, 송파구 다세대주택 화재에 총력 대응 주문",
@@ -31456,13 +31456,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReZiA6-6qUT2g5ie2ZEAzSh3eabLzXYql4YGI740KnWCg2UBvpZwMX5IcyisI"
     },
     {
-     "t": "송파구 빌라 화재로 7명 부상…이재민 숙소 마련(종합2보)",
-     "u": "https://www.yna.co.kr/view/AKR20261225050452004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP7wumoxix8X72Myz2q-hKAZVGGtq87igZIacr0aQlm7WP8gg6YM1UDbv4JQQ"
+     "t": "송파구 다세대 화재 7명 부상…필로티 주차장서 발화 추정",
+     "u": "https://www.donga.com/news/Society/article/all/20261225/135267516/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTZj0KhywOG1DErJ9MamgoP0k83c9_KEOY3fN1JZcaYLwOxy00og3_TMno1ig"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -31490,8 +31490,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTS9-a6X0u7MKgVixfRv4HRkuZu_cFcA0cJLMI7bptE8pPpXeQFKd0fOZdmuUg"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -31518,8 +31518,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgRXr6QTDYWWrBelYXdXRlho5Crn8ASxPlgv6_3c3KNTG5mK7fDFHcnHjm0bg"
     }
    ],
-   "mark": "down",
-   "d": -8,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   }
