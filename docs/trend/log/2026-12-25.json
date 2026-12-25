@@ -890,7 +890,7 @@
 "kw": "김민",
 "best": 1,
 "first": "14:01",
-"last": "15:16",
+"last": "15:31",
 "sec": "연예",
 "why": "양궁 선수 김우진과 배우 김민 등 12명이 올해 제야의 종을 울린대요.",
 "ev": "",
@@ -904,16 +904,16 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQITkF6VtnhJaTi6ingwnFXnJlb5NPH2whsy5pha2-SpvvLslnYhgnvrSWf484"
 },
 {
-"t": "제야의 종 타종 행사에 배우 김민·사패산 시민 영웅 참여",
-"u": "https://imnews.imbc.com/news/2026/society/article/10002937_36918.html",
-"s": "MBC 뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXU3SdYYMdahL9XpHONo1pVR9xZ5RNDvfcgFobcBovh8AmaBJ_wzKamGAg65A"
-},
-{
 "t": "산불 막은 김민-사패산 영웅… 제야의 종 울린다",
 "u": "https://www.donga.com/news/People/article/all/20261224/135264895/2",
 "s": "동아일보",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwjQ21E1uaQlfnz_ODaST0yAb4BUhlpgNLrpkJ_yY8GNgfSWtGoVgFH35ZnNQ"
+},
+{
+"t": "[잇슈 컬처] 김민·정준호·김우진, 보신각 ‘제야의 종’ 울린다",
+"u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748125",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0n4ZDY4ypYkz2lOva1d1kXpF7Ks9H80YdKTjMGLkHtB75JGFSXtrKtE5kmko"
 }
 ]
 },
@@ -921,7 +921,7 @@
 "kw": "여자 야구",
 "best": 1,
 "first": "14:31",
-"last": "15:16",
+"last": "15:31",
 "sec": "스포츠",
 "why": "여성 야구팬들이 KBO 심판학교에 다시 찾아온 이유를 보도했대요.",
 "ev": "",
@@ -952,7 +952,7 @@
 "kw": "땅집고",
 "best": 1,
 "first": "15:16",
-"last": "15:16",
+"last": "15:31",
 "sec": "경제",
 "why": "강남 대치동 남서울종합시장 부지가 14층 주상복합으로 탈바꿈한다고 해요.",
 "ev": "",
@@ -1503,10 +1503,35 @@
 ]
 },
 {
+"kw": "마라톤",
+"best": 2,
+"first": "15:01",
+"last": "15:31",
+"sec": "사회",
+"why": "한국인 인플루언서가 절반만 뛰고 완주한 척해 대만서 배지가 회수되고 1년 출전 금지 처분을 받았대요.",
+"ev": "",
+"topic": "마라톤 풀코스 부정 완주",
+"story": "한국인 인플루언서가 대만 마라톤 대회에서 하프코스만 뛰고 풀코스 완주를 인증해 논란이 됐어요. 측정 칩에 덜미가 잡혀 배지를 회수당하고 1년 출전 금지 처분을 받았대요.",
+"news": [
+{
+"t": "“이게 무슨 나라 망신” 韓인플루언서, 마라톤 절반 뛴 뒤 완주한 척…기념품까지 모조리 챙겼다 [월드픽]",
+"u": "https://www.seoul.co.kr/news/international/2026/12/25/20261225500067",
+"s": "서울신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWHsBGnoy40N9CyrrYaru4lFwnaA6ayW2Gwbi0jH0p35gXlk7GX9QLwdbkhtI"
+},
+{
+"t": "\"농담인 줄 알 거라 생각했다\" 韓 인플루언서 황당 해명…절반만 뛰고 마라톤 풀코스 완주 인증→대만서 \"배지 회수·1년 출전 금지\" 철퇴",
+"u": "https://sports.news.nate.com/view/20261224n11968",
+"s": "네이트",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVg6EJlnSxWDIkacvTIvOWaFTuHYLeLL-lOsz3fbnUCZj0sGgEKQp2H5s5nZI"
+}
+]
+},
+{
 "kw": "고양 소노 대 울산 현대모비스",
 "best": 2,
 "first": "15:16",
-"last": "15:16",
+"last": "15:31",
 "sec": "스포츠",
 "why": "KBL 고양 소노와 현대모비스전에서 이정현과 스펠맨의 외곽 화력 대결이 펼쳐진대요.",
 "ev": "",
@@ -1815,6 +1840,37 @@
 ]
 },
 {
+"kw": "오픈ai",
+"best": 3,
+"first": "15:16",
+"last": "15:31",
+"sec": "IT",
+"why": "오픈AI가 반도체 설계와 GPU를 최적화하는 차세대 AI 에이다를 공개했대요.",
+"ev": "",
+"topic": "오픈AI 차세대 AI 에이다 공개",
+"story": "",
+"news": [
+{
+"t": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
+"u": "https://www.yna.co.kr/view/AKR20261225021000009",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIA7mm37Lq5Tf8M5acsX2VOEaHDKGbQwbXrt82mK83x-r_vDpxwxyWKIOjPXk"
+},
+{
+"t": "오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채용",
+"u": "https://www.sedaily.com/article/20131073",
+"s": "서울경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOVzi1TipwxEwabMcZptDHmlA54gJK73vcPKBINTVslvf1xk2opNsqoCHSCr4"
+},
+{
+"t": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
+"u": "https://www.hankyung.com/article/2026122519507",
+"s": "한국경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSipi2ZmaYUWnzZmbEXO9UP9LMowSgEiX_D29qv5Ag2v4JHalr2MozoORCtoUU"
+}
+]
+},
+{
 "kw": "물류",
 "best": 4,
 "first": "00:01",
@@ -2004,37 +2060,6 @@
 "u": "https://www.dailydgnews.com/news/article.html?no=273661",
 "s": "데일리대구경북뉴스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7cKE0UlZvnsepoA6Wht8f3pbzp32qLMN88UFPQpwryhWSI0CCvSp71DSI7eU"
-}
-]
-},
-{
-"kw": "오픈ai",
-"best": 4,
-"first": "15:16",
-"last": "15:16",
-"sec": "IT",
-"why": "오픈AI가 반도체 설계와 GPU를 최적화하는 차세대 AI 에이다를 공개했대요.",
-"ev": "",
-"topic": "오픈AI 차세대 AI 에이다 공개",
-"story": "",
-"news": [
-{
-"t": "오픈AI, AI기기 출시 채비…서울서도 마케팅 인력 채용",
-"u": "https://www.yna.co.kr/view/AKR20261225021000009",
-"s": "연합뉴스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIA7mm37Lq5Tf8M5acsX2VOEaHDKGbQwbXrt82mK83x-r_vDpxwxyWKIOjPXk"
-},
-{
-"t": "오픈AI, 첫 AI 기기 출시 앞두고 유통망 구축…한국서도 마케팅 인력 채용",
-"u": "https://www.sedaily.com/article/20131073",
-"s": "서울경제",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOVzi1TipwxEwabMcZptDHmlA54gJK73vcPKBINTVslvf1xk2opNsqoCHSCr4"
-},
-{
-"t": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
-"u": "https://www.hankyung.com/article/2026122519507",
-"s": "한국경제",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSipi2ZmaYUWnzZmbEXO9UP9LMowSgEiX_D29qv5Ag2v4JHalr2MozoORCtoUU"
 }
 ]
 },
