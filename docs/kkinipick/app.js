@@ -178,9 +178,11 @@ addEventListener('popstate', e => {
 const logo = `<button class="logo" data-tab="home" aria-label="끼니픽 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
-const importBox = () => EMBED && !SCAN_URL ? `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">주문 목록 글자를 붙여넣으면 식재료 이름을 골라 담아요. 사진 읽기는 준비 중이에요.</p><button class="cta" data-go="paste">구매 내역 붙여넣기</button></div>` : `<div class="box"><div style="font-weight:800">장본 걸 한 번에 담기</div><p class="sub" style="margin:4px 0 12px">쿠팡 구매목록 캡처나 영수증 사진을 올리면 식재료만 읽어요. 이름·주소는 가리고 올려 주세요.${EMBED ? ' 사진은 읽으려고 Google AI로 보내며, 끼니픽은 저장하지 않아요.' : ''}</p><button class="cta" data-photo>캡처·영수증 올리기</button><button class="line" data-go="paste" style="margin-top:8px">구매 내역 글자로 붙여넣기</button></div>`;
+const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
+// pick = true 면 '직접 고르기'까지 (홈에서 냉장고가 빈 화면). 개인정보 안내는 화면 맨 아래(FOOT)
+const importBox = pick => `<div class="imp"><div class="imph"><h2>냉장고 채우기</h2><span class="sub">${SCAN_URL || !EMBED ? '사진 한 장이면 끝!' : '한 번에 담기'}</span></div><div class="itiles">${!EMBED || SCAN_URL ? importTile('data-photo', '📸', '영수증·캡처', true) : ''}${importTile('data-go="paste"', '📋', '붙여넣기')}${pick ? importTile('data-tab="fridge"', '🥕', '직접 고르기') : ''}</div></div>`;
 
-const FOOT = `<p class="sub" style="padding:28px 20px 0;text-align:center">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.</p>`;
+const FOOT = `<p class="sub" style="padding:28px 20px 0;text-align:center">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
 const V = {
   home() {
     const q = st.q.replace(/\s/g, '');
@@ -190,7 +192,7 @@ const V = {
       const rs = ds.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${ds.slice(0, 30).map(d => dishRow(fit(d))).join('')}${rs.map(r => recRow(r, true)).join('')}${ds.length || rs.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
     } else if (!S.fridge.length) {
-      body = `${spinBanner()}<div class="sec">${importBox()}<button class="line" data-tab="fridge" style="margin-top:10px">재료를 직접 고르기</button></div>
+      body = `${spinBanner()}<div class="sec">${importBox(true)}</div>
       <div class="sec"><div class="sh"><h2>많이 찾는 요리</h2><span class="sub">${DISH.length}개 요리</span></div>${[...DISH].sort((a, b) => b.pop - a.pop).slice(0, 8).map(d => dishRow(fit(d))).join('')}</div>`;
     } else {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
@@ -270,7 +272,7 @@ function toast(t, undo) {
 
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
 let sp = null;
-const spinBanner = () => `<div class="sec"><button class="spinbn" data-spin><span class="die" aria-hidden="true">🎲</span><span class="grow"><b>못 고르겠으면 룰렛</b><small>오늘 메뉴를 대신 정해 드려요</small></span><span aria-hidden="true">›</span></button></div>`;
+const spinBanner = () => `<div class="sec"><button class="spinbn" data-spin><span class="die" aria-hidden="true">🎲</span><span class="grow"><b>메뉴 룰렛</b><small>고민 끝! 딱 하나 골라 드려요</small></span><span class="go">돌리기</span></button></div>`;
 function spinList() {
   let list = S.fridge.length ? fits().filter(f => f.m.length <= (sp.pool === 'now' ? 0 : 2)) : [];
   if (sp.pool === 'all' || !S.fridge.length) list = [...DISH].sort((a, b) => b.pop - a.pop).slice(0, 150).map(fit);
