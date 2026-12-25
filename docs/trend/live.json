@@ -3178,7 +3178,7 @@
   {
    "kw": "무안군",
    "first": "20:16",
-   "last": "22:16",
+   "last": "22:32",
    "best": 1,
    "news": [
     {
@@ -3290,7 +3290,7 @@
   {
    "kw": "해커",
    "first": "21:16",
-   "last": "22:16",
+   "last": "22:32",
    "best": 1,
    "news": [
     {
@@ -3348,7 +3348,7 @@
   {
    "kw": "필릭스",
    "first": "21:16",
-   "last": "22:16",
+   "last": "22:32",
    "best": 2,
    "news": [
     {
@@ -3406,7 +3406,7 @@
   {
    "kw": "허인서",
    "first": "22:16",
-   "last": "22:16",
+   "last": "22:32",
    "best": 1,
    "news": [
     {
@@ -20938,6 +20938,28 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9no8sWTRKBHN-GbNmQGdOMxZTAu-Et1-N0SOLieRdRj1Y-IiUVtQ6_VvP0B8"
   },
+  "필릭스": {
+   "why": "스키즈 필릭스가 독감으로 인해 가요대전에 불참했대요.",
+   "topic": "필릭스 독감 가요대전 불참",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "flu symptom sick bed"
+   },
+   "img": "https://www.chosun.com/resizer/v2/ME4GIOJTGYYGKYRQHE3DKZRVGQ.png?auth=87f13387d6778c82199506aa6d92be430ff53863c084783252576e438fdc734c&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
+   "story": "스트레이 키즈 필릭스가 독감 확진으로 SBS 가요전에 불참했어요. 필릭스는 의료진 처방에 따라 휴식을 취하며 회복에 전념하고 있대요. 이로 인해 스트레이 키즈는 7인 체제로 일정을 소화했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmhcSV5VDp-umjtG6uiZm5yn0GZ8Tjz7Ew9349QbxHm3yaFw3J0XQ_t_ZZSsI"
+  },
   "해커": {
    "why": "청와대에서 해커 무력화 협의체를 발족하고 해킹 위협에 범정부로 대응하기로 했대요.",
    "topic": "정부 해커 무력화 협의체 발족",
@@ -20969,28 +20991,6 @@
     "src": "https://www.flickr.com/photos/111692634@N04/15327739193"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXjbBky3sLsdh6gtync4FwLhwiDufn03epYqTiy6aVwMhq0L1bsCtv6_1q9L0"
-  },
-  "필릭스": {
-   "why": "스키즈 필릭스가 독감으로 인해 가요대전에 불참했대요.",
-   "topic": "필릭스 독감 가요대전 불참",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "flu symptom sick bed"
-   },
-   "img": "https://www.chosun.com/resizer/v2/ME4GIOJTGYYGKYRQHE3DKZRVGQ.png?auth=87f13387d6778c82199506aa6d92be430ff53863c084783252576e438fdc734c&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
-   "story": "스트레이 키즈 필릭스가 독감 확진으로 SBS 가요전에 불참했어요. 필릭스는 의료진 처방에 따라 휴식을 취하며 회복에 전념하고 있대요. 이로 인해 스트레이 키즈는 7인 체제로 일정을 소화했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmhcSV5VDp-umjtG6uiZm5yn0GZ8Tjz7Ew9349QbxHm3yaFw3J0XQ_t_ZZSsI"
   },
   "허인서": {
    "why": "골든글러브를 수상한 허인서 선수의 연봉이 얼마나 오를지 관심을 모으고 있어요.",
@@ -21533,32 +21533,6 @@
    "sec2": []
   },
   {
-   "kw": "배임죄",
-   "news": [
-    {
-     "t": "207만명 이자 부담 덜어준다고? 정부가 50조원 푸는 이유",
-     "u": "https://story.pay.naver.com/content/4293_3_C1",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlNT-LYJv6Yg5T-63RpKKDeY9b9qPq1a2_X5302Vjv-JPq5HPseoTd2ACL3mY"
-    },
-    {
-     "t": "반도체로 번 돈, 50조 풀어 양극화 해소",
-     "u": "https://www.mk.co.kr/news/economy/12240627",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxfjV8vITnCruisiUWlRC1YqYfsObdzrZVIQV0ccIZxk-dltw1ZSoJP7Xitdw"
-    },
-    {
-     "t": "[기고]성장의 온기 민생으로 퍼져야…민생프로젝트의 길",
-     "u": "https://www.khan.co.kr/article/202612222126005",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIVPJ6v0KYL1Ao0D7Gjx3dBI9vnEAVUtwX_jkzSZvC8uow7JYG878-VeGY-a0"
-    }
-   ],
-   "at": "2026-12-22 22:31",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "시루 케이크",
    "news": [
     {
@@ -21613,58 +21587,6 @@
    ]
   },
   {
-   "kw": "화가",
-   "news": [
-    {
-     "t": "물과 빛으로 자연의 색 빚어낸 김택상 화백 별세",
-     "u": "https://www.yna.co.kr/view/AKR20261222149900005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWLISrkZB3P_G-7TI5WDlF5gK6NTOjBOAYEUV_920QH0NaNHL-rV7F8Qp4dnw"
-    },
-    {
-     "t": "물로 빛을 그린 화가 김택상 21일 별세",
-     "u": "https://www.chosun.com/culture-life/art-gallery/2026/12/22/DOALKFA3XVCDBCTWRE4MOKRBRU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXJVxQPNHoh__5wtTDrimbW8gIWvTewkba_JyYnJrxtFGjiINlAyNu5ICDlPQ"
-    },
-    {
-     "t": "물과 중력에 맡긴 그림…'자연의 색 담은 화가' 김택상 별세",
-     "u": "https://www.hankyung.com/article/202612225723i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1b0EDZzblC7evcoreKMtdmlKZy8TgIP1VmFJN0QCxv1gtM--68QdP0DrRJZE"
-    }
-   ],
-   "at": "2026-12-22 22:31",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "썬더스 대 울산 현대모비스",
-   "news": [
-    {
-     "t": "프로농구 삼성, 연장전서 현대모비스 꺾고 공동 선두 복귀",
-     "u": "https://www.yna.co.kr/view/AKR20261222171700007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQt2p3lNqqRv65Bhj2PRcW4Rsz-t6Z_IUZjfITDvAKTtxtX75yDZ4fAyKtZjBs"
-    },
-    {
-     "t": "종료 1초 전 칸터 기적포 나와…삼성, 연장 혈투 끝 역전승",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222220214EHV",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkx656ZrQ9pBnOeZ9ix9USGNp7HeadjBgPtrKIDbRqCIxGYd-gu9WOqAOiLCE"
-    },
-    {
-     "t": "스포츠토토 KBL 대상 프로토 승부식 151회차 발매",
-     "u": "https://www.chosun.com/sports/sports_general/2026/12/22/MVRDIMJTGBSGGMRQGEZGIOJUME/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfFMzVyfKmSR1BmzWEkF6h5SSRUQxxYlVk8esiwcKPpbh10NUTQ52nXbE8AM4"
-    }
-   ],
-   "at": "2026-12-22 22:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "복지",
    "news": [
     {
@@ -21716,32 +21638,6 @@
    ],
    "at": "2026-12-23 00:17",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "김무성",
-   "news": [
-    {
-     "t": "얼굴 붉힌 장동혁…원로들 ‘한동훈과 통합’ 주문에 “어디까지?”",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1293160.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCJPbEFPSGAfgFZFiVGoZm0fcaaRomqFbWTWujyP6Qn1lbveqAHp3znUjjr48"
-    },
-    {
-     "t": "김무성 “흙탕물 발언 철없어”·이재오 “먹을만큼 먹은 나이” VS 장동혁 “대여 투쟁 우선”",
-     "u": "https://weekly.khan.co.kr/article/202612221624011",
-     "s": "주간경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWvfplxUx8KbhNKtNH01mQDI1r5lTczajeZf5oZJL6m6cAPKSUc2Xb1OvAv9c"
-    },
-    {
-     "t": "오세훈, 보수 원로 '대통합 요구'에 \"100% 동의‥충언 되새겨야\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10002431_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQTmZ3BTyVXfckgx_v5KLckKpuTV_Ik9j5n_nYBRb9m94RDr0rfXWMajnw43Zs"
-    }
-   ],
-   "at": "2026-12-22 22:16",
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -31073,7 +30969,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCi-1kP12DbQsJpNilNtT3x4w2oyY1IYCIRXH3O5_zN9wHehVP6GijDOVxnpg"
     }
    ],
-   "at": "2026-12-25 22:16",
+   "at": "2026-12-25 22:32",
    "sec": "사회",
    "sec2": []
   },
@@ -31177,7 +31073,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
-   "at": "2026-12-25 22:16",
+   "at": "2026-12-25 22:32",
    "sec": "정치",
    "sec2": [
     "사회",
@@ -31231,7 +31127,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWUquZpt-m9L6K3XL7ujqIW0LYJcfvyBz8JLI05XvQjBEda0V0DGVoMYDCFVk"
     }
    ],
-   "at": "2026-12-25 22:16",
+   "at": "2026-12-25 22:32",
    "sec": "연예",
    "sec2": []
   },
@@ -31285,13 +31181,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFgMLz4qjxxIHA-5aj5LCq_qEoBv8w_9QX6r8lyLbjJXEuPzJIKrnhlVqDW7E"
     }
    ],
-   "at": "2026-12-25 22:16",
+   "at": "2026-12-25 22:32",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-25 22:16",
+ "updated": "2026-12-25 22:32",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31320,7 +31216,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFgMLz4qjxxIHA-5aj5LCq_qEoBv8w_9QX6r8lyLbjJXEuPzJIKrnhlVqDW7E"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -31348,8 +31244,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회",
@@ -31379,8 +31275,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTWUquZpt-m9L6K3XL7ujqIW0LYJcfvyBz8JLI05XvQjBEda0V0DGVoMYDCFVk"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31407,8 +31303,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCi-1kP12DbQsJpNilNtT3x4w2oyY1IYCIRXH3O5_zN9wHehVP6GijDOVxnpg"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -31435,8 +31331,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ76WsZ173PEq3Z-KFmk6X0fHvS5DPqjqVbfhUVKCUBsgfC5APiNh-REk7oJHU"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "스포츠"
@@ -31465,8 +31361,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjJ5j8GZoNAlS6Ha7zoSDsgpt0vAuB0YZbsMIZdhi_fz1ej75VlEcv-eWiq8g"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -31495,8 +31391,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDzg7-44c7YQM4wbUNRk1y_e3pPOji5ANHmjY1lNeHimahRaKB2gzdIOzXtp8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31522,8 +31418,8 @@
      "s": "조선일보"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31550,8 +31446,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR9tOnJvyqDSm2QslKofEGSyGpsPTVIZT0dmQiq0GuPchEbSVEe2V9598B5HQ"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31580,8 +31476,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFHbOAe_F7rR7wgYZcZDu-_dBtpxmyicbRwAQK6h56BnaqspDewDPDJT7WuJ8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
