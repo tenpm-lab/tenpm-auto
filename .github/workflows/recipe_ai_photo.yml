@@ -2,6 +2,7 @@ name: 끼니픽 AI 사진 채우기
 
 on:
   schedule:
+    - cron: "35 0 * * *"   # 09:35 KST, Cloudflare 무료 한도가 다시 차는 직후
     - cron: "5 8 * * *"   # 매일 17:05 (한국) — 제미나이 하루 한도가 새로 찬 직후
   workflow_dispatch:
 permissions:
