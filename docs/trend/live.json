@@ -344,7 +344,7 @@
   {
    "kw": "이선민",
    "first": "01:16",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -372,7 +372,7 @@
   {
    "kw": "삼성전기",
    "first": "01:31",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -430,7 +430,7 @@
   {
    "kw": "재난지원금",
    "first": "05:16",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -460,7 +460,7 @@
   {
    "kw": "뉴욕 대 샌안토니오",
    "first": "05:31",
-   "last": "07:46",
+   "last": "08:01",
    "best": 2,
    "news": [
     {
@@ -488,7 +488,7 @@
   {
    "kw": "김혜성",
    "first": "07:31",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -516,7 +516,7 @@
   {
    "kw": "한국경제tv",
    "first": "07:46",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -544,7 +544,7 @@
   {
    "kw": "노경필",
    "first": "07:46",
-   "last": "07:46",
+   "last": "08:01",
    "best": 3,
    "news": [
     {
@@ -564,6 +564,36 @@
      "u": "https://www.yonhapnewstv.co.kr/news/AKR20261225095418P68",
      "s": "연합뉴스TV",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb6fFr5KjJ90TMEUfGEGK94TnIGTnfYj7IAe9ijGiDsEYD6uCcfGE5Kz2i5NM"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "조선일보",
+   "first": "08:01",
+   "last": "08:01",
+   "best": 4,
+   "news": [
+    {
+     "t": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
+     "u": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYvHZDtLOkfIPmTg0c1z-ZXeN1e6vxDFxDkHsXT9WFJOGGALf6fOvSiYEDE1U"
+    },
+    {
+     "t": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923780",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGJ3n0xNiZf89dMEsb0OgEaf5obAqRV0_KTT-ACv8Rda4Z9676c8MiEGx12SM"
+    },
+    {
+     "t": "세종 이전에 한은 노조 “죽창 들고 청와대”...민주당 “누구 향해 죽창 드나”",
+     "u": "https://www.sedaily.com/article/20131100",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI7IliT-Pp3clVyJi-C6vAnYO4KztnOVgOYBq1mLO0kgahzstB5K5xOacVJG0"
     }
    ],
    "sec": "정치",
@@ -18087,47 +18117,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7oOCV5m6LYIeVfxXn5oyOgHIezD-YrU5QXBUQb8Rvrnrd68_DUFQnkgOkN_k"
   },
-  "뉴욕 대 샌안토니오": {
-   "why": "웸반야마가 25점과 16리바운드를 기록하며 브루클린에 역전승했대요.",
-   "topic": "샌안토니오 브루클린전 승리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game action"
-   },
-   "img": "https://www.chosun.com/resizer/v2/VXJ6X25Z2NJ4LBZXMFVSZCBDHU.jpg?auth=5da7229c1d2419b082ca6368faa339bdc313af967300d398c02f5a672b6d1b20&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/sports_general/2026/12/26/B4AYDMK3FFGFTJZCGTBNNMACLU/",
-   "story": "샌안토니오가 브루클린에 94-90 역전승을 거뒀어요. 웸반야마는 이 경기에서 25점과 16리바운드를 기록했어요. 웸반야마는 NBA 공식 소셜미디어 조회수 17억 4000만 회로 1위에 올랐대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7632/16811802575_1d4da90950_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fa1036ca-6aa9-43bd-bdd3-0db78afc6d1b/thumb/?format=json",
-    "by": "Phil Roeder",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88876166@N00/16811802575"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqWwLRGRIrlfpTisEdAPxzwhd7BX_49wztq1tqfuZTHA7v0WIigWfBingYaq0"
-  },
-  "한국경제tv": {
-   "why": "",
-   "tag": "",
-   "by": "기사",
-   "topic": "",
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img.wowtv.co.kr/thumb/778x403_default_thumb.png",
-   "imgs": "한국경제TV",
-   "imgu": "https://www.wowtv.co.kr/Broad/ProgramMain/Index?menuSeq=644&programCode=P4048&broadWatchNumber=152294"
-  },
   "삼성전기": {
    "why": "부산 MLCC 공장에 8000억 원을 투자하기로 했대요.",
    "topic": "삼성전기 부산 공장 투자",
@@ -18190,35 +18179,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMINHU5edhTbY4PzWRFALwN4qVx1d_HKJ24nJxwW8FR5mV2TgFleR77OQY_9A"
   },
-  "이선민": {
-   "why": "나 혼자 산다에서 모발 이식 5일차 모습을 공개했대요.",
-   "topic": "이선민 모발 이식 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "hair transplant clinic"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GAZDQOBRGVSWEMDCMQ4WIMTCGI.png?auth=1febbf6c30b42181e3bb021d5b43c045d096a2c794ef1168d85e83978764cc17&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
-   "story": "나 혼자 산다에서 이선민이 모발 이식 5일차 모습을 공개했어요. 탈모 고민을 털어놓으며 빽빽해진 머리로 자신감이 생겼다고 밝혔어요. 방송에서는 구성환과 김신영과의 재회도 그려질 예정이에요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Transplants_for_hair_by_the_Hair_Science_Clinic_ad_during_the_Amsterdam_Gay_Pride%2C_Amsterdam_%282022%29_02.jpg",
-    "s": "https://api.openverse.org/v1/images/9ce322e9-b2c6-4ddb-afba-eaf760a5be36/thumb/?format=json",
-    "by": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - W",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=121489771"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
-  },
   "김혜성": {
    "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
    "topic": "김혜성 로스터 경쟁",
@@ -18247,6 +18207,47 @@
     "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ-ocXDFm6iZA8M-ghuFZVWxjATPOZHuF9BWlWAKVxgsTzZ8RN_nzqpAXnDGs"
+  },
+  "한국경제tv": {
+   "why": "",
+   "tag": "",
+   "by": "기사",
+   "topic": "",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img.wowtv.co.kr/thumb/778x403_default_thumb.png",
+   "imgs": "한국경제TV",
+   "imgu": "https://www.wowtv.co.kr/Broad/ProgramMain/Index?menuSeq=644&programCode=P4048&broadWatchNumber=152294"
+  },
+  "이선민": {
+   "why": "나 혼자 산다에서 모발 이식 5일차 모습을 공개했대요.",
+   "topic": "이선민 모발 이식 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "hair transplant clinic"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GAZDQOBRGVSWEMDCMQ4WIMTCGI.png?auth=1febbf6c30b42181e3bb021d5b43c045d096a2c794ef1168d85e83978764cc17&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+   "story": "나 혼자 산다에서 이선민이 모발 이식 5일차 모습을 공개했어요. 탈모 고민을 털어놓으며 빽빽해진 머리로 자신감이 생겼다고 밝혔어요. 방송에서는 구성환과 김신영과의 재회도 그려질 예정이에요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Transplants_for_hair_by_the_Hair_Science_Clinic_ad_during_the_Amsterdam_Gay_Pride%2C_Amsterdam_%282022%29_02.jpg",
+    "s": "https://api.openverse.org/v1/images/9ce322e9-b2c6-4ddb-afba-eaf760a5be36/thumb/?format=json",
+    "by": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - W",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=121489771"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
   },
   "노경필": {
    "why": "국회 탄핵소추단이 계엄날 성명서와 관련된 법원행정처장 발언을 증거로 제출했대요.",
@@ -18278,6 +18279,47 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=16959908"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZir2IpgAKeTtUoMgt7EFTRhv4tRPmzUY6hD7Jd2zgP6tIKI7wlyFKFDJxzUQ"
+  },
+  "뉴욕 대 샌안토니오": {
+   "why": "웸반야마가 25점과 16리바운드를 기록하며 브루클린에 역전승했대요.",
+   "topic": "샌안토니오 브루클린전 승리",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball game action"
+   },
+   "img": "https://www.chosun.com/resizer/v2/VXJ6X25Z2NJ4LBZXMFVSZCBDHU.jpg?auth=5da7229c1d2419b082ca6368faa339bdc313af967300d398c02f5a672b6d1b20&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/sports_general/2026/12/26/B4AYDMK3FFGFTJZCGTBNNMACLU/",
+   "story": "샌안토니오가 브루클린에 94-90 역전승을 거뒀어요. 웸반야마는 이 경기에서 25점과 16리바운드를 기록했어요. 웸반야마는 NBA 공식 소셜미디어 조회수 17억 4000만 회로 1위에 올랐대요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7632/16811802575_1d4da90950_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fa1036ca-6aa9-43bd-bdd3-0db78afc6d1b/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/16811802575"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqWwLRGRIrlfpTisEdAPxzwhd7BX_49wztq1tqfuZTHA7v0WIigWfBingYaq0"
+  },
+  "조선일보": {
+   "why": "",
+   "tag": "",
+   "by": "기사",
+   "topic": "",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://www.chosun.com/resizer/v2/HWH7SPPMK5HIRPKXC7Z3W5LA74.jpg?auth=c490081149b5b565169356b3ca787010ab0ec2d941fb078e37e67154850bda4e&width=1200&height=630&focal=666,498",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/"
   }
  },
  "recent": [
@@ -18707,58 +18749,6 @@
    ],
    "at": "2026-12-25 15:46",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "서영교",
-   "news": [
-    {
-     "t": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
-     "u": "https://news.jtbc.co.kr/article/NB12334289",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
-    },
-    {
-     "t": "탄핵심판 '입증계획' 제출‥'법관 증인채택' 충돌",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10002512_37012.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQULlE_qR_AUz1yqheMSKABLSGbL5qTDEkm1ElhdpvcT8N3buPti-b4r9vcEs8"
-    },
-    {
-     "t": "조희대측, 답변서에 고서 인용... \"당 태종은 분노 참고 법 따랐다\"",
-     "u": "https://www.chosun.com/national/court_law/2026/12/22/6WVSFHGAFJBSRJK3KRW4BRIVGE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQee5XXMrQ9nPVHbOvaAE_y8sA0Q3W5A0Is0voRvZw05KsO8XDUaB2OtigDXY0"
-    }
-   ],
-   "at": "2026-12-23 07:46",
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "정청래",
-   "news": [
-    {
-     "t": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
-     "u": "https://www.hani.co.kr/arti/politics/politics_general/1293228.html",
-     "s": "한겨레",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA59Blqny7O6aE2huYHPg4TytwO9gc5o3CRBEnpx9GXaE8cjFrlIS9oJjr_00"
-    },
-    {
-     "t": "[뉴스분석] 최민희 '김민석의 민주당'에 전쟁 선언…친명-친청 민주당 쪼개질까",
-     "u": "https://www.newspim.com/news/view/20261222000979",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSrhAtq0B3QKIHIWPDheNZd1y0B0Ak7ucYea1hsYDa8ZvxEed_JJeAJ2KphCM"
-    },
-    {
-     "t": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
-     "u": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082",
-     "s": "YTN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSORxvIWHa078lZCCvcd6o7VsPqHgfEaDwA1zpOVn2CImNJXfU84FhQ9iuTjto"
-    }
-   ],
-   "at": "2026-12-23 07:46",
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -28084,7 +28074,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM4TE6FO2A0oxE1w72DyPOSvQ_XG8_h0PRooq12RGTi8UBMtuIjdHhs5Fr-w"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
    "sec": "연예",
    "sec2": []
   },
@@ -28110,7 +28100,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStkrEVJvnZRfxFfaJ85_luwozBE5DqDp_UyQbBs0dnCbRrbeyc-sE-GyZzpQs"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28164,7 +28154,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Cqk_yW5v2gWDE0-hNkN8ME2ykz9fEE9N8iMV9bF_-tuKEDdZdaA6rz1ZtZI"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28192,7 +28182,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRlEUsyH8M__u7n3pk90mnrqXaPhpNFq2Tz3UUOBc2DFDDREZFAzgg2GvJkXs"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28218,7 +28208,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1_TGemXTySIA-TodIE80zkF37fPDbOErNosKAxjLkGcN2gGbroJbQ36QKsMM"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28244,7 +28234,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ92Ran5ivBlFO1AlsOab7E896F2x2CnCRmIOYk3IsYXNwJBNilG-p6Wr8igHg"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
    "sec": "경제",
    "sec2": []
   },
@@ -28270,7 +28260,35 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb6fFr5KjJ90TMEUfGEGK94TnIGTnfYj7IAe9ijGiDsEYD6uCcfGE5Kz2i5NM"
     }
    ],
-   "at": "2026-12-26 07:46",
+   "at": "2026-12-26 08:01",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "조선일보",
+   "news": [
+    {
+     "t": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
+     "u": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYvHZDtLOkfIPmTg0c1z-ZXeN1e6vxDFxDkHsXT9WFJOGGALf6fOvSiYEDE1U"
+    },
+    {
+     "t": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923780",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGJ3n0xNiZf89dMEsb0OgEaf5obAqRV0_KTT-ACv8Rda4Z9676c8MiEGx12SM"
+    },
+    {
+     "t": "세종 이전에 한은 노조 “죽창 들고 청와대”...민주당 “누구 향해 죽창 드나”",
+     "u": "https://www.sedaily.com/article/20131100",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI7IliT-Pp3clVyJi-C6vAnYO4KztnOVgOYBq1mLO0kgahzstB5K5xOacVJG0"
+    }
+   ],
+   "at": "2026-12-26 08:01",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28280,7 +28298,7 @@
  "hits": {
   "slowly": "천천히 강렬 하게"
  },
- "updated": "2026-12-26 07:46",
+ "updated": "2026-12-26 08:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28316,7 +28334,7 @@
   },
   {
    "kw": "노경필",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "계엄 해제 의결 이후에야 \"거절\"? 풀리지 않는 의혹들",
@@ -28337,8 +28355,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb6fFr5KjJ90TMEUfGEGK94TnIGTnfYj7IAe9ijGiDsEYD6uCcfGE5Kz2i5NM"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28484,7 +28502,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -28512,7 +28530,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -28540,9 +28558,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
+   "d": 0,
+   "sec": "스포츠"
   },
   {
    "kw": "천천히 강렬 하게",
