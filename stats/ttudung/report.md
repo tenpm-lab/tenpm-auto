@@ -1,7 +1,7 @@
-# 뚜둥 방문자 (12/25 17:01 기준)
+# 뚜둥 방문자 (12/25 18:01 기준)
 
-- 오늘 0명 · 어제 4명
-- 최근 7일 89명 (그 전 7일 232명)
+- 오늘 4명 · 어제 4명
+- 최근 7일 93명 (그 전 7일 232명)
 
 ## 날짜별
 
@@ -18,11 +18,11 @@
 - 2026-12-22 13
 - 2026-12-23 8
 - 2026-12-24 4
-- 2026-12-25 0
+- 2026-12-25 4
 
 ## 많이 본 페이지 (7일)
 
-- 33 · / 뚜둥 — 실검이 돌아왔다
+- 36 · / 뚜둥 — 실검이 돌아왔다
 - 6 · shorts-5 쇼츠 5장
 - 5 · shorts-list 최신 목록 열기
 - 4 · find-btn 쇼츠 검색 버튼
@@ -36,7 +36,7 @@
 - 2 · rank-cat/rank/챌린지 순위 쇼츠 분류
 - 2 · shorts-cat/먹거리 쇼츠 분류 먹거리
 - 2 · /log 실검 기록장 — 날짜별 실시간 검색어 | 뚜둥
-- 1 · /w/chaekeopkwae.html 책없쾌 뜻 — 책임 없는 쾌락. 내가 애쓴 건 없는데 즐거운 것만 누릴 때 | 뚜둥
+- 1 · /w/siseongbi.html 시성비 뜻 — 가격 대비가 아니라 '시간 대비' 성능을 따지는 것 | 뚜둥
 
 ## 뚜둥에 없어서 못 찾은 검색어 (7일, 2번 이상)
 
@@ -44,8 +44,9 @@
 
 ## 들어온 곳 (7일)
 
-- 64 · (바로 들어옴)
+- 67 · (바로 들어옴)
 - 11 · m.naver.com
 - 4 · l.threads.com
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/nmixhada.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/chaekeopkwae.html
+- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/siseongbi.html
