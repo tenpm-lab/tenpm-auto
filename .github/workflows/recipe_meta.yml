@@ -1,0 +1,36 @@
+name: 끼니픽 시간·인분 채우기
+
+on:
+  schedule:
+    - cron: "40 10 * * *"   # 매일 19:40 (한국) — 레시피 수집 뒤
+  workflow_dispatch:
+permissions:
+  contents: write
+
+concurrency:
+  group: recipe-meta
+  cancel-in-progress: false
+
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 시간·인분 채우기
+        run: python recipe/meta.py
+        env:
+          RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
+      - name: 저장
+        if: always()
+        run: |
+          test -f docs/kkinipick/meta.json || exit 0
+          git config user.name "recipe-bot"
+          git config user.email "recipe-bot@users.noreply.github.com"
+          git add docs/kkinipick/meta.json
+          git diff --cached --quiet && exit 0
+          git commit -m "끼니픽 시간·인분 $(TZ=Asia/Seoul date +%m/%d)"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done

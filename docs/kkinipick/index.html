@@ -226,14 +226,21 @@ body.dark .nav button{color:#A39A93}body.dark .nav button.on{color:#fff}
 .card{flex:none;width:150px;border:0;background:none;padding:0;text-align:left}
 .card img{width:150px;height:184px;object-fit:cover;border-radius:18px;display:block}
 .card b{display:block;margin-top:6px}
+.nav button{position:relative}
+.nav em{position:absolute;top:7px;left:calc(50% + 6px);min-width:17px;border-radius:9px;background:var(--red);color:#fff;font:800 10px/17px system-ui;padding:0 4px}
+.nav em:empty{display:none}
+.add{margin-left:8px;min-height:30px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:12px;font-weight:700;color:var(--red);padding:0 10px}
+.add.on{background:var(--soft);color:var(--sub)}
+.ck{width:28px;height:28px;flex:none;border-radius:14px;border:2px solid #C4BBAF;background:none}
+.when{margin:8px 0 0;font-size:14px;font-weight:700}.when small{font-weight:500;color:var(--sub)}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
 <div id="cook"></div>
 <div id="spin"></div>
-<nav class="nav" aria-label="메뉴"><button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button><button data-tab="fridge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v1M9 13v3"/></svg>내 냉장고</button><button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>저장</button></nav>
+<nav class="nav" aria-label="메뉴"><button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button><button data-tab="fridge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v1M9 13v3"/></svg>내 냉장고</button><button data-tab="buy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><em id="buyn"></em>장보기</button><button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261225g"></script>
+<script src="app.js?v=20261225h"></script>
 </body>
 </html>
