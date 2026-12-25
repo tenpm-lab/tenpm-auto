@@ -1124,7 +1124,7 @@
   {
    "kw": "운세",
    "first": "09:46",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1152,7 +1152,7 @@
   {
    "kw": "배당",
    "first": "09:46",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
@@ -1180,7 +1180,7 @@
   {
    "kw": "해병대",
    "first": "09:46",
-   "last": "10:16",
+   "last": "10:31",
    "best": 3,
    "news": [
     {
@@ -1238,7 +1238,7 @@
   {
    "kw": "관세사",
    "first": "10:16",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1266,7 +1266,7 @@
   {
    "kw": "의료",
    "first": "10:16",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
@@ -1296,7 +1296,7 @@
   {
    "kw": "소방방재신문",
    "first": "10:16",
-   "last": "10:16",
+   "last": "10:31",
    "best": 3,
    "news": [
     {
@@ -1324,20 +1324,20 @@
   {
    "kw": "최홍만",
    "first": "10:16",
-   "last": "10:16",
+   "last": "10:31",
    "best": 4,
    "news": [
-    {
-     "t": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
-    },
     {
      "t": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
      "u": "https://www.news1.kr/entertain/celebrity-topic/6397945",
      "s": "뉴스1",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQbD3-YTWmQXRdMr1c63bwCE8q96R0URapeWijdg74pRhxwnjpZW3ZA-glGJU"
+    },
+    {
+     "t": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
     },
     {
      "t": "'라디오스타' 218cm 최홍만, 비행기 화장실도 못 써⋯\"무조건 비즈니스석\"",
@@ -1348,67 +1348,93 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "김민재",
+   "first": "10:31",
+   "last": "10:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "'맨유-아스날-토트넘'까지 9개 구단이 김민재 원한다... 뮌헨은 이적 거부, 재계약까지 검토",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/25/GJSGEMJVMY4TSOBUGMZWKMJQMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTee5d8I_ZeCflHl1lIZtjAbfPPJgdZbYLQejTtxHf-mwqOkwRWsObzzq-ZcCo"
+    },
+    {
+     "t": "김민재(30, 토트넘 홋스퍼), 이영표→손흥민→양민혁 뒤이어 코리안리거 4호 가능성 UP...\"뮌헨은 재계약 원하나 유럽 9개 구단 KIM 영입 노려\"",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701405",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6YvSpH_vyj3qHqJ-UQmLr1ZJvf4xgyZPyXdPo_2fsqKEMiYt8u3Th7tlrMJ4"
+    },
+    {
+     "t": "김민재가 '독일 국대' 밀어냈다! 獨 매체도 깜짝...\"1순위였던 타, 이제는 3순위에 불과\" 뮌헨 수비진 '권력 교체'",
+     "u": "https://www.koreadaily.com/article/20261224054216550",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRckoTH433CWf0HC6zlBkiTrHFVlllV0LaKrMI0qy_DXO0NuiQ6a2btRQE1inU"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "소방청",
+   "first": "10:31",
+   "last": "10:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "[게시판] 행안부, 성탄절 명동 인파 안전관리 대책 점검",
+     "u": "https://www.yna.co.kr/view/AKR20261224050400530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDL8qlS__PkxjhFunICCcPb1-B2XZekmDA_PLA0dRYPsg9U8aTQMSOt0GR1Y"
+    },
+    {
+     "t": "성탄·연말연시 화재 증가…소방 특별경계근무",
+     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8748000",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTraf6CQN_uKBu-nlEXH7CDXn3I7RVrcuczzo_FkOdn5zkCj6OdsrXdpgozMLE"
+    },
+    {
+     "t": "겨울 축제, 출발부터 귀가까지…안전 수칙 확인하세요!",
+     "u": "https://mediahub.seoul.go.kr/archives/2020457",
+     "s": "서울특별시",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyh8vSZz7Ua7CCA6rXuCrr7t5fn0k-D8Z-KJCoVZdMa3mqSTo-bhoUhtc0g-Q"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "기장군",
+   "first": "10:31",
+   "last": "10:31",
+   "best": 7,
+   "news": [
+    {
+     "t": "기장군, 신앙촌 불법건축물 이행강제금 113억 받아냈다",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261225.22006008559",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjLu_rAYhzWHG7LE2hMZeNOvHAEbTIklRpQ9ADVk-L1qQa-widkdtMI-WWTTw"
+    },
+    {
+     "t": "13년 버틴 종교단체 불법 건축물…기장군, 체납금 113억원 징수",
+     "u": "https://www.yna.co.kr/view/AKR20261224095500051",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrxoYS9_4svdoEzrUWL5UCe8Ah_BfZw0h_bySxUQiF6I-7ufCacTlV5cBWc88"
+    },
+    {
+     "t": "‘토호 유착’ 겨눈 우성빈 6개월…체납 113억 받아내고 전임 사업 줄줄이 멈췄다",
+     "u": "https://www.kukinews.com/article/view/kuk202612250001",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDv6QYR1CgLg6XXmqyVZcy_AB2ToDML-qmovU3c67n8VxqA0xUsULT50yv64U"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "도경완": {
-   "why": "도경완이 318만 원 시계를 구매한 후 쏟아진 반응에 대해 형편에 맞게 구매했다고 해명했대요.",
-   "topic": "도경완 시계 구매 해명",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury wrist watch"
-   },
-   "img": "https://newsimg.hankookilbo.com/2026/12/19/aaad58a6-d2dc-4f84-84f9-3b28d145e21f.jpg",
-   "imgs": "한국일보",
-   "imgu": "https://www.hankookilbo.com/news/article/A2026121915410004683",
-   "story": "도경완이 318만 원 시계를 구매한 후 쏟아진 반응에 대해 형편에 맞게 구매했다고 해명했어요. 통장 잔액 발언과 맞물려 이어진 논란에 대해 너그러이 봐달라고 전했어요. 성형외과 친구의 권유로 얼굴 점을 제거한 사연도 공개했어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3615/3315764272_48491d830a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7008c74d-ad6c-4def-94c0-6cd4e3714194/thumb/?format=json",
-    "by": "alexkerhead",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/26354629@N02/3315764272"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRLmqkuZF7SkEoQAebygszuGDATgLRhJWvTwvP8m8VSCOUKfcsGzq609YKSDLo"
-  },
-  "경마": {
-   "why": "한국마사회가 경마공원 이전 논의를 본격화하고 경기도와 협의에 착수했대요.",
-   "topic": "경마공원 이전 논의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "horseracing track grandstand"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/18/.cache/512/20261218580176.png",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261218580175",
-   "story": "한국마사회가 경마공원 이전 논의를 본격화하고 경기도와 협의에 착수했어요. 제주도는 마사회 본사 유치를 위해 레저세 감면 등을 제안했어요. 정부의 공공기관 이전계획 발표를 앞두고 이전 논의가 가속화되고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/14289932398_78d4a37116_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8cf407fc-8ba8-4ae0-8041-52f04c192c5b/thumb/?format=json",
-    "by": "denisbin",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/82134796@N03/14289932398"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq-31e9a236p-6u8hPqfmEL-FbD0YJEvFtCqVFQVUTIthWS1uFYLc6NyWnKCY"
-  },
   "lg에너지솔루션": {
    "why": "일본 이스즈와 3806억원 규모의 배터리 공급 계약을 공개했대요.",
    "topic": "LG에너지솔루션 배터리 공급",
@@ -7642,35 +7668,6 @@
     "src": "https://www.rawpixel.com/image/3296681/free-photo-image-aircraft-airfield-airliner"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIj4dAl2Cs8TirUftagtp5oCVITxNXDjNm05H2h0iS71MivZ6RO2FUudDsmbA"
-  },
-  "김민재": {
-   "why": "아스널과 맨유 등의 관심을 받으며 프리미어리그 입성 가능성이 제기됐대요.",
-   "topic": "김민재 EPL 이적설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김민재 (축구 선수)"
-   },
-   "img": "https://www.chosun.com/resizer/v2/PHOQK54XBZC7XGJL3GJFYVDA64.jpg?auth=0601e4ce17d04ca5074f17440d659178e2323cb877d7a2e27fa9326a3520eb79&width=627&height=329&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/21/MUZGKN3GGVSDIYZWGQ3TKNRSGU/",
-   "story": "바이에른 뮌헨의 수비수 김민재 선수가 아스널과 맨유 등 프리미어리그 구단들의 관심을 받고 있대요. 뮌헨에서 주전을 꿰차며 맹활약 중이지만 내년 1월 이적설이 제기됐어요. 430억 원의 이적료가 거론되는 가운데 소속팀은 재계약을 검토하고 있대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "Werner100359",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_26.jpg"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5MYT6quz1hKmdsvHXSvMInFBSw-c3y3SDXyt2MCPGY3c_HSA_SQ4ArnwBxLs"
   },
   "에코프로": {
    "why": "에코프로가 차세대 양극재와 반도체 등 5대 중점기술 사업화에 속도를 낸대요.",
@@ -18886,153 +18883,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqhybfPCBpbhWTMKkIzoOkkprm_DiRVy6DuEghw6LbBBDBOkCLu3ay9Q_6lZ0"
   },
-  "소방방재신문": {
-   "why": "제2경인고속도로를 달리던 22.5t 화물차에서 불이 났대요.",
-   "topic": "제2경인고속도로 화물차 화재",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "highway truck fire"
-   },
-   "img": "https://www.fpn119.co.kr/data/fpn119_co_kr/mainimages/202612/2026122445415523.jpg",
-   "imgs": "소방방재신문",
-   "imgu": "https://www.fpn119.co.kr/261396",
-   "story": "인천 미추홀구 학익동 제2경인고속도로를 주행 중이던 22.5t 화물차에서 불이 났어요. 이 화재로 해당 차량 1대가 전소됐으나 다친 사람은 없어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8141/7609196514_15664d8d25_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d9f421dd-f8cd-4fb2-abdd-25e2650068ec/thumb/?format=json",
-    "by": "Highway Patrol Images",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/34236324@N05/7609196514"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGqNJTc1cjNnxr_KzkRFnGWU5X3Amu6E0EYSajjrTnggn1knx5LmqC4PifWA"
-  },
-  "관세사": {
-   "why": "올해 관세사 수석 합격자도 AI 커닝 의혹으로 경찰 수사 중이래요.",
-   "topic": "관세사 수석 AI 커닝 의혹",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police investigation"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/24/news-p.v1.20261208.662b9c6e0fb44ae29db80d946d8a7683_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612242021001",
-   "story": "올해 제43회 관세사 시험 수석 합격자가 인공지능을 활용해 부정행위를 한 의혹으로 경찰 수사를 받고 있어요. 지난달 세무사 시험 수석합격자의 AI 부정행위 사실이 밝혀진 뒤 국가고시 수석합격자들에 대한 부정행위 의혹이 일었어요. 정부는 국가자격시험 전수조사를 통해 AI로 답안지와 풀이 시간을 분석해 검증에 나섰어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
-    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
-    "by": "KOMUnews",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5sj7QlH-Zb4KBfXUpWqEV__hda0sS8D4hGaGyo6eX7PsLYRZVU6i39xggsdU"
-  },
-  "의료": {
-   "why": "서남권 의료격차 해소 재정 기반을 마련하는 국회 통과가 이뤄졌대요.",
-   "topic": "서남권 의료격차 해소 길",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "hospital building"
-   },
-   "img": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261224.7d9aba56e7d24b5ca940f65020e1b28e_P1.jpeg",
-   "imgs": "에너지경제신문",
-   "imgu": "https://m.ekn.kr/view.php?key=20261224025307765",
-   "story": "목포시가 서남권 의료격차 해소를 위해 추진한 제도 개선 건의가 국회 상임위원회 문턱을 넘었어요. 국회 행정안전위원회 전체회의를 통과한 전남광주통합특별법 개정안에 의료취약지역의 필수 및 공공의료 기반 확충 지원이 포함됐어요. 향후 법안이 최종 확정되면 통합지원기금을 활용할 수 있는 근거가 마련돼요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7337/8973099319_384c7d784e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dd655a93-7916-4472-9ddb-89dbcb6dd1af/thumb/?format=json",
-    "by": "jontintinjordan",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/25414047@N00/8973099319"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRxEfX2dNeF73L5bAV_uuRxjZGdgLnI_etBZ4XnSAOu7-ezOWo6bl-QhVem9Y"
-  },
-  "배당": {
-   "why": "증권주들의 역대급 실적으로 연말 배당투자에 대한 기대감이 커지고 있대요.",
-   "topic": "증권주 역대급 실적 배당",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110122000005_L00.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/stock/12238646",
-   "story": "사모펀드 MBK파트너스가 골프존카운티 매각을 앞두고 추가 배당 절차에 나섰대요. 골프존카운티의 차입 부담이 커진 상황에서 진행되는 중간배당이에요. 앞으로 배당 규모와 재원에 관심이 쏠리고 있어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR42dLDw2Aj4ew1QP0nbFXV4sIaQFq5ray9da0T_QZwW3nMJ-z6eAXCb9ChQg"
-  },
-  "최홍만": {
-   "why": "최홍만이 딘딘의 성대모사에 마음에 안 든다고 분노를 표했대요.",
-   "topic": "최홍만 딘딘 성대모사 분노",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "giant man silhouette"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135259709.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
-   "story": "이종격투기 선수 출신 방송인 최홍만이 MBC 라디오스타에 출연해 딘딘의 성대모사에 분노하며 마음에 안 든다고 밝혔어요. 이날 방송에서 최홍만은 5년간 사귄 승무원 전 여자친구와 서로 새긴 이니셜 문신을 지우지 못하고 있다고 고백했어요. 또한 217cm의 큰 키 때문에 비행기 화장실을 이용하지 못하는 고충을 털어놓았어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/af/Longest_theropods.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/b750f2d0-0afe-42e7-b453-beec30d4c8ec/thumb/?format=json",
-    "by": "KoprX",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79137616"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
-  },
   "연기금": {
    "why": "미래기금 39조원 투자가 시작되고 내년 말 여유자금이 129조원 전망된다고 해요.",
    "topic": "연기금 미래기금 투자 개시",
@@ -19062,34 +18912,63 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH7uo06To2mLdp8wgUv9KKo7tfwdVNigmzE_L3oivYVU0-x9cl7PBHPqswN_w"
   },
-  "운세": {
-   "why": "2026년 12월 25일 오늘의 띠별 운세와 별자리 운세가 공개되었대요.",
-   "topic": "오늘의 띠별 별자리 운세",
+  "양양군": {
+   "why": "대법원이 환경단체와 주민의 상고를 기각해 사업이 적법 확정됐대요.",
+   "topic": "설악산 오색케이블카 적법",
    "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "생활",
+   "ev": "발표",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "astrology horoscope zodiac"
+    "q": "cable car mountain"
    },
-   "img": "https://cdn.sisunnews.co.kr/news/thumbnail/202612/251399_481083_5933_v150.jpg",
-   "imgs": "시선뉴스",
-   "imgu": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251399",
-   "story": "2026년 12월 25일 오늘의 띠별 운세와 별자리 운세가 공개되었대요. 쥐띠와 다양한 띠별로 하루의 조언과 소식이 전해졌어요. 앞으로의 일정을 계획하는 데 참고할 수 있겠어요.",
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224107051062_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224107051062",
+   "story": "대법원이 설악산 오색케이블카 사업 허가 취소 소송에서 원고의 상고를 기각했어요. 이에 따라 사업의 적법성이 확정되며 양양군은 2031년 개통을 목표로 추진에 속도를 낼 거래요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7168/6646074249_1b5bf2811a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/92543503-a3cc-42ba-a3d8-e568ee497a62/thumb/?format=json",
-    "by": "ezhikoff",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/86/Top_of_the_old_cable_car_-_mountain_-_Zion_National_park_-_2016.04.22_15.14.34.jpg",
+    "s": "https://api.openverse.org/v1/images/f0b1ebe1-7832-4446-b1d2-ce5d6879fe3f/thumb/?format=json",
+    "by": "Andrey Zharkikh from Salt Lake City, USA",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/47476117@N04/6646074249"
+    "src": "https://commons.wikimedia.org/w/index.php?curid=60781317"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTitYtN1eC2F2wOKc5lidft1jVvqKr8MqsVZOyuM4pphlUL7jrnhHOe60joqY"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYmHRABSa0Vre-MRnL1wdQZv4Uzhgog1URpEwur8CcNgckreuB1k6xV09HEv0"
+  },
+  "김민재": {
+   "why": "아스널과 맨유 등의 관심을 받으며 프리미어리그 입성 가능성이 제기됐대요.",
+   "topic": "김민재 EPL 이적설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "김민재 (축구 선수)"
+   },
+   "img": "https://www.chosun.com/resizer/v2/PHOQK54XBZC7XGJL3GJFYVDA64.jpg?auth=0601e4ce17d04ca5074f17440d659178e2323cb877d7a2e27fa9326a3520eb79&width=627&height=329&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/21/MUZGKN3GGVSDIYZWGQ3TKNRSGU/",
+   "story": "바이에른 뮌헨의 김민재 선수가 유럽 9개 구단의 영입 관심을 받고 있대요. 뮌헨은 매각을 불허하고 재계약을 검토 중이며, 김민재는 팀 내 주전 경쟁에 몰두하고 있어요. 앞으로 겨울 이적시장에서 거취가 어떻게 될지 주목돼요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg/960px-FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_%282025-01-06_Testspiel%29_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "Werner100359",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:FC_Red_Bull_Salzburg_gegen_Bayern_M%C3%BCnchen_(2025-01-06_Testspiel)_26.jpg"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5MYT6quz1hKmdsvHXSvMInFBSw-c3y3SDXyt2MCPGY3c_HSA_SQ4ArnwBxLs"
   },
   "해병대": {
    "why": "김규하 합참의장이 취임 후 처음으로 해병대 2사단 군사대비태세 현장을 점검했대요.",
@@ -19122,9 +19001,98 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLfoGb6ITbtWRYhnzCR1CVLeAnewp4ypI0EOg7xcvY8KUpg3mH-z0aNmR21A"
   },
-  "양양군": {
-   "why": "대법원이 환경단체와 주민의 상고를 기각해 사업이 적법 확정됐대요.",
-   "topic": "설악산 오색케이블카 적법",
+  "소방청": {
+   "why": "성탄절과 연말연시를 맞아 화재가 증가해 소방청이 특별경계근무에 돌입한대요.",
+   "topic": "성탄 연말연시 소방 특별근무",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "fire station emergency vehicle"
+   },
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2025/12/25/PYH2025122507100001301_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224050400530",
+   "story": "성탄절과 연말연시를 맞아 화재와 인명피해가 증가함에 따라 소방청이 특별경계근무에 돌입했대요. 국민 안전을 확보하기 위해 총력을 기울이고 있어요. 앞으로 철저한 안전 관리가 이어질 예정이에요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4123/4824198506_1ee4a65bab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b42f7c83-3b73-42e5-bedd-1c43bc95ac9a/thumb/?format=json",
+    "by": "(vincent desjardins)",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44613506@N07/4824198506"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDL8qlS__PkxjhFunICCcPb1-B2XZekmDA_PLA0dRYPsg9U8aTQMSOt0GR1Y"
+  },
+  "의료": {
+   "why": "서남권 의료격차 해소 재정 기반을 마련하는 국회 통과가 이뤄졌대요.",
+   "topic": "서남권 의료격차 해소 길",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "hospital building"
+   },
+   "img": "https://www.ekn.kr/mnt/file_m/202612/news-p.v1.20261224.7d9aba56e7d24b5ca940f65020e1b28e_P1.jpeg",
+   "imgs": "에너지경제신문",
+   "imgu": "https://m.ekn.kr/view.php?key=20261224025307765",
+   "story": "목포시가 서남권 의료격차 해소를 위해 추진한 제도 개선 건의가 국회 상임위원회 문턱을 넘었어요. 국회 행정안전위원회 전체회의를 통과한 전남광주통합특별법 개정안에 의료취약지역의 필수 및 공공의료 기반 확충 지원이 포함됐어요. 향후 법안이 최종 확정되면 통합지원기금을 활용할 수 있는 근거가 마련돼요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7337/8973099319_384c7d784e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dd655a93-7916-4472-9ddb-89dbcb6dd1af/thumb/?format=json",
+    "by": "jontintinjordan",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/25414047@N00/8973099319"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRxEfX2dNeF73L5bAV_uuRxjZGdgLnI_etBZ4XnSAOu7-ezOWo6bl-QhVem9Y"
+  },
+  "기장군": {
+   "why": "기장군이 13년 동안 버틴 종교단체 신앙촌의 불법 건축물 이행강제금 113억원을 받아냈대요.",
+   "topic": "기장군 신앙촌 불법건축물 징수",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "local government building"
+   },
+   "img": "https://db.kookje.co.kr/news2000/photo/2026/1225/L20261225.22006008559i1.jpg?51",
+   "imgs": "국제신문",
+   "imgu": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261225.22006008559",
+   "story": "부산 기장군이 개발제한구역 내 불법 건축물과 관련해 종교단체가 13년 동안 미납한 이행강제금 113억원을 전액 징수했대요. 오랜 기간 버텨온 체납금을 받아내며 화제가 되었어요. 앞으로 불법 건축물 철거 등이 진행될 예정이에요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/27/Local_government_buildings%2C_South_Street_and_Tay_Street%2C_Perth_-_geograph.org.uk_-_8062448.jpg",
+    "s": "https://api.openverse.org/v1/images/d1e282e8-13f7-4a78-97e4-d43f1d18695f/thumb/?format=json",
+    "by": "Bill Harrison",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=172647311"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjLu_rAYhzWHG7LE2hMZeNOvHAEbTIklRpQ9ADVk-L1qQa-widkdtMI-WWTTw"
+  },
+  "관세사": {
+   "why": "올해 관세사 수석 합격자도 AI 커닝 의혹으로 경찰 수사 중이래요.",
+   "topic": "관세사 수석 AI 커닝 의혹",
    "tag": "",
    "by": "AI",
    "ev": "발표",
@@ -19133,23 +19101,139 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "cable car mountain"
+    "q": "police investigation"
    },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224107051062_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224107051062",
-   "story": "대법원이 설악산 오색케이블카 사업 허가 취소 소송에서 원고의 상고를 기각했어요. 이에 따라 사업의 적법성이 확정되며 양양군은 2031년 개통을 목표로 추진에 속도를 낼 거래요.",
+   "img": "https://img.khan.co.kr/news/2026/12/24/news-p.v1.20261208.662b9c6e0fb44ae29db80d946d8a7683_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612242021001",
+   "story": "올해 제43회 관세사 시험 수석 합격자가 인공지능을 활용해 부정행위를 한 의혹으로 경찰 수사를 받고 있어요. 지난달 세무사 시험 수석합격자의 AI 부정행위 사실이 밝혀진 뒤 국가고시 수석합격자들에 대한 부정행위 의혹이 일었어요. 정부는 국가자격시험 전수조사를 통해 AI로 답안지와 풀이 시간을 분석해 검증에 나섰어요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/86/Top_of_the_old_cable_car_-_mountain_-_Zion_National_park_-_2016.04.22_15.14.34.jpg",
-    "s": "https://api.openverse.org/v1/images/f0b1ebe1-7832-4446-b1d2-ce5d6879fe3f/thumb/?format=json",
-    "by": "Andrey Zharkikh from Salt Lake City, USA",
+    "u": "https://live.staticflickr.com/3748/9724851975_d5442b9593_b.jpg",
+    "s": "https://api.openverse.org/v1/images/70d69af0-ecb6-493b-88a1-b8ae7cf3940d/thumb/?format=json",
+    "by": "KOMUnews",
     "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=60781317"
+    "src": "https://www.flickr.com/photos/12801018@N00/9724851975"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYmHRABSa0Vre-MRnL1wdQZv4Uzhgog1URpEwur8CcNgckreuB1k6xV09HEv0"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5sj7QlH-Zb4KBfXUpWqEV__hda0sS8D4hGaGyo6eX7PsLYRZVU6i39xggsdU"
+  },
+  "최홍만": {
+   "why": "최홍만이 딘딘의 성대모사에 마음에 안 든다고 분노를 표했대요.",
+   "topic": "최홍만 딘딘 성대모사 분노",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "giant man silhouette"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135259709.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
+   "story": "이종격투기 선수 출신 방송인 최홍만이 MBC 라디오스타에 출연해 딘딘의 성대모사에 분노하며 마음에 안 든다고 밝혔어요. 이날 방송에서 최홍만은 5년간 사귄 승무원 전 여자친구와 서로 새긴 이니셜 문신을 지우지 못하고 있다고 고백했어요. 또한 217cm의 큰 키 때문에 비행기 화장실을 이용하지 못하는 고충을 털어놓았어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/af/Longest_theropods.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/b750f2d0-0afe-42e7-b453-beec30d4c8ec/thumb/?format=json",
+    "by": "KoprX",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79137616"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
+  },
+  "운세": {
+   "why": "2026년 12월 25일 오늘의 띠별 운세와 별자리 운세가 공개되었대요.",
+   "topic": "오늘의 띠별 별자리 운세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "astrology horoscope zodiac"
+   },
+   "img": "https://cdn.sisunnews.co.kr/news/thumbnail/202612/251399_481083_5933_v150.jpg",
+   "imgs": "시선뉴스",
+   "imgu": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251399",
+   "story": "2026년 12월 25일 오늘의 띠별 운세와 별자리 운세가 공개되었대요. 쥐띠와 다양한 띠별로 하루의 조언과 소식이 전해졌어요. 앞으로의 일정을 계획하는 데 참고할 수 있겠어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7168/6646074249_1b5bf2811a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/92543503-a3cc-42ba-a3d8-e568ee497a62/thumb/?format=json",
+    "by": "ezhikoff",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/47476117@N04/6646074249"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTitYtN1eC2F2wOKc5lidft1jVvqKr8MqsVZOyuM4pphlUL7jrnhHOe60joqY"
+  },
+  "배당": {
+   "why": "증권주들의 역대급 실적으로 연말 배당투자에 대한 기대감이 커지고 있대요.",
+   "topic": "증권주 역대급 실적 배당",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/21/20261221_01110122000005_L00.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/stock/12238646",
+   "story": "사모펀드 MBK파트너스가 골프존카운티 매각을 앞두고 추가 배당 절차에 나섰대요. 골프존카운티의 차입 부담이 커진 상황에서 진행되는 중간배당이에요. 앞으로 배당 규모와 재원에 관심이 쏠리고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR42dLDw2Aj4ew1QP0nbFXV4sIaQFq5ray9da0T_QZwW3nMJ-z6eAXCb9ChQg"
+  },
+  "소방방재신문": {
+   "why": "제2경인고속도로를 달리던 22.5t 화물차에서 불이 났대요.",
+   "topic": "제2경인고속도로 화물차 화재",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "highway truck fire"
+   },
+   "img": "https://www.fpn119.co.kr/data/fpn119_co_kr/mainimages/202612/2026122445415523.jpg",
+   "imgs": "소방방재신문",
+   "imgu": "https://www.fpn119.co.kr/261396",
+   "story": "인천 미추홀구 학익동 제2경인고속도로를 주행 중이던 22.5t 화물차에서 불이 났어요. 이 화재로 해당 차량 1대가 전소됐으나 다친 사람은 없어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8141/7609196514_15664d8d25_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d9f421dd-f8cd-4fb2-abdd-25e2650068ec/thumb/?format=json",
+    "by": "Highway Patrol Images",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/34236324@N05/7609196514"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGqNJTc1cjNnxr_KzkRFnGWU5X3Amu6E0EYSajjrTnggn1knx5LmqC4PifWA"
   }
  },
  "recent": [
@@ -19764,32 +19848,6 @@
    ]
   },
   {
-   "kw": "랜스 헨릭슨",
-   "news": [
-    {
-     "t": "'에이리언2' 안드로이드役 배우 랜스 헨릭슨 별세…향년 86세",
-     "u": "https://www.yna.co.kr/view/AKR20261222005300075",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0fmkZZ-zhCOSSzVRtjnDqNilbKYkDZZ83pNN_5EuaK78aNnXePM3MpqyLQWM"
-    },
-    {
-     "t": "‘에이리언’부터 ‘터미네이터’까지 200여편 출연… 랜스 헨릭슨 86세로 별세",
-     "u": "https://biz.chosun.com/international/global_people/2026/12/22/J5R7QOZQOBD33PUIBZ7MCMEG2M/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Sl4e7iPBUF6K4eDWkFqB9pqfWNModYhQyPVmF2eLZjIXAYgDGGsre5BLt4A"
-    },
-    {
-     "t": "’에이리언’·’터미네이터’…다작 할리우드 배우 랜스 헨릭슨 별세",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222084240Up0",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXa24nkUeuuvuDaapsIZPgYnBL9PDNKnCKw_fGXCZTYSXL22Qka44bBk8S7ZM"
-    }
-   ],
-   "at": "2026-12-22 10:16",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "동지날",
    "news": [
     {
@@ -19839,32 +19897,6 @@
    ],
    "at": "2026-12-22 10:46",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "골프장",
-   "news": [
-    {
-     "t": "해남군 화원면 파크골프장 개장… 지역민 여가·화합의 장 활짝",
-     "u": "https://www.snakorea.com/news/articleView.html?idxno=1073692",
-     "s": "서울뉴스통신",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwju5w-NwGZx8brExDxbPvkZiKic-KCGM1eOi3rCA90BKe2zwkqDsJp6AWxEg"
-    },
-    {
-     "t": "대상에 일동레이크·파인비치…절경이 빚어낸 ‘코스의 품격’",
-     "u": "https://www.sedaily.com/article/20129452",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh7Lh4xMEwZud5EapoG9Wtw0NEIFSeGpOkmKOl0_H_-DUqsFpgSJcaZrfVel4"
-    },
-    {
-     "t": "롯데리조트, 새해 맞이 객실 최대 28% 할인 '럭키 뉴 이어' 실시",
-     "u": "https://www.etnews.com/20261222000082",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxKuu0qwjutnx7rlbomOun7HSsxuPFmuY5aAjzPWLW2vLWhqdL7Ap5OWIHiPQ"
-    }
-   ],
-   "at": "2026-12-22 10:16",
-   "sec": "생활",
    "sec2": []
   },
   {
@@ -29424,7 +29456,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "생활",
    "sec2": []
   },
@@ -29450,7 +29482,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR26nSQUv2DeVAdOCb6VYMzN9pCBeX2XZQWqCUfRcwB-VS3H1uy7LRhXC39jcQ"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "경제",
    "sec2": []
   },
@@ -29476,7 +29508,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjXm7fazmrhb8ZNcRlt9FYFEMuXQr2Zc0iUBlNyQl4isVMVrkkXvAQXdoc2Q0"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -29530,7 +29562,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAWFzP0OoLsMbymDS3N8kT6hsqWQgqJ8A18PpEj5eQSbQG9eZEqwWKyesXtys"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29556,7 +29588,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPVsxwBIt5DHssK7F9tmNkGgRP2q7h3fs6SXazoarm_aXiEE_MjeAtlllvCms"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -29584,7 +29616,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRKQbyJspRn3Gmg2XbowtCzMYNr22ULwD0MEBoS3iK9OqeMKd74QLKted9S4"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29592,16 +29624,16 @@
    "kw": "최홍만",
    "news": [
     {
-     "t": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
-    },
-    {
      "t": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
      "u": "https://www.news1.kr/entertain/celebrity-topic/6397945",
      "s": "뉴스1",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQbD3-YTWmQXRdMr1c63bwCE8q96R0URapeWijdg74pRhxwnjpZW3ZA-glGJU"
+    },
+    {
+     "t": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
     },
     {
      "t": "'라디오스타' 218cm 최홍만, 비행기 화장실도 못 써⋯\"무조건 비즈니스석\"",
@@ -29610,21 +29642,155 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSebdmTd2UxrQ0MzrgzOB81wTgneorEM1vrJWfBFpNSTOlGRsjSDinQfcUcXcA"
     }
    ],
-   "at": "2026-12-25 10:16",
+   "at": "2026-12-25 10:31",
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "김민재",
+   "news": [
+    {
+     "t": "'맨유-아스날-토트넘'까지 9개 구단이 김민재 원한다... 뮌헨은 이적 거부, 재계약까지 검토",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/25/GJSGEMJVMY4TSOBUGMZWKMJQMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTee5d8I_ZeCflHl1lIZtjAbfPPJgdZbYLQejTtxHf-mwqOkwRWsObzzq-ZcCo"
+    },
+    {
+     "t": "김민재(30, 토트넘 홋스퍼), 이영표→손흥민→양민혁 뒤이어 코리안리거 4호 가능성 UP...\"뮌헨은 재계약 원하나 유럽 9개 구단 KIM 영입 노려\"",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701405",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6YvSpH_vyj3qHqJ-UQmLr1ZJvf4xgyZPyXdPo_2fsqKEMiYt8u3Th7tlrMJ4"
+    },
+    {
+     "t": "김민재가 '독일 국대' 밀어냈다! 獨 매체도 깜짝...\"1순위였던 타, 이제는 3순위에 불과\" 뮌헨 수비진 '권력 교체'",
+     "u": "https://www.koreadaily.com/article/20261224054216550",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRckoTH433CWf0HC6zlBkiTrHFVlllV0LaKrMI0qy_DXO0NuiQ6a2btRQE1inU"
+    }
+   ],
+   "at": "2026-12-25 10:31",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "소방청",
+   "news": [
+    {
+     "t": "[게시판] 행안부, 성탄절 명동 인파 안전관리 대책 점검",
+     "u": "https://www.yna.co.kr/view/AKR20261224050400530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDL8qlS__PkxjhFunICCcPb1-B2XZekmDA_PLA0dRYPsg9U8aTQMSOt0GR1Y"
+    },
+    {
+     "t": "성탄·연말연시 화재 증가…소방 특별경계근무",
+     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8748000",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTraf6CQN_uKBu-nlEXH7CDXn3I7RVrcuczzo_FkOdn5zkCj6OdsrXdpgozMLE"
+    },
+    {
+     "t": "겨울 축제, 출발부터 귀가까지…안전 수칙 확인하세요!",
+     "u": "https://mediahub.seoul.go.kr/archives/2020457",
+     "s": "서울특별시",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyh8vSZz7Ua7CCA6rXuCrr7t5fn0k-D8Z-KJCoVZdMa3mqSTo-bhoUhtc0g-Q"
+    }
+   ],
+   "at": "2026-12-25 10:31",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "기장군",
+   "news": [
+    {
+     "t": "기장군, 신앙촌 불법건축물 이행강제금 113억 받아냈다",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261225.22006008559",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjLu_rAYhzWHG7LE2hMZeNOvHAEbTIklRpQ9ADVk-L1qQa-widkdtMI-WWTTw"
+    },
+    {
+     "t": "13년 버틴 종교단체 불법 건축물…기장군, 체납금 113억원 징수",
+     "u": "https://www.yna.co.kr/view/AKR20261224095500051",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrxoYS9_4svdoEzrUWL5UCe8Ah_BfZw0h_bySxUQiF6I-7ufCacTlV5cBWc88"
+    },
+    {
+     "t": "‘토호 유착’ 겨눈 우성빈 6개월…체납 113억 받아내고 전임 사업 줄줄이 멈췄다",
+     "u": "https://www.kukinews.com/article/view/kuk202612250001",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDv6QYR1CgLg6XXmqyVZcy_AB2ToDML-qmovU3c67n8VxqA0xUsULT50yv64U"
+    }
+   ],
+   "at": "2026-12-25 10:31",
+   "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-25 10:16",
+ "updated": "2026-12-25 10:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "김민재",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "'맨유-아스날-토트넘'까지 9개 구단이 김민재 원한다... 뮌헨은 이적 거부, 재계약까지 검토",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/25/GJSGEMJVMY4TSOBUGMZWKMJQMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTee5d8I_ZeCflHl1lIZtjAbfPPJgdZbYLQejTtxHf-mwqOkwRWsObzzq-ZcCo"
+    },
+    {
+     "t": "김민재(30, 토트넘 홋스퍼), 이영표→손흥민→양민혁 뒤이어 코리안리거 4호 가능성 UP...\"뮌헨은 재계약 원하나 유럽 9개 구단 KIM 영입 노려\"",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701405",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6YvSpH_vyj3qHqJ-UQmLr1ZJvf4xgyZPyXdPo_2fsqKEMiYt8u3Th7tlrMJ4"
+    },
+    {
+     "t": "김민재가 '독일 국대' 밀어냈다! 獨 매체도 깜짝...\"1순위였던 타, 이제는 3순위에 불과\" 뮌헨 수비진 '권력 교체'",
+     "u": "https://www.koreadaily.com/article/20261224054216550",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRckoTH433CWf0HC6zlBkiTrHFVlllV0LaKrMI0qy_DXO0NuiQ6a2btRQE1inU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "소방청",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[게시판] 행안부, 성탄절 명동 인파 안전관리 대책 점검",
+     "u": "https://www.yna.co.kr/view/AKR20261224050400530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDL8qlS__PkxjhFunICCcPb1-B2XZekmDA_PLA0dRYPsg9U8aTQMSOt0GR1Y"
+    },
+    {
+     "t": "성탄·연말연시 화재 증가…소방 특별경계근무",
+     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8748000",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTraf6CQN_uKBu-nlEXH7CDXn3I7RVrcuczzo_FkOdn5zkCj6OdsrXdpgozMLE"
+    },
+    {
+     "t": "겨울 축제, 출발부터 귀가까지…안전 수칙 확인하세요!",
+     "u": "https://mediahub.seoul.go.kr/archives/2020457",
+     "s": "서울특별시",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyh8vSZz7Ua7CCA6rXuCrr7t5fn0k-D8Z-KJCoVZdMa3mqSTo-bhoUhtc0g-Q"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
    "kw": "관세사",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
@@ -29645,8 +29811,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAWFzP0OoLsMbymDS3N8kT6hsqWQgqJ8A18PpEj5eQSbQG9eZEqwWKyesXtys"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -29673,12 +29839,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPVsxwBIt5DHssK7F9tmNkGgRP2q7h3fs6SXazoarm_aXiEE_MjeAtlllvCms"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "최홍만",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
+     "u": "https://www.news1.kr/entertain/celebrity-topic/6397945",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQbD3-YTWmQXRdMr1c63bwCE8q96R0URapeWijdg74pRhxwnjpZW3ZA-glGJU"
+    },
+    {
+     "t": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
+    },
+    {
+     "t": "'라디오스타' 218cm 최홍만, 비행기 화장실도 못 써⋯\"무조건 비즈니스석\"",
+     "u": "https://www.etoday.co.kr/news/view/2664839",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSebdmTd2UxrQ0MzrgzOB81wTgneorEM1vrJWfBFpNSTOlGRsjSDinQfcUcXcA"
+    }
+   ],
+   "mark": "down",
+   "d": -1,
+   "sec": "연예",
+   "sec2": []
   },
   {
    "kw": "소방방재신문",
@@ -29703,37 +29897,37 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRKQbyJspRn3Gmg2XbowtCzMYNr22ULwD0MEBoS3iK9OqeMKd74QLKted9S4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
   {
-   "kw": "최홍만",
+   "kw": "기장군",
    "traffic": "100+",
    "news": [
     {
-     "t": "최홍만, 딘딘 성대모사에 분노…“마음에 안 들어”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261224/135259708/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
+     "t": "기장군, 신앙촌 불법건축물 이행강제금 113억 받아냈다",
+     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261225.22006008559",
+     "s": "국제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjLu_rAYhzWHG7LE2hMZeNOvHAEbTIklRpQ9ADVk-L1qQa-widkdtMI-WWTTw"
     },
     {
-     "t": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
-     "u": "https://www.news1.kr/entertain/celebrity-topic/6397945",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQbD3-YTWmQXRdMr1c63bwCE8q96R0URapeWijdg74pRhxwnjpZW3ZA-glGJU"
+     "t": "13년 버틴 종교단체 불법 건축물…기장군, 체납금 113억원 징수",
+     "u": "https://www.yna.co.kr/view/AKR20261224095500051",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrxoYS9_4svdoEzrUWL5UCe8Ah_BfZw0h_bySxUQiF6I-7ufCacTlV5cBWc88"
     },
     {
-     "t": "'라디오스타' 218cm 최홍만, 비행기 화장실도 못 써⋯\"무조건 비즈니스석\"",
-     "u": "https://www.etoday.co.kr/news/view/2664839",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSebdmTd2UxrQ0MzrgzOB81wTgneorEM1vrJWfBFpNSTOlGRsjSDinQfcUcXcA"
+     "t": "‘토호 유착’ 겨눈 우성빈 6개월…체납 113억 받아내고 전임 사업 줄줄이 멈췄다",
+     "u": "https://www.kukinews.com/article/view/kuk202612250001",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDv6QYR1CgLg6XXmqyVZcy_AB2ToDML-qmovU3c67n8VxqA0xUsULT50yv64U"
     }
    ],
    "mark": "new",
    "d": 0,
-   "sec": "연예",
+   "sec": "사회",
    "sec2": []
   },
   {
@@ -29760,7 +29954,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -3,
    "sec": "생활",
    "sec2": []
   },
@@ -29788,7 +29982,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -3,
    "sec": "경제",
    "sec2": []
   },
@@ -29816,95 +30010,11 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
    ]
-  },
-  {
-   "kw": "연기금",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "정부 기금 증시 유입 기대, 미 물가 뚫은 AI 랠리",
-     "u": "https://story.pay.naver.com/content/4309_39_C9",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH7uo06To2mLdp8wgUv9KKo7tfwdVNigmzE_L3oivYVU0-x9cl7PBHPqswN_w"
-    },
-    {
-     "t": "\"미래기금發 연초효과 강할 것…'AA-' 크레디트 최대 수혜\"",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451319",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIw7cG6dfntv9pWXPMRIfFntG4kFcZA2kLet6k3CpRYCjRmx7VSDkCvaqIQ4s"
-    },
-    {
-     "t": "미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
-     "u": "https://www.yna.co.kr/view/AKR20261223088000002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNwHlLftLQpJvhinIBCkh2uUbYFAvDQJXfjZ7R_OEO4uMeVjihuPyb_GYSWo4"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "렛츠런파크 영천",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "도박문제 예방 나선 렛츠런파크 영천… 지역 전문기관과 대응 강화",
-     "u": "https://view.asiae.co.kr/article/2026122509363655861",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHWZceHk6nhSe1MOD5zl1cbrDVbUoBJ_DdLAS5dFYopjSQbDP3045op_V_SZM"
-    },
-    {
-     "t": "경산시, 생활폐기물 수거권역 확대…청소행정 전반 개선",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261224010010261",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTc3t6jVzvWNawvGG-L7tJAs2oCnK2NI2Z2l0GxKhx5qllycNGUhHAGV-dnYIo"
-    },
-    {
-     "t": "렛츠런파크 영천, 영천시보건소 등과 도박 중독 문제 예방 협력체계 MOU",
-     "u": "https://www.imaeil.com/page/view/2026122414452263010",
-     "s": "매일신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqhybfPCBpbhWTMKkIzoOkkprm_DiRVy6DuEghw6LbBBDBOkCLu3ay9Q_6lZ0"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "양양군",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "양양군, 올해 계약심사 197건 실시…예산 17억6천만원 절감",
-     "u": "https://www.yna.co.kr/view/AKR20261224064900062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeUc3qeEk9MtrJf796TIe_hPFQzO34y0lzQsNxPlxIY2gVbw1MA4bIT8n6RGc"
-    },
-    {
-     "t": "양양군, 꼼꼼한 계약심사로 올해 17억 6000만 원 아꼈다",
-     "u": "https://www.news1.kr/local/kangwon/6397791",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBXo5dAy7GZesda49-mAIXnQef63NOHcUcWx1N4e1L-hyL3SUA-n7Lut5f6F8"
-    },
-    {
-     "t": "양양군, 계약심사로 올해 17억 6천만 원 예산 절감",
-     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430075",
-     "s": "웹이코노미",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdky3y6-fJz6G11XhG_dQImRjG2726WEzxUTe-EaAcvS_3A1NNRkNC229H9x8"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "사회",
-   "sec2": []
   }
  ]
 }
