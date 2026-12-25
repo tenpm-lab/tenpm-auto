@@ -2032,7 +2032,7 @@
   {
    "kw": "영화",
    "first": "13:01",
-   "last": "14:16",
+   "last": "14:31",
    "best": 1,
    "news": [
     {
@@ -2062,7 +2062,7 @@
   {
    "kw": "티맵",
    "first": "13:01",
-   "last": "14:16",
+   "last": "14:31",
    "best": 2,
    "news": [
     {
@@ -2072,16 +2072,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC2ZosgnBBf4T47FtvMT5VOgZCZp1rJfvoqfwWmCCgoZtCgLpwPf1JBphZ7f8"
     },
     {
-     "t": "골드만삭스, 티맵모빌리티 6천억원에 경영권 인수…SK스퀘어 2대주주로",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855123",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKsxY3Fre1IfQJxCYMwfBVDoIDtarTL4ZoVZM6np_EFa9pMRx15bZHtt2P4oo"
-    },
-    {
      "t": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화",
      "u": "https://v.daum.net/v/UqLeK46bQs",
      "s": "Daum",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO_ot6Kt_cf2Vv8eC49GtYw4pto-TA1fq_7aGjb8CG8vDF2MHTbACdw_xUA9s"
+    },
+    {
+     "t": "韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널]",
+     "u": "https://www.sedaily.com/article/20130871",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcJDSOzWlPuxiGmqF7FUWiQ7Mtwc9GpbC2Q729lYfMB2yLqbT3fb2UWiBuZ1M"
     }
    ],
    "sec": "경제",
@@ -2150,7 +2150,7 @@
   {
    "kw": "코엑스",
    "first": "13:31",
-   "last": "14:16",
+   "last": "14:31",
    "best": 1,
    "news": [
     {
@@ -2178,7 +2178,7 @@
   {
    "kw": "광화문 크리스마스 마켓",
    "first": "13:31",
-   "last": "14:16",
+   "last": "14:31",
    "best": 2,
    "news": [
     {
@@ -2206,7 +2206,7 @@
   {
    "kw": "덤프 트럭",
    "first": "13:46",
-   "last": "14:16",
+   "last": "14:31",
    "best": 1,
    "news": [
     {
@@ -2234,7 +2234,7 @@
   {
    "kw": "이재호",
    "first": "13:46",
-   "last": "14:16",
+   "last": "14:31",
    "best": 2,
    "news": [
     {
@@ -2264,7 +2264,7 @@
   {
    "kw": "김민",
    "first": "14:01",
-   "last": "14:16",
+   "last": "14:31",
    "best": 1,
    "news": [
     {
@@ -2290,6 +2290,34 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "여자 야구",
+   "first": "14:31",
+   "last": "14:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "김현아, 여자 야구 꿈나무 119명에게 크리스마스 선물",
+     "u": "https://www.donga.com/news/Sports/article/all/20261224/135261691/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRojCu-X7mk4RIDSbv1QjaCdsZVAGyjqig7Pgkb3tovUyG6WpMumvtIUSJxUCE"
+    },
+    {
+     "t": "여자야구 국가대표 김현아, 꿈나무 119명에 타격장갑 선물",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923029",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqeLn4156bWnGv-6EDm1cgC59inC0C31L4vYQEbdXd2uMqPO8Zm1pjEvbyQUU"
+    },
+    {
+     "t": "'전액 사비' 통 큰 선물! 여자야구 국가대표 김현아, 유소녀 야구선수 119명 위해 배팅장갑 후원",
+     "u": "https://biz.chosun.com/sports/baseball/2026/12/24/MEZTQNJXHEYDIYRQGY2DGMDCGQ/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYPmgYWt7wQvRssCbcIugzJ5Ie2O5YUpt0GwUDnWRGli0EP15McumYqAuZ_Zc"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
@@ -9377,35 +9405,6 @@
    "img": "https://stock.mk.co.kr/images/default.jpg",
    "imgs": "매일경제 마켓",
    "imgu": "https://stock.mk.co.kr/news/view/1221700"
-  },
-  "여자 야구": {
-   "why": "여성 야구팬들이 KBO 심판학교에 다시 찾아온 이유를 보도했대요.",
-   "topic": "KBO 심판학교 찾은 여성들",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball umpire school"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=893,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122211594597679_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/sports/2026/12/22/2026122211594597679",
-   "story": "여성 야구팬들이 규칙을 더 잘 알고 싶어 KBO 심판학교를 다시 찾았대요. 제주와 울산 등 전국에서 모인 야구팬들이 강추위 속에서 심판 양성 과정 교육에 참여했어요. 전직 프로야구 선수도 심판으로 새로운 도전을 시작했다고 해요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2922/14516808772_cfdb602dc5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a553b388-9411-4c05-ba03-afca72d88cc9/thumb/?format=json",
-    "by": "Ken Lund",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/75683070@N00/14516808772"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrLk-JRf8Jbi179djeXa9jfECbFn85V-_uaEJ2Dvqgz2pQL1INauG6ArGJ_U"
   },
   "이승환": {
    "why": "가수 이승환이 자신을 조롱한 윤서인 상대로 낸 손해배상 소송 1심에서 패소했대요.",
@@ -19781,6 +19780,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7cKE0UlZvnsepoA6Wht8f3pbzp32qLMN88UFPQpwryhWSI0CCvSp71DSI7eU"
   },
+  "달성군": {
+   "why": "대구 달성군이 새마을금고중앙회 등 공공기관 4곳 유치를 추진하고 있대요.",
+   "topic": "달성군 공공기관 유치 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "local government office building"
+   },
+   "img": "https://img9.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122306660001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224118300053",
+   "story": "대구 달성군이 새마을금고중앙회 등 공공기관 4곳 유치를 추진하고 있어요. 2차 공공기관 이전을 앞두고 유치전에 본격적으로 나선 모습이에요. 다만 지역에서는 실질적 상생과 체계적 도시계획이 필요하다는 목소리도 나와요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5239/5909151988_c5939fe2e3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c8a8db9a-deb7-457a-9dca-f0fc6e980f82/thumb/?format=json",
+    "by": "Carbon Visuals",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/42782368@N03/5909151988"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIP9Em67AqdbR2zxH-YHEizLYRqn1-ZilwAEkC8OXqdpG6GI9kuKopsoKf9_E"
+  },
   "광화문 크리스마스 마켓": {
    "why": "서울 도심 곳곳에서 성탄절을 맞아 광화문 등에 성탄 마켓이 열렸대요.",
    "topic": "광화문 성탄 마켓 개최",
@@ -19809,66 +19837,6 @@
     "src": "https://www.flickr.com/photos/55856449@N04/15776433507"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQO2NDckKkf4XJ-2-q-n6p6ICbjQ3BEg7Ff086dQuL_KffNHaEckHW9EqARdU"
-  },
-  "코엑스": {
-   "why": "올해 마지막 주말에 갈 만한 코엑스 아트페어와 전시가 열렸대요.",
-   "topic": "코엑스 아트페어 전시",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "art fair exhibition"
-   },
-   "img": "https://img.newspim.com/news/2026/12/24/2612241527238890_650_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20261224000776",
-   "story": "코엑스에서 올해 마지막 주말을 맞아 2026 서울아트쇼 등 다양한 전시와 행사가 열렸대요. 크리스마스와 연말을 맞아 문화 나들이를 즐길 수 있는 작품들이 마련됐어요. 앞으로 남은 연말 기간 동안 방문객들의 발길이 이어질 것으로 보여요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2760/4427533816_43abdf418e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d7560390-0081-47b5-a8b1-10e2a986f174/thumb/?format=json",
-    "by": "See-ming Lee (SML)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/48973657@N00/4427533816"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRat6vmffvdL4il2ta0ih-IGDTcdQHYDCl1qGhN-_KRvgvYGyiGMzjugXIb4So"
-  },
-  "이재호": {
-   "why": "인천경찰청이 이재호 연수구청장의 수의계약 청탁 의혹 수사에 착수했대요.",
-   "topic": "이재호 연수구청장 수의계약 수사",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police station building"
-   },
-   "img": "https://cdn.kodominnews.com/news/thumbnail/202612/87859_98157_5533_v150.jpg",
-   "imgs": "전국도민뉴스",
-   "imgu": "https://www.kodominnews.com/news/articleView.html?idxno=87859",
-   "story": "인천경찰청이 이재호 연수구청장의 수의계약 청탁 의혹에 대한 수사에 착수했어요. 연수구청장의 수의계약 특혜 의혹과 관련해 경찰이 수사에 나선 상태예요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Former_Windsor_Police_Station_-_Building_2.jpg",
-    "s": "https://api.openverse.org/v1/images/56f255ae-2dff-485b-aab4-c7fff292dae3/thumb/?format=json",
-    "by": "Collywolly",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=98805980"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdQkTc90_UyovOtfje8XvyOYx-feNvqKEMIuQh_spYNEI5tyyJU0VykB5jAEc"
   },
   "김민": {
    "why": "양궁 선수 김우진과 배우 김민 등 12명이 올해 제야의 종을 울린대요.",
@@ -19901,9 +19869,71 @@
    "sd": "2026-12-25",
    "st": 0
   },
-  "달성군": {
-   "why": "대구 달성군이 새마을금고중앙회 등 공공기관 4곳 유치를 추진하고 있대요.",
-   "topic": "달성군 공공기관 유치 추진",
+  "영화": {
+   "why": "40년 만에 게임으로 탄생한 젤다의 전설 실사 영화가 내년 4월에 개봉하며 첫 예고편이 공개되었대요.",
+   "topic": "젤다의 전설 실사 영화",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "fantasy game trailer"
+   },
+   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fthe-legend-of-zelda-live-action-movie-link-trailer-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+   "imgs": "Hypebeast.KR",
+   "imgu": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
+   "story": "넷플릭스 영화 크로스2 제작보고회에서 배우 차인표가 데뷔 24년 차인 윤경호를 신인으로 착각한 일화를 공개했어요. 이를 두고 무례하다는 지적과 단순한 해프닝이라는 의견이 대립하며 온라인상에서 갑론을박이 이어지고 있어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/51793469535_a6fdb26f2a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b926d5f6-dba4-40a7-8c23-0122f6557e3a/thumb/?format=json",
+    "by": "Daniel Mennerich",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/29858421@N04/51793469535"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZp12C_o5OM7GGaWQVkmaBPmKK5BU8LVMFw0cUOxsT2dBg2mY48MiUw06Pmbw"
+  },
+  "이재호": {
+   "why": "인천경찰청이 이재호 연수구청장의 수의계약 청탁 의혹 수사에 착수했대요.",
+   "topic": "이재호 연수구청장 수의계약 수사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police station building"
+   },
+   "img": "https://cdn.kodominnews.com/news/thumbnail/202612/87859_98157_5533_v150.jpg",
+   "imgs": "전국도민뉴스",
+   "imgu": "https://www.kodominnews.com/news/articleView.html?idxno=87859",
+   "story": "인천경찰청이 이재호 연수구청장의 수의계약 청탁 의혹에 대한 수사에 착수했어요. 연수구청장의 수의계약 특혜 의혹과 관련해 경찰이 수사에 나선 상태예요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Former_Windsor_Police_Station_-_Building_2.jpg",
+    "s": "https://api.openverse.org/v1/images/56f255ae-2dff-485b-aab4-c7fff292dae3/thumb/?format=json",
+    "by": "Collywolly",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=98805980"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdQkTc90_UyovOtfje8XvyOYx-feNvqKEMIuQh_spYNEI5tyyJU0VykB5jAEc"
+  },
+  "덤프 트럭": {
+   "why": "안산 아파트 공사장에서 하역 작업하던 60대 운전자가 자재에 깔려 사망했대요.",
+   "topic": "안산 아파트공사장 트럭 사망",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -19912,23 +19942,81 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "local government office building"
+    "q": "construction site accident"
    },
-   "img": "https://img9.yna.co.kr/photo/yna/YH/2026/12/23/PYH2026122306660001300_P4.jpg",
+   "img": "https://img0.yna.co.kr/photo/cms/2026/10/07/07/PCM20261007000107061_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224118300053",
-   "story": "대구 달성군이 새마을금고중앙회 등 공공기관 4곳 유치를 추진하고 있어요. 2차 공공기관 이전을 앞두고 유치전에 본격적으로 나선 모습이에요. 다만 지역에서는 실질적 상생과 체계적 도시계획이 필요하다는 목소리도 나와요.",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224159500061",
+   "story": "경기 안산시 아파트 건설 현장에서 60대 덤프트럭 운전자가 자재에 깔려 숨졌어요. 하역 작업을 준비하던 중 6.5t 무게의 철제 자재에 깔린 것으로 조사됐어요. 사고가 발생한 현장은 GS건설의 공사 현장이에요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5239/5909151988_c5939fe2e3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c8a8db9a-deb7-457a-9dca-f0fc6e980f82/thumb/?format=json",
-    "by": "Carbon Visuals",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/42782368@N03/5909151988"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6b/HK_Central_76-82_Queen%27s_Road_construction_site_Accident_Statics_data_sign_Jan-2016_DSC.JPG",
+    "s": "https://api.openverse.org/v1/images/cbd88a44-03f9-45c8-b4e4-e32d5fb2f0b6/thumb/?format=json",
+    "by": "Maeao Wingta Zchaung",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=46131875"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIP9Em67AqdbR2zxH-YHEizLYRqn1-ZilwAEkC8OXqdpG6GI9kuKopsoKf9_E"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqj-oS8JnW4fcy3lPX86ZCD5PcRC4iiqmSdI3GZ9FGu_7AMMlhLR4kz6xa6io"
+  },
+  "여자 야구": {
+   "why": "여성 야구팬들이 KBO 심판학교에 다시 찾아온 이유를 보도했대요.",
+   "topic": "KBO 심판학교 찾은 여성들",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball umpire school"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=893,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026122211594597679_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/sports/2026/12/22/2026122211594597679",
+   "story": "여자야구 국가대표 포수 김현아 선수가 유소녀 선수 119명에게 배팅장갑을 선물했어요. 전액 사비로 마련한 크리스마스 선물이라 큰 화제가 되었어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2922/14516808772_cfdb602dc5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a553b388-9411-4c05-ba03-afca72d88cc9/thumb/?format=json",
+    "by": "Ken Lund",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/75683070@N00/14516808772"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrLk-JRf8Jbi179djeXa9jfECbFn85V-_uaEJ2Dvqgz2pQL1INauG6ArGJ_U"
+  },
+  "코엑스": {
+   "why": "올해 마지막 주말에 갈 만한 코엑스 아트페어와 전시가 열렸대요.",
+   "topic": "코엑스 아트페어 전시",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "art fair exhibition"
+   },
+   "img": "https://img.newspim.com/news/2026/12/24/2612241527238890_650_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261224000776",
+   "story": "코엑스에서 올해 마지막 주말을 맞아 2026 서울아트쇼 등 다양한 전시와 행사가 열렸대요. 크리스마스와 연말을 맞아 문화 나들이를 즐길 수 있는 작품들이 마련됐어요. 앞으로 남은 연말 기간 동안 방문객들의 발길이 이어질 것으로 보여요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2760/4427533816_43abdf418e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d7560390-0081-47b5-a8b1-10e2a986f174/thumb/?format=json",
+    "by": "See-ming Lee (SML)",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/48973657@N00/4427533816"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRat6vmffvdL4il2ta0ih-IGDTcdQHYDCl1qGhN-_KRvgvYGyiGMzjugXIb4So"
   },
   "티맵": {
    "why": "골드만삭스가 티맵모빌리티 경영권을 인수하며 10년 만에 한국 바이아웃을 성사시켰대요.",
@@ -19960,66 +20048,6 @@
     "src": "https://www.flickr.com/photos/72746018@N00/19571637556"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC2ZosgnBBf4T47FtvMT5VOgZCZp1rJfvoqfwWmCCgoZtCgLpwPf1JBphZ7f8"
-  },
-  "덤프 트럭": {
-   "why": "안산 아파트 공사장에서 하역 작업하던 60대 운전자가 자재에 깔려 사망했대요.",
-   "topic": "안산 아파트공사장 트럭 사망",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "construction site accident"
-   },
-   "img": "https://img0.yna.co.kr/photo/cms/2026/10/07/07/PCM20261007000107061_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224159500061",
-   "story": "경기 안산시 아파트 건설 현장에서 60대 덤프트럭 운전자가 자재에 깔려 숨졌어요. 하역 작업을 준비하던 중 6.5t 무게의 철제 자재에 깔린 것으로 조사됐어요. 사고가 발생한 현장은 GS건설의 공사 현장이에요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6b/HK_Central_76-82_Queen%27s_Road_construction_site_Accident_Statics_data_sign_Jan-2016_DSC.JPG",
-    "s": "https://api.openverse.org/v1/images/cbd88a44-03f9-45c8-b4e4-e32d5fb2f0b6/thumb/?format=json",
-    "by": "Maeao Wingta Zchaung",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=46131875"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqj-oS8JnW4fcy3lPX86ZCD5PcRC4iiqmSdI3GZ9FGu_7AMMlhLR4kz6xa6io"
-  },
-  "영화": {
-   "why": "40년 만에 게임으로 탄생한 젤다의 전설 실사 영화가 내년 4월에 개봉하며 첫 예고편이 공개되었대요.",
-   "topic": "젤다의 전설 실사 영화",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fantasy game trailer"
-   },
-   "img": "https://image-cdn.hypb.st/https%3A%2F%2Fkr.hypebeast.com%2Ffiles%2F2026%2F12%2Fthe-legend-of-zelda-live-action-movie-link-trailer-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-   "imgs": "Hypebeast.KR",
-   "imgu": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
-   "story": "넷플릭스 영화 크로스2 제작보고회에서 배우 차인표가 데뷔 24년 차인 윤경호를 신인으로 착각한 일화를 공개했어요. 이를 두고 무례하다는 지적과 단순한 해프닝이라는 의견이 대립하며 온라인상에서 갑론을박이 이어지고 있어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/51793469535_a6fdb26f2a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b926d5f6-dba4-40a7-8c23-0122f6557e3a/thumb/?format=json",
-    "by": "Daniel Mennerich",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/29858421@N04/51793469535"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZp12C_o5OM7GGaWQVkmaBPmKK5BU8LVMFw0cUOxsT2dBg2mY48MiUw06Pmbw"
   }
  },
  "recent": [
@@ -20478,35 +20506,6 @@
    ]
   },
   {
-   "kw": "수출규제",
-   "news": [
-    {
-     "t": "미 의회, 대중 첨단 AI칩 수출통제법 가결...트럼프 서명만 남아",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612221102283621",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwr4Uekae0K310PuE6lCRVjfOfr0jQbow-FimSb0aEGKhfyVxRAdXM1msmb7o"
-    },
-    {
-     "t": "美상무부, 자국 데이터센터 中 원격접속도 차단",
-     "u": "https://www.yna.co.kr/view/AKR20261222103100009?section=market-plus/all",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8Jn2S9gMytiI7QD5ixluFs5JNOjVJwpHC2dO2kTzLhZT6w1sACzlhwtTLbV0"
-    },
-    {
-     "t": "美, 중국의 AI 반도체 ‘원격 사용’도 막는다…클라우드 규제 추진",
-     "u": "https://www.donga.com/news/Inter/article/all/20261222/135245020/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWQBEdUIolEF15i7oyGg7oGwFKHLk1nmfhypgjRsdTB25Mxq9Xx-hGtGlWqY"
-    }
-   ],
-   "at": "2026-12-22 14:16",
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "사회"
-   ]
-  },
-  {
    "kw": "권한쟁의심판",
    "news": [
     {
@@ -20532,34 +20531,6 @@
    "sec": "사회",
    "sec2": [
     "정치"
-   ]
-  },
-  {
-   "kw": "전투기",
-   "news": [
-    {
-     "t": "F-35 닮은 한국 KF-21…美 매체가 ‘진짜 경쟁자’로 꼽은 전투기는? [밀리터리+]",
-     "u": "https://nownews.seoul.co.kr/news/newsView.php?id=20261221601017",
-     "s": "나우뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTa1DKcmNz03zDIyGvdKNQ0HBI1YwLX8QQpvEe_Xxr4KiCZCrhMnuVdRaQkA9E"
-    },
-    {
-     "t": "록히드마틴도 주목한 KAI 디지털 엔지니어링…KF-21 개발비 1.2조원 절감",
-     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318231",
-     "s": "스트레이트뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy2Uk-LqnHXWKRDNqyzomMDIHlhBS0Ps5iEwecrV-CLXOhOXI7KaIyQsz2zYw"
-    },
-    {
-     "t": "美·中은 6세대 전투기·무인기 질주…투자·전략 한계 마주한 한국 [K항공우주, 미래 전장을 열다①]",
-     "u": "https://www.newsis.com/view/NISX20261218_0003915517",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvM7AJrG8MJanUNKiLb4ralsFoKw2RHC767QQa6pYlk1bhk_-l0mzgr9k_FjM"
-    }
-   ],
-   "at": "2026-12-22 14:16",
-   "sec": "IT",
-   "sec2": [
-    "경제"
    ]
   },
   {
@@ -21147,25 +21118,25 @@
    "kw": "여자 야구",
    "news": [
     {
-     "t": "꿈 찾아 미국으로… 방망이가 불타오르네",
-     "u": "https://www.chosun.com/sports/world-baseball/2026/12/22/VYSGFHG65JDGBOMHYMGGHLX5K4/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWECHjqIOCTQ8NGtJi4xZnrZi-k6TsRiszMPuKurdUhtmkSsdoehKcN3ob09s"
+     "t": "김현아, 여자 야구 꿈나무 119명에게 크리스마스 선물",
+     "u": "https://www.donga.com/news/Sports/article/all/20261224/135261691/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRojCu-X7mk4RIDSbv1QjaCdsZVAGyjqig7Pgkb3tovUyG6WpMumvtIUSJxUCE"
     },
     {
-     "t": "박주아 美 여자야구 첫 시즌 타율 4할…재계약 완료",
-     "u": "https://news.jkn.co.kr/post/1186443",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWpiR73fn2CPA20Uo0LI0UcC3HF9ocCnqz9PYVYLQE1aHnaQqXhIBXDa8YCg"
+     "t": "여자야구 국가대표 김현아, 꿈나무 119명에 타격장갑 선물",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923029",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqeLn4156bWnGv-6EDm1cgC59inC0C31L4vYQEbdXd2uMqPO8Zm1pjEvbyQUU"
     },
     {
-     "t": "여자야구 선수→기록원→피치클락 운영도 해봤는데... 여성 야구팬은 '왜' 10년 만에 KBO 심판학교 다시 찾았나 [인터뷰]",
-     "u": "https://www.mt.co.kr/sports/2026/12/22/2026122211594597679",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSrLk-JRf8Jbi179djeXa9jfECbFn85V-_uaEJ2Dvqgz2pQL1INauG6ArGJ_U"
+     "t": "'전액 사비' 통 큰 선물! 여자야구 국가대표 김현아, 유소녀 야구선수 119명 위해 배팅장갑 후원",
+     "u": "https://biz.chosun.com/sports/baseball/2026/12/24/MEZTQNJXHEYDIYRQGY2DGMDCGQ/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYPmgYWt7wQvRssCbcIugzJ5Ie2O5YUpt0GwUDnWRGli0EP15McumYqAuZ_Zc"
     }
    ],
-   "at": "2026-12-22 18:01",
+   "at": "2026-12-25 14:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -22958,7 +22929,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIRR4ExW9ubMDUSv8bOovSe07qmAVbiF6u5akNVCCSadsQ2jLtriP5BaUr0Mc"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -28214,7 +28185,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSkTW5Jind6vKhMfajqNfc2CYNCA3MH2S427kxnOxjAL-yGupAhnUKriamtOY"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -30278,19 +30249,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC2ZosgnBBf4T47FtvMT5VOgZCZp1rJfvoqfwWmCCgoZtCgLpwPf1JBphZ7f8"
     },
     {
-     "t": "골드만삭스, 티맵모빌리티 6천억원에 경영권 인수…SK스퀘어 2대주주로",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855123",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKsxY3Fre1IfQJxCYMwfBVDoIDtarTL4ZoVZM6np_EFa9pMRx15bZHtt2P4oo"
-    },
-    {
      "t": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화",
      "u": "https://v.daum.net/v/UqLeK46bQs",
      "s": "Daum",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO_ot6Kt_cf2Vv8eC49GtYw4pto-TA1fq_7aGjb8CG8vDF2MHTbACdw_xUA9s"
+    },
+    {
+     "t": "韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널]",
+     "u": "https://www.sedaily.com/article/20130871",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcJDSOzWlPuxiGmqF7FUWiQ7Mtwc9GpbC2Q729lYfMB2yLqbT3fb2UWiBuZ1M"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30372,7 +30343,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXeK_7FGf7bvNqkKgyXWEbeJi4007lvlR8I7u4OQ4nwifVqhA6nLYpx-ZGRxE"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "생활",
    "sec2": []
   },
@@ -30398,7 +30369,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRked0FYAd6ZkkAYi3PqqzR2KpSsvD_WTNEvtQXkEbPKoz3QubX-mwn35QFR6c"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "생활",
    "sec2": []
   },
@@ -30424,7 +30395,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKy0PFiyGj9TBQateO5svJCLrkHWpjJgVICj4rHH0j2f0qvW506qx4cOwyWiE"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30450,7 +30421,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtOJtZg5EzcTEzyX0oOfXlxN4_dxgjetP1j47czJlTJVDuL9Zx8wgWpXxUHX0"
     }
    ],
-   "at": "2026-12-25 14:16",
+   "at": "2026-12-25 14:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30458,12 +30429,40 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-25 14:16",
+ "updated": "2026-12-25 14:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "여자 야구",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "김현아, 여자 야구 꿈나무 119명에게 크리스마스 선물",
+     "u": "https://www.donga.com/news/Sports/article/all/20261224/135261691/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRojCu-X7mk4RIDSbv1QjaCdsZVAGyjqig7Pgkb3tovUyG6WpMumvtIUSJxUCE"
+    },
+    {
+     "t": "여자야구 국가대표 김현아, 꿈나무 119명에 타격장갑 선물",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923029",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqeLn4156bWnGv-6EDm1cgC59inC0C31L4vYQEbdXd2uMqPO8Zm1pjEvbyQUU"
+    },
+    {
+     "t": "'전액 사비' 통 큰 선물! 여자야구 국가대표 김현아, 유소녀 야구선수 119명 위해 배팅장갑 후원",
+     "u": "https://biz.chosun.com/sports/baseball/2026/12/24/MEZTQNJXHEYDIYRQGY2DGMDCGQ/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYPmgYWt7wQvRssCbcIugzJ5Ie2O5YUpt0GwUDnWRGli0EP15McumYqAuZ_Zc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
   {
    "kw": "김민",
    "traffic": "500+",
@@ -30487,8 +30486,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTSkTW5Jind6vKhMfajqNfc2CYNCA3MH2S427kxnOxjAL-yGupAhnUKriamtOY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -30517,8 +30516,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKy0PFiyGj9TBQateO5svJCLrkHWpjJgVICj4rHH0j2f0qvW506qx4cOwyWiE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30545,8 +30544,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtOJtZg5EzcTEzyX0oOfXlxN4_dxgjetP1j47czJlTJVDuL9Zx8wgWpXxUHX0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30554,7 +30553,7 @@
   },
   {
    "kw": "코엑스",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "\"신나는 크리스마스\" 놀이공원 오픈런, 쇼핑몰도 나들이 인파",
@@ -30575,8 +30574,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXeK_7FGf7bvNqkKgyXWEbeJi4007lvlR8I7u4OQ4nwifVqhA6nLYpx-ZGRxE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -30603,8 +30602,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRked0FYAd6ZkkAYi3PqqzR2KpSsvD_WTNEvtQXkEbPKoz3QubX-mwn35QFR6c"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -30631,8 +30630,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIRR4ExW9ubMDUSv8bOovSe07qmAVbiF6u5akNVCCSadsQ2jLtriP5BaUr0Mc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -30649,20 +30648,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC2ZosgnBBf4T47FtvMT5VOgZCZp1rJfvoqfwWmCCgoZtCgLpwPf1JBphZ7f8"
     },
     {
-     "t": "골드만삭스, 티맵모빌리티 6천억원에 경영권 인수…SK스퀘어 2대주주로",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855123",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKsxY3Fre1IfQJxCYMwfBVDoIDtarTL4ZoVZM6np_EFa9pMRx15bZHtt2P4oo"
-    },
-    {
      "t": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화",
      "u": "https://v.daum.net/v/UqLeK46bQs",
      "s": "Daum",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO_ot6Kt_cf2Vv8eC49GtYw4pto-TA1fq_7aGjb8CG8vDF2MHTbACdw_xUA9s"
+    },
+    {
+     "t": "韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널]",
+     "u": "https://www.sedaily.com/article/20130871",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQcJDSOzWlPuxiGmqF7FUWiQ7Mtwc9GpbC2Q729lYfMB2yLqbT3fb2UWiBuZ1M"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30670,7 +30669,7 @@
   },
   {
    "kw": "달성군",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "대구시민단체 \"2차 공공기관 이전, 지역과 실질적 상생해야\"",
@@ -30691,8 +30690,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpK0xY9Xp0IOzsQX4sVeOMe2PmquyAQ4h2bXWx8mJEmgiera-2ZNj2aI-H4YM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30719,36 +30718,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtlnaJp3oiTCb_ork-Pp32BZXvO6_PP_fgun6U__7kSHKk7S5YlYAjBWMovdc"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "안동시",
-   "traffic": "",
-   "news": [
-    {
-     "t": "안동시, 인사발표",
-     "u": "https://www.dailydgnews.com/news/article.html?no=273661",
-     "s": "데일리대구경북뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7cKE0UlZvnsepoA6Wht8f3pbzp32qLMN88UFPQpwryhWSI0CCvSp71DSI7eU"
-    },
-    {
-     "t": "[인사] 상주시의회 2027년 상반기 인사 심의 결과",
-     "u": "https://www.ktnnews.co.kr/135562",
-     "s": "코리아투데이뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSlKIFFrkH7ZVvkmsKwfjGbqfm_MxixcehDYr0saNXa6aYzfYadHMvL_eQi18Y"
-    },
-    {
-     "t": "[인사]상주시",
-     "u": "https://www.hidomin.com/news/articleView.html?idxno=734619",
-     "s": "hidomin.com",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBcTNiP8pLMWXmfRdjDswsVMg-QPmQpKq3egX9dcH_iBbqAZsHtLCx2R7zg6g"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   }
