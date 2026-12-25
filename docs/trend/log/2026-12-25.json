@@ -1077,7 +1077,7 @@
 "kw": "세종역",
 "best": 1,
 "first": "16:46",
-"last": "18:31",
+"last": "18:47",
 "sec": "사회",
 "why": "청주 오송 주민들이 고속철도 세종 연결선을 철회해야 한다고 주장했대요.",
 "ev": "",
@@ -1096,7 +1096,7 @@
 "kw": "닛케이 평균주가",
 "best": 1,
 "first": "17:39",
-"last": "18:31",
+"last": "18:47",
 "sec": "경제",
 "why": "반도체주 약세로 닛케이가 1.34% 하락했대요.",
 "ev": "",
@@ -1121,7 +1121,7 @@
 "kw": "달",
 "best": 1,
 "first": "18:01",
-"last": "18:31",
+"last": "18:47",
 "sec": "생활",
 "why": "오늘 놓치면 474년간 못 보는 올해 마지막 슈퍼문이 뜬대요.",
 "ev": "",
@@ -1140,7 +1140,7 @@
 "kw": "넷플릭스",
 "best": 1,
 "first": "18:16",
-"last": "18:31",
+"last": "18:47",
 "sec": "경제",
 "why": "오늘 넷플릭스 주가가 상승했대요.",
 "ev": "",
@@ -1152,6 +1152,31 @@
 "u": "https://kstar.kbs.co.kr/list_view.html?idx=417557",
 "s": "KBS연예",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd2tCgJ7VJEiSCew4LtXJFe_Iq_fffTobyFxi04AXHqJR4exg4p-wkdf-CpX8"
+}
+]
+},
+{
+"kw": "가요대전 라인업",
+"best": 1,
+"first": "18:47",
+"last": "18:47",
+"sec": "연예",
+"why": "아이브와 보이넥스트도어 등 화려한 출연진이 공개됐대요.",
+"ev": "",
+"topic": "SBS 가요대전 라인업",
+"story": "SBS 2026 가요대전에서 화려한 출연진과 무대가 공개됐대요. 아이브와 보이넥스트도어 등 인기 그룹이 크리스마스 이브를 꽉 채웠어요. 아이브는 산타 같은 의상과 다채로운 무대를 선보였어요.",
+"news": [
+{
+"t": "레드카펫의 눈부신 무대…SBS 2026 가요대전 30TH",
+"u": "https://www.yna.co.kr/view/IPT20261225000005365?section=gallery/index",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCmyvrVewnG9OofzqdF3x-qlq0rJIK6yp12oV231Kd4OSmqxbR_uGjnYtbqU4"
+},
+{
+"t": "'가요대전' 아이브, 산타예요?..크리스마스 이브 꽉 채운 선물",
+"u": "https://www.chosun.com/entertainments/music/2026/12/25/HFRWCNBWHE3TAMLCGU4TQMJUHE/",
+"s": "조선일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjWuexOCpzJ9p1SNuqyoo5XnmXjXLtfu7vEKxqpAF_MKLgehDSdBXAY1C3pvo"
 }
 ]
 },
@@ -1776,7 +1801,7 @@
 "kw": "노화",
 "best": 2,
 "first": "16:46",
-"last": "18:31",
+"last": "18:47",
 "sec": "생활",
 "why": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템들이 소개되었대요.",
 "ev": "",
@@ -1784,10 +1809,16 @@
 "story": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템들이 소개되었대요. 피부 장수를 위한 핵심 성분인 NAD를 담은 일곱 가지 제품이 추천되었어요. 비싼 NMN 대신 저렴한 비타민 B3를 고함량으로 섭취하는 시도는 주의해야 한대요.",
 "news": [
 {
-"t": "나이 들어도 건강한 사람들의 공통점…노화를 늦추는 5가지 생활 습관",
-"u": "https://www.goodmorningvietnam.co.kr/news/article.html?no=85343",
-"s": "굿모닝베트남미디어",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHH9il0fDBYdxxDyHyd4w6_eWn6AfcAPoYQeznhdTp60O-rPUgTVX_5z5zSxo"
+"t": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
+"u": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/",
+"s": "보그 코리아 (Vogue Korea)",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw0QpbqURSW6_egVh9B8_YzQcQq-VjL-ZNFSHm6mNgTET6Al6fuaTZqnusS18"
+},
+{
+"t": "수십만 원짜리 '역노화 영양제', 알고 보니 1만원대 화장품 성분과 같은 성분 [똑똑한 웰니스]",
+"u": "https://www.fnnews.com/news/202612221434478320",
+"s": "파이낸셜뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmjWujWWAZbqURiZxgs3sISA5ticyYQ52vjkYMCKfHrKyRHwF8gdloz_9VHz4"
 }
 ]
 },
@@ -1795,7 +1826,7 @@
 "kw": "석유",
 "best": 2,
 "first": "16:46",
-"last": "18:31",
+"last": "18:47",
 "sec": "경제",
 "why": "석유 최고가격이 이번에도 동결되며 내년 휘발유부터 단계적 정상화를 검토한대요.",
 "ev": "",
@@ -1820,7 +1851,7 @@
 "kw": "관세청",
 "best": 2,
 "first": "17:39",
-"last": "18:31",
+"last": "18:47",
 "sec": "사회",
 "why": "관세청 여행자 세관신고 웹이 해킹당해 86만 명의 정보가 유출됐대요.",
 "ev": "",
@@ -1828,16 +1859,40 @@
 "story": "관세청의 여행자 휴대품 세관신고 웹사이트가 해킹당했어요. 인공지능을 활용한 해킹으로 여행자 86만 명의 개인정보가 유출된 것으로 추정돼요.",
 "news": [
 {
-"t": "관세청도 AI 해킹에 당했다…86만명 세관신고 정보 등 유출",
-"u": "https://www.donga.com/news/Economy/article/all/20261225/135266490/1",
-"s": "동아일보",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1JLqkwZ9bHAZAM-9zZz2dcYVwCo6fYMUP8lkcEHZaalbBZokadarOd6h-7JE"
+"t": "관세청 여행자 세관 신고 웹 AI 해킹‥86만 명 개인정보 유출",
+"u": "https://imnews.imbc.com/news/2026/econo/article/10003185_36932.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuaUMEF_mtdT79hf9pcrw2X8dUqWMdAjNkJGJ8p37v40o-2aKYRUp0o7N2Mic"
 },
 {
 "t": "관세청, 해킹 발견 이틀 뒤 대책회의·사흘 뒤 공개…피해자 개별 통지는 아직도 ‘예정’",
 "u": "https://www.greened.kr/news/articleView.html?idxno=358672",
 "s": "녹색경제신문",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5-2MMcBLvgoyeyKK7MEws9bEGTpwP3yVZ4gEdDYvZbwkp4YiqGVdW_OU4s8I"
+}
+]
+},
+{
+"kw": "불",
+"best": 2,
+"first": "18:47",
+"last": "18:47",
+"sec": "사회",
+"why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
+"ev": "",
+"topic": "군산 아파트 화재 부상",
+"story": "성탄절에 서울 송파구 삼전동 다세대주택에서 불이 났대요. 소방 당국이 대응 1단계를 발령하고 주민들을 구조했어요. 이 화재로 부상자가 발생해 병원으로 이송되었어요.",
+"news": [
+{
+"t": "서울 송파구 삼전동 다세대주택서 불…\"폭발음 같은 소리 들려\"",
+"u": "https://news.jtbc.co.kr/article/NB12334833",
+"s": "JTBC",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIvymCAZ2JBa8FrxNsFpNJPcAUCMMlcTMQmL-D5LCI9dIkQV9eFuYVuUyzQqA"
+},
+{
+"t": "[속보] 서울 송파구 삼전동 빌라에서 불… ‘다량 연기’ 대응 1단계 발령",
+"u": "https://www.chosun.com/national/national_general/2026/12/25/ZKNZ4IK5URCYTKDPLQEA5VEYVA/",
+"s": "조선일보"
 }
 ]
 },
