@@ -46,8 +46,10 @@ def main():
     todo = sorted(((d["m"], r) for d in data for r in d["r"] if r["id"] not in meta and r["s"]), key=lambda x: -x[1]["v"])
     todo = list({r["id"]: (m, r) for m, r in todo}.values())
     print(f"남은 레시피 {len(todo)}개, 모델 {C.model()}")
-    fails = 0
+    fails, start = 0, time.time()
     for k in range(0, len(todo), BATCH):
+        if time.time() - start > 45 * 60:  # 작업 제한시간(60분) 전에 저장하고 끝냄
+            break
         rows = todo[k:k + BATCH]
         out = ask(rows)
         if out is None:
