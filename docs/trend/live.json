@@ -1352,7 +1352,7 @@
   {
    "kw": "김민재",
    "first": "10:31",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1380,7 +1380,7 @@
   {
    "kw": "소방청",
    "first": "10:31",
-   "last": "11:01",
+   "last": "11:16",
    "best": 2,
    "news": [
     {
@@ -1436,7 +1436,7 @@
   {
    "kw": "연차",
    "first": "10:33",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1464,7 +1464,7 @@
   {
    "kw": "안민석",
    "first": "10:33",
-   "last": "11:01",
+   "last": "11:16",
    "best": 2,
    "news": [
     {
@@ -1520,7 +1520,7 @@
   {
    "kw": "이규한",
    "first": "10:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1548,7 +1548,7 @@
   {
    "kw": "한국교직원공제회",
    "first": "10:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 2,
    "news": [
     {
@@ -1576,7 +1576,7 @@
   {
    "kw": "해군 부사관",
    "first": "11:01",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1604,7 +1604,7 @@
   {
    "kw": "운석",
    "first": "11:01",
-   "last": "11:01",
+   "last": "11:16",
    "best": 2,
    "news": [
     {
@@ -1628,67 +1628,67 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "개",
+   "first": "11:16",
+   "last": "11:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "충주시·진천군, 기후부 주관 '분산에너지 특화지역' 선정",
+     "u": "https://www.yna.co.kr/view/AKR20261224136700064",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2mlQ8M7EXcYYfbTaBn-fIFSDX3F5cvV4ca0hgGAV5kaLCTMuVsZxj2Cei0xg"
+    },
+    {
+     "t": "여주 가남읍 일대 분산에너지특화지역 지정…재생에너지 전력 자급 추진",
+     "u": "https://www.kyeonggi.com/article/20261224580125",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMetoeF38GqmmHD-wk1FhT0OrrcnSykhfPhJKfYki1oI5aECQABQe9N1diOMU"
+    },
+    {
+     "t": "“전기도 자급자족 시대”…광주 도심이 발전소 된다",
+     "u": "https://www.sedaily.com/article/20130757",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2l1aeeNVgRai4OHysZGDmg1TF_49cyGBjiCoeubbpJ0izbgLju_y5iJLh7Pc"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "독도 방어훈련",
+   "first": "11:16",
+   "last": "11:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "日 영유권 주장 나흘 뒤 우리 해군 ‘독도 방어훈련’ 실시…李정부 4번째",
+     "u": "https://www.donga.com/news/Politics/article/all/20261224/135264368/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk8NsrXhWWez_GaclLH6j0XyldnIwFacMct3R-7t3MgJowf4SgvP1QvxBpoLE"
+    },
+    {
+     "t": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\"",
+     "u": "https://www.yna.co.kr/view/AKR20261224012100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlNyo0ovbPvQiCocNvlSUlX76wgHK06worjJTErRbtxXjkFe2kBLAjMdwxg2w"
+    },
+    {
+     "t": "北, 안보 3문서 개정한 日에 “열도 통째로 우리 과녁에”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=61004",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQOJEgursM-FCP7uYh_gZJT6UB0pozOZF0uYrjgxKUzvFz_POu5qcRxSb6fuM"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "산타랠리": {
-   "why": "미국 금리 불확실성 등으로 코스피 5000선이 깨지고 외국인 매도세가 지속되었대요.",
-   "topic": "코스피 5000선 하락",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market chart"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZA.46753586.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026121634626",
-   "story": "글로벌 증시에 연말 산타랠리 기대감이 조성되고 있어요. 미국 기술주가 강하게 반등하며 투자심리가 개선되는 모습이에요. 다만 코스피는 외국인 매도세와 인공지능 산업 불확실성 속에서 흐름을 지켜보고 있어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSARNMYutEeocoH7XWh_HMNmmRSLEykJXo3KA7anva8OdS6hTVHyLEjaW8ESCg"
-  },
-  "김윤식": {
-   "why": "배우 김윤식의 팬미팅 현장에서 팬들끼리 몸싸움이 벌어져 객석이 아수라장이 되었대요.",
-   "topic": "김윤식 팬미팅 난투극",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fan meeting event"
-   },
-   "img": "https://images.khan.co.kr/article/2026/12/20/news-p.v1.20261220.dd873b3b8e8a4b3f8d4a28c4b6f4680f_P1.jpeg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612200730003",
-   "story": "배우 김윤식의 첫 단독 팬미팅 현장에서 팬들끼리 몸싸움이 벌어졌대요. 객석에서 응원도구를 빼앗으며 소동을 벌여 아수라장이 되었다고 해요. 이 모습이 담긴 영상이 온라인에 확산되면서 큰 화제가 되었어요.",
-   "sd": "2026-12-20",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4142/5411631379_57fd4ee0b0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9e9e4283-0b14-42cb-b45b-7c0832f1b0b5/thumb/?format=json",
-    "by": "Erin Costa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12286015@N06/5411631379"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqdEtTDuzusEW3aux-Wm08wyr70jpgZoiIr83OOIfLxsDZ48vtry2x2S53djk"
-  },
   "스포츠조선": {
    "why": "연하 피부과 의사와 결혼을 앞둔 개그우먼 맹승지가 남매처럼 닮았다는 하관운명설에 입장을 밝혔대요.",
    "topic": "맹승지 연하 의사 결혼",
@@ -19141,21 +19141,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRxEfX2dNeF73L5bAV_uuRxjZGdgLnI_etBZ4XnSAOu7-ezOWo6bl-QhVem9Y"
   },
-  "한국교직원공제회": {
-   "why": "한국교직원공제회, 동작구 정금마을에 연탄 2만 장 지원",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 2,
-   "ai": 2,
-   "iqt": 1,
-   "imgt": 1,
-   "img": "https://pimg.mk.co.kr/news/cms/202612/25/news-p.v1.20261225.0201c8f2e6d049f3a66fedcee9b98bb2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/economy/12242691"
-  },
   "최홍만": {
    "why": "최홍만이 딘딘의 성대모사에 마음에 안 든다고 분노를 표했대요.",
    "topic": "최홍만 딘딘 성대모사 분노",
@@ -19184,78 +19169,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=79137616"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnhCIxfcq7mhs4e06_rAyJ7A__EEjKlvD5OvZtGsmjW-EvfiYWdAB9QZYrefs"
-  },
-  "해군 부사관": {
-   "why": "쌍둥이 자매가 나란히 해군 부사관으로 임관했대요.",
-   "topic": "쌍둥이 자매 해군 부사관 임관",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "naval military uniform"
-   },
-   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413510005201_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/PYH20261224135100052",
-   "story": "쌍둥이 자매가 나란히 해군 부사관으로 임관했어요. 24일 경남 창원시 진해구 해군교육사령부에서 제294기 부사관후보생 수료 및 임관식이 열렸어요. 총 124명의 신임 부사관이 9주간의 교육을 마치고 임관해 대한민국 바다를 지키는 임무에 나선대요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4071/4567195293_1be8181893_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ff48edf7-cbad-4e0e-b257-17ca27b00278/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4567195293"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0no5Hw25oIG6vGHFMxBcHPVrJY-7k2PL74Ep3ojVJYobo9kNkSTaIqpGE0"
-  },
-  "이규한": {
-   "why": "결혼 전부터 양가에서 2세 압박을 받고 있다고 전했대요.",
-   "topic": "이규한 솔비 양가 2세 압박",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ring celebration"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135264940.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1",
-   "story": "예비부부인 이규한과 솔비가 양가 어머니들과 함께 일본 이시가키 여행을 떠났어요. 방송에서 두 사람은 결혼 전부터 양가로부터 2세 압박을 받고 있다고 전했어요. 양가 어머니들이 구체적인 2세 계획을 언급하며 진땀을 흘렸답니다.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3038/2420103611_8c18fc57dd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3435cda1-024f-4172-ac27-480da782c132/thumb/?format=json",
-    "by": "apdk",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/62337512@N00/2420103611"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRedxP2S5l4F_ipHgXryQHSJMWQLt3P7Q525u1WqPIM8EgSpnTHplz6paE_Jc8"
-  },
-  "운석": {
-   "why": "도예가 이용강의 운석 아트 도전",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/24/RPR20261224003900353_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/RPR20261224003900353"
   },
   "관세사": {
    "why": "올해 관세사 수석 합격자도 AI 커닝 의혹으로 경찰 수사 중이래요.",
@@ -19286,34 +19199,49 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5sj7QlH-Zb4KBfXUpWqEV__hda0sS8D4hGaGyo6eX7PsLYRZVU6i39xggsdU"
   },
-  "연차": {
-   "why": "연차를 활용해 길게 쉴 수 있는 연말연시 휴가법이 소개됐대요.",
-   "topic": "연차 쓰고 열흘 쉬는 법",
+  "해군 부사관": {
+   "why": "쌍둥이 자매가 나란히 해군 부사관으로 임관했대요.",
+   "topic": "쌍둥이 자매 해군 부사관 임관",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "calendar planning vacation"
+    "q": "naval military uniform"
    },
-   "img": "https://image.ajunews.com/content/image/2026/12/23/20261223140209790946.jpg",
-   "imgs": "아주경제",
-   "imgu": "https://www.ajunews.com/view/20261223112635025",
-   "story": "연차를 활용해 길게 쉴 수 있는 연말연시 휴가법이 소개됐대요. 평일에 연차를 쓰면 크리스마스부터 열흘 이상 연속으로 쉴 수 있다고 해요. 일부 기업에서는 종무식 대신 자율 휴가를 권하고 있어요.",
+   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122413510005201_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/PYH20261224135100052",
+   "story": "쌍둥이 자매가 나란히 해군 부사관으로 임관했어요. 24일 경남 창원시 진해구 해군교육사령부에서 제294기 부사관후보생 수료 및 임관식이 열렸어요. 총 124명의 신임 부사관이 9주간의 교육을 마치고 임관해 대한민국 바다를 지키는 임무에 나선대요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/65535/52256989617_485b9bb8a1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3b6f1200-e6e3-4649-b3d8-89b5cc98ec96/thumb/?format=json",
-    "by": "Click 2 Calendar",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/195329148@N05/52256989617"
+    "u": "https://live.staticflickr.com/4071/4567195293_1be8181893_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ff48edf7-cbad-4e0e-b257-17ca27b00278/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4567195293"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTTk3qnVYYVR94fCLws96ge9B7e1N7PtVUPFkkiCZ6qsSN20PmhKfK7OJSVZE"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUy0no5Hw25oIG6vGHFMxBcHPVrJY-7k2PL74Ep3ojVJYobo9kNkSTaIqpGE0"
+  },
+  "한국교직원공제회": {
+   "why": "한국교직원공제회, 동작구 정금마을에 연탄 2만 장 지원",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 3,
+   "ai": 3,
+   "iqt": 1,
+   "imgt": 1,
+   "img": "https://pimg.mk.co.kr/news/cms/202612/25/news-p.v1.20261225.0201c8f2e6d049f3a66fedcee9b98bb2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/economy/12242691"
   },
   "소방청": {
    "why": "성탄절과 연말연시를 맞아 화재가 증가해 소방청이 특별경계근무에 돌입한대요.",
@@ -19344,6 +19272,125 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFDL8qlS__PkxjhFunICCcPb1-B2XZekmDA_PLA0dRYPsg9U8aTQMSOt0GR1Y"
   },
+  "안민석": {
+   "why": "경기도교육청이 가족돌봄청소년의 학습과 휴식을 지원한다고 밝혔대요.",
+   "topic": "안민석 가족돌봄청소년 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "student studying classroom"
+   },
+   "img": "https://ojsfile.ohmynews.com/BIG_IMG_FILE/2026/1224/IE003715216_BIG.jpg",
+   "imgs": "OhmyNews",
+   "imgu": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297236",
+   "story": "경기도교육청이 가족돌봄청소년의 학습과 휴식을 지원한다고 밝혔대요. 경기도사회서비스원과 협력해 돌봄 부담으로 어려움을 겪는 학생을 발굴할 예정이에요. 2027년부터 본격적인 지원이 추진될래요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDc2ODE0NzgtaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/ec8e9720-062c-4365-b7bd-b92214ab9d91/thumb/?format=json",
+    "by": "The African Union Mission in Somalia",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/8708790/photo-image-public-domain-woman-person"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBZ_UxXloJ_zY5V3sseheXjsqvkG9jDEgVQAjt_-_Z9fi09gr-BX9-eyXJJwk"
+  },
+  "독도 방어훈련": {
+   "why": "일본의 영유권 주장 나흘 뒤 우리 해군이 독도 방어훈련을 실시했대요.",
+   "topic": "해군 독도 방어훈련 실시",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "navy ship at sea"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135264364.3.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Politics/article/all/20261224/135264368/2",
+   "story": "우리 해군이 독도 인근 해역에서 올해 두 번째 동해영토수호훈련을 실시했어요. 일본 정부의 독도 영유권 주장과 안보 3문서 개정 나흘 만에 진행된 일이에요. 일본 정부는 이번 훈련에 대해 우리 외교관을 초치해 강하게 항의했어요.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNjg2Nzg0MDQ5MS1pbWFnZS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/df710c40-559b-4865-a461-242e8e277eb8/thumb/?format=json",
+    "by": "usembassynewzealand",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/8752644/photo-image-public-domain-ice-travel"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk8NsrXhWWez_GaclLH6j0XyldnIwFacMct3R-7t3MgJowf4SgvP1QvxBpoLE"
+  },
+  "이규한": {
+   "why": "결혼 전부터 양가에서 2세 압박을 받고 있다고 전했대요.",
+   "topic": "이규한 솔비 양가 2세 압박",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding ring celebration"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135264940.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1",
+   "story": "예비부부인 이규한과 솔비가 양가 어머니들과 함께 일본 이시가키 여행을 떠났어요. 방송에서 두 사람은 결혼 전부터 양가로부터 2세 압박을 받고 있다고 전했어요. 양가 어머니들이 구체적인 2세 계획을 언급하며 진땀을 흘렸답니다.",
+   "sd": "2026-12-25",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3038/2420103611_8c18fc57dd_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3435cda1-024f-4172-ac27-480da782c132/thumb/?format=json",
+    "by": "apdk",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/62337512@N00/2420103611"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRedxP2S5l4F_ipHgXryQHSJMWQLt3P7Q525u1WqPIM8EgSpnTHplz6paE_Jc8"
+  },
+  "개": {
+   "why": "KB증권, IB 3개 그룹서 2개로 재편",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "2개로",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224136700064_03_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224136700064"
+  },
+  "운석": {
+   "why": "도예가 이용강의 운석 아트 도전",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "ai": 2,
+   "iqt": 1,
+   "imgt": 1,
+   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/24/RPR20261224003900353_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/RPR20261224003900353"
+  },
   "김민재": {
    "why": "아스널과 맨유 등의 관심을 받으며 프리미어리그 입성 가능성이 제기됐대요.",
    "topic": "김민재 EPL 이적설",
@@ -19373,34 +19420,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5MYT6quz1hKmdsvHXSvMInFBSw-c3y3SDXyt2MCPGY3c_HSA_SQ4ArnwBxLs"
   },
-  "안민석": {
-   "why": "경기도교육청이 가족돌봄청소년의 학습과 휴식을 지원한다고 밝혔대요.",
-   "topic": "안민석 가족돌봄청소년 지원",
+  "연차": {
+   "why": "연차를 활용해 길게 쉴 수 있는 연말연시 휴가법이 소개됐대요.",
+   "topic": "연차 쓰고 열흘 쉬는 법",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "생활",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "student studying classroom"
+    "q": "calendar planning vacation"
    },
-   "img": "https://ojsfile.ohmynews.com/BIG_IMG_FILE/2026/1224/IE003715216_BIG.jpg",
-   "imgs": "OhmyNews",
-   "imgu": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297236",
-   "story": "경기도교육청이 가족돌봄청소년의 학습과 휴식을 지원한다고 밝혔대요. 경기도사회서비스원과 협력해 돌봄 부담으로 어려움을 겪는 학생을 발굴할 예정이에요. 2027년부터 본격적인 지원이 추진될래요.",
+   "img": "https://image.ajunews.com/content/image/2026/12/23/20261223140209790946.jpg",
+   "imgs": "아주경제",
+   "imgu": "https://www.ajunews.com/view/20261223112635025",
+   "story": "연차를 활용해 길게 쉴 수 있는 연말연시 휴가법이 소개됐대요. 평일에 연차를 쓰면 크리스마스부터 열흘 이상 연속으로 쉴 수 있다고 해요. 일부 기업에서는 종무식 대신 자율 휴가를 권하고 있어요.",
    "sd": "2026-12-25",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDc2ODE0NzgtaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/ec8e9720-062c-4365-b7bd-b92214ab9d91/thumb/?format=json",
-    "by": "The African Union Mission in Somalia",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/8708790/photo-image-public-domain-woman-person"
+    "u": "https://live.staticflickr.com/65535/52256989617_485b9bb8a1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3b6f1200-e6e3-4649-b3d8-89b5cc98ec96/thumb/?format=json",
+    "by": "Click 2 Calendar",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/195329148@N05/52256989617"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBZ_UxXloJ_zY5V3sseheXjsqvkG9jDEgVQAjt_-_Z9fi09gr-BX9-eyXJJwk"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTTk3qnVYYVR94fCLws96ge9B7e1N7PtVUPFkkiCZ6qsSN20PmhKfK7OJSVZE"
   }
  },
  "recent": [
@@ -19935,32 +19982,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "데스틴파워",
-   "news": [
-    {
-     "t": "[특징주] 데스틴파워, 코스닥 입성 첫날 장초반 160%대 급등",
-     "u": "https://www.yna.co.kr/view/AKR20261222045700008",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdJy60C5rQmCSa_ks2xtuYLisuoQYIBrfUKqQYAga9hnH4bU72cM6fPdk5CFM"
-    },
-    {
-     "t": "[특징주] 데스틴파워, 코스닥 상장 첫날 179%대 강세",
-     "u": "https://biz.chosun.com/stock/stock_general/2026/12/22/QCWVPX427FCQLJ7IWNKFGYFBXQ/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl2pMvBBBPzS6s2nf-evNm6evENZGDn1NsTVHRjEyW78Qkm5pT9TgtwIBiPrU"
-    },
-    {
-     "t": "인터엑스, 대기업서 검증된 '풀스택 AI 자율제조'로 코스닥 입성…“글로벌 시장 선도할 것”",
-     "u": "https://www.etnews.com/20261220000048",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1qhT_2ouJEWnssVhqHiSAtccYrQ7pLCy-us2HVZ1tdXVPXYSXI4AuGjDKe8s"
-    }
-   ],
-   "at": "2026-12-22 11:01",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "가디 아이젠코트",
@@ -29677,7 +29698,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRckoTH433CWf0HC6zlBkiTrHFVlllV0LaKrMI0qy_DXO0NuiQ6a2btRQE1inU"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29703,7 +29724,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyh8vSZz7Ua7CCA6rXuCrr7t5fn0k-D8Z-KJCoVZdMa3mqSTo-bhoUhtc0g-Q"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "사회",
    "sec2": []
   },
@@ -29755,7 +29776,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6dy931keggsZHYFTvDniFlUJQzlIf8ktIPP2bS9zpDDi9cQsnp8Kfs-4Klxg"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "생활",
    "sec2": []
   },
@@ -29781,7 +29802,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRTPRCENYuxuR-zmNU3IInseSj2EwqPECuI7qC2fJqtSki03Px2OANo1USPCw"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "사회",
    "sec2": []
   },
@@ -29833,7 +29854,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQncjafhkt4LtUahZsGdSKptRMzraVHf-j6mg86cBkEbMwzNGcgftUPrMMRMMA"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29859,7 +29880,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRav9p5kBmt81-naAPZejO4kOkk0k6nBs4mzj2-Z_D67KR_bFyPZBsFkEoI1Q"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "사회",
    "sec2": []
   },
@@ -29885,7 +29906,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVr6QoBkHElMmjMCgEbH7wPy8GZWw644l_sEaI3d98jFmPVLipNXlTmWca29U"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "사회",
    "sec2": []
   },
@@ -29911,13 +29932,67 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDPs3wrRjglaB_hplMt5LuJCdwtY88ioe9jxqs2BSyMj-fr_GHLbEA5XGSwpU"
     }
    ],
-   "at": "2026-12-25 11:01",
+   "at": "2026-12-25 11:16",
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "개",
+   "news": [
+    {
+     "t": "충주시·진천군, 기후부 주관 '분산에너지 특화지역' 선정",
+     "u": "https://www.yna.co.kr/view/AKR20261224136700064",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2mlQ8M7EXcYYfbTaBn-fIFSDX3F5cvV4ca0hgGAV5kaLCTMuVsZxj2Cei0xg"
+    },
+    {
+     "t": "여주 가남읍 일대 분산에너지특화지역 지정…재생에너지 전력 자급 추진",
+     "u": "https://www.kyeonggi.com/article/20261224580125",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMetoeF38GqmmHD-wk1FhT0OrrcnSykhfPhJKfYki1oI5aECQABQe9N1diOMU"
+    },
+    {
+     "t": "“전기도 자급자족 시대”…광주 도심이 발전소 된다",
+     "u": "https://www.sedaily.com/article/20130757",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2l1aeeNVgRai4OHysZGDmg1TF_49cyGBjiCoeubbpJ0izbgLju_y5iJLh7Pc"
+    }
+   ],
+   "at": "2026-12-25 11:16",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "독도 방어훈련",
+   "news": [
+    {
+     "t": "日 영유권 주장 나흘 뒤 우리 해군 ‘독도 방어훈련’ 실시…李정부 4번째",
+     "u": "https://www.donga.com/news/Politics/article/all/20261224/135264368/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk8NsrXhWWez_GaclLH6j0XyldnIwFacMct3R-7t3MgJowf4SgvP1QvxBpoLE"
+    },
+    {
+     "t": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\"",
+     "u": "https://www.yna.co.kr/view/AKR20261224012100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlNyo0ovbPvQiCocNvlSUlX76wgHK06worjJTErRbtxXjkFe2kBLAjMdwxg2w"
+    },
+    {
+     "t": "北, 안보 3문서 개정한 日에 “열도 통째로 우리 과녁에”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=61004",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQOJEgursM-FCP7uYh_gZJT6UB0pozOZF0uYrjgxKUzvFz_POu5qcRxSb6fuM"
+    }
+   ],
+   "at": "2026-12-25 11:16",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-25 11:01",
+ "updated": "2026-12-25 11:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29925,7 +30000,7 @@
  "items": [
   {
    "kw": "해군 부사관",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "쌍둥이 자매 해군 부사관 임관",
@@ -29946,10 +30021,40 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTVr6QoBkHElMmjMCgEbH7wPy8GZWw644l_sEaI3d98jFmPVLipNXlTmWca29U"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "독도 방어훈련",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "日 영유권 주장 나흘 뒤 우리 해군 ‘독도 방어훈련’ 실시…李정부 4번째",
+     "u": "https://www.donga.com/news/Politics/article/all/20261224/135264368/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSk8NsrXhWWez_GaclLH6j0XyldnIwFacMct3R-7t3MgJowf4SgvP1QvxBpoLE"
+    },
+    {
+     "t": "北 \"日, 악의 제국 美업고 재침 발판…실천적 대응조치 강구\"",
+     "u": "https://www.yna.co.kr/view/AKR20261224012100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlNyo0ovbPvQiCocNvlSUlX76wgHK06worjJTErRbtxXjkFe2kBLAjMdwxg2w"
+    },
+    {
+     "t": "北, 안보 3문서 개정한 日에 “열도 통째로 우리 과녁에”",
+     "u": "https://weekly.chosun.com/news/articleView.html?idxno=61004",
+     "s": "주간조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQOJEgursM-FCP7uYh_gZJT6UB0pozOZF0uYrjgxKUzvFz_POu5qcRxSb6fuM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "이규한",
@@ -29975,7 +30080,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -30003,7 +30108,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "사회",
    "sec2": []
   },
@@ -30031,7 +30136,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "생활",
    "sec2": []
   },
@@ -30059,7 +30164,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30087,13 +30192,13 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "관세사",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
@@ -30115,13 +30220,12 @@
     }
    ],
    "mark": "down",
-   "d": -3,
-   "sec": "사회",
-   "sec2": []
+   "d": 0,
+   "sec": "사회"
   },
   {
    "kw": "최홍만",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
@@ -30143,9 +30247,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
-   "sec": "연예",
-   "sec2": []
+   "d": 0,
+   "sec": "연예"
   },
   {
    "kw": "의료",
@@ -30168,33 +30271,6 @@
      "u": "https://www.greened.kr/news/articleView.html?idxno=358546",
      "s": "녹색경제신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPVsxwBIt5DHssK7F9tmNkGgRP2q7h3fs6SXazoarm_aXiEE_MjeAtlllvCms"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "사회"
-  },
-  {
-   "kw": "소방방재신문",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[기획/나는 소방안전관리자입니다①]“아무 일 없이 지나가는 하루가 가장 큰 보람입니다”",
-     "u": "https://www.fpn119.co.kr/261396",
-     "s": "소방방재신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGqNJTc1cjNnxr_KzkRFnGWU5X3Amu6E0EYSajjrTnggn1knx5LmqC4PifWA"
-    },
-    {
-     "t": "제2경인고속도로 달리던 화물차서 불…다친 사람 없어",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8746150",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpDYgncK3o0beXBxdrgAmBihGZcxnAJNrXo2-cWHKAp6_9ru1C_ijBSW_hH8w"
-    },
-    {
-     "t": "인천 미추홀구 고속도로 22.5t 화물차 화재… 1대 전소, 인명피해 없어",
-     "u": "https://www.fpn119.co.kr/261310",
-     "s": "소방방재신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBRKQbyJspRn3Gmg2XbowtCzMYNr22ULwD0MEBoS3iK9OqeMKd74QLKted9S4"
     }
    ],
    "mark": "down",
