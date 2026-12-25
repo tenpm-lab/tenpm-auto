@@ -4,7 +4,7 @@
   {
    "kw": "배준호",
    "first": "00:01",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "천천히 강렬 하게",
    "first": "00:01",
-   "last": "05:01",
+   "last": "05:16",
    "best": 2,
    "news": [
     {
@@ -316,7 +316,7 @@
   {
    "kw": "임혜인",
    "first": "00:31",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -344,7 +344,7 @@
   {
    "kw": "이선민",
    "first": "01:16",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -360,10 +360,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXMjykqfRvcdkhZGPeD7hyVunJ2S0d9XWNkYt-53r_o-7d9jWjachOvx4hn7w"
     },
     {
-     "t": "기안84, '산타클로스' 영어 철자에 \"Santa close\"..구성환과 소름 오답 도킹 ('나혼산')",
-     "u": "https://www.koreadaily.com/article/20261225014119485",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6GjEIk7moMmYPXpRWD0FEmdwxOSNEUJ9yP3oDyykdi7kbmNL4p_RUYtBPvRA"
+     "t": "‘나혼산’ 구성환-기안84, 소름 끼치는 오답 도킹 폭소",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529382",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-cC1XFJ3FGcPwz4CwYlYiGN8UjLnyQUrdEHHbTkMpQT_nhNEFlynYoMw6M3s"
     }
    ],
    "sec": "연예",
@@ -372,7 +372,7 @@
   {
    "kw": "삼성전기",
    "first": "01:31",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -402,7 +402,7 @@
   {
    "kw": "리사",
    "first": "02:46",
-   "last": "05:01",
+   "last": "05:16",
    "best": 3,
    "news": [
     {
@@ -426,36 +426,39 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "재난지원금",
+   "first": "05:16",
+   "last": "05:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "일조량 부족…시설 재배 작물도 직격탄",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747698",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMINHU5edhTbY4PzWRFALwN4qVx1d_HKJ24nJxwW8FR5mV2TgFleR77OQY_9A"
+    },
+    {
+     "t": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261224108251030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSle6qFB5IlToLlT-aSpe1FMBOnNmrYBauVkxraZP6nbfueGIkCc6_6Aqh9xRM"
+    },
+    {
+     "t": "이상기후 피해 경남 시금치·사과 농가, 재난지원금 받는다",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122510340179762",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Cqk_yW5v2gWDE0-hNkN8ME2ykz9fEE9N8iMV9bF_-tuKEDdZdaA6rz1ZtZI"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "아탈란타 대 나폴리": {
-   "why": "아탈란타와 나폴리의 경기가 2대 2 무승부로 끝났대요.",
-   "topic": "아탈란타 나폴리전 2골 무승부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football match score"
-   },
-   "story": "아탈란타와 나폴리의 경기가 2대 2 무승부로 종료되었대요. 두 팀은 치열한 공방 끝에 승부를 가리지 못했어요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "imgt": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiqhFILOjHaeGNHnCADm2iJtoiP6mY4Y3bf92my-4fspeqZD4iYuCryyLq11s",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4043/5125754905_0edb5688d8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9dad314a-53f6-4886-8141-16ff14f44e55/thumb/?format=json",
-    "by": "ResoluteSupportMedia",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/29456680@N06/5125754905"
-   }
-  },
   "데포르티보 대 레알 마드리드": {
    "why": "좋은 컨디션을 유지하고 있는 두 팀의 맞대결이래요.",
    "topic": "데포르티보 레알마드리드 경기",
@@ -17940,34 +17943,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNh57AzNBPd3fR_vByX0bxpxEsNLXik9mDEWWRUi7iiwfxX11WVrOtWsx357o"
   },
-  "이선민": {
-   "why": "나 혼자 산다에서 모발 이식 5일차 모습을 공개했대요.",
-   "topic": "이선민 모발 이식 근황",
+  "시가총액": {
+   "why": "삼성전자 외에 시총이 52조 불어난 회사가 있대요.",
+   "topic": "코스피 시가총액 증감",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "hair transplant clinic"
+    "q": "stock market chart"
    },
-   "img": "https://biz.chosun.com/resizer/v2/GAZDQOBRGVSWEMDCMQ4WIMTCGI.png?auth=1febbf6c30b42181e3bb021d5b43c045d096a2c794ef1168d85e83978764cc17&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
-   "story": "나 혼자 산다에서 이선민이 모발 이식 5일차 모습을 공개했어요. 탈모 고민을 털어놓으며 빽빽해진 머리로 자신감이 생겼다고 밝혔어요. 방송에서는 구성환과 김신영과의 재회도 그려질 예정이에요.",
+   "img": "https://img.hankyung.com/photo/202612/99.31084208.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122523481",
+   "story": "올해 상반기 최고점을 찍었던 코스피가 급락하며 3145조 원의 시가총액이 증발했어요. 반도체 종목 중심의 하락과 외국인의 대규모 매도가 이어졌어요. 반면 앤트로픽은 상장 후 최고가를 기록하며 스페이스X 시가총액을 턱밑까지 추격했어요.",
    "sd": "2026-12-26",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Transplants_for_hair_by_the_Hair_Science_Clinic_ad_during_the_Amsterdam_Gay_Pride%2C_Amsterdam_%282022%29_02.jpg",
-    "s": "https://api.openverse.org/v1/images/9ce322e9-b2c6-4ddb-afba-eaf760a5be36/thumb/?format=json",
-    "by": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - W",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=121489771"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4H0j_sUz95OfLSHd3BnwaJuie2jAVXAVn3_ri_7V6R4dWbIgdc8-TgzgmWhY"
   },
   "삼성전기": {
    "why": "부산 MLCC 공장에 8000억 원을 투자하기로 했대요.",
@@ -18058,34 +18061,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLh5bK8u8X965DbgyXAx5MbiYNeFwl6rZfoV02UGw4QPAXRAvA5LA_gTKo8fA"
   },
-  "시가총액": {
-   "why": "삼성전자 외에 시총이 52조 불어난 회사가 있대요.",
-   "topic": "코스피 시가총액 증감",
+  "천천히 강렬 하게": {
+   "why": "공유가 송혜교를 다정하게 챙기는 모습이 화제가 되었대요.",
+   "topic": "공유 송혜교 천천히 강렬하게",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "stock market chart"
+    "q": "drama filming set"
    },
-   "img": "https://img.hankyung.com/photo/202612/99.31084208.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122523481",
-   "story": "올해 상반기 최고점을 찍었던 코스피가 급락하며 3145조 원의 시가총액이 증발했어요. 반도체 종목 중심의 하락과 외국인의 대규모 매도가 이어졌어요. 반면 앤트로픽은 상장 후 최고가를 기록하며 스페이스X 시가총액을 턱밑까지 추격했어요.",
-   "sd": "2026-12-26",
+   "img": "https://cdn.mediatoday.co.kr/news/photo/202612/339339_487270_3115.jpg",
+   "imgs": "미디어오늘",
+   "imgu": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
    "st": 0,
+   "sd": "2026-12-26",
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
-    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
-    "by": "Unknown authorUnknown author",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+    "u": "https://live.staticflickr.com/7413/13034504703_2fb4426bc3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/8ceec9a9-6f36-4138-bed9-fc5673f4d212/thumb/?format=json",
+    "by": "Bev Goodwin",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/37390607@N02/13034504703"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4H0j_sUz95OfLSHd3BnwaJuie2jAVXAVn3_ri_7V6R4dWbIgdc8-TgzgmWhY"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDu5u5eJclcfAztIxCPBY9bRAjJ0JUIBbDE8zZ09EHbBFaqhitKcThdPJs5zU",
+   "story": "넷플릭스 시리즈 '천천히 강렬하게'가 화제성 조사 전 부문 1위를 차지하며 흥행하고 있어요. 공유가 송혜교를 다정하게 챙기는 모습이 화제가 되었대요. 파트3 공개를 앞두고 송혜교와 공유의 결말에 관심이 쏠리고 있어요."
   },
   "임혜인": {
    "why": "개그맨 임혁필의 딸 임혜인이 재수 끝에 서울예대 연기전공에 수시 합격했대요.",
@@ -18115,9 +18118,9 @@
     "src": "https://www.flickr.com/photos/24724221@N07/15037473547"
    }
   },
-  "천천히 강렬 하게": {
-   "why": "공유가 송혜교를 다정하게 챙기는 모습이 화제가 되었대요.",
-   "topic": "공유 송혜교 천천히 강렬하게",
+  "이선민": {
+   "why": "나 혼자 산다에서 모발 이식 5일차 모습을 공개했대요.",
+   "topic": "이선민 모발 이식 근황",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18126,23 +18129,54 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "drama filming set"
+    "q": "hair transplant clinic"
    },
-   "img": "https://cdn.mediatoday.co.kr/news/photo/202612/339339_487270_3115.jpg",
-   "imgs": "미디어오늘",
-   "imgu": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
-   "st": 0,
+   "img": "https://biz.chosun.com/resizer/v2/GAZDQOBRGVSWEMDCMQ4WIMTCGI.png?auth=1febbf6c30b42181e3bb021d5b43c045d096a2c794ef1168d85e83978764cc17&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+   "story": "나 혼자 산다에서 이선민이 모발 이식 5일차 모습을 공개했어요. 탈모 고민을 털어놓으며 빽빽해진 머리로 자신감이 생겼다고 밝혔어요. 방송에서는 구성환과 김신영과의 재회도 그려질 예정이에요.",
    "sd": "2026-12-26",
+   "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7413/13034504703_2fb4426bc3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8ceec9a9-6f36-4138-bed9-fc5673f4d212/thumb/?format=json",
-    "by": "Bev Goodwin",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/37390607@N02/13034504703"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Transplants_for_hair_by_the_Hair_Science_Clinic_ad_during_the_Amsterdam_Gay_Pride%2C_Amsterdam_%282022%29_02.jpg",
+    "s": "https://api.openverse.org/v1/images/9ce322e9-b2c6-4ddb-afba-eaf760a5be36/thumb/?format=json",
+    "by": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - W",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=121489771"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDu5u5eJclcfAztIxCPBY9bRAjJ0JUIBbDE8zZ09EHbBFaqhitKcThdPJs5zU",
-   "story": "넷플릭스 시리즈 '천천히 강렬하게'가 화제성 조사 전 부문 1위를 차지하며 흥행하고 있어요. 공유가 송혜교를 다정하게 챙기는 모습이 화제가 되었대요. 파트3 공개를 앞두고 송혜교와 공유의 결말에 관심이 쏠리고 있어요."
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
+  },
+  "재난지원금": {
+   "why": "이상기후 피해를 입은 경남 시금치와 사과 농가가 재난지원금을 받는대요.",
+   "topic": "이상기후 피해 농가 재난지원금",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "spinach farm harvest"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/24/AKR20261224108251030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224108251030",
+   "story": "이상기후로 피해를 입은 경남 시금치와 사과 농가가 재난지원금을 받게 되었어요. 정부와 지자체가 호우와 우박 등으로 피해를 본 농가 지원에 나섰기 때문이에요. 앞으로 농협중앙회 등이 추가 투입하는 복구 자금이 어떻게 쓰일지 지켜봐야 해요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2817/10546359635_3dd02a0967_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9019cfcc-d1b0-4a4d-a57b-81175b19ad7c/thumb/?format=json",
+    "by": "USDAgov",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/41284017@N08/10546359635"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMINHU5edhTbY4PzWRFALwN4qVx1d_HKJ24nJxwW8FR5mV2TgFleR77OQY_9A"
   }
  },
  "recent": [
@@ -28079,7 +28113,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRemsyUMwZbJ3u3hCYSwXfGBEIGBIUE0b4spZ3NZTirFVtAISmG9VN_UdYTVlQ"
     }
    ],
-   "at": "2026-12-26 05:01",
+   "at": "2026-12-26 05:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28131,7 +28165,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTS9-a6X0u7MKgVixfRv4HRkuZu_cFcA0cJLMI7bptE8pPpXeQFKd0fOZdmuUg"
     }
    ],
-   "at": "2026-12-26 05:01",
+   "at": "2026-12-26 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28157,7 +28191,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5ErckESq5_kVu-v_hUWLUezCvHP9lY5CzGh8lvPNoatfdvQyJ3DE9pPHuSo"
     }
    ],
-   "at": "2026-12-26 05:01",
+   "at": "2026-12-26 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28177,13 +28211,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXMjykqfRvcdkhZGPeD7hyVunJ2S0d9XWNkYt-53r_o-7d9jWjachOvx4hn7w"
     },
     {
-     "t": "기안84, '산타클로스' 영어 철자에 \"Santa close\"..구성환과 소름 오답 도킹 ('나혼산')",
-     "u": "https://www.koreadaily.com/article/20261225014119485",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6GjEIk7moMmYPXpRWD0FEmdwxOSNEUJ9yP3oDyykdi7kbmNL4p_RUYtBPvRA"
+     "t": "‘나혼산’ 구성환-기안84, 소름 끼치는 오답 도킹 폭소",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529382",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-cC1XFJ3FGcPwz4CwYlYiGN8UjLnyQUrdEHHbTkMpQT_nhNEFlynYoMw6M3s"
     }
    ],
-   "at": "2026-12-26 05:01",
+   "at": "2026-12-26 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28209,7 +28243,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmoEufWjTTTFeWKPtGhQsXIKkTzeLZ7X2uyPQ8dbsHedLtEDqI8DyXsGNTtEM"
     }
    ],
-   "at": "2026-12-26 05:01",
+   "at": "2026-12-26 05:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28237,20 +28271,78 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7PoT98r4O26toF2DKG2gQ-jY7hQMk1htzSUFWjc4_2Qb6XApMzab5maaBBJo"
     }
    ],
-   "at": "2026-12-26 05:01",
+   "at": "2026-12-26 05:16",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "재난지원금",
+   "news": [
+    {
+     "t": "일조량 부족…시설 재배 작물도 직격탄",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747698",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMINHU5edhTbY4PzWRFALwN4qVx1d_HKJ24nJxwW8FR5mV2TgFleR77OQY_9A"
+    },
+    {
+     "t": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261224108251030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSle6qFB5IlToLlT-aSpe1FMBOnNmrYBauVkxraZP6nbfueGIkCc6_6Aqh9xRM"
+    },
+    {
+     "t": "이상기후 피해 경남 시금치·사과 농가, 재난지원금 받는다",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122510340179762",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Cqk_yW5v2gWDE0-hNkN8ME2ykz9fEE9N8iMV9bF_-tuKEDdZdaA6rz1ZtZI"
+    }
+   ],
+   "at": "2026-12-26 05:16",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {
   "slowly": "천천히 강렬 하게"
  },
- "updated": "2026-12-26 05:01",
+ "updated": "2026-12-26 05:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "재난지원금",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "일조량 부족…시설 재배 작물도 직격탄",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747698",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMINHU5edhTbY4PzWRFALwN4qVx1d_HKJ24nJxwW8FR5mV2TgFleR77OQY_9A"
+    },
+    {
+     "t": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261224108251030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSle6qFB5IlToLlT-aSpe1FMBOnNmrYBauVkxraZP6nbfueGIkCc6_6Aqh9xRM"
+    },
+    {
+     "t": "이상기후 피해 경남 시금치·사과 농가, 재난지원금 받는다",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122510340179762",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Cqk_yW5v2gWDE0-hNkN8ME2ykz9fEE9N8iMV9bF_-tuKEDdZdaA6rz1ZtZI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "삼성전기",
    "traffic": "100+",
@@ -28274,8 +28366,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmoEufWjTTTFeWKPtGhQsXIKkTzeLZ7X2uyPQ8dbsHedLtEDqI8DyXsGNTtEM"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28298,14 +28390,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXMjykqfRvcdkhZGPeD7hyVunJ2S0d9XWNkYt-53r_o-7d9jWjachOvx4hn7w"
     },
     {
-     "t": "기안84, '산타클로스' 영어 철자에 \"Santa close\"..구성환과 소름 오답 도킹 ('나혼산')",
-     "u": "https://www.koreadaily.com/article/20261225014119485",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6GjEIk7moMmYPXpRWD0FEmdwxOSNEUJ9yP3oDyykdi7kbmNL4p_RUYtBPvRA"
+     "t": "‘나혼산’ 구성환-기안84, 소름 끼치는 오답 도킹 폭소",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529382",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-cC1XFJ3FGcPwz4CwYlYiGN8UjLnyQUrdEHHbTkMpQT_nhNEFlynYoMw6M3s"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28332,8 +28424,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7PoT98r4O26toF2DKG2gQ-jY7hQMk1htzSUFWjc4_2Qb6XApMzab5maaBBJo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28360,8 +28452,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE5ErckESq5_kVu-v_hUWLUezCvHP9lY5CzGh8lvPNoatfdvQyJ3DE9pPHuSo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28388,8 +28480,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRemsyUMwZbJ3u3hCYSwXfGBEIGBIUE0b4spZ3NZTirFVtAISmG9VN_UdYTVlQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28416,14 +28508,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTS9-a6X0u7MKgVixfRv4HRkuZu_cFcA0cJLMI7bptE8pPpXeQFKd0fOZdmuUg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "시가총액",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
@@ -28444,8 +28536,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -28472,8 +28564,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDVwqpbIKPAzjRn7zbh2i6kCMDajfGEF7kwCt5TOsrjK63SFyPfoQbG8JYtHA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28500,37 +28592,9 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnrqrt66-eABpzGXGeDpcTwS3A3E98eeK9q4WrSqDb0BP-4ZckcPUbZ6S6I7w"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "미디어오늘",
-   "traffic": "",
-   "news": [
-    {
-     "t": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU4x4yy0pVgW4ZDn2XmXhdahsw2P95PMbbo_1dq7hM0SNffeo0OISinBCZQm8"
-    },
-    {
-     "t": "[무등의 아침] 신장식 “이언주, 조희대 탄핵 소추 철회 주장…철새는 바람의 방향을 살핀다”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8748480",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDn8vmulBF9AtcaaFP5sv02nz6zGNpRWrndO67NWhwFjjsmkCNX3RQ7WeEiNI"
-    },
-    {
-     "t": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxs4s-QxsMXwb9wZw6UrzrIc5618u286LTAEe4NKRWdYLEyXU2kCsHPQG5mhA"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
    "sec2": []
   }
  ]
