@@ -1289,7 +1289,7 @@
 "kw": "민생회복 소비쿠폰",
 "best": 1,
 "first": "20:01",
-"last": "21:31",
+"last": "21:46",
 "sec": "사회",
 "why": "울산 동구와 보성군 등이 정부 평가에서 우수한 성적을 거둬 특별교부세 등 재정 인센티브를 확보했대요.",
 "ev": "",
@@ -1320,7 +1320,7 @@
 "kw": "무안군",
 "best": 1,
 "first": "20:16",
-"last": "21:31",
+"last": "21:46",
 "sec": "사회",
 "why": "무안군이 토지행정 종합평가에서 대상을 수상했대요.",
 "ev": "",
@@ -1351,7 +1351,7 @@
 "kw": "해커",
 "best": 1,
 "first": "21:16",
-"last": "21:31",
+"last": "21:46",
 "sec": "정치",
 "why": "청와대에서 해커 무력화 협의체를 발족하고 해킹 위협에 범정부로 대응하기로 했대요.",
 "ev": "",
@@ -1359,22 +1359,10 @@
 "story": "청와대에서 해커 무력화 협의체를 발족하고 해킹 위협에 범정부로 대응하기로 했대요. AI를 악용한 해킹과 사이버 공격이 급증하면서 한국이 주요 타깃이 되고 있어요. 이에 따라 정부와 관련 기관들이 대책 마련에 나섰어요.",
 "news": [
 {
-"t": "단돈 9만원으로 쑥대밭 만든다…'1호' 먹잇감 된 한국 초비상",
-"u": "https://www.hankyung.com/article/2026122524151",
-"s": "한국경제",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaLCXPD4Qt9VI7LNZKaheR4KExfHJJeNhq9fSyG5a8-Sn_NIerHLJAo4ZJe-s"
-},
-{
-"t": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
-"u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612241600544502",
-"s": "YTN 사이언스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCWOy_yXnJRRnqI2X9vBW5Yq-55-_QvwqY9lN6sRn8cTVBnfwvVxEDbCqXp0w"
-},
-{
-"t": "AI 모의해킹 도구 확산…거세지는 사이버 공격",
-"u": "https://it.chosun.com/news/articleView.html?idxno=3000000003975",
-"s": "IT조선",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPD6RQo8dnANS6G8XFy8xImB9DOQzPszcaEXbCN9YRFurswTzlPvejNSZR83s"
+"t": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
+"u": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+"s": "AI타임스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVxdaE9EuZ4EYK7-irlXWVQPaZxjF36IVR8yVdC_uf35nIggJqjsMO8-hbJic"
 }
 ]
 },
@@ -2151,6 +2139,25 @@
 ]
 },
 {
+"kw": "필릭스",
+"best": 2,
+"first": "21:16",
+"last": "21:46",
+"sec": "연예",
+"why": "스키즈 필릭스가 독감으로 인해 가요대전에 불참했대요.",
+"ev": "",
+"topic": "필릭스 독감 가요대전 불참",
+"story": "스트레이 키즈 필릭스가 독감 확진으로 SBS 가요전에 불참했어요. 필릭스는 의료진 처방에 따라 휴식을 취하며 회복에 전념하고 있대요. 이로 인해 스트레이 키즈는 7인 체제로 일정을 소화했어요.",
+"news": [
+{
+"t": "독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!쎈 이슈]",
+"u": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
+"s": "조선일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdquuK6SAnfEBvRwjx0skgvOsa5qb7hVzsKryh-Jaw3QcTjOWOoYMZ_NUJuZw"
+}
+]
+},
+{
 "kw": "치매",
 "best": 3,
 "first": "00:01",
@@ -2482,25 +2489,6 @@
 ]
 },
 {
-"kw": "필릭스",
-"best": 3,
-"first": "21:16",
-"last": "21:31",
-"sec": "연예",
-"why": "스키즈 필릭스가 독감으로 인해 가요대전에 불참했대요.",
-"ev": "",
-"topic": "필릭스 독감 가요대전 불참",
-"story": "스트레이 키즈 필릭스가 독감 확진으로 SBS 가요전에 불참했어요. 필릭스는 의료진 처방에 따라 휴식을 취하며 회복에 전념하고 있대요. 이로 인해 스트레이 키즈는 7인 체제로 일정을 소화했어요.",
-"news": [
-{
-"t": "독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!쎈 이슈]",
-"u": "https://www.chosun.com/entertainments/broadcast/2026/12/25/G5RWCZDFGVSDCOJZGU2GGZBYMQ/",
-"s": "조선일보",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdquuK6SAnfEBvRwjx0skgvOsa5qb7hVzsKryh-Jaw3QcTjOWOoYMZ_NUJuZw"
-}
-]
-},
-{
 "kw": "물류",
 "best": 4,
 "first": "00:01",
@@ -2752,6 +2740,25 @@
 "u": "https://www.yna.co.kr/view/AKR20261225033700001",
 "s": "연합뉴스",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLC7-SQfrCtlgPLCX83NSIhQaK5RT-NxrwdXTpIHMLhjZR9TdSmB-hfsxzN_Y"
+}
+]
+},
+{
+"kw": "야구선수",
+"best": 4,
+"first": "21:46",
+"last": "21:46",
+"sec": "연예",
+"why": "박재현, 나성범, 황성빈 등 야구선수들이 1박 2일 속초 윈터 캠프에 출격한대요.",
+"ev": "",
+"topic": "1박2일 야구선수 특집",
+"story": "KBO리그 현역 선수 8명이 1박 2일 속초 윈터 캠프에 출연해요. 박재현, 나성범, 황성빈 등 야구 스타들이 예능에 도전해 미션을 수행해요. 특히 2006년생 신인 박재현의 입담이 큰 화제를 모으고 있어요.",
+"news": [
+{
+"t": "‘1박 2일’ 야구선수 특집, 속초 ‘윈터 캠프’ 출격",
+"u": "https://enter.etoday.co.kr/news/view/307156",
+"s": "비즈엔터",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ76WsZ173PEq3Z-KFmk6X0fHvS5DPqjqVbfhUVKCUBsgfC5APiNh-REk7oJHU"
 }
 ]
 },
