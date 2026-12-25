@@ -142,7 +142,6 @@ form.srch input{background:#fff}
 @keyframes blink{50%{background:rgba(224,69,43,.3)}}
 @keyframes pop{0%{transform:scale(.5)}100%{transform:scale(1)}}
 @keyframes fall{to{transform:translateY(330px) rotate(520deg);opacity:0}}
-@media (prefers-reduced-motion:reduce){.dicebtn .dice,.confetti i{animation:none}.confetti{display:none}}
 .spinbn .go{flex:none;background:#fff;color:#C93A21;font-weight:800;font-size:14px;border-radius:999px;padding:9px 15px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 .spinbn b{font-size:20px;letter-spacing:-.5px}
 .spinbn .die{animation:wob 1.8s ease-in-out infinite}
@@ -161,6 +160,16 @@ form.srch input{background:#fff}
 .stick{position:sticky;bottom:76px;z-index:4;padding:14px 20px 0}
 .stick .cta{box-shadow:0 8px 20px rgba(224,69,43,.3)}
 body:has(.stick) .toast{bottom:146px}
+.seg{display:flex;gap:4px;background:#EDE8E0;border-radius:999px;padding:4px;margin-top:4px}
+.seg button{flex:1;min-height:36px;border:0;border-radius:999px;background:none;font-size:13px;font-weight:700;color:var(--sub)}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.slots{cursor:pointer}
+.toss{position:absolute;left:50%;top:50%;z-index:3;font-size:130px;line-height:1;pointer-events:none;animation:toss .75s cubic-bezier(.3,.7,.4,1) forwards}
+@keyframes toss{0%{transform:translate(-50%,-50%) rotate(0) scale(.6)}55%{transform:translate(-50%,-90%) rotate(540deg) scale(1.25);opacity:1}100%{transform:translate(-50%,-50%) rotate(900deg) scale(.2);opacity:0}}
+.cta.halt{min-height:64px;border-radius:32px;font-size:22px;animation:beat .6s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.04)}}
+.slots.hit{animation:shake .4s}
+@keyframes shake{20%{transform:translateX(-9px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -169,6 +178,6 @@ body:has(.stick) .toast{bottom:146px}
 <nav class="nav" aria-label="메뉴"><button data-tab="home">홈</button><button data-tab="fridge">내 냉장고</button><button data-tab="saved">저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261225c"></script>
+<script src="app.js?v=20261225d"></script>
 </body>
 </html>

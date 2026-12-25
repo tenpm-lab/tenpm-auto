@@ -285,33 +285,64 @@ function openSpin() {
 }
 function hideSpin() { if (!sp) return; clearTimeout(sp.t); sp = null; $('#spin').innerHTML = ''; }
 function closeSpin() { if (sp) history.back(); }
-function pickSpin(key, v) { if (sp.state === 'spinning') return; sp[key] = v; sp.state = 'ready'; sp.hit = null; drawSpin(); }
+const spinBusy = () => sp.state === 'spinning' || sp.state === 'stopping';
+function pickSpin(key, v) { if (spinBusy()) return; sp[key] = v; sp.state = 'ready'; sp.hit = null; drawSpin(); }
 const ROW = 104;   // 돌아가는 칸 높이(index.html 의 .slot 과 같아야 함)
 const slot = f => `<div class="slot">${photo(f.d.name, picked(f.d)).replace(' loading="lazy"', '')}<b>${esc(f.d.name)}</b></div>`;
 const any = l => l[Math.floor(Math.random() * l.length)];
 // 칸이 지나갈 때 '딱' 소리
 function tickSound() { try { if (!actx) return; const o = actx.createOscillator(), g = actx.createGain(), t = actx.currentTime; o.type = 'triangle'; o.frequency.value = 620; g.gain.setValueAtTime(.12, t); g.gain.exponentialRampToValueAtTime(.001, t + .05); o.connect(g).connect(actx.destination); o.start(t); o.stop(t + .06); } catch (e) {} }
+// '손맛'(기본): 계속 돌다가 '멈춰!'를 누르면 느려지며 걸린다. '바로 뽑기': 연출 없이 결과. 고른 방식은 기기에 기억
+let FAST = false; try { FAST = localStorage.getItem('kk_fast') === '1'; } catch (e) {}
+function setFast(v) { if (spinBusy()) return; FAST = v; try { localStorage.setItem('kk_fast', v ? '1' : '0'); } catch (e) {} drawSpin(); }
+const SPEED = 1.25;   // 돌 때 속도(px/ms)
+const buzz = ms => { try { navigator.vibrate?.(ms); } catch (e) {} };
 function roll() {
-  if (!sp || sp.state === 'spinning') return;
+  if (!sp) return;
+  if (sp.state === 'spinning') return stopSpin();
+  if (sp.state === 'stopping') return;
   const list = spinList(); if (!list.length) return;
   try { actx ??= new AudioContext(); actx.resume(); } catch (e) {}
   const last = sp.hit?.d.name;
   sp.hit = any(list.length > 1 ? list.filter(f => f.d.name !== last) : list);
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { sp.state = 'done'; return drawSpin(); }
+  if (FAST) { sp.state = 'done'; return drawSpin(); }
   sp.state = 'spinning';
-  const N = 36, strip = Array.from({ length: N + 2 }, () => any(list));
-  strip[N] = sp.hit;   // 가운데 칸에 멈춘다
-  drawSpin(strip);
-  const el = $('#strip'), from = 0, to = -(N - 1) * ROW, dur = 4200, t0 = performance.now();
+  const K = 14, items = Array.from({ length: K }, () => any(list)), strip = [...items, ...items.slice(0, 4)];
+  sp.list = list; sp.strip = strip;
+  drawSpin(strip); buzz(30);
+  const el = $('#strip'), mine = sp.run = (sp.run || 0) + 1, t0 = performance.now(), me = sp;
   let seen = 0;
   const step = now => {
-    if (!sp || sp.state !== 'spinning' || !el.isConnected) return;
-    const k = Math.min(1, (now - t0) / dur), y = from + (to - from) * (1 - Math.pow(1 - k, 3.4));
-    el.style.transform = `translateY(${y}px)`;
-    const i = Math.round(-y / ROW); if (i !== seen) { seen = i; tickSound(); }
+    if (sp !== me || me.run !== mine || me.state !== 'spinning' || !el.isConnected) return;
+    const run = Math.max(0, now - t0) * SPEED;
+    me.pos = run % (K * ROW);
+    el.style.transform = `translateY(${-me.pos}px)`;
+    const i = Math.floor(run / ROW); if (i !== seen) { seen = i; tickSound(); }
+    if (now - t0 > 8000) return stopSpin();   // 안 누르면 알아서 멈춤
+    requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+function stopSpin() {
+  if (!sp || sp.state !== 'spinning') return;
+  const el = $('#strip'), me = sp; if (!el) return;
+  sp.state = 'stopping'; buzz(40);
+  const btn = $('#spin .cta'); if (btn) { btn.disabled = true; btn.textContent = '두구두구…'; }
+  // 지금 보이는 칸은 그대로 두고, 뒤에 새 칸을 붙여 W번째(당첨)가 가운데에 서게 한다
+  const i = Math.floor((sp.pos || 0) / ROW), from = (sp.pos || 0) - i * ROW, W = 17;
+  const strip = [...sp.strip.slice(i, i + 4), ...Array.from({ length: W - 2 }, () => any(sp.list))];
+  strip[W] = sp.hit; strip[W + 1] = any(sp.list);
+  el.innerHTML = strip.map(slot).join(''); el.style.transform = `translateY(${-from}px)`;
+  const to = (W - 1) * ROW, P = 3, dur = P * (to - from) / SPEED, t0 = performance.now();   // 처음 속도가 돌던 속도와 같게
+  let seen = 0;
+  const step = now => {
+    if (sp !== me || !el.isConnected) return;
+    const k = Math.min(1, Math.max(0, now - t0) / dur), y = from + (to - from) * (1 - Math.pow(1 - k, P));
+    el.style.transform = `translateY(${-y}px)`;
+    const n = Math.round(y / ROW); if (n !== seen) { seen = n; tickSound(); }
     if (k < 1) return void requestAnimationFrame(step);
-    el.parentNode.classList.add('hit');
-    sp.t = setTimeout(() => { if (!sp) return; sp.state = 'done'; drawSpin(); try { navigator.vibrate?.(120); } catch (e) {} }, 650);
+    el.parentNode.classList.add('hit'); buzz([80, 60, 160]);
+    sp.t = setTimeout(() => { if (sp !== me) return; sp.state = 'done'; drawSpin(); }, 700);
   };
   requestAnimationFrame(step);
 }
@@ -320,13 +351,14 @@ function drawSpin(strip) {
   const f = sp.hit, state = sp.state, n = spinList().length;
   const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
     : state === 'ready' ? `<button class="reel dicebtn" data-again><span class="dice" aria-hidden="true">🎲</span><strong>눌러서 돌리기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
-    : state === 'spinning' ? `<div class="slots" aria-label="돌아가는 중"><div id="strip">${strip.map(slot).join('')}</div></div>`
+    : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">🎲</span></div>`
     : `<div class="reel stop" aria-live="polite"><span class="sub">🎉 오늘은 이거!</span>${photo(f.d.name, picked(f.d))}<strong>${esc(f.d.name)}</strong>${missText(f.m)}<span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#E0452B', '#F0A52F', '#24704F', '#3B7DD8'][i % 4]}"></i>`).join('')}</span></div>`;
   $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="메뉴 룰렛"><div class="sh mid"><h2>🎲 오늘 메뉴 룰렛</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
   <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
   <div class="tabs">${['전체', ...KINDS].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
+  <div class="seg" role="group" aria-label="뽑는 방식">${[[false, '🎰 손맛 있게'], [true, '⚡ 바로 뽑기']].map(([v, t]) => `<button data-fast="${+v}" class="${FAST === v ? 'on' : ''}" aria-pressed="${FAST === v}">${t}</button>`).join('')}</div>
   ${stage}
-  ${state === 'done' ? `<div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta" data-again ${state === 'spinning' || !n ? 'disabled' : ''}>${state === 'spinning' ? '두구두구…' : '돌리기!'}</button>`}</div></div>`;
+  ${state === 'done' ? `<div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '돌리기!'}</button>`}</div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */
@@ -449,6 +481,7 @@ document.addEventListener('click', e => {
   else if ('spin' in d) openSpin();
   else if (d.spool) pickSpin('pool', d.spool);
   else if (d.scat) pickSpin('cat', d.scat);
+  else if (d.fast) setFast(d.fast === '1');
   else if ('again' in d) roll();
   else if ('shut' in d) closeSpin();
   else if (d.go2) { hideSpin(); st.sort = 'views'; go('dish', d.go2, true); st.kind = ''; render(); }   // 룰렛 칸의 방문 기록을 요리 화면으로 바꿈
