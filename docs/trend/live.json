@@ -4,7 +4,7 @@
   {
    "kw": "죽음",
    "first": "00:01",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -146,7 +146,7 @@
   {
    "kw": "토트넘 대 본머스",
    "first": "00:05",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -202,7 +202,7 @@
   {
    "kw": "박주민",
    "first": "00:16",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -258,7 +258,7 @@
   {
    "kw": "셀틱 대 머더웰",
    "first": "00:46",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "임종훈",
    "first": "01:16",
-   "last": "01:31",
+   "last": "01:46",
    "best": 1,
    "news": [
     {
@@ -310,6 +310,36 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "군함",
+   "first": "01:46",
+   "last": "01:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
+     "u": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+     "s": "BBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+    },
+    {
+     "t": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+     "u": "https://www.yna.co.kr/view/AKR20261226047500009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmzAp_GhzN-s17JrGlOgi03TaWwTV4Mlv_QAkKfKMqc9BUYhK120hg2V9K1w"
+    },
+    {
+     "t": "100만 민병대·300기 드론 앞에서… 트럼프, 과연 쿠바 때릴까",
+     "u": "https://www.chosun.com/international/international_general/2026/12/26/YAB3URJ5RJAX7IOZ4IOWBGNQUU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIFw3uoNCr0fqt-zQHRjnRrGhDykIkOwGBB6XdTWUsrmDCaRg6O4exGzo2eks"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "why": {
@@ -17747,35 +17777,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7Kmzz3Mw-UIqkrVXsZK7J05oS6Ocf-oHjGuprTrNpb4aXWC4E40wZEx4lEA"
   },
-  "토트넘 대 본머스": {
-   "why": "토트넘과 본머스의 프리미어리그 축구 경기를 앞두고 전망이 나왔대요.",
-   "topic": "토트넘 본머스 경기 전망",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://images.khan.co.kr/article/2026/12/26/rcv.YNA.20261220.PAF20261220090501009_P1.jpg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612261114003",
-   "story": "토트넘 홋스퍼와 본머스의 프리미어리그 경기를 앞두고 전망이 나왔어요. 로베르토 데제르비 감독은 상위권 팀들과 경쟁하려면 추가 투자가 필요하다고 밝혔어요. 두 팀은 12월 26일 22시에 경기를 치를 예정이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8KyrWpY7N_ZfA55-RxQRXhuyK5bMn4QPOOX4T1PB0labl1igM66D3cXemhBU"
-  },
   "셀틱 대 머더웰": {
    "why": "로베르토 마르티네스 감독이 셀틱과 머더웰의 경기를 참관했대요.",
    "topic": "마르티네스 셀틱전 참관",
@@ -17836,6 +17837,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmQDBKMJx6GRKSsqnBTRfdi5cBiDwis0qvaN0KRHFUDLOsm0ySonToNKI04rA"
   },
+  "박주민": {
+   "why": "조희대 탄핵이 각하되거나 기각될 일이 없다고 밝혔대요.",
+   "topic": "박주민 조희대 탄핵 발언",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "박주민"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/26/mvoice_20261226_165543_ba4b6725.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003287_36911.html",
+   "story": "박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추와 관련해 각하되거나 기각될 일이 없다고 밝혔대요. 국회 탄핵소추단은 조희대 대법원장의 위법한 대법관 격려금 지급과 업무추진비 사용 등 비위 의혹을 정조준하고 있어요. 헌법재판소에 24개 항목의 사실조회를 신청하며 탄핵심판을 준비하고 있대요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/23/Park_Ju-Min_%EB%B2%99%EC%BB%A41_%ED%8A%B9%EA%B0%95_%EB%8B%88%EA%B0%80_%EA%B0%80%EB%9D%BC_%EC%97%AC%EC%9D%98%EB%8F%84_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/2/23/Park_Ju-Min_%EB%B2%99%EC%BB%A41_%ED%8A%B9%EA%B0%95_%EB%8B%88%EA%B0%80_%EA%B0%80%EB%9D%BC_%EC%97%AC%EC%9D%98%EB%8F%84_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "BUNKER 1",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Park_Ju-Min_%EB%B2%99%EC%BB%A41_%ED%8A%B9%EA%B0%95_%EB%8B%88%EA%B0%80_%EA%B0%80%EB%9D%BC_%EC%97%AC%EC%9D%98%EB%8F%84_03.png"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTleh10wOWMJfrl7YUMzvLwjuVImwmg03jE4T0Ku72YtoR-w2GDLAXQrqs2xGo"
+  },
   "임종훈": {
    "why": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했대요.",
    "topic": "임종훈 탁구 4강 진출",
@@ -17865,34 +17895,65 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
   },
-  "박주민": {
-   "why": "조희대 탄핵이 각하되거나 기각될 일이 없다고 밝혔대요.",
-   "topic": "박주민 조희대 탄핵 발언",
+  "군함": {
+   "why": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요.",
+   "topic": "미 군함 쿠바 앞바다 접근",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "박주민"
+    "t": "thing",
+    "q": "us navy warship"
    },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/26/mvoice_20261226_165543_ba4b6725.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003287_36911.html",
-   "story": "박주민 더불어민주당 의원이 조희대 대법원장 탄핵소추와 관련해 각하되거나 기각될 일이 없다고 밝혔대요. 국회 탄핵소추단은 조희대 대법원장의 위법한 대법관 격려금 지급과 업무추진비 사용 등 비위 의혹을 정조준하고 있어요. 헌법재판소에 24개 항목의 사실조회를 신청하며 탄핵심판을 준비하고 있대요.",
+   "img": "https://ichef.bbci.co.uk/news/1200/branded_korean/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "imgs": "BBC",
+   "imgu": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+   "story": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요. 트럼프 미국 대통령의 군사 행동 위협과 경제 제재로 양국 간 긴장이 최고조에 달했어요. 쿠바는 100만 민병대와 300기 드론으로 맞서려 하며, 트럼프 대통령이 쿠바를 공격할지 관심이 집중되고 있어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/23/Park_Ju-Min_%EB%B2%99%EC%BB%A41_%ED%8A%B9%EA%B0%95_%EB%8B%88%EA%B0%80_%EA%B0%80%EB%9D%BC_%EC%97%AC%EC%9D%98%EB%8F%84_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/2/23/Park_Ju-Min_%EB%B2%99%EC%BB%A41_%ED%8A%B9%EA%B0%95_%EB%8B%88%EA%B0%80_%EA%B0%80%EB%9D%BC_%EC%97%AC%EC%9D%98%EB%8F%84_03.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "BUNKER 1",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Park_Ju-Min_%EB%B2%99%EC%BB%A41_%ED%8A%B9%EA%B0%95_%EB%8B%88%EA%B0%80_%EA%B0%80%EB%9D%BC_%EC%97%AC%EC%9D%98%EB%8F%84_03.png"
+    "u": "https://live.staticflickr.com/65535/52234828345_472e347d07_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0bf253c9-82b5-4095-a1cd-92a38243754c/thumb/?format=json",
+    "by": "MUSTAD MARINE",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/136938983@N07/52234828345"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTleh10wOWMJfrl7YUMzvLwjuVImwmg03jE4T0Ku72YtoR-w2GDLAXQrqs2xGo"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+  },
+  "토트넘 대 본머스": {
+   "why": "토트넘과 본머스의 프리미어리그 축구 경기를 앞두고 전망이 나왔대요.",
+   "topic": "토트넘 본머스 경기 전망",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://images.khan.co.kr/article/2026/12/26/rcv.YNA.20261220.PAF20261220090501009_P1.jpg",
+   "imgs": "스포츠경향",
+   "imgu": "https://sports.khan.co.kr/article/202612261114003",
+   "story": "토트넘 홋스퍼와 본머스의 프리미어리그 경기를 앞두고 전망이 나왔어요. 로베르토 데제르비 감독은 상위권 팀들과 경쟁하려면 추가 투자가 필요하다고 밝혔어요. 두 팀은 12월 26일 22시에 경기를 치를 예정이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8KyrWpY7N_ZfA55-RxQRXhuyK5bMn4QPOOX4T1PB0labl1igM66D3cXemhBU"
   }
  },
  "recent": [
@@ -18536,32 +18597,6 @@
    ],
    "at": "2026-12-24 02:02",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "수지",
-   "news": [
-    {
-     "t": "유재석 “수지와 같은 체육관…오는 순간 다른 느낌”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261223/135259126/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiTZPaVwaNcjppXIUj7XHUAX6ylqguPL24n_8SWUNSu6z2ZcpnfO_6_UWVTc0"
-    },
-    {
-     "t": "“주차장서 물구나무, 나를 채찍질했다” 수지, ‘100억 소녀’ 뒤 혹독한 고백 폭발",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854665",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwpJmzOfFFkzmFrtxMdG6GHD0p2Q107L5OQT8hr6hDhqIdqdU0yPL5bipvjec"
-    },
-    {
-     "t": "'유 퀴즈' 수지, 송혜교X제니와 찐친 된 사연 푼다",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/23/2026122311507297179",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmRqtywp1qyXIPzIpYGrO7R73DLvc5uWXWP2-qfGyUjfxGeKQBmsfZJRVTWks"
-    }
-   ],
-   "at": "2026-12-24 01:31",
-   "sec": "연예",
    "sec2": []
   },
   {
@@ -27898,7 +27933,7 @@
      "s": "iMBC 연예"
     }
    ],
-   "at": "2026-12-27 01:31",
+   "at": "2026-12-27 01:46",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -27926,7 +27961,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk-ZIWMyEnIdE9ottU8e4GksEcNpifIuvgOB1_v4P6MeTeh9sd06pBkQNigzg"
     }
    ],
-   "at": "2026-12-27 01:31",
+   "at": "2026-12-27 01:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27952,7 +27987,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqeDe3GUKQqAf7gBl2mF5Zuixcj0FN4dBHhYbE0lGswOJRLkbr3myJ10PtSlA"
     }
    ],
-   "at": "2026-12-27 01:31",
+   "at": "2026-12-27 01:46",
    "sec": "정치",
    "sec2": []
   },
@@ -28004,7 +28039,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyN7Zd0ahFwarLNTHA92pI6X0XzGUJKKWBhDtIsd_bnGfhZq3gWZMzFdAkaSs"
     }
    ],
-   "at": "2026-12-27 01:31",
+   "at": "2026-12-27 01:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28030,18 +28065,76 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "at": "2026-12-27 01:31",
+   "at": "2026-12-27 01:46",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "군함",
+   "news": [
+    {
+     "t": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
+     "u": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+     "s": "BBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+    },
+    {
+     "t": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+     "u": "https://www.yna.co.kr/view/AKR20261226047500009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmzAp_GhzN-s17JrGlOgi03TaWwTV4Mlv_QAkKfKMqc9BUYhK120hg2V9K1w"
+    },
+    {
+     "t": "100만 민병대·300기 드론 앞에서… 트럼프, 과연 쿠바 때릴까",
+     "u": "https://www.chosun.com/international/international_general/2026/12/26/YAB3URJ5RJAX7IOZ4IOWBGNQUU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIFw3uoNCr0fqt-zQHRjnRrGhDykIkOwGBB6XdTWUsrmDCaRg6O4exGzo2eks"
+    }
+   ],
+   "at": "2026-12-27 01:46",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-27 01:31",
+ "updated": "2026-12-27 01:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "군함",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
+     "u": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+     "s": "BBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+    },
+    {
+     "t": "헬기 탑재 美군함, 쿠바 앞바다 접근…군사공격 우려 고조",
+     "u": "https://www.yna.co.kr/view/AKR20261226047500009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmzAp_GhzN-s17JrGlOgi03TaWwTV4Mlv_QAkKfKMqc9BUYhK120hg2V9K1w"
+    },
+    {
+     "t": "100만 민병대·300기 드론 앞에서… 트럼프, 과연 쿠바 때릴까",
+     "u": "https://www.chosun.com/international/international_general/2026/12/26/YAB3URJ5RJAX7IOZ4IOWBGNQUU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIFw3uoNCr0fqt-zQHRjnRrGhDykIkOwGBB6XdTWUsrmDCaRg6O4exGzo2eks"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "임종훈",
    "traffic": "100+",
@@ -28065,8 +28158,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28093,8 +28186,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyN7Zd0ahFwarLNTHA92pI6X0XzGUJKKWBhDtIsd_bnGfhZq3gWZMzFdAkaSs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28121,8 +28214,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqeDe3GUKQqAf7gBl2mF5Zuixcj0FN4dBHhYbE0lGswOJRLkbr3myJ10PtSlA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28149,8 +28242,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTk-ZIWMyEnIdE9ottU8e4GksEcNpifIuvgOB1_v4P6MeTeh9sd06pBkQNigzg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28175,8 +28268,8 @@
      "s": "iMBC 연예"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28205,8 +28298,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnIIZ_ygdZ0ZAiG31CgV4vkL0XhR-q1wk8IneYnarBI-1V8ANJBe2ZBIv_YWU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28235,8 +28328,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6pdf98xJBPg-LlwnR18uyKhps5t7kmzKvmhlqLN9XJUYhiYfdj_5NB2h9y4w"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28263,8 +28356,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7bEvqjFYompc-qM6urtA0jfsta7gHPHW39ajUtpw8Vxpgc9rk5BsjHdfljwQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -28291,37 +28384,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO05bYsAZ1Yfmbsx8NBOV7dPVCiGU_Xahe720RvvbqP4b65X6yS61l-kVJNW8"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "한갱",
-   "traffic": "",
-   "news": [
-    {
-     "t": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
-     "u": "https://www.yna.co.kr/view/AKR20261226048600017",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR021znTq1QQzgu6KfXZQT45igL-ewXElamnzsEAO0Ma3Z-aSj2FY_wZvZsLYY"
-    },
-    {
-     "t": "[사진]‘2026 숲 스트리머 대상’ 영광의 얼굴",
-     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/GE4GENBXMVRTQMRSMYYTCZRXMI/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-    },
-    {
-     "t": "별풍선 쏘면 로봇이 춤춘다…SOOP, AI 매니저 ‘수퍼스’ 첫 공개",
-     "u": "https://www.sedaily.com/article/20131187",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBjCZ_UvXSGHi7z52_3Oqs9f9ntrZo-B1jY-3z9mAIZMa1ZluaeGRUKW9Ook"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "연예"
   }
  ]
 }
