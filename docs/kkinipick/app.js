@@ -269,7 +269,7 @@ const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
 // pick = true 면 '직접 고르기'까지 (홈에서 냉장고가 빈 화면). 개인정보 안내는 화면 맨 아래(FOOT)
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
-const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고 채우기</h2></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
+const importBox = () => `<div class="imp"><div class="imph"><h2>증거 제출</h2><span class="sub">냉장고를 알려주면 맞춰서 판결해요</span></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
 const V = {
@@ -293,7 +293,7 @@ const V = {
       <div class="sec"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
       <div class="sec"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
     }
-    return `${logo}<div class="pad hero"><h1>오늘 뭐 먹지?</h1><p class="sub">냉장고에 있는 걸로 골라 드려요</p><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
+    return `${logo}<div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
   fridge() {
     const common = VOCAB.filter(n => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => f.n === n)).slice(0, 18);
@@ -370,7 +370,11 @@ function toast(t, undo) {
 
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
 let sp = null;
-const spinBanner = () => `<div class="sec"><button class="spinbn" data-spin><span class="die" aria-hidden="true">🎲</span><span class="grow"><b>오늘의 판결</b><small>메뉴 고민, 밥판사가 정해 드려요</small></span><span class="go">돌리기</span></button></div>`;
+// 판사봉(망치+받침). 룰렛·첫 화면에서 씀
+const GAVEL = '<svg class="gavel" viewBox="0 0 120 120" aria-hidden="true"><g class="hammer"><rect x="50" y="52" width="62" height="11" rx="5.5" transform="rotate(38 50 57)" fill="#B9822F"/><g transform="rotate(38 46 44)"><rect x="30" y="16" width="32" height="56" rx="7" fill="#D9A447"/><rect x="26" y="20" width="40" height="9" rx="4" fill="#A9731F"/><rect x="26" y="59" width="40" height="9" rx="4" fill="#A9731F"/></g></g><rect x="12" y="98" width="62" height="12" rx="5" fill="#A9731F"/></svg>';
+const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><span class="ask">오늘 뭐 먹지?</span><b>메뉴 고민,<br>판결해 드립니다</b><span class="go">판결받기</span></span>${GAVEL}</button></div>`;
+// 을/를
+const eul = w => { const c = w.charCodeAt(w.length - 1) - 0xAC00; return c >= 0 && c < 11172 && c % 28 ? '을' : '를'; };
 function spinList() {
   let list = S.fridge.length ? fits().filter(f => f.m.length <= (sp.pool === 'now' ? 0 : 2)) : [];
   if (sp.pool === 'all' || !S.fridge.length) list = DISH.filter(d => isMain(d.name)).sort((a, b) => b.pop - a.pop).slice(0, 150).map(fit);
@@ -448,14 +452,14 @@ function drawSpin(strip) {
   const chip = (on, attr, label) => `<button class="tab${on ? ' on' : ''}" ${attr}>${label}</button>`;
   const f = sp.hit, state = sp.state, n = spinList().length;
   const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
-    : state === 'ready' ? `<button class="reel dicebtn" data-again><span class="dice" aria-hidden="true">🎲</span><strong>눌러서 돌리기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
-    : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">🎲</span></div>`
-    : `<div class="reel stop" aria-live="polite"><span class="sub">🔨 땅땅땅! 판결 났어요</span>${photo(f.d.name, picked(f.d))}<strong>${esc(f.d.name)}</strong>${missText(f.m)}<span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#E0452B', '#F0A52F', '#24704F', '#3B7DD8'][i % 4]}"></i>`).join('')}</span></div>`;
-  $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="메뉴 룰렛"><div class="sh mid"><h2>🎲 오늘 메뉴 룰렛</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
+    : state === 'ready' ? `<button class="reel dicebtn" data-again>${GAVEL}<strong>눌러서 판결받기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
+    : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">${GAVEL}</span></div>`
+    : `<div class="reel stop" aria-live="polite"><span class="doc">판결문</span>${photo(f.d.name, picked(f.d))}<p class="ruling">피고는 오늘<br><strong>${esc(f.d.name)}</strong>${eul(f.d.name)} 먹는다.</p><p class="reason">${!S.fridge.length ? '이유: 요즘 많이 찾는 메뉴임이 인정된다.' : f.m.length ? '' : '이유: 냉장고에 필요한 재료가 모두 있다.'}</p>${S.fridge.length && f.m.length ? missText(f.m) : ''}<span class="seal" aria-hidden="true">밥판사<br>확정</span><span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#D3321F', '#D9A447', '#1B2440', '#2E7D5B'][i % 4]}"></i>`).join('')}</span></div>`;
+  $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결"><div class="sh mid"><h2 class="serif">오늘의 판결</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
   <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
   <div class="tabs">${['전체', ...KINDS.filter(k => k !== '반찬')].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
   ${stage}
-  ${state === 'done' ? `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '돌리기!'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
+  ${state === 'done' ? `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '판결받기'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */

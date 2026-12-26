@@ -9,9 +9,11 @@
 <meta property="og:title" content="밥판사 · 오늘 뭐 먹지?">
 <meta property="og:description" content="냉장고 재료로 되는 요리와 레시피 랭킹">
 <meta property="og:image" content="https://tenpm-lab.github.io/tenpm-auto/kkinipick/og.jpg">
+<meta name="theme-color" content="#F3F4F7">
 <meta name="robots" content="noindex, nofollow">
-<meta name="claude:search" content="냉장고 재료로 만들 수 있는 요리를 골라 주는 밥판사. 장본 내역 캡처나 영수증 사진을 올리면 식재료를 읽어 냉장고에 담고, 유튜브 레시피를 비교해 저장·평가하고 단계별 타이머로 요리한다. 크림색 바탕에 토마토색 버튼의 폰 화면형 레시피 앱.">
+<meta name="claude:search" content="냉장고 재료로 만들 수 있는 요리를 골라 주는 밥판사. 장본 내역 캡처나 영수증 사진을 올리면 식재료를 읽어 냉장고에 담고, 유튜브 레시피를 비교해 저장·평가하고 단계별 타이머로 요리한다. 남색 법정 카드와 빨간 도장이 있는 폰 화면형 레시피 앱.">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#FBF6EE;--card:#fff;--ink:#1E1E1E;--sub:#5B5348;--line:#EADFCC;--soft:#F3EBDD;--red:#C93A21;--grn:#2F6B4F;--warn:#8A4B00}
 *{box-sizing:border-box;min-width:0}
@@ -88,7 +90,7 @@ textarea.field{height:96px;padding:10px 14px;resize:vertical}
 .player{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000}
 .player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* 12/24 디자인 손질 */
-:root{--bg:#F7F5F2;--ink:#1F1B17;--sub:#776E64;--line:#ECE7E0;--soft:#F1EEE9;--red:#E0452B;--grn:#24704F;--shadow:0 1px 2px rgba(40,25,10,.04),0 6px 18px rgba(40,25,10,.05)}
+:root{--bg:#F7F5F2;--ink:#1F1B17;--sub:#776E64;--line:#ECE7E0;--soft:#F1EEE9;--red:#D3321F;--grn:#24704F;--shadow:0 1px 2px rgba(40,25,10,.04),0 6px 18px rgba(40,25,10,.05)}
 .hero{padding-top:4px}.hero .sub{margin:2px 0 0;font-size:14px}
 h2 em{font-style:normal;color:var(--red)}
 .sec{padding-top:26px}
@@ -111,7 +113,7 @@ form.srch input{background:#fff}
 .tab i{font-style:normal;font-size:12px;opacity:.6}
 .tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
 .line{border:1px solid var(--line);background:#fff}
-.spinbn{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:0;border-radius:22px;padding:16px 18px;color:#fff;background:linear-gradient(120deg,#E0452B,#F0782F);box-shadow:0 8px 20px rgba(224,69,43,.25);font-size:22px}
+.spinbn{display:flex;align-items:center;gap:14px;width:100%;text-align:left;border:0;border-radius:22px;padding:16px 18px;color:#fff;background:linear-gradient(120deg,#D3321F,#F0782F);box-shadow:0 8px 20px rgba(211,50,31,.25);font-size:22px}
 .spinbn .die{font-size:32px}
 .spinbn b{display:block;font-size:17px}.spinbn small{display:block;font-size:13px;opacity:.9}
 .veil{position:fixed;inset:0;z-index:7;background:rgba(25,18,12,.55);display:flex;align-items:flex-end;justify-content:center}
@@ -133,13 +135,13 @@ form.srch input{background:#fff}
 .slots{position:relative;height:312px;overflow:hidden;background:#fff;border-radius:22px}
 .slots::before{content:'';position:absolute;left:10px;right:10px;top:104px;height:104px;border:3px solid var(--red);border-radius:18px;z-index:1}
 .slots::after{content:'';position:absolute;inset:0;background:linear-gradient(#fff 2%,rgba(255,255,255,0) 34%,rgba(255,255,255,0) 66%,#fff 98%);z-index:1}
-.slots.hit::before{background:rgba(224,69,43,.1);animation:blink .22s 3}
+.slots.hit::before{background:rgba(211,50,31,.1);animation:blink .22s 3}
 .slot{height:104px;display:flex;align-items:center;gap:14px;padding:0 26px}
 .slot b{font-size:21px;font-weight:800;letter-spacing:-.5px}
 .reel.stop strong{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
 .confetti i{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:fall 1.5s ease-in forwards}
 @keyframes wob{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg) translateY(-6px)}}
-@keyframes blink{50%{background:rgba(224,69,43,.3)}}
+@keyframes blink{50%{background:rgba(211,50,31,.3)}}
 @keyframes pop{0%{transform:scale(.5)}100%{transform:scale(1)}}
 @keyframes fall{to{transform:translateY(330px) rotate(520deg);opacity:0}}
 .spinbn .go{flex:none;background:#fff;color:#C93A21;font-weight:800;font-size:14px;border-radius:999px;padding:9px 15px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
@@ -151,19 +153,19 @@ form.srch input{background:#fff}
 .itiles{display:flex;gap:8px}
 .itile{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px;min-height:96px;justify-content:center;border:0;border-radius:18px;background:#F6F3EE;color:var(--ink);font-weight:700;font-size:13px;padding:8px 4px}
 .itile span{font-size:32px;line-height:1.2}
-.itile.main{background:#E0452B;color:#fff}
+.itile.main{background:#D3321F;color:#fff}
 .itile:active{transform:scale(.96)}
 @media (prefers-reduced-motion:reduce){.spinbn .die{animation:none}}
 .fh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px}
 .fh h1{margin:0}
-.pill{flex:none;min-height:42px;border:0;border-radius:999px;background:#E0452B;color:#fff;font-weight:800;font-size:14px;padding:0 15px}
+.pill{flex:none;min-height:42px;border:0;border-radius:999px;background:#D3321F;color:#fff;font-weight:800;font-size:14px;padding:0 15px}
 .stick{position:sticky;bottom:76px;z-index:4;padding:14px 20px 0}
-.stick .cta{box-shadow:0 8px 20px rgba(224,69,43,.3)}
+.stick .cta{box-shadow:0 8px 20px rgba(211,50,31,.3)}
 body:has(.stick) .toast{bottom:146px}
 .sw{display:flex;align-items:center;gap:8px;margin:10px auto 0;min-height:36px;border:0;background:none;font-size:13px;font-weight:600;color:var(--sub)}
 .sw i{position:relative;width:38px;height:22px;border-radius:11px;background:#D8D2C8;transition:background .2s}
 .sw i::after{content:'';position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .2s}
-.sw[aria-checked="true"] i{background:#E0452B}
+.sw[aria-checked="true"] i{background:#D3321F}
 .sw[aria-checked="true"] i::after{transform:translateX(16px)}
 .slots{cursor:pointer}
 .toss{position:absolute;left:50%;top:50%;z-index:3;font-size:130px;line-height:1;pointer-events:none;animation:toss .75s cubic-bezier(.3,.7,.4,1) forwards}
@@ -186,7 +188,7 @@ body:has(.stick) .toast{bottom:146px}
 .rank.first .shot i{background:var(--red);font-size:15px;padding:5px 14px}
 .rank.first .grow{padding:10px 14px 0}
 .rank.first .t1{font-size:18px}
-.segs{display:flex;gap:4px;background:#EDE9E3;border-radius:14px;padding:4px;margin-bottom:14px}
+.segs{display:flex;gap:4px;background:#E7E9F0;border-radius:14px;padding:4px;margin-bottom:14px}
 .segs button{flex:1;min-height:36px;border:0;border-radius:11px;background:none;font-size:13px;font-weight:700;color:var(--sub)}
 .segs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(40,25,10,.12)}
 .txt{border:0;background:none;color:var(--sub);font-size:13px;text-decoration:underline;padding:6px 0}
@@ -233,6 +235,52 @@ body.dark .nav button{color:#A39A93}body.dark .nav button.on{color:#fff}
 .add.on{background:var(--soft);color:var(--sub)}
 .ck{width:28px;height:28px;flex:none;border-radius:14px;border:2px solid #C4BBAF;background:none}
 .when{margin:8px 0 0;font-size:14px;font-weight:700}.when small{font-weight:500;color:var(--sub)}
+/* 12/26 밥판사: 법복 남색 + 인주 빨강 + 판사봉 금색, 제목만 명조 */
+:root{--bg:#F3F4F7;--ink:#171C30;--sub:#636A80;--line:#E2E4EC;--soft:#ECEEF3;--red:#D3321F;--navy:#1B2440;--gold:#D9A447;--grn:#1F6E4E;--shadow:0 1px 2px rgba(23,28,48,.05),0 8px 20px rgba(23,28,48,.05);--serif:'Nanum Myeongjo','Noto Serif CJK KR',serif}
+h1,.sh h2,.imph h2,.serif,.logo{font-family:var(--serif);letter-spacing:-.5px}
+h2 em{color:var(--red)}
+.logo{color:var(--ink);font-size:23px}.top .logo{font-size:18px}
+.hero .srch{margin-top:8px}
+.court{position:relative;display:flex;align-items:center;gap:6px;width:100%;text-align:left;border:0;border-radius:20px;background:var(--navy);color:#fff;padding:22px 14px 22px 22px;overflow:hidden}
+.court::after{content:'';position:absolute;inset:8px;border:1px solid rgba(217,164,71,.45);border-radius:14px;pointer-events:none}
+.court .ask{display:block;font-size:13px;color:#B9C0D8}
+.court b{display:block;font:800 26px/1.4 var(--serif);letter-spacing:-.8px;margin:4px 0 14px}
+.court .go{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:15px;border-radius:999px;padding:10px 20px}
+.court .gavel{width:104px;height:104px;flex:none}
+.gavel .hammer{transform-origin:100px 92px}
+.court:hover .hammer,.dicebtn .hammer{animation:knock 2.4s ease-in-out infinite}
+@keyframes knock{0%,60%,100%{transform:rotate(0)}72%{transform:rotate(16deg)}80%{transform:rotate(-12deg)}86%{transform:rotate(0)}}
+.court:active{transform:scale(.98)}
+.dicebtn .gavel{width:140px;height:140px}
+.toss .gavel{width:150px;height:150px;display:block}
+.imp,.box{border-radius:18px;box-shadow:var(--shadow)}
+.imph{flex-wrap:wrap}
+.itile{background:var(--soft)}.itile.main{background:var(--navy)}
+/* 요리 목록: 카드 낱장 대신 한 장에 줄 긋기 */
+.row{border-radius:0;box-shadow:none;margin:0;border-bottom:1px solid var(--line)}
+.row:first-of-type,:not(.row)+.row{border-radius:18px 18px 0 0}
+.row:not(:has(+ .row)){border-radius:0 0 18px 18px;border-bottom:0;margin-bottom:10px}
+:not(.row)+.row:not(:has(+ .row)){border-radius:18px}
+.tile{width:72px;height:72px;border-radius:14px}
+.tile:not(:has(img)){background:var(--soft)!important}
+.tab.on,.chip.sel,.opts button.on{background:var(--navy);border-color:var(--navy)}
+.btn,.edit{background:var(--navy)}
+.line{border-color:var(--line)}
+.nav button.on{color:var(--navy)}
+.sheet{background:var(--bg)}
+.sheet h2{font-size:21px}
+.slots::before{border-color:var(--gold)}
+/* 판결문 */
+.reel.stop{height:auto;min-height:312px;background:#FFFDF8;border-radius:6px;box-shadow:0 0 0 1px var(--navy) inset,0 0 0 5px #FFFDF8 inset,0 0 0 6px var(--navy) inset;padding:22px 18px 20px;gap:10px}
+.doc{font:800 15px var(--serif);letter-spacing:8px;padding-left:8px;border-bottom:2px solid var(--navy)}
+.reel.stop .tile{width:104px;height:104px;border-radius:12px}
+.ruling{margin:0;font:800 18px/1.7 var(--serif)}
+.reel.stop .ruling strong{display:inline-block;font:800 28px var(--serif);color:var(--ink)}
+.reason{margin:0;font-size:13px;color:var(--sub)}.reason:empty{display:none}
+.seal{position:absolute;right:14px;top:66px;width:74px;height:74px;border-radius:50%;border:3px solid var(--red);box-shadow:0 0 0 2px #FFFDF8 inset,0 0 0 3px var(--red) inset;color:var(--red);font:800 16px/1.25 var(--serif);display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-14deg);opacity:.92;animation:stamp .35s .45s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes stamp{from{opacity:0;transform:rotate(-14deg) scale(2.6)}}
+.foot{color:#8C92A6}
+@media (prefers-reduced-motion:reduce){.hammer{animation:none!important}}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -241,6 +289,6 @@ body.dark .nav button{color:#A39A93}body.dark .nav button.on{color:#fff}
 <nav class="nav" aria-label="메뉴"><button data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>홈</button><button data-tab="fridge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12M9 6v1M9 13v3"/></svg>내 냉장고</button><button data-tab="buy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11h10.2L20 7H6.2"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><em id="buyn"></em>장보기</button><button data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>저장</button></nav>
 <div class="toast" id="toast" role="status"></div>
 <input type="file" id="file" accept="image/*" multiple hidden>
-<script src="app.js?v=20261226b"></script>
+<script src="app.js?v=20261226d"></script>
 </body>
 </html>
