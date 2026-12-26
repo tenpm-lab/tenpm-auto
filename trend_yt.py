@@ -447,15 +447,20 @@ def orient_fill(limit=500):
         if not path.exists():
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        need = [x["v"] for e in data.values() if isinstance(e, dict) for x in (e.get("v") or []) if "o" not in x][:max(0, limit - n)]
+        need = [x["v"] for e in data.values() if isinstance(e, dict) for x in (e.get("v") or []) if "o" not in x or not x.get("n")][:max(0, limit - n)]   # 12/26 조회수 없이 넣은 영상도 채움
         if not need:
             continue
         st = stats(list(dict.fromkeys(need)))
         for e in data.values():
             if isinstance(e, dict):
                 for x in e.get("v") or []:
-                    if "o" not in x and x["v"] in st and "o" in st[x["v"]]:
-                        x["o"] = st[x["v"]]["o"]
+                    got = st.get(x["v"])
+                    if not got:
+                        continue
+                    if "o" not in x and "o" in got:
+                        x["o"] = got["o"]
+                    if not x.get("n"):
+                        x["n"], x["s"] = got["n"], got["s"]
         path.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         n += len(need)
     print(f"화면 비율 채움 {n}개")

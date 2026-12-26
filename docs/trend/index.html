@@ -846,9 +846,9 @@ let REL=null;setTimeout(()=>{try{getRel()}catch(e){}},0);
 async function loadRel(id){const box=$("#rv");if(!box)return;box.dataset.id=id;
   await getRel();
   const r=((REL[id]||{}).v||[]).slice(0,3);if(!r.length||box.dataset.id!==id)return;
-  box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;box.hidden=false}
+  box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)}${v.n?` · ${VN(v.n)}회`:""}</div></a>`).join("")}</div>`;box.hidden=false}
 let LREL=null;
-const RVH=r=>`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;
+const RVH=r=>`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)}${v.n?` · ${VN(v.n)}회`:""}</div></a>`).join("")}</div>`;
 /* 12/26 관련 영상은 유튜브로 나가지 않고 창 안에서 바로 재생 */
 document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest(".rvs a.rvc");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
   const id=new URL(a.href).searchParams.get("v"),th=a.querySelector(".th");if(!id||!th)return;e.preventDefault();rvStop();
