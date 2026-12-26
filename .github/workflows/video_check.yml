@@ -29,6 +29,7 @@ jobs:
           YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
       - name: 내용 확인 (다른 요리 영상 빼기, 뚜둥 설명 원문 대조)
         if: always()
+        timeout-minutes: 30
         run: python tools/content_check.py
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
@@ -44,7 +45,7 @@ jobs:
           CH=0; git diff --quiet -- docs/trend/data.json || CH=1
           git add recipe/data recipe/video_block.json recipe/menu_block.json docs/trend/data.json stats/company/content.md docs/kkinipick docs/trend/rel.json docs/trend/lrel.json docs/trend/shorts.json stats/company/videos.md 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "영상 점검 $(TZ=Asia/Seoul date +%m/%d)"
+          git commit -m "영상·내용 점검 $(TZ=Asia/Seoul date +%m/%d)"
           for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; git rebase --abort 2>/dev/null || true; sleep 7; done
           [ "$CH" = 1 ] && gh workflow run trend_build.yml || true
         env:

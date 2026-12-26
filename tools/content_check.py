@@ -32,8 +32,14 @@ def models(key):
     return _models[key]
 
 
+DEADLINE = time.time() + int(os.environ.get("CHECK_MIN") or 25) * 60   # 시간이 다 되면 저장하고 다음 날 이어서
+DEAD = set()   # 한도가 끝난 (키, 모델)은 다시 부르지 않음
+
+
 def ask(keys, prompt):
-    """JSON 배열 답. 모든 키·모델이 막히면 None."""
+    """JSON 배열 답. 모든 키·모델이 막히거나 시간이 다 되면 None."""
+    if time.time() > DEADLINE:
+        return None
     for key in keys:
         try:
             ms = models(key)
@@ -41,18 +47,22 @@ def ask(keys, prompt):
             print("모델 목록 실패", type(e).__name__)
             continue
         for m in ms:
+            if (key, m) in DEAD or time.time() > DEADLINE:
+                continue
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={key}",
                 data=json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                                  "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}).encode(),
                 headers={"Content-Type": "application/json"}, method="POST")
             try:
-                with urllib.request.urlopen(req, timeout=150) as r:
+                with urllib.request.urlopen(req, timeout=90) as r:
                     txt = json.load(r)["candidates"][0]["content"]["parts"][0]["text"]
                 time.sleep(5)
                 return json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
             except Exception as e:
-                print("제미나이 실패", m, type(e).__name__, getattr(e, "code", ""))
+                print("제미나이 실패", m, type(e).__name__, getattr(e, "code", ""), flush=True)
+                if getattr(e, "code", 0) in (403, 404, 429):
+                    DEAD.add((key, m))
                 time.sleep(3)
     return None
 
@@ -146,7 +156,13 @@ def trend(report):
     order = sorted(groups.items(), key=lambda g: (any(x.get("status") != "fading" for x in g[1]), max(x.get("added", "") for x in g[1])), reverse=True)
     done = fixed = merged = unsure = 0
     drop = set()
+    def save():
+        d["items"] = [i for i in items if i["id"] not in drop]
+        with open(DATA, "w", encoding="utf-8") as f:
+            f.write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+
     for url, group in order:
+        save()
         body = page(url)
         titles = "\n".join(s["t"] for x in group for s in x["src"])
         src = f"{titles}\n{body[:24000]}"
@@ -181,9 +197,7 @@ def trend(report):
             elif a.get("verdict") == "unsure":
                 unsure += 1
                 report.append(f"| 뚜둥 | {x['name']} | 원문에서 확인 못 함 |")
-    d["items"] = [i for i in items if i["id"] not in drop]
-    with open(DATA, "w", encoding="utf-8") as f:
-        f.write(json.dumps(d, ensure_ascii=False, indent=1) + "\n")
+    save()
     left = sum(1 for i in d["items"] if i.get("auto") and not i.get("fc"))
     return f"뚜둥 자동 항목 {done}개 확인: 고침 {fixed} · 합침 {merged} · 확인 필요 {unsure} (남은 것 {left})"
 
