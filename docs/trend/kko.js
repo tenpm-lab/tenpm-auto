@@ -1,6 +1,6 @@
 // 12/26 사장님 "뚜둥에서 링크보내기는 전부 카톡으로". 키가 비어 있으면 아무것도 안 바뀌고 폰 기본 공유를 씀.
 // 키 = 뚜둥 카카오 앱의 JavaScript 키만 (ttudung.com 에서만 동작). REST·어드민 키는 절대 넣지 않기.
-const TKK = '';
+const TKK = '4a31c9c139663a0d85be869236a2bdeb';
 window.TKAKAO_ON = !!TKK;
 if (TKK) document.documentElement.classList.add('kko');
 document.head.insertAdjacentHTML('beforeend', `<style>
