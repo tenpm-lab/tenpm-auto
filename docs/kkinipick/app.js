@@ -269,7 +269,7 @@ const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
 // pick = true 면 '직접 고르기'까지 (홈에서 냉장고가 빈 화면). 개인정보 안내는 화면 맨 아래(FOOT)
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
-const importBox = () => `<div class="imp"><div class="imph"><h2>증거 제출</h2><span class="sub">냉장고를 알려주면 맞춰서 판결해요</span></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
+const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고에 뭐 있어요?</h2><span class="sub">재료를 담으면 만들 수 있는 요리를 보여 드려요</span></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '영수증·사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
 const V = {
@@ -371,7 +371,7 @@ function toast(t, undo) {
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
 let sp = null;
 // JUDGE(주먹밥 판사 그림)는 judge.js
-const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><span class="ask">오늘 뭐 먹지?</span><b>메뉴 고민,<br>판결해 드립니다</b><span class="go">판결받기</span></span>${JUDGE}</button></div>`;
+const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><b>오늘 뭐 먹지?</b><span class="ask">못 정하겠으면<br>메뉴 하나를 골라 드려요</span><span class="go">메뉴 골라 줘</span></span>${JUDGE}</button></div>`;
 // 을/를
 const eul = w => { const c = w.charCodeAt(w.length - 1) - 0xAC00; return c >= 0 && c < 11172 && c % 28 ? '을' : '를'; };
 function spinList() {
