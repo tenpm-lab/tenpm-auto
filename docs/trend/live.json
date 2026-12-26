@@ -2011,7 +2011,7 @@
   {
    "kw": "클리프 부스의 더 뻔뻔한 모험",
    "first": "14:46",
-   "last": "15:46",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2127,7 +2127,7 @@
   {
    "kw": "원주 db 대 안양 정관장",
    "first": "15:01",
-   "last": "15:46",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2155,7 +2155,7 @@
   {
    "kw": "육상 경기",
    "first": "15:16",
-   "last": "15:46",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2185,7 +2185,7 @@
   {
    "kw": "항소",
    "first": "15:16",
-   "last": "15:46",
+   "last": "16:01",
    "best": 3,
    "news": [
     {
@@ -2213,7 +2213,7 @@
   {
    "kw": "한반도",
    "first": "15:31",
-   "last": "15:46",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2243,15 +2243,9 @@
   {
    "kw": "한화시스템",
    "first": "15:31",
-   "last": "15:46",
+   "last": "16:01",
    "best": 2,
    "news": [
-    {
-     "t": "한화시스템, 1천653억원 규모 레이저 대공무기 추가 양산 계약",
-     "u": "https://www.yna.co.kr/view/AKR20261223130400003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSotshZ6JKje9avlSz0vrQE0w6-vNmNS2-AnT3Dheh40yVMHup4U7Yed6sEQss"
-    },
     {
      "t": "한화시스템, 레이저 대공무기 ‘천광’ 추가 양산… 1653억원 규모",
      "u": "https://biz.chosun.com/industry/company/2026/12/23/SEJ3HNU2XNA6ZPFXA5ON6FUQRA/",
@@ -2263,6 +2257,12 @@
      "u": "https://biz.heraldcorp.com/article/10980039",
      "s": "헤럴드경제",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxXhrpZAFN69TLEq5LPm08172JsFsBU7aZOaHnU-wquqqEF6_OZLdEeHd9kY8"
+    },
+    {
+     "t": "한화시스템, 대드론 방어체계 사업 확대..레이저대공무기 추가 양산",
+     "u": "https://kpenews.com/View.aspx?No=4372639",
+     "s": "한국정경신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTID75-N7Jjv0gGvHcuPHh8sVqRbGtcy0A6SEn1w1DEygdVETfz6fL3xPJUJw"
     }
    ],
    "sec": "경제",
@@ -2273,7 +2273,7 @@
   {
    "kw": "영공",
    "first": "15:46",
-   "last": "15:46",
+   "last": "16:01",
    "best": 1,
    "news": [
     {
@@ -2297,69 +2297,37 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "양지원",
+   "first": "16:01",
+   "last": "16:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "13년의 간절함이 불러낸 ‘미스터트롯4′ 박시환의 올하트",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/25/SC64KUIJS5GW5PSI6WZ4YUWLAY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkHA_IJDjgWl7lOHjalHtdU--94HLgB5Mu_e33juMroQijsghEfiOngjWe8IE"
+    },
+    {
+     "t": "‘미스터트롯4’ 안산 장윤정은 곽영광…4년 만의 재도전 끝에 올하트",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855089",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjMP8HbQmLEfFHSba10q8Go8HN5e3H5fxZsJBPnYcAcGmwg8E7gjvZ1hfjQds"
+    },
+    {
+     "t": "'슈스케' 박시환·V.O.S 김경록·용경빈 아나…'미스터트롯4' 첫방송",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01577686645682128&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrLy81-wYB_WpkTYrRBKmxJL_5A299pnc5xRJ0t0N0X4GopCYc_HWwzkN5N-E"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "수도권 광역급행철도 c노선": {
-   "why": "GTX-C노선 왕십리역 대합실 지하화 문제를 두고 갈등이 이어져 권익위가 중재에 착수했대요.",
-   "topic": "GTX-C 왕십리역 지하화 갈등",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "underground subway station construction"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/21/AKR20261221051500004_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261221051500004",
-   "story": "GTX-C노선 왕십리역 대합실 지하화 문제를 두고 갈등이 이어지면서 국민권익위원회가 중재에 착수했어요. 서울 성동구와 주민들의 요구에 따라 권익위가 현장 실지 조사를 진행했대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7319/10572972474_a2ac7a4d33_b.jpg",
-    "s": "https://api.openverse.org/v1/images/88535e68-552d-415c-8853-73ffb55603ac/thumb/?format=json",
-    "by": "Amsterdam free photos & pictures of the ",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/104736837@N03/10572972474"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3NWlvbdG9UCJ2HDF-BXTQJu_E5gWILj0592yNux75Xs3D1Y2OtbhEm-8DLS8"
-  },
-  "k-컬처밸리 아레나": {
-   "why": "고양 K-컬처밸리 아레나가 반쪽으로 재개되면서 절반 부지는 안갯속에 빠졌대요.",
-   "topic": "고양 K컬처밸리 아레나 재개",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern concert arena"
-   },
-   "img": "https://cdn.incheonilbo.com/news/thumbnail/202612/1339813_683989_352_v150.jpg",
-   "imgs": "인천일보",
-   "imgu": "https://www.incheonilbo.com/news/articleView.html?idxno=1339813",
-   "story": "약 4년간 멈춰 있던 고양 K-컬처밸리 아레나 건립사업이 재개 수순에 들어갔어요. 하지만 전체 사업부지의 절반가량을 차지하는 나머지 부지는 아직 개발 방식이 확정되지 않았대요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5542/9505637121_56622e3c60_b.jpg",
-    "s": "https://api.openverse.org/v1/images/aeef9a51-ea17-42df-b266-e4026fee2d46/thumb/?format=json",
-    "by": "shannonpatrick17",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/10799351@N00/9505637121"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJsGhk_wHuMg4eL4_N3zlO3hOURy4_lJI3Zv8Y0RiEBXhbDU9WB97QcvZOqLo"
-  },
   "공효진": {
    "why": "공효진이 10세 연하 케빈오와의 달콤한 일상과 뉴욕에서의 모임을 공개했대요.",
    "topic": "공효진 뉴욕 일상",
@@ -19792,27 +19760,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVILjo30pub84uh8zxUfNE1ddwEnANnXNxXJGSGtsdJbE5WZitMBqz0-c3P8Q"
   },
-  "영공": {
-   "why": "핀란드 영공에서 격추한 비행체가 폭발물을 탑재한 러시아 미사일인 것으로 전해졌대요.",
-   "topic": "핀란드 영공 미사일 격추",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "missile defense system"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/26/yenae02_20261226_095408_dcb56ec5.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html",
-   "story": "지난 23일 핀란드 영공에서 격추된 무인 비행체가 폭발물을 탑재한 러시아 순항미사일일 가능성이 매우 높다고 핀란드 대통령이 밝혔대요. 알렉산데르 스투브 대통령은 핀란드를 고의로 겨냥했다고 볼 근거는 없다고 전했어요. 이번 사건으로 북유럽 안보 긴장이 고조되고 있대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAUymHKYmhk_BTlT1Vt4iPodxir2ipc8lkHXX4bN8N31a1OYu3miy8pscxgvY"
-  },
   "카드론": {
    "why": "대출 규제와 연말 급전 수요로 카드론이 늘어났대요.",
    "topic": "카드론 43조원 급증",
@@ -19842,147 +19789,65 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1e0MIHQ0xM85DP8ZPVpSwC_wD8yQYIiX6oE7il_bF3bE3FRCPImiQJDdif_g"
   },
-  "원주 db 대 안양 정관장": {
-   "why": "허훈이 27점을 넣으며 원주 DB를 101대 84로 이겼대요.",
-   "topic": "부산 KCC 원주 DB 완파",
+  "운임": {
+   "why": "대한항공이 29% 낮춘 운임등급을 신설했대요.",
+   "topic": "대한항공 운임등급 신설",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game match"
-   },
-   "img": "https://img.sbs.co.kr/newimg/news/20261225/202253399_1280.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909420",
-   "story": "부산 KCC가 원주 DB를 101대 84로 꺾고 연패에서 벗어났어요. 에이스 허훈이 3점슛 6개를 포함해 27점을 넣으며 활약했대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9XEn15-Gph-a5Rf2wQibfLdUjYM4xSZedxx3SrQ7Fv5IPjYTWnfjlBt4orAo",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
-    "by": "Marianne O'Leary",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
-   }
-  },
-  "한화시스템": {
-   "why": "한화시스템이 1653억원 규모의 레이저 대공무기 추가 양산 계약을 체결했대요.",
-   "topic": "한화시스템 레이저 대공무기 계약",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
    "sec": "경제",
    "sec2": [
-    "IT"
+    "생활"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "laser weapon system"
+    "q": "airplane in sky"
    },
-   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/10/15/PYH2026101512980001300_P4.jpg",
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711450001300_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223130400003",
-   "story": "한화시스템이 1,653억원 규모의 레이저 대공무기 추가 양산 계약을 체결했대요. 방위사업청과 계약을 맺고 레이저 대공무기 천광 추가 물량을 양산하기로 했어요.",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224171500003",
+   "story": "대한항공이 미주 7개 노선 등의 최저 운임을 최대 29% 낮춘 새로운 등급을 신설했어요. 아시아나항공과의 합병 절차가 마무리되면서 운임을 내리고 노선을 넓히고 있대요. 앞으로 글로벌 경쟁력 강화와 소비자 편익이 어떻게 달라질지 주목돼요.",
    "sd": "2026-12-26",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/06/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%22%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%22_%28Peresvet_laser_weapon_system%29.jpg",
-    "s": "https://api.openverse.org/v1/images/c1eafdc3-4fb1-4c4d-8024-67e9d6ce1287/thumb/?format=json",
-    "by": "Presidential Press and Information Offic",
+    "u": "https://live.staticflickr.com/4134/4820389847_ee2321f5e9_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a7dcd85e-1f10-4019-92ef-0512c3188f96/thumb/?format=json",
+    "by": "Sean MacEntee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/18090920@N07/4820389847"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2otIhwN7AU2-Naeuzr41B0rDM-ZaYwx4N8wEOh7w62p4_C2dD0QRIaGo7n7o"
+  },
+  "영공": {
+   "why": "핀란드 영공에서 격추한 비행체가 폭발물을 탑재한 러시아 미사일인 것으로 전해졌대요.",
+   "topic": "핀란드 영공 미사일 격추",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "missile defense system"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/26/yenae02_20261226_095408_dcb56ec5.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html",
+   "story": "지난 23일 핀란드 영공에서 격추된 무인 비행체가 폭발물을 탑재한 러시아 순항미사일일 가능성이 매우 높다고 핀란드 대통령이 밝혔대요. 알렉산데르 스투브 대통령은 핀란드를 고의로 겨냥했다고 볼 근거는 없다고 전했어요. 이번 사건으로 북유럽 안보 긴장이 고조되고 있대요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAUymHKYmhk_BTlT1Vt4iPodxir2ipc8lkHXX4bN8N31a1OYu3miy8pscxgvY",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Countries_with_missile_defense_system.png",
+    "s": "https://api.openverse.org/v1/images/77a5eb2c-aca2-4084-9039-1ff1a8616fbb/thumb/?format=json",
+    "by": "Taha Danesh",
     "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=67880316"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSotshZ6JKje9avlSz0vrQE0w6-vNmNS2-AnT3Dheh40yVMHup4U7Yed6sEQss"
-  },
-  "항소": {
-   "why": "성추행 신고를 무마하려고 막말을 한 출연연 간부가 항소심에서도 벌금형을 선고받았대요.",
-   "topic": "성추행 신고 무마 시도 간부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korean courtroom"
-   },
-   "img": "https://img1.yna.co.kr/photo/cms/2024/02/26/12/PCM20240226000112990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224153800063",
-   "story": "성추행 피해를 신고한 여직원에게 막말을 하고 신고를 무마하려 한 정부출연연구기관 전직 간부가 항소심에서도 벌금형을 선고받았대요. 법원은 이를 불리한 처우라고 재차 판단했어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvwXYuZbku4LIaTldhFaji49UUI4mFqZBYu-7Kpp3t5a-O8SXRJu-i85dKls"
-  },
-  "클리프 부스의 더 뻔뻔한 모험": {
-   "why": "국보급 문화재 환수 작전을 다룬 크로스 2가 개봉했대요.",
-   "topic": "크로스 2 개봉일",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "movie poster cinema"
-   },
-   "img": "https://www.chosun.com/resizer/v2/HE4WGMZVMU2DAZBXMRSDKZBZHA.jpg?auth=65428d3b479d6dbe01be851409fd0b043e2cc64c6e6043de8b1e9bf1168f2d31&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
-   "story": "넷플릭스 영화 '크로스 2'가 공개되며 황정민과 염정아가 국보급 문화재 환수 작전에 뛰어들었어요. 제작보고회에서 차인표가 윤경호를 신인으로 착각한 일화를 공개해 갑론을박이 이어졌대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjXhr3UMGS_v3d_usf5H3SSEN6d8BTI1serr3WjA5RGwuk81KRRxjKkIT42VQ",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2575/4108465744_e79361d7f3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2d77a4fb-8129-474e-b97a-4820c1d02f1c/thumb/?format=json",
-    "by": "naotakem",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12832970@N00/4108465744"
+    "src": "https://commons.wikimedia.org/w/index.php?curid=144122965"
    }
-  },
-  "한반도": {
-   "why": "미 국방부 UFO 사이트에 한반도 서해상에서 포착된 의문의 이상현상이 공개됐대요.",
-   "topic": "한반도 서해상 UFO 포착",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "ufo flying saucer"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.a5ee835c5086469496d0bff42f167878_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612261007001",
-   "story": "미 국방부 UFO 사이트에 한반도 서해상에서 포착된 의문의 이상현상이 공개됐대요. 지난해 1월 1일 서해상에서 꼭짓점이 6개인 별 모양의 현상이 미군 적외선 센서에 포착됐어요. 미 국방부는 이를 외계 물체와는 무관한 현상으로 분류해 관리하고 있대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3108/2648349246_6c8e45e760_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0e6ce291-8fb8-499a-8a13-67947782e7c5/thumb/?format=json",
-    "by": "Jorfer",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/85964337@N00/2648349246"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnRZKONYhijJjYJNpubwOShvayhXzEQD5ynRgGWZm_Jl2iEDo2jl-_hLkcQE4"
   },
   "육상 경기": {
    "why": "올림픽에 두 번 출전했던 남아공 육상 스타가 28세의 나이로 돌연 사망했대요.",
@@ -20015,36 +19880,162 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC5z_G75hRf4m5lnDJ6GNemZCxhQIGFrS0OjnrAiq3UAZhs5HGTg8RW3-QQew"
   },
-  "운임": {
-   "why": "대한항공이 29% 낮춘 운임등급을 신설했대요.",
-   "topic": "대한항공 운임등급 신설",
+  "한반도": {
+   "why": "미 국방부 UFO 사이트에 한반도 서해상에서 포착된 의문의 이상현상이 공개됐대요.",
+   "topic": "한반도 서해상 UFO 포착",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "사회",
    "sec2": [
-    "생활"
+    "IT"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "airplane in sky"
+    "q": "ufo flying saucer"
    },
-   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/17/PYH2026121711450001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224171500003",
-   "story": "대한항공이 미주 7개 노선 등의 최저 운임을 최대 29% 낮춘 새로운 등급을 신설했어요. 아시아나항공과의 합병 절차가 마무리되면서 운임을 내리고 노선을 넓히고 있대요. 앞으로 글로벌 경쟁력 강화와 소비자 편익이 어떻게 달라질지 주목돼요.",
+   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.a5ee835c5086469496d0bff42f167878_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612261007001",
+   "story": "미 국방부 UFO 사이트에 한반도 서해상에서 포착된 의문의 이상현상이 공개됐대요. 지난해 1월 1일 서해상에서 꼭짓점이 6개인 별 모양의 현상이 미군 적외선 센서에 포착됐어요. 미 국방부는 이를 외계 물체와는 무관한 현상으로 분류해 관리하고 있대요.",
    "sd": "2026-12-26",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4134/4820389847_ee2321f5e9_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a7dcd85e-1f10-4019-92ef-0512c3188f96/thumb/?format=json",
-    "by": "Sean MacEntee",
+    "u": "https://live.staticflickr.com/3108/2648349246_6c8e45e760_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0e6ce291-8fb8-499a-8a13-67947782e7c5/thumb/?format=json",
+    "by": "Jorfer",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/18090920@N07/4820389847"
+    "src": "https://www.flickr.com/photos/85964337@N00/2648349246"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2otIhwN7AU2-Naeuzr41B0rDM-ZaYwx4N8wEOh7w62p4_C2dD0QRIaGo7n7o"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnRZKONYhijJjYJNpubwOShvayhXzEQD5ynRgGWZm_Jl2iEDo2jl-_hLkcQE4"
+  },
+  "원주 db 대 안양 정관장": {
+   "why": "허훈이 27점을 넣으며 원주 DB를 101대 84로 이겼대요.",
+   "topic": "부산 KCC 원주 DB 완파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "basketball game match"
+   },
+   "img": "https://img.sbs.co.kr/newimg/news/20261225/202253399_1280.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909420",
+   "story": "부산 KCC가 원주 DB를 101대 84로 꺾고 연패에서 벗어났어요. 에이스 허훈이 3점슛 6개를 포함해 27점을 넣으며 활약했대요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT9XEn15-Gph-a5Rf2wQibfLdUjYM4xSZedxx3SrQ7Fv5IPjYTWnfjlBt4orAo",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
+    "by": "Marianne O'Leary",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
+   }
+  },
+  "양지원": {
+   "why": "미스터트롯4 양지원 출연, 구로 김용빈 정체였다",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://www.chosun.com/resizer/v2/3QAZSDWB65DUNP5LP3ZHFSRCTE.jpg?auth=0ccb6e0ba36eb82b3419b678da3812046e23a831fa1d47e12c0ce19d5fa88aed&width=1200&height=630&focal=863,7",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/25/SC64KUIJS5GW5PSI6WZ4YUWLAY/"
+  },
+  "한화시스템": {
+   "why": "한화시스템이 1653억원 규모의 레이저 대공무기 추가 양산 계약을 체결했대요.",
+   "topic": "한화시스템 레이저 대공무기 계약",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "laser weapon system"
+   },
+   "img": "https://img7.yna.co.kr/photo/yna/YH/2026/10/15/PYH2026101512980001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223130400003",
+   "story": "한화시스템이 1,653억원 규모의 레이저 대공무기 추가 양산 계약을 체결했대요. 방위사업청과 계약을 맺고 레이저 대공무기 천광 추가 물량을 양산하기로 했어요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/06/%D0%A1%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0_%22%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%B2%D0%B5%D1%82%22_%28Peresvet_laser_weapon_system%29.jpg",
+    "s": "https://api.openverse.org/v1/images/c1eafdc3-4fb1-4c4d-8024-67e9d6ce1287/thumb/?format=json",
+    "by": "Presidential Press and Information Offic",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=67880316"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSotshZ6JKje9avlSz0vrQE0w6-vNmNS2-AnT3Dheh40yVMHup4U7Yed6sEQss"
+  },
+  "클리프 부스의 더 뻔뻔한 모험": {
+   "why": "국보급 문화재 환수 작전을 다룬 크로스 2가 개봉했대요.",
+   "topic": "크로스 2 개봉일",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "movie poster cinema"
+   },
+   "img": "https://www.chosun.com/resizer/v2/HE4WGMZVMU2DAZBXMRSDKZBZHA.jpg?auth=65428d3b479d6dbe01be851409fd0b043e2cc64c6e6043de8b1e9bf1168f2d31&width=650&height=341&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
+   "story": "넷플릭스 영화 '크로스 2'가 공개되며 황정민과 염정아가 국보급 문화재 환수 작전에 뛰어들었어요. 제작보고회에서 차인표가 윤경호를 신인으로 착각한 일화를 공개해 갑론을박이 이어졌대요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjXhr3UMGS_v3d_usf5H3SSEN6d8BTI1serr3WjA5RGwuk81KRRxjKkIT42VQ",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2575/4108465744_e79361d7f3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2d77a4fb-8129-474e-b97a-4820c1d02f1c/thumb/?format=json",
+    "by": "naotakem",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12832970@N00/4108465744"
+   }
+  },
+  "항소": {
+   "why": "성추행 신고를 무마하려고 막말을 한 출연연 간부가 항소심에서도 벌금형을 선고받았대요.",
+   "topic": "성추행 신고 무마 시도 간부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korean courtroom"
+   },
+   "img": "https://img1.yna.co.kr/photo/cms/2024/02/26/12/PCM20240226000112990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224153800063",
+   "story": "성추행 피해를 신고한 여직원에게 막말을 하고 신고를 무마하려 한 정부출연연구기관 전직 간부가 항소심에서도 벌금형을 선고받았대요. 법원은 이를 불리한 처우라고 재차 판단했어요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvwXYuZbku4LIaTldhFaji49UUI4mFqZBYu-7Kpp3t5a-O8SXRJu-i85dKls"
   }
  },
  "recent": [
@@ -20774,32 +20765,6 @@
    ],
    "at": "2026-12-23 16:31",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "요나단 페라 자",
-   "news": [
-    {
-     "t": "프로야구 한화, 'WBC 한국전 홈런' 페어차일드 영입",
-     "u": "https://imnews.imbc.com/news/2026/sports/article/10002606_36946.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWMP7LJrlC-fcwwLGQSJYqayjjhqz69TDfPNISmUE9gjuRjJbt3AL8uYa-aBw"
-    },
-    {
-     "t": "프로야구 한화, WBC 대만 대표 외야수 페어차일드 영입",
-     "u": "https://www.yna.co.kr/view/AKR20261223077600007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRn32a0GUoomfvZLaKOhnYvPqOYDGouopwXw9ovUqCGjUb0uVxx-J7IH9wtQOQ"
-    },
-    {
-     "t": "[영상] 류현진에게 삼진당하고 극적인 홈런, 페어차일드 한화 입단",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8746402",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJyACWYwQ6GIF2arHInpSl2kEafTfkwNB-ZMPThDW2jc-s_H6RtLOh-DL9HKM"
-    }
-   ],
-   "at": "2026-12-23 15:46",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -29960,7 +29925,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqMTlLyLQs9hXwtVMNFdi0rqZVaqAq0FPFOjM5OH4NDbzuXyzFiy8QCzHirRM"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "연예",
    "sec2": []
   },
@@ -30068,7 +30033,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoDxyKXj8T6KhT7X-5q0UzpiYQTGWw3acFr2jwZrGJSvz5Zai8di_oj7yjbVI"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30094,7 +30059,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT90GH5cflQmEiMsaapt7T_95dVXbXV6eJFglg5oMvSYyfdDGJKHgMOTwE5HEo"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "스포츠",
    "sec2": [
     "사회"
@@ -30122,7 +30087,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvaFbxAAqHKvdCmI7s_Gr0UM_4zGV4Jl_FfP5VkKp0GUcequBqOsl3R1yaBWs"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30148,7 +30113,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTe6UbGejyZ8073O0uLOXUc4H4r7_bI7sBztZ29ViwIr7Pl5BOnXvrkkZntwA"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "사회",
    "sec2": [
     "IT"
@@ -30157,12 +30122,6 @@
   {
    "kw": "한화시스템",
    "news": [
-    {
-     "t": "한화시스템, 1천653억원 규모 레이저 대공무기 추가 양산 계약",
-     "u": "https://www.yna.co.kr/view/AKR20261223130400003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSotshZ6JKje9avlSz0vrQE0w6-vNmNS2-AnT3Dheh40yVMHup4U7Yed6sEQss"
-    },
     {
      "t": "한화시스템, 레이저 대공무기 ‘천광’ 추가 양산… 1653억원 규모",
      "u": "https://biz.chosun.com/industry/company/2026/12/23/SEJ3HNU2XNA6ZPFXA5ON6FUQRA/",
@@ -30174,9 +30133,15 @@
      "u": "https://biz.heraldcorp.com/article/10980039",
      "s": "헤럴드경제",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxXhrpZAFN69TLEq5LPm08172JsFsBU7aZOaHnU-wquqqEF6_OZLdEeHd9kY8"
+    },
+    {
+     "t": "한화시스템, 대드론 방어체계 사업 확대..레이저대공무기 추가 양산",
+     "u": "https://kpenews.com/View.aspx?No=4372639",
+     "s": "한국정경신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTID75-N7Jjv0gGvHcuPHh8sVqRbGtcy0A6SEn1w1DEygdVETfz6fL3xPJUJw"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30204,15 +30169,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsOtLVB2z9YeBxwDkBNza05VWHbc1LHG5dKcf4jshictXWh3MJxBEyWZar_LM"
     }
    ],
-   "at": "2026-12-26 15:46",
+   "at": "2026-12-26 16:01",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "양지원",
+   "news": [
+    {
+     "t": "13년의 간절함이 불러낸 ‘미스터트롯4′ 박시환의 올하트",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/25/SC64KUIJS5GW5PSI6WZ4YUWLAY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkHA_IJDjgWl7lOHjalHtdU--94HLgB5Mu_e33juMroQijsghEfiOngjWe8IE"
+    },
+    {
+     "t": "‘미스터트롯4’ 안산 장윤정은 곽영광…4년 만의 재도전 끝에 올하트",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855089",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjMP8HbQmLEfFHSba10q8Go8HN5e3H5fxZsJBPnYcAcGmwg8E7gjvZ1hfjQds"
+    },
+    {
+     "t": "'슈스케' 박시환·V.O.S 김경록·용경빈 아나…'미스터트롯4' 첫방송",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01577686645682128&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrLy81-wYB_WpkTYrRBKmxJL_5A299pnc5xRJ0t0N0X4GopCYc_HWwzkN5N-E"
+    }
+   ],
+   "at": "2026-12-26 16:01",
+   "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {
   "slowly": "천천히 강렬 하게"
  },
- "updated": "2026-12-26 15:46",
+ "updated": "2026-12-26 16:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30241,8 +30232,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsOtLVB2z9YeBxwDkBNza05VWHbc1LHG5dKcf4jshictXWh3MJxBEyWZar_LM"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30281,12 +30272,6 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "한화시스템, 1천653억원 규모 레이저 대공무기 추가 양산 계약",
-     "u": "https://www.yna.co.kr/view/AKR20261223130400003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSotshZ6JKje9avlSz0vrQE0w6-vNmNS2-AnT3Dheh40yVMHup4U7Yed6sEQss"
-    },
-    {
      "t": "한화시스템, 레이저 대공무기 ‘천광’ 추가 양산… 1653억원 규모",
      "u": "https://biz.chosun.com/industry/company/2026/12/23/SEJ3HNU2XNA6ZPFXA5ON6FUQRA/",
      "s": "Chosunbiz",
@@ -30297,6 +30282,12 @@
      "u": "https://biz.heraldcorp.com/article/10980039",
      "s": "헤럴드경제",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxXhrpZAFN69TLEq5LPm08172JsFsBU7aZOaHnU-wquqqEF6_OZLdEeHd9kY8"
+    },
+    {
+     "t": "한화시스템, 대드론 방어체계 사업 확대..레이저대공무기 추가 양산",
+     "u": "https://kpenews.com/View.aspx?No=4372639",
+     "s": "한국정경신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTID75-N7Jjv0gGvHcuPHh8sVqRbGtcy0A6SEn1w1DEygdVETfz6fL3xPJUJw"
     }
    ],
    "mark": "down",
@@ -30422,7 +30413,7 @@
   },
   {
    "kw": "운임",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
@@ -30452,7 +30443,7 @@
   },
   {
    "kw": "카드론",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "“신용점수는 낮은 게 좋은 겁니까”…고신용자가 이자 더 내는 카드론",
@@ -30502,9 +30493,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
+   "d": 0,
+   "sec": "경제"
   }
  ]
 }
