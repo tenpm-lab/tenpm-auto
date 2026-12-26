@@ -243,13 +243,15 @@ def page(it, related, has_og):
 {('<details class="wmore" open><summary>좀 더 자세히</summary><div class="mb">' + lines(it['body']) + '</div></details>') if it.get('why') else ''}
 <figure class="card"><img src="{og}" alt="{e(k)} 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 {srcs}</div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'이게 뭔 말 더 보기' if isw(it) else '이게 뭔데 더 보기'}</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'이게 뭔 말 더 보기' if isw(it) else '이게 뭔데 더 보기'}</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel">{rel}<li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 {e(it.get('seen'))} · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{{const u=location.href,t="{SHARE_T}";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){{try{{await navigator.share({{text:t,url:u}});return}}catch(x){{if(x.name==="AbortError")return}}}}
 try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)}};
 </script></body></html>

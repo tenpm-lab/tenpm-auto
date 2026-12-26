@@ -127,12 +127,14 @@ def build(path, items, log_counts, years=()):
 {grp}
 {f'<h2>아직 발표 전</h2><ul class="pend">{pend}</ul>' if pend else ''}
 <details class="srcd"><summary>참고한 자료</summary><p class="srcl">{srcl}</p></details>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../">지금 실검 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../">지금 실검 보기</a></div>
 </article>
 <footer>내 말로 다시 정리했어요. 빠진 말은 '제보·의견'으로 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{{const u=location.href,t="{yr} 올해의 키워드 1위는 '{e(key(byid[top[0]]['name']))}'. 몇 개나 알아?";
+if(window.kko&&kko(t,u))return;
 if(navigator.share){{try{{await navigator.share({{text:t,url:u}});return}}catch(x){{if(x.name==="AbortError")return}}}}
 try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)}};
 </script></body></html>

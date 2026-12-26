@@ -6,7 +6,7 @@
 <script>/* 12/16 23:35 카톡 안 브라우저는 영상 자동 재생을 아예 막음(사장님 캡처 "카톡으로 보내서 열면 아예 영상 시작자체가 안되네") → 바깥 브라우저(아이폰 사파리·안드로이드 기본 브라우저)로 바로 넘김, 한 번만 */
 (function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("ddeum_kx")){sessionStorage.setItem("ddeum_kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);setTimeout(function(){location.href=/iPhone|iPad|iPod/.test(navigator.userAgent)?"kakaoweb://closeBrowser":"kakaotalk://inappbrowser/close"},800);}}catch(e){}})();</script>
 <script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\/tenpm-auto\/trend/,"")+location.search+location.hash)</script>
-<link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="뚜둥" href="/rss.xml"><link rel="apple-touch-icon" href="icon-180.png?v=2"><meta name="theme-color" content="#FF3D6E">
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script><link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="뚜둥" href="/rss.xml"><link rel="apple-touch-icon" href="icon-180.png?v=2"><meta name="theme-color" content="#FF3D6E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>뚜둥 — 요즘 뭐 뜸? 넘겨보면 앎</title>
 <meta name="description" content="매시간 바뀌는 검색 급상승, 요즘 쓰는 말, 성수 팝업, 줄 서는 디저트까지. 출처 달아 정리하고 부장님도 이해하게 풀어드려요.">
@@ -722,7 +722,7 @@ function openLive(i,dx){
   ${kn2.length?`<div class="src">${kn2.map(n=>`<a href="${esc(n.u)}" target="_blank" rel="noopener"><span>${esc(clip(n.t))}</span><small>${esc(n.s)}</small></a>`).join("")}</div>`:(W(x.kw).story?"":`<p class="txt">${x.news&&x.news.length?"한국 기사는 아직 없고 해외 기사만 있어요.":"왜 뜨는지 관련 기사를 아직 못 찾았어요."}</p>`)}
   <div class="rv" id="lrv" hidden></div>
   <div class="rxw" id="rxw"><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
-  <div class="acts">${SURL(x.kw)?`<button class="b1" onclick="shareLive()">친구한테 보내기</button><a class="b2" href="${SURL(x.kw)}">페이지로 보기</a>`:""}<button class="b2" onclick="closeS()">닫기</button></div>`);
+  <div class="acts">${SURL(x.kw)?`<button class="b1 kk" onclick="shareLive()">친구한테 보내기</button><a class="b2" href="${SURL(x.kw)}">페이지로 보기</a>`:""}<button class="b2" onclick="closeS()">닫기</button></div>`);
   loadRx(x.kw);loadLRel(x.kw);
 }
 /* 12/10 커뮤니티 글은 긁지 않고(약관·명예훼손 위험), 바로가기도 뺌(사장님 "유입을 뺏기잖아") → 뚜둥 안 반응 투표 */
@@ -832,7 +832,7 @@ function openItem(id){
   <div class="rv" id="rv" hidden></div>
   <div class="kn" id="kn" hidden></div>
   <div class="srcs">출처 ${it.src.map(s=>`<a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a>`).join("")}</div>
-  <div class="acts"><button class="b1" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`,"#"+id);
+  <div class="acts"><button class="b1 kk" onclick="shareItem('${esc(it.id)}')">링크 보내기</button><a class="b2" href="w/${esc(it.id)}.html">페이지로 보기</a><button class="b2" onclick="closeS()">닫기</button></div>`,"#"+id);
   loadKn(it);loadRel(it.id);
 }
 function backBox(it){const kw=it.live,w=(LIVE&&LIVE.why&&LIVE.why[kw])||{},d=((LIVE&&LIVE.day)||[]).find(x=>x.kw===kw)||{};
@@ -911,8 +911,9 @@ function knSend(it,c,pk,k,pa,a){knSet("ddeum_kn_"+it.id,k);KNV[it.id]=1;
   KNQ[it.id]=(KNQ[it.id]||Promise.resolve()).then(async()=>{try{const r=await api({kind:"know",id:it.id,name:it.name,k:k===null?-1:+k,pk:pk===null?-1:+pk,age:a,pa,nid:Date.now().toString(36)+Math.random().toString(36).slice(2,8)});
     if(r.ok&&Array.isArray(r.c)&&knGet("ddeum_kn_"+it.id)===k){KNC[it.id]=r.c;drawKn(it,r.c)}}catch(e){}});}
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
-async function share(text,url){
+async function share(text,url,img){
   cnt("share/link","공유 누름");
+  if(window.kko&&kko(text,url,false,img))return;
   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
   if(await copy(text+"\n"+url))toast("복사했어요. 붙여넣기 하세요");
 }
@@ -920,7 +921,7 @@ async function share(text,url){
 function cnt(p,t){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:t,event:true})}catch(e){}}
 function SURL(kw){if(!LIVE||!LIVE.date||!W(kw).why||!(LIVE.day||[]).some(d=>d.kw===kw))return "";return location.origin+location.pathname.replace(/index\.html$/,"")+"s/"+encodeURIComponent(LIVE.date+"-"+kw.replace(/[^0-9A-Za-z가-힣]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40))+".html"}
 let LK="";function shareLive(){share((W(LK).topic||LK)+", 왜 실검? 👀",SURL(LK))}
-function shareItem(id){const it=D.find(i=>i.id===id);share(`이거 알아? 👀`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html")}
+function shareItem(id){const it=D.find(i=>i.id===id);share(window.TKAKAO_ON&&it?`'${it.name}' 이거 알아? 👀`:`이거 알아? 👀`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html",it?"https://ttudung.com/og/"+id+".jpg":"")}
 
 // ===== 요즘력 테스트 v2: 10문제·15초·유형 결과·그림 저장 =====
 const kn=n=>n.split(/\s[\(（]/)[0];
@@ -996,9 +997,10 @@ function dailyRes(){
   <div class="score">${done.sc}/5</div><div class="qgrid big">${grid}</div>
   <p class="txt">🔥 ${st.n}일 연속 풀었어요. 내일 새 문제가 나와요.</p>
   <div class="dw">${words.map((w,i)=>`<div class="dwr"><b>${(done.g||"")[i]==="1"?"🟩":"🟥"} ${esc(kn(w.name))}</b><span>${esc(nb(w.one))}</span></div>`).join("")}</div>
-  <div class="acts" style="justify-content:center"><button class="b1" id="dsh">결과 보내기</button><button class="b2" onclick="quiz()">10문제 더 풀기</button></div>${APP()?"":`<button class="b2 homeb" onclick="addHome()">📲 홈 화면에 뚜둥 추가하고 내일도 풀기</button>`}</div>`);
+  <div class="acts" style="justify-content:center"><button class="b1 kk" id="dsh">결과 보내기</button><button class="b2" onclick="quiz()">10문제 더 풀기</button></div>${APP()?"":`<button class="b2 homeb" onclick="addHome()">📲 홈 화면에 뚜둥 추가하고 내일도 풀기</button>`}</div>`);
   $("#dsh").onclick=async()=>{cnt("share/quiz","테스트 결과 공유");const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?d";
     const t=`뚜둥 요즘력 테스트 ${md} ${done.sc}/5\n${grid} 🔥${st.n}일\n너는 몇 개 맞혀?\n\n${u}`;
+    if(window.kko&&kko(t,u,true))return;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
     if(await copy(t))toast("결과를 복사했어요. 단톡방에 붙여넣기!")};
   drawCTA();
@@ -1044,16 +1046,18 @@ function res(){
   <div class="lv" style="color:${T.c};font-size:32px">${T.n}</div><div class="score">${p}점</div><div class="qgrid big">${grid}</div>
   <p class="txt">${T.d}</p><div class="bars">${bars}</div><p class="meta">평균 ${avg}초 만에 답했어요</p>
   <div class="up"><input id="nick" maxlength="10" placeholder="닉네임 (10자까지)" aria-label="닉네임"><button class="b1" id="up">랭킹에 올리기</button></div><p class="ferr" id="nerr"></p>
-  <button class="b1 chb" id="ch">⚔️ 친구한테 도전장 보내기</button><p class="meta" style="text-align:center;margin:6px 0 0">친구가 똑같은 10문제를 풀고 나랑 점수를 비교해요</p>
-  <div class="acts" style="justify-content:center"><button class="b2" id="sv">그림으로 저장</button><button class="b2" id="sh">결과 보내기</button><button class="b2" id="ag">다시 풀기</button></div></div>`);
+  <button class="b1 chb kk" id="ch">⚔️ 친구한테 도전장 보내기</button><p class="meta" style="text-align:center;margin:6px 0 0">친구가 똑같은 10문제를 풀고 나랑 점수를 비교해요</p>
+  <div class="acts" style="justify-content:center"><button class="b2" id="sv">그림으로 저장</button><button class="b2 kk" id="sh">결과 보내기</button><button class="b2" id="ag">다시 풀기</button></div></div>`);
   $("#sh").onclick=async()=>{const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?q";
     const t=`뚜둥 요즘력 ${sc}/${QZ.length} · ${T.n}\n${grid}\n\n'${hook}' 무슨 뜻인지 알아?\n${u}`;
+    if(window.kko&&kko(t,u,true))return;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
     if(await copy(t))toast("결과를 복사했어요. 카톡·쓰레드에 붙여넣기!")};
   $("#ag").onclick=()=>quiz();
   $("#ch").onclick=async()=>{const nk=(($("#nick").value||"").trim()||(()=>{try{return localStorage.getItem("nick")||""}catch(e){return ""}})()).slice(0,10);
     const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?c="+QSEED+"-"+sc+(nk?"&n="+encodeURIComponent(nk):"");
     const t=`⚔️ 요즘 말 퀴즈 도전장\n${nk?nk+"는":"나는"} 10문제 중 ${sc}개 맞혔어. 똑같은 문제로 붙어볼래?\n${u}`;
+    if(window.kko&&kko(t,u,true))return;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
     if(await copy(t))toast("도전장을 복사했어요. 단톡방에 붙여넣기!")};
   $("#sv").onclick=saveCard;
@@ -1190,7 +1194,7 @@ async function drawBrief(){const el=$("#brief");if(!el||!LIVE||!LIVE.date)return
   const T=hh>=5&&hh<12?"☀️ 어젯밤~오늘 아침 무슨 일?":hh>=12&&hh<18?"🌤️ 오늘 오전~지금 무슨 일?":"🌙 오늘 하루 무슨 일?";
   el.innerHTML=`<summary><span class="bh"><b>${T}</b><span class="bt">${SLOT(LIVE.updated)} 기준 · ${BRIEF.length}줄 요약</span></span><span class="ar" aria-hidden="true">›</span></summary>
   <ol>${BRIEF.map((x,i)=>`<li><button type="button" data-i="${i}"><span class="n">${i+1}</span><span><span class="k">${esc(x.topic||x.kw)}</span><span class="w">${esc(x.why)}</span></span></button></li>`).join("")}</ol>
-  <button type="button" class="bs" id="bshare">📮 ${BRIEF.length}줄 요약 보내기</button>`;
+  <button type="button" class="bs kk" id="bshare">📮 ${BRIEF.length}줄 요약 보내기</button>`;
   el.hidden=false;el.dataset.t=T;if(/[?&]b(=|&|$)/.test(location.search)){el.open=true;setTimeout(()=>el.scrollIntoView({block:"center"}),300)}
   el.querySelectorAll("li button").forEach(b=>b.onclick=()=>{const x=BRIEF[+b.dataset.i];openLive(-1,{kw:x.kw,news:x.news,traffic:"",best:x.best,first:x.first,sec:x.sec})});
   $("#bshare").onclick=()=>share(T.replace(/^\S+\s/,"")+"\n"+BRIEF.map((x,i)=>`${i+1}. ${x.topic||x.kw}`).join("\n")+"\n\n뚜둥에서 한 줄씩 보기 👀",location.origin+location.pathname.replace(/[^/]*$/,"")+"?b");
@@ -1397,20 +1401,20 @@ function sfCard(x,i){const it=x.it,v=x.v[0];if(!v)return sfCardTx(x,i);const tal
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
   <div class="hd"><div class="r1">${pill}<p class="bait">${esc(bait(it))}</p></div>${sfTitle(it.name)}</div>
-  <div class="rb"><button class="fd" onclick="goFind()" aria-label="모르는 말 검색"><span>${IC.find}</span>검색</button><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
+  <div class="rb"><button class="fd" onclick="goFind()" aria-label="모르는 말 검색"><span>${IC.find}</span>검색</button><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button class="kk kkr" onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button><p class="vt" id="vt${i}">▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener">${esc(v.ch)}</a> · ${esc(v.t)}</p></div>
   ${sfPanel(it,i)}
   </div></section>`}
 /* 12/16 사장님 "이게 뭔말 쇼츠 카드 만들자" — 영상이 아직 없는 말도 순위가 비지 않게 글자 카드로 */
 function sfPanel(it,i){return `<div class="pn"><button class="cls" onclick="sfMean(${i},0)" aria-label="닫기">×</button><div class="meta">${esc(LBL(it))}</div><h4>${esc(it.name)}</h4>${it.org?`<p class="ety">${esc(it.org)}</p>`:""}<p class="lede">${esc(it.one)}</p>
   ${it.example?`<div class="chat"><p class="bub">${esc(it.example)}</p></div>`:""}<div class="why3"><b>왜 떴냐면</b>${it.why?`<p>${esc(it.why)}</p>`:lines(it.body)}</div>
-  <div class="acts"><button class="b1" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button class="b2" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></div>`}
+  <div class="acts"><button class="b1" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button class="b2 kk" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></div>`}
 function sfCardTx(x,i){const it=x.it;
   return `<section class="sc" data-i="${i}"><div class="sv tx" id="sv${i}"><div class="txb">${x.rk?"#"+x.rk:"?"}</div>
   <div class="tap" onclick="sfMean(${i},1)"></div>
   <div class="hd">${x.rk?`<span class="pill">🏆 ${x.rk}위</span>`:""}${sfTitle(it.name)}<p class="bait">${esc(bait(it))}</p></div>
   <p class="txn">🎬 영상은 곧 붙어요 · 뜻부터 볼래요?</p>
-  <div class="rb"><button onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button></div>
+  <div class="rb"><button class="kk kkr" onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button></div>
   ${sfPanel(it,i)}</div></section>`}
 function sfSize(){const f=$("#feed");if(!f||f.closest(".pane").hidden)return;const y=f.getBoundingClientRect().top+scrollY;document.documentElement.style.setProperty("--sft",Math.round(y+(innerWidth<=560?0:16))+"px")}
@@ -1588,7 +1592,7 @@ function liveTop(){if(!LIVE||!LIVE.items||!LIVE.items.length)return '';const L=L
  return `<section class="cd"><div class="lh"><b>지금 실검</b><button type="button" onclick="goTab('live')">전체 보기</button></div><ol>${L.map((x,i)=>`<li><button type="button" onclick="goTab('live')"><i>${i+1}</i>${esc(x.kw)}</button></li>`).join('')}</ol></section>`}
 function draw(i){if(innerWidth<1024)return;const x=SF[i];if(!x||!x.it)return;const it=x.it;if(cur===it.id&&side.innerHTML&&(!LIVE||side.querySelector('ol')))return;cur=it.id;
  const src=(it.src||[]).map(s=>s.t).filter(Boolean).slice(0,3).join(', ');
- side.innerHTML=`<section class="cd"><span class="bdg">이게 뭔 뜻?</span><h2>${esc(it.name)}</h2>${it.org?`<p class="org">${esc(it.org)}</p>`:''}<p class="one">${esc(it.one||'')}</p>${it.body?`<p class="bd">${esc(it.body)}</p>`:it.why?`<p class="bd">${esc(it.why)}</p>`:''}${it.example?`<div class="ex"><span>이렇게 써요</span><q>${esc(it.example)}</q></div>`:''}${src?`<p class="src">출처 · ${esc(src)}</p>`:''}<div class="acts"><button type="button" class="p" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button type="button" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></section>${liveTop()}`;
+ side.innerHTML=`<section class="cd"><span class="bdg">이게 뭔 뜻?</span><h2>${esc(it.name)}</h2>${it.org?`<p class="org">${esc(it.org)}</p>`:''}<p class="one">${esc(it.one||'')}</p>${it.body?`<p class="bd">${esc(it.body)}</p>`:it.why?`<p class="bd">${esc(it.why)}</p>`:''}${it.example?`<div class="ex"><span>이렇게 써요</span><q>${esc(it.example)}</q></div>`:''}${src?`<p class="src">출처 · ${esc(src)}</p>`:''}<div class="acts"><button type="button" class="p" onclick="openItem('${esc(it.id)}')">자세히 보기</button><button type="button" class="kk" onclick="shareItem('${esc(it.id)}')">링크 보내기</button></div></section>${liveTop()}`;
  side.scrollTop=0;if(!LIVE)setTimeout(()=>{if(SFCUR>=0){cur=null;draw(SFCUR)}},800)}
 const _p=sfPlay;sfPlay=function(i){_p(i);try{const m=document.getElementById('mu'+i);if(m&&!m.classList.contains('gone'))setTimeout(()=>m.classList.add('gone'),1600)}catch(e){}try{dispatchEvent(new Event('ttd:sfplay'))}catch(e){}try{draw(i)}catch(e){}};
 addEventListener('resize',()=>{if(innerWidth>=1024&&SFCUR>=0){cur=null;draw(SFCUR)}});
