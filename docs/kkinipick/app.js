@@ -275,11 +275,16 @@ const logo = `<button class="logo" data-tab="home" aria-label="밥판사 홈으�
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
+// 냉장고 카드 그림 (캐릭터와 같은 굵은 테두리 그림체)
+const O = 'stroke="#2A2030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"';
+const ART_FRIDGE = `<svg class="fr" viewBox="0 0 96 112" aria-hidden="true"><rect x="16" y="6" width="64" height="98" rx="14" fill="#fff" ${O}/><path d="M16 44h64" fill="none" ${O}/><path d="M27 20v12M27 56v18" fill="none" ${O}/><circle cx="43" cy="65" r="3.5" fill="#2A2030"/><circle cx="64" cy="65" r="3.5" fill="#2A2030"/><ellipse cx="37" cy="75" rx="6" ry="3.5" fill="#FF9E8E"/><ellipse cx="70" cy="75" rx="6" ry="3.5" fill="#FF9E8E"/><path d="M48 75q5.5 7 11 0" fill="none" ${O}/><path d="M28 104v4M68 104v4" fill="none" ${O}/></svg>`;
+const ART_SHOT = `<svg viewBox="0 0 80 64" aria-hidden="true"><path d="M10 4h36v54l-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff" ${O}/><path d="M18 16h20M18 26h20M18 36h10" fill="none" ${O}/><rect x="34" y="28" width="42" height="30" rx="7" fill="#D3321F" ${O}/><path d="M45 28l4-7h12l4 7" fill="#D3321F" ${O}/><circle cx="55" cy="43" r="8" fill="#fff" ${O}/></svg>`;
+const ART_FOOD = `<svg viewBox="0 0 80 64" aria-hidden="true"><path d="M20 34C8 24 14 8 28 14c4-10 20-6 16 6 8 4 2 16-8 14z" fill="#4FA66B" ${O}/><path d="M44 14c12-2 24 10 24 20-6 8-22 8-28 0-4-8 0-17 4-20z" fill="#fff" ${O}/><circle cx="55" cy="28" r="8" fill="#FFC93C" ${O}/><path d="M8 34h64c-2 16-14 26-32 26S10 50 8 34z" fill="#D3321F" ${O}/></svg>`;
 // pick = true 면 '직접 고르기'까지 (홈에서 냉장고가 빈 화면). 개인정보 안내는 화면 맨 아래(FOOT)
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
 // 이미 홈 화면에서 연 경우엔 '홈 화면에 추가' 버튼을 숨긴다 (동작은 home.js)
 const homeBtn = () => !EMBED || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true ? '' : '<button class="appb" data-addhome>📲 홈 화면에 추가</button>';
-const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고에 뭐 있어요?</h2><span class="sub">재료를 담으면 만들 수 있는 요리를 보여 드려요</span></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '영수증·사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
+const importBox = () => `<div class="imp"><div class="imph"><div><h2>냉장고에<br>뭐 있어요?</h2><span class="sub">담으면 지금 만들 수 있는<br>요리를 알려 드려요</span></div>${ART_FRIDGE}</div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', ART_SHOT, '영수증·캡처 담기', true) : ''}${importTile('data-tab="fridge"', ART_FOOD, '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
 const V = {
