@@ -13,7 +13,7 @@ css.textContent=`.brand{display:flex;align-items:center;justify-content:space-be
 .hsteps li::before{content:counter(h);flex-shrink:0;width:24px;height:24px;border-radius:50%;background:#D3321F;color:#fff;font-size:13px;font-weight:900;display:grid;place-items:center;margin-top:1px}`;
 document.head.append(css);
 const closeS=()=>document.getElementById('hs')?.remove();
-const openS=h=>{closeS();const d=document.createElement('div');d.id='hs';d.innerHTML='<div role="dialog" aria-modal="true" aria-label="홈 화면에 추가">'+h.replace(/ onclick="closeS\(\)"/g,' data-hsx')+'</div>';d.onclick=e=>{if(e.target===d||e.target.closest('[data-hsx]'))closeS()};document.body.append(d)};
+const openS=h=>{closeS();const d=document.createElement('div');d.id='hs';d.innerHTML='<div role="dialog" aria-modal="true" aria-label="홈 화면에 추가">'+h.replace(/ onclick="closeS\(\)"/g,' data-hsx')+'</div>';d.onclick=e=>{if(e.target.closest('[data-ext]'))location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(location.href);if(e.target===d||e.target.closest('[data-hsx]'))closeS()};document.body.append(d)};
 let DIP=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e});
 const APP=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 async function addHome(){
@@ -21,7 +21,7 @@ async function addHome(){
   const u=navigator.userAgent,IOS=/iPhone|iPad|iPod/.test(u),INAPP=/Barcelona|Threads|NAVER|Instagram|FBAN|FBAV|Line\/|DaumApps|everytimeApp|KAKAOTALK|BAND\/|Twitter|; wv\)/i.test(u);
   const ic=d=>`<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin:0 2px">${d}</svg>`;
   const SH=ic('<path d="M8 8H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9a1 1 0 0 0-1-1h-2"/><path d="M12 3v11"/><path d="M8.5 6.5 12 3l3.5 3.5"/>'),MN=ic('<path d="M5 7h14M5 12h14M5 17h9"/>'),DOT=ic('<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'),VD=ic('<circle cx="12" cy="5" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="12" cy="19" r="1.3"/>');
-  const sh=(t,steps,note,br)=>openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가${br?" · "+br:""}</div><h3>${t}</h3><ol class="hsteps">${steps.map(x=>`<li><span>${x}</span></li>`).join("")}</ol><p class="txt" style="font-size:13px;color:#6b6b76">${note||"그다음부터는 홈 화면의 밥판사 아이콘을 누르면 주소창 없이 꽉 찬 화면으로 바로 열려요."}</p><div class="acts"><button class="b2" onclick="closeS()">알겠어요</button></div>`);
+  const sh=(t,steps,note,br)=>openS(`<button class="x" onclick="closeS()" aria-label="닫기">×</button><div class="meta">홈 화면에 추가${br?" · "+br:""}</div><h3>${t}</h3><ol class="hsteps">${steps.map(x=>`<li><span>${x}</span></li>`).join("")}</ol><p class="txt" style="font-size:13px;color:#6b6b76">${note||"그다음부터는 홈 화면의 밥판사 아이콘을 누르면 주소창 없이 꽉 찬 화면으로 바로 열려요."}</p><div class="acts">${/KAKAOTALK/i.test(u)?`<button class="b2" data-ext>${IOS?"Safari":"다른 브라우저"}로 바로 열기</button>`:""}<button class="b2" onclick="closeS()">알겠어요</button></div>`);
   const T="밥판사 아이콘 만들기";
   if(INAPP){// 12/20 사장님 "쓰레드에서 추가햇더니 사파리로 나와" → 앱별로 나눠서 안내
     const AN=/Barcelona|Threads/i.test(u)?"쓰레드":/Instagram/i.test(u)?"인스타":/FBAN|FBAV/i.test(u)?"페이스북":/NAVER/i.test(u)?"네이버":/KAKAOTALK/i.test(u)?"카카오톡":/DaumApps/i.test(u)?"다음":/Line\//i.test(u)?"라인":/BAND\//i.test(u)?"밴드":/Twitter/i.test(u)?"X(트위터)":"다른";
