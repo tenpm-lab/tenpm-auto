@@ -522,8 +522,14 @@ async function shrink(file) {
   return out;
 }
 let busy = false;
+// 사진 읽기는 한 기기에서 하루 5번까지 (무료 한도를 여럿이 나눠 쓴다)
+const SCAN_DAY = 5;
+const scanUsed = () => { try { const s = JSON.parse(localStorage.getItem('scanDay')); return s?.d === today() ? s.n : 0; } catch { return 0; } };
+const countScan = () => { try { localStorage.setItem('scanDay', JSON.stringify({ d: today(), n: scanUsed() + 1 })); } catch {} };
 async function readItems(text, files) {
-  if (busy) return; busy = true;
+  if (busy) return;
+  if (EMBED && files && scanUsed() >= SCAN_DAY) { toast(`사진 읽기는 하루 ${SCAN_DAY}번까지예요. 직접 고르기를 써 주세요.`); return; }
+  busy = true;
   toast('식재료를 읽는 중이에요… (20초쯤)');
   const hold = setInterval(() => toast('식재료를 읽는 중이에요…'), 2400);
   try {
@@ -550,6 +556,7 @@ async function readItems(text, files) {
       const res = await fetch(SCAN_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ images, vocab: VOCAB.slice(0, 250) }) });
       if (!res.ok) throw { code: res.status === 429 ? 'rate_limited' : 'fail' };
       out = (await res.json()).items;
+      countScan();
       if (over) setTimeout(() => toast('사진이 길어서 앞부분만 읽었어요. 나머지는 따로 올려 주세요.'), 100);
     } else if (files) {
       const lim = await sample.limits();

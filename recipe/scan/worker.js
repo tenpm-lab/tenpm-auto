@@ -20,6 +20,7 @@ export default {
     const from = req.headers.get('Origin'), ok = ORIGINS.includes(from), reply = replier(ok ? from : ORIGINS[0]);
     if (req.method === 'OPTIONS') return reply({});
     if (req.method !== 'POST' || !ok) return reply({ error: 'no' }, 403);
+    if (env.LIMIT && !(await env.LIMIT.limit({ key: req.headers.get('CF-Connecting-IP') || 'x' })).success) return reply({ error: 'limit' }, 429);
     const text = await req.text();
     if (text.length > 4e6) return reply({ error: 'big' }, 413);
     let images, vocab;
@@ -33,8 +34,8 @@ export default {
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     const body = JSON.stringify({ contents: [{ parts: [{ text: rule(vocab, today) }, ...images.map(d => ({ inline_data: { mime_type: 'image/jpeg', data: d } }))] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } });
     let limited = false; const why = [];
-    // 구글 쪽이 바쁘면(5xx) 모델을 바꿔 가며 한 바퀴 더 시도한다
-    for (const m of [...MODELS, ...MODELS.slice(0, 2)]) {
+    // 실패하면 다른 모델로 바꿔 시도하되, 사진 한 번에 3번까지만 (무료 한도 아끼기)
+    for (const m of MODELS.slice(0, 3)) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY }, body });
       if (!r.ok) { limited ||= r.status === 429; why.push(r.status); await new Promise(f => setTimeout(f, 800)); continue; }
       try {

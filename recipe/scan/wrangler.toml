@@ -2,3 +2,9 @@ name = "kkinipick-scan"
 main = "worker.js"
 compatibility_date = "2026-12-01"
 workers_dev = true
+
+# 한 사람(같은 인터넷 주소)이 1분에 3번까지만 — 무료 한도를 혼자 다 쓰지 못하게
+[[ratelimits]]
+name = "LIMIT"
+namespace_id = "1001"
+simple = { limit = 3, period = 60 }
