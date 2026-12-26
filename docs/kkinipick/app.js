@@ -271,7 +271,7 @@ const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' m
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
 const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고에 뭐 있어요?</h2><span class="sub">재료를 담으면 만들 수 있는 요리를 보여 드려요</span></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '영수증·사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
 
-const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요.${SCAN_URL ? '<br>올린 사진은 Google AI가 읽고 저장하지 않아요 (이름·주소는 가려 주세요).' : ''}</p>`;
+const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
 const V = {
   home() {
     if (TRY) return tryHome();
