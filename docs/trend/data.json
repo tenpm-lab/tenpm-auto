@@ -2083,9 +2083,9 @@
    "cat": "볼거리",
    "status": "rising",
    "since": "2026년 12월 11일 공개",
-   "one": "넷플릭스 연말 드라마 기대작 1위 (공개 2주 전 조사)",
+   "one": "2026년 연말 넷플릭스 기대작으로 꼽힌 드라마",
    "body": "공개 2주 전 조사에서 영화·드라마 예정작 가운데 볼 의향이 가장 높았어요. 특히 40대 여성의 선호가 두드러졌어요.",
-   "boss": "이번 주 넷플릭스에서 공개되는 기대작이에요.",
+   "boss": "올 연말 넷플릭스에서 기대를 모은 드라마예요.",
    "src": [
     {
      "t": "톱스타뉴스",
@@ -2094,7 +2094,7 @@
    ],
    "seen": "2026-12-22",
    "added": "2026-12-08",
-   "why": "공개 전 조사에서 볼 의향이 가장 높은 예정작이었어요."
+   "why": "공개 전 조사에서 볼 의향이 가장 높았던 작품이에요."
   },
   {
    "id": "taeyeon",
@@ -12468,7 +12468,8 @@
    "seen": "2026-12-23",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-11-10"
+   "first": "2026-11-10",
+   "amb": 1
   },
   {
    "id": "ac312281f",
@@ -20556,32 +20557,6 @@
    "until": "2027-02-13"
   },
   {
-   "id": "abf2022df",
-   "name": "미야오",
-   "cat": "키워드",
-   "status": "rising",
-   "since": "2026년 12월",
-   "one": "분당 재건축 시장에서 등장한 새로운 소형 구축 아파트 신조어",
-   "why": "분당 재건축과 소형 구축 아파트 시장에 새로운 이름이 붙었기 때문이에요.",
-   "body": "분당 재건축 단지와 관련해 소형 구축 아파트를 지칭하는 신조어예요. 최근 부동산 시장에서 잇단 신고가를 기록하며 새롭게 주목받고 있어요.",
-   "org": "",
-   "example": "요즘 분당 미야오 아파트가 그렇게 핫하다며?",
-   "src": [
-    {
-     "t": "Queen 이코노미퀸 · 분당 재건축 '미야오'신조어 등장 … 소형 구축 아파트 잇단 신고가",
-     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FbnpBR2hBTUwtc1h1WkVEUkdXNnR5eENmVzF6cnk1X3dxOU4yMHlpVW1XQ20zclBNSXJRczBSRXN3OV8zTWdMR2M4UVdvNkNXbU9LZUY5NUxCN3duQmxMUk5NLU9VRUVG?oc=5"
-    },
-    {
-     "t": "동아일보 · 분당 재건축 훈풍 ‘미야오’까지…방 두 칸 구축도 잇단 신고가",
-     "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jb1ZkbXlJWXc2RXBwVnVIeHM3MTg0clU0MkNCNHpKVmlzRnJ4cXNOaHRyZGdaa25qeTU3cjN3RnV0NnlRMkhFQVpZN0UzY2RxeVh1aS1kQmZ0SzRyLUttNmJIdE8wOGJCRGhSampzSENTRVJXTXfSAWZBVV95cUxNWHIxb2VMNGdjaVhmc0FrTWJaQU1NbGdGZ0N0SXdVbDExSmxOZEhEd3JBR2pmeXZVN3FqeTZLeHZXS3ZzaHB0MFBWZHVZYlZXOER5ZXdNMlFhb0xOVE9MR0hhcTR2cVE?oc=5"
-    }
-   ],
-   "seen": "2026-12-23",
-   "added": "2026-12-25",
-   "auto": 1,
-   "first": "2026-12-23"
-  },
-  {
    "id": "ad6615679",
    "name": "해리포터 에디션",
    "cat": "물건",
@@ -20610,32 +20585,6 @@
    "added": "2026-12-25",
    "auto": 1,
    "first": "2026-12-24"
-  },
-  {
-   "id": "abed58bde",
-   "name": "봉선화",
-   "cat": "키워드",
-   "status": "rising",
-   "since": "2026년 12월",
-   "one": "취약계층을 위해 따뜻한 이불 나눔 봉사를 이어가는 연합봉사단",
-   "why": "지역사회 어려운 이웃을 위해 꾸준히 온정을 나누는 활동이기 때문이에요.",
-   "body": "중랑구 등에서 활동하는 이사업체 연합봉사단이에요. 겨울철 추위에 떨기 쉬운 장애인과 취약계층 가구에 직접 이불을 후원하며 온기를 전하고 있어요.",
-   "org": "",
-   "example": "봉선화 봉사단에서 이번에 이불 100채를 기탁했대.",
-   "src": [
-    {
-     "t": "서울동북신문 · 중랑구 이사봉사단 '봉선화' 이불 100채 기탁",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xVVNpRlh0TXpzUzNWVG84Nm40RGxJZlVKeUw3c0lzSldOYTdVX1VOSFNYWnZEemQzUlp2d1lhbHk4NHZXM29oWUljTXFIeWtaYXRheVZ3LW15YnR4MlU2NDJEZHQtTklhUXUtMg?oc=5"
-    },
-    {
-     "t": "배리어프리뉴스 · 중랑구 이사업체 연합봉사단 ‘봉선화’, 장애인 등 취약계층에 이불 후원",
-     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MQXNxWnJLN29pZ2w0ejZJVlQ1b0EtYTd2SWl1bkVfOHl5ZWt0SWU0Y3BjX3ZldE9pNjRVSUdLUDMxM3l0R1MxQjd4ZEF4Rl8tN2p4VG9GSFRzU1ptSkNZbG1MT3ZMY1NoNk5TU2lacjBYRkE?oc=5"
-    }
-   ],
-   "seen": "2026-12-23",
-   "added": "2026-12-25",
-   "auto": 1,
-   "first": "2026-12-23"
   },
   {
    "id": "afa1454a2",
