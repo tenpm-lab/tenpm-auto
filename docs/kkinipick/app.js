@@ -109,9 +109,9 @@ function fixNames() {
 }
 // 12/26: 청국장 1위가 '차돌된장술밥'이던 것 → 제목에 요리 이름이 없고 주재료도 없는 영상은 그 요리에서 뺀다 (전부 해당되면 둔다)
 function dropOff(d, core) {
-  if (!core.length) return;
   const flat = s => s.replace(/ /g, ''), n = flat(d.name);
-  const keep = d.rs.filter(r => flat(r.title).includes(n) || core.every(c => r.ing.some(x => c.ok(x.c))));
+  const soup = /(찌개|국|탕|전골)$/.test(n);   // 찌개·국 칸에 '된장술밥' 같은 밥·면 요리가 1위로 오던 것
+  const keep = d.rs.filter(r => flat(r.title).includes(n) || (core.every(c => r.ing.some(x => c.ok(x.c))) && !(soup && /술밥|덮밥|비빔밥|볶음밥|국수|파스타/.test(flat(r.title)))));
   if (!keep.length || keep.length === d.rs.length) return;
   if (PICK[d.name] && d.rs.some(r => !keep.includes(r) && PICK[d.name].startsWith(r.id + '/'))) delete PICK[d.name];
   d.rs = keep;
