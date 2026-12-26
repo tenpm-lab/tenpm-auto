@@ -412,6 +412,8 @@ def live_rel():
         top3 = rank < 3
         if not kw or (kw in lr and not (top3 and lr[kw].get("skip"))) or n >= LIVE_DAY or Q.get("used", 0) + 100 > CAP:
             continue
+        if n >= LIVE_DAY - 12 and not top3:   # 마지막 12번은 TOP3 몫(1위가 비지 않게)
+            continue
         w = why.get(kw) or {}
         if w.get("by") != "AI" and w.get("ai"):      # 사이트에서 빼는 검색어(검사 떨어진 것)는 안 찾음
             continue
