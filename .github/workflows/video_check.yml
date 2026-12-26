@@ -1,0 +1,40 @@
+name: 영상 점검
+
+on:
+  schedule:
+    - cron: "47 22 * * *"   # 매일 07:47 (한국)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 영상 확인 (안 되는 영상 빼기)
+        run: python tools/video_check.py
+        env:
+          RECIPE_YOUTUBE_KEY: ${{ secrets.RECIPE_YOUTUBE_KEY }}
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
+      - name: 밥판사 화면 데이터 다시 만들기
+        if: always()
+        run: python recipe/site_build.py
+      - name: 저장
+        if: always()
+        run: |
+          git config user.name "tenpm-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add recipe/data recipe/video_block.json docs/kkinipick docs/trend/rel.json docs/trend/lrel.json docs/trend/shorts.json stats/company/videos.md 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "영상 점검 $(TZ=Asia/Seoul date +%m/%d)"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; git rebase --abort 2>/dev/null || true; sleep 7; done

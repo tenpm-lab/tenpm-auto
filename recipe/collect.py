@@ -20,6 +20,9 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent.parent / "tools"))
+from video_check import why_bad
+
 ROOT = Path(__file__).parent
 DATA = ROOT / "data"
 STATE = ROOT / "state.json"
@@ -77,14 +80,16 @@ CELEBS = ["백종원", "류수영", "이연복", "김수미", "정호영", "최�
 
 def _search(q, limit):
     """검색 1번(100점) + 영상 정보(1점). 설명란에 재료가 있을 법한 영상만, 조회수 순."""
-    r = yt("search", part="snippet", q=q, type="video", maxResults=25,
+    r = yt("search", part="snippet", q=q, type="video", maxResults=25, videoEmbeddable="true",
            regionCode="KR", relevanceLanguage="ko", safeSearch="strict")
     ids = [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
     if not ids:
         return []
-    v = yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids))
+    v = yt("videos", part="snippet,statistics,contentDetails,status", id=",".join(ids))
     out = []
     for it in v.get("items", []):
+        if why_bad(it):   # 12/26 재생 안 되는 영상은 처음부터 안 담음
+            continue
         sn, st = it["snippet"], it.get("statistics", {})
         desc = sn.get("description", "")
         if len(desc) < 40:   # 설명란이 비면 재료를 못 뽑음
