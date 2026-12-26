@@ -245,7 +245,7 @@ def page(it, related, has_og):
 <div class="srcs">출처 {srcs}</div>
 <div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t={'word' if isw(it) else 'dict'}">{'이게 뭔 말 더 보기' if isw(it) else '이게 뭔데 더 보기'}</a></div>
 </article>
-<h2>같이 보면 좋은 것</h2><ul class="rel">{rel}</ul>
+<h2>같이 보면 좋은 것</h2><ul class="rel">{rel}<li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 {e(it.get('seen'))} · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
 <script>
@@ -254,6 +254,39 @@ if(navigator.share){{try{{await navigator.share({{text:t,url:u}});return}}catch(
 try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)}};
 </script></body></html>
 """
+
+
+def moeum(items):
+    """12/26 "뚜둥 유입 늘리자": 뜻을 한 화면에 모은 페이지(검색 '신조어 뜻 모음'·카톡에 링크 하나로 보내기). 대상 = 12/26 에 채운 '꾸준히 쓰는 말'."""
+    lst = sorted([x for x in items if x.get("added") == "2026-12-26" and x.get("status") == "steady"], key=lambda x: x["name"])
+    n = len(lst)
+    url = f"{BASE}moeum.html"
+    title = f"요즘 신조어 뜻 모음 {n}개 — 아이·후배 말이 알쏭달쏭할 때"
+    desc = " · ".join(key(x["name"]) for x in lst[:12]) + " 뜻을 한 줄씩 바로 보여드려요."
+    rows = "".join(f'<li><a href="w/{e(x["id"])}.html"><b>{e(x["name"])}</b><small>{e(x["one"])}</small></a></li>' for x in lst)
+    with open(os.path.join(ROOT, "moeum.html"), "w", encoding="utf-8") as f:
+        f.write(f"""<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{e(title)} | {SITE}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="article"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{BASE}og/site2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="apple-touch-icon" href="/icon-180.png">
+{HEAD_FONTS}
+<style>{CSS}</style></head><body><div class="wrap">
+{NAV.replace("href=\'../\'", "href=\'./\'").replace("location.href=\'../\'", "location.href=\'./\'").replace('href="../"', 'href="./"')}
+<h1><span>요즘 신조어 뜻 모음</span></h1>
+<p class="lede">아이나 후배 말이 알쏭달쏭할 때, {n}개를 한 줄씩 볼 수 있어요.</p>
+<div class="acts" style="margin:0 0 18px"><a class="b1" href="./?d">몇 개나 아는지 풀어보기</a></div>
+<ul class="rel">{rows}</ul>
+<footer>단어를 누르면 예문과 출처가 나와요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
+</div></body></html>
+""")
+    return url
 
 
 def main():
@@ -294,6 +327,7 @@ def main():
     urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in log_urls()]
     from trend_year import year_urls  # 올해의 키워드 주소도
     urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in year_urls()]
+    urls.append(f"<url><loc>{moeum(items)}</loc><lastmod>{today}</lastmod></url>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n' + "\n".join(urls) + "\n</urlset>\n")
     # RSS (12/14: 네이버 서치어드바이저 'RSS 제출'용 — 새 말이 들어오면 네이버가 더 빨리 가져감)
@@ -317,6 +351,8 @@ def main():
         s = re.sub(r"<!--ALL-->.*?<!--/ALL-->", lambda m: block, s, flags=re.S)
     else:
         s = s.replace("  <footer>", "  " + block + "\n\n  <footer>", 1)
+    if 'href="moeum.html"' not in s:
+        s = s.replace("<!--ALL-->", '<p><a href="moeum.html">요즘 신조어 뜻 모음</a></p><!--ALL-->', 1)
     open(ip, "w", encoding="utf-8").write(s)
     print("pages", len(items))
 

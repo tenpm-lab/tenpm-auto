@@ -23,10 +23,14 @@ def main():
     items.sort(key=lambda x: x.get("added") or x.get("seen") or "", reverse=True)
     todo = [x["id"] for x in items if x["id"] not in sent][:100]
     ok = [i for i in todo if live(f"https://{HOST}/w/{i}.html")]
+    urls = [f"https://{HOST}/w/{i}.html" for i in ok]
+    if "moeum" not in sent and live(f"https://{HOST}/moeum.html"):   # 뜻 모음 페이지는 한 번만
+        ok.append("moeum")
+        urls.append(f"https://{HOST}/moeum.html")
     if not ok:
         return print("IndexNow: 보낼 것 없음")
     body = json.dumps({"host": HOST, "key": KEY, "keyLocation": f"https://{HOST}/{KEY}.txt",
-                       "urlList": [f"https://{HOST}/w/{i}.html" for i in ok]}).encode()
+                       "urlList": urls}).encode()
     done = False
     for api in ("https://searchadvisor.naver.com/indexnow", "https://api.indexnow.org/indexnow"):
         try:
