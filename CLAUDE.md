@@ -6,12 +6,12 @@
 ## 프로젝트 (사장님 = 바이브코딩 초보, 쉬운 말로)
 | 프로젝트 | 지금 상태·규칙 | 지난 기록(보관, 필요할 때만) |
 |---|---|---|
-| 뚜둥 ttudung.com 실검·요즘 말 쇼츠 사이트 (지금 제일 힘줌) | projects/ttudung.md | projects/history/ttudung.md |
+| 뚜둥 ttudung.com 실검·요즘 말 쇼츠 사이트 (2순위) | projects/ttudung.md | projects/history/ttudung.md |
 | 본계정 쓰레드 @tenpm.lab "AI가 시키는 대로" | projects/threads.md | projects/history/threads.md |
 | 부계정 쿠파스 (쿠팡 파트너스 살림 글) | projects/deal.md | projects/history/deal.md |
-| 네이버 블로그 tenpmlab | projects/blog.md | projects/history/blog.md |
+| 네이버 블로그 tenpmlab (3순위) | projects/blog.md | projects/history/blog.md |
 | 크몽 상품(자동화 서비스·키트·템플릿·프롬프트·퀴즈 PPT) | projects/kmong.md | projects/history/kmong.md |
-| 끼니픽(옛 한끼픽) 레시피 사이트 | projects/recipe.md | projects/history/recipe.md |
+| 끼니픽(옛 한끼픽) 레시피 사이트 (1순위) | projects/recipe.md | projects/history/recipe.md |
 | 자동화 기반(post.yml·토큰·알림·파일 위치) | projects/auto.md | projects/history/auto.md |
 | 회사 운영(부서·자동 점검·회장 결정 대기) | projects/company.md | |
 
@@ -19,6 +19,7 @@
 새 프로젝트가 생기면 projects/<이름>.md 를 만들고 이 표에 한 줄 추가.
 
 ## 일하는 규칙
+- 우선순위(12/26 사장님): 1 끼니픽 → 2 뚜둥 → 3 블로그. 쓰레드·인스타는 이 셋을 키우는 밑바탕(홍보 통로).
 - 답은 항상 한국어로. 마지막 정리·표·버튼 문구까지 (영어로 새는 일이 반복됨 — 보내기 전에 확인).
 - 대화가 길어지면 Claude가 먼저 "새 대화로 옮기세요"라고 말한다. 기준: 앞부분 요약이 실제로 생겼거나 큰 작업 덩어리가 끝났을 때. 옮기기 전 프로젝트 파일·실험 일지 최신으로.
 - 웬만한 건 확인받지 않고 바로 고쳐서 배포한다. 사장님이 직접 할 일은 하나씩, 자세하게, 순서대로.

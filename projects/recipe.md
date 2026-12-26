@@ -3,6 +3,8 @@
 
 - 12/26 홍보 플랜(뚜둥과 공통): https://claude.ai/artifact/Wvhb1PSS8f4uSdREHbjRwL — 끼니픽은 도메인·30일 갱신(1/14 전)·개인정보 안내·검색용 페이지 준비 전엔 홍보 안 함, 앞세울 것은 저녁 룰렛.
 
+- 12/26 14:35 **이름 문제**: kkinipick.com 은 2026-02 에 다른 곳이 등록(가비아), "끼니픽" 배달 맛집 추천 화면이 떠 있음. 도메인 사기 전에 이름부터 정하기(사장님 결정 대기). naengpick.com·naengteolpick.com·jeonyeokpick.com 은 12/26 조회에서 미등록(상표는 미확인).
+
 뚜둥과 별개. 지난 기록: projects/history/recipe.md.
 
 ## 지금 상태 (12/23)
