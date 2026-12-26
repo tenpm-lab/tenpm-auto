@@ -289,6 +289,17 @@ def moeum(items):
     return url
 
 
+def related_of(it, items):
+    """'같이 보면 좋은 것' 6개. 12/26: 최근 것만 골랐더니 1043쪽 중 35쪽만 링크를 받아 구글이 나머지를 안 담음
+    → 같은 분류를 id 순 고리로 이어 다음 4개(모든 쪽이 4곳 이상에서 링크받음) + 최근 것 2개."""
+    ring = sorted([x for x in items if x["cat"] == it["cat"]], key=lambda x: x["id"])
+    i = next(n for n, x in enumerate(ring) if x["id"] == it["id"])
+    out = [ring[(i + k) % len(ring)] for k in range(1, 5) if k < len(ring)]
+    used = {it["id"]} | {x["id"] for x in out}
+    out += sorted([x for x in items if x["id"] not in used], key=lambda x: x.get("seen", ""), reverse=True)[:6 - len(out)]
+    return out
+
+
 def main():
     d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     items = d["items"]
@@ -308,10 +319,9 @@ def main():
         has = os.path.exists(jp)
         if not (only_new and has):
             has = og_image(jp, key(it["name"]), HOOK_IMG, it["cat"]) or has
-        same = sorted([x for x in items if x["cat"] == it["cat"] and x["id"] != it["id"]], key=lambda x: x.get("seen", ""), reverse=True)[:4]
-        rest = sorted([x for x in items if x["cat"] != it["cat"]], key=lambda x: x.get("seen", ""), reverse=True)[:2]
+        related = related_of(it, items)
         with open(os.path.join(ROOT, "w", f"{it['id']}.html"), "w", encoding="utf-8") as f:
-            f.write(page(it, same + rest, has))
+            f.write(page(it, related, has))
     # 지워진 항목 페이지 정리
     for fn in os.listdir(os.path.join(ROOT, "w")):
         if fn.endswith(".html") and fn[:-5] not in ids:
