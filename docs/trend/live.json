@@ -258,7 +258,7 @@
   {
    "kw": "셀틱 대 머더웰",
    "first": "00:46",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "임종훈",
    "first": "01:16",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -314,7 +314,7 @@
   {
    "kw": "군함",
    "first": "01:46",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -344,7 +344,7 @@
   {
    "kw": "웨스트 햄 대 노리치 시티",
    "first": "02:01",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -366,7 +366,7 @@
   {
    "kw": "기사",
    "first": "02:16",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -394,7 +394,7 @@
   {
    "kw": "헐 시티 대 리버풀",
    "first": "02:46",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -422,7 +422,7 @@
   {
    "kw": "에버튼 대 선덜랜드 순위",
    "first": "03:16",
-   "last": "04:17",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -450,7 +450,7 @@
   {
    "kw": "엄지성",
    "first": "03:16",
-   "last": "04:17",
+   "last": "04:31",
    "best": 2,
    "news": [
     {
@@ -17913,6 +17913,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTleh10wOWMJfrl7YUMzvLwjuVImwmg03jE4T0Ku72YtoR-w2GDLAXQrqs2xGo"
   },
+  "셀틱 대 머더웰": {
+   "why": "로베르토 마르티네스 감독이 셀틱과 머더웰의 경기를 참관했대요.",
+   "topic": "마르티네스 셀틱전 참관",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://img1.qunliao.info/fastdfs7/M00/F2/4D/1200x-/-/-/rBUC6GsrqheALLUnAAeFqueOU4Q656.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100106332",
+   "story": "로베르토 마르티네스 감독이 셀틱과 머더웰의 경기를 참관했어요. 미국 대표팀 새 사령탑으로 유력한 그의 첫 현장 경기 관전이라 화제예요. 앞으로 미국 대표팀 감독으로서의 행보가 주목돼요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntqHhjB2bm2N2Um4Jlns-ZG0xPIAfFH_R_4-IF3Om1NfHmp1slhSrxBRuAtc"
+  },
   "웨스트 햄 대 노리치 시티": {
    "why": "챔피언십 실시간 무료 생중계를 볼 수 있대요.",
    "topic": "웨스트햄 노리치시티 중계",
@@ -17941,35 +17970,6 @@
     "src": "https://www.flickr.com/photos/35811712@N07/7388204652"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbanOkI1ls56St2nH8BsIQ5_Z2QUkiwvQeA8FCWJ3qpXnE1i4WQYfcOdDFO7w"
-  },
-  "엄지성": {
-   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
-   "topic": "엄지성 시즌 5호 도움",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "association football player"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
-   "story": "엄지성이 시즌 5호 도움을 기록하며 팀의 무승부를 이끌었어요. 스완지시티는 울버햄프턴 원정 경기에서 2-2로 비겼어요. 엄지성의 발끝에서 시작된 추격이 후반 추가시간 동점골로 완성됐어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
   },
   "에버튼 대 선덜랜드 순위": {
    "why": "선덜랜드가 에버턴 원정서 2-0 승리를 거뒀대요.",
@@ -18000,64 +18000,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0ybu-iyQgpLMfYtq26nO9WCKpDE6hQyHmpOv7ZJuVXZQh0DqbAqGKp4mSt8"
   },
-  "임종훈": {
-   "why": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했대요.",
-   "topic": "임종훈 탁구 4강 진출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "table tennis match"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269280.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-   "story": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했어요. 혼합복식 세계 1위인 두 사람은 대회 2연패를 향해 순항하고 있어요. 오는 27일 결승 진출을 다툴 예정이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDQ2MTU2MjYtaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/164c4ad3-6ad6-43b9-8f19-24a369ca4b7e/thumb/?format=json",
-    "by": "thewhitehouse",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/8708672/photo-image-public-domain-person-white"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
-  },
-  "셀틱 대 머더웰": {
-   "why": "로베르토 마르티네스 감독이 셀틱과 머더웰의 경기를 참관했대요.",
-   "topic": "마르티네스 셀틱전 참관",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://img1.qunliao.info/fastdfs7/M00/F2/4D/1200x-/-/-/rBUC6GsrqheALLUnAAeFqueOU4Q656.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100106332",
-   "story": "로베르토 마르티네스 감독이 셀틱과 머더웰의 경기를 참관했어요. 미국 대표팀 새 사령탑으로 유력한 그의 첫 현장 경기 관전이라 화제예요. 앞으로 미국 대표팀 감독으로서의 행보가 주목돼요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntqHhjB2bm2N2Um4Jlns-ZG0xPIAfFH_R_4-IF3Om1NfHmp1slhSrxBRuAtc"
-  },
   "기사": {
    "why": "울산 중구가 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상을 받았대요.",
    "topic": "지방재정대상 장관상 수상",
@@ -18087,10 +18029,10 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW6JfEs41_DH0LONfOVzJaKEnRQRm26wB9IAgv1nprvp4DM7ka2sDVMQbNn3o"
   },
-  "헐 시티 대 리버풀": {
-   "why": "버질 반 다이크가 헐 시티전 출전이 불투명한 상황이래요.",
-   "topic": "리버풀 반 다이크 부상",
-   "tag": "스포츠",
+  "임종훈": {
+   "why": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했대요.",
+   "topic": "임종훈 탁구 4강 진출",
+   "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
@@ -18098,23 +18040,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "soccer stadium floodlights"
+    "q": "table tennis match"
    },
-   "img": "https://www.sportschosun.com/article/html/2026/12/24/2026122401001426300106141_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
-   "story": "리버풀이 헐 시티와의 경기를 앞두고 선수단 운영에 비상이 걸렸대요. 버질 반 다이크가 부상으로 출전이 불투명하고 질병 증세가 있는 선수들도 발생했기 때문이에요. 27일 헐시티전 결과에 관심이 모이고 있어요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269280.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
+   "story": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했어요. 혼합복식 세계 1위인 두 사람은 대회 2연패를 향해 순항하고 있어요. 오는 27일 결승 진출을 다툴 예정이에요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4020/4508238161_fca3b1b3ce_b.jpg",
-    "s": "https://api.openverse.org/v1/images/254610e2-dd08-4ef4-9b44-d401eedbde44/thumb/?format=json",
-    "by": "warrenski",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/50811886@N00/4508238161"
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDQ2MTU2MjYtaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/164c4ad3-6ad6-43b9-8f19-24a369ca4b7e/thumb/?format=json",
+    "by": "thewhitehouse",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/8708672/photo-image-public-domain-person-white"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
+  },
+  "엄지성": {
+   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
+   "topic": "엄지성 시즌 5호 도움",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "association football player"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
+   "story": "엄지성이 시즌 5호 도움을 기록하며 팀의 무승부를 이끌었어요. 스완지시티는 울버햄프턴 원정 경기에서 2-2로 비겼어요. 엄지성의 발끝에서 시작된 추격이 후반 추가시간 동점골로 완성됐어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
   },
   "군함": {
    "why": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요.",
@@ -18146,6 +18117,35 @@
     "src": "https://www.flickr.com/photos/136938983@N07/52234828345"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+  },
+  "헐 시티 대 리버풀": {
+   "why": "버질 반 다이크가 헐 시티전 출전이 불투명한 상황이래요.",
+   "topic": "리버풀 반 다이크 부상",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium floodlights"
+   },
+   "img": "https://www.sportschosun.com/article/html/2026/12/24/2026122401001426300106141_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+   "story": "리버풀이 헐 시티와의 경기를 앞두고 선수단 운영에 비상이 걸렸대요. 버질 반 다이크가 부상으로 출전이 불투명하고 질병 증세가 있는 선수들도 발생했기 때문이에요. 27일 헐시티전 결과에 관심이 모이고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4020/4508238161_fca3b1b3ce_b.jpg",
+    "s": "https://api.openverse.org/v1/images/254610e2-dd08-4ef4-9b44-d401eedbde44/thumb/?format=json",
+    "by": "warrenski",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/50811886@N00/4508238161"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
   }
  },
  "recent": [
@@ -28123,7 +28123,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cb2AGfZE2s6i6kzizuzaujowo-CPDvSyhLB1DUlWrDn475RueJnLp4ww6sA"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28149,7 +28149,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28175,7 +28175,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmzAp_GhzN-s17JrGlOgi03TaWwTV4Mlv_QAkKfKMqc9BUYhK120hg2V9K1w"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28197,7 +28197,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb2rGLaFDXtMElKPrGGlKEnxRNTEXQGbXCoy98TK9LssCbGE0GPzJY7fFYeJU"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28223,7 +28223,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGMx_RULnuWjWCMhq2gj5qrXNumEhvrM7steEx5fgU3l5mSNnbBhp4yI0zl9w"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28249,7 +28249,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRANNqlqgbY5iV2jP1Q1x1aFXY-y6kHI1PtbihBHm7oWyjUSy2wQQ--ORX1o"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28275,7 +28275,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSta6GcWDd1NJmAIrMcErTsktHF-Vbzkzg35CkpJxMYw0DHKkIcofhPeppFYt8"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28301,13 +28301,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDh8hK8T0zRV9HV1aFlgPY7L5ovlOWPca9IGSL6Olml1EDKmWdEFfX0iS24y8"
     }
    ],
-   "at": "2026-12-27 04:17",
+   "at": "2026-12-27 04:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 04:17",
+ "updated": "2026-12-27 04:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
