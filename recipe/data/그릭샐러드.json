@@ -104,9 +104,10 @@
     },
     {
      "n": "오이즙",
-     "q": "",
+     "q": "즙",
      "r": 0,
-     "b": 0
+     "b": 0,
+     "qv": 1
     },
     {
      "n": "레몬즙",
@@ -149,7 +150,8 @@
    "minutes": null,
    "level": 1,
    "score": 76,
-   "fetched": "2026-12-26"
+   "fetched": "2026-12-26",
+   "vt": 1
   },
   {
    "id": "k2VVdUkhyrk",
@@ -229,7 +231,8 @@
    "minutes": null,
    "level": 1,
    "score": 72,
-   "fetched": "2026-12-26"
+   "fetched": "2026-12-26",
+   "vt": 1
   },
   {
    "id": "_l7sERUL5yU",
