@@ -855,7 +855,7 @@ document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest
   th.dataset.old=th.innerHTML;th.innerHTML=`<iframe src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>`;
   try{sfStopAll()}catch(x){}});
 function rvStop(){document.querySelectorAll(".rvc .th[data-old]").forEach(t=>{t.innerHTML=t.dataset.old;delete t.dataset.old})}
-async function getLRel(){if(!LREL){try{LREL=await (await fetch("lrel.json?v="+Date.now())).json()}catch(e){LREL={}}}return LREL}
+async function getLRel(){if(!LREL){try{LREL=await (await fetch("lrel.json?v="+Date.now())).json();Object.values(LREL).forEach(e=>{if(e&&e.v)e.v.sort((a,b)=>(b.o==="v")-(a.o==="v"))})/* 실검 영상도 세로 먼저 */}catch(e){LREL={}}}return LREL}
 async function getRel(){if(!REL){try{REL=await (await fetch("rel.json?v="+Math.floor(Date.now()/36e5))).json()}catch(e){REL={}}}return REL}
 async function loadLRel(kw){const box=$("#lrv");if(!box)return;box.dataset.kw=kw;const r=((await getLRel())[kw]||{}).v||[];
   if(!r.length||box.dataset.kw!==kw)return;box.innerHTML=RVH(r);box.hidden=false}
@@ -1324,7 +1324,7 @@ async function buildRank(){const box=$("#feed");if(!box)return;SFMODE=SET;
   const fd=await FEEDP,FV={};(fd&&fd.items||[]).forEach(it=>FV[it.id]=it.v||[]);const m=sfSeenM();
   const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
   const L=D.filter(i=>inSet(i)&&eff(i)!=="fading"&&(RKCAT==="전체"||LBL(i)===RKCAT)).sort((a,b)=>sc(b)-sc(a)||(b.seen||"").localeCompare(a.seen||"")).slice(0,RKN);
-  SF=L.map((it,j)=>{const v=pickR(FV[it.id]||[]);return {it:{...it,e:eff(it)},v:v.filter(x=>!m[x.v]).concat(v.filter(x=>m[x.v])),rk:j+1}});
+  SF=L.map((it,j)=>{const r=pickR(FV[it.id]||[]),tl=r.filter(TALL),v=tl.length?tl:r/* 12/26 사장님 "가로 영상이 많이 보이네" → 세로가 있으면 세로만(본 세로 영상을 뒤로 미루다 안 본 가로가 앞에 오던 것) */;return {it:{...it,e:eff(it)},v:v.filter(x=>!m[x.v]).concat(v.filter(x=>m[x.v])),rk:j+1}});
   const nm=RKNM(SET);
   box.innerHTML=SF.map((x,i)=>sfCard(x,i)+(i===5||(i>5&&(i-5)%14===0)?SFQZ():"")).join("")+`<div class="sc"><div class="sfe"><b>${esc(nm)} TOP ${SF.length}까지 봤어요 👏</b><small>새로 뜬 것·월별·전체 목록은 목록에서 볼 수 있어요</small><button onclick="sfList()">📋 목록으로 보기</button><button onclick="goTab('sf')">🎬 쇼츠 섞어 보기</button></div></div>`;
   box.scrollTop=0;

@@ -44,6 +44,8 @@
 - 제보: 로봇 trend_words.py 가 하루 2번 직접 읽어 뉴스·유튜브 근거 있으면 바로 넣음(처리한 말 candidates.json tips_done). Claude 작업 공간에선 제보 주소가 안 열림(막힘) — 열려고 하지 말 것. 사람 이름도 밈·화제 영상이면 '이름 (무슨 밈)' 꼴로.
 - 정기 작업 '뚜둥 트렌드 업데이트'(월·목)가 candidates.json·auto:1·못 찾은 검색어 확인 + 새 말 검색.
 
+- 12/26 22:40 사장님 "가로 영상이 많이 보이네" → 원인: 랭킹 쇼츠가 본 영상을 뒤로 미루며 세로를 보면 안 본 가로가 앞에 옴. 세로가 있으면 세로만 쓰게 고침, 실검 영상도 세로 먼저(index.html·trend_yt live_rel). 세로가 아예 없는 말만 가로.
+
 ## 뚜둥 SNS (예열)
 - 쓰레드 @ttudung.official·인스타 — 토큰 THREADS_TOKEN_TTUDUNG·INSTAGRAM_TOKEN_TTUDUNG. 자동 글(ttudung_gen.py·ig_post.py)은 posts/ttudung/ON 있을 때만 — 기획 문(손글 3개+댓글 달린 글 1개) 통과 전엔 켜지 말 것. 기획 문서 https://claude.ai/artifact/VXATUweJPF8W5aaQffnWxD
 - 팔로우는 Claude가 자동으로 하지 말 것(12/14 18곳 연달아 팔로우 → 24시간 잠김). 뚜둥 쓰레드는 SMS 과다로 잠긴 적 있음.

@@ -438,7 +438,7 @@ def live_rel():
         keys = [norm(k) for k in kw.split() if len(norm(k)) >= 2] or [norm(kw)]   # 'sll 결승'처럼 띄어 쓴 검색어는 낱말이 다 있으면 맞음
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and not SH_BAN.search(v["t"])
                 and all(k in norm(v["t"]) for k in keys)]   # 제목에 검색어가 정말 있는 영상만
-        good.sort(key=lambda v: v["n"], reverse=True)
+        good.sort(key=lambda v: (not is_tall(v), -v["n"]))   # 12/26 세로 먼저, 그 안에서 조회수 순
         lr[kw] = {"at": today, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:3]]}
     LREL.write_text(json.dumps(lr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"실검 영상 오늘 검색 {n}/{LIVE_DAY} · 영상 있는 실검 {sum(1 for k, v in lr.items() if k != '_n' and v.get('v'))}")
