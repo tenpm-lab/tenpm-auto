@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>며칠간 운영하고 철수하는 단기 팝업스토어 대신 장기적으로 오프라인 거점을 마련하는 방식이에요.</p><p>성수동 등 주요 상권에서 고객과 꾸준히 관계를 맺고 팬덤을 다지려는 브랜드들이 도입하고 있어요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/acf21f500.jpg" alt="정착형 허브 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE42NFl0ZEY0cE9aRlBtQ0lvZ3E5aGhMSkJVOS1GM1hYbnV5UVgwbVRVSENIeEdNTjZCQ04ybUZBNGM4TTQ0anpOWVR4aVkySnZST1F4cjZTTGJmZndSN2FKNk5mUEFVTG5wNGNXRjVtT3dhVjZE?oc=5" target="_blank" rel="noopener nofollow">캠페인 인사이트 · [트렌드 분석] 성수동 풍경 바꾼 새 공식, &#x27;정착형 허브&#x27;</a> <a href="https://news.google.com/rss/articles/CBMigwFBVV95cUxPUlBXdWZRV2RoTVQzclpyem15N2o4RlhMeG1Jc2FlNDNaY2NSOENKdlRPZW5PcHNxc0g1NnFVZEtjLWJhS3B3ZU5LaXhpVWh1M2ZXYmFFSXRFUEk0YU1hcjBRVXBxU3ViUmZNQWVUS29lTkVZS0I5c05QWi1TT2tZWXR3bw?oc=5" target="_blank" rel="noopener nofollow">어패럴뉴스 · [유미애] 오프라인의 새 성장 공식, 팝업의 도파민을 넘어 &#x27;정착형 허브&#x27;로</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="ad15d147c.html"><b>총알여행</b><small>주말 등을 이용해 1박 3일로 알차게 다녀오는 초단기 해외여행</small></a></li><li><a href="ad6733f36.html"><b>방방컨</b><small>방마다 설치해 쓰는 에어컨</small></a></li><li><a href="af2a0e4b8.html"><b>사우나 코어</b><small>핀란드식 사우나를 즐기는 힐링 트렌드</small></a></li><li><a href="af2d93a27.html"><b>디지털 정전</b><small>온라인 서비스나 전산망이 일제히 마비되는 현상</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-12-15 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

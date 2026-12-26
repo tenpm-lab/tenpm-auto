@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 
 <figure class="card"><img src="https://ttudung.com/og/chillguy.jpg" alt="칠 가이 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://gogumafarm.kr/2025%EB%85%84%EC%97%94-%EC%95%84%EC%A3%BC-%EB%A7%8E%EC%9D%80-%EB%B0%88%EC%9D%B4-%EC%9E%87%EC%97%87%EC%8A%A8-%EC%98%AC%ED%95%B4%EB%A5%BC-%EB%92%A4%ED%9D%94%EB%93%A0-%EB%B0%88-%EC%B4%9D/" target="_blank" rel="noopener nofollow">고구마팜 2025 밈 총결산</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="chocomilk.html"><b>초코우유 줄게</b><small>초코우유를 건네는 손 짤로 응원하기</small></a></li><li><a href="chwihyang.html"><b>취향표</b><small>좋아하는 것을 표로 채워 공유하는 놀이</small></a></li><li><a href="cliche.html"><b>클리셰 발동? 삥</b><small>안경 벗기 같은 뻔한 장면을 놀리는 말</small></a></li><li><a href="clubhouse.html"><b>클럽하우스</b><small>목소리로만 대화하는 초대제 SNS</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2025-01-24 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

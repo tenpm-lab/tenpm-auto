@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>반려견 &#x27;김냄비&#x27;가 놀아달라는 듯 동그란 눈을 하고 다가오자 주인이 건넨 다정한 말에서 시작된 유행어예요.</p><p>반려동물 사진뿐만 아니라 최애 아이돌이 말똥말똥하게 쳐다보는 순간에도 애정을 담아 쓰여요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/a46a867ad.jpg" alt="놀기 신청 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://maily.so/trendaword/posts/w6ov24dprk5" target="_blank" rel="noopener nofollow">트렌드어워드 · [Trend A Word #486] 트렌드가 슝 지나가버렸습니다!</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="a4997fdb6.html"><b>도파가키</b><small>도파민에 푹 빠진 사람이나 꼬맹이를 뜻하는 말이에요</small></a></li><li><a href="a49ec5c98.html"><b>읏쇼 읏쇼</b><small>무언가 열심히 해낼 때 귀엽게 넣는 기합 소리</small></a></li><li><a href="a4ce15e40.html"><b>사랑핵</b><small>사랑해라는 말을 핵폭탄처럼 강렬하게 강조해 부르는 말</small></a></li><li><a href="a4f7e8862.html"><b>뒷공부</b><small>겉으론 노는 척하고 뒤에서 몰래 하는 공부</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-01-26 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

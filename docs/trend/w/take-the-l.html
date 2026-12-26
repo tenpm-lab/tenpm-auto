@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>영어 &#x27;Take the L&#x27;(패배를 받아들여)에서 온 말이에요.</p><p>L은 Loss(패배)의 앞 글자예요.</p><p>게임 포트나이트의 놀리기 동작이 유명해졌고, 국내에선 &#x27;애를 가져가&#x27;로 잘못 듣는 사람도 많았어요.</p><p>요즘은 맥락 없이 그냥 던지는 밈으로도 써요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/take-the-l.jpg" alt="L을 가져가 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://careet.net/2008" target="_blank" rel="noopener nofollow">캐릿 · &#x27;L을 가져가&#x27;가 대체 무슨 뜻?</a> <a href="https://maily.so/trendaword/posts/92zen988zep" target="_blank" rel="noopener nofollow">트렌드어워드 #633 · &#x27;L을 가져가&#x27;</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="teleportreels.html"><b>순간이동 릴스</b><small>같은 동작을 반복하며 여러 여행지를 이어 붙인 영상</small></a></li><li><a href="tiktoktoon.html"><b>틱톡툰</b><small>직접 그린 만화 컷을 이어 올리는 틱톡 콘텐츠</small></a></li><li><a href="todomedicine.html"><b>투두메디슨</b><small>할 일을 알약처럼 처방하는 투두 리스트</small></a></li><li><a href="tungtung.html"><b>퉁퉁퉁 사후르</b><small>AI로 만든 엉뚱한 캐릭터 밈</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-12-14 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

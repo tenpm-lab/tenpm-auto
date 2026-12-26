@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 
 <figure class="card"><img src="https://ttudung.com/og/grokme.jpg" alt="그록아 내 성격 어때 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://gogumafarm.kr/%ea%b7%b8%eb%a1%9d%ec%95%84-%eb%82%b4-%ec%84%b1%ea%b2%a9-%ec%96%b4%eb%96%a8-%ea%b2%83-%ea%b0%99%ec%95%84-z%ec%84%b8%eb%8c%80%ea%b0%80-%ec%b0%be%ec%9d%80-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%85%80/" target="_blank" rel="noopener nofollow">고구마팜 25년 9월 셀프 분석</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="guineas.html"><b>기니어스 클럽</b><small>기니피그들과 같이 일하는 느낌을 주는 사이트</small></a></li><li><a href="gyarupeace.html"><b>갸루피스</b><small>브이를 거꾸로 뒤집는 사진 포즈</small></a></li><li><a href="gyeongdo.html"><b>경도 (당근 경찰과 도둑)</b><small>어른들이 공원에 모여 하는 술래잡기. 당근으로 사람 모음</small></a></li><li><a href="haengbok.html"><b>행복하세요., 저도 행복할게요.,</b><small>한 요리 계정의 다정한 끝인사</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2025-09-02 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

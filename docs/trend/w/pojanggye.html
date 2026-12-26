@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 
 <figure class="card"><img src="https://ttudung.com/og/pojanggye.jpg" alt="포장계 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://gogumafarm.kr/pov-%eb%8d%b0%ec%b9%b4%ed%8f%ac-%ed%8f%ac%ec%9e%a5%ea%b3%84-%eb%ac%b4%ec%8a%a8-%eb%a7%90%ec%9d%b8%ec%a7%80-%eb%aa%a8%eb%a5%b4%ea%b2%a0%eb%8b%a4%ea%b3%a0%ec%9a%94-%ec%9d%b4%ea%b2%83%eb%a7%8c-%eb%b3%b4/" target="_blank" rel="noopener nofollow">고구마팜 24년 6월 틱톡 용어 정리</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="pokryong.html"><b>폭룡적이다</b><small>엄청나다, 대단하다</small></a></li><li><a href="pov.html"><b>POV</b><small>내가 그 상황에 들어간 듯한 시점의 상황극 영상</small></a></li><li><a href="powercool.html"><b>잔말 말고 에어컨 파워냉방으로 틀어!</b><small>더울 때 외치는 호통 개그</small></a></li><li><a href="ppallatjyo.html"><b>하지만 빨랐죠</b><small>장점 하나를 우기며 강조하는 말</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2024-06-14 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

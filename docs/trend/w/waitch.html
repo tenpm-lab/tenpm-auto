@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 
 <figure class="card"><img src="https://ttudung.com/og/waitch.jpg" alt="Wait 챌린지 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://gogumafarm.kr/wait-%ec%b1%8c%eb%a6%b0%ec%a7%80%eb%b6%80%ed%84%b0-%ec%86%90%eb%b0%94%eb%8b%a5-%eb%81%88%eb%81%88%ec%9d%b4-%ea%b2%8c%ec%9e%84%ea%b9%8c%ec%a7%80-%eb%8b%b9%ec%9e%a5-%eb%94%b0%eb%9d%bc%ed%95%b4/" target="_blank" rel="noopener nofollow">고구마팜 25년 1월 인기 릴스</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="weareone.html"><b>위아원 처하자</b><small>엑소 팬들 사이에서 퍼진 &#x27;엑소를 즐기자&#x27;는 뜻의 말</small></a></li><li><a href="web-metaverse.html"><b>웹 메타버스 붐</b><small>산사 이후 쏟아진 &#x27;링크 하나로 들어가는 작은 가상공간&#x27;들</small></a></li><li><a href="whoishe.html"><b>그는 누구인가</b><small>한 사람의 이력을 길게 늘어놓으며 칭찬하는 틀</small></a></li><li><a href="whynoreels.html"><b>릴스 왜 안 봐?</b><small>보낸 릴스를 왜 안 보냐고 독촉하는 콘셉트 영상</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2025-01-23 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

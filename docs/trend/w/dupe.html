@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>예전엔 짝퉁 취급이던 대체품이 이제는 합리적 소비로 받아들여져요.</p><p>해시태그 게시글도 수십만 개예요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/dupe.jpg" alt="듀프 소비 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://www.tosspayments.com/blog/articles/41257" target="_blank" rel="noopener nofollow">토스페이먼츠</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="fauxzempic.html"><b>포젬픽</b><small>주사 없이 갸름한 얼굴을 약속하는 화장품. 가짜(Faux) + 오젬픽</small></a></li><li><a href="feelconomy.html"><b>필코노미</b><small>기분(feel)이 지갑을 여는 경제. 가격·기능보다 지금의 감정</small></a></li><li><a href="firstsong.html"><b>새해 첫 곡</b><small>새해 처음 듣는 노래가 한 해 운을 정한다는 놀이</small></a></li><li><a href="formfactor.html"><b>폼팩터 시프트</b><small>물건의 모양과 쓰는 방식을 바꿔 새 수요를 만드는 흐름</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-10-01 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

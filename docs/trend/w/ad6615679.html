@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>바이오던스가 해리포터 IP와 손잡고 성수동 팝업 오픈과 함께 선보인 한정판 화장품 콜라보예요.</p><p>호그와트 마법 세계관을 녹여낸 7종의 에디션으로 팬들의 소장 욕구를 자극했어요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/ad6615679.jpg" alt="해리포터 에디션 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBIS2x3YlNYZFFLdldpTTNBTjlobXN5S1NtYlV3eTZwTy0wOC1wZ2owMU5uN3RBSlg2VWFWelpLakcwOE5lem9tS0VXN25HUkhCNGRWaV82WXQ2aWktd2JMSWNNbDhWdW5GNmc?oc=5" target="_blank" rel="noopener nofollow">월요신문 · 호그와트 마법 입은 바이오던스…&#x27;해리포터 에디션&#x27; 7종 출시</a> <a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE90c2Vqd3piYUlDMWFGV0x0aVF2c3dXM2dYQ0sxMUhWdHFHaUx2cnByODhwU0JSSnlPYXNOdk5IM1dIeHBwRlR5ZG5oQkVGUDNYemJPbjNB?oc=5" target="_blank" rel="noopener nofollow">데일리팜 · 휴젤 웰라쥬, 올리브영과 &#x27;해리포터 에디션&#x27; 4종 출시</a> <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hUzJ3X0tuZkZQWU40bEhEcVlqNzU3aExhUXhFV21DLXZIVWNGTVd4QnppT05QTEhSclQ1OTB5Z3B5Z2x0SF9lVWc1TUYxaUtJcWlfWnRiR2NITmp1?oc=5" target="_blank" rel="noopener nofollow">뉴스핌 · 휴젤 웰라쥬, 올리브영과 협업…&#x27;해리포터 에디션&#x27; 출시</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="anxietybag.html"><b>불안 가방</b><small>불안할 때 꺼내 쓰는 안정용 물건을 담아 다니는 작은 가방</small></a></li><li><a href="armcuff.html"><b>암커프</b><small>팔꿈치 위에 끼는 금속 팔찌</small></a></li><li><a href="balaclava.html"><b>바라클라바</b><small>머리부터 목까지 한 번에 감싸는 방한 모자</small></a></li><li><a href="bambicore.html"><b>밤비코어</b><small>갈색 바탕에 흰 점, 아기 사슴 무늬 패션</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-12-24 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

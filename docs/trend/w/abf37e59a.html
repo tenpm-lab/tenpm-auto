@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>여러 가지 성향이나 패션, 상황에 번호를 매겨 시청자에게 묻는 소통 챌린지예요.</p><p>친구나 팔로워들과 재미 삼아 댓글로 번호를 주고받으며 유행하고 있어요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/abf37e59a.jpg" alt="나는 몇 번이야? 챌린지 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://youtu.be/znsBXFyMJdQ" target="_blank" rel="noopener nofollow">유튜브·살림온픽 · 요즘 유행하는 &amp;quot;나는 몇 번이야?&amp;quot; 챌린지 #shorts</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="abfeca7ef.html"><b>이순채 (이삭토스트 알바생)</b><small>토스트 굽는 1인칭 알바 영상으로 폭발적 화제를 모은 알바생</small></a></li><li><a href="ac109d318.html"><b>수호천사 놀이</b><small>앞서 걷는 상대의 주변을 빙빙 돌며 지켜주는 챌린지</small></a></li><li><a href="ac312281f.html"><b>존박 맥도날드 랩</b><small>존박이 맥도날드에서 랩으로 주문한 화제의 영상</small></a></li><li><a href="ac39b3ade.html"><b>모시모시 챌린지</b><small>사사네의 노래에 맞춰 전화를 거는 듯한 손댄스</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-12-14 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

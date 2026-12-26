@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 
 <figure class="card"><img src="https://ttudung.com/og/lyingch.jpg" alt="거짓말 챌린지 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://gogumafarm.kr/%ea%b3%a0%eb%ac%b4-%ec%a7%9c%ea%b8%b0-%eb%8b%a4%ec%9d%8c%ec%9d%80-%eb%82%99%ec%97%bd-%eb%b0%9f%ea%b8%b0%eb%8b%a4-%ec%a7%80%ea%b8%88-%ec%9c%a0%ed%96%89-%ec%a4%91%ec%9d%b8-sns-%ec%b1%8c%eb%a6%b0/" target="_blank" rel="noopener nofollow">고구마팜 25년 11월 SNS 챌린지</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="maekkeun.html"><b>매끈매끈하다 매끈매끈한</b><small>형용사를 리듬 있게 반복하는 노래</small></a></li><li><a href="manbanjalbu.html"><b>만반잘부</b><small>만나서 반가워, 잘 부탁해</small></a></li><li><a href="mangwanbu.html"><b>많관부</b><small>많은 관심 부탁드려요</small></a></li><li><a href="maplistshare.html"><b>맛집 저장 목록 공유</b><small>지도 앱에 모은 맛집 목록을 링크로 친구에게 보내기</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2025-11-18 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

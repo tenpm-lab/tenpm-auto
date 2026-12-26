@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>미국의 한 토크쇼 오디오 클립을 리믹스한 곡에 맞춰 골반을 튕기는 숏폼 댄스 챌린지예요.</p><p>따라 하기 쉬운 동작과 귀에 감기는 랩 멜로디 덕분에 틱톡에서 폭발적인 인기를 얻었어요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/ae91e783f.jpg" alt="지글지글 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://maily.so/trendaword/posts/l8do766dzgq" target="_blank" rel="noopener nofollow">트렌드어워드 · [Trend A Word #141] 지글지글, 위글위글 어떻게 춤 좀 출 줄 알아?</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=dict">이게 뭔데 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="ae9fce8b1.html"><b>꼬리별 추모관</b><small>세상을 떠난 반려동물을 기리는 온라인 추모 공간</small></a></li><li><a href="aebf85414.html"><b>탕발장</b><small>배달 탕수육을 도난당했다가 범인을 찾아낸 인터넷 해프닝</small></a></li><li><a href="aec38550f.html"><b>총켓몬</b><small>포켓몬과 닮았으나 총기를 다루는 오픈월드 게임 팔월드의 별칭</small></a></li><li><a href="aee465c6d.html"><b>The Middle 챌린지</b><small>2016년 감성의 노란 필터를 입히는 영상 챌린지</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2022-06-02 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

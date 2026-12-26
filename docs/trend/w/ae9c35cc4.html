@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>&#x27;나도 그래&#x27;라는 뜻의 영어 단어 &#x27;디토(ditto)&#x27;를 한국어 서술어로 변형한 신조어예요.</p><p>대화 중에 깊은 공감이나 동의를 표할 때 유쾌하게 사용해요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/ae9c35cc4.jpg" alt="디토합니다 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://maily.so/trendaword/posts/wjzd5k88o3p" target="_blank" rel="noopener nofollow">트렌드어워드 · [Trend A Word #195] 벌써부터 퇴근하고 싶다고? 디토합니다.</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="aeb4d281d.html"><b>엄마엄마가</b><small>뉴진스의 노래 OMG 가사를 한국어로 바꾼 드립</small></a></li><li><a href="aebb2215a.html"><b>구다사이</b><small>주세요라는 뜻의 일본어로 무언가를 요청할 때 쓰는 말</small></a></li><li><a href="aec4dd6f7.html"><b>땡큐 카테키</b><small>고마움을 우아하고 과장되게 전하는 밈</small></a></li><li><a href="aespa-eyes.html"><b>눈빛은 예전부터 에스파 씹어먹었고</b><small>외모나 분위기를 과장해서 칭찬하는 말</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2023-02-21 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

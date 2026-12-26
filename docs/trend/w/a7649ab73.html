@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>&#x27;과자 먹는 것만큼 쉽다&#x27;는 의미로 식은 죽 먹기를 뜻하는 말이에요.</p><p>게임을 쉽게 이겼거나 시험 문제가 쉬울 때 뒤에 브로를 붙여 외쳐요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/a7649ab73.jpg" alt="이지까까 브로 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://maily.so/trendaword/posts/92zeke38zep" target="_blank" rel="noopener nofollow">트렌드어워드 · [Trend A Word #518] 들어도 당황하지 말기 이지까까 브로</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="a765f0981.html"><b>달란트</b><small>외모나 무대 장악력 등 최애의 타고난 재능을 칭찬하는 주접어</small></a></li><li><a href="a7693b5ce.html"><b>닌자 하이야</b><small>부정적인 잡생각을 끊어버릴 때 외치는 주문</small></a></li><li><a href="a7b983853.html"><b>잼얘</b><small>재미있는 이야기를 뜻하는 줄임말</small></a></li><li><a href="a80022a07.html"><b>시간빌게이츠</b><small>시간이 엄청나게 많은 사람</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-04-07 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

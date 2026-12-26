@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>비만 치료제가 흔해지면서 급하게 살 빠진 뒤 볼이 꺼지는 고민이 생겼고, 주사 없이 윤곽과 탄력을 챙기려는 수요도 커졌어요.</p><p>이걸 노린 세럼·마사지 기기 같은 제품을 가리키는 말이에요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/fauxzempic.jpg" alt="포젬픽 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://www.allurekorea.com/2026/12/04/2026%EB%85%84-%ED%99%94%EC%A0%9C%EC%9D%98-%ED%82%A4%EC%9B%8C%EB%93%9C-%EA%B2%B0%EC%82%B0-%EB%8C%80%EC%A4%91%EC%9D%98-%EB%A7%88%EC%9D%8C%EC%9D%84-%EC%9B%80%EC%A7%81%EC%9D%B8-%EC%9D%B4%EC%8A%88-4" target="_blank" rel="noopener nofollow">얼루어 코리아</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="feelconomy.html"><b>필코노미</b><small>기분(feel)이 지갑을 여는 경제. 가격·기능보다 지금의 감정</small></a></li><li><a href="firstsong.html"><b>새해 첫 곡</b><small>새해 처음 듣는 노래가 한 해 운을 정한다는 놀이</small></a></li><li><a href="formfactor.html"><b>폼팩터 시프트</b><small>물건의 모양과 쓰는 방식을 바꿔 새 수요를 만드는 흐름</small></a></li><li><a href="friendflation.html"><b>프렌드플레이션</b><small>물가가 올라 친구 만나는 비용까지 부담되는 현상</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-11-25 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>부산대학교 학생회장이 연단에 과잠을 걸치고 연설한 모습이 영화의 한 장면처럼 멋지다는 평을 받으며 온라인에서 화제가 되었어요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/afa1454a2.jpg" alt="부산대 남부대공 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzZmQnJHaG9KLTluWVBIekFZclRPLUNtNDdtbnpkQkd2M0diT2dwaGVNRUxNeWoxQzVLcGItdDYwWUNfNFZOb2NoazI2YWthMEcydVU4aG1NOHJndTBucUFpNkVTeGNfUFdCN19HcnlEb3k1OUl0dk9HV0UxbExnU1oyR0d3UQ?oc=5" target="_blank" rel="noopener nofollow">조선일보 · ‘부산대 남부대공’… 연단에 과잠 걸고 연설한 학생회장, 온라인서 화제</a> <a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRb1MxNEhweDBSTUZ6NGM1aTRzYUlIekxCZ0VXdjlFVkpHZC1lc3A3alh6cWVEeS1JOGlMcnFlcTVJNm4tMHJ2b09FWld3VTB5bXIzZ1ZtZzNVaGNuLVBKX9IBeEFVX3lxTE5ySlBiRVBaaERuYl81c3Y2VDRGdm43RGJidFRGTDhQT1ZhRDlNYlBITDc5QVVBam9vT0trdFFhMzZ2c2VXRmVMNnU0dHVJRUpleThRNEVaUXJBSTRpbEJ2VE5UZEpKNWhsY2Izd2FmZm04Uld2R0tTaQ?oc=5" target="_blank" rel="noopener nofollow">뉴시스 · &quot;과잠 벗어 단상에 &#x27;척&#x27;, 영화 한 장면&quot;…&#x27;부산대 남부대공&#x27; 화제</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="aggro.html"><b>미안하다 이거 보여주려고 어그로 끌었다</b><small>자극적인 제목으로 낚은 뒤 엉뚱한 걸 보여 줄 때 쓰는 말</small></a></li><li><a href="ajas.html"><b>아자스</b><small>&#x27;고마워&#x27;를 일본어 &#x27;아리가토우고자이마스&#x27;에서 줄여 장난스럽게</small></a></li><li><a href="albbaim.html"><b>알빠임?</b><small>&#x27;내가 알 바야?&#x27;를 줄인 말</small></a></li><li><a href="algorithm.html"><b>알고리즘에 나타나기로 마음먹음</b><small>알고리즘에 떠 달라고 비는 말</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2026-12-25 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

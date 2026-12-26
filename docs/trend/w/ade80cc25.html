@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>&#x27;아이스크림 할인점&#x27;의 앞 글자를 딴 줄임말이에요.</p><p>동네마다 늘어난 무인 아이스크림 매장을 젊은 세대들이 자연스럽게 줄여 부르면서 쇼츠 영상 등을 통해 신조어로 화제가 되었어요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/ade80cc25.jpg" alt="아할 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://maily.so/trendaword/posts/1do1xl75zx6" target="_blank" rel="noopener nofollow">트렌드어워드 · [Trend A Word #206] 퇴근길에 아할 들러서 3천원 어치만 쟁여야지</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="adffb0d05.html"><b>낮I밤E</b><small>낮에는 내향적이었다가 밤이 되면 외향적으로 변하는 성향</small></a></li><li><a href="ae0c81e21.html"><b>개펀리펀</b><small>다시 봐도 엄청 재미있고 웃김</small></a></li><li><a href="ae107a16b.html"><b>진순파</b><small>진라면 매운맛보다 순한맛을 고집하는 사람들</small></a></li><li><a href="ae1f723fc.html"><b>안 익었는데 진짜</b><small>노래 제목을 잘못 알아듣고 생긴 말장난 신조어</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2023-04-01 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>

@@ -64,13 +64,15 @@ footer{margin-top:40px;font-size:12px;color:var(--mute);line-height:1.8}
 <details class="wmore" open><summary>좀 더 자세히</summary><div class="mb"><p>이씨 성을 가진 자녀 이름으로 &#x27;건안&#x27;과 &#x27;지예&#x27;를 짓겠다는 유머에서 시작된 밈이에요.</p><p>&#x27;이건 아니지예&#x27;라는 감탄사를 반어적으로 활용해 최애의 비주얼이나 매력이 감당하기 힘들 만큼 대단할 때 칭찬하는 표현으로 써요.</p></div></details>
 <figure class="card"><img src="https://ttudung.com/og/ab34b67bd.jpg" alt="이건안, 이지예 뜻 카드" width="1200" height="630" loading="lazy"><figcaption>친구한테 보내면 이 카드가 떠요</figcaption></figure>
 <div class="srcs">출처 <a href="https://maily.so/trendaword/posts/xyow6y80r28" target="_blank" rel="noopener nofollow">트렌드어워드 · [Trend A Word #266] 이건안, 이지예 탄생 스토리 싹 다 알려줌 ㅋㅋ</a></div>
-<div class="acts"><button class="b1" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
+<div class="acts"><button class="b1 kk" id="sh">친구한테 보내기</button><a class="b2" href="../#t=word">이게 뭔 말 더 보기</a></div>
 </article>
 <h2>같이 보면 좋은 것</h2><ul class="rel"><li><a href="ab60e2080.html"><b>한한미일</b><small>한 달에 한 번 한국에 오는 미친 일본인의 줄임말</small></a></li><li><a href="ab8fed99e.html"><b>줴줴이야</b><small>게임 용어 GG에서 파생된 망했다는 뜻의 유행어</small></a></li><li><a href="aba781ce6.html"><b>드래용</b><small>용의 해를 맞아 문장 끝에 붙여 쓰는 새해 인사 말투</small></a></li><li><a href="abde721b0.html"><b>웅니 웅빠</b><small>언니와 오빠를 혀 짧은 소리로 귀엽고 애교 있게 부르는 말</small></a></li><li><a href="meringue-roll.html"><b>머랭롤 · 파블로바</b><small>포크를 대면 바사삭 부서지는 머랭 디저트. 올해 크리스마스 케이크 후보</small></a></li><li><a href="a01ac0b02.html"><b>늙크크</b><small>최신 트렌드 감각에 뒤처진 사람을 뜻하는 말</small></a></li><li><a href="../moeum.html"><b>요즘 신조어 뜻 모음</b><small>자주 헷갈리는 말을 한 화면에서</small></a></li></ul>
 <footer>마지막 확인 2023-12-09 · 출처를 내 말로 다시 정리했어요. 틀린 내용은 알려주세요.<br>만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></footer>
 </div><div class="toast" id="t" role="status"></div>
+<script defer src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous"></script><script src="/kko.js"></script>
 <script>
 document.getElementById("sh").onclick=async()=>{const u=location.href,t="이거 알아? 👀";
+if(window.kko&&kko(t,u,false,document.querySelector('meta[property="og:image"]').content))return;
 if(navigator.share){try{await navigator.share({text:t,url:u});return}catch(x){if(x.name==="AbortError")return}}
 try{await navigator.clipboard.writeText(t+" "+u)}catch(x){}const s=document.getElementById("t");s.textContent="링크를 복사했어요";s.classList.add("on");setTimeout(()=>s.classList.remove("on"),1800)};
 </script></body></html>
