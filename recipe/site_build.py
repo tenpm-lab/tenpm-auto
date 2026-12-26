@@ -24,3 +24,6 @@ for f in sorted(glob.glob(str(src / "*.json"))):
 out.write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False, separators=(",", ":")) for x in rows) + "\n]\n", encoding="utf-8")
 (out.parent / "steps.json").write_text(json.dumps(steps, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 print(len(rows), "요리", sum(len(x["r"]) for x in rows), "레시피", sum(1 for x in rows for r in x["r"] if r.get("c")), "셰프")
+
+import pages
+pages.build()

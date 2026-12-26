@@ -286,7 +286,7 @@ const CAN_PHOTO = !EMBED || !!SCAN_URL;
 const homeBtn = () => !EMBED || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true ? '' : '<button class="appb" data-addhome><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#D3321F"/><path d="M12 7v10M7 12h10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>홈 화면에 추가</button>';
 const importBox = () => `<div class="imp"><div class="imph"><div><h2>냉장고에<br>뭐 있어요?</h2><span class="sub">담으면 지금 만들 수 있는<br>요리를 알려 드려요</span></div>${ART_FRIDGE}</div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', ART_SHOT, '영수증·캡처 담기', true) : ''}${importTile('data-tab="fridge"', ART_FOOD, '직접 고르기')}</div></div>`;
 
-const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
+const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="r/">요리 전체 보기</a> · <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
 const V = {
   home() {
     if (TRY) return tryHome();
@@ -700,7 +700,8 @@ load().then(() => {
   if (!history.state && (r || d)) {
     history.replaceState({ v: 'home', n: 0 }, '', location.pathname);   // 뒤로 가면 홈
     if (byId[r]) return go('rec', r);
-    if (DISH.some(x => x.name === d)) return go('dish', d);
+    const dd = DISH.find(x => x.name === d) || DISH.find(x => x.kinds.includes(d));
+    if (dd) return go('dish', dd.name);
   }
   history.state ? show(history.state) : render();
 }).catch(() => { $('#app').innerHTML = '<p class="pad" style="padding-top:40px">레시피를 불러오지 못했어요. 새로고침해 주세요.</p>'; });

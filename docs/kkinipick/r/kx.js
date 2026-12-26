@@ -1,0 +1,1 @@
+(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("kx")){sessionStorage.setItem("kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);setTimeout(function(){location.href=/iPhone|iPad|iPod/.test(navigator.userAgent)?"kakaoweb://closeBrowser":"kakaotalk://inappbrowser/close"},800);}}catch(e){}})();

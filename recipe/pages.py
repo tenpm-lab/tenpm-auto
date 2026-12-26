@@ -1,0 +1,98 @@
+"""검색으로 들어오는 요리별 페이지: docs/kkinipick/r/*.html + sitemap.xml. site_build.py 가 끝에서 부름(매일 갱신).
+영상 제목·채널·조회수는 유튜브 그대로, 자체 점수 없음. 조리 순서는 옮기지 않고 재료 비교만 보여 줌."""
+import json, pathlib, shutil, statistics, collections
+from html import escape as e
+from urllib.parse import quote
+
+ROOT = pathlib.Path(__file__).parent.parent / "docs" / "kkinipick"
+SITE = "https://bappansa.com"
+MIN = 3  # 비교할 레시피가 3개 이상인 요리만 (내용이 얇은 페이지는 안 만듦)
+
+def load(n, d):
+    try: return json.load(open(ROOT / n, encoding="utf-8"))
+    except Exception: return d
+
+def man(v):
+    return f"{v/10000:.0f}만" if v >= 100000 else f"{v/10000:.1f}만" if v >= 10000 else f"{v:,}"
+
+def slug(n): return n.replace(" ", "-").replace("/", "-")
+
+HEAD = """<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/r/kx.js"></script>
+<title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
+<meta name="robots" content="max-image-preview:large"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="stylesheet" href="/r/r.css">
+</head><body><main><a class="logo" href="/"><img src="/icon-192.png" alt="">밥판사</a>
+"""
+FOOT = """<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" rel="noopener">Google 개인정보처리방침</a><br><a href="/r/">요리 전체 보기</a> · <a href="/privacy/">개인정보 처리방침·문의</a></p></main></body></html>
+"""
+CSS = """body{margin:0;background:#FFFAEB;color:#1E1E1E;font:16px/1.6 system-ui,-apple-system,'Apple SD Gothic Neo',sans-serif;word-break:keep-all}
+main{max-width:560px;margin:0 auto;padding:16px 20px 60px}a{color:#C93A21}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;text-decoration:none;color:#1E1E1E}.logo img{width:32px;height:32px;border-radius:8px}
+h1{font-size:26px;line-height:1.35;letter-spacing:-.5px;margin:20px 0 6px}h2{font-size:18px;margin:30px 0 10px}p{margin:6px 0}.sub{color:#5B5348;font-size:14px}
+.go{display:block;text-align:center;background:#1E1E1E;color:#fff;border-radius:16px;padding:15px;font-weight:800;text-decoration:none;margin-top:18px}
+.box{background:#fff;border:1px solid #EADFCC;border-radius:16px;padding:4px 16px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #F3EBDD}.row:last-child{border:0}.row span:last-child{color:#5B5348;font-size:14px;white-space:nowrap}
+.v{display:flex;gap:12px;margin:0 0 14px;text-decoration:none;color:inherit}.v img{width:132px;height:74px;object-fit:cover;border-radius:10px;flex:none;background:#F3EBDD}.v b{display:block;font-size:15px;line-height:1.4}.v small{color:#5B5348}
+.all{display:flex;flex-wrap:wrap;gap:8px}.all a{background:#fff;border:1px solid #EADFCC;border-radius:20px;padding:7px 14px;text-decoration:none;color:#1E1E1E;font-size:15px}
+.foot{margin-top:40px;font-size:12px;color:#5B5348}
+"""
+KX = """(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("kx")){sessionStorage.setItem("kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);setTimeout(function(){location.href=/iPhone|iPad|iPod/.test(navigator.userAgent)?"kakaoweb://closeBrowser":"kakaotalk://inappbrowser/close"},800);}}catch(e){}})();
+"""
+
+def build():
+    rows = json.load(open(ROOT / "data.json", encoding="utf-8"))
+    meta = load("meta.json", {})
+    dishes = [d for d in rows if len(d["r"]) >= MIN]
+    if len(dishes) < 50: raise SystemExit("요리가 너무 적어 페이지를 만들지 않음")
+    out = ROOT / "r"
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir()
+    (out / "r.css").write_text(CSS, encoding="utf-8")
+    (out / "kx.js").write_text(KX, encoding="utf-8")
+    mains = {}  # 요리 → 자주 쓰는 재료
+    for d in dishes:
+        cnt = collections.Counter()
+        name = {}
+        for r in d["r"]:
+            for k in {g[0].replace(" ", ""): g[0] for g in r["g"] if g[0] != "물"}.items():
+                cnt[k[0]] += 1
+                name[k[0]] = k[1]
+        mains[d["m"]] = [(name[k], c) for k, c in cnt.most_common()]
+    for d in dishes:
+        m, n = d["m"], len(d["r"])
+        rs = sorted(d["r"], key=lambda r: -r["v"])
+        url = f"{SITE}/r/{quote(slug(m))}.html"
+        ing = mains[m]
+        base = [(a, c) for a, c in ing if c / n >= .6][:14]
+        some = [(a, c) for a, c in ing if .25 <= c / n < .6 and c > 1][:12]
+        mins = [meta[r["id"]][0] for r in rs if r["id"] in meta and meta[r["id"]][0]]
+        desc = f"{m} 유튜브 레시피 {n}개를 비교했어요. 대부분 넣는 재료: {', '.join(a for a, _ in base[:6])}." if base else f"{m} 유튜브 레시피 {n}개의 재료를 비교했어요."
+        img = f"https://i.ytimg.com/vi/{rs[0]['id']}/hqdefault.jpg"
+        h = [HEAD.format(title=e(f"{m} 레시피 {n}개 재료 비교 | 밥판사"), desc=e(desc), url=url, img=img)]
+        h.append(f"<h1>{e(m)} 레시피,<br>{n}개를 비교했어요</h1>")
+        h.append(f'<p class="sub">{"보통 걸리는 시간 약 %d분(AI 어림) · " % statistics.median(mins) if mins else ""}레시피 수집 {d.get("u","").replace("-",".")}</p>')
+        h.append(f'<a class="go" href="/?d={quote(m)}">내 냉장고 재료로 골라 보기</a>')
+        for title, lst in (("대부분 넣는 재료", base), ("집마다 다른 재료", some)):
+            if lst:
+                h.append(f'<h2>{title}</h2><div class="box">' + "".join(f'<div class="row"><span>{e(a)}</span><span>{n}개 중 {c}개</span></div>' for a, c in lst) + "</div>")
+        h.append("<h2>많이 본 영상</h2>")
+        for r in rs[:5]:
+            h.append(f'<a class="v" href="https://www.youtube.com/watch?v={quote(r["id"])}" rel="noopener"><img src="https://i.ytimg.com/vi/{quote(r["id"])}/mqdefault.jpg" alt="" loading="lazy"><span><b>{e(r["t"])}</b><small>{e(r["ch"])} · 조회수 {man(r["v"])}회</small></span></a>')
+        mine = {a for a, _ in base}
+        near = sorted((x["m"] for x in dishes if x["m"] != m), key=lambda x: -len(mine & {a for a, c in mains[x][:8]}))[:8]
+        h.append('<h2>비슷한 재료로 되는 요리</h2><div class="all">' + "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in near) + "</div>")
+        h.append(FOOT)
+        (out / f"{slug(m)}.html").write_text("".join(h), encoding="utf-8")
+    names = sorted(d["m"] for d in dishes)
+    h = [HEAD.format(title=f"요리 {len(names)}개 레시피 비교 | 밥판사", desc="요리별 유튜브 레시피의 재료를 비교해 보세요.", url=SITE + "/r/", img=SITE + "/og.jpg"),
+         f'<h1>요리 {len(names)}개</h1><p class="sub">이름을 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p><div class="all">',
+         "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in names), "</div>", FOOT]
+    (out / "index.html").write_text("".join(h), encoding="utf-8")
+    locs = [SITE + "/", SITE + "/privacy/", SITE + "/r/"] + [f"{SITE}/r/{quote(slug(x))}.html" for x in names]
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in locs) + "</urlset>\n", encoding="utf-8")
+    print("요리별 페이지", len(names))
+
+if __name__ == "__main__":
+    build()

@@ -56,7 +56,7 @@ jobs:
         run: |
           git config user.name "recipe-bot"
           git config user.email "recipe-bot@users.noreply.github.com"
-          git add recipe/data recipe/state.json recipe/status.md docs/kkinipick/data.json docs/kkinipick/steps.json 2>/dev/null || true
+          git add recipe/data recipe/state.json recipe/status.md docs/kkinipick/data.json docs/kkinipick/steps.json docs/kkinipick/r docs/kkinipick/sitemap.xml 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "레시피 수집 $(TZ=Asia/Seoul date +%m/%d)"
           for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
