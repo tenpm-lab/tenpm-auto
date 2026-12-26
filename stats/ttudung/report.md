@@ -1,7 +1,7 @@
-# 뚜둥 방문자 (12/26 22:01 기준)
+# 뚜둥 방문자 (12/26 23:01 기준)
 
-- 오늘 42명 · 어제 5명
-- 최근 7일 131명 (그 전 7일 214명)
+- 오늘 45명 · 어제 5명
+- 최근 7일 134명 (그 전 7일 214명)
 
 ## 날짜별
 
@@ -18,11 +18,11 @@
 - 2026-12-23 8
 - 2026-12-24 4
 - 2026-12-25 5
-- 2026-12-26 42
+- 2026-12-26 45
 
 ## 많이 본 페이지 (7일)
 
-- 49 · / 뚜둥 — 실검이 돌아왔다
+- 50 · / 뚜둥 — 실검이 돌아왔다
 - 7 · shorts-5 쇼츠 5장
 - 6 · shorts-list 최신 목록 열기
 - 6 · rank-cat/rank/키워드 순위 쇼츠 분류
@@ -44,9 +44,10 @@
 
 ## 들어온 곳 (7일)
 
-- 100 · (바로 들어옴)
+- 102 · (바로 들어옴)
 - 11 · m.naver.com
 - 4 · l.threads.com
+- 1 · Google
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/nmixhada.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/chaekeopkwae.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/siseongbi.html
