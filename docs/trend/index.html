@@ -1613,5 +1613,19 @@ function upd(){const sf=document.body.classList.contains('sf');const rk=!!docume
 b.onclick=()=>{try{if(mode==='list')SFMODE==="all"?sfList2():sfList();else if(mode==='sf'){const t=document.getElementById('toSf');if(t)t.click()}}catch(e){}setTimeout(upd,50)};
 const _g=goTab;goTab=function(){const r=_g.apply(this,arguments);try{upd()}catch(e){}return r};upd();})();
 </script>
+<!-- 12/26 처음 온 사람에게 '뭐 하는 곳'인지 한 번만 (QA: 첫 화면에서 안 보임, 사장님 "손봐줘") -->
+<style>#intro{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));max-width:420px;margin:0 auto;z-index:40;background:#fff;color:#1B1A33;border-radius:18px;padding:16px 16px 14px;box-shadow:0 10px 30px rgba(0,0,0,.45);text-align:center}
+#intro b{display:block;font-size:18px;font-weight:900;line-height:1.35;word-break:keep-all}#intro p{margin:6px 0 12px;font-size:14px;font-weight:600;line-height:1.5;word-break:keep-all}
+#intro button{width:100%;border:0;border-radius:99px;background:#D92B57;color:#fff;font:inherit;font-size:15px;font-weight:800;padding:12px;cursor:pointer}</style>
+<script>(function(){
+  try{if(localStorage.getItem("ttd_intro")||localStorage.getItem("ddeum_sfseen"))return}catch(e){return}
+  if(location.search||(location.hash&&location.hash!=="#t=sf"))return;
+  const d=document.createElement("div");d.id="intro";d.setAttribute("role","dialog");d.setAttribute("aria-label","뚜둥 소개");
+  d.innerHTML="<b>요즘 뜨는 말·유행,<br>영상으로 3초 만에</b><p>위로 넘기면 다음 영상,<br>모르는 말은 '이게 뭔 뜻?'을 누르세요.</p><button type='button'>바로 넘겨보기</button>";
+  const close=()=>{d.remove();removeEventListener("touchmove",close);removeEventListener("wheel",close);try{localStorage.setItem("ttd_intro","1")}catch(e){}};
+  d.querySelector("button").onclick=close;
+  addEventListener("touchmove",close,{passive:true});addEventListener("wheel",close,{passive:true});
+  document.body.appendChild(d);
+})();</script>
 </body>
 </html>
