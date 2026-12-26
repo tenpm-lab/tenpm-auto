@@ -582,8 +582,8 @@ async function readItems(text, files) {
 }
 
 /* ---------- 보내기 ---------- */
-// 공유하기 버튼 앞 아이콘 (노란 동그라미 안 공유 모양)
-const SHARE = '<svg class="shr" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FFD43B"/><path d="M8.6 12l6.6-3.9M8.6 12l6.6 3.9" stroke="#1B2440" stroke-width="1.7" fill="none"/><g fill="#1B2440"><circle cx="8" cy="12" r="2.5"/><circle cx="16" cy="7.6" r="2.5"/><circle cx="16" cy="16.4" r="2.5"/></g></svg>';
+// 공유하기 버튼 앞 아이콘: 카카오가 공유 버튼용으로 내주는 공식 카톡 아이콘
+const SHARE = '<img class="shr" src="https://developers.kakao.com/assets/img/about/logos/kakaotalksharing/kakaotalk_sharing_btn_medium.png" alt="">';
 // 카카오 JavaScript 키: 웹페이지에 드러내고 쓰는 키(등록한 도메인에서만 동작). 다른 카카오 키는 넣지 않기.
 const KAKAO_JS = '815edbc210ff41536380126c373905a7';
 function kakao(kind, text, url, r) {
