@@ -258,7 +258,7 @@
   {
    "kw": "셀틱 대 머더웰",
    "first": "00:46",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -274,7 +274,7 @@
   {
    "kw": "임종훈",
    "first": "01:16",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -302,7 +302,7 @@
   {
    "kw": "군함",
    "first": "01:46",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -332,7 +332,7 @@
   {
    "kw": "웨스트 햄 대 노리치 시티",
    "first": "02:01",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -354,7 +354,7 @@
   {
    "kw": "기사",
    "first": "02:16",
-   "last": "02:31",
+   "last": "02:46",
    "best": 1,
    "news": [
     {
@@ -378,38 +378,37 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "헐 시티 대 리버풀",
+   "first": "02:46",
+   "last": "02:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
+     "u": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
+    },
+    {
+     "t": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=315160",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0IaMxjvnqkA-JTBM0wkZSQyAGQT6Ej1Qsn8BmH6z-dabFsImP8meit11wgg"
+    },
+    {
+     "t": "‘초비상’ 리버풀, 박싱데이 앞두고 수비진 전멸? ‘판다이크 복귀 불투명+독감 증세 4명’",
+     "u": "https://www.footballist.co.kr/news/articleView.html?idxno=218226",
+     "s": "풋볼리스트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRANNqlqgbY5iV2jP1Q1x1aFXY-y6kHI1PtbihBHm7oWyjUSy2wQQ--ORX1o"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "말자쇼": {
-   "why": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 처음으로 방송된대요.",
-   "topic": "KBS 다큐 팬덤 첫 방송",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "television documentary broadcast"
-   },
-   "img": "https://cdn.gukjenews.com/news/photo/202612/3789000_3977209_3437.png",
-   "imgs": "국제뉴스",
-   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3789000",
-   "story": "KBS 특별기획 4부작 다큐멘터리 팬덤이 오늘 첫 방송돼요. 성시경이 프리젠터로 참여해 팬 문화 30년 역사를 조명해요. 이번 방송으로 말자쇼는 결방돼요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4144/5024431256_facb210de4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/453a05dc-9ea9-4dd3-91c1-e8576a1d80c4/thumb/?format=json",
-    "by": "Roman Harak",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/51812388@N02/5024431256"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS1DrC9DlhaXO378ILBY-xylkqV9vxOVEwnf1ATyJaotLhg03e_cR1s_Jo99H0"
-  },
   "홍원식": {
    "why": "횡령과 배임 혐의로 2심에서 징역 5년을 선고받고 법정구속되었대요.",
    "topic": "홍원식 남양유업 전 회장 법정구속",
@@ -17817,66 +17816,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8KyrWpY7N_ZfA55-RxQRXhuyK5bMn4QPOOX4T1PB0labl1igM66D3cXemhBU"
   },
-  "기사": {
-   "why": "울산 중구가 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상을 받았대요.",
-   "topic": "지방재정대상 장관상 수상",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "award ceremony trophy"
-   },
-   "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076162_653631_4959.jpg",
-   "imgs": "경상일보",
-   "imgu": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076162",
-   "story": "울산 중구가 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상을 받았대요. 미정산 징수촉탁 수수료를 찾아내 세입을 확보한 사례를 발표해 주목을 받았어요. 이번 수상으로 중구는 특별교부세 1억 원을 확보했다고 해요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW6JfEs41_DH0LONfOVzJaKEnRQRm26wB9IAgv1nprvp4DM7ka2sDVMQbNn3o"
-  },
-  "군함": {
-   "why": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요.",
-   "topic": "미 군함 쿠바 앞바다 접근",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "us navy warship"
-   },
-   "img": "https://ichef.bbci.co.uk/news/1200/branded_korean/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-   "imgs": "BBC",
-   "imgu": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
-   "story": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요. 트럼프 미국 대통령의 군사 행동 위협과 경제 제재로 양국 간 긴장이 최고조에 달했어요. 쿠바는 100만 민병대와 300기 드론으로 맞서려 하며, 트럼프 대통령이 쿠바를 공격할지 관심이 집중되고 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/52234828345_472e347d07_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0bf253c9-82b5-4095-a1cd-92a38243754c/thumb/?format=json",
-    "by": "MUSTAD MARINE",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/136938983@N07/52234828345"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
-  },
   "박주민": {
    "why": "조희대 탄핵이 각하되거나 기각될 일이 없다고 밝혔대요.",
    "topic": "박주민 조희대 탄핵 발언",
@@ -17935,34 +17874,36 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTntqHhjB2bm2N2Um4Jlns-ZG0xPIAfFH_R_4-IF3Om1NfHmp1slhSrxBRuAtc"
   },
-  "임종훈": {
-   "why": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했대요.",
-   "topic": "임종훈 탁구 4강 진출",
+  "군함": {
+   "why": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요.",
+   "topic": "미 군함 쿠바 앞바다 접근",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "table tennis match"
+    "q": "us navy warship"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269280.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-   "story": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했어요. 혼합복식 세계 1위인 두 사람은 대회 2연패를 향해 순항하고 있어요. 오는 27일 결승 진출을 다툴 예정이에요.",
+   "img": "https://ichef.bbci.co.uk/news/1200/branded_korean/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "imgs": "BBC",
+   "imgu": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+   "story": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요. 트럼프 미국 대통령의 군사 행동 위협과 경제 제재로 양국 간 긴장이 최고조에 달했어요. 쿠바는 100만 민병대와 300기 드론으로 맞서려 하며, 트럼프 대통령이 쿠바를 공격할지 관심이 집중되고 있어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDQ2MTU2MjYtaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/164c4ad3-6ad6-43b9-8f19-24a369ca4b7e/thumb/?format=json",
-    "by": "thewhitehouse",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/8708672/photo-image-public-domain-person-white"
+    "u": "https://live.staticflickr.com/65535/52234828345_472e347d07_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0bf253c9-82b5-4095-a1cd-92a38243754c/thumb/?format=json",
+    "by": "MUSTAD MARINE",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/136938983@N07/52234828345"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
   },
   "웨스트 햄 대 노리치 시티": {
    "why": "챔피언십 실시간 무료 생중계를 볼 수 있대요.",
@@ -17992,6 +17933,93 @@
     "src": "https://www.flickr.com/photos/35811712@N07/7388204652"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbanOkI1ls56St2nH8BsIQ5_Z2QUkiwvQeA8FCWJ3qpXnE1i4WQYfcOdDFO7w"
+  },
+  "기사": {
+   "why": "울산 중구가 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상을 받았대요.",
+   "topic": "지방재정대상 장관상 수상",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "award ceremony trophy"
+   },
+   "img": "https://cdn.ksilbo.co.kr/news/photo/202612/1076162_653631_4959.jpg",
+   "imgs": "경상일보",
+   "imgu": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076162",
+   "story": "울산 중구가 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상을 받았대요. 미정산 징수촉탁 수수료를 찾아내 세입을 확보한 사례를 발표해 주목을 받았어요. 이번 수상으로 중구는 특별교부세 1억 원을 확보했다고 해요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW6JfEs41_DH0LONfOVzJaKEnRQRm26wB9IAgv1nprvp4DM7ka2sDVMQbNn3o"
+  },
+  "헐 시티 대 리버풀": {
+   "why": "버질 반 다이크가 헐 시티전 출전이 불투명한 상황이래요.",
+   "topic": "리버풀 반 다이크 부상",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium floodlights"
+   },
+   "img": "https://www.sportschosun.com/article/html/2026/12/24/2026122401001426300106141_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+   "story": "리버풀이 헐 시티와의 경기를 앞두고 선수단 운영에 비상이 걸렸대요. 버질 반 다이크가 부상으로 출전이 불투명하고 질병 증세가 있는 선수들도 발생했기 때문이에요. 27일 헐시티전 결과에 관심이 모이고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4020/4508238161_fca3b1b3ce_b.jpg",
+    "s": "https://api.openverse.org/v1/images/254610e2-dd08-4ef4-9b44-d401eedbde44/thumb/?format=json",
+    "by": "warrenski",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/50811886@N00/4508238161"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
+  },
+  "임종훈": {
+   "why": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했대요.",
+   "topic": "임종훈 탁구 4강 진출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "table tennis match"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269280.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
+   "story": "임종훈과 신유빈 조가 탁구 종합선수권 4강에 진출했어요. 혼합복식 세계 1위인 두 사람은 대회 2연패를 향해 순항하고 있어요. 오는 27일 결승 진출을 다툴 예정이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDQ2MTU2MjYtaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/164c4ad3-6ad6-43b9-8f19-24a369ca4b7e/thumb/?format=json",
+    "by": "thewhitehouse",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/8708672/photo-image-public-domain-person-white"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
   }
  },
  "recent": [
@@ -28039,7 +28067,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9aHMom3g7KD6qQIfho3ekalXvlqBSUuG0F_P_Ma4OkU2Z1gQjVMQPfjiPLPs"
     }
    ],
-   "at": "2026-12-27 02:31",
+   "at": "2026-12-27 02:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28065,7 +28093,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "at": "2026-12-27 02:31",
+   "at": "2026-12-27 02:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28091,7 +28119,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIFw3uoNCr0fqt-zQHRjnRrGhDykIkOwGBB6XdTWUsrmDCaRg6O4exGzo2eks"
     }
    ],
-   "at": "2026-12-27 02:31",
+   "at": "2026-12-27 02:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28113,7 +28141,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb2rGLaFDXtMElKPrGGlKEnxRNTEXQGbXCoy98TK9LssCbGE0GPzJY7fFYeJU"
     }
    ],
-   "at": "2026-12-27 02:31",
+   "at": "2026-12-27 02:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28139,18 +28167,72 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSBCL80Hq7otqWN4ZZ-QZ3XQIECJOHLmnoph8gvh4wzhAHWX9C-14Kajn8q6Q"
     }
    ],
-   "at": "2026-12-27 02:31",
+   "at": "2026-12-27 02:46",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "헐 시티 대 리버풀",
+   "news": [
+    {
+     "t": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
+     "u": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
+    },
+    {
+     "t": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=315160",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0IaMxjvnqkA-JTBM0wkZSQyAGQT6Ej1Qsn8BmH6z-dabFsImP8meit11wgg"
+    },
+    {
+     "t": "‘초비상’ 리버풀, 박싱데이 앞두고 수비진 전멸? ‘판다이크 복귀 불투명+독감 증세 4명’",
+     "u": "https://www.footballist.co.kr/news/articleView.html?idxno=218226",
+     "s": "풋볼리스트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRANNqlqgbY5iV2jP1Q1x1aFXY-y6kHI1PtbihBHm7oWyjUSy2wQQ--ORX1o"
+    }
+   ],
+   "at": "2026-12-27 02:46",
+   "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 02:31",
+ "updated": "2026-12-27 02:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "헐 시티 대 리버풀",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
+     "u": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
+    },
+    {
+     "t": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
+     "u": "https://www.besteleven.com/news/articleView.html?idxno=315160",
+     "s": "베스트일레븐",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0IaMxjvnqkA-JTBM0wkZSQyAGQT6Ej1Qsn8BmH6z-dabFsImP8meit11wgg"
+    },
+    {
+     "t": "‘초비상’ 리버풀, 박싱데이 앞두고 수비진 전멸? ‘판다이크 복귀 불투명+독감 증세 4명’",
+     "u": "https://www.footballist.co.kr/news/articleView.html?idxno=218226",
+     "s": "풋볼리스트",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRANNqlqgbY5iV2jP1Q1x1aFXY-y6kHI1PtbihBHm7oWyjUSy2wQQ--ORX1o"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
   {
    "kw": "기사",
    "traffic": "500+",
@@ -28174,8 +28256,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSBCL80Hq7otqWN4ZZ-QZ3XQIECJOHLmnoph8gvh4wzhAHWX9C-14Kajn8q6Q"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28196,8 +28278,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb2rGLaFDXtMElKPrGGlKEnxRNTEXQGbXCoy98TK9LssCbGE0GPzJY7fFYeJU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28224,8 +28306,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIFw3uoNCr0fqt-zQHRjnRrGhDykIkOwGBB6XdTWUsrmDCaRg6O4exGzo2eks"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28254,8 +28336,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28270,14 +28352,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9aHMom3g7KD6qQIfho3ekalXvlqBSUuG0F_P_Ma4OkU2Z1gQjVMQPfjiPLPs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "박주민",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "국회, 조희대 업추비 등 의혹 정조준‥24개 항목 사실조회 신청",
@@ -28298,8 +28380,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqeDe3GUKQqAf7gBl2mF5Zuixcj0FN4dBHhYbE0lGswOJRLkbr3myJ10PtSlA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -28326,8 +28408,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZpJ8l08n1YxJS2nBZLljUZeYD3PNbfajkw1AGC7vX4OGykuIm0B2JFA9sL1o"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28352,8 +28434,8 @@
      "s": "iMBC 연예"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28382,40 +28464,12 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnIIZ_ygdZ0ZAiG31CgV4vkL0XhR-q1wk8IneYnarBI-1V8ANJBe2ZBIv_YWU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "입스위치 대 브렌트퍼드",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[오피셜] 3151억 쓰고도 10경기 무승→19위 추락하자…‘황희찬 은사’ 오닐 감독, 부임 반년 만에 전격 경질",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF-3151%E1%84%8B%E1%85%A5%E1%86%A8-%E1%84%8A%E1%85%B3%E1%84%80%E1%85%A9%E1%84%83%E1%85%A9-10%E1%84%80%E1%85%A7%E1%86%BC%E1%84%80%E1%85%B5-%E1%84%86%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E2%86%9219%E1%84%8B%E1%85%B1-%E1%84%8E%E1%85%AE%E1%84%85%E1%85%A1%E1%86%A8%E1%84%92%E1%85%A1%E1%84%8C%E1%85%A1--%E1%84%92%E1%85%AA%E1%86%BC%E1%84%92%E1%85%B4%E1%84%8E%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%B3%E1%86%AB%E1%84%89%E1%85%A1-%E1%84%8B%E1%85%A9%E1%84%82%E1%85%B5%E1%86%AF-%E1%84%80%E1%85%A1%E1%86%B7%E1%84%83%E1%85%A9%E1%86%A8-%E1%84%87%E1%85%AE%E1%84%8B%E1%85%B5%E1%86%B7-%E1%84%87%E1%85%A1%E1%86%AB%E1%84%82%E1%85%A7%E1%86%AB-%E1%84%86%E1%85%A1%E1%86%AB%E1%84%8B%E1%85%A6-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%80%E1%85%A7%E1%86%A8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%B5%E1%86%AF/blt13ef5b17513e5bed",
-     "s": "Goal.com",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgoP_kp39v0f-Tx2PzURh_giNCrUjDwQffUPDx0I-bt-_jfOR2C2faJSvKxdA"
-    },
-    {
-     "t": "‘20위’ 맨체스터 유나이티드서 경질되더니…19위 입스위치 복귀도 무산, 최종 감독 후보서 ‘제외’",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102837",
-     "s": "포포투",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdtgvvy8RcB8amNHfkZGl873RY77puix-J7RBazLEqWQ2I88DtKNOonusQaz4"
-    },
-    {
-     "t": "경기 프리뷰: 입스위치 타운 vs 브렌트포드, 12월 26일 22:00: 감독 교체가 팀의 운명을 바꿀 것 같지는 않다.",
-     "u": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-ipswich-town-vs-brentford-22h00-ngay-26-12-thay-tuong-kho-doi-van",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6pdf98xJBPg-LlwnR18uyKhps5t7kmzKvmhlqLN9XJUYhiYfdj_5NB2h9y4w"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
   }
  ]
 }
