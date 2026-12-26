@@ -277,6 +277,8 @@ const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
 // pick = true 면 '직접 고르기'까지 (홈에서 냉장고가 빈 화면). 개인정보 안내는 화면 맨 아래(FOOT)
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
+// 이미 홈 화면에서 연 경우엔 '홈 화면에 추가' 버튼을 숨긴다 (동작은 home.js)
+const homeBtn = () => !EMBED || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true ? '' : '<button class="appb" data-addhome>📲 홈 화면에 추가</button>';
 const importBox = () => `<div class="imp"><div class="imph"><h2>냉장고에 뭐 있어요?</h2><span class="sub">재료를 담으면 만들 수 있는 요리를 보여 드려요</span></div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', '📸', '영수증·사진으로 담기', true) : ''}${importTile('data-tab="fridge"', '🥕', '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
@@ -301,7 +303,7 @@ const V = {
       <div class="sec"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
       <div class="sec"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
     }
-    return `${logo}<div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
+    return `<div class="brand">${logo}${homeBtn()}</div><div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
   fridge() {
     const common = VOCAB.filter(n => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => f.n === n)).slice(0, 18);
