@@ -15,6 +15,16 @@ JSON 배열만 답해라: [{"n":"두부","q":"600g","date":""}]`;
 
 const replier = origin => (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Allow-Methods': 'POST' } });
 
+// 한국 요청이 홍콩 서버로 가면 구글이 "지원하지 않는 지역"이라며 거절한다.
+// 그래서 구글을 부르는 일만 미국에 자리 잡은 중계 객체가 한다.
+export class Relay {
+  constructor(state, env) { this.env = env; }
+  fetch(req) {
+    const m = new URL(req.url).pathname.slice(1);
+    return fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': this.env.GEMINI_KEY }, body: req.body });
+  }
+}
+
 export default {
   async fetch(req, env) {
     const from = req.headers.get('Origin'), ok = ORIGINS.includes(from), reply = replier(ok ? from : ORIGINS[0]);
@@ -36,7 +46,8 @@ export default {
     let limited = false; const why = [];
     // 실패하면 다른 모델로 바꿔 시도하되, 사진 한 번에 3번까지만 (무료 한도 아끼기)
     for (const m of MODELS.slice(0, 3)) {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY }, body });
+      const relay = env.RELAY.get(env.RELAY.idFromName('us-1'), { locationHint: 'wnam' });
+      const r = await relay.fetch(`https://relay/${m}`, { method: 'POST', body });
       if (!r.ok) { limited ||= r.status === 429; let msg = ''; try { msg = (await r.json()).error.message.slice(0, 80); } catch (e) {} why.push(`${r.status} ${req.cf?.colo || ''} ${msg}`); await new Promise(f => setTimeout(f, 800)); continue; }
       try {
         const items = JSON.parse((await r.json()).candidates[0].content.parts[0].text);
