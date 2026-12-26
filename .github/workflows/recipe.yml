@@ -13,6 +13,10 @@ on:
         description: "제미나이 영상 보기 최대 분 (기본 100)"
         required: false
         default: ""
+      days:
+        description: "며칠 지난 유튜브 수치를 다시 받을지 (기본 20)"
+        required: false
+        default: ""
 permissions:
   contents: write
 
@@ -29,6 +33,12 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: 유튜브 수치 다시 받기 (30일 규칙)
+        continue-on-error: true
+        run: python recipe/refresh.py
+        env:
+          RECIPE_YOUTUBE_KEY: ${{ secrets.RECIPE_YOUTUBE_KEY }}
+          REFRESH_DAYS: ${{ inputs.days || '20' }}
       - name: 레시피 모으기
         run: python recipe/collect.py
         env:
