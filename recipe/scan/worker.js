@@ -1,6 +1,6 @@
 // 끼니픽 사진 읽기 서버 (Cloudflare Workers). 캡처·영수증 사진에서 식재료만 읽어 돌려준다.
 // 열쇠(GEMINI_KEY)는 Cloudflare 비밀값. 사진은 저장하지 않고 기록도 남기지 않는다.
-const ORIGIN = 'https://tenpm-lab.github.io';
+const ORIGINS = ['https://bappansa.com', 'https://www.bappansa.com', 'https://tenpm-lab.github.io'];
 const MODELS = ['gemini-flash-lite-latest', 'gemini-flash-latest', 'gemini-3.5-flash-lite', 'gemini-3.1-flash-lite'];
 const rule = (vocab, today) => `한국 사용자의 장보기 기록 사진에서 "요리에 쓰는 식재료"만 뽑아라.
 - 생활용품·음료수·과자·아이스크림·영양제·반려동물 용품은 제외. 이름·주소·전화번호·카드·주문번호는 절대 옮기지 마라.
@@ -12,12 +12,13 @@ const rule = (vocab, today) => `한국 사용자의 장보기 기록 사진에�
 - 여러 장이면 겹치는 부분의 같은 상품은 한 번만.
 JSON 배열만 답해라: [{"n":"두부","q":"600g","date":""}]`;
 
-const reply = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': ORIGIN, 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Allow-Methods': 'POST' } });
+const replier = origin => (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': origin, 'Access-Control-Allow-Headers': 'Content-Type', 'Access-Control-Allow-Methods': 'POST' } });
 
 export default {
   async fetch(req, env) {
+    const from = req.headers.get('Origin'), ok = ORIGINS.includes(from), reply = replier(ok ? from : ORIGINS[0]);
     if (req.method === 'OPTIONS') return reply({});
-    if (req.method !== 'POST' || req.headers.get('Origin') !== ORIGIN) return reply({ error: 'no' }, 403);
+    if (req.method !== 'POST' || !ok) return reply({ error: 'no' }, 403);
     const text = await req.text();
     if (text.length > 4e6) return reply({ error: 'big' }, 413);
     let images, vocab;
