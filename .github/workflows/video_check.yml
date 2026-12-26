@@ -2,7 +2,7 @@ name: 영상·내용 점검
 
 on:
   schedule:
-    - cron: "47 22 * * *"   # 매일 07:47 (한국)
+    - cron: "5 8 * * *"   # 매일 17:05 (한국) — 유튜브·제미나이 하루 한도가 새로 찬 직후
   workflow_dispatch:
 
 permissions:
