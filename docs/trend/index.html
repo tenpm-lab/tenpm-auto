@@ -906,10 +906,12 @@ function knSend(it,c,pk,k,pa,a){knSet("ddeum_kn_"+it.id,k);KNV[it.id]=1;
     if(r.ok&&Array.isArray(r.c)&&knGet("ddeum_kn_"+it.id)===k){KNC[it.id]=r.c;drawKn(it,r.c)}}catch(e){}});}
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch(e){const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand("copy")}catch(_){}a.remove();return ok}}
 async function share(text,url){
+  cnt("share/link","공유 누름");
   if(navigator.share){try{await navigator.share({text,url});return}catch(e){if(e.name==="AbortError")return}}
   if(await copy(text+"\n"+url))toast("복사했어요. 붙여넣기 하세요");
 }
 // 12/10 실검마다 '○○ 왜 실검?' 페이지 (trend_log.py slug 와 같은 규칙)
+function cnt(p,t){try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:t,event:true})}catch(e){}}
 function SURL(kw){if(!LIVE||!LIVE.date||!W(kw).why||!(LIVE.day||[]).some(d=>d.kw===kw))return "";return location.origin+location.pathname.replace(/index\.html$/,"")+"s/"+encodeURIComponent(LIVE.date+"-"+kw.replace(/[^0-9A-Za-z가-힣]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40))+".html"}
 let LK="";function shareLive(){share((W(LK).topic||LK)+", 왜 실검? 👀",SURL(LK))}
 function shareItem(id){const it=D.find(i=>i.id===id);share(`이거 알아? 👀`,location.origin+location.pathname.replace(/index\.html$/,"")+"w/"+id+".html")}
@@ -989,7 +991,7 @@ function dailyRes(){
   <p class="txt">🔥 ${st.n}일 연속 풀었어요. 내일 새 문제가 나와요.</p>
   <div class="dw">${words.map((w,i)=>`<div class="dwr"><b>${(done.g||"")[i]==="1"?"🟩":"🟥"} ${esc(kn(w.name))}</b><span>${esc(nb(w.one))}</span></div>`).join("")}</div>
   <div class="acts" style="justify-content:center"><button class="b1" id="dsh">결과 보내기</button><button class="b2" onclick="quiz()">10문제 더 풀기</button></div>${APP()?"":`<button class="b2 homeb" onclick="addHome()">📲 홈 화면에 뚜둥 추가하고 내일도 풀기</button>`}</div>`);
-  $("#dsh").onclick=async()=>{const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?d";
+  $("#dsh").onclick=async()=>{cnt("share/quiz","테스트 결과 공유");const u=location.origin+location.pathname.replace(/index\.html$/,"")+"?d";
     const t=`뚜둥 요즘력 테스트 ${md} ${done.sc}/5\n${grid} 🔥${st.n}일\n\n${u}`;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
     if(await copy(t))toast("결과를 복사했어요. 단톡방에 붙여넣기!")};

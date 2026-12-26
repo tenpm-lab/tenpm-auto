@@ -70,7 +70,7 @@ def kw_page(d, r, others):
     ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": title, "datePublished": d,
                      "description": desc, "mainEntityOfPage": url, "publisher": {"@type": "Organization", "name": SITE}}, ensure_ascii=False)
     oth = "".join(f'<li><a href="{quote(slug(d, o["kw"]))}.html"><b>{e(o.get("topic") or o["kw"])}</b><small>{e(o.get("why", ""))}</small></a></li>' for o in others[:8])
-    return head(title, desc, url).replace("</head>", f'<meta property="og:title" content="{e(name)}, 왜 실검?"><meta property="og:description" content="{e(r.get("why", ""))}"><meta property="og:image" content="{BASE}og/site.jpg"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script></head>', 1) + f"""<article>
+    return head(title, desc, url).replace("</head>", f'<meta name="robots" content="noindex,follow"><meta property="og:title" content="{e(name)}, 왜 실검?"><meta property="og:description" content="{e(r.get("why", ""))}"><meta property="og:image" content="{BASE}og/site.jpg"><meta property="og:url" content="{url}"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{ld}</script></head>', 1) + f"""<article>
 <div class="meta">{kday(d)} 실검 · {e(r.get("sec") or "사회")} · 최고 {r["best"]}위 · {tm}</div>
 <h1><span>{e(name)}, 왜 실검?</span></h1>
 <p class="sum" style="font-size:18px;font-weight:800;color:var(--ink)">{e(r.get("why", ""))}</p>
@@ -223,9 +223,7 @@ def log_urls(dates=None):
     from urllib.parse import quote
     out = [(f"{BASE}log/", dates[-1])] if dates else []
     out += [(f"{BASE}log/{d}.html", d) for d in dates]
-    for d in dates:  # 12/10 실검별 페이지도 검색에 걸리게
-        rows = json.load(open(os.path.join(LOG, f"{d}.json"), encoding="utf-8"))["rows"]
-        out += [(f"{BASE}s/{quote(slug(d, r['kw']))}.html", d) for r in rows if has_page(r)]
+    # 12/26: 실검별 s/ 페이지는 내용이 얇아 검색에서 뺌(noindex, sitemap 제외). 페이지는 그대로 열림
     return out
 
 
