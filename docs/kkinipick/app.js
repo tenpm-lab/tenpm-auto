@@ -592,15 +592,18 @@ function kakao(kind, text, url, r) {
   try {
     if (!K.isInitialized()) K.init(KAKAO_JS);
     const u = url || location.origin + location.pathname, link = { mobileWebUrl: u, webUrl: u };
-    K.Share.sendDefault(url ? { objectType: 'feed', content: { title: text, description: '밥판사가 판결해 드려요', imageUrl: kind === 'r' ? `https://i.ytimg.com/vi/${r.id}/hqdefault.jpg` : 'https://bappansa.com/og.jpg?v=2', link }, buttons: [{ title: kind === 'r' ? '레시피 보기' : '레시피 고르기', link }] }
+    // 그림 크기를 알려줘야 카톡이 안 자른다. 유튜브 썸네일(4:3)은 16:9 로 잘라 위아래 검은 띠를 없앰
+    const img = kind === 'r' ? { imageUrl: `https://i.ytimg.com/vi/${r.id}/hqdefault.jpg`, imageWidth: 800, imageHeight: 450 }
+      : { imageUrl: 'https://bappansa.com/share.jpg', imageWidth: 800, imageHeight: 800 };
+    K.Share.sendDefault(url ? { objectType: 'feed', content: { title: text, description: kind === 'r' ? tidy(r.title) : '이의 있으면 눌러서 항소하세요 ⚖️', ...img, link }, buttons: [{ title: kind === 'r' ? '레시피 보기' : '레시피 고르기', link }] }
       : { objectType: 'text', text, link, buttonTitle: '밥판사 열기' });
     return true;
   } catch { return false; }
 }
 async function share(kind) {
   const base = location.origin + location.pathname, r = byId[cur.arg];
-  const [text, url] = kind === 'r' ? [`오늘 이거 어때? ${r.dish} (${tidy(r.title)})`, `${base}?r=${encodeURIComponent(r.id)}`]
-    : kind === 'd' ? [`오늘 ${cur.arg} 어때?`, `${base}?d=${encodeURIComponent(cur.arg)}`] : [`장보기 목록\n- ${S.buy.join('\n- ')}`, ''];
+  const [text, url] = kind === 'r' ? [`땅땅땅! 오늘은 ${r.dish} 🍚`, `${base}?r=${encodeURIComponent(r.id)}`]
+    : kind === 'd' ? [`땅땅땅! 오늘은 ${cur.arg} 🍚`, `${base}?d=${encodeURIComponent(cur.arg)}`] : [`장보기 목록\n- ${S.buy.join('\n- ')}`, ''];
   if (kakao(kind, text, url, r)) return;   // 기본은 카톡, 안 될 때만 폰의 공유 목록
   try {
     if (navigator.share) await navigator.share(url ? { text, url } : { text });

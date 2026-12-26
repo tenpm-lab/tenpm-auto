@@ -14,10 +14,18 @@ og=f'''<body style="margin:0;width:1200px;height:630px;background:{YEL};position
 <div style="font-weight:700;font-size:40px;color:{RED}">오늘 뭐 먹지?</div>
 <div style="font:900 170px 'Noto Serif CJK KR';color:{NAVY};letter-spacing:-8px;line-height:1.3">밥판사</div>
 <div style="display:inline-block;background:{RED};color:#fff;font-weight:900;font-size:40px;border-radius:99px;padding:14px 40px;margin-top:10px">땅땅땅! 정해 드립니다</div></div></body>'''
+# 카톡 공유용 정사각형 그림 (가로 그림은 카톡이 양옆을 자름)
+sq=f'''<body style="margin:0;width:800px;height:800px;background:{YEL};overflow:hidden;font-family:'Noto Sans CJK KR';text-align:center">
+<div style="font-weight:900;font-size:46px;color:{RED};padding-top:30px">오늘 뭐 먹지?</div>
+<div style="font:900 150px 'Noto Serif CJK KR';color:{NAVY};letter-spacing:-6px;line-height:1.25">밥판사</div>
+{JUDGE.replace('class="judge"','width="420" height="402" style="display:block;margin:0 auto"')}
+<div style="display:inline-block;background:{RED};color:#fff;font-weight:900;font-size:40px;border-radius:99px;padding:6px 44px;margin-top:2px">땅땅땅! 정해 드립니다</div></body>'''
 open('docs/kkinipick/judge.js','w',encoding='utf-8').write('// recipe/brand/make_art.py 가 만드는 파일. 캐릭터는 거기서 고친다\nconst JUDGE = '+json.dumps(JUDGE,ensure_ascii=False)+';\n')
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome'); g=b.new_page()
     for name,size,rx in (('icon',512,112),('touch',180,0)):
         g.set_viewport_size({'width':size,'height':size}); g.set_content('<body style="margin:0">'+icon(size,rx)); g.screenshot(path=f'docs/kkinipick/{name}.png',omit_background=True)
     g.set_viewport_size({'width':1200,'height':630}); g.set_content(og); g.wait_for_timeout(300)
-    g.screenshot(path='docs/kkinipick/og.jpg',type='jpeg',quality=92); b.close()
+    g.screenshot(path='docs/kkinipick/og.jpg',type='jpeg',quality=92)
+    g.set_viewport_size({'width':800,'height':800}); g.set_content(sq); g.wait_for_timeout(300)
+    g.screenshot(path='docs/kkinipick/share.jpg',type='jpeg',quality=92); b.close()
