@@ -263,7 +263,7 @@ addEventListener('popstate', e => {
   if (ck) { stopCook(); history.pushState(entry(depth() + 1, scrollY), ''); return; }
   if (DISH.length) show(e.state || { v: 'home' });
 });
-const logo = `<button class="logo" data-tab="home" aria-label="밥판사 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
+const logo = `<button class="logo" data-tab="home" aria-label="밥판사 홈으로"><img src="icon.png?v=2" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
@@ -370,9 +370,8 @@ function toast(t, undo) {
 
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
 let sp = null;
-// 판사봉(망치+받침). 룰렛·첫 화면에서 씀
-const GAVEL = '<svg class="gavel" viewBox="0 0 120 120" aria-hidden="true"><g class="hammer"><rect x="50" y="52" width="62" height="11" rx="5.5" transform="rotate(38 50 57)" fill="#B9822F"/><g transform="rotate(38 46 44)"><rect x="30" y="16" width="32" height="56" rx="7" fill="#D9A447"/><rect x="26" y="20" width="40" height="9" rx="4" fill="#A9731F"/><rect x="26" y="59" width="40" height="9" rx="4" fill="#A9731F"/></g></g><rect x="12" y="98" width="62" height="12" rx="5" fill="#A9731F"/></svg>';
-const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><span class="ask">오늘 뭐 먹지?</span><b>메뉴 고민,<br>판결해 드립니다</b><span class="go">판결받기</span></span>${GAVEL}</button></div>`;
+// JUDGE(주먹밥 판사 그림)는 judge.js
+const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><span class="ask">오늘 뭐 먹지?</span><b>메뉴 고민,<br>판결해 드립니다</b><span class="go">판결받기</span></span>${JUDGE}</button></div>`;
 // 을/를
 const eul = w => { const c = w.charCodeAt(w.length - 1) - 0xAC00; return c >= 0 && c < 11172 && c % 28 ? '을' : '를'; };
 function spinList() {
@@ -452,9 +451,9 @@ function drawSpin(strip) {
   const chip = (on, attr, label) => `<button class="tab${on ? ' on' : ''}" ${attr}>${label}</button>`;
   const f = sp.hit, state = sp.state, n = spinList().length;
   const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
-    : state === 'ready' ? `<button class="reel dicebtn" data-again>${GAVEL}<strong>눌러서 판결받기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
-    : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">${GAVEL}</span></div>`
-    : `<div class="reel stop" aria-live="polite"><span class="doc">판결문</span>${photo(f.d.name, picked(f.d))}<p class="ruling">피고는 오늘<br><strong>${esc(f.d.name)}</strong>${eul(f.d.name)} 먹는다.</p><p class="reason">${!S.fridge.length ? '이유: 요즘 많이 찾는 메뉴임이 인정된다.' : f.m.length ? '' : '이유: 냉장고에 필요한 재료가 모두 있다.'}</p>${S.fridge.length && f.m.length ? missText(f.m) : ''}<span class="seal" aria-hidden="true">밥판사<br>확정</span><span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#D3321F', '#D9A447', '#1B2440', '#2E7D5B'][i % 4]}"></i>`).join('')}</span></div>`;
+    : state === 'ready' ? `<button class="reel dicebtn" data-again>${JUDGE}<strong>눌러서 판결받기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
+    : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">${JUDGE}</span></div>`
+    : `<div class="reel stop" aria-live="polite"><span class="doc">판결문</span>${JUDGE}${photo(f.d.name, picked(f.d))}<p class="ruling">피고는 오늘<br><strong>${esc(f.d.name)}</strong>${eul(f.d.name)} 먹는다.</p><p class="reason">${!S.fridge.length ? '이유: 요즘 많이 찾는 메뉴임이 인정된다.' : f.m.length ? '' : '이유: 냉장고에 필요한 재료가 모두 있다.'}</p>${S.fridge.length && f.m.length ? missText(f.m) : ''}<span class="seal" aria-hidden="true">밥판사<br>확정</span><span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#D3321F', '#D9A447', '#1B2440', '#2E7D5B'][i % 4]}"></i>`).join('')}</span></div>`;
   $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결"><div class="sh mid"><h2 class="serif">오늘의 판결</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
   <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
   <div class="tabs">${['전체', ...KINDS.filter(k => k !== '반찬')].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
