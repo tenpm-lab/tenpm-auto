@@ -1,5 +1,5 @@
 'use strict';
-const NAME = '끼니픽'; // 임시 이름. 바꿀 때 여기와 index.html 의 <title>
+const NAME = '밥판사'; // 12/26 확정. 바꿀 때 여기와 index.html 의 <title>
 const $ = s => document.querySelector(s);
 const EMBED = !window.claude;
 const SCAN_URL = 'https://kkinipick-scan.kkinipick.workers.dev';   // 사진 읽기 서버(recipe/scan) 주소. 비어 있으면 사진 올리기를 숨긴다
@@ -263,7 +263,7 @@ addEventListener('popstate', e => {
   if (ck) { stopCook(); history.pushState(entry(depth() + 1, scrollY), ''); return; }
   if (DISH.length) show(e.state || { v: 'home' });
 });
-const logo = `<button class="logo" data-tab="home" aria-label="끼니픽 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
+const logo = `<button class="logo" data-tab="home" aria-label="밥판사 홈으로"><img src="icon.png" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
 const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
@@ -370,7 +370,7 @@ function toast(t, undo) {
 
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
 let sp = null;
-const spinBanner = () => `<div class="sec"><button class="spinbn" data-spin><span class="die" aria-hidden="true">🎲</span><span class="grow"><b>메뉴 룰렛</b><small>고민 끝! 딱 하나 골라 드려요</small></span><span class="go">돌리기</span></button></div>`;
+const spinBanner = () => `<div class="sec"><button class="spinbn" data-spin><span class="die" aria-hidden="true">🎲</span><span class="grow"><b>오늘의 판결</b><small>메뉴 고민, 밥판사가 정해 드려요</small></span><span class="go">돌리기</span></button></div>`;
 function spinList() {
   let list = S.fridge.length ? fits().filter(f => f.m.length <= (sp.pool === 'now' ? 0 : 2)) : [];
   if (sp.pool === 'all' || !S.fridge.length) list = DISH.filter(d => isMain(d.name)).sort((a, b) => b.pop - a.pop).slice(0, 150).map(fit);
@@ -450,12 +450,12 @@ function drawSpin(strip) {
   const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
     : state === 'ready' ? `<button class="reel dicebtn" data-again><span class="dice" aria-hidden="true">🎲</span><strong>눌러서 돌리기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
     : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">🎲</span></div>`
-    : `<div class="reel stop" aria-live="polite"><span class="sub">🎉 오늘은 이거!</span>${photo(f.d.name, picked(f.d))}<strong>${esc(f.d.name)}</strong>${missText(f.m)}<span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#E0452B', '#F0A52F', '#24704F', '#3B7DD8'][i % 4]}"></i>`).join('')}</span></div>`;
+    : `<div class="reel stop" aria-live="polite"><span class="sub">🔨 땅땅땅! 판결 났어요</span>${photo(f.d.name, picked(f.d))}<strong>${esc(f.d.name)}</strong>${missText(f.m)}<span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#E0452B', '#F0A52F', '#24704F', '#3B7DD8'][i % 4]}"></i>`).join('')}</span></div>`;
   $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="메뉴 룰렛"><div class="sh mid"><h2>🎲 오늘 메뉴 룰렛</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
   <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
   <div class="tabs">${['전체', ...KINDS.filter(k => k !== '반찬')].map(k => chip(sp.cat === k, `data-scat="${k}"`, k)).join('')}</div>
   ${stage}
-  ${state === 'done' ? `<div class="two"><button class="line" data-again>다시 돌리기</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '돌리기!'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
+  ${state === 'done' ? `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '돌리기!'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */

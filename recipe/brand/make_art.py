@@ -7,7 +7,7 @@ mark='''<g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="24">
 def icon(r): return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512"><rect width="512" height="512" rx="{r}" fill="#C93A21"/>{mark}</svg>'
 og=f'''<body style="margin:0;width:1200px;height:630px;background:#FBF6EE;display:flex;align-items:center;justify-content:center;gap:64px;font-family:'Noto Sans CJK KR'">
 <div style="width:340px;height:340px">{icon(112).replace('width="512" height="512">','width="340" height="340">',1)}</div>
-<div><div style="font-size:150px;font-weight:900;color:#C93A21;letter-spacing:-5px;line-height:1.15">끼니픽</div>
+<div><div style="font-size:150px;font-weight:900;color:#C93A21;letter-spacing:-5px;line-height:1.15">밥판사</div>
 <div style="font-size:52px;font-weight:700;color:#1E1E1E">오늘 뭐 먹지?</div>
 <div style="font-size:34px;color:#5B5348;margin-top:10px">냉장고 재료로 되는 요리 찾기</div></div></body>'''
 with sync_playwright() as p:
