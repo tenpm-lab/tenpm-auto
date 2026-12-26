@@ -16,7 +16,7 @@ ROOT = Path(__file__).parent / "docs" / "trend"
 DATA, SHORTS, REL, LIVE, LREL = (ROOT / "data.json", ROOT / "shorts.json", ROOT / "rel.json",
                                  ROOT / "live.json", ROOT / "lrel.json")
 RELN = int(os.environ.get("RELN", "10"))         # 한 번에 찾는 말 수(15분마다 4개 = 400점). 하루 총량은 아래 장부(CAP)로 막음
-LIVE_DAY = 30                                   # 실검 영상 검색 하루 최대 30번 = 3,000점 (+ trend_words 800점 → 하루 8,800 / 10,000)
+LIVE_DAY = 40                                   # 실검 영상 검색 하루 최대 40번 = 4,000점 (12/26 다시 켬)
 # 12/15 사장님: 쇼츠에 '장례식 유행어'·'정향물 간'·'턱 짧은 얼굴' 같은 게 섞임 → 제목에 이런 말 있으면 뺌
 SH_BAN = re.compile(r"장례|사망|숨진|부고|빈소|간이|간 건강|질환|질병|암 |증상|병원|의사|한의사|약사|영양제|다이어트|살 빠|뱃살|"
                     r"턱|얼굴형|성형|피부|탈모|주식|코인|재테크|부동산|대출|정치|대통령|국회|민주당|국민의힘|국힘|개혁신당|김어준|이재명|윤석열|한동훈|이준석|정청래|장동혁|탄핵|여야|사고|사건|범죄|폭행|살해|속보|19금|노출|섹시|몸매")
@@ -309,7 +309,8 @@ def related():
     todo.sort(key=lambda i: (prio(i), top.get(i["id"], 999) if i["id"] in top else 0, not vis(i), hasv(i), i["id"] in rel and not wiped(i), order.get(i.get("status"), 4), -(int((i.get("seen") or "0").replace("-", "") or 0))))
     done = 0
     gave = []   # 끝 단계까지 찾아도 영상이 없는 말
-    reserve = 0   # 12/16 사장님 "실검은 약간 뒷전이니까 실검 영상 가져오지말고, 과거 영상까지 빨리" → 실검 몫 안 남김
+    # 12/26 실검 영상을 다시 켬 → 남은 실검 검색 몫은 남겨 둠. 한도 초기화(17시) 직전 3시간은 다 씀
+    reserve = 0 if 14 <= NOW.hour < 17 else max(0, LIVE_DAY - Q.get("live", 0)) * 100
     for it in todo[:RELN]:
         if Q.get("used", 0) + 100 > CAP - reserve:
             print("오늘 유튜브 한도 다 씀", Q)
@@ -406,14 +407,16 @@ def live_rel():
     keep_from = (NOW - timedelta(days=3)).strftime("%Y-%m-%d")
     lr = {k: v for k, v in lr.items() if v.get("at", "") >= keep_from}     # 사흘 지난 실검은 지움
     after = (NOW - timedelta(days=7)).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    for x in (lv.get("items") or [])[:10]:
+    for rank, x in enumerate((lv.get("items") or [])[:10]):
         kw = x.get("kw") or ""
-        if not kw or kw in lr or n >= LIVE_DAY or Q.get("used", 0) + 100 > CAP:
+        top3 = rank < 3
+        if not kw or (kw in lr and not (top3 and lr[kw].get("skip"))) or n >= LIVE_DAY or Q.get("used", 0) + 100 > CAP:
             continue
         w = why.get(kw) or {}
         if w.get("by") != "AI" and w.get("ai"):      # 사이트에서 빼는 검색어(검사 떨어진 것)는 안 찾음
             continue
-        if w.get("sec") not in ("연예", "스포츠", "IT", "생활"):   # 정치·사회·경제 실검은 영상이 뉴스 클립뿐 → 안 찾음(한도 아낌)
+        # 12/26 사장님 "1위인 것들에 영상이 없다" → TOP3 는 정치만 빼고 뉴스 영상이라도 찾음
+        if w.get("sec") not in ("연예", "스포츠", "IT", "생활") and (not top3 or w.get("sec") == "정치"):
             lr[kw] = {"at": today, "v": [], "skip": 1}
             continue
         q = kw
@@ -428,11 +431,11 @@ def live_rel():
         qsave(Q)
         ids = [(v.get("id") or {}).get("videoId") for v in r.get("items", [])]
         st = stats([i for i in ids if i]) if any(ids) else {}
-        keys = [norm(kw)]
+        keys = [norm(k) for k in kw.split() if len(norm(k)) >= 2] or [norm(kw)]   # 'sll 결승'처럼 띄어 쓴 검색어는 낱말이 다 있으면 맞음
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and not SH_BAN.search(v["t"])
                 and all(k in norm(v["t"]) for k in keys)]   # 제목에 검색어가 정말 있는 영상만
         good.sort(key=lambda v: v["n"], reverse=True)
-        lr[kw] = {"at": today, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s")} for v in good[:3]]}
+        lr[kw] = {"at": today, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:3]]}
     LREL.write_text(json.dumps(lr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"실검 영상 오늘 검색 {n}/{LIVE_DAY} · 영상 있는 실검 {sum(1 for k, v in lr.items() if k != '_n' and v.get('v'))}")
 
@@ -521,7 +524,7 @@ if __name__ == "__main__":
         daily_note()
         qsave(Q)
     if sys.argv[1:] == ["live"]:   # 15분마다: 새 실검 영상 → 남는 한도로 말 영상 몇 개
-        for f in (recheck, related, orient_fill, feed):   # 12/16 실검 영상(live_rel) 끔
+        for f in (recheck, live_rel, related, orient_fill, feed):   # 12/26 실검 영상 다시 켬
             try:
                 f()
             except Exception as e:

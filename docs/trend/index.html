@@ -817,7 +817,7 @@ let SHP=false;
 /* 12/11 사장님 "닫고나면 이전 주소가 아니라 현재주소 그대로야… 새로고침하면 닫기전 창이 나와" → 창 주소는 새 칸(push)에만, 닫으면 뒤로 가서 원래 주소 */
 function openS(h,url){try{sfStopAll()}catch(e){}lockBg();if(!$("#bg").classList.contains("on")&&!SHP){try{history.pushState({ddsh:1},"",url||location.href);SHP=true}catch(e){}}else if(url){try{history.replaceState(history.state,"",url)}catch(e){}}$("#sheet").innerHTML=h;$("#bg").classList.add("on");$("#sheet").scrollTop=0;const f=$("#sheet").querySelector("button,a");if(f)f.focus({preventScroll:true})}
 addEventListener("popstate",()=>{if(SHP){SHP=false;if($("#bg").classList.contains("on"))closeS(true)}});
-function closeS(pop){QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();setTimeout(()=>{try{sfResume()}catch(e){}},80);if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash&&!location.hash.startsWith("#t="))history.replaceState(null,"",location.pathname+location.search)}
+function closeS(pop){try{rvStop()}catch(e){}QOFF=true;clearTimeout(QT);$("#bg").classList.remove("on");unlockBg();setTimeout(()=>{try{sfResume()}catch(e){}},80);if(SHP&&pop!==true){SHP=false;history.back();return}if(location.hash&&!location.hash.startsWith("#t="))history.replaceState(null,"",location.pathname+location.search)}
 $("#bg").onclick=e=>{if(e.target.id==="bg")closeS()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeS()});
 // 문장마다 한 줄씩 (가독성)
@@ -849,6 +849,12 @@ async function loadRel(id){const box=$("#rv");if(!box)return;box.dataset.id=id;
   box.innerHTML=`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;box.hidden=false}
 let LREL=null;
 const RVH=r=>`<b>관련 영상</b><div class="rvs">${r.map(v=>`<a class="rvc" href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener"><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i></div><div class="tt">${esc(v.t)}</div><div class="cn">${esc(v.ch)} · ${VN(v.n)}회</div></a>`).join("")}</div>`;
+/* 12/26 관련 영상은 유튜브로 나가지 않고 창 안에서 바로 재생 */
+document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest(".rvs a.rvc");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;
+  const id=new URL(a.href).searchParams.get("v"),th=a.querySelector(".th");if(!id||!th)return;e.preventDefault();rvStop();
+  th.dataset.old=th.innerHTML;th.innerHTML=`<iframe src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe>`;
+  try{sfStopAll()}catch(x){}});
+function rvStop(){document.querySelectorAll(".rvc .th[data-old]").forEach(t=>{t.innerHTML=t.dataset.old;delete t.dataset.old})}
 async function getLRel(){if(!LREL){try{LREL=await (await fetch("lrel.json?v="+Date.now())).json()}catch(e){LREL={}}}return LREL}
 async function getRel(){if(!REL){try{REL=await (await fetch("rel.json?v="+Math.floor(Date.now()/36e5))).json()}catch(e){REL={}}}return REL}
 async function loadLRel(kw){const box=$("#lrv");if(!box)return;box.dataset.kw=kw;const r=((await getLRel())[kw]||{}).v||[];
