@@ -39,6 +39,7 @@ jobs:
           H=$(date -u +%H); M=$(date -u +%M)
           { [ "$H" = "22" ] || [ "$H" = "10" ]; } && [ "$M" -lt 15 ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.auto }}" != "1" ]; } || exit 0
           python trend_words.py
+          python tools/content_check.py trend || true   # 12/26 새로 넣은 말은 바로 원문 대조
           python trend_yt.py || true
         env:
           GEMINI_KEYS: ${{ secrets.GEMINI_KEYS }}
@@ -66,6 +67,7 @@ jobs:
           git config user.email "tenpm-bot@users.noreply.github.com"
           git add docs/trend/live.json docs/trend/log docs/trend/year docs/trend/s docs/trend/sitemap.xml
           git add stats/ttudung 2>/dev/null || true
+          git add stats/company/content.md 2>/dev/null || true
           git add docs/trend/data.json 2>/dev/null || true
           git add docs/trend/candidates.json 2>/dev/null || true
           git add docs/trend/shorts.json docs/trend/rel.json docs/trend/lrel.json docs/trend/ytq.json docs/trend/feed.json 2>/dev/null || true

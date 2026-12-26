@@ -174,6 +174,7 @@ PROMPT = """너는 레시피 정리 담당이야. 유튜브 요리 영상의 제
 - 재료마다 b: 1=집에 늘 있는 기본 양념(소금·후추·설탕·식용유·참기름·간장·다진마늘·물 등), 아니면 0.
 - steps: 설명란에 순서가 있으면 너의 말로 아주 짧게 3~7단계(한 단계 30자 이내, 원문 문장을 그대로 베끼지 마). 말투는 명료체 '~한다.'(예: '돼지고기를 중불에 3분 볶는다.'), '~해요·~하세요' 금지. 순서가 없으면 [].
 - 설명란에 재료가 3개 미만이면 ok:false.
+- 영상이 '요리:'에 적힌 요리가 아니면(예: 파스타인데 리조또, 나물인데 생채) ok:false.
 - servings(몇 인분), minutes(걸리는 시간)는 적혀 있을 때만 숫자, 없으면 null.
 - level: 재료 수·단계로 판단해 1(아주 쉬움)~3(손 많이 감).
 JSON 배열로만 답해: [{"vid":"영상 id","ok":true,"ing":[{"n":"재료","q":"양 또는 빈칸","r":1,"b":0}],"steps":["..."],"servings":null,"minutes":null,"level":1}]"""
@@ -354,7 +355,10 @@ def main():
             continue
         fails = 0
         keep = []
+        no = set(json.loads((ROOT / "menu_block.json").read_text(encoding="utf-8")).get(menu, [])) if (ROOT / "menu_block.json").exists() else set()
         for v in vids:
+            if v["id"] in no:
+                continue
             r = check(recs.get(v["id"]) or {}, v["_desc"]) if (recs.get(v["id"]) or {}).get("ok") else None
             if not r:
                 continue
