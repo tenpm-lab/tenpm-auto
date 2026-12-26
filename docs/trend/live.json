@@ -258,7 +258,7 @@
   {
    "kw": "셀틱 대 머더웰",
    "first": "00:46",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "임종훈",
    "first": "01:16",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
@@ -314,14 +314,14 @@
   {
    "kw": "군함",
    "first": "01:46",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
-     "t": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
-     "u": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
-     "s": "BBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+     "t": "주유엔 미 대사 \"쿠바 정권 고립돼‥존립 기반 붕괴\"",
+     "u": "https://imnews.imbc.com/news/2026/world/article/10003338_36925.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpGzP9MSRx5GtvJv7rRBJbKhVHeW_15SF1UzJkN6RAxAg74daDtLc2GrKR1h0"
     },
     {
      "t": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
@@ -344,7 +344,7 @@
   {
    "kw": "웨스트 햄 대 노리치 시티",
    "first": "02:01",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
@@ -366,7 +366,7 @@
   {
    "kw": "기사",
    "first": "02:16",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
@@ -394,7 +394,7 @@
   {
    "kw": "헐 시티 대 리버풀",
    "first": "02:46",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
@@ -422,7 +422,7 @@
   {
    "kw": "에버튼 대 선덜랜드 순위",
    "first": "03:16",
-   "last": "04:34",
+   "last": "04:46",
    "best": 1,
    "news": [
     {
@@ -450,7 +450,7 @@
   {
    "kw": "엄지성",
    "first": "03:16",
-   "last": "04:34",
+   "last": "04:46",
    "best": 2,
    "news": [
     {
@@ -17913,6 +17913,95 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTleh10wOWMJfrl7YUMzvLwjuVImwmg03jE4T0Ku72YtoR-w2GDLAXQrqs2xGo"
   },
+  "헐 시티 대 리버풀": {
+   "why": "버질 반 다이크가 헐 시티전 출전이 불투명한 상황이래요.",
+   "topic": "리버풀 반 다이크 부상",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium floodlights"
+   },
+   "img": "https://www.sportschosun.com/article/html/2026/12/24/2026122401001426300106141_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
+   "story": "리버풀이 헐 시티와의 경기를 앞두고 선수단 운영에 비상이 걸렸대요. 버질 반 다이크가 부상으로 출전이 불투명하고 질병 증세가 있는 선수들도 발생했기 때문이에요. 27일 헐시티전 결과에 관심이 모이고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4020/4508238161_fca3b1b3ce_b.jpg",
+    "s": "https://api.openverse.org/v1/images/254610e2-dd08-4ef4-9b44-d401eedbde44/thumb/?format=json",
+    "by": "warrenski",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/50811886@N00/4508238161"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
+  },
+  "군함": {
+   "why": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요.",
+   "topic": "미 군함 쿠바 앞바다 접근",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "us navy warship"
+   },
+   "img": "https://ichef.bbci.co.uk/news/1200/branded_korean/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
+   "imgs": "BBC",
+   "imgu": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
+   "story": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요. 트럼프 미국 대통령의 군사 행동 위협과 경제 제재로 양국 간 긴장이 최고조에 달했어요. 쿠바는 100만 민병대와 300기 드론으로 맞서려 하며, 트럼프 대통령이 쿠바를 공격할지 관심이 집중되고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/52234828345_472e347d07_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0bf253c9-82b5-4095-a1cd-92a38243754c/thumb/?format=json",
+    "by": "MUSTAD MARINE",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/136938983@N07/52234828345"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+  },
+  "웨스트 햄 대 노리치 시티": {
+   "why": "챔피언십 실시간 무료 생중계를 볼 수 있대요.",
+   "topic": "웨스트햄 노리치시티 중계",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium pitch"
+   },
+   "img": "https://img1.qunliao.info/fastdfs8/M00/50/8A/1200x-/-/-/rBXRn2sv4fWAfU9XAAkM0SLwzh4824.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/live/4563776",
+   "story": "웨스트 햄과 노리치 시티의 경기가 1 대 1로 종료되었어요. 이번 경기는 챔피언십 실시간 무료 생중계로 볼 수 있었어요. Scott Parker 감독은 Jarrod Bowen이 주말에 잔디 훈련을 할 수 있다고 밝혔으나 노리치전에는 결장해요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5080/7388204652_399c5d48e7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c27fcab3-7709-48cb-8457-40c8ba9b687b/thumb/?format=json",
+    "by": "radimersky",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35811712@N07/7388204652"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbanOkI1ls56St2nH8BsIQ5_Z2QUkiwvQeA8FCWJ3qpXnE1i4WQYfcOdDFO7w"
+  },
   "셀틱 대 머더웰": {
    "why": "로베르토 마르티네스 감독이 셀틱과 머더웰의 경기를 참관했대요.",
    "topic": "마르티네스 셀틱전 참관",
@@ -17971,6 +18060,35 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
   },
+  "엄지성": {
+   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
+   "topic": "엄지성 시즌 5호 도움",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "association football player"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
+   "story": "엄지성이 시즌 5호 도움을 기록하며 팀의 무승부를 이끌었어요. 스완지시티는 울버햄프턴 원정 경기에서 2-2로 비겼어요. 엄지성의 발끝에서 시작된 추격이 후반 추가시간 동점골로 완성됐어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
+  },
   "에버튼 대 선덜랜드 순위": {
    "why": "선덜랜드가 에버턴 원정서 2-0 승리를 거뒀대요.",
    "topic": "에버턴 선덜랜드 경기 결과",
@@ -18000,95 +18118,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0ybu-iyQgpLMfYtq26nO9WCKpDE6hQyHmpOv7ZJuVXZQh0DqbAqGKp4mSt8"
   },
-  "웨스트 햄 대 노리치 시티": {
-   "why": "챔피언십 실시간 무료 생중계를 볼 수 있대요.",
-   "topic": "웨스트햄 노리치시티 중계",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium pitch"
-   },
-   "img": "https://img1.qunliao.info/fastdfs8/M00/50/8A/1200x-/-/-/rBXRn2sv4fWAfU9XAAkM0SLwzh4824.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/live/4563776",
-   "story": "웨스트 햄과 노리치 시티의 경기가 1 대 1로 종료되었어요. 이번 경기는 챔피언십 실시간 무료 생중계로 볼 수 있었어요. Scott Parker 감독은 Jarrod Bowen이 주말에 잔디 훈련을 할 수 있다고 밝혔으나 노리치전에는 결장해요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5080/7388204652_399c5d48e7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c27fcab3-7709-48cb-8457-40c8ba9b687b/thumb/?format=json",
-    "by": "radimersky",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35811712@N07/7388204652"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbanOkI1ls56St2nH8BsIQ5_Z2QUkiwvQeA8FCWJ3qpXnE1i4WQYfcOdDFO7w"
-  },
-  "군함": {
-   "why": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요.",
-   "topic": "미 군함 쿠바 앞바다 접근",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "us navy warship"
-   },
-   "img": "https://ichef.bbci.co.uk/news/1200/branded_korean/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-   "imgs": "BBC",
-   "imgu": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
-   "story": "헬기를 탑재한 미 군함이 쿠바 앞바다에 접근해 군사공격 우려가 고조됐대요. 트럼프 미국 대통령의 군사 행동 위협과 경제 제재로 양국 간 긴장이 최고조에 달했어요. 쿠바는 100만 민병대와 300기 드론으로 맞서려 하며, 트럼프 대통령이 쿠바를 공격할지 관심이 집중되고 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/52234828345_472e347d07_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0bf253c9-82b5-4095-a1cd-92a38243754c/thumb/?format=json",
-    "by": "MUSTAD MARINE",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/136938983@N07/52234828345"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
-  },
-  "헐 시티 대 리버풀": {
-   "why": "버질 반 다이크가 헐 시티전 출전이 불투명한 상황이래요.",
-   "topic": "리버풀 반 다이크 부상",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium floodlights"
-   },
-   "img": "https://www.sportschosun.com/article/html/2026/12/24/2026122401001426300106141_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
-   "story": "리버풀이 헐 시티와의 경기를 앞두고 선수단 운영에 비상이 걸렸대요. 버질 반 다이크가 부상으로 출전이 불투명하고 질병 증세가 있는 선수들도 발생했기 때문이에요. 27일 헐시티전 결과에 관심이 모이고 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4020/4508238161_fca3b1b3ce_b.jpg",
-    "s": "https://api.openverse.org/v1/images/254610e2-dd08-4ef4-9b44-d401eedbde44/thumb/?format=json",
-    "by": "warrenski",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/50811886@N00/4508238161"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
-  },
   "기사": {
    "why": "울산 중구가 제19회 대한민국 지방재정대상 발표대회 세외수입 분야서 행정안전부 장관상을 받았대요.",
    "topic": "지방재정대상 장관상 수상",
@@ -18117,35 +18146,6 @@
     "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW6JfEs41_DH0LONfOVzJaKEnRQRm26wB9IAgv1nprvp4DM7ka2sDVMQbNn3o"
-  },
-  "엄지성": {
-   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
-   "topic": "엄지성 시즌 5호 도움",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "association football player"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
-   "story": "엄지성이 시즌 5호 도움을 기록하며 팀의 무승부를 이끌었어요. 스완지시티는 울버햄프턴 원정 경기에서 2-2로 비겼어요. 엄지성의 발끝에서 시작된 추격이 후반 추가시간 동점골로 완성됐어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
   }
  },
  "recent": [
@@ -28095,7 +28095,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cb2AGfZE2s6i6kzizuzaujowo-CPDvSyhLB1DUlWrDn475RueJnLp4ww6sA"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28121,7 +28121,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28129,10 +28129,10 @@
    "kw": "군함",
    "news": [
     {
-     "t": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
-     "u": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
-     "s": "BBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+     "t": "주유엔 미 대사 \"쿠바 정권 고립돼‥존립 기반 붕괴\"",
+     "u": "https://imnews.imbc.com/news/2026/world/article/10003338_36925.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpGzP9MSRx5GtvJv7rRBJbKhVHeW_15SF1UzJkN6RAxAg74daDtLc2GrKR1h0"
     },
     {
      "t": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
@@ -28147,7 +28147,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmzAp_GhzN-s17JrGlOgi03TaWwTV4Mlv_QAkKfKMqc9BUYhK120hg2V9K1w"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28169,7 +28169,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTb2rGLaFDXtMElKPrGGlKEnxRNTEXQGbXCoy98TK9LssCbGE0GPzJY7fFYeJU"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28195,7 +28195,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGMx_RULnuWjWCMhq2gj5qrXNumEhvrM7steEx5fgU3l5mSNnbBhp4yI0zl9w"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28221,7 +28221,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqRANNqlqgbY5iV2jP1Q1x1aFXY-y6kHI1PtbihBHm7oWyjUSy2wQQ--ORX1o"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28247,7 +28247,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSta6GcWDd1NJmAIrMcErTsktHF-Vbzkzg35CkpJxMYw0DHKkIcofhPeppFYt8"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28273,13 +28273,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDh8hK8T0zRV9HV1aFlgPY7L5ovlOWPca9IGSL6Olml1EDKmWdEFfX0iS24y8"
     }
    ],
-   "at": "2026-12-27 04:34",
+   "at": "2026-12-27 04:46",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 04:34",
+ "updated": "2026-12-27 04:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28421,13 +28421,13 @@
   },
   {
    "kw": "군함",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
-     "t": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
-     "u": "https://www.bbc.com/korean/articles/c9p88njjy7dvo",
-     "s": "BBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToOzG-tl-HjpN94o6-2URYo_8xQTZ_ANGP8wyETrSSPcA2BDIgJVQbwgqlr3Y"
+     "t": "주유엔 미 대사 \"쿠바 정권 고립돼‥존립 기반 붕괴\"",
+     "u": "https://imnews.imbc.com/news/2026/world/article/10003338_36925.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTpGzP9MSRx5GtvJv7rRBJbKhVHeW_15SF1UzJkN6RAxAg74daDtLc2GrKR1h0"
     },
     {
      "t": "미 전쟁부 “쿠바 인근 함정 출현은 일상적 활동…명령 시 작전 수행”",
