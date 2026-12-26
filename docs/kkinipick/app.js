@@ -90,7 +90,7 @@ async function load() {
     byId[o.id] = o; return o;
   }) }));
   VOCAB = Object.keys(count).sort((a, b) => count[b] - count[a]);
-  fixNames(); DISH.forEach(d => DMAP[d.name] = coreOf(d));
+  fixNames(); DISH.forEach(d => { DMAP[d.name] = coreOf(d); dropOff(d, DMAP[d.name]); });
   groupDishes();
   DISH.forEach(d => d.pop = Math.max(...d.rs.map(r => r.views)));
 }
@@ -106,6 +106,15 @@ function fixNames() {
     byId[good[0].r.id] = good[0].r;
     for (const x of rows) if (!good.includes(x) && x.d.rs.length > 1) x.d.rs = x.d.rs.filter(r => r !== x.r);
   }
+}
+// 12/26: 청국장 1위가 '차돌된장술밥'이던 것 → 제목에 요리 이름이 없고 주재료도 없는 영상은 그 요리에서 뺀다 (전부 해당되면 둔다)
+function dropOff(d, core) {
+  if (!core.length) return;
+  const flat = s => s.replace(/ /g, ''), n = flat(d.name);
+  const keep = d.rs.filter(r => flat(r.title).includes(n) || core.every(c => r.ing.some(x => c.ok(x.c))));
+  if (!keep.length || keep.length === d.rs.length) return;
+  if (PICK[d.name] && d.rs.some(r => !keep.includes(r) && PICK[d.name].startsWith(r.id + '/'))) delete PICK[d.name];
+  d.rs = keep;
 }
 // 이 요리라면 꼭 있어야 하는 재료 (12/26 QA: 계란 없이 계란장 '재료 다 있어요'가 뜸). 영상 재료 목록에 빠져 있어도 확인한다
 const NOODLE = /면$|면사리|국수|당면|우동|라멘/, PASTA = /파스타|스파게티|페투치|링귀|펜네/;
