@@ -32,15 +32,17 @@ export default {
     if (!images?.length) return reply({ error: 'bad' }, 400);
     const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     const body = JSON.stringify({ contents: [{ parts: [{ text: rule(vocab, today) }, ...images.map(d => ({ inline_data: { mime_type: 'image/jpeg', data: d } }))] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } });
-    let limited = false;
-    for (const m of MODELS) {
+    let limited = false; const why = [];
+    // 구글 쪽이 바쁘면(5xx) 모델을 바꿔 가며 한 바퀴 더 시도한다
+    for (const m of [...MODELS, ...MODELS.slice(0, 2)]) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY }, body });
-      if (!r.ok) { limited ||= r.status === 429; continue; }
+      if (!r.ok) { limited ||= r.status === 429; why.push(r.status); await new Promise(f => setTimeout(f, 800)); continue; }
       try {
         const items = JSON.parse((await r.json()).candidates[0].content.parts[0].text);
         if (Array.isArray(items)) return reply({ items: items.slice(0, 100) });
-      } catch (e) {}
+        why.push('shape');
+      } catch (e) { why.push('parse'); }
     }
-    return reply({ error: limited ? 'limit' : 'fail' }, limited ? 429 : 502);
+    return reply({ error: limited ? 'limit' : 'fail', why }, limited ? 429 : 502);
   },
 };
