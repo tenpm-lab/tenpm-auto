@@ -39,7 +39,7 @@ def footer(d):
 def cover(post, out):
     im = Image.new("RGB", (W, W), PAPER); d = ImageDraw.Draw(im)
     d.rectangle((0, 0, W, 18), fill=PINK)
-    lab = f"요즘 말 뜻 #{post['n']}"
+    lab = post.get("lab") or f"요즘 말 뜻 #{post['n']}"
     lf = f(R, 38); lw = d.textlength(lab, font=lf)
     d.rounded_rectangle((80, 110, 80 + lw + 56, 180), radius=35, fill=INK)
     d.text((108, 118), lab, font=lf, fill="#fff")
