@@ -499,7 +499,7 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 .sv .bait{font-size:17px;margin-top:9px;text-shadow:none}
 /* 12/20 사장님 "헤더부분이 너무 두꺼워 저 검은색 부분. 영상이 너무 조금밖에 안보이는거 같아" → 딱지+한 줄 설명을 한 줄로, 제목 38px→ 최대 38·두 줄이면 30, 여백 줄임 */
 .sv .hd{padding:10px 16px 10px}.sv .hd::after{height:16px}
-@media(max-width:1023px){.sv.tall .hd{background:linear-gradient(rgba(12,11,22,.85),rgba(12,11,22,.55) 70%,transparent);padding-bottom:22px}.sv.tall .hd::after{display:none}.sv.tall .pv{object-fit:contain}.sv.tall .nm2{text-shadow:0 2px 6px rgba(0,0,0,.8)}}
+@media(max-width:1023px){.sv.tall .hd{background:#0E0D1A}.sv.tall .hd::after{display:none}}
 .sv .hd .r1{display:flex;align-items:center;gap:8px;margin-bottom:4px;min-width:0}
 .sv .hd .r1 .pill{margin:0;flex:none;font-size:11.5px;padding:2px 9px}
 .sv .hd .r1 .bait{margin:0;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
@@ -1451,8 +1451,8 @@ function sfBox(i){/* 플레이어 자리를 지금 장(.sv)에 맞춤 */const bo
   const pr=box.parentNode.getBoundingClientRect(),fr=f.getBoundingClientRect(),sr=sv.getBoundingClientRect();
   Object.assign(box.style,{left:(sr.left-pr.left)+"px",top:(fr.top-pr.top)+"px",width:sr.width+"px",height:f.clientHeight+"px"});
   const n=SF[i].v[0];box.classList.toggle("tall",TALL(n));
-  {/* 세로 영상은 칸을 꽉 채우게 9:16 크기로 키우고 가운데 맞춤(넘치는 위아래·양옆은 잘림) */const fr2=SFP;if(fr2){if(TALL(n)){const W=sr.width,H=f.clientHeight;/* 12/26 사장님 "영상이 많이 짤려" → 폰·태블릿은 꽉 채우지 않고 전체가 다 보이게(남는 옆은 흐린 배경). PC만 그대로 */let w=Math.min(W,H*9/16),h=w*16/9;if(innerWidth>=1024){w=W;h=W*16/9;if(h<H){h=H;w=H*9/16}w*=1.2;h*=1.2}/* 12/17 PC는 유튜브 자체 제목·좋아요가 우리 버튼과 겹쳐 보여 가장자리를 살짝 잘라냄 */
-    Object.assign(fr2.style,{width:w+"px",height:h+"px",left:((W-w)/2)+"px",top:((H-h)/2)+"px",transform:"none",aspectRatio:"auto"})}else Object.assign(fr2.style,{width:"",height:"",left:"",top:"",transform:"",aspectRatio:""})}}const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
+  {/* 세로 영상은 칸을 꽉 채우게 9:16 크기로 키우고 가운데 맞춤(넘치는 위아래·양옆은 잘림) */const fr2=SFP;if(fr2){if(TALL(n)){const W=sr.width,H=f.clientHeight;/* 12/26 사장님 "양옆이 비는 것보다 짤리는 게 나아, 다만 위 검은 칸이랑 영상이 겹쳐 보이는 건 개선" → 폰은 제목 칸(불투명) 아래 영역을 꽉 채우고 그 가운데에 맞춤 */const hd=innerWidth<1024&&sv.querySelector(".hd"),t=hd?hd.offsetHeight:0,A=H-t;let w=W,h=W*16/9;if(h<A){h=A;w=A*9/16}if(innerWidth>=1024){w*=1.2;h*=1.2}const pv=sv.querySelector(".pv");if(pv&&t){pv.style.top=t+"px";pv.style.height=A+"px"}/* 12/17 PC는 유튜브 자체 제목·좋아요가 우리 버튼과 겹쳐 보여 가장자리를 살짝 잘라냄 */
+    Object.assign(fr2.style,{width:w+"px",height:h+"px",left:((W-w)/2)+"px",top:(t+(A-h)/2)+"px",transform:"none",aspectRatio:"auto"})}else Object.assign(fr2.style,{width:"",height:"",left:"",top:"",transform:"",aspectRatio:""})}}const im=box.querySelector("img");if(im)im.src=YIMG(n.v)}
 function sfLoad(i){const x=SF[i];if(!x)return;if(!x.v.length){SFT.forEach(clearTimeout);
     /* 12/16 사장님 "영상 없는데서 아래로 내려서 영상 있는데로 오면 멈추는 현상" → 플레이어를 숨기지 않고(숨기면 폰이 재생을 막음) 멈추기만.
        플레이어가 아직 없으면(첫 장이 글자 카드) 다음 영상으로 미리 만들어 둠 — 첫 터치(소리 켜기) 때 이미 있어야 그 뒤 영상도 소리째 재생됨 */
