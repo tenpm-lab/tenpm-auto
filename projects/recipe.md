@@ -14,6 +14,7 @@
 - 12/26 15:50 첫 화면 말을 쉽게(사장님 "처음오면 잘 이해가 안될거 같은데"): "오늘 뭐 먹지? / 메뉴 골라 줘", "냉장고에 뭐 있어요?". 법정 말투(판결·항소)는 누른 뒤에만.
 - 12/26 15:47 가비아 확인: bappansa.com 등록 가능, 1년 20,900원(정가 27,500원). 사장님 결제 대기 → 결제되면 Claude 가 연결(DNS 값은 뚜둥과 같음: history/ttudung.md "주소 ttudung.com").
 
+- **12/26 16:20 bappansa.com 구매(1년, 안전잠금) + 연결 작업**: 배포 저장소 tenpm-lab/bappansa(.github/workflows/deploy.yml, docs/kkinipick 을 10분마다 올림), Pages=GitHub Actions + custom domain, 가비아 A 4개+CNAME www, 사진 읽기 서버 새 주소 허용. 첫 배포 성공, **DNS 확인·HTTPS 대기 중**. 남은 것(https 열리는 것 확인 후): Pages Enforce HTTPS, index.html og:image·og:url 을 https://bappansa.com/ 으로, 옛 github.io 주소 → 새 주소 이동, 쿠팡 파트너스 활동 채널에 bappansa.com 등록(사장님). 도메인 갱신 2027-12.
 뚜둥과 별개. 지난 기록: projects/history/recipe.md.
 
 ## 지금 상태 (12/23)
