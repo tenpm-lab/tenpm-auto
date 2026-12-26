@@ -394,7 +394,7 @@
   {
    "kw": "헐 시티 대 리버풀",
    "first": "02:46",
-   "last": "07:29",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -422,7 +422,7 @@
   {
    "kw": "에버튼 대 선덜랜드 순위",
    "first": "03:16",
-   "last": "07:29",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -450,7 +450,7 @@
   {
    "kw": "엄지성",
    "first": "03:16",
-   "last": "07:29",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -478,7 +478,7 @@
   {
    "kw": "미오탱",
    "first": "05:01",
-   "last": "07:29",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -508,7 +508,7 @@
   {
    "kw": "김종국",
    "first": "06:31",
-   "last": "07:29",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -516,12 +516,6 @@
      "u": "https://www.mk.co.kr/news/broadcasting-service/12243408",
      "s": "매일경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
-    },
-    {
-     "t": "김종국, ♥아내 꽁꽁 숨기더니..생방송서 사랑 고백 “살다 살다 이 멘트 할 줄이야”[2026 KBS 연예대상]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GQYTKZBQGE4DGNJUHA2GIZJRMY/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
     },
     {
      "t": "이연복·김종국, 베스트 엔터테이너상 남자 부문 수상! | KBS 261226 방송",
@@ -542,7 +536,7 @@
   {
    "kw": "맨체스터 유나이티드 fc",
    "first": "07:29",
-   "last": "07:29",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -18000,34 +17994,48 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW6JfEs41_DH0LONfOVzJaKEnRQRm26wB9IAgv1nprvp4DM7ka2sDVMQbNn3o"
   },
-  "김종국": {
-   "why": "결혼 1년 만에 아내를 언급하며 감사함을 전하고 엔터테이너상을 받았대요.",
-   "topic": "김종국 아내 언급 및 수상",
-   "tag": "연예",
+  "미오탱": {
+   "why": "김민교-미오탱 손 잡고 수상 소감 발표",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "발표",
+   "topic": "김민교-미오탱",
+   "n": 10,
+   "ai": 3,
+   "imgt": 1,
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226048600017_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261226048600017"
+  },
+  "에버튼 대 선덜랜드 순위": {
+   "why": "선덜랜드가 에버턴 원정서 2-0 승리를 거뒀대요.",
+   "topic": "에버턴 선덜랜드 경기 결과",
+   "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "trophy award ceremony"
+    "q": "english Premier League match"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.dd58736b534a445591fe99660d34be19_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243408",
-   "story": "김종국이 연예대상에서 베스트 엔터테이너상을 받았어요. 결혼 1년 만에 아내를 언급하며 사랑하고 감사하다고 고백했어요. 살다 살다 이런 멘트를 할 줄 몰랐다며 애정을 드러냈어요.",
+   "img": "https://images.martincid.com/2026/12/david-moyes.jpg?f=orig",
+   "imgs": "Martin Cid Magazine",
+   "imgu": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/",
+   "story": "선덜랜드가 에버턴 원정 경기에서 2-0으로 승리를 거뒀어요. 선덜랜드는 이번 승리로 17라운드 무패를 이어갔고, 에버턴은 프리미어리그 6경기 무승을 기록했어요. 에버턴은 감독 경질론이 확산되고 있어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
+    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
+    "by": "wonker",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0ybu-iyQgpLMfYtq26nO9WCKpDE6hQyHmpOv7ZJuVXZQh0DqbAqGKp4mSt8"
   },
   "엄지성": {
    "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
@@ -18087,35 +18095,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqsrkWObWkqojKPvBdt4od7Tp6Fej4MyzWjaUOGLJOoVAoCIZXr_Wz86G_p0Q"
   },
-  "에버튼 대 선덜랜드 순위": {
-   "why": "선덜랜드가 에버턴 원정서 2-0 승리를 거뒀대요.",
-   "topic": "에버턴 선덜랜드 경기 결과",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english Premier League match"
-   },
-   "img": "https://images.martincid.com/2026/12/david-moyes.jpg?f=orig",
-   "imgs": "Martin Cid Magazine",
-   "imgu": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/",
-   "story": "선덜랜드가 에버턴 원정 경기에서 2-0으로 승리를 거뒀어요. 선덜랜드는 이번 승리로 17라운드 무패를 이어갔고, 에버턴은 프리미어리그 6경기 무승을 기록했어요. 에버턴은 감독 경질론이 확산되고 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
-    "by": "wonker",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0ybu-iyQgpLMfYtq26nO9WCKpDE6hQyHmpOv7ZJuVXZQh0DqbAqGKp4mSt8"
-  },
   "헐 시티 대 리버풀": {
    "why": "버질 반 다이크가 헐 시티전 출전이 불투명한 상황이래요.",
    "topic": "리버풀 반 다이크 부상",
@@ -18145,19 +18124,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
   },
-  "미오탱": {
-   "why": "김민교-미오탱 손 잡고 수상 소감 발표",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "발표",
-   "topic": "김민교-미오탱",
-   "n": 9,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226048600017_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261226048600017"
+  "김종국": {
+   "why": "결혼 1년 만에 아내를 언급하며 감사함을 전하고 엔터테이너상을 받았대요.",
+   "topic": "김종국 아내 언급 및 수상",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award ceremony"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.dd58736b534a445591fe99660d34be19_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243408",
+   "story": "김종국이 연예대상에서 베스트 엔터테이너상을 받았어요. 결혼 1년 만에 아내를 언급하며 사랑하고 감사하다고 고백했어요. 살다 살다 이런 멘트를 할 줄 몰랐다며 애정을 드러냈어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
   }
  },
  "recent": [
@@ -27969,7 +27963,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0IaMxjvnqkA-JTBM0wkZSQyAGQT6Ej1Qsn8BmH6z-dabFsImP8meit11wgg"
     }
    ],
-   "at": "2026-12-27 07:29",
+   "at": "2026-12-27 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27995,7 +27989,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSw0ybu-iyQgpLMfYtq26nO9WCKpDE6hQyHmpOv7ZJuVXZQh0DqbAqGKp4mSt8"
     }
    ],
-   "at": "2026-12-27 07:29",
+   "at": "2026-12-27 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28021,7 +28015,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDh8hK8T0zRV9HV1aFlgPY7L5ovlOWPca9IGSL6Olml1EDKmWdEFfX0iS24y8"
     }
    ],
-   "at": "2026-12-27 07:29",
+   "at": "2026-12-27 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28047,7 +28041,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBjCZ_UvXSGHi7z52_3Oqs9f9ntrZo-B1jY-3z9mAIZMa1ZluaeGRUKW9Ook"
     }
    ],
-   "at": "2026-12-27 07:29",
+   "at": "2026-12-27 07:31",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28063,12 +28057,6 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
     },
     {
-     "t": "김종국, ♥아내 꽁꽁 숨기더니..생방송서 사랑 고백 “살다 살다 이 멘트 할 줄이야”[2026 KBS 연예대상]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GQYTKZBQGE4DGNJUHA2GIZJRMY/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
-    },
-    {
      "t": "이연복·김종국, 베스트 엔터테이너상 남자 부문 수상! | KBS 261226 방송",
      "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026219287-01-000_MFSC3&program_code=T2026-0720&program_id=PS-2026219287-01-000&section_code=04&broadcast_complete_yn=N&section_id=28882",
      "s": "대한민국 대표 공영미디어 KBS",
@@ -28081,7 +28069,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
     }
    ],
-   "at": "2026-12-27 07:29",
+   "at": "2026-12-27 07:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28106,13 +28094,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUnXcouMdtNYlTgYyW8msw347AGySMPBkbJ4TEp8kSun5-iERkFkNm6k6eKKo"
     }
    ],
-   "at": "2026-12-27 07:29",
+   "at": "2026-12-27 07:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 07:29",
+ "updated": "2026-12-27 07:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28140,7 +28128,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUnXcouMdtNYlTgYyW8msw347AGySMPBkbJ4TEp8kSun5-iERkFkNm6k6eKKo"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -28156,12 +28144,6 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
     },
     {
-     "t": "김종국, ♥아내 꽁꽁 숨기더니..생방송서 사랑 고백 “살다 살다 이 멘트 할 줄이야”[2026 KBS 연예대상]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GQYTKZBQGE4DGNJUHA2GIZJRMY/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
-    },
-    {
      "t": "이연복·김종국, 베스트 엔터테이너상 남자 부문 수상! | KBS 261226 방송",
      "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026219287-01-000_MFSC3&program_code=T2026-0720&program_id=PS-2026219287-01-000&section_code=04&broadcast_complete_yn=N&section_id=28882",
      "s": "대한민국 대표 공영미디어 KBS",
@@ -28174,8 +28156,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28203,7 +28185,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28231,7 +28213,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28259,7 +28241,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28287,7 +28269,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28315,7 +28297,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28339,7 +28321,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28367,7 +28349,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
