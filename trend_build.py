@@ -218,7 +218,7 @@ def page(it, related, has_og):
     ety = f'<p class="ety">{e(it["org"])}</p>' if it.get("org") else ""
     ex = f'<div class="chat"><p class="bub">{e(it["example"])}</p></div>' if it.get("example") else ""
     return f"""<!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8"><script src="/kx.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | {SITE}</title>
 <meta name="description" content="{e(desc)}">
@@ -268,7 +268,7 @@ def moeum(items):
     rows = "".join(f'<li><a href="w/{e(x["id"])}.html"><b>{e(x["name"])}</b><small>{e(x["one"])}</small></a></li>' for x in lst)
     with open(os.path.join(ROOT, "moeum.html"), "w", encoding="utf-8") as f:
         f.write(f"""<!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8"><script src="/kx.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | {SITE}</title>
 <meta name="description" content="{e(desc)}">

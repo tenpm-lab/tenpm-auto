@@ -1,0 +1,2 @@
+// 카톡 안에서 링크를 열면 기본 브라우저로 넘기고, 남은 카톡 안 창은 닫음 (index.html 안의 것과 같은 동작)
+(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("ddeum_kx")){sessionStorage.setItem("ddeum_kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);setTimeout(function(){location.href=/iPhone|iPad|iPod/.test(navigator.userAgent)?"kakaoweb://closeBrowser":"kakaotalk://inappbrowser/close"},800);}}catch(e){}})();

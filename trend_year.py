@@ -105,7 +105,7 @@ def build(path, items, log_counts, years=()):
     title = f"{yr} 올해의 키워드 TOP 10"
     desc = f"{yr}년을 정리한 결산 {len(Y['sources'])}곳을 모아 뽑은 올해의 키워드. " + ", ".join(key(byid[w]["name"]) for w in top[:5]) + " 등."
     return f"""<!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8"><script src="/kx.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | {SITE}</title>
 <meta name="description" content="{e(desc)}">
@@ -142,7 +142,7 @@ try{{await navigator.clipboard.writeText(t+" "+u)}}catch(x){{}}const s=document.
 
 
 INDEX = """<!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8"><script src="/kx.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>올해의 키워드 — 연도별 모음 | {SITE}</title>
 <meta name="description" content="해마다 여러 결산을 모아 뽑은 올해의 키워드를 연도별로 모았어요.">

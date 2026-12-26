@@ -90,7 +90,7 @@ def kday(d):
 
 def head(title, desc, url):
     return f"""<!doctype html>
-<html lang="ko"><head><meta charset="utf-8">
+<html lang="ko"><head><meta charset="utf-8"><script src="/kx.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)} | {SITE}</title>
 <meta name="description" content="{e(desc)}">
