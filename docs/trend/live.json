@@ -2527,7 +2527,7 @@
   {
    "kw": "오산시장",
    "first": "17:46",
-   "last": "19:17",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -2639,7 +2639,7 @@
   {
    "kw": "김신영",
    "first": "18:16",
-   "last": "19:17",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -2667,7 +2667,7 @@
   {
    "kw": "범죄",
    "first": "18:16",
-   "last": "19:17",
+   "last": "19:32",
    "best": 2,
    "news": [
     {
@@ -2697,7 +2697,7 @@
   {
    "kw": "정지소",
    "first": "18:16",
-   "last": "19:17",
+   "last": "19:32",
    "best": 3,
    "news": [
     {
@@ -2755,7 +2755,7 @@
   {
    "kw": "손영권",
    "first": "18:46",
-   "last": "19:17",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -2785,7 +2785,7 @@
   {
    "kw": "강풍",
    "first": "18:46",
-   "last": "19:17",
+   "last": "19:32",
    "best": 2,
    "news": [
     {
@@ -2815,7 +2815,7 @@
   {
    "kw": "김성주",
    "first": "18:46",
-   "last": "19:17",
+   "last": "19:32",
    "best": 3,
    "news": [
     {
@@ -2843,7 +2843,7 @@
   {
    "kw": "주제 무리뉴",
    "first": "19:17",
-   "last": "19:17",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -2871,7 +2871,7 @@
   {
    "kw": "sll 결승",
    "first": "19:17",
-   "last": "19:17",
+   "last": "19:32",
    "best": 2,
    "news": [
     {
@@ -2881,16 +2881,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxHJB6uofFyFkqTrRNWbLaFJ8ZmIfae5P4Hxvj0VwmWaQp7KKfBGAC8A7b71s"
     },
     {
-     "t": "칸·너구리 맞대결 성사…SOOP SLL 결승 27일 개최",
-     "u": "https://www.kukinews.com/article/view/kuk202612240169",
-     "s": "쿠키뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
-    },
-    {
      "t": "SOOP, 'Whiff 2026 SLL 윈터' 결승전 27일 개최…칸·너구리 맞붙는다",
      "u": "http://www.inews24.com/view/9991943",
      "s": "아이뉴스24",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUHB4mPpt8yX7JWAWCl756q4J7dJSrxIBGJJQ0ghci4dshybfv0j6QC0t7gaE"
+    },
+    {
+     "t": "돌아온 너구리부터 에이밍·리헨즈까지, 'SLL 윈터' 4강",
+     "u": "https://www.gameple.co.kr/news/articleView.html?idxno=217323",
+     "s": "게임플",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd4K1tQTxN5czg3db6ByyH7ud9Zz9YHrGQ_OVQsIWkTTI7traMsFbZ_8sk4Ns"
     }
    ],
    "sec": "스포츠",
@@ -20371,6 +20371,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT27E_BwX6L_Gg6LBuNu8-oe-YyrJVUsbVGXegZJpLN7jiicBNw6WdENxNPiqk"
   },
+  "sll 결승": {
+   "why": "SOOP SLL 윈터 결승전이 오는 27일에 개최된다고 해요.",
+   "topic": "SOOP SLL 결승전 개최",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "esports tournament stage"
+   },
+   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261224152512023230204ead079118023320059.jpg&nmt=12",
+   "imgs": "로이슈",
+   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
+   "story": "SOOP SLL 윈터 결승전이 오는 27일에 개최된다고 해요. 김민교와 스맵이 이끄는 두 팀이 우승을 두고 맞대결을 벌여요. 칸과 너구리의 맞대결도 성사되어 큰 화제예요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5461/7421024530_f155a7d230_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7be2d963-1f1f-48c2-875e-06988d26596b/thumb/?format=json",
+    "by": "Denis Dervisevic",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/23979265@N07/7421024530"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
+  },
   "김신영": {
    "why": "나혼산에서 김신영표 양념으로 만든 봄동비빔국수를 소개했대요.",
    "topic": "김신영표 비빔국수 양념",
@@ -20400,6 +20431,35 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
   },
+  "오산시장": {
+   "why": "조용호 시장이 민생을 살피고 자족도시 오산을 설계했대요.",
+   "topic": "오산시장 민생 행보",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://image.ajunews.com/content/image/2026/12/26/20261226155509903192.jpg",
+   "imgs": "아주경제",
+   "imgu": "https://www.ajunews.com/view/20261225185121673",
+   "story": "오산시의회 제308회 제2차 정례회가 폐회했어요. 유종대 의원은 본회의에서 가용재원이 소진된 오산시 재정운영의 대전환을 촉구했어요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvDXrLR5socS8tg3kaE1bkzcHjrhq0zEKYHYq-g0XNYMhoVtTPU7eSuUpE0TY"
+  },
   "주제 무리뉴": {
    "why": "",
    "tag": "",
@@ -20411,6 +20471,95 @@
    "img": "https://www.chosun.com/resizer/v2/HBQWMNZYMNSTKNZYMJSDCOBVGE.jpg?auth=859f0dcc7712a10b2341013a46cdb9b38395e5a8a35a54ebbb8436c51bdd265a&width=700&height=367&smart=true",
    "imgs": "조선일보",
    "imgu": "https://www.chosun.com/sports/world-football/2026/12/25/G42DQNBRG43WMYJWMMZTOZBRMI/"
+  },
+  "손영권": {
+   "why": "김자연이 25세 연상인 남편 손영권 삼성전자 고문과 첫 성탄절을 보냈다고 전했대요.",
+   "topic": "손영권 김자연 부부 첫 성탄절",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "christmas tree couple"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.16a47accec454930b993e9d1c6886276_R.jpeg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/hot-issues/12243117",
+   "story": "슈퍼모델 출신 김자연이 25세 연상인 남편 손영권 삼성전자 고문과 결혼 후 첫 크리스마스를 맞았어요. 두 사람은 소셜미디어에 함께 찍은 사진과 함께 감사한 마음을 전했대요. 결혼 후 첫 성탄절을 보낸 두 사람의 근황이 많은 관심을 받았어요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7002/6507951677_df700b0401_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0cf50dac-b66b-42c5-929a-825e4d44becd/thumb/?format=json",
+    "by": "raniel diaz",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/9743187@N05/6507951677"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjAk76pWBMHwXuwFq4Lk40VNQM8yBNmCj_yABRPOsFxNgFdrY_1G_WP4YYIVY"
+  },
+  "김성주": {
+   "why": "해당 검색어와 관련된 기사 내용에서 정확한 사실을 찾을 수 없었어요.",
+   "topic": "김성주 관련 기사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "news paper"
+   },
+   "img": "https://www.chosun.com/resizer/v2/HWH7SPPMK5HIRPKXC7Z3W5LA74.jpg?auth=c490081149b5b565169356b3ca787010ab0ec2d941fb078e37e67154850bda4e&width=1200&height=630&focal=666,498",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
+   "story": "김성주 국민연금 이사장이 금융기관의 서울 집중론을 반박하며 지방 이전 반대 입장을 지적했어요. 1~2시간 거리인 세종과 전주가 갈 수 없는 오지인지 반문했다고 전해졌대요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2429/3619425739_24411d7546_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d57ba306-0c56-4a30-bfa4-62c9a4790fed/thumb/?format=json",
+    "by": "EleART",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/39375707@N04/3619425739"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYvHZDtLOkfIPmTg0c1z-ZXeN1e6vxDFxDkHsXT9WFJOGGALf6fOvSiYEDE1U"
+  },
+  "정지소": {
+   "why": "방송에서 새아버지 성으로 개명한 가정사를 최초로 고백했대요.",
+   "topic": "정지소 가정사 고백",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "microphone on stage"
+   },
+   "img": "https://image.fnnews.com/resource/media/image/2026/12/26/202612261710083667_e.jpg",
+   "imgs": "파이낸셜뉴스",
+   "imgu": "https://www.fnnews.com/news/202612261321054293",
+   "story": "배우 정지소가 방송에서 어머니의 재혼과 어린 남동생을 위해 새아버지의 성으로 개명한 가정사를 최초로 고백했어요. 친아버지의 허락을 받고 이름을 바꾼 사연이 전해지면서 많은 이들의 응원을 받고 있어요. 앞으로 활발한 활동을 이어갈 그녀의 행보가 기대돼요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/44/A_musician_passionately_sings_into_a_microphone_on_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/5540dda0-5efb-4ad1-bf24-362317f6d9f7/thumb/?format=json",
+    "by": "Shixart1985",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=187478758"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJmUmAPyZsjjHSMw6l0V4R_S5yxd81Pe0uLL2XnF1wqwzi3x8iEIR2gwRu8zw"
   },
   "범죄": {
    "why": "중수청과 경찰이 중대범죄 통보 및 이첩 기준을 정했대요.",
@@ -20473,155 +20622,6 @@
     "src": "https://www.flickr.com/photos/24662369@N07/16187578398"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw2tZ2oqck1ctjDrUL3vZpflkpfSR5PK9DYQlPeJ7XiEaA1Y536HbpR72a0SM"
-  },
-  "sll 결승": {
-   "why": "SOOP SLL 윈터 결승전이 오는 27일에 개최된다고 해요.",
-   "topic": "SOOP SLL 결승전 개최",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "esports tournament stage"
-   },
-   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261224152512023230204ead079118023320059.jpg&nmt=12",
-   "imgs": "로이슈",
-   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612241524561339204ead0791_12",
-   "story": "SOOP SLL 윈터 결승전이 오는 27일에 개최된다고 해요. 김민교와 스맵이 이끄는 두 팀이 우승을 두고 맞대결을 벌여요. 칸과 너구리의 맞대결도 성사되어 큰 화제예요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5461/7421024530_f155a7d230_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7be2d963-1f1f-48c2-875e-06988d26596b/thumb/?format=json",
-    "by": "Denis Dervisevic",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/23979265@N07/7421024530"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
-  },
-  "김성주": {
-   "why": "해당 검색어와 관련된 기사 내용에서 정확한 사실을 찾을 수 없었어요.",
-   "topic": "김성주 관련 기사",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "news paper"
-   },
-   "img": "https://www.chosun.com/resizer/v2/HWH7SPPMK5HIRPKXC7Z3W5LA74.jpg?auth=c490081149b5b565169356b3ca787010ab0ec2d941fb078e37e67154850bda4e&width=1200&height=630&focal=666,498",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
-   "story": "김성주 국민연금 이사장이 금융기관의 서울 집중론을 반박하며 지방 이전 반대 입장을 지적했어요. 1~2시간 거리인 세종과 전주가 갈 수 없는 오지인지 반문했다고 전해졌대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2429/3619425739_24411d7546_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d57ba306-0c56-4a30-bfa4-62c9a4790fed/thumb/?format=json",
-    "by": "EleART",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/39375707@N04/3619425739"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYvHZDtLOkfIPmTg0c1z-ZXeN1e6vxDFxDkHsXT9WFJOGGALf6fOvSiYEDE1U"
-  },
-  "정지소": {
-   "why": "방송에서 새아버지 성으로 개명한 가정사를 최초로 고백했대요.",
-   "topic": "정지소 가정사 고백",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "microphone on stage"
-   },
-   "img": "https://image.fnnews.com/resource/media/image/2026/12/26/202612261710083667_e.jpg",
-   "imgs": "파이낸셜뉴스",
-   "imgu": "https://www.fnnews.com/news/202612261321054293",
-   "story": "배우 정지소가 방송에서 어머니의 재혼과 어린 남동생을 위해 새아버지의 성으로 개명한 가정사를 최초로 고백했어요. 친아버지의 허락을 받고 이름을 바꾼 사연이 전해지면서 많은 이들의 응원을 받고 있어요. 앞으로 활발한 활동을 이어갈 그녀의 행보가 기대돼요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/44/A_musician_passionately_sings_into_a_microphone_on_stage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/5540dda0-5efb-4ad1-bf24-362317f6d9f7/thumb/?format=json",
-    "by": "Shixart1985",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=187478758"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJmUmAPyZsjjHSMw6l0V4R_S5yxd81Pe0uLL2XnF1wqwzi3x8iEIR2gwRu8zw"
-  },
-  "오산시장": {
-   "why": "조용호 시장이 민생을 살피고 자족도시 오산을 설계했대요.",
-   "topic": "오산시장 민생 행보",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "city hall building"
-   },
-   "img": "https://image.ajunews.com/content/image/2026/12/26/20261226155509903192.jpg",
-   "imgs": "아주경제",
-   "imgu": "https://www.ajunews.com/view/20261225185121673",
-   "story": "오산시의회 제308회 제2차 정례회가 폐회했어요. 유종대 의원은 본회의에서 가용재원이 소진된 오산시 재정운영의 대전환을 촉구했어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
-    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
-    "by": "TheCatalyst31",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvDXrLR5socS8tg3kaE1bkzcHjrhq0zEKYHYq-g0XNYMhoVtTPU7eSuUpE0TY"
-  },
-  "손영권": {
-   "why": "김자연이 25세 연상인 남편 손영권 삼성전자 고문과 첫 성탄절을 보냈다고 전했대요.",
-   "topic": "손영권 김자연 부부 첫 성탄절",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas tree couple"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.16a47accec454930b993e9d1c6886276_R.jpeg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/hot-issues/12243117",
-   "story": "슈퍼모델 출신 김자연이 25세 연상인 남편 손영권 삼성전자 고문과 결혼 후 첫 크리스마스를 맞았어요. 두 사람은 소셜미디어에 함께 찍은 사진과 함께 감사한 마음을 전했대요. 결혼 후 첫 성탄절을 보낸 두 사람의 근황이 많은 관심을 받았어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7002/6507951677_df700b0401_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0cf50dac-b66b-42c5-929a-825e4d44becd/thumb/?format=json",
-    "by": "raniel diaz",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/9743187@N05/6507951677"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjAk76pWBMHwXuwFq4Lk40VNQM8yBNmCj_yABRPOsFxNgFdrY_1G_WP4YYIVY"
   }
  },
  "recent": [
@@ -24898,19 +24898,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxHJB6uofFyFkqTrRNWbLaFJ8ZmIfae5P4Hxvj0VwmWaQp7KKfBGAC8A7b71s"
     },
     {
-     "t": "칸·너구리 맞대결 성사…SOOP SLL 결승 27일 개최",
-     "u": "https://www.kukinews.com/article/view/kuk202612240169",
-     "s": "쿠키뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
-    },
-    {
      "t": "SOOP, 'Whiff 2026 SLL 윈터' 결승전 27일 개최…칸·너구리 맞붙는다",
      "u": "http://www.inews24.com/view/9991943",
      "s": "아이뉴스24",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUHB4mPpt8yX7JWAWCl756q4J7dJSrxIBGJJQ0ghci4dshybfv0j6QC0t7gaE"
+    },
+    {
+     "t": "돌아온 너구리부터 에이밍·리헨즈까지, 'SLL 윈터' 4강",
+     "u": "https://www.gameple.co.kr/news/articleView.html?idxno=217323",
+     "s": "게임플",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd4K1tQTxN5czg3db6ByyH7ud9Zz9YHrGQ_OVQsIWkTTI7traMsFbZ_8sk4Ns"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "스포츠",
    "sec2": [
     "IT"
@@ -30477,7 +30477,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROtdKFzO3sSOE4m49AzSkHJo654cn0Mn5fH2kxRv7mWY8SjFC9jF6cvmNAP5o"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "정치",
    "sec2": []
   },
@@ -30581,7 +30581,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSM4TE6FO2A0oxE1w72DyPOSvQ_XG8_h0PRooq12RGTi8UBMtuIjdHhs5Fr-w"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "생활",
    "sec2": []
   },
@@ -30607,7 +30607,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCO_bSEbzB4oy9sO7sYAJwpfwi8r-LeLklu1Sk_iv8UvRBkkushHZwAr2BmEM"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30635,7 +30635,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAxTH_AtmhcbtrYCN8lfYLOHBJ83_c1QGXlW01DyHFvv8jBGjmgj7hhRFe5hs"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "연예",
    "sec2": []
   },
@@ -30689,7 +30689,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRcy7tXXGSQ-NpCR0-vT_Z1YwRgZVU9Es8QGLHpwrX9ImhzgqvGpaFjDyPurCc"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "연예",
    "sec2": [
     "경제"
@@ -30717,7 +30717,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmwWZ8yWJR7H68XrSOJ3Q19eX5I7iutN093km5DIvIU0fpkhDRwrQJvWkEtPo"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -30745,7 +30745,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaz2IHQoqfcpu7Y2FYP2Z4gl50AlHFa9RY1YO1BxB1_pPRTHhh8HcXj3pDX10"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "사회",
    "sec2": []
   },
@@ -30771,7 +30771,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdg5cGdAHYN-1TEo_Y4hmnfvmONw8IyL2dJgz0iGfYrBEAfjMa6EZ4HHlBWaY"
     }
    ],
-   "at": "2026-12-26 19:17",
+   "at": "2026-12-26 19:32",
    "sec": "스포츠",
    "sec2": []
   }
@@ -30779,7 +30779,7 @@
  "hits": {
   "slowly": "천천히 강렬 하게"
  },
- "updated": "2026-12-26 19:17",
+ "updated": "2026-12-26 19:32",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30796,20 +30796,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRxHJB6uofFyFkqTrRNWbLaFJ8ZmIfae5P4Hxvj0VwmWaQp7KKfBGAC8A7b71s"
     },
     {
-     "t": "칸·너구리 맞대결 성사…SOOP SLL 결승 27일 개최",
-     "u": "https://www.kukinews.com/article/view/kuk202612240169",
-     "s": "쿠키뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWvYzUUrbW1aZp9UWpSY6KK6ZaYNq9iuSpUBXPmLKC21Mm1zoX9il5nAUe4gs"
-    },
-    {
      "t": "SOOP, 'Whiff 2026 SLL 윈터' 결승전 27일 개최…칸·너구리 맞붙는다",
      "u": "http://www.inews24.com/view/9991943",
      "s": "아이뉴스24",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUHB4mPpt8yX7JWAWCl756q4J7dJSrxIBGJJQ0ghci4dshybfv0j6QC0t7gaE"
+    },
+    {
+     "t": "돌아온 너구리부터 에이밍·리헨즈까지, 'SLL 윈터' 4강",
+     "u": "https://www.gameple.co.kr/news/articleView.html?idxno=217323",
+     "s": "게임플",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQd4K1tQTxN5czg3db6ByyH7ud9Zz9YHrGQ_OVQsIWkTTI7traMsFbZ_8sk4Ns"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": [
     "IT"
@@ -30839,7 +30839,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "경제"
@@ -30869,7 +30869,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -30899,7 +30899,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30927,7 +30927,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -30955,7 +30955,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -30985,7 +30985,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -31013,7 +31013,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
