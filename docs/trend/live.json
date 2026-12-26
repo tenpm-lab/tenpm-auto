@@ -3211,7 +3211,7 @@
   {
    "kw": "사고",
    "first": "22:17",
-   "last": "23:16",
+   "last": "23:31",
    "best": 1,
    "news": [
     {
@@ -3239,7 +3239,7 @@
   {
    "kw": "한갱",
    "first": "22:17",
-   "last": "23:16",
+   "last": "23:31",
    "best": 2,
    "news": [
     {
@@ -3267,7 +3267,7 @@
   {
    "kw": "로또1256",
    "first": "22:31",
-   "last": "23:16",
+   "last": "23:31",
    "best": 1,
    "news": [
     {
@@ -3295,7 +3295,7 @@
   {
    "kw": "면세점",
    "first": "22:31",
-   "last": "23:16",
+   "last": "23:31",
    "best": 2,
    "news": [
     {
@@ -3323,7 +3323,7 @@
   {
    "kw": "승무원",
    "first": "23:16",
-   "last": "23:16",
+   "last": "23:31",
    "best": 1,
    "news": [
     {
@@ -3352,35 +3352,6 @@
   }
  ],
  "why": {
-  "대구 도시철도 1호선": {
-   "why": "대구 도시철도 1호선 영천 연장 노선이 예타안에 가깝게 조정됐대요.",
-   "topic": "대구 1호선 영천 연장",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "subway station platform"
-   },
-   "img": "https://i.ytimg.com/vi/PD71DQGuLC4/mqdefault.jpg",
-   "imgs": "안동MBC",
-   "imgu": "https://andongmbc.co.kr/main/news/news_view.php?num=86300",
-   "story": "대구도시철도 1호선 영천 연장 노선이 남측 선형 조정과 교량 도입으로 새롭게 그려졌어요. 주민 반발을 겪었던 수정 노선안에 대해 주민들은 대체로 수용하는 모습을 보였어요. 향후 지자체별 사업비 분담 협의와 주민 동의를 원활히 얻어낼지 주목돼요.",
-   "sd": "2026-12-21",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Sheppard-Yonge_Subway_station_Platform_for_Line_4%2C_April_8_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/e96c95b7-c523-4906-ac22-476e24afcaf5/thumb/?format=json",
-    "by": "Dillan Payne",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=188600391"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdXGYaSZneR1nYq2XMEMEZUbcH39F-5ZOu2pLQlXRfdq2CYW1Y0FK2a9rTw_A"
-  },
   "학생총회": {
    "why": "이 대통령 모교인 중앙대에서 학생총회 개의를 위한 정족수에 도달했대요.",
    "topic": "중앙대 학생총회 정족수 도달",
@@ -20804,34 +20775,92 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJfiOFgKGtuxYYumxY02zbXfRMUscgL5vMhbS8FZUNNk96R-w2YV8I6lDxTdQ"
   },
-  "한갱": {
-   "why": "SOOP에서 열리는 16회 스트리머 대상 시상식에 참석해요.",
-   "topic": "SOOP 스트리머 한갱",
+  "애스턴 빌라 대 리즈 유나이티드": {
+   "why": "박싱데이를 맞아 두 팀의 맞대결 프리뷰가 나왔대요.",
+   "topic": "아스톤 빌라 리즈 경기",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "trophy award ceremony"
+    "q": "soccer stadium match"
    },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226045600017_01_i_P4.gif",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261226045600017",
-   "story": "한갱이 SOOP에서 열리는 제16회 스트리머 대상 시상식에 참석했어요. 시상식 포토월에서 우아한 워킹과 다양한 포즈를 선보여 화제예요. 앞으로 창작자들의 활동을 지원하는 플랫폼의 행보가 주목돼요.",
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/26/1798265647522_01a2afee-4e37-798a-8173-110f46a8dcb6.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-aston-villa-vs-leeds-19h30-ngay-26-12-pha-dop-le-tang-qua",
+   "story": "박싱데이를 맞아 아스톤 빌라와 리즈 유나이티드의 맞대결 프리뷰가 나왔대요. 두 팀은 2026년 12월 26일 오후 7시 30분에 빌라 파크서 맞붙어요. 아스톤 빌라는 12경기 무패 행진에 도전해요.",
    "sd": "2026-12-26",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGVJ9hOYD-mUyP937WN6-MiJjYwS6FX1ksQU0687xhEI0vbmJJYRICADB7Q44"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_p1O3SnEBOTsk9VqmdXf3EAjk_jhLIabZ-s-tFCF3rfLizC54RRoct029HKQ"
+  },
+  "로또1256": {
+   "why": "로또 1256회 1등 당첨번호가 공개됐대요.",
+   "topic": "로또 1256회 1등 당첨번호",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lotto tickets"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003167300331631.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01476006645682456&mediaCodeNo=257",
+   "story": "제1256회 로또 1등 당첨번호로 9, 10, 15, 21, 23, 40과 보너스 28이 뽑혔어요. 1등 당첨자는 각각 20억 원씩 받게 돼요. 이번 추첨의 황금손으로는 모델 송해나가 출연했어요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3235/3110876248_e8df4b1322_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6512d0d4-3920-4566-a7a6-17f3190e22fe/thumb/?format=json",
+    "by": "dpstyles™",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/77725780@N00/3110876248"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTwe_Znwygs2DgX9oVTci5NSTAr5CJc0wZXeioU7HvtlPO9Tz61zZeBsigx1c"
+  },
+  "면세점": {
+   "why": "롯데면세점이 해외 점포를 잇단 철수했대요.",
+   "topic": "롯데면세점 해외 점포 철수",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "duty free shop"
+   },
+   "img": "https://cdn.bizwatch.co.kr/news/photo/2026/06/16/0fc99d67b30434dfc47ecc75894155b7.jpg",
+   "imgs": "비즈워치",
+   "imgu": "https://news.bizwatch.co.kr/article/consumer/2026/12/24/0029",
+   "story": "롯데면세점이 올해 해외 점포를 잇달아 철수하고 있어요. 지난달 호주 시드니 시내점에 이어 이달 20일에는 괌 국제공항점 영업을 종료했어요. 2년 반 만에 해외 매장이 8곳으로 줄어들었어요.",
+   "sd": "2026-12-26",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Torfyanovka_duty-free-shop.jpg",
+    "s": "https://api.openverse.org/v1/images/851096cb-8890-49eb-8f45-3e36835cfb48/thumb/?format=json",
+    "by": "Sergey Tchernyakov",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=12440753"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBxavIIXJbTSRwU3S6wfya4ePoqjpxBqN73LlUI66F61kJUIfQtpjmSOEacE"
   },
   "승무원": {
    "why": "아시아나항공이 마지막 크리스마스 선물을 풀었대요.",
@@ -20864,34 +20893,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp7Kmzz3Mw-UIqkrVXsZK7J05oS6Ocf-oHjGuprTrNpb4aXWC4E40wZEx4lEA"
   },
-  "로또1256": {
-   "why": "로또 1256회 1등 당첨번호가 공개됐대요.",
-   "topic": "로또 1256회 1등 당첨번호",
+  "한갱": {
+   "why": "SOOP에서 열리는 16회 스트리머 대상 시상식에 참석해요.",
+   "topic": "SOOP 스트리머 한갱",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "lotto tickets"
+    "q": "trophy award ceremony"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003167300331631.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01476006645682456&mediaCodeNo=257",
-   "story": "제1256회 로또 1등 당첨번호로 9, 10, 15, 21, 23, 40과 보너스 28이 뽑혔어요. 1등 당첨자는 각각 20억 원씩 받게 돼요. 이번 추첨의 황금손으로는 모델 송해나가 출연했어요.",
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226045600017_01_i_P4.gif",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261226045600017",
+   "story": "한갱이 SOOP에서 열리는 제16회 스트리머 대상 시상식에 참석했어요. 시상식 포토월에서 우아한 워킹과 다양한 포즈를 선보여 화제예요. 앞으로 창작자들의 활동을 지원하는 플랫폼의 행보가 주목돼요.",
    "sd": "2026-12-26",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3235/3110876248_e8df4b1322_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6512d0d4-3920-4566-a7a6-17f3190e22fe/thumb/?format=json",
-    "by": "dpstyles™",
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/77725780@N00/3110876248"
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTwe_Znwygs2DgX9oVTci5NSTAr5CJc0wZXeioU7HvtlPO9Tz61zZeBsigx1c"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGVJ9hOYD-mUyP937WN6-MiJjYwS6FX1ksQU0687xhEI0vbmJJYRICADB7Q44"
   },
   "사고": {
    "why": "진도 해상에서 화물선끼리 충돌해 벙커C유가 유출되고 선장 등이 입건됐대요.",
@@ -20921,64 +20950,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=73728868"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRND8lV7zaGiANGI_0IR9gyptfqzFPDe4Qsww3IgP29OEWMaRJ__DTj4SJ4NSc"
-  },
-  "애스턴 빌라 대 리즈 유나이티드": {
-   "why": "박싱데이를 맞아 두 팀의 맞대결 프리뷰가 나왔대요.",
-   "topic": "아스톤 빌라 리즈 경기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/26/1798265647522_01a2afee-4e37-798a-8173-110f46a8dcb6.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-aston-villa-vs-leeds-19h30-ngay-26-12-pha-dop-le-tang-qua",
-   "story": "박싱데이를 맞아 아스톤 빌라와 리즈 유나이티드의 맞대결 프리뷰가 나왔대요. 두 팀은 2026년 12월 26일 오후 7시 30분에 빌라 파크서 맞붙어요. 아스톤 빌라는 12경기 무패 행진에 도전해요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_p1O3SnEBOTsk9VqmdXf3EAjk_jhLIabZ-s-tFCF3rfLizC54RRoct029HKQ"
-  },
-  "면세점": {
-   "why": "롯데면세점이 해외 점포를 잇단 철수했대요.",
-   "topic": "롯데면세점 해외 점포 철수",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "duty free shop"
-   },
-   "img": "https://cdn.bizwatch.co.kr/news/photo/2026/06/16/0fc99d67b30434dfc47ecc75894155b7.jpg",
-   "imgs": "비즈워치",
-   "imgu": "https://news.bizwatch.co.kr/article/consumer/2026/12/24/0029",
-   "story": "롯데면세점이 올해 해외 점포를 잇달아 철수하고 있어요. 지난달 호주 시드니 시내점에 이어 이달 20일에는 괌 국제공항점 영업을 종료했어요. 2년 반 만에 해외 매장이 8곳으로 줄어들었어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Torfyanovka_duty-free-shop.jpg",
-    "s": "https://api.openverse.org/v1/images/851096cb-8890-49eb-8f45-3e36835cfb48/thumb/?format=json",
-    "by": "Sergey Tchernyakov",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=12440753"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKBxavIIXJbTSRwU3S6wfya4ePoqjpxBqN73LlUI66F61kJUIfQtpjmSOEacE"
   }
  },
  "recent": [
@@ -21676,32 +21647,6 @@
    ],
    "at": "2026-12-24 00:01",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "괴산사랑",
-   "news": [
-    {
-     "t": "괴산군 \"내년부터 '걷다보니 통장부자' 인센티브 확대\"",
-     "u": "https://www.yna.co.kr/view/AKR20261223058600064",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_4L0SrPHcbckpbLz_VZCULeFwOzBhb_o3qzjmz4_rUWCHB6UZSefYygW8pgE"
-    },
-    {
-     "t": "괴산군, 걷기 보상 ‘두 배’로… 연 최대 24만원으로 상향",
-     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119539",
-     "s": "충청매일",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBbx-PEv5f6oYYbKxiZ0WcNU9f-kYYJj8ofC9oNtA-cATptQXh1U0r1kk_p5c"
-    },
-    {
-     "t": "괴산군, 걷기 챌린지 보상 두 배로…연 최대 24만원",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3790498",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ2kbMHQniqM0uqVFZYLJGbDjOuH7YiL3T7NktAJqQsF_dK-i26kcqrI7YxPE"
-    }
-   ],
-   "at": "2026-12-23 23:16",
-   "sec": "생활",
    "sec2": []
   },
   {
@@ -31044,7 +30989,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZuVpKit9cGXkAdz87S8v-sMmb-UhQ61-z5RzgdHMn2VGQgNB1ENPXNkoV2-o"
     }
    ],
-   "at": "2026-12-26 23:16",
+   "at": "2026-12-26 23:31",
    "sec": "사회",
    "sec2": []
   },
@@ -31070,7 +31015,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBjCZ_UvXSGHi7z52_3Oqs9f9ntrZo-B1jY-3z9mAIZMa1ZluaeGRUKW9Ook"
     }
    ],
-   "at": "2026-12-26 23:16",
+   "at": "2026-12-26 23:31",
    "sec": "연예",
    "sec2": []
   },
@@ -31096,7 +31041,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCD67a4iEB4F0BidD4empHYd7Vay_IkETUHCARCOyYccJVE057P2as5g3Nn2g"
     }
    ],
-   "at": "2026-12-26 23:16",
+   "at": "2026-12-26 23:31",
    "sec": "경제",
    "sec2": []
   },
@@ -31122,7 +31067,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO05bYsAZ1Yfmbsx8NBOV7dPVCiGU_Xahe720RvvbqP4b65X6yS61l-kVJNW8"
     }
    ],
-   "at": "2026-12-26 23:16",
+   "at": "2026-12-26 23:31",
    "sec": "경제",
    "sec2": []
   },
@@ -31148,7 +31093,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnIIZ_ygdZ0ZAiG31CgV4vkL0XhR-q1wk8IneYnarBI-1V8ANJBe2ZBIv_YWU"
     }
    ],
-   "at": "2026-12-26 23:16",
+   "at": "2026-12-26 23:31",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -31158,7 +31103,7 @@
  "hits": {
   "slowly": "천천히 강렬 하게"
  },
- "updated": "2026-12-26 23:16",
+ "updated": "2026-12-26 23:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31187,7 +31132,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnIIZ_ygdZ0ZAiG31CgV4vkL0XhR-q1wk8IneYnarBI-1V8ANJBe2ZBIv_YWU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -31217,8 +31162,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCD67a4iEB4F0BidD4empHYd7Vay_IkETUHCARCOyYccJVE057P2as5g3Nn2g"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -31245,8 +31190,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO05bYsAZ1Yfmbsx8NBOV7dPVCiGU_Xahe720RvvbqP4b65X6yS61l-kVJNW8"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -31273,8 +31218,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZuVpKit9cGXkAdz87S8v-sMmb-UhQ61-z5RzgdHMn2VGQgNB1ENPXNkoV2-o"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -31301,14 +31246,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBjCZ_UvXSGHi7z52_3Oqs9f9ntrZo-B1jY-3z9mAIZMa1ZluaeGRUKW9Ook"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "애스턴 빌라 대 리즈 유나이티드",
-   "traffic": "5000+",
+   "traffic": "",
    "news": [
     {
      "t": "Aston Villa, 12경기 무패 행진…26일 Leeds전, Calvert-Lewin 리그 10골",
@@ -31329,8 +31274,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTY6e-qZX2F_JJ0_ap01YPbWT78TXm68JPsH3BK7ssPrNSoAud8R1F4tPRok3A"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31357,8 +31302,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmX1qY0EmINj1PDZwC07frvAB9fnoOGc6RApfF6T4KuVRzObmPLHNdlWKdKQo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -31385,8 +31330,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFGY9L9FROmhLb8qSe1sRMhLGeJ1orLtnVe4BaYB3cLzIqn6JNGyuENnqGAaM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -31413,8 +31358,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZuVpKit9cGXkAdz87S8v-sMmb-UhQ61-z5RzgdHMn2VGQgNB1ENPXNkoV2-o"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -31441,8 +31386,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAompuHAyq1hfaqEuN4XaCj89yJZOlIwGmJxLn3UK9nW4XYaq4gjY57Nw38xk"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
