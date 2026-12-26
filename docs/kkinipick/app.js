@@ -317,7 +317,7 @@ const V = {
     </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   buy() {
-    return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p>${S.buy.some(n => CP[n]) ? '<p class="sub" style="margin:-6px 0 12px;font-size:12px">쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>' : ''}${S.buy.length ? `<div class="box" style="padding:0">${S.buy.map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}</span><a href="${esc(CP[n] || 'https://www.coupang.com/np/search?q=' + encodeURIComponent(n))}" target="_blank" rel="noopener sponsored nofollow" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">📤 목록 보내기</button>` : '<div class="empty">레시피에서 부족한 재료를 담으면 여기 모여요.<br><button class="line" data-tab="home" style="margin-top:12px">요리 고르러 가기</button></div>'}</div>`;
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p>${S.buy.some(n => CP[n]) ? '<p class="sub" style="margin:-6px 0 12px;font-size:12px">쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>' : ''}${S.buy.length ? `<div class="box" style="padding:0">${S.buy.map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}</span><a href="${esc(CP[n] || 'https://www.coupang.com/np/search?q=' + encodeURIComponent(n))}" target="_blank" rel="noopener sponsored nofollow" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">💬 카톡으로 목록 보내기</button>` : '<div class="empty">레시피에서 부족한 재료를 담으면 여기 모여요.<br><button class="line" data-tab="home" style="margin-top:12px">요리 고르러 가기</button></div>'}</div>`;
   },
   confirm() {
     const c = cur.arg;
@@ -335,7 +335,7 @@ const V = {
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
     const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">📤 "오늘 이거 어때?" 보내기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">💬 "오늘 이거 어때?" 카톡 보내기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
@@ -346,7 +346,7 @@ const V = {
     return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:22px">${esc(r.title)}</h1><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
     <div style="margin-top:12px">${player(r, true)}</div>
     <div class="stats"><div><b>${man(r.views)}</b><span>유튜브 조회</span></div><div><b>${man(r.likes)}</b><span>유튜브 좋아요</span></div><div><b>${my ? '★' + my.s : '–'}</b><span>내 평가</span></div></div>
-    <div style="display:flex;gap:8px;margin-top:12px">${EMBED ? `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener">유튜브에서 열기</a>` : ''}<button class="line" data-share="r">보내기</button><button class="line" data-save="${esc(r.id)}" aria-pressed="${sv}" style="${sv ? 'background:var(--ink);color:#fff' : ''}">${sv ? '저장됨' : '저장'}</button></div></div>
+    <div style="display:flex;gap:8px;margin-top:12px">${EMBED ? `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener">유튜브에서 열기</a>` : ''}<button class="line" data-share="r">💬 카톡 보내기</button><button class="line" data-save="${esc(r.id)}" aria-pressed="${sv}" style="${sv ? 'background:var(--ink);color:#fff' : ''}">${sv ? '저장됨' : '저장'}</button></div></div>
     ${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}
     ${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
     <div class="sec"><div class="sh"><h2>만드는 순서</h2></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}</span></div>`).join('') + `<p class="sub">${r.sv ? '영상' : '영상 설명'}을 보고 AI가 정리한 순서라 틀릴 수 있어요. 원본 영상도 확인해 주세요.</p>` : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
@@ -582,10 +582,24 @@ async function readItems(text, files) {
 }
 
 /* ---------- 보내기 ---------- */
+// 카카오 JavaScript 키: 웹페이지에 드러내고 쓰는 키(등록한 도메인에서만 동작). 다른 카카오 키는 넣지 않기.
+const KAKAO_JS = '815edbc210ff41536380126c373905a7';
+function kakao(kind, text, url, r) {
+  const K = window.Kakao; if (!K) return false;
+  if (!url && text.length > 200) return false;   // 카톡 글 메시지는 200자까지
+  try {
+    if (!K.isInitialized()) K.init(KAKAO_JS);
+    const u = url || location.origin + location.pathname, link = { mobileWebUrl: u, webUrl: u };
+    K.Share.sendDefault(url ? { objectType: 'feed', content: { title: text, description: '밥판사가 판결해 드려요', imageUrl: kind === 'r' ? `https://i.ytimg.com/vi/${r.id}/hqdefault.jpg` : 'https://bappansa.com/og.jpg?v=2', link }, buttons: [{ title: kind === 'r' ? '레시피 보기' : '레시피 고르기', link }] }
+      : { objectType: 'text', text, link, buttonTitle: '밥판사 열기' });
+    return true;
+  } catch { return false; }
+}
 async function share(kind) {
   const base = location.origin + location.pathname, r = byId[cur.arg];
   const [text, url] = kind === 'r' ? [`오늘 이거 어때? ${r.dish} (${tidy(r.title)})`, `${base}?r=${encodeURIComponent(r.id)}`]
     : kind === 'd' ? [`오늘 ${cur.arg} 어때?`, `${base}?d=${encodeURIComponent(cur.arg)}`] : [`장보기 목록\n- ${S.buy.join('\n- ')}`, ''];
+  if (kakao(kind, text, url, r)) return;   // 기본은 카톡, 안 될 때만 폰의 공유 목록
   try {
     if (navigator.share) await navigator.share(url ? { text, url } : { text });
     else { await navigator.clipboard.writeText(url ? text + '\n' + url : text); toast('복사했어요. 붙여넣어 보내세요'); }
