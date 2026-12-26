@@ -37,7 +37,7 @@ export default {
     // 실패하면 다른 모델로 바꿔 시도하되, 사진 한 번에 3번까지만 (무료 한도 아끼기)
     for (const m of MODELS.slice(0, 3)) {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env.GEMINI_KEY }, body });
-      if (!r.ok) { limited ||= r.status === 429; why.push(r.status); await new Promise(f => setTimeout(f, 800)); continue; }
+      if (!r.ok) { limited ||= r.status === 429; let msg = ''; try { msg = (await r.json()).error.message.slice(0, 80); } catch (e) {} why.push(`${r.status} ${req.cf?.colo || ''} ${msg}`); await new Promise(f => setTimeout(f, 800)); continue; }
       try {
         const items = JSON.parse((await r.json()).candidates[0].content.parts[0].text);
         if (Array.isArray(items)) return reply({ items: items.slice(0, 100) });
