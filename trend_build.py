@@ -173,7 +173,7 @@ def lbl(it):
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
               '<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">'
               '<link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">')
-ICON = "/favicon.ico"   # 12/13 data: 아이콘은 구글 검색 결과에 안 떠서(지구본) 실제 파일로
+ICON = "/favicon.ico?v=2"   # 12/13 data: 아이콘은 구글 검색 결과에 안 떠서(지구본) 실제 파일로
 
 
 UNIT = re.compile(r"(\d+)\s*(일|개|번|명|살|년|월|시간|분|초|가지|위|등|호|차|대|권|장|층|평|원|만원)(?=\s|$)")
@@ -228,7 +228,7 @@ def page(it, related, has_og):
 <meta property="og:type" content="article"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2"><link rel="apple-touch-icon" href="/icon-180.png?v=2"><meta name="robots" content="max-image-preview:large">
 {HEAD_FONTS}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><div class="wrap">
@@ -273,9 +273,9 @@ def moeum(items):
 <link rel="canonical" href="{url}">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
 <meta property="og:type" content="article"><meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}og/site2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="{BASE}og/site3.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="apple-touch-icon" href="/icon-180.png">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="apple-touch-icon" href="/icon-180.png?v=2">
 {HEAD_FONTS}
 <style>{CSS}</style></head><body><div class="wrap">
 {NAV.replace("href=\'../\'", "href=\'./\'").replace("location.href=\'../\'", "location.href=\'./\'").replace('href="../"', 'href="./"')}
@@ -310,7 +310,7 @@ def main():
     if not os.path.exists(vf) or open(vf).read().strip() != OG_VER:
         only_new = False  # 그림 모양이 바뀌면 전부 다시
         open(vf, "w").write(OG_VER)
-    for _f in ("site.jpg", "site2.jpg"):
+    for _f in ("site.jpg", "site2.jpg"):  # site3.jpg 는 recipe/brand/ttudung_mascot.py
         og_image(os.path.join(ROOT, "og", _f), "요즘 뭐 뜸? 넘겨보면 앎", "요즘 뜨는 말·장소·먹거리, 영상 보고 뜻까지 3초", "")
     ids = set()
     for it in items:

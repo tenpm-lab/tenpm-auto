@@ -6,7 +6,7 @@
 <script>/* 12/16 23:35 카톡 안 브라우저는 영상 자동 재생을 아예 막음(사장님 캡처 "카톡으로 보내서 열면 아예 영상 시작자체가 안되네") → 바깥 브라우저(아이폰 사파리·안드로이드 기본 브라우저)로 바로 넘김, 한 번만 */
 (function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("ddeum_kx")){sessionStorage.setItem("ddeum_kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);setTimeout(function(){location.href=/iPhone|iPad|iPod/.test(navigator.userAgent)?"kakaoweb://closeBrowser":"kakaotalk://inappbrowser/close"},800);}}catch(e){}})();</script>
 <script>/* 12/10 주소 이사: 옛 주소로 오면 ttudung.com 으로 */if(/github\.io$/.test(location.hostname))location.replace("https://ttudung.com"+location.pathname.replace(/^\/tenpm-auto\/trend/,"")+location.search+location.hash)</script>
-<link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="뚜둥" href="/rss.xml"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#FF3D6E">
+<link rel="manifest" href="manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="뚜둥" href="/rss.xml"><link rel="apple-touch-icon" href="icon-180.png?v=2"><meta name="theme-color" content="#FF3D6E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>뚜둥 — 요즘 뭐 뜸? 넘겨보면 앎</title>
 <meta name="description" content="매시간 바뀌는 검색 급상승, 요즘 쓰는 말, 성수 팝업, 줄 서는 디저트까지. 출처 달아 정리하고 부장님도 이해하게 풀어드려요.">
@@ -14,11 +14,11 @@
 <meta property="og:description" content="요즘 뜨는 말·장소·먹거리를 쇼츠처럼 넘겨 보고, 뜻까지 3초 만에. 실검·요즘력 테스트도 있어요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ttudung.com/">
-<meta property="og:image" content="https://ttudung.com/og/site2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://ttudung.com/og/site3.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://ttudung.com/">
 <meta name="theme-color" content="#FF3D6E">
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><meta name="robots" content="max-image-preview:large">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2"><meta name="robots" content="max-image-preview:large">
 <link rel="preconnect" href="https://www.youtube-nocookie.com"><link rel="preconnect" href="https://i.ytimg.com"><link rel="preconnect" href="https://www.google.com"><link rel="dns-prefetch" href="https://googlevideo.com"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css" rel="stylesheet">
@@ -534,13 +534,15 @@ body.sf .sfc button.ls{position:sticky;right:0;z-index:2;flex-shrink:0;margin-le
 /* 12/18 사장님 "목록으로 보기 랑 x표 있는 저기는 고정되야할거 갘은데" → 목록 시트 머리 칸 위에 붙어 있게 */
 .sheet .shd{position:sticky;top:-22px;z-index:3;background:#fff;margin:-22px -20px 0;padding:22px 20px 10px;border-bottom:1px solid #EFEFF4}
 .sheet .shd h3{margin-bottom:0}
+/* 12/26 대표 캐릭터 촉이: 글자 네모 대신 그림 */
+img.logo,body.sf img.logo{background:none;border-radius:0;object-fit:contain;width:46px;height:46px;transform:none}img.logo.ft-logo{width:44px;height:44px}body.sf img.logo{width:40px;height:40px}
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2551767470418669" crossorigin="anonymous"></script>
 </head>
 <body>
 <div class="wrap">
   <div class="top">
-    <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면 (새로고침)"><div class="logo" aria-hidden="true">뚜</div>
+    <a class="home" href="./" onclick="goHome();return false" aria-label="뚜둥 처음 화면 (새로고침)"><img class="logo" src="/mascot.svg" alt="" width="46" height="46">
     <div><div class="brand">뚜둥</div><div class="tag">요즘 뭐 뜸? 넘겨보면 앎</div></div></a>
     <div class="when" id="when"></div>
     <button type="button" class="appb" id="appb" hidden onclick="addHome('top')"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>홈 화면 추가</button>
@@ -597,7 +599,7 @@ body.sf .sfc button.ls{position:sticky;right:0;z-index:2;flex-shrink:0;margin-le
 
   <footer class="ft">
     <div class="ft-top">
-      <div class="logo ft-logo" aria-hidden="true">뚜</div>
+      <img class="logo ft-logo" src="/mascot.svg" alt="" width="40" height="40">
       <div><b>뚜둥</b><span>뜻까지 알려주는 요즘 쇼츠</span></div>
     </div>
     <nav class="ft-nav">
