@@ -66,7 +66,7 @@ function addItem(name, qty, date) {
 }
 
 /* ---------- 데이터 ---------- */
-let DISH = [], byId = {}, VOCAB = [], PICK = {};
+let DISH = [], byId = {}, VOCAB = [], PICK = {}, DMAP = {};
 let AI = new Set(), META = {}, CP = {};
 async function load() {
   const rows = await (await fetch('data.json')).json();
@@ -82,8 +82,36 @@ async function load() {
     byId[o.id] = o; return o;
   }) }));
   VOCAB = Object.keys(count).sort((a, b) => count[b] - count[a]);
+  fixNames(); DISH.forEach(d => DMAP[d.name] = coreOf(d));
   groupDishes();
   DISH.forEach(d => d.pop = Math.max(...d.rs.map(r => r.views)));
+}
+
+// 한 영상이 여러 요리에 섞여 들어온 것: 제목에 이 요리 이름이 없고 다른 요리 이름이 있으면 여기서 뺀다 (12/26 QA: 동태찌개가 '조기찌개'로 뜸)
+function fixNames() {
+  const flat = s => s.replace(/ /g, ''), at = {};
+  for (const d of DISH) for (const r of d.rs) (at[r.id] ??= []).push({ d, r });
+  for (const rows of Object.values(at)) {
+    if (rows.length < 2) continue;
+    const t = flat(rows[0].r.title), good = rows.filter(x => t.includes(flat(x.d.name))).sort((a, b) => b.d.name.length - a.d.name.length);
+    if (!good.length) continue;
+    byId[good[0].r.id] = good[0].r;
+    for (const x of rows) if (!good.includes(x) && x.d.rs.length > 1) x.d.rs = x.d.rs.filter(r => r !== x.r);
+  }
+}
+// 이 요리라면 꼭 있어야 하는 재료 (12/26 QA: 계란 없이 계란장 '재료 다 있어요'가 뜸). 영상 재료 목록에 빠져 있어도 확인한다
+const NOODLE = /면$|면사리|국수|당면|우동|라멘/, PASTA = /파스타|스파게티|페투치|링귀|펜네/;
+function coreOf(d) {
+  const name = d.name.replace(/ /g, ''), cnt = {}, core = [];
+  for (const r of d.rs) for (const c of new Set(r.ing.map(x => x.c))) cnt[c] = (cnt[c] || 0) + 1;
+  const top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]);
+  for (const c of top) {
+    const k = c.replace(/ /g, '');
+    if (cnt[c] >= d.rs.length * .4 && !BASIC.has(c) && (k.length > 1 || k === '무' || k === '굴') && k !== '배' && name.includes(k)) core.push({ label: c, ok: n => covers(n, c) });
+  }
+  const re = /파스타|스파게티|까르보나라|알리오/.test(name) ? PASTA : /냉면|국수|칼국수|쫄면|우동|소바|라면|라멘|짜장면|탄탄면|우육면|울면|비빔면|콩국수|짬뽕$/.test(name) ? NOODLE : null;
+  if (re && !core.some(x => re.test(x.label))) core.push({ label: top.find(c => re.test(c)) || (re === PASTA ? '파스타면' : '면'), ok: n => re.test(n) });
+  return core;
 }
 
 // 이름 끝이 같은 요리는 한 묶음: 에그토스트·프렌치토스트 → 토스트
@@ -147,7 +175,8 @@ const groupOf = n => (GROUPS.find(([, r]) => r.test(n)) || ['밥·면·기타'])
 
 /* ---------- 맞춰보기 ---------- */
 const have = x => (S.basic && x.b) || S.fridge.some(f => covers(f.n, x.c));
-const miss = r => [...new Set(r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c))];
+const lack = r => (DMAP[r.dish] || []).filter(k => !S.fridge.some(f => k.ok(f.n)) && !r.ing.some(x => k.ok(x.c) && have(x))).map(k => k.label);
+const miss = r => [...new Set([...lack(r), ...r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c)])];
 const used = r => [...new Set(S.fridge.filter(f => r.ing.some(x => covers(f.n, x.c))).map(f => f.n))];
 const myStar = r => S.rev[r.id]?.s || 0;
 function fit(d) {
@@ -203,7 +232,7 @@ function tryHome() {
 
 // 홈의 '종류로 찾기'
 function browse(title) {
-  const all = [...DISH].sort((a, b) => b.pop - a.pop), k = st.home || '전체';
+  const all = [...DISH].sort((a, b) => isMain(b.name) - isMain(a.name) || b.pop - a.pop), k = st.home || '전체';
   const list = k === '전체' ? all : all.filter(d => cuisine(d.name) === k);
   return `<div class="sec"><div class="sh"><h2>${title}</h2><span class="sub">${list.length}개 요리</span></div><div class="tabs">${['전체', ...KINDS].map(x => `<button class="tab${k === x ? ' on' : ''}" data-cat="home" data-v="${x}">${x}</button>`).join('')}</div>${list.slice(0, st.limit).map(d => dishRow(fit(d))).join('')}${list.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>`;
 }
@@ -387,7 +416,7 @@ function roll() {
     me.pos = run % (K * ROW);
     el.style.transform = `translateY(${-me.pos}px)`;
     const i = Math.floor(run / ROW); if (i !== seen) { seen = i; tickSound(); }
-    if (now - t0 > 8000) return stopSpin();   // 안 누르면 알아서 멈춤
+    if (now - t0 > 4000) return stopSpin();   // 안 누르면 알아서 멈춤
     requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
