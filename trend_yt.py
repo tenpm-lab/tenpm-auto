@@ -374,25 +374,27 @@ def related():
 
 
 def recheck():
-    """12/16 사장님 "소유자가 다른 웹사이트에서 재생 못하게 했대" → 이미 모아 둔 말 영상도 퍼가기 되는지 한 번씩 확인(50개에 1점). 확인한 말은 e=1"""
-    if not REL.exists():
-        return
-    rel = json.loads(REL.read_text(encoding="utf-8"))
-    todo = [k for k, x in rel.items() if x.get("v") and (x.get("e") or 0) < 2]
-    if not todo:
-        return
-    ids = sorted({v["v"] for k in todo for v in rel[k]["v"]})
-    st = stats(ids)
-    cut = 0
-    for k in todo:
-        keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok")]   # 12/16 길이로는 안 뺌(세로 기준, 있는 영상은 씀)
-        cut += len(rel[k]["v"]) - len(keep)
-        rel[k]["v"] = keep
-        rel[k]["e"] = max(2, rel[k].get("e") or 0)
-        if not keep:
-            rel[k]["at"] = "2000-01-01"   # 다 빠지면 다시 찾게
-    REL.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"퍼가기 확인 {len(todo)}개 말 · 영상 {len(ids)}개 중 {cut}개 뺌")
+    """12/16 퍼가기 막힌 영상 빼기 + 12/26 사장님 "응원 소비는 안차져 있어" → 지워진 영상은 나중에도 생기므로 모아 둔 영상 전부를 하루 한 번 다시 확인(50개에 1점). 확인한 날은 c"""
+    today = NOW.strftime("%Y-%m-%d")
+    for path in (REL, REL.with_name("lrel.json")):
+        if not path.exists():
+            continue
+        rel = json.loads(path.read_text(encoding="utf-8"))
+        todo = [k for k, x in rel.items() if isinstance(x, dict) and x.get("v") and x.get("c") != today]
+        if not todo:
+            continue
+        ids = sorted({v["v"] for k in todo for v in rel[k]["v"]})
+        st = stats(ids)
+        cut = 0
+        for k in todo:
+            keep = [v for v in rel[k]["v"] if st.get(v["v"], {}).get("ok")]   # 지워진 영상은 답에 아예 없음
+            cut += len(rel[k]["v"]) - len(keep)
+            rel[k]["v"] = keep
+            rel[k]["c"] = today
+            if not keep and path == REL:
+                rel[k]["at"] = "2000-01-01"   # 다 빠지면 다시 찾게
+        path.write_text(json.dumps(rel, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"영상 확인 {path.name} {len(todo)}개 · 영상 {len(ids)}개 중 {cut}개 뺌")
 
 
 def live_rel():

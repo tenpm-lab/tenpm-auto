@@ -1500,6 +1500,9 @@ addEventListener("message",e=>{if(!SFP||e.source!==SFP.contentWindow)return;
   else if(st===0){sfMsg(i,"seekTo",[0,true]);sfMsg(i,"playVideo")}   /* 끝나면 처음부터 반복 */
   else if(st===2&&sv&&!sv.dataset.up&&SFUM&&Date.now()-SFUM<4000){/* 소리 켜자 폰이 멈춤 → 소리 없이 계속 + 안내, 이 뒤로는 자동 소리 안 켬 */
     sfBlock();sv.dataset.mb="1";sfMsg(i,"mute");sfMsg(i,"playVideo");sfHint()}});
+/* 12/26 지워진 영상은 유튜브가 120px 회색 그림을 줌 → 바로 빼고 다음 영상 */
+document.addEventListener("load",e=>{const m=e.target;if(!m.classList||!m.classList.contains("po")||!m.naturalWidth||m.naturalWidth>120)return;
+  const s=m.closest(".sv"),d=m.src.match(/\/vi[^/]*\/([\w-]{11})\//);if(s&&d)sfBadVid(+s.id.slice(2),d[1],"gone")},true);
 function sfBadVid(i,v,code){const x=SF[i];if(!x)return;
   try{const b=JSON.parse(localStorage.getItem("ddeum_sfbad")||"[]");if(!b.includes(v)){b.push(v);localStorage.setItem("ddeum_sfbad",JSON.stringify(b.slice(-300)))}}catch(e){}
   try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"yt-err/"+code+"/"+v,title:x.it.name,event:true})}catch(e){}
