@@ -15,6 +15,7 @@
 - 12/26 15:47 가비아 확인: bappansa.com 등록 가능, 1년 20,900원(정가 27,500원). 사장님 결제 대기 → 결제되면 Claude 가 연결(DNS 값은 뚜둥과 같음: history/ttudung.md "주소 ttudung.com").
 
 - **12/26 16:04 bappansa.com 구매(1년, 안전잠금) + 연결 작업**: 배포 저장소 tenpm-lab/bappansa(.github/workflows/deploy.yml, docs/kkinipick 을 10분마다 올림), Pages=GitHub Actions + custom domain, 가비아 A 4개+CNAME www, 사진 읽기 서버 새 주소 허용. **16:13 https://bappansa.com 열림 확인**(HTTPS 강제, 공유 이미지 새 주소, 옛 github.io 주소는 자동 이동, 사진 읽기 새 주소 허용 확인). 남은 것: 쿠팡 파트너스 활동 채널에 bappansa.com 등록(사장님). 도메인 갱신 2027-12.
+- **12/26 16:25 미뤄둔 것 처리**(사장님 "해야할 미뤄둔것들 모두 다 지금 하자"): 개인정보 안내+문의(docs/kkinipick/privacy, 문의는 뚜둥 시트 '의견'+디스코드, 머리말 [밥판사]), 검색 열기(noindex 제거, robots·sitemap), 유튜브 30일 갱신 recipe/refresh.py(recipe.yml 매일, 20일 지난 것. 첫 실행 601개 성공), 첫 로딩 data.json 4.2→2.5MB(순서는 steps.json), 장보기 버튼·빈 화면, 무우→무. **남음**: 서치 콘솔 등록(사장님이 구글 계정 고르면 Claude, HTML 태그 방식), 네이버 서치어드바이저(확장 차단 → 사장님 손, 태그는 Claude 가 넣음), 쿠팡 활동 채널(결제정보 인증 뒤), 폰에서 실제 영수증 시험, 방문 통계 없음(GoatCounter 새 사이트는 사장님 결정).
 뚜둥과 별개. 지난 기록: projects/history/recipe.md.
 
 ## 지금 상태 (12/23)
@@ -57,7 +58,7 @@
 1. 사장님이 폰에서 영상 재생 확인 → 피드백 반영. (12/23 배포 확인: 화면·랭킹·썸네일·재생기 뜸. Claude 확인용 브라우저에선 뚜둥 영상·설정까지 "Video unavailable"이 나와 재생 여부는 판정 못 함. 첫 접속은 data.json 3MB 때문에 몇 초 걸림 → 나눠 받기 검토.)
 2. 웹 버전 캡처·영수증 읽기: **12/24 켜짐** — recipe/scan/worker.js(Cloudflare Workers, https://kkinipick-scan.kkinipick.workers.dev), 올리기 recipe_scan.yml(수동), 키는 Secrets `SCAN_GEMINI_KEY`(별도 프로젝트)·`CF_DEPLOY_TOKEN`. 가짜 영수증으로 확인(식재료 4개만 읽고 키친타월 제외). 남은 것: 사장님이 실제 영수증으로 폰 시험.
    - 12/24 16:47 사장님 PC에서 예시 영수증 인식 성공(폰·실제 영수증은 아직).
-3. 1/14 전에 유튜브 수치 30일 갱신 기능. 우리 개인정보처리방침 페이지도 필요.
+3. (12/26 완료) 유튜브 30일 갱신·개인정보 안내.
 4. 수집 고치기: 주재료가 빠진 레시피(라면에 면 없음 등), collect.py 의 '처음 점수'는 화면에서 안 씀(유튜브 정책) → 수집에서도 정리.
 5. 메뉴 목록 늘리기(하루 45개).
 
