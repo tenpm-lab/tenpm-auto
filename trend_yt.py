@@ -470,6 +470,16 @@ def orient_fill(limit=500):
     print(f"화면 비율 채움 {n}개")
 
 
+def born(i):
+    """12/26 사장님 "최신 순으로 보여줘야되는데" → 말이 처음 뜬 날(첫 기사 날짜, 없으면 since 의 달). '몇 년째' 같은 옛말은 빈 값(맨 뒤)"""
+    m = re.match(r"(\d{4})년(?:\s*(\d{1,2})월)?", i.get("since") or "")
+    if not m:
+        return ""
+    ym = f"{m.group(1)}-{int(m.group(2) or 0):02d}"
+    f = i.get("first") or ""
+    return f if f.startswith(ym) else ym + "-00"
+
+
 def feed():
     """12/16 사장님 "핸드폰으로는 느린거 같은데" → 쇼츠 첫 화면이 큰 파일(data.json 0.8MB·live.json 1.2MB)을 기다리지 않게
     영상 있는 말만 골라 작은 docs/trend/feed.json 으로 (화면 eff()·대세 점수와 같은 규칙)"""
@@ -517,7 +527,7 @@ def feed():
         keep = {k: i[k] for k in ("id", "name", "cat", "one", "why", "example", "org", "fresh", "first", "added", "word", "ch") if i.get(k)}
         if not i.get("why") and i.get("body"):
             keep["body"] = i["body"]
-        keep.update({"e": e, "sc": sc, "v": v[:5]})
+        keep.update({"e": e, "sc": sc, "w": born(i), "v": v[:5]})
         if live:
             keep["live"] = 1
         out.append(keep)

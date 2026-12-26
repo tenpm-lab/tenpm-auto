@@ -1292,8 +1292,8 @@ let FEEDP=fetch("feed.json?v="+FEEDV()).then(r=>r.ok?r.json():null).catch(()=>nu
 function sfSeenM(){try{return JSON.parse(localStorage.getItem("ddeum_sfseen")||"{}")}catch(e){return {}}}
 function sfSeenAdd(v){try{const m=sfSeenM();m[v]=Date.now();const ks=Object.keys(m);if(ks.length>3000)ks.sort((a,b)=>m[a]-m[b]).slice(0,ks.length-3000).forEach(k=>delete m[k]);localStorage.setItem("ddeum_sfseen",JSON.stringify(m))}catch(e){}}
 function sfOrder(L){const m=sfSeenM();return L.map(x=>{const nv=x.v.filter(v=>!m[v.v]),sv=x.v.filter(v=>m[v.v]);
-  return {...x,v:nv.concat(sv),seen:!nv.length,g:!nv.length?2:(x.it.e==="fading"||eff(x.it)==="fading")?1:0}}).sort((a,b)=>a.g-b.g||b.k-a.k)}
-function feedItems(d,jit){return sfOrder((d&&d.items||[]).map(it=>({it:{...it,status:it.e},v:pickV(it.v||[]),k:it.sc+(jit?Math.random()*jit:0)})).filter(x=>x.v.length))}
+  return {...x,v:nv.concat(sv),seen:!nv.length,g:!nv.length?2:(x.it.e==="fading"||eff(x.it)==="fading")?1:0}}).sort((a,b)=>a.g-b.g||(b.w||"").localeCompare(a.w||"")||b.k-a.k)/* 12/26 최신 순: 처음 뜬 날 → 같은 날이면 대세 점수 */}
+function feedItems(d,jit){return sfOrder((d&&d.items||[]).map(it=>({it:{...it,status:it.e},v:pickV(it.v||[]),w:it.w,k:it.sc+(jit?Math.random()*jit:0)})).filter(x=>x.v.length))}
 async function buildFeed(L){const box=$("#feed");if(!box)return;SFMODE="all";
   if(!L){L=feedItems(await FEEDP);
     if(!L.length){/* feed.json 없으면 예전 방식(큰 파일 다 받은 뒤) */
@@ -1305,7 +1305,7 @@ async function buildFeed(L){const box=$("#feed");if(!box)return;SFMODE="all";
   if(SFIO)SFIO.disconnect();SFCUR=-1;SF=L;
   if(!SF.length){box.innerHTML=`<div class="sc"><div class="sfe"><b>영상을 모으는 중이에요</b><button onclick="goTab('live')">실검 먼저 보기</button></div></div>`;return}
   const nNew=SF.filter(x=>!x.seen).length,fs=SF.findIndex(x=>x.seen);
-  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`:"")+sfCard(x,i)+(i===5||(i>5&&(i-5)%14===0)?SFQZ():"")).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 순서가 새로 섞여요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`;
+  box.innerHTML=SF.map((x,i)=>(i===fs?`<div class="sc"><div class="sfe"><b>${nNew?"안 본 영상은 여기까지 👏":"새 영상을 다 봤어요 👏"}</b><small>새 영상은 매일 들어와요. 아래는 이미 본 것들이에요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`:"")+sfCard(x,i)+(i===5||(i>5&&(i-5)%14===0)?SFQZ():"")).join("")+`<div class="sc"><div class="sfe"><b>여기까지 다 봤어요 👏</b><small>새 영상은 매일 들어와요 · 맨 위에서 당기면 새로 불러와요</small><button onclick="goTab('rank')">🏆 랭킹 보기</button></div></div>`;
   box.scrollTop=0;
   if(!buildFeed.told&&nNew&&Object.keys(sfSeenM()).length){buildFeed.told=1;setTimeout(()=>toast(`안 본 영상 ${nNew}개`),800)}
   SFIO=new IntersectionObserver(es=>es.forEach(e=>{const i=+e.target.dataset.i;if(e.isIntersecting&&e.intersectionRatio>=.6){if(document.body.classList.contains("sf")&&!$("#bg").classList.contains("on"))sfPlay(i)}else if(i===SFCUR&&e.intersectionRatio<.6)sfStop(i)}),{root:box,threshold:[0,.6,1]});
@@ -1341,7 +1341,7 @@ function sfList(){LISTV=true;cat=RKCAT;goTab(SET);try{tabs();rows()}catch(e){}}
 function sfBuild(){return SFMODE==="all"?buildFeed(SFALL.length?SFALL:undefined):buildRank()}
 /* 12/16 사장님 "스크롤을 맨위로 하면 리프레시가 되야", "뚜둥 마크나 … 누르면 홈으로(리프레시)" → 새로 받아서 순서를 조금 섞어 다시 그림(소리 켠 건 유지) */
 async function sfRefresh(){if(SFBUSY)return;SFBUSY=true;const pt=$("#ptr");if(pt){pt.classList.add("on");pt.textContent="↻ 새로 불러오는 중"}
-  try{FEEDP=fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);if(SFMODE!=="all"){await buildRank();toast("새로 불러왔어요")}else{const L=feedItems(await FEEDP,260);await buildFeed(L.length?L:undefined);toast("새 순서로 섞었어요")}}
+  try{FEEDP=fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);if(SFMODE!=="all"){await buildRank();toast("새로 불러왔어요")}else{const L=feedItems(await FEEDP,260);await buildFeed(L.length?L:undefined);toast("새로 불러왔어요")}}
   finally{SFBUSY=false;if(pt){pt.classList.remove("on");pt.style.transform="";pt.style.opacity=""}}}
 /* 12/16 사장님 "맨 위쪽을 드래그하면 어느 화면이든 새로고침 되어야할거같은데. 지금은 고정이야"
    → 어느 탭이든 맨 위에서 80px 넘게 당기면 새로고침. 쇼츠·순위 쇼츠는 영상 목록만 새로(sfRefresh), 다른 탭은 페이지 다시 불러오기(보던 탭 그대로).

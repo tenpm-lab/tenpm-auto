@@ -46,6 +46,8 @@
 
 - 12/26 22:40 사장님 "가로 영상이 많이 보이네" → 원인: 랭킹 쇼츠가 본 영상을 뒤로 미루며 세로를 보면 안 본 가로가 앞에 옴. 세로가 있으면 세로만 쓰게 고침, 실검 영상도 세로 먼저(index.html·trend_yt live_rel). 세로가 아예 없는 말만 가로.
 
+- 12/26 22:55 사장님 "최신 순으로 보여줘야되는데" → 최신 탭 순서를 대세 점수에서 **말이 처음 뜬 날 최신 순**으로(feed.json w, trend_yt born). 안 본 것 먼저는 그대로, 같은 날이면 대세 점수. 랭킹 탭은 대세 점수 그대로.
+
 ## 뚜둥 SNS (예열)
 - 쓰레드 @ttudung.official·인스타 — 토큰 THREADS_TOKEN_TTUDUNG·INSTAGRAM_TOKEN_TTUDUNG. 자동 글(ttudung_gen.py·ig_post.py)은 posts/ttudung/ON 있을 때만 — 기획 문(손글 3개+댓글 달린 글 1개) 통과 전엔 켜지 말 것. 기획 문서 https://claude.ai/artifact/VXATUweJPF8W5aaQffnWxD
 - 팔로우는 Claude가 자동으로 하지 말 것(12/14 18곳 연달아 팔로우 → 24시간 잠김). 뚜둥 쓰레드는 SMS 과다로 잠긴 적 있음.
