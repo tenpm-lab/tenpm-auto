@@ -478,7 +478,7 @@
   {
    "kw": "미오탱",
    "first": "05:01",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -508,7 +508,7 @@
   {
    "kw": "김종국",
    "first": "06:31",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -536,7 +536,7 @@
   {
    "kw": "맨체스터 유나이티드 fc",
    "first": "07:29",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -559,71 +559,39 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "김영철",
+   "first": "08:01",
+   "last": "08:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+     "u": "https://www.segye.com/newsView/20261218509655",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRImxYCtXi2Nqu61JIJxBJByUDsuGcI-kYZFSo6TEdROl0hQYBwlICpZ2POtok"
+    },
+    {
+     "t": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
+     "u": "https://www.mk.co.kr/news/entertain/12243367",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77ajIJxTfIYTjB-c3YqavFc7hAPFJULlXn0sunrMJBIZDzBaedBaMSRitWkA"
+    },
+    {
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ]
   }
  ],
  "why": {
-  "시장": {
-   "why": "남대문시장에서 산 것이라고 직접 밝혔대요.",
-   "topic": "김혜경 여사 팔찌 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "traditional market seoul"
-   },
-   "img": "https://www.chosun.com/resizer/v2/YVV63INJBRF4PBM5YN7UNVLMIQ.JPG?auth=aacc5046b20df884b705ceae7f08fd5b78a9234ffac79dac61f0a758f67eb93a&width=1200&height=630&focal=1284,544",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/politics_general/2026/12/16/YWPGJ6VDXNEZHIEB3E3WU42UPQ/",
-   "story": "금융투자협회가 K-자본시장포럼을 개최했어요. 출범 후 총 8차례 정기포럼을 진행했다고 해요. 자본시장 발전 전략을 구체화하고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5255/5575685807_0f78f391c8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/522a120e-acf5-46dc-8cb5-6687a2b2e8df/thumb/?format=json",
-    "by": "InSapphoWeTrust",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/56619626@N05/5575685807"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2YRleowEMG1gxNSTgbR02kUSBEkDrE0921BZ-nlyE2Qji0odhbBaytQzGHhI"
-  },
-  "대진연": {
-   "why": "시민단체들이 조희대 탄핵을 촉구하며 사법 신뢰 성찰이 없다고 주장했대요.",
-   "topic": "대진연 조희대 탄핵 촉구",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "protest sign"
-   },
-   "img": "https://www.chosun.com/resizer/v2/5PRAI4LJLNBB7HRG6YWJZT4LEI.JPG?auth=a55f7e67b7da75defd30cb302e4452c2860cc17438970781c0a67f7e7e650cc3&width=1200&height=630&focal=1405,472",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/",
-   "story": "대학가에서 조희대 대법원장 탄핵소추를 촉구하는 시국선언이 이어지고 있어요. 캠퍼스에 유튜버와 외부 단체가 난입하면서 대학생들은 정치인과 유튜버의 개입을 거부하고 선을 긋고 있어요. 중복 참여 논란과 언론 보도를 둘러싼 공방도 함께 제기되었어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5520/9299128430_ffb93eed7c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/df73a310-db6b-43e2-aa01-91594487db16/thumb/?format=json",
-    "by": "Beyond Coal and Gas",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/98076023@N02/9299128430"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBygYwhnwgyQgg8tvJf7AqS3ay6iSkiSgmLnDw0HjycyXM-0mP6HKg9beGpFQ"
-  },
   "경마장": {
    "why": "정부의 2차 공공기관 이전을 앞두고 마사회 이전 법리 검토에 착수했대요.",
    "topic": "마사회 제주 이전 법리 검토",
@@ -17994,35 +17962,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
   },
-  "김종국": {
-   "why": "결혼 1년 만에 아내를 언급하며 감사함을 전하고 엔터테이너상을 받았대요.",
-   "topic": "김종국 아내 언급 및 수상",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.dd58736b534a445591fe99660d34be19_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243408",
-   "story": "김종국이 연예대상에서 베스트 엔터테이너상을 받았어요. 결혼 1년 만에 아내를 언급하며 사랑하고 감사하다고 고백했어요. 살다 살다 이런 멘트를 할 줄 몰랐다며 애정을 드러냈어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
-  },
   "엄지성": {
    "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
    "topic": "엄지성 시즌 5호 도움",
@@ -18110,6 +18049,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqsrkWObWkqojKPvBdt4od7Tp6Fej4MyzWjaUOGLJOoVAoCIZXr_Wz86G_p0Q"
   },
+  "김영철": {
+   "why": "주식과 코인을 잘 안 한다던 김영철이 6억여 원의 주식이 24억여 원이 된 셈법을 밝혔대요.",
+   "topic": "김영철 주식 투자 수익 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://www.segye.com/content/image/2026/12/18/20261218511395.jpg",
+   "imgs": "세계일보",
+   "imgu": "https://www.segye.com/newsView/20261218509655",
+   "story": "주식과 코인을 잘 안 한다던 코미디언 김영철의 과거 부동산 투자 결과가 공개됐어요. 2014년 법원 경매로 6억1000만 원에 낙찰받은 청담동 아파트가 최근 24억8000만 원에 거래되었대요. 약 12년 만에 18억7000만 원의 차익을 거둔 셈법이 화제예요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRImxYCtXi2Nqu61JIJxBJByUDsuGcI-kYZFSo6TEdROl0hQYBwlICpZ2POtok"
+  },
   "미오탱": {
    "why": "김민교-미오탱 손 잡고 수상 소감 발표",
    "tag": "",
@@ -18117,12 +18087,41 @@
    "g": 1,
    "ev": "발표",
    "topic": "김민교-미오탱",
-   "n": 11,
+   "n": 12,
    "ai": 3,
    "imgt": 1,
    "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226048600017_01_i_P4.jpg",
    "imgs": "연합뉴스",
    "imgu": "https://www.yna.co.kr/view/AKR20261226048600017"
+  },
+  "김종국": {
+   "why": "결혼 1년 만에 아내를 언급하며 감사함을 전하고 엔터테이너상을 받았대요.",
+   "topic": "김종국 아내 언급 및 수상",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award ceremony"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.dd58736b534a445591fe99660d34be19_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243408",
+   "story": "김종국이 연예대상에서 베스트 엔터테이너상을 받았어요. 결혼 1년 만에 아내를 언급하며 사랑하고 감사하다고 고백했어요. 살다 살다 이런 멘트를 할 줄 몰랐다며 애정을 드러냈어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
   }
  },
  "recent": [
@@ -18713,63 +18712,6 @@
    "at": "2026-12-25 19:47",
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "현금",
-   "news": [
-    {
-     "t": "“집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDknYExTUWA2oLyE4GN66wZ4P9NRS459vAR5Ed9_fpQuGH4nMv3HDjHhlVtH0"
-    },
-    {
-     "t": "해킹에 뚫리는 유럽…ECB 권고 “현금 챙겨라!”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745758",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5YtYO9ryjU17naLYwKVAKjjh-SgTd8yaMs1vYX4jymSmwwV8zqr5ng_Sbou4"
-    },
-    {
-     "t": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612221102123252",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYM3KOm5KKe6_oH71q3knO8BmzIpIHDZikw_9T0q2Uahm54Nt6O4m3N5A1q8g"
-    }
-   ],
-   "at": "2026-12-24 07:46",
-   "sec": "경제",
-   "sec2": [
-    "IT",
-    "사회"
-   ]
-  },
-  {
-   "kw": "복권",
-   "news": [
-    {
-     "t": "\"로또 당첨, 은행 안 가도 된다?\"…내년부터 달라지는 복권",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=03706406645681144&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStNBIFtdgiefYr5DrFusTS40jD1a1kAk_Dk8md5vPHiKdUFL1lpNeUIXyv_3M"
-    },
-    {
-     "t": "“로또 1등도 은행 안 가고 받는다”… 내년부터 고액 당첨금도 온라인 수령",
-     "u": "https://www.etnews.com/20261223000162",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSOtpYDNfr-eQDQiJSN9DLVOtFxeK4cz0xFlez4Zw6Jl4BpKvcggrbxAZXxSk"
-    },
-    {
-     "t": "“로또 1등, 은행 안 가고 계좌로 받는다”…달라지는 복권",
-     "u": "https://www.joongang.co.kr/article/25490073",
-     "s": "중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMODd95pFXIhB9BZlAX9pJ_zP7v_7A_DhTYV5q_YHMaZjT8OlNQotz0dkIQV8"
-    }
-   ],
-   "at": "2026-12-24 07:46",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
   },
   {
    "kw": "택시",
@@ -27958,7 +27900,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBjCZ_UvXSGHi7z52_3Oqs9f9ntrZo-B1jY-3z9mAIZMa1ZluaeGRUKW9Ook"
     }
    ],
-   "at": "2026-12-27 07:46",
+   "at": "2026-12-27 08:01",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -27986,7 +27928,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
     }
    ],
-   "at": "2026-12-27 07:46",
+   "at": "2026-12-27 08:01",
    "sec": "연예",
    "sec2": []
   },
@@ -28011,18 +27953,76 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUnXcouMdtNYlTgYyW8msw347AGySMPBkbJ4TEp8kSun5-iERkFkNm6k6eKKo"
     }
    ],
-   "at": "2026-12-27 07:46",
+   "at": "2026-12-27 08:01",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "김영철",
+   "news": [
+    {
+     "t": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+     "u": "https://www.segye.com/newsView/20261218509655",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRImxYCtXi2Nqu61JIJxBJByUDsuGcI-kYZFSo6TEdROl0hQYBwlICpZ2POtok"
+    },
+    {
+     "t": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
+     "u": "https://www.mk.co.kr/news/entertain/12243367",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77ajIJxTfIYTjB-c3YqavFc7hAPFJULlXn0sunrMJBIZDzBaedBaMSRitWkA"
+    },
+    {
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
+    }
+   ],
+   "at": "2026-12-27 08:01",
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-27 07:46",
+ "updated": "2026-12-27 08:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "김영철",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+     "u": "https://www.segye.com/newsView/20261218509655",
+     "s": "세계일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRImxYCtXi2Nqu61JIJxBJByUDsuGcI-kYZFSo6TEdROl0hQYBwlICpZ2POtok"
+    },
+    {
+     "t": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
+     "u": "https://www.mk.co.kr/news/entertain/12243367",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77ajIJxTfIYTjB-c3YqavFc7hAPFJULlXn0sunrMJBIZDzBaedBaMSRitWkA"
+    },
+    {
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ]
+  },
   {
    "kw": "맨체스터 유나이티드 fc",
    "traffic": "100+",
@@ -28045,8 +28045,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUnXcouMdtNYlTgYyW8msw347AGySMPBkbJ4TEp8kSun5-iERkFkNm6k6eKKo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28073,14 +28073,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "에버튼 대 선덜랜드 순위",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "'모예스 600번째 경기 악몽' 에버턴, 선덜랜드에 0-2 패배…EPL 7경기 무승·홈팬 야유",
@@ -28102,13 +28102,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "엄지성",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "'백승호 후반 교체' 버밍엄시티, 블랙번 원정 2-0 승리…챔피언십 승점 39·캔트웰 퇴장",
@@ -28130,7 +28130,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28158,7 +28158,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28186,7 +28186,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -28214,7 +28214,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28238,7 +28238,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28263,34 +28263,6 @@
      "u": "https://m.dongqiudi.com/ko/qa/match/54482705",
      "s": "懂球帝",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_cb2AGfZE2s6i6kzizuzaujowo-CPDvSyhLB1DUlWrDn475RueJnLp4ww6sA"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "임종훈",
-   "traffic": "",
-   "news": [
-    {
-     "t": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-     "u": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
-    },
-    {
-     "t": "'역시 삐약이다!' 혼합복식 세계 1위 임종훈-신유빈, 4강 안착...종합탁구선수권 2연패 순항!",
-     "u": "https://www.chosun.com/sports/sports_general/2026/12/26/GQ4GCZTCGBTDKMLGMEYGMNDFMU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKU0MO6zqVMxeHmHbOLJpyIVCaqiTOt3d_oTtbDGnqjVae6AW2qZRXtNxeNk8"
-    },
-    {
-     "t": "'세계 1위' 임종훈-신유빈, 탁구 종합선수권 4강 안착…대회 2연패 순항",
-     "u": "https://www.newspim.com/news/view/20261226000141",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
    "mark": "down",
