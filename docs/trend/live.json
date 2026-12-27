@@ -1456,7 +1456,7 @@
   {
    "kw": "조세",
    "first": "13:17",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -1568,7 +1568,7 @@
   {
    "kw": "lng선",
    "first": "13:46",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -1596,7 +1596,7 @@
   {
    "kw": "강원랜드",
    "first": "14:01",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -1656,7 +1656,7 @@
   {
    "kw": "퇴직",
    "first": "14:16",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -1684,7 +1684,7 @@
   {
    "kw": "손태진",
    "first": "14:31",
-   "last": "14:31",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -1707,96 +1707,153 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "도루",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "[MLB] 美 매체 \"송성문, 주력 다소 아쉬워…유망주 키워야 할 때\"",
+     "u": "https://www.newspim.com/news/view/20261226000042",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWFVV6p9NdvOUXe6GgfbQna5we8599kMRCGRB9OQp85Oh3E4yFGRRS1-2uo-o"
+    },
+    {
+     "t": "송성문, 빅리그 13도루에도 여전히 위기···美 매체 “샌디에이고에는 더 빠른 선수가 필요하다”",
+     "u": "https://sports.khan.co.kr/article/202612261000003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPKbIC1QEtM5uV0JeVMmWdiM39mnJHUGf_2mNWbeBRndjMzzVv840VAcp1pDM"
+    },
+    {
+     "t": "'타율 0.191' 송성문, 김하성의 길 걸을 수 있을까…美 매체 \"KBO 출신 타자들의 일반적인 적응 과정, 패스트볼 공략이 관건\"",
+     "u": "https://www.xportsnews.com/article/2232138",
+     "s": "엑스포츠뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4Z2em8wH3ANV3tU_nPsAn_UcffoaVTYyUB8pZQfnuy8TNn-zf_fhdbZ6RaMQ"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "철도",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
+     "u": "https://www.yna.co.kr/view/AKR20261227025100063",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRih_8hkrukurUEDW4lV7CQgZCiJ-IohJhwmMFKQoDK8VsFvhh7C0VBSnh0jI8"
+    },
+    {
+     "t": "코레일 “올해 철도화물 수송량 1856만톤… 반등 전망”",
+     "u": "https://www.mk.co.kr/news/society/12243533",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUiTSCozKmR_y1c1rUJANlia5mgqTf5xmkwb3JnatW-djpm_Xwq-5i0FtjZG0"
+    },
+    {
+     "t": "코레일 “철도화물 수송량 장기 하락세 끊고 반등…올해 1856만t\"",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122712455483115",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAF6FYcKfq815xn1jFPHulzBGvY_k95UOOjwJGz0RvTeQCcvrfUCQsyiHklbk"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "고속철도",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWDg7VbfNS6b8E7doDLj6eCiQzbGqSStb4OtthHu-DkFDyPw5RQCLNiNqNPgY"
+    },
+    {
+     "t": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNG5J1yLkLNdiSWenocFdk0Xhekv_qcjPkre3eDVWKW4gws2oTLdFoPguE88"
+    },
+    {
+     "t": "KTX 광명역 병목 해소 길 열리나",
+     "u": "https://www.newsis.com/view/NISX20261227_0003924749",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBytuh1BH8Y4QFW1urtw0QMrdZPA7NnKVsikHYrZZpEredXR-5uayyTj8xIWk"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "자녀",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 4,
+   "news": [
+    {
+     "t": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
+     "u": "https://www.newsis.com/view/NISX20261226_0003924276",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnzwxhjqHx2LTQGRXSy_uVsGdOLk31VerTTr1uu4Gf7lI3hYXF8kOPe9sg4JQ"
+    },
+    {
+     "t": "5억 갖고 은퇴해도 74세엔 무일푼 \"자녀 지원 선 그어라\" 경고",
+     "u": "https://www.mt.co.kr/society/2026/12/27/2026122710335910987",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKcF_xFFpMVn1OXNR0ZSvIL5nOzEnIdT9OKPOluKey-tmiR4GqLZfHiIafK_c"
+    },
+    {
+     "t": "돈 많은 스크루지가 은퇴자에게 던지는 질문",
+     "u": "https://www.koreatimes.com/article/11636820",
+     "s": "미주한국일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8uqUZyEx_D-JTRyQBUvPpskihZ-wBZXCrDXUcGRlATyA-hjlbeBZ5WD1yclc"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "주식시장",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 5,
+   "news": [
+    {
+     "t": "주가가 큰 폭으로 하락한 이후 주식시장 움직임은 어떠했을까? [도와줘요 자산관리]",
+     "u": "https://www.sedaily.com/article/20130866",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIhxfXcChzqyKwAUnqTfBd6IKgfwy1MDqDJcKmL8l7WnTh3TM2T7tvTC9Ii2I"
+    },
+    {
+     "t": "주식에도 때가 있다",
+     "u": "http://www.economicpost.co.kr/187576",
+     "s": "이코노믹포스트",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKSFS18kHt-MtjisACSPgdgxefrLPjXGG8B330SJJqOpP6N6WXOcBmVYlpMV8"
+    },
+    {
+     "t": "주식시장 계속 휘청휘청…‘경제적 해자’ 갖춘 기업 고르는 법 [주린이ABC]",
+     "u": "https://stock.mk.co.kr/news/view/1221278",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwA60lRpZZVOLm5xljhHNyzxwEY9wIFx7JKhZ1AbILGLzLnEr_9SyZfqOS0Mo"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "에일리": {
-   "why": "가수 에일리가 최시훈과 결혼 2년여 만에 이혼에 합의했대요.",
-   "topic": "에일리 최시훈 이혼",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ring divorce"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/22/135243934.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20261222/135243862/1",
-   "story": "가수 에일리가 배우 출신 사업가 최시훈과 결혼 1년 8개월 만에 이혼했대요. 소속사에 따르면 두 사람은 오랜 논의 끝에 합의하에 이혼 절차를 마무리했다고 해요. 서로의 앞날을 응원하며 법적 부부 관계를 정리했대요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7121/6858102646_0260f76e87_b.jpg",
-    "s": "https://api.openverse.org/v1/images/86885e86-db75-43cc-a79f-955957a4f1f7/thumb/?format=json",
-    "by": "Rusty Clark ~ 100K Photos",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/23206546@N04/6858102646"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyQAxaK-w1Xri4q7q0dfcKAQ0BlahbGbicCv-JiN4EfP-wEG56RnfcRMkYFFY"
-  },
-  "아리엘 후라도": {
-   "why": "프로야구 삼성 라이온즈가 후라도와 재계약을 맺었대요.",
-   "topic": "아리엘 후라도 삼성 재계약",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player pitching"
-   },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/11/06/PYH2026110618090005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261217090400007",
-   "story": "프로야구 삼성 라이온즈가 우승 주역인 외국인 투수 아리엘 후라도와 타자 르윈 디아즈를 붙잡았대요. 삼성은 후라도와 최대 총액 170만 달러에 재계약하며 2027시즌에도 동행을 이어간대요. 두 선수의 잔류로 삼성은 내년에도 탄탄한 전력을 구축할 것으로 보여요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/158/416097877_81840daa39_b.jpg",
-    "s": "https://api.openverse.org/v1/images/72d51f69-1543-4531-93b8-c03f9686b38e/thumb/?format=json",
-    "by": "pingnews.com",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/39735679@N00/416097877"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmz4nTTc8dmr2syPo1zi-yURwptoUB3eDD1bYzvPoC-1m1ojfUQbac3eu-6yw"
-  },
-  "애덤 백": {
-   "why": "사토시로 지목됐던 애덤 백이 사토시의 비트코인을 옮길 것이라고 했대요.",
-   "topic": "애덤 백 비트코인 이동",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bitcoin cryptocurrency"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002538600266831.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04621526645680816&mediaCodeNo=257",
-   "story": "사토시 나카모토로 지목됐던 애덤 백이 사토시의 비트코인이 언젠가는 움직일 것이라고 거론했어요. 코브라는 사토시가 남긴 약 110만 개의 비트코인 이동이 최선이라며 의견을 물었어요. 양자컴퓨터의 위협이 커지면서 초기 비트코인 물량의 동결과 이동 가능성을 두고 논쟁이 벌어지고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1803/41633838460_bc821ed828_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9d223f56-0df5-419f-a112-ccee9b694d0f/thumb/?format=json",
-    "by": "BeatingBetting",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/159526894@N02/41633838460"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8FQpIL3yaB2C2fVjvZkfoPCQbUEOF_rjoKHcehEiLe3AA1dF80KzYvB3kEqo"
-  },
   "데스틴파워": {
    "why": "AI 전력 수혜주인 데스틴파워가 코스닥 입성 첫날 급등했대요.",
    "topic": "데스틴파워 코스닥 상장",
@@ -2886,37 +2943,6 @@
     "src": "https://www.flickr.com/photos/75683070@N00/2378672137"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8-1lXrTCdG1FJ7Sa9qyaEVB9lpi_iTfWQ7qfJ2y2m1N6JwwSvCHgbxR74HQs"
-  },
-  "철도": {
-   "why": "온수에서 인천, 안산 초지에서 중앙 등 경기와 인천 5곳의 철도 지하화를 추진한대요.",
-   "topic": "경기 인천 철도 지하화 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "underground railway construction"
-   },
-   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222091351054_03_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222091351054",
-   "story": "국토교통부가 온수에서 인천역, 안산 초지에서 중앙 등 경기와 인천 5곳을 포함해 전국 12개 구간의 철도 지하화 및 복합개발을 추진해요. 지상 철도를 지하화하고 상부 공간을 녹지 및 생활·문화 거점으로 조성할 계획이래요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/38/Underground_railway_construction_of_Tokyu_at_Shibuya_2007-05-14.jpg",
-    "s": "https://api.openverse.org/v1/images/fe5dd21b-b1aa-4154-b9b3-ad1e3c6fe20f/thumb/?format=json",
-    "by": "yoppy",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=111496755"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWCpZ2RrWoMHBWgPdUQXuJRKFaf67mIACBQtCjoPnCi1E4ev0gKWtmj3Ugptc"
   },
   "시즌2": {
    "why": "배우 정다정, 박병은, 전혜진이 쿠팡플레이 가족계획 시즌2에 합류했대요.",
@@ -17550,35 +17576,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6XaiL38oiWJ7bjJqb-UMRC1eD3NRUx8emp8xjf3cY0l2FlTOyfWRLODCsjx0"
   },
-  "자녀": {
-   "why": "어린 자녀 둘을 태우고 만취 상태로 운전하다 택시를 들이박아 6명이 다쳤대요.",
-   "topic": "만취 운전 30대 엄마",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police car accident"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269125.3.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261226/135269126/2",
-   "story": "어린 자녀 둘을 태우고 만취 상태로 운전하다 택시를 들이박아 6명이 다쳤대요. 운전자는 30대 여성으로 면허취소 수준이었으며 입건됐어요. 사고 당시 차량이 뒤집히는 등 큰 충격이 있었어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPMUC8qNbQwqvxvLYtoOscGRXChN-CjDy7rtKk5_3PzVgjmS7RinWMoiUr5YY",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Police_car_accident_Wo%C5%82owska_-_Domaniewska.jpg",
-    "s": "https://api.openverse.org/v1/images/275983f4-dae8-4ca2-a54b-ecda19ca48c2/thumb/?format=json",
-    "by": "Wistula",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=174874052"
-   }
-  },
   "김원효": {
    "why": "영정사진 앞 산타 모자 셀카로 논란이 불거졌대요.",
    "topic": "김원효 영정 앞 셀카 논란",
@@ -19124,37 +19121,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNskCNILkBh2XWXaCT93iODl0l8KAgkaEIdMeAL-qvfhK-DdYERXH_lKTWjxY"
   },
-  "강원랜드": {
-   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
-   "topic": "강원랜드 오사카 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "casino slot machine"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
-   "story": "한국승강기안전공단과 강원랜드가 하이원리조트의 승강기 안전관리를 위해 업무 협약을 맺었어요. 연간 700만 명 이상이 찾는 곳에 인공지능 사물인터넷 기반 원격관리 장치 50대를 설치해요. 이를 통해 승강기 운행을 상시 모니터링하고 안전관리를 강화할 예정이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
-    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
-    "by": "huminbde",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
-  },
   "보험 사기": {
    "why": "교통사고 12일 뒤에 풋살을 뛰었지만 보험 사기 혐의에서 무죄를 선고받았대요.",
    "topic": "교통사고 후 풋살 보험사기 무죄",
@@ -19213,86 +19179,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6-8bwlIivqb8-GwWG94vJ5paBuKX_IzyOGhsak1VaeelwfzoOrZE7QLE_sWw"
   },
-  "lng선": {
-   "why": "일본이 5조원을 투입해 LNG선 부활에 도전한다고 해요.",
-   "topic": "일본 LNG선 부활",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "lng carrier ship"
-   },
-   "img": "https://img.hankyung.com/photo/202612/AD.46225832.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612273665i",
-   "story": "일본이 5조 원을 투입해 LNG선 부활에 도전한다고 해요. HD현대와 한화오션에 도전장을 내민 셈이에요. 2032년 자국산 LNG 운반선 첫 인도를 목표로 하고 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc3_iWwi4A5qdjFWPBeWjBwxpILW1HRvR9ayQLMgSgor_V7MiLu9_jZM-q8vw"
-  },
-  "손태진": {
-   "why": "손태진이 조각 같은 수트핏을 뽐냈대요.",
-   "topic": "손태진 조각 수트핏",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "elegant man suit"
-   },
-   "img": "https://img.etnews.com/news/article/2026/12/27/cms_temp_stats_179834821365722805.jpg",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261227000119",
-   "story": "손태진이 26일 KBS 신관에서 열린 2026 KBS 연예대상에 참석했어요. 멋진 슈트핏을 뽐내며 신승태, 성리와 함께 축하무대를 선보였대요. 다정한 손 하트와 댄스로 여심을 저격했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7213/13969326482_da17e339f2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a8024279-af94-4329-afa0-785a6c20ddc2/thumb/?format=json",
-    "by": "Menswear Market",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/85546319@N04/13969326482"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqEnGDAeuGVt_Yp9lJbod5NF-sb_b5kUNmZv4s30uaxLZfFJvK37A_Cq6K4nk"
-  },
-  "퇴직": {
-   "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
-   "topic": "퇴직연금 반도체 몰빵 손실",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market crash"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46816937.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612224900v",
-   "story": "퇴직연금 상품의 금리 담합 의혹에 대해 공정위 조사가 진행 중이래요. 금융감독원은 증권사의 투자정보 제공 서비스 관리 강화에 나섰어요. 정부는 2조원 규모의 중소기업퇴직연금기금 벤처투자를 허용하기로 했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stock_Market_Crash_In_The_Saatchi_Gallery%2C_Chelsea_-_London._-_Flickr_-_Jim_Linwood.jpg",
-    "s": "https://api.openverse.org/v1/images/27e1d4e6-b9f5-472f-b877-2a8ecce87eab/thumb/?format=json",
-    "by": "Jim Linwood from London",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
-  },
   "계엄": {
    "why": "전국 법원이 2주간 휴정기에 들어갔지만 내란 혐의 재판은 계속 진행된대요.",
    "topic": "전국 법원 휴정",
@@ -19324,6 +19210,66 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
   },
+  "12월 27일": {
+   "why": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요.",
+   "topic": "12월 27일 띠별 운세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "calendar date year"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003152800330181.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257",
+   "story": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요. KB Pay 오늘의 퀴즈 정답과 출석체크 정보도 함께 소개되었어요. 성탄 팔일 축제 중 주일인 예수, 마리아, 요셉의 성가정 축일 관련 소식도 전해졌어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/176/374317069_03364eeb65_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cd01ce54-2ce6-4539-a6ca-1eb77c7272f1/thumb/?format=json",
+    "by": "eliazar",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94805433@N00/374317069"
+   }
+  },
+  "강원랜드": {
+   "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
+   "topic": "강원랜드 오사카 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "casino slot machine"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222090600030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222090600030",
+   "story": "한국승강기안전공단과 강원랜드가 하이원리조트의 승강기 안전관리를 위해 업무 협약을 맺었어요. 연간 700만 명 이상이 찾는 곳에 인공지능 사물인터넷 기반 원격관리 장치 50대를 설치해요. 이를 통해 승강기 운행을 상시 모니터링하고 안전관리를 강화할 예정이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Hard_Rock_Casino_Slot_Machines.jpg",
+    "s": "https://api.openverse.org/v1/images/353ced1a-819d-49b8-804c-d078b324233e/thumb/?format=json",
+    "by": "huminbde",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=143876761"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQi_Mj-TLJoGpx2F77yOtn6t_l7Uh36A5ZKdjdvOTbDLdBZa6Hh6m-2ikNBkY"
+  },
   "조세": {
    "why": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요.",
    "topic": "다주택자 양도세 중과 완화",
@@ -19353,34 +19299,234 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=7195779"
    }
   },
-  "12월 27일": {
-   "why": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요.",
-   "topic": "12월 27일 띠별 운세",
+  "고속철도": {
+   "why": "수색에서 광명까지 고속철도 기본설계에 착수했대요.",
+   "topic": "수색 광명 고속철도 설계 착수",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "high speed train"
+   },
+   "img": "https://cdn.kihoilbo.co.kr/news/photo/202612/3045245_590239_4453.jpg",
+   "imgs": "기호일보",
+   "imgu": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
+   "story": "국가철도공단이 수색~광명 고속철도 건설사업의 기본설계 용역 발주 절차에 들어갔어요. 총 3조 2천330억 원을 들여 24.5㎞ 길이의 고속철도 전용 지하선로를 놓는 사업이에요. 개통은 2036년을 목표로 하고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7146/6432929425_bf5657c42c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3aa6f198-6fd9-4200-8548-b0bd9a3fd554/thumb/?format=json",
+    "by": "roger4336",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/24736216@N07/6432929425"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWDg7VbfNS6b8E7doDLj6eCiQzbGqSStb4OtthHu-DkFDyPw5RQCLNiNqNPgY"
+  },
+  "도루": {
+   "why": "미 매체에서 송성문의 주력이 다소 아쉽다고 평가했대요.",
+   "topic": "송성문 빅리그 도루",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "calendar date year"
+    "q": "baseball sliding base"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003152800330181.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257",
-   "story": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요. KB Pay 오늘의 퀴즈 정답과 출석체크 정보도 함께 소개되었어요. 성탄 팔일 축제 중 주일인 예수, 마리아, 요셉의 성가정 축일 관련 소식도 전해졌어요.",
+   "img": "https://img.newspim.com/news/2026/12/26/2612261144015650_877_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261226000042",
+   "story": "미국 메이저리그 샌디에이고 송성문이 빅리그 데뷔 시즌에 13도루 등을 기록했어요. 하지만 현지 매체로부터 좋지 않은 평가를 받았대요. 내년 시즌 반등을 위해서는 빠른 공에 대한 대처 능력을 키워야 한다는 전망이 나왔어요.",
    "sd": "2026-12-27",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/176/374317069_03364eeb65_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cd01ce54-2ce6-4539-a6ca-1eb77c7272f1/thumb/?format=json",
-    "by": "eliazar",
+    "u": "https://live.staticflickr.com/150/416093907_fbac94fddb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/57a25a4f-c3e7-422b-829e-a11aaaae5c7b/thumb/?format=json",
+    "by": "pingnews.com",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/39735679@N00/416093907"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWFVV6p9NdvOUXe6GgfbQna5we8599kMRCGRB9OQp85Oh3E4yFGRRS1-2uo-o"
+  },
+  "손태진": {
+   "why": "손태진이 조각 같은 수트핏을 뽐냈대요.",
+   "topic": "손태진 조각 수트핏",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "elegant man suit"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/27/cms_temp_stats_179834821365722805.jpg",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261227000119",
+   "story": "손태진이 26일 KBS 신관에서 열린 2026 KBS 연예대상에 참석했어요. 멋진 슈트핏을 뽐내며 신승태, 성리와 함께 축하무대를 선보였대요. 다정한 손 하트와 댄스로 여심을 저격했어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7213/13969326482_da17e339f2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a8024279-af94-4329-afa0-785a6c20ddc2/thumb/?format=json",
+    "by": "Menswear Market",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94805433@N00/374317069"
+    "src": "https://www.flickr.com/photos/85546319@N04/13969326482"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqEnGDAeuGVt_Yp9lJbod5NF-sb_b5kUNmZv4s30uaxLZfFJvK37A_Cq6K4nk"
+  },
+  "자녀": {
+   "why": "어린 자녀 둘을 태우고 만취 상태로 운전하다 택시를 들이박아 6명이 다쳤대요.",
+   "topic": "만취 운전 30대 엄마",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "police car accident"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269125.3.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Society/article/all/20261226/135269126/2",
+   "story": "은퇴 후 자녀 지원보다 노후 준비를 우선해야 한다는 전문가의 조언이 나왔어요. 김경필 머니트레이너는 5억 원을 갖고 은퇴해도 74세에 자산이 바닥날 수 있다고 경고했어요. 따라서 무리한 경제적 지원을 경계해야 한대요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPMUC8qNbQwqvxvLYtoOscGRXChN-CjDy7rtKk5_3PzVgjmS7RinWMoiUr5YY",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Police_car_accident_Wo%C5%82owska_-_Domaniewska.jpg",
+    "s": "https://api.openverse.org/v1/images/275983f4-dae8-4ca2-a54b-ecda19ca48c2/thumb/?format=json",
+    "by": "Wistula",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=174874052"
    }
+  },
+  "lng선": {
+   "why": "일본이 5조원을 투입해 LNG선 부활에 도전한다고 해요.",
+   "topic": "일본 LNG선 부활",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lng carrier ship"
+   },
+   "img": "https://img.hankyung.com/photo/202612/AD.46225832.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612273665i",
+   "story": "일본이 5조 원을 투입해 LNG선 부활에 도전한다고 해요. HD현대와 한화오션에 도전장을 내민 셈이에요. 2032년 자국산 LNG 운반선 첫 인도를 목표로 하고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc3_iWwi4A5qdjFWPBeWjBwxpILW1HRvR9ayQLMgSgor_V7MiLu9_jZM-q8vw"
+  },
+  "철도": {
+   "why": "온수에서 인천, 안산 초지에서 중앙 등 경기와 인천 5곳의 철도 지하화를 추진한대요.",
+   "topic": "경기 인천 철도 지하화 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "underground railway construction"
+   },
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222091351054_03_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222091351054",
+   "story": "한국철도공사는 수년간 감소세를 보였던 철도화물 수송량이 올해 1,856만t으로 반등할 전망이라고 밝혔어요. 공정위는 중소기업의 철도 부속품 기술 자료를 탈취한 다원시스에 과징금 3억3300만원을 부과했대요. 앞으로 화물 수송량 증가세가 이어질지 주목돼요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/38/Underground_railway_construction_of_Tokyu_at_Shibuya_2007-05-14.jpg",
+    "s": "https://api.openverse.org/v1/images/fe5dd21b-b1aa-4154-b9b3-ad1e3c6fe20f/thumb/?format=json",
+    "by": "yoppy",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=111496755"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWCpZ2RrWoMHBWgPdUQXuJRKFaf67mIACBQtCjoPnCi1E4ev0gKWtmj3Ugptc"
+  },
+  "퇴직": {
+   "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
+   "topic": "퇴직연금 반도체 몰빵 손실",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market crash"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46816937.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612224900v",
+   "story": "퇴직연금 상품의 금리 담합 의혹에 대해 공정위 조사가 진행 중이래요. 금융감독원은 증권사의 투자정보 제공 서비스 관리 강화에 나섰어요. 정부는 2조원 규모의 중소기업퇴직연금기금 벤처투자를 허용하기로 했어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stock_Market_Crash_In_The_Saatchi_Gallery%2C_Chelsea_-_London._-_Flickr_-_Jim_Linwood.jpg",
+    "s": "https://api.openverse.org/v1/images/27e1d4e6-b9f5-472f-b877-2a8ecce87eab/thumb/?format=json",
+    "by": "Jim Linwood from London",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
+  },
+  "주식시장": {
+   "why": "주식시장이 계속해서 큰 폭으로 휘청거리고 있대요.",
+   "topic": "계속 휘청이는 주식시장",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://wimg.mk.co.kr/news/cms/202612/21/rcv.NEWS1.NEWS1.20261106.2026-11-06T161120_1008201139_FINANCE-STOCK_I_P1.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1221278",
+   "story": "주식시장이 계속해서 큰 폭으로 흔들리며 불안정한 흐름을 보이고 있어요. 증시 조정과 폭락으로 주식 계좌 개설이 둔화되고 투자자들의 걱정이 커졌대요. 앞으로 증시가 반등할지 관심이 집중돼요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIhxfXcChzqyKwAUnqTfBd6IKgfwy1MDqDJcKmL8l7WnTh3TM2T7tvTC9Ii2I"
   }
  },
  "recent": [
@@ -19889,88 +20035,6 @@
    "at": "2026-12-25 20:01",
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "장기 기증",
-   "news": [
-    {
-     "t": "10살 아들의 영웅 40대 아빠, 장기기증으로 5명에게 새 삶",
-     "u": "https://www.yna.co.kr/view/AKR20261224047500530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7XnX9irLZAsRq6c-1KMadybCb-AckPAPs27Tkt3isqCPVpYwiAZaB6e2fMbg"
-    },
-    {
-     "t": "“우주 최강만큼 사랑해” 10살 아들 두고 5명에 새 삶 주고 떠난 ‘영웅 아빠’",
-     "u": "https://www.donga.com/news/Society/article/all/20261224/135260522/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8dXUr7YK5WRDWmdFrbbdT3RZ-v2cvElyJ9VhQHoieU_r_4AtznKFtbKip5C4"
-    },
-    {
-     "t": "“산타 할아버지, 아빠 만나게 해주세요”… 5명 살리고 떠난 46세 아빠",
-     "u": "https://biz.chosun.com/topics/topics_social/2026/12/24/6KAMGJH6NBGBDMLOJLPANMTILY/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi7iIMYmXeY3VMtk-iiHep91l42Wd6kOe7uATkzDlni8mX7cfta9OJzFf70GU"
-    }
-   ],
-   "at": "2026-12-24 14:31",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "박영수",
-   "news": [
-    {
-     "t": "'가짜 수산업자 금품수수' 박영수 전 특검 벌금 1천만 원 확정",
-     "u": "https://imnews.imbc.com/news/2026/society/article/10002907_36918.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdicXNlMuA5K8iapqB3PqWjXG4TzoSvlCy030vh_A7Oa3iKkTg_W97WoleuqA"
-    },
-    {
-     "t": "'가짜 수산업자 금품수수' 박영수 벌금형 확정…특검 사퇴 5년만(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261224062351004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqKz3_okQnZTDge16O_2JiV-1aOnfAlB_P8WicaBEh4S4zE9bNYaANOBLuTOs"
-    },
-    {
-     "t": "박영수 前특검, 포르쉐 무상 이용 벌금형 확정… “특검도 청탁금지법 대상”",
-     "u": "https://biz.chosun.com/topics/law_firm/2026/12/24/WS3D5SZIA5GO7BWVU7WCLZ6GUM/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWT7LmpKR_50-7VDUpz44OmkZuuW-EYxIrWL_zgg4I6nN_NNpvVRlTyiYTbPc"
-    }
-   ],
-   "at": "2026-12-24 14:31",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "경찰관",
-   "news": [
-    {
-     "t": "[게시판] 스타벅스, 해양경찰관에 무료 커피…5천만원 기부도",
-     "u": "https://www.yna.co.kr/view/AKR20261224025900030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVK-KIByTciXi2IQ4wi38hQZ9XNnlE0jMG_HrkK5FeVibqQKW6CgJ8DuWe2ng"
-    },
-    {
-     "t": "스타벅스, 해양경찰관에 커피 나눔…유자녀 장학금 등 5000만원 기부",
-     "u": "https://www.etnews.com/20261224000130",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-1F57S1sEbwHCxVAVXqDVMA5kGe_QRkgPPMbaScJEhlQYNE91Q-zpAP1j_wA"
-    },
-    {
-     "t": "스타벅스, 해양경찰에 커피 나눔… 순직 해경 자녀 등에 5000만원 기부도",
-     "u": "https://biz.chosun.com/distribution/food/2026/12/24/FVGMGG4ZUJCNVIT7SUYJUHMDUU/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_dxouGJQ3faKoO1tmiQklwKCptDP5n6X5sQlZSeQVid9nEdbbVBVQpMjW-Y0"
-    }
-   ],
-   "at": "2026-12-24 14:31",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
   },
   {
    "kw": "kgm 렉스턴",
@@ -27009,25 +27073,25 @@
    "kw": "자녀",
    "news": [
     {
-     "t": "어린 자녀 태우고 만취 운전하다 택시 추돌…30대 여성 입건",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8748819",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdLTEq4IawtBwuaUn17TZjGMzaa_QrUtssQGiNEX6qf_FANJg3MFzgAC8a748"
+     "t": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
+     "u": "https://www.newsis.com/view/NISX20261226_0003924276",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnzwxhjqHx2LTQGRXSy_uVsGdOLk31VerTTr1uu4Gf7lI3hYXF8kOPe9sg4JQ"
     },
     {
-     "t": "대전서 택시 들이받고 뒤집힌 음주운전 차량... 운전자 ‘면허취소’ 수준",
-     "u": "https://news.jtbc.co.kr/article/NB12334921",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwFZVUhc1RZJxNlPuvcJrTUZdm5KFmtDVKmYZkzMdg3fQ7nB8Vyh_Br8QI7Rs"
+     "t": "5억 갖고 은퇴해도 74세엔 무일푼 \"자녀 지원 선 그어라\" 경고",
+     "u": "https://www.mt.co.kr/society/2026/12/27/2026122710335910987",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKcF_xFFpMVn1OXNR0ZSvIL5nOzEnIdT9OKPOluKey-tmiR4GqLZfHiIafK_c"
     },
     {
-     "t": "SUV에 어린 자녀 2명 태우고 음주운전…택시 들이받고 전도",
-     "u": "https://www.yna.co.kr/view/AKR20261226034000063",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZuVpKit9cGXkAdz87S8v-sMmb-UhQ61-z5RzgdHMn2VGQgNB1ENPXNkoV2-o"
+     "t": "돈 많은 스크루지가 은퇴자에게 던지는 질문",
+     "u": "https://www.koreatimes.com/article/11636820",
+     "s": "미주한국일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8uqUZyEx_D-JTRyQBUvPpskihZ-wBZXCrDXUcGRlATyA-hjlbeBZ5WD1yclc"
     }
    ],
-   "at": "2026-12-26 22:17",
+   "at": "2026-12-27 14:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28453,7 +28517,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsV6Z4OD16HqbmLC9xDY2JxrJSul6b-ZLZtFs_4i6-N_Zm3kqp8GYqjSyuBn0"
     }
    ],
-   "at": "2026-12-27 14:31",
+   "at": "2026-12-27 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28531,7 +28595,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtki12PKwLxPw9iB4CFWQE1wSkLcI3bR7McrmvmffUG2hDy8J7WmzBegxprYg"
     }
    ],
-   "at": "2026-12-27 14:31",
+   "at": "2026-12-27 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28557,7 +28621,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQNOWYVcljqy8s6DibwFGJtJ_igKU_Edx0xHYxW6E7m3yvXVWUiTMJ26HcFBI"
     }
    ],
-   "at": "2026-12-27 14:31",
+   "at": "2026-12-27 14:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28613,7 +28677,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeymOg-ZR4VVQjyndNQz-rBYPP5-UWkYwDhAWXiUGrNRwcjZyVJ-Y45Fe7fS0"
     }
    ],
-   "at": "2026-12-27 14:31",
+   "at": "2026-12-27 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28638,18 +28702,270 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFNUMA30eVmq7cEa23FR2zjkKiPYPSGq77kUglQWcjYbTXBZtP12DjgaU9PZA"
     }
    ],
-   "at": "2026-12-27 14:31",
+   "at": "2026-12-27 14:46",
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "도루",
+   "news": [
+    {
+     "t": "[MLB] 美 매체 \"송성문, 주력 다소 아쉬워…유망주 키워야 할 때\"",
+     "u": "https://www.newspim.com/news/view/20261226000042",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWFVV6p9NdvOUXe6GgfbQna5we8599kMRCGRB9OQp85Oh3E4yFGRRS1-2uo-o"
+    },
+    {
+     "t": "송성문, 빅리그 13도루에도 여전히 위기···美 매체 “샌디에이고에는 더 빠른 선수가 필요하다”",
+     "u": "https://sports.khan.co.kr/article/202612261000003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPKbIC1QEtM5uV0JeVMmWdiM39mnJHUGf_2mNWbeBRndjMzzVv840VAcp1pDM"
+    },
+    {
+     "t": "'타율 0.191' 송성문, 김하성의 길 걸을 수 있을까…美 매체 \"KBO 출신 타자들의 일반적인 적응 과정, 패스트볼 공략이 관건\"",
+     "u": "https://www.xportsnews.com/article/2232138",
+     "s": "엑스포츠뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4Z2em8wH3ANV3tU_nPsAn_UcffoaVTYyUB8pZQfnuy8TNn-zf_fhdbZ6RaMQ"
+    }
+   ],
+   "at": "2026-12-27 14:46",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "철도",
+   "news": [
+    {
+     "t": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
+     "u": "https://www.yna.co.kr/view/AKR20261227025100063",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRih_8hkrukurUEDW4lV7CQgZCiJ-IohJhwmMFKQoDK8VsFvhh7C0VBSnh0jI8"
+    },
+    {
+     "t": "코레일 “올해 철도화물 수송량 1856만톤… 반등 전망”",
+     "u": "https://www.mk.co.kr/news/society/12243533",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUiTSCozKmR_y1c1rUJANlia5mgqTf5xmkwb3JnatW-djpm_Xwq-5i0FtjZG0"
+    },
+    {
+     "t": "코레일 “철도화물 수송량 장기 하락세 끊고 반등…올해 1856만t\"",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122712455483115",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAF6FYcKfq815xn1jFPHulzBGvY_k95UOOjwJGz0RvTeQCcvrfUCQsyiHklbk"
+    }
+   ],
+   "at": "2026-12-27 14:46",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "고속철도",
+   "news": [
+    {
+     "t": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWDg7VbfNS6b8E7doDLj6eCiQzbGqSStb4OtthHu-DkFDyPw5RQCLNiNqNPgY"
+    },
+    {
+     "t": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNG5J1yLkLNdiSWenocFdk0Xhekv_qcjPkre3eDVWKW4gws2oTLdFoPguE88"
+    },
+    {
+     "t": "KTX 광명역 병목 해소 길 열리나",
+     "u": "https://www.newsis.com/view/NISX20261227_0003924749",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBytuh1BH8Y4QFW1urtw0QMrdZPA7NnKVsikHYrZZpEredXR-5uayyTj8xIWk"
+    }
+   ],
+   "at": "2026-12-27 14:46",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "주식시장",
+   "news": [
+    {
+     "t": "주가가 큰 폭으로 하락한 이후 주식시장 움직임은 어떠했을까? [도와줘요 자산관리]",
+     "u": "https://www.sedaily.com/article/20130866",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIhxfXcChzqyKwAUnqTfBd6IKgfwy1MDqDJcKmL8l7WnTh3TM2T7tvTC9Ii2I"
+    },
+    {
+     "t": "주식에도 때가 있다",
+     "u": "http://www.economicpost.co.kr/187576",
+     "s": "이코노믹포스트",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKSFS18kHt-MtjisACSPgdgxefrLPjXGG8B330SJJqOpP6N6WXOcBmVYlpMV8"
+    },
+    {
+     "t": "주식시장 계속 휘청휘청…‘경제적 해자’ 갖춘 기업 고르는 법 [주린이ABC]",
+     "u": "https://stock.mk.co.kr/news/view/1221278",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwA60lRpZZVOLm5xljhHNyzxwEY9wIFx7JKhZ1AbILGLzLnEr_9SyZfqOS0Mo"
+    }
+   ],
+   "at": "2026-12-27 14:46",
+   "sec": "경제",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 14:31",
+ "updated": "2026-12-27 14:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "도루",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[MLB] 美 매체 \"송성문, 주력 다소 아쉬워…유망주 키워야 할 때\"",
+     "u": "https://www.newspim.com/news/view/20261226000042",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWFVV6p9NdvOUXe6GgfbQna5we8599kMRCGRB9OQp85Oh3E4yFGRRS1-2uo-o"
+    },
+    {
+     "t": "송성문, 빅리그 13도루에도 여전히 위기···美 매체 “샌디에이고에는 더 빠른 선수가 필요하다”",
+     "u": "https://sports.khan.co.kr/article/202612261000003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQPKbIC1QEtM5uV0JeVMmWdiM39mnJHUGf_2mNWbeBRndjMzzVv840VAcp1pDM"
+    },
+    {
+     "t": "'타율 0.191' 송성문, 김하성의 길 걸을 수 있을까…美 매체 \"KBO 출신 타자들의 일반적인 적응 과정, 패스트볼 공략이 관건\"",
+     "u": "https://www.xportsnews.com/article/2232138",
+     "s": "엑스포츠뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS4Z2em8wH3ANV3tU_nPsAn_UcffoaVTYyUB8pZQfnuy8TNn-zf_fhdbZ6RaMQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "철도",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "코레일 \"철도화물 수송량 1천856만t, 감소 추세 끊고 반등\"",
+     "u": "https://www.yna.co.kr/view/AKR20261227025100063",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRih_8hkrukurUEDW4lV7CQgZCiJ-IohJhwmMFKQoDK8VsFvhh7C0VBSnh0jI8"
+    },
+    {
+     "t": "코레일 “올해 철도화물 수송량 1856만톤… 반등 전망”",
+     "u": "https://www.mk.co.kr/news/society/12243533",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUiTSCozKmR_y1c1rUJANlia5mgqTf5xmkwb3JnatW-djpm_Xwq-5i0FtjZG0"
+    },
+    {
+     "t": "코레일 “철도화물 수송량 장기 하락세 끊고 반등…올해 1856만t\"",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122712455483115",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAF6FYcKfq815xn1jFPHulzBGvY_k95UOOjwJGz0RvTeQCcvrfUCQsyiHklbk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "고속철도",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "수색~광명 고속철도 기본설계 착수 철도망 확충 ‘속도’",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045245",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWDg7VbfNS6b8E7doDLj6eCiQzbGqSStb4OtthHu-DkFDyPw5RQCLNiNqNPgY"
+    },
+    {
+     "t": "광명시 철도망 확충 가시화…GTX-D·광명시흥선 국가철도망",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3793611",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYNG5J1yLkLNdiSWenocFdk0Xhekv_qcjPkre3eDVWKW4gws2oTLdFoPguE88"
+    },
+    {
+     "t": "KTX 광명역 병목 해소 길 열리나",
+     "u": "https://www.newsis.com/view/NISX20261227_0003924749",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBytuh1BH8Y4QFW1urtw0QMrdZPA7NnKVsikHYrZZpEredXR-5uayyTj8xIWk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "자녀",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "5억 있어도 74세에 빈털터리 된다?…\"자녀 지원에 선 그어야\"",
+     "u": "https://www.newsis.com/view/NISX20261226_0003924276",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnzwxhjqHx2LTQGRXSy_uVsGdOLk31VerTTr1uu4Gf7lI3hYXF8kOPe9sg4JQ"
+    },
+    {
+     "t": "5억 갖고 은퇴해도 74세엔 무일푼 \"자녀 지원 선 그어라\" 경고",
+     "u": "https://www.mt.co.kr/society/2026/12/27/2026122710335910987",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKcF_xFFpMVn1OXNR0ZSvIL5nOzEnIdT9OKPOluKey-tmiR4GqLZfHiIafK_c"
+    },
+    {
+     "t": "돈 많은 스크루지가 은퇴자에게 던지는 질문",
+     "u": "https://www.koreatimes.com/article/11636820",
+     "s": "미주한국일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8uqUZyEx_D-JTRyQBUvPpskihZ-wBZXCrDXUcGRlATyA-hjlbeBZ5WD1yclc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "주식시장",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "주가가 큰 폭으로 하락한 이후 주식시장 움직임은 어떠했을까? [도와줘요 자산관리]",
+     "u": "https://www.sedaily.com/article/20130866",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIhxfXcChzqyKwAUnqTfBd6IKgfwy1MDqDJcKmL8l7WnTh3TM2T7tvTC9Ii2I"
+    },
+    {
+     "t": "주식에도 때가 있다",
+     "u": "http://www.economicpost.co.kr/187576",
+     "s": "이코노믹포스트",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKSFS18kHt-MtjisACSPgdgxefrLPjXGG8B330SJJqOpP6N6WXOcBmVYlpMV8"
+    },
+    {
+     "t": "주식시장 계속 휘청휘청…‘경제적 해자’ 갖춘 기업 고르는 법 [주린이ABC]",
+     "u": "https://stock.mk.co.kr/news/view/1221278",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwA60lRpZZVOLm5xljhHNyzxwEY9wIFx7JKhZ1AbILGLzLnEr_9SyZfqOS0Mo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
   {
    "kw": "퇴직",
    "traffic": "2000+",
@@ -28673,8 +28989,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSeymOg-ZR4VVQjyndNQz-rBYPP5-UWkYwDhAWXiUGrNRwcjZyVJ-Y45Fe7fS0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "경제",
    "sec2": []
   },
@@ -28700,8 +29016,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFNUMA30eVmq7cEa23FR2zjkKiPYPSGq77kUglQWcjYbTXBZtP12DjgaU9PZA"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "연예",
    "sec2": []
   },
@@ -28729,7 +29045,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28759,7 +29075,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "경제",
    "sec2": []
   },
@@ -28787,153 +29103,9 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "경제",
    "sec2": []
-  },
-  {
-   "kw": "음주 운전",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "고창 30㎝ 폭설 속 만취 역주행…미성년 손녀 등 3명 다쳐",
-     "u": "https://www.yna.co.kr/view/AKR20261226051800055",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDGh-O0W6yB2Rzvkez0GxuVhhGwLti5HN8GlEgctTzK3tpS9efDCVeN4s2RGM"
-    },
-    {
-     "t": "어린 아이 태우고…음주운전한 엄마·할아버지",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261227132003nwh",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmWiKXao1IwXw74DiF9L-jJ3jMsGRIyyfcmQRL1rzkv2slbmHeQwkUzgZDbSQ"
-    },
-    {
-     "t": "4세 손녀 태우고 음주운전…역주행하다 SUV 들이받은 60대 남성",
-     "u": "https://www.donga.com/news/Society/article/all/20261227/135269941/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6FIN75h0MwM7X0cM4g9e49Rb6VazKs958KB6VfFGjjdmQ3V7sdm5wDw5FOYA"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "보험 사기",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
-     "u": "https://www.mk.co.kr/news/society/12243454",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgId4BgGbpEwcOrZvjwaHCCVgr9bbV0C6leu60yUS3Zft6XHce-CD4zHJ313o"
-    },
-    {
-     "t": "\"이빨 깨졌어요\"···다친 사람 없는데, 진료기록은 50회 [거짓을 청구하다]",
-     "u": "https://www.fnnews.com/news/202612181009288802",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc-kwRvjna2-PCoSbgSZjOKOd6Pddq51DFFUjsnxydzqmiJDH0c5UYMq_XjWY"
-    },
-    {
-     "t": "실비로 피부 시술받은 환자, 보험사기로 조사받는다면",
-     "u": "https://www.lawtalk.co.kr/posts/235643",
-     "s": "로톡",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTpmKMNGcpDD4816gL_M9kSrgdoDQJ9QadFBHlyqp7Mmq-uSYst5nTees82Ts"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "계엄",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속",
-     "u": "https://www.yna.co.kr/view/AKR20261226048300004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
-    },
-    {
-     "t": "전국 법원, 2주간 휴정기…내란 혐의 재판은 계속",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010457",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6MttWBcYpp5OnYd-2k6b0l-zIgDczzwW5Ia4LnFmGOMEVE-MpTr7RVlT4VOc"
-    },
-    {
-     "t": "격동의 법원 2주 휴정기, 내란 재판 계속…판사 사표 이어질지 주목",
-     "u": "https://www.fnnews.com/news/202612260600237724",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEoGc32XR8cE99oOZv4T2NSbvb7K1kEUPUSKHEdRiV5sEEgRjV2ZdNGm_xV2Y"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "12월 27일",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "[오늘의 운세] 2026년 12월 26일 띠별 운세",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
-    },
-    {
-     "t": "[오늘의 운세] 12월 27일 띠별-별자리 운세",
-     "u": "https://www.namdonews.com/news/articleView.html?idxno=933048",
-     "s": "남도일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5wM9KSOSX9cz-Tq1Y6j-5CkbcHmLDFU_26Su-3iR2dkxq_2uPYxRv0nJ4x6k"
-    },
-    {
-     "t": "[오늘의 운세] 2026년 12월 27일 오행별 행운의 컬러",
-     "u": "https://www.hankyung.com/article/2026121475357",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSN1YYVmIqLJZcDqevnfyNLIdGzs8NFevOoQ8T7WESTTuGKFqzsm1M9soR33Tc"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "한국경제",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "\"AI 거품 터지면 韓·대만 최대 피해…세계 경제 1조7000억달러 증발\"",
-     "u": "https://www.hankyung.com/article/202612273498i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNskCNILkBh2XWXaCT93iODl0l8KAgkaEIdMeAL-qvfhK-DdYERXH_lKTWjxY"
-    },
-    {
-     "t": "AI 데이터센터 투자 경쟁의 그늘…S&P 신용평가에 기업 부채 부담 부각",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855306",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ7YfGrZyGBYrnypWBrveoYDRy57ujx8sFtb3zXOvaVEORUyEmUoYucWdK8R0"
-    },
-    {
-     "t": "내년 한 해만 1000조 빌린다…美테크기업 빚, 한국 덮치나 [팩플]",
-     "u": "https://www.koreadaily.com/article/20261223120042565",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkvr6TF3MPqozFbF_y-jYJykiGU8XXin6vFWNKFosaSQaxgdFbiipQdK4zFxk"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
   }
  ]
 }
