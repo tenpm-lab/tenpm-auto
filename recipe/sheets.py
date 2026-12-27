@@ -7,6 +7,7 @@ import collect as c
 import pick_photo as p
 
 COLS, ROWS, CELL = 6, 6, 200
+SKIP = 6
 done = json.loads(p.OUT.read_text(encoding="utf-8"))
 ai = set(json.loads((p.OUT.parent / "ai.json").read_text(encoding="utf-8")))
 used = {v.split("/")[0] for v in done.values() if v}
@@ -15,17 +16,16 @@ used = {v.split("/")[0] for v in done.values() if v}
 def cands(d):
     flat = d["menu"].replace(" ", "")
     rs = sorted(d["recipes"], key=lambda r: (flat not in r["title"].replace(" ", ""), -r["views"]))
-    rs = [r for r in rs if r["id"] not in used]
-    urls = [f"{r['id']}/{k}" for k in ("mqdefault", "mq3", "mq2") for r in rs[:8]]
+        urls = [f"{r['id']}/{k}" for k in ("mqdefault", "mq3", "mq2", "mq1") for r in rs[:14]]
     out = []
     for u in urls:
         pic = p.square(f"https://i.ytimg.com/vi/{u}.jpg")
         if pic:
             title = next(r["title"] for r in rs if r["id"] == u.split("/")[0])
             out.append((u, pic, title))
-        if len(out) == COLS:
+        if len(out) == SKIP + COLS:
             break
-    return d["menu"], out
+    return d["menu"], out[SKIP:]   # 앞의 SKIP 장은 먼저 본 것
 
 
 dishes = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(c.DATA.glob("*.json"))]
