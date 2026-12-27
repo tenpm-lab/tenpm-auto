@@ -1,7 +1,7 @@
-# 뚜둥 방문자 (12/27 11:01 기준)
+# 뚜둥 방문자 (12/27 12:01 기준)
 
-- 오늘 0명 · 어제 46명
-- 최근 7일 109명 (그 전 7일 230명)
+- 오늘 1명 · 어제 46명
+- 최근 7일 110명 (그 전 7일 230명)
 
 ## 날짜별
 
@@ -18,7 +18,7 @@
 - 2026-12-24 4
 - 2026-12-25 5
 - 2026-12-26 46
-- 2026-12-27 0
+- 2026-12-27 1
 
 ## 많이 본 페이지 (7일)
 
@@ -50,3 +50,4 @@
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/chaekeopkwae.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/siseongbi.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/dupe.html
+- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/fauxzempic.html
