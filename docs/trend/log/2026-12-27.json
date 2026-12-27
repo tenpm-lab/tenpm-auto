@@ -666,7 +666,7 @@
 "kw": "서인영",
 "best": 1,
 "first": "12:32",
-"last": "14:01",
+"last": "14:16",
 "sec": "연예",
 "why": "결혼식 신부대기실에 꽃 한 송이가 없어 1억 꽃 알레르기가 진짜였는지 눈길을 끌었대요.",
 "ev": "",
@@ -697,7 +697,7 @@
 "kw": "한국경제",
 "best": 1,
 "first": "12:46",
-"last": "14:01",
+"last": "14:16",
 "sec": "경제",
 "why": "AI 거품이 터지면 한국과 대만이 최대 피해를 입는대요.",
 "ev": "",
@@ -728,7 +728,7 @@
 "kw": "계엄",
 "best": 1,
 "first": "13:01",
-"last": "14:01",
+"last": "14:16",
 "sec": "사회",
 "why": "전국 법원이 2주간 휴정기에 들어갔지만 내란 혐의 재판은 계속 진행된대요.",
 "ev": "",
@@ -747,13 +747,19 @@
 "kw": "조세",
 "best": 1,
 "first": "13:17",
-"last": "14:01",
+"last": "14:16",
 "sec": "경제",
 "why": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요.",
 "ev": "",
 "topic": "다주택자 양도세 중과 완화",
 "story": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요. 1세대1주택자가 거주할 경우 종합부동산세가 줄어들 수 있다는 정부안이 국회에 제출되었어요. 한국조세정책학회는 전기차 국내생산촉진세제 도입을 촉구했어요.",
 "news": [
+{
+"t": "[전문가 칼럼] 싸우지 않고도 이기는 사람",
+"u": "https://tfmedia.co.kr/mobile/article.html?no=210119",
+"s": "조세금융신문",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UyKeoYn9Jptx6R-gk2FY-E7wrdpGI8KYs4wcFCFsJo0YL0rdz-kBc1vG7bo"
+},
 {
 "t": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
 "u": "https://m.joseilbo.com/news/view.htm?newsid=582527",
@@ -765,12 +771,6 @@
 "u": "https://www.chosun.com/opinion/economic_focus/2026/12/23/3EYTN6RTYJAUDMDLFMTRGKXQMI/",
 "s": "조선일보",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsV6Z4OD16HqbmLC9xDY2JxrJSul6b-ZLZtFs_4i6-N_Zm3kqp8GYqjSyuBn0"
-},
-{
-"t": "[박효정 회계사의 숫자로 읽는 정비사업] 45. 1세대1주택자인데 거주하면 종합부동산세 낮아질까?",
-"u": "https://www.kueherald.co.kr/news/articleView.html?idxno=60433",
-"s": "한국도시환경헤럴드",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSictMYBtR4MYvPlDhEf1USQT988OpU9z5twCvuGSK2wFRG3MBvRCADFw8eBfs"
 }
 ]
 },
@@ -778,7 +778,7 @@
 "kw": "lng선",
 "best": 1,
 "first": "13:46",
-"last": "14:01",
+"last": "14:16",
 "sec": "경제",
 "why": "일본이 5조원을 투입해 LNG선 부활에 도전한다고 해요.",
 "ev": "큰돈",
@@ -803,7 +803,7 @@
 "kw": "강원랜드",
 "best": 1,
 "first": "14:01",
-"last": "14:01",
+"last": "14:16",
 "sec": "경제",
 "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
 "ev": "큰돈",
@@ -821,6 +821,25 @@
 "u": "https://www.pressian.com/pages/articles/2026122417524346319",
 "s": "프레시안",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhtzyLCmBE4Yw_fre2ZQ3aKJ_7DNcYYQ1jc56dHrvQgEqNyElug8Q9q0jppxo"
+}
+]
+},
+{
+"kw": "퇴직",
+"best": 1,
+"first": "14:16",
+"last": "14:16",
+"sec": "경제",
+"why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
+"ev": "",
+"topic": "퇴직연금 반도체 몰빵 손실",
+"story": "퇴직연금 상품의 금리 담합 의혹에 대해 공정위 조사가 진행 중이래요. 금융감독원은 증권사의 투자정보 제공 서비스 관리 강화에 나섰어요. 정부는 2조원 규모의 중소기업퇴직연금기금 벤처투자를 허용하기로 했어요.",
+"news": [
+{
+"t": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+"u": "https://www.hankyung.com/article/2026122411176",
+"s": "한국경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsGI8VA7euS9F_Vevc-9_3zWJsPON6au1W1Kqj196s6H0fLnIbMGIorlQWZbc"
 }
 ]
 },
@@ -1023,7 +1042,7 @@
 "kw": "음주 운전",
 "best": 2,
 "first": "13:17",
-"last": "14:01",
+"last": "14:16",
 "sec": "사회",
 "why": "성탄절 전날 강원 원주에서 음주운전 사고로 1명이 사망하고 2명이 부상당했대요.",
 "ev": "",
@@ -1228,7 +1247,7 @@
 "kw": "보험 사기",
 "best": 3,
 "first": "13:17",
-"last": "14:01",
+"last": "14:16",
 "sec": "사회",
 "why": "교통사고 12일 뒤에 풋살을 뛰었지만 보험 사기 혐의에서 무죄를 선고받았대요.",
 "ev": "",
@@ -1315,7 +1334,7 @@
 "kw": "12월 27일",
 "best": 5,
 "first": "13:17",
-"last": "14:01",
+"last": "14:16",
 "sec": "생활",
 "why": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요.",
 "ev": "",

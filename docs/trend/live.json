@@ -1282,7 +1282,7 @@
   {
    "kw": "서인영",
    "first": "12:32",
-   "last": "14:01",
+   "last": "14:16",
    "best": 1,
    "news": [
     {
@@ -1396,7 +1396,7 @@
   {
    "kw": "한국경제",
    "first": "12:46",
-   "last": "14:01",
+   "last": "14:16",
    "best": 1,
    "news": [
     {
@@ -1426,7 +1426,7 @@
   {
    "kw": "계엄",
    "first": "13:01",
-   "last": "14:01",
+   "last": "14:16",
    "best": 1,
    "news": [
     {
@@ -1456,9 +1456,15 @@
   {
    "kw": "조세",
    "first": "13:17",
-   "last": "14:01",
+   "last": "14:16",
    "best": 1,
    "news": [
+    {
+     "t": "[전문가 칼럼] 싸우지 않고도 이기는 사람",
+     "u": "https://tfmedia.co.kr/mobile/article.html?no=210119",
+     "s": "조세금융신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UyKeoYn9Jptx6R-gk2FY-E7wrdpGI8KYs4wcFCFsJo0YL0rdz-kBc1vG7bo"
+    },
     {
      "t": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
      "u": "https://m.joseilbo.com/news/view.htm?newsid=582527",
@@ -1470,12 +1476,6 @@
      "u": "https://www.chosun.com/opinion/economic_focus/2026/12/23/3EYTN6RTYJAUDMDLFMTRGKXQMI/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsV6Z4OD16HqbmLC9xDY2JxrJSul6b-ZLZtFs_4i6-N_Zm3kqp8GYqjSyuBn0"
-    },
-    {
-     "t": "[박효정 회계사의 숫자로 읽는 정비사업] 45. 1세대1주택자인데 거주하면 종합부동산세 낮아질까?",
-     "u": "https://www.kueherald.co.kr/news/articleView.html?idxno=60433",
-     "s": "한국도시환경헤럴드",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSictMYBtR4MYvPlDhEf1USQT988OpU9z5twCvuGSK2wFRG3MBvRCADFw8eBfs"
     }
    ],
    "sec": "경제",
@@ -1484,7 +1484,7 @@
   {
    "kw": "음주 운전",
    "first": "13:17",
-   "last": "14:01",
+   "last": "14:16",
    "best": 2,
    "news": [
     {
@@ -1512,7 +1512,7 @@
   {
    "kw": "보험 사기",
    "first": "13:17",
-   "last": "14:01",
+   "last": "14:16",
    "best": 3,
    "news": [
     {
@@ -1540,7 +1540,7 @@
   {
    "kw": "12월 27일",
    "first": "13:17",
-   "last": "14:01",
+   "last": "14:16",
    "best": 5,
    "news": [
     {
@@ -1568,7 +1568,7 @@
   {
    "kw": "lng선",
    "first": "13:46",
-   "last": "14:01",
+   "last": "14:16",
    "best": 1,
    "news": [
     {
@@ -1596,7 +1596,7 @@
   {
    "kw": "강원랜드",
    "first": "14:01",
-   "last": "14:01",
+   "last": "14:16",
    "best": 1,
    "news": [
     {
@@ -1652,6 +1652,34 @@
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "퇴직",
+   "first": "14:16",
+   "last": "14:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+     "u": "https://www.hankyung.com/article/2026122411176",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsGI8VA7euS9F_Vevc-9_3zWJsPON6au1W1Kqj196s6H0fLnIbMGIorlQWZbc"
+    },
+    {
+     "t": "리테일부터 IB까지···연말 증권가 덮친 규제 한파",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026122216095913658",
+     "s": "뉴스웨이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm9yV_6htMrpNXQwHLCAwYqgLdL4kb8446LYXocjKelNVbdqST6bYEnLNzyIY"
+    },
+    {
+     "t": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+     "u": "https://www.yna.co.kr/view/AKR20261219037400002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKODhFmATHh8qLfCt8h62RE8JeSm47BGEm9IEkgG-nSlCxCZy6y7UpRR-kDPk"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
@@ -3222,35 +3250,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=119425473"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkVUqiK_9UUEEgCrFSW-uyECwm-spRspY-oZMq5BfLmcMPT3Oud_HN4vtBDaM"
-  },
-  "퇴직": {
-   "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
-   "topic": "퇴직연금 반도체 몰빵 손실",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market crash"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46816937.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612224900v",
-   "story": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요. 상반기 DB에서 DC로 전환한 사람이 34만명을 넘었어요. 기업들은 희망퇴직으로 조기 대응에 나섰어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stock_Market_Crash_In_The_Saatchi_Gallery%2C_Chelsea_-_London._-_Flickr_-_Jim_Linwood.jpg",
-    "s": "https://api.openverse.org/v1/images/27e1d4e6-b9f5-472f-b877-2a8ecce87eab/thumb/?format=json",
-    "by": "Jim Linwood from London",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
   },
   "빗썸": {
    "why": "비트코인과 업비트 등 가상자산 시장 소식이 전해졌대요.",
@@ -19029,34 +19028,36 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTVYrVrYw2Sf2il6VjHKO0Bdjd3KB1ohm2HYXUnv5DHXgUYJhBCIbiza8bI7I"
   },
-  "음주 운전": {
-   "why": "성탄절 전날 강원 원주에서 음주운전 사고로 1명이 사망하고 2명이 부상당했대요.",
-   "topic": "원주 음주운전 사고",
+  "난방": {
+   "why": "실외기 한 대로 에어컨과 보일러, 급탕까지 해결하는 EHS 올인원을 국내에 출시했대요.",
+   "topic": "삼성 고효율 히트펌프 출시",
    "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
+   "ev": "신상",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "police car traffic accident"
+    "q": "air source heat pump"
    },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/25/hjs123_20261225_010454_3c81a4e4.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003101_36918.html",
-   "story": "전북 고창에서 60대 남성이 4살 손녀를 태우고 술을 마신 채 역주행하다 다른 차량과 충돌했어요. 대전에서는 30대 여성이 자녀 둘을 태우고 음주운전을 하다 택시를 들이받아 전복되는 사고가 발생했어요. 이 사고들로 미성년 손녀 등을 포함해 여러 명이 다쳤어요.",
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227015300003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227015300003",
+   "story": "삼성전자가 고효율 가정용 히트펌프 냉난방시스템 EHS 올인원을 국내에 출시했어요. 실외기 한 대로 공기 냉방과 바닥 난방, 급탕까지 모두 제공하는 기기예요. 냉방하며 버린 열로 온수까지 해결할 수 있어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/53/144775508_1d6523cd96_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3ae2f7a8-e7c7-41f6-8bbd-58d201d205fb/thumb/?format=json",
-    "by": "ojbyrne",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/96083563@N00/144775508"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Over_Haddon_Village_Hall%2C_air_source_heat_pump_-_geograph.org.uk_-_2308579.jpg",
+    "s": "https://api.openverse.org/v1/images/fbe5f06d-d536-4307-b900-fd9f3e9f044d/thumb/?format=json",
+    "by": "Peter Barr",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=107387008"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6-8bwlIivqb8-GwWG94vJ5paBuKX_IzyOGhsak1VaeelwfzoOrZE7QLE_sWw"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
   },
   "서인영": {
    "why": "결혼식 신부대기실에 꽃 한 송이가 없어 1억 꽃 알레르기가 진짜였는지 눈길을 끌었대요.",
@@ -19087,27 +19088,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcv2vs4CyoFKQNxiOCuDYQLcAcMqOgHhbgTux72FpeDRJB7637-mlTF7TkoVI"
   },
-  "lng선": {
-   "why": "일본이 5조원을 투입해 LNG선 부활에 도전한다고 해요.",
-   "topic": "일본 LNG선 부활",
+  "퇴직": {
+   "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
+   "topic": "퇴직연금 반도체 몰빵 손실",
    "tag": "",
    "by": "AI",
-   "ev": "큰돈",
+   "ev": "",
    "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "lng carrier ship"
+    "q": "stock market crash"
    },
-   "img": "https://img.hankyung.com/photo/202612/AD.46225832.1.jpg",
+   "img": "https://img.hankyung.com/photo/202612/ZK.46816937.1.jpg",
    "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612273665i",
-   "story": "일본이 5조 원을 투입해 LNG선 부활에 도전한다고 해요. HD현대와 한화오션에 도전장을 내민 셈이에요. 2032년 자국산 LNG 운반선 첫 인도를 목표로 하고 있어요.",
+   "imgu": "https://www.hankyung.com/article/202612224900v",
+   "story": "퇴직연금 상품의 금리 담합 의혹에 대해 공정위 조사가 진행 중이래요. 금융감독원은 증권사의 투자정보 제공 서비스 관리 강화에 나섰어요. 정부는 2조원 규모의 중소기업퇴직연금기금 벤처투자를 허용하기로 했어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc3_iWwi4A5qdjFWPBeWjBwxpILW1HRvR9ayQLMgSgor_V7MiLu9_jZM-q8vw"
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stock_Market_Crash_In_The_Saatchi_Gallery%2C_Chelsea_-_London._-_Flickr_-_Jim_Linwood.jpg",
+    "s": "https://api.openverse.org/v1/images/27e1d4e6-b9f5-472f-b877-2a8ecce87eab/thumb/?format=json",
+    "by": "Jim Linwood from London",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
   },
   "강원랜드": {
    "why": "오사카 리조트 개장시 연 44만명과 1조원 이상이 유출된대요.",
@@ -19169,34 +19177,34 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=7195779"
    }
   },
-  "보험 사기": {
-   "why": "교통사고 12일 뒤에 풋살을 뛰었지만 보험 사기 혐의에서 무죄를 선고받았대요.",
-   "topic": "교통사고 후 풋살 보험사기 무죄",
+  "12월 27일": {
+   "why": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요.",
+   "topic": "12월 27일 띠별 운세",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "생활",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "courtroom trial judge"
+    "q": "calendar date year"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.2c1facc787c547688136a4ad361caaef_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/society/12243454",
-   "story": "교통사고 12일 뒤에 풋살을 뛰었지만 보험 사기 혐의에서 무죄를 선고받았대요. 지난해 보험사기로 적발된 금액이 1조 1,571억 원에 달했다고 해요. AI를 이용해 교통사고를 꾸며내거나 파손 부위를 부풀리는 수법도 나오고 있어요.",
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003152800330181.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257",
+   "story": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요. KB Pay 오늘의 퀴즈 정답과 출석체크 정보도 함께 소개되었어요. 성탄 팔일 축제 중 주일인 예수, 마리아, 요셉의 성가정 축일 관련 소식도 전해졌어요.",
    "sd": "2026-12-27",
    "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/54/117048243_7cc6bb0b87_b.jpg",
-    "s": "https://api.openverse.org/v1/images/af35532e-1d85-407c-9b13-7d17fbfce967/thumb/?format=json",
-    "by": "Joe Gratz",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/63126465@N00/117048243"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgId4BgGbpEwcOrZvjwaHCCVgr9bbV0C6leu60yUS3Zft6XHce-CD4zHJ313o"
+    "u": "https://live.staticflickr.com/176/374317069_03364eeb65_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cd01ce54-2ce6-4539-a6ca-1eb77c7272f1/thumb/?format=json",
+    "by": "eliazar",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94805433@N00/374317069"
+   }
   },
   "계엄": {
    "why": "전국 법원이 2주간 휴정기에 들어갔지만 내란 혐의 재판은 계속 진행된대요.",
@@ -19229,65 +19237,56 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
   },
-  "난방": {
-   "why": "실외기 한 대로 에어컨과 보일러, 급탕까지 해결하는 EHS 올인원을 국내에 출시했대요.",
-   "topic": "삼성 고효율 히트펌프 출시",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "air source heat pump"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227015300003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227015300003",
-   "story": "삼성전자가 고효율 가정용 히트펌프 냉난방시스템 EHS 올인원을 국내에 출시했어요. 실외기 한 대로 공기 냉방과 바닥 난방, 급탕까지 모두 제공하는 기기예요. 냉방하며 버린 열로 온수까지 해결할 수 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Over_Haddon_Village_Hall%2C_air_source_heat_pump_-_geograph.org.uk_-_2308579.jpg",
-    "s": "https://api.openverse.org/v1/images/fbe5f06d-d536-4307-b900-fd9f3e9f044d/thumb/?format=json",
-    "by": "Peter Barr",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=107387008"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
-  },
-  "12월 27일": {
-   "why": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요.",
-   "topic": "12월 27일 띠별 운세",
+  "음주 운전": {
+   "why": "성탄절 전날 강원 원주에서 음주운전 사고로 1명이 사망하고 2명이 부상당했대요.",
+   "topic": "원주 음주운전 사고",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "calendar date year"
+    "q": "police car traffic accident"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003152800330181.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01108646645682456&mediaCodeNo=257",
-   "story": "12월 27일 날짜에 해당하는 띠별 및 별자리 운세가 공개되었대요. KB Pay 오늘의 퀴즈 정답과 출석체크 정보도 함께 소개되었어요. 성탄 팔일 축제 중 주일인 예수, 마리아, 요셉의 성가정 축일 관련 소식도 전해졌어요.",
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/25/hjs123_20261225_010454_3c81a4e4.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003101_36918.html",
+   "story": "전북 고창에서 60대 남성이 4살 손녀를 태우고 술을 마신 채 역주행하다 다른 차량과 충돌했어요. 대전에서는 30대 여성이 자녀 둘을 태우고 음주운전을 하다 택시를 들이받아 전복되는 사고가 발생했어요. 이 사고들로 미성년 손녀 등을 포함해 여러 명이 다쳤어요.",
    "sd": "2026-12-27",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/176/374317069_03364eeb65_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cd01ce54-2ce6-4539-a6ca-1eb77c7272f1/thumb/?format=json",
-    "by": "eliazar",
+    "u": "https://live.staticflickr.com/53/144775508_1d6523cd96_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3ae2f7a8-e7c7-41f6-8bbd-58d201d205fb/thumb/?format=json",
+    "by": "ojbyrne",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94805433@N00/374317069"
-   }
+    "src": "https://www.flickr.com/photos/96083563@N00/144775508"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6-8bwlIivqb8-GwWG94vJ5paBuKX_IzyOGhsak1VaeelwfzoOrZE7QLE_sWw"
+  },
+  "lng선": {
+   "why": "일본이 5조원을 투입해 LNG선 부활에 도전한다고 해요.",
+   "topic": "일본 LNG선 부활",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "lng carrier ship"
+   },
+   "img": "https://img.hankyung.com/photo/202612/AD.46225832.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612273665i",
+   "story": "일본이 5조 원을 투입해 LNG선 부활에 도전한다고 해요. HD현대와 한화오션에 도전장을 내민 셈이에요. 2032년 자국산 LNG 운반선 첫 인도를 목표로 하고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc3_iWwi4A5qdjFWPBeWjBwxpILW1HRvR9ayQLMgSgor_V7MiLu9_jZM-q8vw"
   },
   "한국경제": {
    "why": "AI 거품이 터지면 한국과 대만이 최대 피해를 입는대요.",
@@ -19319,6 +19318,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNskCNILkBh2XWXaCT93iODl0l8KAgkaEIdMeAL-qvfhK-DdYERXH_lKTWjxY"
+  },
+  "보험 사기": {
+   "why": "교통사고 12일 뒤에 풋살을 뛰었지만 보험 사기 혐의에서 무죄를 선고받았대요.",
+   "topic": "교통사고 후 풋살 보험사기 무죄",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom trial judge"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/27/news-p.v1.20261227.2c1facc787c547688136a4ad361caaef_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/society/12243454",
+   "story": "교통사고 12일 뒤에 풋살을 뛰었지만 보험 사기 혐의에서 무죄를 선고받았대요. 지난해 보험사기로 적발된 금액이 1조 1,571억 원에 달했다고 해요. AI를 이용해 교통사고를 꾸며내거나 파손 부위를 부풀리는 수법도 나오고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/54/117048243_7cc6bb0b87_b.jpg",
+    "s": "https://api.openverse.org/v1/images/af35532e-1d85-407c-9b13-7d17fbfce967/thumb/?format=json",
+    "by": "Joe Gratz",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/63126465@N00/117048243"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgId4BgGbpEwcOrZvjwaHCCVgr9bbV0C6leu60yUS3Zft6XHce-CD4zHJ313o"
   }
  },
  "recent": [
@@ -19909,32 +19937,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "안랩",
-   "news": [
-    {
-     "t": "5만원→34만원대…AI 해킹 공포에 몸값 '껑충'[종목e슈]",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTss26f87FP6EqkC1SMRVa_KPDalcmk9UD2PaI0nlZuQf1VpkMbkfy1fluVJb4"
-    },
-    {
-     "t": "석 달 전 100만원 넣었다면 480만원…무섭게 뛰는 '이 주식' [IT 테마주 희비교차]",
-     "u": "https://www.hankyung.com/article/2026122366386",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT66IiTCY9phFKr873zRFAlPJf_Vnvr25OGACtd7IY9BbcYpa7M1QXji_-86io"
-    },
-    {
-     "t": "안철수 의원, 밥 안먹어도 배부른 이유…안랩 주가, 한달새 3배로",
-     "u": "https://stock.mk.co.kr/news/view/1221508",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWqBzWBPnppIXGWnVsnSEywnvnQfcXIxMdJFxMQFb_93SWax041FTcpOPTNbI"
-    }
-   ],
-   "at": "2026-12-24 14:01",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "kgm 렉스턴",
@@ -21996,7 +21998,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6FIN75h0MwM7X0cM4g9e49Rb6VazKs958KB6VfFGjjdmQ3V7sdm5wDw5FOYA"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "사회",
    "sec2": []
   },
@@ -28281,7 +28283,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfsiEBGQPjgX7omkwPwHWkZg1zFeX1X8giboiQCBr4dBUOrq_D9qa3xx1fXFM"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28361,7 +28363,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkvr6TF3MPqozFbF_y-jYJykiGU8XXin6vFWNKFosaSQaxgdFbiipQdK4zFxk"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28389,7 +28391,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEoGc32XR8cE99oOZv4T2NSbvb7K1kEUPUSKHEdRiV5sEEgRjV2ZdNGm_xV2Y"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28398,6 +28400,12 @@
   {
    "kw": "조세",
    "news": [
+    {
+     "t": "[전문가 칼럼] 싸우지 않고도 이기는 사람",
+     "u": "https://tfmedia.co.kr/mobile/article.html?no=210119",
+     "s": "조세금융신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UyKeoYn9Jptx6R-gk2FY-E7wrdpGI8KYs4wcFCFsJo0YL0rdz-kBc1vG7bo"
+    },
     {
      "t": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
      "u": "https://m.joseilbo.com/news/view.htm?newsid=582527",
@@ -28409,15 +28417,9 @@
      "u": "https://www.chosun.com/opinion/economic_focus/2026/12/23/3EYTN6RTYJAUDMDLFMTRGKXQMI/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsV6Z4OD16HqbmLC9xDY2JxrJSul6b-ZLZtFs_4i6-N_Zm3kqp8GYqjSyuBn0"
-    },
-    {
-     "t": "[박효정 회계사의 숫자로 읽는 정비사업] 45. 1세대1주택자인데 거주하면 종합부동산세 낮아질까?",
-     "u": "https://www.kueherald.co.kr/news/articleView.html?idxno=60433",
-     "s": "한국도시환경헤럴드",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSictMYBtR4MYvPlDhEf1USQT988OpU9z5twCvuGSK2wFRG3MBvRCADFw8eBfs"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "경제",
    "sec2": []
   },
@@ -28443,7 +28445,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTpmKMNGcpDD4816gL_M9kSrgdoDQJ9QadFBHlyqp7Mmq-uSYst5nTees82Ts"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "사회",
    "sec2": []
   },
@@ -28469,7 +28471,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScD-9J0s_fajTYaR6jq4B3QwvCNiMM1gQds0qseIATO9M8joMhax_NhkJesKI"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "생활",
    "sec2": []
   },
@@ -28495,7 +28497,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtki12PKwLxPw9iB4CFWQE1wSkLcI3bR7McrmvmffUG2hDy8J7WmzBegxprYg"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "경제",
    "sec2": []
   },
@@ -28521,7 +28523,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhtzyLCmBE4Yw_fre2ZQ3aKJ_7DNcYYQ1jc56dHrvQgEqNyElug8Q9q0jppxo"
     }
    ],
-   "at": "2026-12-27 14:01",
+   "at": "2026-12-27 14:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28554,15 +28556,69 @@
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "퇴직",
+   "news": [
+    {
+     "t": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+     "u": "https://www.hankyung.com/article/2026122411176",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsGI8VA7euS9F_Vevc-9_3zWJsPON6au1W1Kqj196s6H0fLnIbMGIorlQWZbc"
+    },
+    {
+     "t": "리테일부터 IB까지···연말 증권가 덮친 규제 한파",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026122216095913658",
+     "s": "뉴스웨이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm9yV_6htMrpNXQwHLCAwYqgLdL4kb8446LYXocjKelNVbdqST6bYEnLNzyIY"
+    },
+    {
+     "t": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+     "u": "https://www.yna.co.kr/view/AKR20261219037400002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKODhFmATHh8qLfCt8h62RE8JeSm47BGEm9IEkgG-nSlCxCZy6y7UpRR-kDPk"
+    }
+   ],
+   "at": "2026-12-27 14:16",
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 14:01",
+ "updated": "2026-12-27 14:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "퇴직",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "똑같이 5000만원 넣었는데…만기일에 퇴직금 계좌 보고 '깜짝' [김연지의 연금빌드업]",
+     "u": "https://www.hankyung.com/article/2026122411176",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsGI8VA7euS9F_Vevc-9_3zWJsPON6au1W1Kqj196s6H0fLnIbMGIorlQWZbc"
+    },
+    {
+     "t": "리테일부터 IB까지···연말 증권가 덮친 규제 한파",
+     "u": "https://www.newsway.co.kr/news/view?ud=2026122216095913658",
+     "s": "뉴스웨이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTm9yV_6htMrpNXQwHLCAwYqgLdL4kb8446LYXocjKelNVbdqST6bYEnLNzyIY"
+    },
+    {
+     "t": "금감원, 증권사 '포모' 자극에 제동…추종매매 방지",
+     "u": "https://www.yna.co.kr/view/AKR20261219037400002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKODhFmATHh8qLfCt8h62RE8JeSm47BGEm9IEkgG-nSlCxCZy6y7UpRR-kDPk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
   {
    "kw": "강원랜드",
    "traffic": "100+",
@@ -28586,41 +28642,11 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhtzyLCmBE4Yw_fre2ZQ3aKJ_7DNcYYQ1jc56dHrvQgEqNyElug8Q9q0jppxo"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
-   ]
-  },
-  {
-   "kw": "난방",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
-     "u": "https://www.yna.co.kr/view/AKR20261227015300003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
-    },
-    {
-     "t": "삼성전자 'EHS 올인원' 히트펌프 국내 출시…실외기 한 대로 에어컨·보일러·급탕까지",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855456",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVDX74yhz7OgJZCpL7pbT1NBRp_GFy0s78UeeW9Qjb5b6sfYtQ1H_8Wd6UAZg"
-    },
-    {
-     "t": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
-     "u": "https://www.etnews.com/20261227000020",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS68Awtfo1uhZA9krjmP39jOejcj8zh_0Osus1shUX4_hqB2D1pbvJvaOxxf7Y"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "IT"
    ]
   },
   {
@@ -28646,8 +28672,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtki12PKwLxPw9iB4CFWQE1wSkLcI3bR7McrmvmffUG2hDy8J7WmzBegxprYg"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -28655,6 +28681,12 @@
    "kw": "조세",
    "traffic": "200+",
    "news": [
+    {
+     "t": "[전문가 칼럼] 싸우지 않고도 이기는 사람",
+     "u": "https://tfmedia.co.kr/mobile/article.html?no=210119",
+     "s": "조세금융신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UyKeoYn9Jptx6R-gk2FY-E7wrdpGI8KYs4wcFCFsJo0YL0rdz-kBc1vG7bo"
+    },
     {
      "t": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
      "u": "https://m.joseilbo.com/news/view.htm?newsid=582527",
@@ -28666,16 +28698,10 @@
      "u": "https://www.chosun.com/opinion/economic_focus/2026/12/23/3EYTN6RTYJAUDMDLFMTRGKXQMI/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsV6Z4OD16HqbmLC9xDY2JxrJSul6b-ZLZtFs_4i6-N_Zm3kqp8GYqjSyuBn0"
-    },
-    {
-     "t": "[박효정 회계사의 숫자로 읽는 정비사업] 45. 1세대1주택자인데 거주하면 종합부동산세 낮아질까?",
-     "u": "https://www.kueherald.co.kr/news/articleView.html?idxno=60433",
-     "s": "한국도시환경헤럴드",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSictMYBtR4MYvPlDhEf1USQT988OpU9z5twCvuGSK2wFRG3MBvRCADFw8eBfs"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -28702,8 +28728,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6FIN75h0MwM7X0cM4g9e49Rb6VazKs958KB6VfFGjjdmQ3V7sdm5wDw5FOYA"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -28730,14 +28756,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTpmKMNGcpDD4816gL_M9kSrgdoDQJ9QadFBHlyqp7Mmq-uSYst5nTees82Ts"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "계엄",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "전국 법원 2주 휴정…윤석열 등 계엄 재판은 계속",
@@ -28758,8 +28784,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEoGc32XR8cE99oOZv4T2NSbvb7K1kEUPUSKHEdRiV5sEEgRjV2ZdNGm_xV2Y"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28788,8 +28814,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScD-9J0s_fajTYaR6jq4B3QwvCNiMM1gQds0qseIATO9M8joMhax_NhkJesKI"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -28816,8 +28842,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkvr6TF3MPqozFbF_y-jYJykiGU8XXin6vFWNKFosaSQaxgdFbiipQdK4zFxk"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28846,8 +28872,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfsiEBGQPjgX7omkwPwHWkZg1zFeX1X8giboiQCBr4dBUOrq_D9qa3xx1fXFM"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
