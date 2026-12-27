@@ -137,6 +137,7 @@ def save():
 def main():
     done = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     dishes = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(c.DATA.glob("*.json"))]
+    dishes = [d for d in dishes if d["recipes"]]   # 영상이 다 지워져 빈 요리는 건너뜀(12/27)
     names = {d["menu"] for d in dishes}
     sub = {n for n in names if any(p != n and n.replace(" ", "").endswith(p.replace(" ", "")) for p in names)}
     dishes.sort(key=lambda d: (d["menu"] in sub, -max(r["views"] for r in d["recipes"])))   # 묶음 대표·인기 요리부터   # 화면 위에 뜨는 인기 요리부터

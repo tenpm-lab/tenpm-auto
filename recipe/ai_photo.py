@@ -100,6 +100,7 @@ def main():
     have = set(load(AILIST, []))
     prompts, tries = load(PROMPTS, {}), load(TRIES, {})
     dishes = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(c.DATA.glob("*.json"))]
+    dishes = [d for d in dishes if d["recipes"]]   # 영상이 다 지워져 빈 요리는 건너뜀(12/27)
     todo = sorted((d for d in dishes if not video.get(d["menu"]) and d["menu"] not in have and tries.get(d["menu"], 0) < 3),
                   key=lambda d: (tries.get(d["menu"], 0), -max(r["views"] for r in d["recipes"])))
     print(f"채울 요리 {len(todo)}개", flush=True)

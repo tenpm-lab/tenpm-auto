@@ -42,6 +42,10 @@ def main():
         sys.exit("키 없음: RECIPE_GEMINI_KEY")
     data = json.loads((docs / "data.json").read_text(encoding="utf-8"))
     meta = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
+    steps = json.loads((docs / "steps.json").read_text(encoding="utf-8"))   # 순서는 12/26부터 따로 저장
+    for d in data:
+        for r in d["r"]:
+            r["s"] = steps.get(r["id"]) or []
     # 인기 있는 것부터
     todo = sorted(((d["m"], r) for d in data for r in d["r"] if r["id"] not in meta and r["s"]), key=lambda x: -x[1]["v"])
     todo = list({r["id"]: (m, r) for m, r in todo}.values())

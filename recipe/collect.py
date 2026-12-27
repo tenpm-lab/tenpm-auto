@@ -30,7 +30,9 @@ KST = timezone(timedelta(hours=9))
 YT = os.environ.get("RECIPE_YOUTUBE_KEY", "")
 GEM = os.environ.get("RECIPE_GEMINI_KEY", "")
 MAX_MENUS = int(os.environ.get("MAX_MENUS", "45"))
-PER_MENU = 10
+PER_MENU = 15   # 12/27 사장님 "요리랑 레시피 종류도 늘려야" 10→15 (영상 정보는 같은 1점, 댓글만 몇 점 더)
+TOPUP = 10      # 하루 몫 중 레시피가 적은(4개 이하) 옛 요리를 다시 검색하는 수
+THIN = 4
 CEL_PER_MENU = 4   # 유명인 레시피 추가 몫
 GOOD = re.compile(r"맛있|존맛|대박|성공|최고|따라\s*했|해\s*먹었|해먹었|만들어\s*봤|만들어봤|맛나|감사합니다|강추|인생")
 BAD = re.compile(r"실패|별로|맛없|짜요|짰어|싱거|비려|망했")
@@ -329,7 +331,17 @@ def main():
         st["done"].remove(m) if m in st["done"] else None
     if not st.get("empty_v2"):   # 12/15 제미나이 503 때문에 잘못 '빈 요리'로 찍힌 것 되돌림
         st["empty"], st["empty_v2"] = [], 1
-    todo = [m for m in menus() if m not in st["done"] and m not in st["empty"]][:MAX_MENUS]
+    st.setdefault("topup", [])
+    thin = []
+    for m in st["done"]:
+        p = DATA / f"{slug(m)}.json"
+        if m not in st["topup"] and p.exists():
+            n = len(json.loads(p.read_text(encoding="utf-8"))["recipes"])
+            if n <= THIN:
+                thin.append((n, m))
+    thin = [m for _, m in sorted(thin)][:min(TOPUP, MAX_MENUS // 4)]
+    new = [m for m in menus() if m not in st["done"] and m not in st["empty"]][:MAX_MENUS - len(thin)]
+    todo = thin + new
     today = datetime.now(KST).strftime("%Y-%m-%d")
     print(f"오늘 모을 요리 {len(todo)}개 (남은 것 {len([m for m in menus() if m not in st['done']])}개), 모델 {model()}")
     got_total = 0
@@ -344,6 +356,10 @@ def main():
                 why = ""
             print(f"유튜브 한도/오류 {e.code} {why} → 오늘은 여기까지")
             break
+        path = DATA / f"{slug(menu)}.json"
+        old = json.loads(path.read_text(encoding="utf-8"))["recipes"] if menu in thin else []
+        had = {r["id"] for r in old}
+        vids = [v for v in vids if v["id"] not in had]
         recs = extract(menu, vids) if vids else {}
         if recs is None:   # 제미나이 붐빔 → 빈 요리로 찍지 않고 다음 날 다시
             fails += 1
@@ -371,15 +387,20 @@ def main():
             v["score"] = score(v)
             v["fetched"] = today
             keep.append(v)
+        got_total += len(keep)
+        added = len(keep)
+        keep = old + keep
         keep.sort(key=lambda x: x["score"], reverse=True)
+        if menu in thin:
+            st["topup"].append(menu)
         if keep:
-            (DATA / f"{slug(menu)}.json").write_text(json.dumps({"menu": menu, "updated": today, "recipes": keep},
+            path.write_text(json.dumps({"menu": menu, "updated": today, "recipes": keep},
                                                                ensure_ascii=False, indent=1), encoding="utf-8")
-            st["done"].append(menu)
-            got_total += len(keep)
-        else:
+            if menu not in st["done"]:
+                st["done"].append(menu)
+        elif menu not in st["done"]:
             st["empty"].append(menu)
-        print(f"[{k}/{len(todo)}] {menu}: 영상 {len(vids)} → 레시피 {len(keep)}")
+        print(f"[{k}/{len(todo)}] {menu}: 영상 {len(vids)} → 레시피 +{added} (모두 {len(keep)})")
         STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
         time.sleep(4)   # 제미나이 무료 한도(분당 요청 수) 지키기
     filled = fill_steps()
@@ -394,7 +415,7 @@ def main():
     msg = f"오늘 요리 {len(todo)}개 · 레시피 {got_total}개 새로\n전체 요리 {len(st['done'])}개 · 레시피 {n_rec}개\n순서 없는 레시피 {no_steps}개 · 남은 요리 {left}개"
     if left < MAX_MENUS * 2:
         msg += "\n⚠️ 요리 목록이 곧 바닥나요 — 목록 추가 필요"
-    notify("🍳 한끼픽 레시피 수집", msg)
+    notify("🍳 밥판사 레시피 수집", msg)
 
 
 
