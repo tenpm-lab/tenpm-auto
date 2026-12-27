@@ -236,7 +236,7 @@
   {
    "kw": "맨유 대 노팅엄 포레스트",
    "first": "01:46",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -264,7 +264,7 @@
   {
    "kw": "주앙 페드루",
    "first": "02:01",
-   "last": "03:01",
+   "last": "03:16",
    "best": 2,
    "news": [
     {
@@ -286,7 +286,7 @@
   {
    "kw": "알나스르",
    "first": "02:31",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -314,7 +314,7 @@
   {
    "kw": "굴",
    "first": "02:31",
-   "last": "03:01",
+   "last": "03:16",
    "best": 2,
    "news": [
     {
@@ -340,38 +340,64 @@
    "sec2": [
     "연예"
    ]
+  },
+  {
+   "kw": "맨유",
+   "first": "03:16",
+   "last": "03:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "이럴 수가! 맨체스터 유나이티드 추락한 에이스, '충격' 전망 나왔다…바이에른 뮌헨이 노린다 '초기 문의 진행'",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/27/MMZDKNRWHA2TOM3EGE2DOM3BMI/",
+     "s": "조선일보"
+    },
+    {
+     "t": "'김민재 동료 된다고?'...못하는데 빅클럽이 또 원한다! 바르셀로나 깜짝 임대 이어 뮌헨 이적설 \"케인 백업으로 딱\"",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701569",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnT8yrv-0J4L_yOE1pnIXWd6AA3_uiv0WIFK9GY78LfK28vPyZQc3m7cokbI"
+    },
+    {
+     "t": "‘BBC급 최고 공신력!’ 맨유 문제아, 김민재와 한솥밥 먹을까···바이에른 뮌헨, 래시포드 영입 초기 문의 진...",
+     "u": "https://sports.khan.co.kr/article/202612270606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtfrkdrmxGsT4JJX91cZ-chYufWZO9m3tj7-_D_ODwqGel6Ois1V7FHC4P3lI"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "무료중계",
+   "first": "03:16",
+   "last": "03:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
+     "u": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfbB8jcjaS8QlKPBFh7xdsdIrXXi8u0tZ1lqa6iI3SedU2-wf9-vCChMc2HlE"
+    },
+    {
+     "t": "[오피셜] 맨유에 그나마 호재, 선덜랜드도 부상 악몽 중...브로비-자카 모두 심각한 부상 당해! 추가 이탈자, 2026년 내 복귀 미정",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701496",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPG_YDem8-zMNsAycqFAzanbZJaI6SS630CjEnXZrPYaCIJY1rSLxWtsCXmQk"
+    },
+    {
+     "t": "‘맨체스터 유나이티드 초대형 호재!’ HERE WE GO 기자 확인→이것도 못 이기면 큰일...강등권 ‘단두대 매치’ 앞두고 상대 핵심 미드필더&스트라이커 결장",
+     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102725",
+     "s": "포포투",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3X9ycP3zzY-_udla0-cvcWN_j_Nps1hpzdsBCq4tKASR0dyFAuuam8-99W2U"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "썬더스 대 울산 현대모비스": {
-   "why": "공동 선두 복귀를 노리는 삼성과 시즌 첫 연승을 노리는 현대모비스의 경기가 있대요.",
-   "topic": "삼성 대 현대모비스 경기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game indoor court"
-   },
-   "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261221012400007",
-   "story": "공동 선두 복귀를 노리는 서울 삼성과 시즌 첫 연승을 노리는 울산 현대모비스의 경기가 열려요. 반등의 발판을 마련한 두 팀이 잠실에서 만난대요. 이번 경기는 스포츠토토 KBL 프로토 승부식 151회차 대상 경기에 포함되었어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8532/8502095383_ffa396979d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ad13fbaf-ed94-4b1f-be07-bf0de15b6cf9/thumb/?format=json",
-    "by": "See-ming Lee (SML)",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/48973657@N00/8502095383"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
-  },
   "화가": {
    "why": "물과 빛으로 자연의 색을 빚어낸 김택상 화백이 21일에 별세했대요.",
    "topic": "김택상 화백 별세",
@@ -17693,6 +17719,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQjwGe4fBFi6THQRhWt_jLFA0wudERD34v7Umu8SxaiA2FU0bTuuH1WqM1q4o"
   },
+  "제니": {
+   "why": "제니가 200억에 산 옛 대사관 건물을 허물고 6층 빌딩을 지을 예정이래요.",
+   "topic": "제니 용산 빌딩 신축",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern office building"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122701003212500336231.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257",
+   "story": "블랙핑크 제니가 지난해 200억 원에 매입한 옛 대사관 건물을 허물었어요. 그 자리에 지하 2층에서 지상 6층 규모의 빌딩을 지을 예정이래요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5502/11368395403_c449432f15_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aecd84e9-3e3f-4674-8be0-76c11541f643/thumb/?format=json",
+    "by": "tec_estromberg",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/92334668@N07/11368395403"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMfKY-ant2HXabwh7bNCPf1h-0RFZuu01JLcAxVP85fTKIaEhXkRO6tVG1_f0"
+  },
   "알나스르": {
    "why": "알아흘리를 꺾고 사우디 슈퍼컵 우승을 차지했대요.",
    "topic": "알나스르 사우디 슈퍼컵 우승",
@@ -17722,10 +17779,10 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQm9eWClczsc3rs7Qt5PKy9Kzmxo0y2qFybPtDSSazNsLNlFHg7IBLsOCeRV6Q"
   },
-  "맨유 대 노팅엄 포레스트": {
-   "why": "최악 성적에 빠져 성탄 연휴도 포기하고 승리만 생각한대요.",
-   "topic": "맨유 성탄 연휴 포기",
-   "tag": "스포츠",
+  "무료중계": {
+   "why": "선덜랜드가 핵심 선수의 부상 이탈을 인정하고 경기에 출전할 수 없다고 밝혔대요.",
+   "topic": "선덜랜드 핵심 선수 부상",
+   "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
@@ -17733,23 +17790,81 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "english football stadium"
+    "q": "soccer match"
    },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/27/rcv.YNA.20261221.PRU20261221046801009_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20131257",
-   "story": "프리미어리그 최하위에 머물고 있는 맨체스터 유나이티드가 노팅엄 포레스트와의 경기를 앞두고 있어요. 최악의 성적에 빠진 마우리시오 포체티노 감독은 성탄 연휴까지 포기하며 승리에 매달리고 있대요. 만약 팀이 강등될 경우 아디다스와의 대형 유니폼 계약도 타격을 입을 수 있는 위기예요.",
+   "img": "https://www.sportschosun.com/article/html/2026/12/27/2026122701001538100115871_w.jpg",
+   "imgs": "스포츠조선",
+   "imgu": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587",
+   "story": "선덜랜드가 핵심 선수의 부상 이탈을 인정하고 경기에 출전할 수 없다고 밝혔대요. 강등권 맞대결을 앞둔 맨체스터 유나이티드에게 호재로 작용하고 있어요. 구체적인 복귀 시점은 아직 알 수 없는 상태예요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7298/11351359965_213cf5b441_b.jpg",
-    "s": "https://api.openverse.org/v1/images/096c73d9-1e28-4c93-8479-cf9106272d10/thumb/?format=json",
-    "by": "Gareth1953 All Right Now",
+    "u": "https://live.staticflickr.com/2794/4045714777_6922ffcfba_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b7b65fe7-7a2c-4098-ba0b-e303e905222d/thumb/?format=json",
+    "by": "US Army Africa",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/40837632@N05/11351359965"
+    "src": "https://www.flickr.com/photos/36281822@N08/4045714777"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wYkp4JJcwsj_WdtrTMPpl_5iRTg-hBMs__meh9SaG8dDVjDukapsVmMIo_o"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfbB8jcjaS8QlKPBFh7xdsdIrXXi8u0tZ1lqa6iI3SedU2-wf9-vCChMc2HlE"
+  },
+  "맨유": {
+   "why": "바이에른 뮌헨이 맨유의 래시포드 영입을 위해 초기 문의를 진행했대요.",
+   "topic": "맨유 래시포드 뮌헨 이적설",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium"
+   },
+   "img": "https://image.chosun.com/thumb_meta.png",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/27/MMZDKNRWHA2TOM3EGE2DOM3BMI/",
+   "story": "바이에른 뮌헨이 맨체스터 유나이티드의 마커스 래시포드 영입을 위해 초기 문의를 진행했어요. 해리 케인의 부상에 따른 전력 공백으로 래시포드가 영입 후보로 거론되었어요. 현재 맨체스터 유나이티드는 리그 최하위로 추락하며 부진을 겪고 있어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Incheon_Soccer_Stadium_2.JPG",
+    "s": "https://api.openverse.org/v1/images/3f9a2cc9-61ba-473c-b2b8-91f8018df306/thumb/?format=json",
+    "by": "Waka77",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnT8yrv-0J4L_yOE1pnIXWd6AA3_uiv0WIFK9GY78LfK28vPyZQc3m7cokbI"
+  },
+  "주앙 페드루": {
+   "why": "코번트리 원정에서 해트트릭을 기록하며 시즌 8호골을 넣었대요.",
+   "topic": "주앙 페드루 해트트릭",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer player celebrating"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855610_443600_1610_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855610",
+   "story": "주앙 페드루가 코번트리 원정 경기에서 해트트릭을 기록하며 팀의 3-1 승리를 이끌었어요. 부상에서 복귀한 선발 경기에서 세 골을 넣으며 시즌 8호골을 달성했대요. 활약 직후 부상으로 교체되어 앞으로의 상태를 지켜봐야 해요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3789/14113973828_a656c14584_b.jpg",
+    "s": "https://api.openverse.org/v1/images/55b0cfc4-d150-4be7-af5e-d63a8c728246/thumb/?format=json",
+    "by": "vagueonthehow",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22017657@N05/14113973828"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaaJWmlxYrli2HbcXAR653JeRxNT0MD_DAZgnGv3jvpiTBISdlMbcmcm8anDQ"
   },
   "굴": {
    "why": "한 망에 150만 원인 태안 삼배체 굴 양식장에 출격했대요.",
@@ -17782,10 +17897,10 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTg0dtX0RZ8pvEF1Aq7sDCR4MhTaD0Ca1LKjombWnUzKphROECSXZ-c1ah9MKY"
   },
-  "주앙 페드루": {
-   "why": "코번트리 원정에서 해트트릭을 기록하며 시즌 8호골을 넣었대요.",
-   "topic": "주앙 페드루 해트트릭",
-   "tag": "",
+  "맨유 대 노팅엄 포레스트": {
+   "why": "최악 성적에 빠져 성탄 연휴도 포기하고 승리만 생각한대요.",
+   "topic": "맨유 성탄 연휴 포기",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "스포츠",
@@ -17793,54 +17908,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "soccer player celebrating"
+    "q": "english football stadium"
    },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855610_443600_1610_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855610",
-   "story": "주앙 페드루가 코번트리 원정 경기에서 해트트릭을 기록하며 팀의 3-1 승리를 이끌었어요. 부상에서 복귀한 선발 경기에서 세 골을 넣으며 시즌 8호골을 달성했대요. 활약 직후 부상으로 교체되어 앞으로의 상태를 지켜봐야 해요.",
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/27/rcv.YNA.20261221.PRU20261221046801009_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20131257",
+   "story": "프리미어리그 최하위에 머물고 있는 맨체스터 유나이티드가 노팅엄 포레스트와의 경기를 앞두고 있어요. 최악의 성적에 빠진 마우리시오 포체티노 감독은 성탄 연휴까지 포기하며 승리에 매달리고 있대요. 만약 팀이 강등될 경우 아디다스와의 대형 유니폼 계약도 타격을 입을 수 있는 위기예요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3789/14113973828_a656c14584_b.jpg",
-    "s": "https://api.openverse.org/v1/images/55b0cfc4-d150-4be7-af5e-d63a8c728246/thumb/?format=json",
-    "by": "vagueonthehow",
+    "u": "https://live.staticflickr.com/7298/11351359965_213cf5b441_b.jpg",
+    "s": "https://api.openverse.org/v1/images/096c73d9-1e28-4c93-8479-cf9106272d10/thumb/?format=json",
+    "by": "Gareth1953 All Right Now",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/22017657@N05/14113973828"
+    "src": "https://www.flickr.com/photos/40837632@N05/11351359965"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaaJWmlxYrli2HbcXAR653JeRxNT0MD_DAZgnGv3jvpiTBISdlMbcmcm8anDQ"
-  },
-  "제니": {
-   "why": "제니가 200억에 산 옛 대사관 건물을 허물고 6층 빌딩을 지을 예정이래요.",
-   "topic": "제니 용산 빌딩 신축",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern office building"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122701003212500336231.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257",
-   "story": "블랙핑크 제니가 지난해 200억 원에 매입한 옛 대사관 건물을 허물었어요. 그 자리에 지하 2층에서 지상 6층 규모의 빌딩을 지을 예정이래요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5502/11368395403_c449432f15_b.jpg",
-    "s": "https://api.openverse.org/v1/images/aecd84e9-3e3f-4674-8be0-76c11541f643/thumb/?format=json",
-    "by": "tec_estromberg",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/92334668@N07/11368395403"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMfKY-ant2HXabwh7bNCPf1h-0RFZuu01JLcAxVP85fTKIaEhXkRO6tVG1_f0"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9wYkp4JJcwsj_WdtrTMPpl_5iRTg-hBMs__meh9SaG8dDVjDukapsVmMIo_o"
   }
  },
  "recent": [
@@ -18298,32 +18382,6 @@
    ],
    "at": "2026-12-25 06:01",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "나홀로집에2",
-   "news": [
-    {
-     "t": "크리스마스는 ‘나홀로 집에’... 36년째 함께하는 케빈",
-     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/24/Q3IJJUMMSBFH3AEUSPIIIISX54/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3Vi9GQ0VdzrlbB7qPxyt4UDFBACTitxXqX92Z8e32dFRoA863h0oxMBrqh_E"
-    },
-    {
-     "t": "크리스마스 영화 편성표…‘나 홀로 집에’ OCN 방송",
-     "u": "https://www.jejutwn.com/news/article.html?no=465882",
-     "s": "제주교통복지신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn_LaAAWTUndMkDIWDT54f2chvLWfy40kLPwsaD3bHOY8Em5yz-5HuUAKOOhY"
-    },
-    {
-     "t": "‘나 홀로 집에’ 케빈 털모자, 경매가1억3000만 원 낙찰",
-     "u": "https://sports.donga.com/ent/article/all/20261223/135254316/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbyUZm55VzuggkycjSSj0A3mO6E9gpjLppWiGmtf5mQQ7D3iLrNO7p3A2xNg4"
-    }
-   ],
-   "at": "2026-12-25 03:01",
-   "sec": "생활",
    "sec2": []
   },
   {
@@ -27140,7 +27198,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqsrkWObWkqojKPvBdt4od7Tp6Fej4MyzWjaUOGLJOoVAoCIZXr_Wz86G_p0Q"
     }
    ],
-   "at": "2026-12-28 03:01",
+   "at": "2026-12-28 03:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27160,7 +27218,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReqd8vK7rOfZkLvQ1AOttT31_z8vu0i6OacosgJ9-g6GC9OZGUVv3F4xgwwZY"
     }
    ],
-   "at": "2026-12-28 03:01",
+   "at": "2026-12-28 03:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27186,7 +27244,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT32nHpQAiM1bWTagBcIehVAqgUx_c-LQayoT-LH8yqDLLSbRH29uQXLqioxqQ"
     }
    ],
-   "at": "2026-12-28 03:01",
+   "at": "2026-12-28 03:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27212,21 +27270,127 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTowfToB0ddn6Uevj-Z0RJrX-gSI4cm8tWqAYmOZTI3Ujvb14FNETEKtspSais"
     }
    ],
-   "at": "2026-12-28 03:01",
+   "at": "2026-12-28 03:16",
    "sec": "생활",
    "sec2": [
     "연예"
    ]
+  },
+  {
+   "kw": "맨유",
+   "news": [
+    {
+     "t": "이럴 수가! 맨체스터 유나이티드 추락한 에이스, '충격' 전망 나왔다…바이에른 뮌헨이 노린다 '초기 문의 진행'",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/27/MMZDKNRWHA2TOM3EGE2DOM3BMI/",
+     "s": "조선일보"
+    },
+    {
+     "t": "'김민재 동료 된다고?'...못하는데 빅클럽이 또 원한다! 바르셀로나 깜짝 임대 이어 뮌헨 이적설 \"케인 백업으로 딱\"",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701569",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnT8yrv-0J4L_yOE1pnIXWd6AA3_uiv0WIFK9GY78LfK28vPyZQc3m7cokbI"
+    },
+    {
+     "t": "‘BBC급 최고 공신력!’ 맨유 문제아, 김민재와 한솥밥 먹을까···바이에른 뮌헨, 래시포드 영입 초기 문의 진...",
+     "u": "https://sports.khan.co.kr/article/202612270606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtfrkdrmxGsT4JJX91cZ-chYufWZO9m3tj7-_D_ODwqGel6Ois1V7FHC4P3lI"
+    }
+   ],
+   "at": "2026-12-28 03:16",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "무료중계",
+   "news": [
+    {
+     "t": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
+     "u": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfbB8jcjaS8QlKPBFh7xdsdIrXXi8u0tZ1lqa6iI3SedU2-wf9-vCChMc2HlE"
+    },
+    {
+     "t": "[오피셜] 맨유에 그나마 호재, 선덜랜드도 부상 악몽 중...브로비-자카 모두 심각한 부상 당해! 추가 이탈자, 2026년 내 복귀 미정",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701496",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPG_YDem8-zMNsAycqFAzanbZJaI6SS630CjEnXZrPYaCIJY1rSLxWtsCXmQk"
+    },
+    {
+     "t": "‘맨체스터 유나이티드 초대형 호재!’ HERE WE GO 기자 확인→이것도 못 이기면 큰일...강등권 ‘단두대 매치’ 앞두고 상대 핵심 미드필더&스트라이커 결장",
+     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102725",
+     "s": "포포투",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3X9ycP3zzY-_udla0-cvcWN_j_Nps1hpzdsBCq4tKASR0dyFAuuam8-99W2U"
+    }
+   ],
+   "at": "2026-12-28 03:16",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-28 03:01",
+ "updated": "2026-12-28 03:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "맨유",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "이럴 수가! 맨체스터 유나이티드 추락한 에이스, '충격' 전망 나왔다…바이에른 뮌헨이 노린다 '초기 문의 진행'",
+     "u": "https://www.chosun.com/sports/world-football/2026/12/27/MMZDKNRWHA2TOM3EGE2DOM3BMI/",
+     "s": "조선일보"
+    },
+    {
+     "t": "'김민재 동료 된다고?'...못하는데 빅클럽이 또 원한다! 바르셀로나 깜짝 임대 이어 뮌헨 이적설 \"케인 백업으로 딱\"",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701569",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROnT8yrv-0J4L_yOE1pnIXWd6AA3_uiv0WIFK9GY78LfK28vPyZQc3m7cokbI"
+    },
+    {
+     "t": "‘BBC급 최고 공신력!’ 맨유 문제아, 김민재와 한솥밥 먹을까···바이에른 뮌헨, 래시포드 영입 초기 문의 진...",
+     "u": "https://sports.khan.co.kr/article/202612270606003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtfrkdrmxGsT4JJX91cZ-chYufWZO9m3tj7-_D_ODwqGel6Ois1V7FHC4P3lI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "무료중계",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
+     "u": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfbB8jcjaS8QlKPBFh7xdsdIrXXi8u0tZ1lqa6iI3SedU2-wf9-vCChMc2HlE"
+    },
+    {
+     "t": "[오피셜] 맨유에 그나마 호재, 선덜랜드도 부상 악몽 중...브로비-자카 모두 심각한 부상 당해! 추가 이탈자, 2026년 내 복귀 미정",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701496",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPG_YDem8-zMNsAycqFAzanbZJaI6SS630CjEnXZrPYaCIJY1rSLxWtsCXmQk"
+    },
+    {
+     "t": "‘맨체스터 유나이티드 초대형 호재!’ HERE WE GO 기자 확인→이것도 못 이기면 큰일...강등권 ‘단두대 매치’ 앞두고 상대 핵심 미드필더&스트라이커 결장",
+     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102725",
+     "s": "포포투",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3X9ycP3zzY-_udla0-cvcWN_j_Nps1hpzdsBCq4tKASR0dyFAuuam8-99W2U"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
    "kw": "알나스르",
    "traffic": "100+",
    "news": [
@@ -27249,8 +27413,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT32nHpQAiM1bWTagBcIehVAqgUx_c-LQayoT-LH8yqDLLSbRH29uQXLqioxqQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -27277,8 +27441,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTowfToB0ddn6Uevj-Z0RJrX-gSI4cm8tWqAYmOZTI3Ujvb14FNETEKtspSais"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": [
     "연예"
@@ -27307,8 +27471,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqsrkWObWkqojKPvBdt4od7Tp6Fej4MyzWjaUOGLJOoVAoCIZXr_Wz86G_p0Q"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -27329,14 +27493,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReqd8vK7rOfZkLvQ1AOttT31_z8vu0i6OacosgJ9-g6GC9OZGUVv3F4xgwwZY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "제니",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
@@ -27357,8 +27521,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4SG0tzRobSUjpPQ-uy2dRxQ0xFnmzjEgZY_tBcQCiGEzvPVDMYE3JOWOgFGA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "연예"
@@ -27387,8 +27551,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -27415,8 +27579,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRImxYCtXi2Nqu61JIJxBJByUDsuGcI-kYZFSo6TEdROl0hQYBwlICpZ2POtok"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -27445,65 +27609,9 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpvf2Xcgwi6B3BqhJzKb_n1rCONiNgUviqyQgtFD7vvYEAq9lcnKvdtv2plI4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "첼시",
-   "traffic": "",
-   "news": [
-    {
-     "t": "양민혁 철저히 외면하고 25년 만에 PL 승격하더니...'18개월 만 경질' 첼시 시절에 \"전혀 후회 없어\" 자신감",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829",
-     "s": "포포투",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReqd8vK7rOfZkLvQ1AOttT31_z8vu0i6OacosgJ9-g6GC9OZGUVv3F4xgwwZY"
-    },
-    {
-     "t": "첼시, 코번트리 시티에 3-1 승리…주앙 페드루 해트트릭",
-     "u": "https://news.jkn.co.kr/post/1201317",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiJM7UxBfMbTr2m-RFF5Nl2EfL7vYtV2yv6N4R4r0EtserKfELysFhCbz_trE"
-    },
-    {
-     "t": "Chelsea, 10위 추락 뒤 Coventry 원정…João Pedro 선발 복귀 가능성",
-     "u": "https://m.dongqiudi.com/ko/news/530521",
-     "s": "懂球帝",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsL6DakZH1-OieC79oda6b-vjGquPaud6T549D2_2jyIwScPERP9rPyiyNGLc"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "기프트",
-   "traffic": "",
-   "news": [
-    {
-     "t": "김우빈, 이번엔 박성현·김시온 숨은 재능 찾았다 (기프트)",
-     "u": "https://sports.donga.com/ent/article/all/20261227/135270631/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGh8nSoxNoZLnbIBol_WEjoTqrfYGhrx7fbq-_jlyyEqI_ZThToxdb2p-NdBY"
-    },
-    {
-     "t": "‘기프트’ 한시현, 父 양동근에 결별 선언…3억 빚에도 야구 택했다",
-     "u": "https://www.mk.co.kr/news/entertain/12243765",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3ea5Ooe4hgTpPFaUCLsQJyj52HH_yaoIjWxbOQseF6KSGeKLlL9eUbILGKqA"
-    },
-    {
-     "t": "야구선수 아이를 둔 아버지가 드라마 '기프트'를 보는 복잡한 마음",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297328",
-     "s": "OhmyNews",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxEVeQXLeVr1PsZx4ZjCFXGiGNU5jAR8Zz9SYXuHvgCS1kHhmtdsH67id3-Zg"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
    "sec2": []
   }
  ]
