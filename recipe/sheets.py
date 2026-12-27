@@ -16,7 +16,7 @@ used = {v.split("/")[0] for v in done.values() if v}
 def cands(d):
     flat = d["menu"].replace(" ", "")
     rs = sorted(d["recipes"], key=lambda r: (flat not in r["title"].replace(" ", ""), -r["views"]))
-        urls = [f"{r['id']}/{k}" for k in ("mqdefault", "mq3", "mq2", "mq1") for r in rs[:14]]
+    urls = [f"{r['id']}/{k}" for k in ("mqdefault", "mq3", "mq2", "mq1") for r in rs[:14]]
     out = []
     for u in urls:
         pic = p.square(f"https://i.ytimg.com/vi/{u}.jpg")
