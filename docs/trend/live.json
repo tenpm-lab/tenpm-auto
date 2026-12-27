@@ -3170,7 +3170,7 @@
   {
    "kw": "패트릭 위즈덤",
    "first": "22:16",
-   "last": "23:16",
+   "last": "23:31",
    "best": 1,
    "news": [
     {
@@ -3226,7 +3226,7 @@
   {
    "kw": "신유빈",
    "first": "22:46",
-   "last": "23:16",
+   "last": "23:31",
    "best": 1,
    "news": [
     {
@@ -3254,7 +3254,7 @@
   {
    "kw": "새마을금고",
    "first": "22:46",
-   "last": "23:16",
+   "last": "23:31",
    "best": 2,
    "news": [
     {
@@ -3282,7 +3282,7 @@
   {
    "kw": "제조업",
    "first": "22:46",
-   "last": "23:16",
+   "last": "23:31",
    "best": 3,
    "news": [
     {
@@ -3310,7 +3310,7 @@
   {
    "kw": "기프트",
    "first": "23:16",
-   "last": "23:16",
+   "last": "23:31",
    "best": 1,
    "news": [
     {
@@ -3338,7 +3338,7 @@
   {
    "kw": "한경",
    "first": "23:16",
-   "last": "23:16",
+   "last": "23:31",
    "best": 2,
    "news": [
     {
@@ -3368,7 +3368,7 @@
   {
    "kw": "한국남부발전",
    "first": "23:16",
-   "last": "23:16",
+   "last": "23:31",
    "best": 3,
    "news": [
     {
@@ -3396,7 +3396,7 @@
   {
    "kw": "허경환 나이",
    "first": "23:16",
-   "last": "23:16",
+   "last": "23:31",
    "best": 4,
    "news": [
     {
@@ -20781,28 +20781,150 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6g9l2GJZaF6L5OTA8bA4Fw__nrzLSCTxJTDFosaj_Ejx2Dc_0F-JTK7KU4qs"
   },
-  "한경": {
-   "why": "AI 투자 증감과 상관없이 돈을 벌 수 있는 내년 주도주를 꼽았대요.",
-   "topic": "월가 내년 AI 주도주",
+  "기프트": {
+   "why": "양동근의 아들로 나오는 한시현이 결별을 선언했대요.",
+   "topic": "드라마 기프트",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball game"
+   },
+   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/27/135270625.1.jpg",
+   "imgs": "스포츠동아",
+   "imgu": "https://sports.donga.com/ent/article/all/20261227/135270631/1",
+   "story": "tvN 드라마 기프트에서 차태훈으로 나오는 한시현이 아버지 차득수에게 결별을 선언했어요. 3억 빚에도 야구를 택하며 아버지의 굴레에서 벗어나기로 했어요. 앞으로 가족 문제 위기를 극복하고 야구에 대한 의지를 다지는 과정이 그려질 예정이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGh8nSoxNoZLnbIBol_WEjoTqrfYGhrx7fbq-_jlyyEqI_ZThToxdb2p-NdBY",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7373/13995355962_2d15997000_b.jpg",
+    "s": "https://api.openverse.org/v1/images/34d94d4f-9f13-4eef-a9ea-533328ad444f/thumb/?format=json",
+    "by": "Archives Branch, USMC History Division",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/60868061@N04/13995355962"
+   }
+  },
+  "패트릭 위즈덤": {
+   "why": "전 KIA 거포 패트릭 위즈덤이 일본프로야구 한신에 입단했대요.",
+   "topic": "위즈덤 한신 입단",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227011900007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227011900007",
+   "story": "전 KIA 타이거즈 외국인 타자 패트릭 위즈덤이 일본프로야구 한신 타이거스와 계약했어요. 미국 야구 이적 전문매체 등이 위즈덤의 일본 진출 소식을 전했는데요. 위즈덤은 내년 일본 무대에서 새로운 도전을 이어가게 됐어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
+  },
+  "새마을금고": {
+   "why": "이천새마을금고부녀회가 증포동에 이웃돕기 성금 300만 원을 기탁했대요.",
+   "topic": "이천새마을금고 이웃돕기 성금 기탁",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "donation charity money box"
+   },
+   "img": "https://cdn.cnbnews.com/news/photo/202612/1030327_533731_5624.jpg",
+   "imgs": "CNB뉴스",
+   "imgu": "https://www.cnbnews.com/news/articleView.html?idxno=1030327",
+   "story": "이천새마을금고부녀회가 증포동에 이웃돕기 성금 300만 원을 기탁했어요. 성탄절과 연말을 맞아 이천 지역에서 어려운 이웃을 돕기 위한 나눔 행렬이 이어지고 있대요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3507/3951060710_dac1c7c0b8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c21e89dc-1e37-4801-8567-ced01ea0d1dd/thumb/?format=json",
+    "by": "HowardLake",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/53941041@N00/3951060710"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7bbo-sPGxXZmRstlA8p2aw9VnfP8Za_DgGWZeRZdMlKqY-5nP3o6A-HvEwPE"
+  },
+  "제조업": {
+   "why": "내년 1분기 제조업 경기전망이 하락하면서 10곳 중 7곳이 수비 및 비상 경영에 나선대요.",
+   "topic": "내년 1분기 제조업 경기전망 하락",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "wall street stock market"
+    "q": "factory manufacturing plant"
    },
-   "img": "https://img.hankyung.com/photo/202612/01.46835169.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612273876i",
-   "story": "월가 주요 투자은행들이 AI 인프라 투자를 주도할 내년 주도주를 꼽았어요. AI 투자가 늘거나 줄어도 돈을 벌 수 있는 기업으로 아마존, 마이크로소프트, 알파벳, 메타플랫폼스가 주목받고 있어요. 하이퍼스케일러 기업들의 1조4천억달러 자본지출이 예상되면서 투자자들의 관심이 쏠리고 있어요.",
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515720005100_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227024900003",
+   "story": "내수 부진과 원자잿값 상승으로 내년 1분기 국내 제조기업들의 경기 전망이 하락했어요. 불황이 이어지면서 10곳 중 7곳은 수비 및 비상 경영에 나선대요.",
    "sd": "2026-12-27",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4-gfJwE-IxC7_yyFhdXj7wAR4j8wrWnxvQZtKaPpwVuCy7V-e--BHAocDjxk"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6238/6220899642_cbdfdd08d1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/8c01fadc-05ae-4a1a-b399-aeb9b0405964/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/6220899642"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzU4gOGul7gN1dkMc6ZQOmrPLxAwyR2HKBF6r7W_4ay81NjWrrmdNLfLwKkZQ"
+  },
+  "한국남부발전": {
+   "why": "대미투자 1호에 남부발전 직원을 보내 일감을 챙긴다고 해요.",
+   "topic": "남부발전 대미투자 직원 파견",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "power plant infrastructure"
+   },
+   "img": "https://static.mk.co.kr/facebook_mknews.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12243745",
+   "story": "정부가 대미투자 1호인 미국 엔시날 발전소에 한국남부발전 직원을 파견하기로 했어요. 현지에서 기자재 발주 정보를 파악해 한국 기업들의 일감을 챙길 예정이에요. 이를 통해 텍사스 발전소 등에서 6조원대 일감을 확보하는 것을 목표로 하고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV86_WXBKhBZwofvN1RACWv5LYxzXpw_ItFcLkJYgxalThWuFSaHl1pSHdPBs",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/71/DESERTEC-Map_large.jpg",
+    "s": "https://api.openverse.org/v1/images/a1bc0b22-7eac-400b-8608-2d3764f370d5/thumb/?format=json",
+    "by": "DESERTEC Foundation, www.desertec.org",
+    "lic": "CC BY-SA 2.5",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=6096923"
+   }
   },
   "신유빈": {
    "why": "신유빈과 임종훈이 종합탁구선수권 혼합복식 2연패에 도전한대요.",
@@ -20852,136 +20974,46 @@
    "story": "개그맨 허경환이 SBS 미운 우리 새끼에서 미모의 예비 신부 사진을 공개했어요. 배우를 닮은 외모와 피아니스트라는 정체로 큰 관심을 모았어요. 47세에 아빠가 된다는 허경환의 결혼 소식과 일상이 방송에서 공개될 예정이에요.",
    "sd": "2026-12-27",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoBaxpLPbK20-ah0KmKqzxP_lLzuNmj4octkTdkcc2lQa-1L-H_D1x_Q7-JVY"
-  },
-  "기프트": {
-   "why": "양동근의 아들로 나오는 한시현이 결별을 선언했대요.",
-   "topic": "드라마 기프트",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball game"
-   },
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/27/135270625.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/ent/article/all/20261227/135270631/1",
-   "story": "tvN 드라마 기프트에서 차태훈으로 나오는 한시현이 아버지 차득수에게 결별을 선언했어요. 3억 빚에도 야구를 택하며 아버지의 굴레에서 벗어나기로 했어요. 앞으로 가족 문제 위기를 극복하고 야구에 대한 의지를 다지는 과정이 그려질 예정이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGh8nSoxNoZLnbIBol_WEjoTqrfYGhrx7fbq-_jlyyEqI_ZThToxdb2p-NdBY"
-  },
-  "새마을금고": {
-   "why": "이천새마을금고부녀회가 증포동에 이웃돕기 성금 300만 원을 기탁했대요.",
-   "topic": "이천새마을금고 이웃돕기 성금 기탁",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "donation charity money box"
-   },
-   "img": "https://cdn.cnbnews.com/news/photo/202612/1030327_533731_5624.jpg",
-   "imgs": "CNB뉴스",
-   "imgu": "https://www.cnbnews.com/news/articleView.html?idxno=1030327",
-   "story": "이천새마을금고부녀회가 증포동에 이웃돕기 성금 300만 원을 기탁했어요. 성탄절과 연말을 맞아 이천 지역에서 어려운 이웃을 돕기 위한 나눔 행렬이 이어지고 있대요.",
-   "sd": "2026-12-27",
-   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoBaxpLPbK20-ah0KmKqzxP_lLzuNmj4octkTdkcc2lQa-1L-H_D1x_Q7-JVY",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3507/3951060710_dac1c7c0b8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c21e89dc-1e37-4801-8567-ced01ea0d1dd/thumb/?format=json",
-    "by": "HowardLake",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/53941041@N00/3951060710"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7bbo-sPGxXZmRstlA8p2aw9VnfP8Za_DgGWZeRZdMlKqY-5nP3o6A-HvEwPE"
+    "u": "https://live.staticflickr.com/3038/2420103611_8c18fc57dd_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3435cda1-024f-4172-ac27-480da782c132/thumb/?format=json",
+    "by": "apdk",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/62337512@N00/2420103611"
+   }
   },
-  "한국남부발전": {
-   "why": "대미투자 1호에 남부발전 직원을 보내 일감을 챙긴다고 해요.",
-   "topic": "남부발전 대미투자 직원 파견",
+  "한경": {
+   "why": "AI 투자 증감과 상관없이 돈을 벌 수 있는 내년 주도주를 꼽았대요.",
+   "topic": "월가 내년 AI 주도주",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
-   "sec2": [],
+   "sec2": [
+    "IT"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "power plant infrastructure"
+    "q": "wall street stock market"
    },
-   "img": "https://static.mk.co.kr/facebook_mknews.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12243745",
-   "story": "정부가 대미투자 1호인 미국 엔시날 발전소에 한국남부발전 직원을 파견하기로 했어요. 현지에서 기자재 발주 정보를 파악해 한국 기업들의 일감을 챙길 예정이에요. 이를 통해 텍사스 발전소 등에서 6조원대 일감을 확보하는 것을 목표로 하고 있어요.",
+   "img": "https://img.hankyung.com/photo/202612/01.46835169.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612273876i",
+   "story": "월가 주요 투자은행들이 AI 인프라 투자를 주도할 내년 주도주를 꼽았어요. AI 투자가 늘거나 줄어도 돈을 벌 수 있는 기업으로 아마존, 마이크로소프트, 알파벳, 메타플랫폼스가 주목받고 있어요. 하이퍼스케일러 기업들의 1조4천억달러 자본지출이 예상되면서 투자자들의 관심이 쏠리고 있어요.",
    "sd": "2026-12-27",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV86_WXBKhBZwofvN1RACWv5LYxzXpw_ItFcLkJYgxalThWuFSaHl1pSHdPBs"
-  },
-  "패트릭 위즈덤": {
-   "why": "전 KIA 거포 패트릭 위즈덤이 일본프로야구 한신에 입단했대요.",
-   "topic": "위즈덤 한신 입단",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
-   },
-   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227011900007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227011900007",
-   "story": "전 KIA 타이거즈 외국인 타자 패트릭 위즈덤이 일본프로야구 한신 타이거스와 계약했어요. 미국 야구 이적 전문매체 등이 위즈덤의 일본 진출 소식을 전했는데요. 위즈덤은 내년 일본 무대에서 새로운 도전을 이어가게 됐어요.",
-   "sd": "2026-12-27",
-   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4-gfJwE-IxC7_yyFhdXj7wAR4j8wrWnxvQZtKaPpwVuCy7V-e--BHAocDjxk",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
-  },
-  "제조업": {
-   "why": "내년 1분기 제조업 경기전망이 하락하면서 10곳 중 7곳이 수비 및 비상 경영에 나선대요.",
-   "topic": "내년 1분기 제조업 경기전망 하락",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "factory manufacturing plant"
-   },
-   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/15/PYH2026121515720005100_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227024900003",
-   "story": "내수 부진과 원자잿값 상승으로 내년 1분기 국내 제조기업들의 경기 전망이 하락했어요. 불황이 이어지면서 10곳 중 7곳은 수비 및 비상 경영에 나선대요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6238/6220899642_cbdfdd08d1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8c01fadc-05ae-4a1a-b399-aeb9b0405964/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/6220899642"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzU4gOGul7gN1dkMc6ZQOmrPLxAwyR2HKBF6r7W_4ay81NjWrrmdNLfLwKkZQ"
+    "u": "https://live.staticflickr.com/3008/2932191922_1f919d6437_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e1c37c78-a37f-427f-85d3-67b5c908ff7c/thumb/?format=json",
+    "by": "mudpig",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/11746711@N08/2932191922"
+   }
   }
  },
  "recent": [
@@ -21414,32 +21446,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "임혜진",
-   "news": [
-    {
-     "t": "[사진]고예지 '뛰어'",
-     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/23/MQYWGMZRGYYWIZDGGMYTEYZRGQ/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF56Y3560OWlMJirwBPCQnZ2P89mg1EQK843Vtz2py33NzGTSLhb6bLmtbwFY"
-    },
-    {
-     "t": "[사진]신서윤 치어리더 '응원봉 들고 종횡무진'",
-     "u": "https://www.osen.co.kr/article/G1112926662",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU2ZyOBE-52DqvU7U5TIs4rzpQCF131WjmieiNzcFXGDvgXoN5kPC3nfzI0Wc"
-    },
-    {
-     "t": "[사진]이서우 치어리더 '빛이 나는 미소'",
-     "u": "https://www.mt.co.kr/sports/2026/12/23/202612231816770382O",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO56OwoJYBgoAInKs6SwMI_vUDXX2UoU20YOOCms1MnSmWPvPfCytlTB5ZgEE"
-    }
-   ],
-   "at": "2026-12-24 23:16",
-   "sec": "스포츠",
-   "sec2": []
   },
   {
    "kw": "서태지",
@@ -30098,7 +30104,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJlJkoux-KSnFSnHza9Q5rA9reoRgTshzUNStfwHHm94YvOfjsWKg7MQjRz1U"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30150,7 +30156,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30176,7 +30182,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSAv013W7NVQEllnFpHWmCDj3j45VtOsG_QMKN1lgfj4MMyQEdgeWkeDLzZus"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "생활",
    "sec2": []
   },
@@ -30202,7 +30208,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYsj6Ie6O0g_5elrIvDg4sBQFk7n62RgHRBWy6QhienDVFe1L8QK5ucjZRaI8"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30228,7 +30234,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxEVeQXLeVr1PsZx4ZjCFXGiGNU5jAR8Zz9SYXuHvgCS1kHhmtdsH67id3-Zg"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "연예",
    "sec2": []
   },
@@ -30254,7 +30260,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfajXR73_wLIGJlbMqoXL2cVT9lnAuv6_XkEmcXsLw9QZ7nsEYjkIohhP_50A"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30282,7 +30288,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOpSKOnItQRXWyj_k2AlV8aYi-bOeqBlWcU0aJ0nCfgSuCxvUPnSQ2yt_zKdw"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30308,13 +30314,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtHKwLeQQItxq-mOh1Wib7dW78rRIin3INVYKp7Zg4P7YqDeZbDgl2_p7JZCw"
     }
    ],
-   "at": "2026-12-27 23:16",
+   "at": "2026-12-27 23:31",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 23:16",
+ "updated": "2026-12-27 23:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30343,7 +30349,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxEVeQXLeVr1PsZx4ZjCFXGiGNU5jAR8Zz9SYXuHvgCS1kHhmtdsH67id3-Zg"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -30371,7 +30377,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfajXR73_wLIGJlbMqoXL2cVT9lnAuv6_XkEmcXsLw9QZ7nsEYjkIohhP_50A"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -30401,7 +30407,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOpSKOnItQRXWyj_k2AlV8aYi-bOeqBlWcU0aJ0nCfgSuCxvUPnSQ2yt_zKdw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -30429,7 +30435,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtHKwLeQQItxq-mOh1Wib7dW78rRIin3INVYKp7Zg4P7YqDeZbDgl2_p7JZCw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -30457,8 +30463,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30485,8 +30491,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSAv013W7NVQEllnFpHWmCDj3j45VtOsG_QMKN1lgfj4MMyQEdgeWkeDLzZus"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -30513,8 +30519,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYsj6Ie6O0g_5elrIvDg4sBQFk7n62RgHRBWy6QhienDVFe1L8QK5ucjZRaI8"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -30541,8 +30547,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJlJkoux-KSnFSnHza9Q5rA9reoRgTshzUNStfwHHm94YvOfjsWKg7MQjRz1U"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30569,8 +30575,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJ5CKvWqVkzQmgkscX1lSbr55U_gpPp4NFA_KzQqpANo1mM6cdm30sbJYgvho"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30597,8 +30603,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0gtS6urRxHlS6Yif8IlDustz4yfEqCoK3abBA2Gfr5cySR-yb74OXlJteZ7w"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
