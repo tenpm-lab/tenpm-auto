@@ -592,7 +592,7 @@
   {
    "kw": "소득세",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -623,7 +623,7 @@
   {
    "kw": "김다현",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -653,7 +653,7 @@
   {
    "kw": "신인감독 김연경",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 3,
    "news": [
     {
@@ -663,16 +663,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
     },
     {
-     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
-    },
-    {
      "t": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
      "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/",
      "s": "Chosunbiz",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    },
+    {
+     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
     }
    ],
    "sec": "스포츠",
@@ -709,71 +709,37 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "날씨",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "중부지방 많은 눈‥출근길 '빙판' 주의",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003476_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYES24Mpn6plKzBWQuIhMwMbGEDQKHsAGCzbZsnFvrNd8PNuvion1vMudQxYI"
+    },
+    {
+     "t": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ34TfP3tX_2xLsrcM3vOSCakRU3SoRYFM4bJ_vTbRUU17j_N-jYa5m40NV6ZQ"
+    },
+    {
+     "t": "경기 포천·가평에 대설주의보 해제",
+     "u": "https://www.yna.co.kr/view/AKR20261228007400527",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "why": {
-  "송지효": {
-   "why": "송지효에게 9억 원을 안 준 전 대표가 고액 상습체납자에 올랐대요.",
-   "topic": "송지효 미정산금 전 대표 고액체납",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tax delinquent list"
-   },
-   "img": "https://images.khan.co.kr/article/2026/12/22/news-p.v1.20261222.c98d454d0a7c44cb97f5616f30450d65_P1.jpg",
-   "imgs": "스포츠경향",
-   "imgu": "https://sports.khan.co.kr/article/202612221535003",
-   "story": "배우 송지효에게 정산금 9억여 원을 주지 않은 전 소속사 대표 박주남 씨가 고액·상습체납자 명단에 올랐어요. 박 씨는 세금 체납액이 2억9400만 원인 것으로 밝혀졌대요. 법원이 송지효에게 정산금을 지급하라고 판결한 가운데 향후 조치가 주목돼요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Delinquent_property_tax_lien_list.jpg",
-    "s": "https://api.openverse.org/v1/images/73523c6e-6ed3-4af2-937f-d0ff01f82e47/thumb/?format=json",
-    "by": "Raquel Baranow",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=49611338"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsAQ68CjB02qN4reDC8puoj0y3utV6GPQAehtNaZUD4lXduLfTTnUUE3XX_58"
-  },
-  "지휘관": {
-   "why": "이라크서 차량 피격으로 특수대원이 사망해 이란이 미국에 보복을 예고했대요.",
-   "topic": "이라크 차량 피격 대원 사망",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military convoy attack"
-   },
-   "img": "https://www.chosun.com/resizer/v2/TKGCZMCCVZEHJAETIK66S5BENQ.png?auth=ae3656e83fd03ffc86605f74331df73a6deec956079d66da868f9b6dac8695c6&width=1111&height=583&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/opinion/contribution/2026/12/21/OAHBSEBHYJHNLAYAC6N3LO4FDU/",
-   "story": "이라크 남부에서 발생한 차량 피격과 화재로 친이란 민병대 지휘관을 포함해 4명이 숨졌어요. 이란은 이번 사건의 배후로 미국을 지목하며 보복을 예고했어요. 미군은 21일 이라크에서 이란 측을 겨냥한 공습을 단행했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7119/7866220846_04a8461bbc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cc13727a-13a1-44a4-82bc-0d5925b626b2/thumb/?format=json",
-    "by": "archer10 (Dennis)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/22490717@N02/7866220846"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRe6e5JzxN-Di1w2gCNgsbxE4_ZWAcH20qzYXbA7URagnALHRKjQCeSgQ-XOgQ"
-  },
   "충남 지진": {
    "why": "충남 서천군에서 규모 3.6 지진이 발생했대요.",
    "topic": "충남 서천 규모 3.6 지진",
@@ -8332,35 +8298,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=154549551"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsYY0BLYVJogx53cAH2ORT-V6XbkA82topJ_nwDi0Hf4sgr3YAs--Pbe9IG3g"
-  },
-  "날씨": {
-   "why": "성탄절 연휴에 최강 한파가 들이닥치고 서해안을 중심으로 많은 눈이 내렸대요.",
-   "topic": "성탄절 연휴 최강 한파",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "heavy snow winter cold"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122417275069759_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
-   "story": "성탄절 연휴에 최강 한파가 들이닥치고 서해안을 중심으로 많은 눈이 내렸대요. 찬 공기가 내려오면서 기온이 큰 폭으로 떨어졌고 수도권 체감온도가 영하 21도까지 내려갔어요. 전라 서해안과 제주 산지 등에는 30㎝가 넘는 폭설이 예보됐어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
-    "by": "Dominic's pics",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
   },
   "배재정": {
    "why": "정당법 및 정치자금법 위반 혐의로 기소된 배재정 전 의원이 1심에서 벌금형을 선고받았대요.",
@@ -18058,37 +17995,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF4w48YLxXsU7p-TZW4mDgD2r7VaKzZSp16vdcD728soB3FN8pzpEHN-xo4es"
   },
-  "신인감독 김연경": {
-   "why": "신인감독 김연경의 원더독스가 수퍼스를 꺾고 기적을 완성할지 관심을 모으고 있대요.",
-   "topic": "신인감독 김연경 원더독스",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball match court"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855589_443576_4858_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "http://www.jemin.com/news/articleView.html?idxno=855589",
-   "story": "신인감독 김연경의 원더독스가 수퍼스를 상대로 마지막 경기를 펼쳤대요. 77일간의 도전을 마친 원더독스가 프로 구단 창단 꿈을 이룰지 관심을 모으고 있대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2610/3952332816_a670c734bc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a1c4c6fc-1f6d-499d-9613-a58da83027f3/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/3952332816"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
-  },
   "이라크": {
    "why": "유조선 5척이 피격된 이라크에서 천궁-II 결제 지연 틈타 튀르키예와 프랑스가 공략하고 있대요.",
    "topic": "유조선 피격된 이라크",
@@ -18119,69 +18025,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=134721929"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHR0cofLKS1JhRMSUeQiD1q7quSlkIcT_AnlE0aeqCSNuUVEg7gdOt1u6vt8c"
-  },
-  "소득세": {
-   "why": "근로소득세 과세 체계 개편은 결정된 바가 없대요.",
-   "topic": "근로소득세 과세 체계 개편",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tax return document"
-   },
-   "img": "https://img.hankyung.com/photo/202612/99.42454284.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122741201",
-   "story": "근로소득세 과세 체계 개편은 결정된 바가 없대요. 중국은 부자들의 해외 재산까지 뒤져 소득세 360조원을 거둘 전망이래요. 노란우산은 연내 가입하면 최대 600만원을 소득공제해 준대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8069/8194658323_44342ddc6b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/58a08357-f7e0-4a96-bfed-5da5443765d6/thumb/?format=json",
-    "by": "ccPixs.com",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvy1CZR9a8-InZ0HMD5hN_MCEMuj7iyPMUp2e6qBTl0D7h2oNeTFmDNQcTAU"
-  },
-  "김다현": {
-   "why": "진안군이 가수 김다현의 자작곡 마이산을 전국에 알린대요.",
-   "topic": "가수 김다현 자작곡 마이산",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korea mountain"
-   },
-   "img": "https://cdn.hitech.co.kr/news/thumbnail/202612/64345_46376_134_v150.jpg",
-   "imgs": "하이테크정보",
-   "imgu": "https://www.hitech.co.kr/news/articleView.html?idxno=64345",
-   "story": "진안군이 가수 김다현의 자작곡 마이산을 전국에 알린대요. 김다현은 화천군 산천어축제 점등 행사에 참석했어요. 또한 김다현은 옥천군장학회에 300만원을 기탁했대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3866/14456379358_095f6dcfea_b.jpg",
-    "s": "https://api.openverse.org/v1/images/66434f35-2b1c-4c6f-8895-9cfe7a1cbd3c/thumb/?format=json",
-    "by": "GohRo",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/62503212@N08/14456379358"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3njNzP-fE9IkJGsz-ldDdJQxbO8d1BaXl2AQ4cvwWR7XvVAeJGCwKkBnhxnc"
   },
   "박서진": {
    "why": "박서진이 KBS 연예대상서 3년 연속 트로피를 받았대요.",
@@ -18242,6 +18085,129 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=16959908"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
+  },
+  "김다현": {
+   "why": "진안군이 가수 김다현의 자작곡 마이산을 전국에 알린대요.",
+   "topic": "가수 김다현 자작곡 마이산",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korea mountain"
+   },
+   "img": "https://cdn.hitech.co.kr/news/thumbnail/202612/64345_46376_134_v150.jpg",
+   "imgs": "하이테크정보",
+   "imgu": "https://www.hitech.co.kr/news/articleView.html?idxno=64345",
+   "story": "진안군이 가수 김다현의 자작곡 마이산을 전국에 알린대요. 김다현은 화천군 산천어축제 점등 행사에 참석했어요. 또한 김다현은 옥천군장학회에 300만원을 기탁했대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3866/14456379358_095f6dcfea_b.jpg",
+    "s": "https://api.openverse.org/v1/images/66434f35-2b1c-4c6f-8895-9cfe7a1cbd3c/thumb/?format=json",
+    "by": "GohRo",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/62503212@N08/14456379358"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3njNzP-fE9IkJGsz-ldDdJQxbO8d1BaXl2AQ4cvwWR7XvVAeJGCwKkBnhxnc"
+  },
+  "날씨": {
+   "why": "성탄절 연휴에 최강 한파가 들이닥치고 서해안을 중심으로 많은 눈이 내렸대요.",
+   "topic": "성탄절 연휴 최강 한파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "heavy snow winter cold"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122417275069759_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+   "story": "전국 곳곳에 눈이 내리고 아침 최저기온이 영하권으로 떨어졌어요. 어제 내린 눈이 얼어붙으면서 출근길 빙판길과 도로 살얼음에 주의하셔야 해요. 기상청은 일부 지역의 대설주의보를 해제했어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
+    "by": "Dominic's pics",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
+  },
+  "신인감독 김연경": {
+   "why": "신인감독 김연경의 원더독스가 수퍼스를 꺾고 기적을 완성할지 관심을 모으고 있대요.",
+   "topic": "신인감독 김연경 원더독스",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball match court"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855589_443576_4858_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=855589",
+   "story": "신인감독 김연경의 원더독스가 수퍼스를 상대로 마지막 경기를 펼쳤대요. 77일간의 도전을 마친 원더독스가 프로 구단 창단 꿈을 이룰지 관심을 모으고 있대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2610/3952332816_a670c734bc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a1c4c6fc-1f6d-499d-9613-a58da83027f3/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/3952332816"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
+  },
+  "소득세": {
+   "why": "근로소득세 과세 체계 개편은 결정된 바가 없대요.",
+   "topic": "근로소득세 과세 체계 개편",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "정치",
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tax return document"
+   },
+   "img": "https://img.hankyung.com/photo/202612/99.42454284.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122741201",
+   "story": "근로소득세 과세 체계 개편은 결정된 바가 없대요. 중국은 부자들의 해외 재산까지 뒤져 소득세 360조원을 거둘 전망이래요. 노란우산은 연내 가입하면 최대 600만원을 소득공제해 준대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8069/8194658323_44342ddc6b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/58a08357-f7e0-4a96-bfed-5da5443765d6/thumb/?format=json",
+    "by": "ccPixs.com",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvy1CZR9a8-InZ0HMD5hN_MCEMuj7iyPMUp2e6qBTl0D7h2oNeTFmDNQcTAU"
   }
  },
  "recent": [
@@ -18648,60 +18614,6 @@
    ]
   },
   {
-   "kw": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-   "news": [
-    {
-     "t": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747069",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ"
-    },
-    {
-     "t": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmd0cgQG-Hvdh52AQffIVxQIwKhk2DSCrobzwVyycu0D8BSHM-2REx2gWzTqs"
-    },
-    {
-     "t": "성시경, 24일 신곡 깜짝 발표..'성발라' 본캐의 귀환[공식]",
-     "u": "https://www.chosun.com/entertainments/music/2026/12/23/GQZTSOJSMM4WEZJVGFQTAZDGGY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmo2uUprdb0F-F5S1nweO5rZu5bnvS70n628YY5hC5zU_vzTmVhYuX8duysCE"
-    }
-   ],
-   "at": "2026-12-25 07:31",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "에어버스 a321neo",
-   "news": [
-    {
-     "t": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
-     "u": "https://www.mk.co.kr/news/business/12242392",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKvTC0f5mo5TRE1ipf4BM0LkJ6T6G8hzEnoniA3dvuVGmtAmAT1bRPWUxjbBk"
-    },
-    {
-     "t": "고유가 속 항공업계 기단 재편…'A321neo' 도입 열풍 이유는",
-     "u": "https://dosyahaber.com/post/a321neo-a63041d8-17537384623230",
-     "s": "Dosya Haber",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGm2lyf8WHCSq9VXOgqgHDuSjwK8LkMJVIPSDZQq4qA8ZC_s1__YhA-YlMScs"
-    },
-    {
-     "t": "국내 항공사, 좌석당 비용 낮추려 A321neo 도입 확대",
-     "u": "https://tradersunion.com/ko/news/companies/show/4853473-korean-airlines-a321neo-seat-costs/",
-     "s": "Traders Union",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-53dW6M8HAKS3T7kg4IdAA3-QJ69YUG4dVxJM5nMHYd_SXr1e-6eHrvXMdZY"
-    }
-   ],
-   "at": "2026-12-25 07:31",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "엘레나 리바키나",
    "news": [
     {
@@ -18783,60 +18695,6 @@
    "sec2": []
   },
   {
-   "kw": "대구날씨",
-   "news": [
-    {
-     "t": "[오늘 날씨] 성탄절 연휴 최강 한파…서해안 중심 많은 눈",
-     "u": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
-    },
-    {
-     "t": "강원 흐리다가 차차 맑아져…낮 최고 9도",
-     "u": "https://www.yna.co.kr/view/AKR20261225009200062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHh5_nuXUTHbfWdqcNPXw00_jx7ZBpFASpuU77drXklQbUptDxDDFhrCW7yHE"
-    },
-    {
-     "t": "[날씨] 크리스마스 최저기온 0~6도‥충청·전라·제주 많은 눈",
-     "u": "https://imnews.imbc.com/news/2026/society/article/10003086_36918.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw68mRRrM9YVqRfZ_S77YEpZFBzaUPsHOavZbHuukNPC3mYfEsk8WOj33xyuo"
-    }
-   ],
-   "at": "2026-12-25 07:31",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "네이버 시계",
-   "news": [
-    {
-     "t": "\"왕년 직함 버릴 수 있을까\" 5060 재취업 필수 질문 5가지",
-     "u": "https://story.pay.naver.com/content/4045",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQMHELVKcicFkdGLPmGMQ8UivJ9pYMfC1Q_elnMMYic6xLktva0I6VhPHT36s"
-    },
-    {
-     "t": "“경력은 바꾸는 것이 아니라 확장하는 것”…중장년 재취업 해법은",
-     "u": "https://www.sentv.co.kr/article/view/sentv202612240079",
-     "s": "서울경제TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqsOmXhJsEgBZYq0-0KB5OEkJz_6DRL8PwT9K31l8tnnjv_ykd6u_WxF7P4S8"
-    },
-    {
-     "t": "50대 퇴직했어도 중장년내일센터를 만나면...'가능한 취업'",
-     "u": "https://www.mt.co.kr/living/2026/12/22/2026122213562817571",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDHVBznYGXwaZoAK3yucrzzpaHavr4Qxjs3mxVzHeDSI9zENRkB9AZLFMK7YU"
-    }
-   ],
-   "at": "2026-12-25 07:31",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
    "kw": "이마트",
    "news": [
     {
@@ -18894,25 +18752,25 @@
    "kw": "날씨",
    "news": [
     {
-     "t": "‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747843",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_NZdeZR0h5NlJG_HqwhiwX__WbK8urjQxNLIgXppMrPjNaPnOiWyxVLGY2Ew"
-    },
-    {
-     "t": "[날씨] 성탄절 연휴 강력 한파‥서해안 중심 많은 눈",
-     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003134_37012.html",
+     "t": "중부지방 많은 눈‥출근길 '빙판' 주의",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003476_37012.html",
      "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbV9tO_VKvhuv9EuQfKHNvGQjH4aeB4YCpDi-ZjsKWneGtntkZCb8ucHh19RQ"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYES24Mpn6plKzBWQuIhMwMbGEDQKHsAGCzbZsnFvrNd8PNuvion1vMudQxYI"
     },
     {
-     "t": "강원 흐리다가 차차 맑아져…낮 최고 9도",
-     "u": "https://www.yna.co.kr/view/AKR20261225009200062",
+     "t": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ34TfP3tX_2xLsrcM3vOSCakRU3SoRYFM4bJ_vTbRUU17j_N-jYa5m40NV6ZQ"
+    },
+    {
+     "t": "경기 포천·가평에 대설주의보 해제",
+     "u": "https://www.yna.co.kr/view/AKR20261228007400527",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHh5_nuXUTHbfWdqcNPXw00_jx7ZBpFASpuU77drXklQbUptDxDDFhrCW7yHE"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
     }
    ],
-   "at": "2026-12-25 09:01",
+   "at": "2026-12-28 07:46",
    "sec": "생활",
    "sec2": []
   },
@@ -27659,7 +27517,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
     }
    ],
-   "at": "2026-12-28 07:31",
+   "at": "2026-12-28 07:46",
    "sec": "경제",
    "sec2": [
     "정치",
@@ -27688,7 +27546,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSyTzVz4jNvD5qNeqQdlvo4oiKHSKCn_Wde5JUjifKsbPwSc-S58eZuk053A"
     }
    ],
-   "at": "2026-12-28 07:31",
+   "at": "2026-12-28 07:46",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -27704,19 +27562,19 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
     },
     {
-     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
-    },
-    {
      "t": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
      "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/",
      "s": "Chosunbiz",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    },
+    {
+     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
     }
    ],
-   "at": "2026-12-28 07:31",
+   "at": "2026-12-28 07:46",
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -27752,42 +27610,39 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-28 07:31",
+ "updated": "2026-12-28 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "소득세",
-   "traffic": "100+",
+   "kw": "날씨",
+   "traffic": "200000+",
    "news": [
     {
-     "t": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
-     "u": "https://www.hankyung.com/article/2026122741201",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvy1CZR9a8-InZ0HMD5hN_MCEMuj7iyPMUp2e6qBTl0D7h2oNeTFmDNQcTAU"
+     "t": "중부지방 많은 눈‥출근길 '빙판' 주의",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003476_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYES24Mpn6plKzBWQuIhMwMbGEDQKHsAGCzbZsnFvrNd8PNuvion1vMudQxYI"
     },
     {
-     "t": "(보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다.",
-     "u": "https://m.korea.kr/briefing/actuallyView.do?newsId=148978793&pWise=mSub&pWiseSub=C1",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+     "t": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ34TfP3tX_2xLsrcM3vOSCakRU3SoRYFM4bJ_vTbRUU17j_N-jYa5m40NV6ZQ"
     },
     {
-     "t": "직장인 소득세·교통비 등 부담 줄어드나",
-     "u": "https://www.mk.co.kr/news/economy/12241482",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
+     "t": "경기 포천·가평에 대설주의보 해제",
+     "u": "https://www.yna.co.kr/view/AKR20261228007400527",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
     }
    ],
-   "mark": "same",
+   "mark": "new",
    "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "사회"
-   ]
+   "sec": "생활",
+   "sec2": []
   },
   {
    "kw": "김다현",
@@ -27820,6 +27675,37 @@
    ]
   },
   {
+   "kw": "소득세",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "'드디어 1억 넘겼는데…' 고연봉 직장인 '화들짝' 놀란 이유",
+     "u": "https://www.hankyung.com/article/2026122741201",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvy1CZR9a8-InZ0HMD5hN_MCEMuj7iyPMUp2e6qBTl0D7h2oNeTFmDNQcTAU"
+    },
+    {
+     "t": "(보도설명) 근로소득세 과세 체계 개편, 소득세 물가연동제 도입, 상속세 개편은 결정된 바 없습니다.",
+     "u": "https://m.korea.kr/briefing/actuallyView.do?newsId=148978793&pWise=mSub&pWiseSub=C1",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "직장인 소득세·교통비 등 부담 줄어드나",
+     "u": "https://www.mk.co.kr/news/economy/12241482",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
+    }
+   ],
+   "mark": "down",
+   "d": -2,
+   "sec": "경제",
+   "sec2": [
+    "정치",
+    "사회"
+   ]
+  },
+  {
    "kw": "신인감독 김연경",
    "traffic": "500+",
    "news": [
@@ -27830,56 +27716,28 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
     },
     {
-     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
-    },
-    {
      "t": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
      "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/",
      "s": "Chosunbiz",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+    },
+    {
+     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": [
     "연예"
    ]
   },
   {
-   "kw": "박서진",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "[잇슈#태그] ‘말자 할매’ 통했다…김영희, 첫 KBS 연예대상",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749055",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI"
-    },
-    {
-     "t": "[ET포토] 김종민, '올해의 예능인상 수상'",
-     "u": "https://www.etnews.com/20261227000162",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXA6mUxysBjpDHf-mQ3P3xANk7FRoGtcJfssMnRZ-SsSuCz6RcLkJvJF6WDk8"
-    },
-    {
-     "t": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-     "u": "https://www.mk.co.kr/news/hot-issues/12243545",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "재판",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
@@ -27908,8 +27766,36 @@
    ]
   },
   {
+   "kw": "박서진",
+   "traffic": "",
+   "news": [
+    {
+     "t": "[잇슈#태그] ‘말자 할매’ 통했다…김영희, 첫 KBS 연예대상",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749055",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI"
+    },
+    {
+     "t": "[ET포토] 김종민, '올해의 예능인상 수상'",
+     "u": "https://www.etnews.com/20261227000162",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXA6mUxysBjpDHf-mQ3P3xANk7FRoGtcJfssMnRZ-SsSuCz6RcLkJvJF6WDk8"
+    },
+    {
+     "t": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
+     "u": "https://www.mk.co.kr/news/hot-issues/12243545",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
+    }
+   ],
+   "mark": "down",
+   "d": -2,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "이라크",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공략",
@@ -27930,8 +27816,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5KO55yxj1KN_CICQgwSoyNmrlZNVgTgHyF18WAYWGP7io_Q4QA4-qQMQwM2w"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27960,8 +27846,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmlgB0D5DIvUWCuj7DI2PWTjT_pYlFmltDHiyDGr0UYSec5dQw4YGztqPbUFg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -27988,8 +27874,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3X9ycP3zzY-_udla0-cvcWN_j_Nps1hpzdsBCq4tKASR0dyFAuuam8-99W2U"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28016,36 +27902,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1xSX9ypY-OzTdFm7c0X0TXfgTg5vLcMvjB_Z2nQ1LnMzLF3B4DFtZHoV5QJ4"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "프리미어리그",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골",
-     "u": "https://www.yna.co.kr/view/AKR20261227014900007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF4w48YLxXsU7p-TZW4mDgD2r7VaKzZSp16vdcD728soB3FN8pzpEHN-xo4es"
-    },
-    {
-     "t": "뉴캐슬 1-2 시티, 2분 하이라이트",
-     "u": "https://kr.mancity.com/citytv/mens/newcastle-1-2-city-2-minute-highlights-63933938",
-     "s": "Manchester City FC",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb3Fjh6phZAUbYKKjHnLdf8W3skFIzwyeIagQPEs41zh3bjqPysg9WHBgk4HE"
-    },
-    {
-     "t": "'도나룸마가 또 사고 쳤다!' 상대에게 공 던져주고 철퍼덕→홀란 1골 1도움으로 수습...맨시티, 뉴캐슬 2-1 격파·2위 탈환",
-     "u": "https://www.koreadaily.com/article/20261226170024921",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEZg_DbofqIT9PFXzyPor50Cdn3rxutjoByp6Q4GCLqmFljiQ3o2KTHpJgQ_4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   }
