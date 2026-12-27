@@ -107,6 +107,9 @@ def main():
     models = [m for m in c._alts() if "flash" in m]
     models = models[2:] + models[:2]
     AIDIR.mkdir(exist_ok=True)
+    if todo and ask(models, [{"text": '{"ok":true} 이 JSON 그대로 답해'}], lambda o: o.get("ok") is True) is None:
+        print("검사할 제미나이 한도가 없음 → 그림 한도를 아끼고 다음 실행에 (12/27)")
+        return
     added, full = 0, False
     for start in range(0, len(todo), 8):
         batch = todo[start:start + 8]
