@@ -883,7 +883,7 @@
   {
    "kw": "서희원",
    "first": "10:31",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -911,7 +911,7 @@
   {
    "kw": "박승규",
    "first": "10:31",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -939,7 +939,7 @@
   {
    "kw": "박정우",
    "first": "10:46",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -995,7 +995,7 @@
   {
    "kw": "하계 올림픽 탁구 혼합 복식",
    "first": "11:16",
-   "last": "11:16",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -1023,7 +1023,7 @@
   {
    "kw": "폭음",
    "first": "11:16",
-   "last": "11:16",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -1047,101 +1047,96 @@
    ],
    "sec": "생활",
    "sec2": []
-  }
- ],
- "why": {
-  "엔비디아 주가": {
-   "why": "미국의 대중국 수출통제 감시 강화로 고객사에 중국인 퇴출을 요구했대요.",
-   "topic": "엔비디아 중국인 직원 퇴출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT",
-    "사회"
+  },
+  {
+   "kw": "보일러",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+     "u": "https://www.yna.co.kr/view/AKR20261227015300003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
+    },
+    {
+     "t": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
+     "u": "https://www.etnews.com/20261227000020",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS68Awtfo1uhZA9krjmP39jOejcj8zh_0Osus1shUX4_hqB2D1pbvJvaOxxf7Y"
+    },
+    {
+     "t": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE5Rr-GlNv7_UbBzy1z40z_a_6fUsJGgJ5wJN2tdC6NYHxyReDZUs2oHBQCNI"
+    }
    ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "computer chip manufacturing"
-   },
-   "img": "https://www.chosun.com/resizer/v2/NINOB56OAVC47CNOLVSQAJ3A4Q.png?auth=6f5937acd455a00d4618ac4cc09728d476dace96cfe9192f6b27c7baa56ee2fc&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/economy/tech_it/2026/12/22/VKOUSR7PEFHODJCGL2BYLZFBM4/",
-   "story": "미국의 대중국 수출통제 감시가 강화되면서 엔비디아가 고객사에 중국인 퇴출을 요구했대요. 미국 상원이 대중 반도체 수출통제 법안을 통과시킨 가운데 주가는 강보합세를 보였어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8004/7515248418_5a813d7ca6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8822d7d3-bd2f-4936-ad04-99fd24a96f05/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/7515248418"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm-F3uBtcxAv1rsRVOYPyovRiwhJrfdlEQy4ClX5I-WlpZinnpS0Eytvquqh0"
-  },
-  "한파": {
-   "why": "겨울철을 맞아 지자체들이 한파 대비 취약계층 안전관리를 강화하고 있대요.",
-   "topic": "지자체 한파 대응 비상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "winter cold weather"
-   },
-   "img": "https://cdn.kihoilbo.co.kr/news/photo/202612/3044538_589505_1147.jpg",
-   "imgs": "기호일보",
-   "imgu": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044538",
-   "story": "겨울철 한파를 앞두고 지자체들이 취약계층 안전관리를 강화하고 있어요. 강원특별자치도는 노인과 어린이를 위해 담요와 목도리 등 방한용품을 지원하기로 했어요. 제천소방서도 시민들에게 한파 안전수칙을 지켜 달라고 당부했어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3746/12192766884_e65b87a4fb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7e1e6660-7638-40d4-8d5f-168ea08eb436/thumb/?format=json",
-    "by": "NASA Goddard Photo and Video",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24662369@N07/12192766884"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUFbY6g9GvGn24NypLWGU9m4qqA-BRZda__mdcxvG0B3Ix2sVHgsI9h07M6d0"
-  },
-  "로보택시": {
-   "why": "자율주행차 3000대를 투입해 로보택시로 순차 전환한대요.",
-   "topic": "2028년 로보택시 전환",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
    "sec": "IT",
    "sec2": [
     "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "autonomous robotaxi car"
-   },
-   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/17/c7ff6d95f74c8bc0e281f6b8c8852827.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148978229",
-   "story": "광주에서 자율주행차 1,000대 도입과 함께 2028년 로보택시 상용화가 추진된대요. 서울택시조합도 공동사업법인 설립을 검토하며 로보택시 상용화를 추진하고 있어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Zoox_%2854920876735%29.jpg",
-    "s": "https://api.openverse.org/v1/images/08c92192-e72a-4cca-843a-47adb23aed13/thumb/?format=json",
-    "by": "Tomás Del Coro from Fabulous Las Vegas, ",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=178466908"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvHYHkF1a2CAgDWH0aB0BByIkr7rvSYBUtA_eCx8YAC9qxRtvieCABmZLHhnI"
+   ]
   },
+  {
+   "kw": "네이버클라우드",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwW9cHjPNlmtOtwNekW9nfgrHr7Fd08g0XSxJ6WbbG7wC_0nS_44IxXZ_DWHk"
+    },
+    {
+     "t": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+     "u": "https://zdnet.co.kr/view/?no=20261225205751",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1sOJEQn6gSpD-8SjbBJepro_mbs_k21rVIatwDrBZDB6wxt2oJSDbHYtHGE"
+    },
+    {
+     "t": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148245",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAqVffh6gfUzmzOjlHzFibM6AB_zxtvnrOoaTfT-VAHps1gRoLykehypMR4H8"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "트와이스",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 3,
+   "news": [
+    {
+     "t": "[포토] 나연, 한 컷",
+     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/",
+     "s": "조선일보"
+    },
+    {
+     "t": "트와이스 나연, 달라진 얼굴? 일 잘하면 됐지‥신동엽 성시경 옆 기 안 죽는 진행 빛났다[KBS 연예대상③]",
+     "u": "https://m.newsen.com/news_view.php?uid=202612262037476110",
+     "s": "뉴스엔",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4SbAfDzOYiIp7Gme9-f5FcT6bWsWeWTRjIV-RkQGK7ru2x5xVSM7ewqqRTQs"
+    },
+    {
+     "t": "[영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상)",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529493",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSONfafq4XJxELo5z22-BSh5yYIdlfNZKJ3-mis4dWLYo4JJ7i96ITdBnvN618"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  }
+ ],
+ "why": {
   "오현규": {
    "why": "교체투입된 지 9분 만에 2골을 터뜨리며 강렬한 에너지를 보여줬대요.",
    "topic": "오현규 교체투입 9분 만에 멀티골",
@@ -18464,64 +18459,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
   },
-  "박정우": {
-   "why": "김호령이 떠난 KIA 외야의 중심을 잡아야 한대요.",
-   "topic": "KIA 외야수 박정우",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball outfielder"
-   },
-   "img": "https://www.chosun.com/resizer/v2/GUZWKYZTMQ2GEOLEGRQTEY3EGE.jpg?auth=272d2353607cfdb530ce6a44343322e1ac8615f509212fc74b923e6903abe56c&width=700&height=367&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
-   "story": "김호령이 키움 히어로즈와 4년 최대 55억원에 계약하며 KIA 타이거즈를 떠났어요. 김호령이 떠난 KIA 외야의 중심을 박정우가 잡아야 한대요. 박정우는 11년 차를 맞아 백업을 청산하고 새 희망이 될 수 있을지 주목돼요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sunset_HS_with_baseball_outfield_and_fence_in_foreground_%282016%29.jpg",
-    "s": "https://api.openverse.org/v1/images/56599651-5ab9-44fd-ac89-8d48fe1abc94/thumb/?format=json",
-    "by": "Steve Morgan",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=74092726"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkoh89ujIhhG8fu92XkPjikbZrzGWMkYealv3L58h2SjJmIUY2Fe1VRlIdQNo"
-  },
-  "하계 올림픽 탁구 혼합 복식": {
-   "why": "세계 1위 임종훈-신유빈 조가 탁구 종합선수권 4강에 안착했대요.",
-   "topic": "임종훈 신유빈 탁구 4강 진출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "table tennis match"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269280.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
-   "story": "세계 1위 임종훈-신유빈 조가 탁구 종합선수권 4강에 안착했어요. 대회 2연패를 향해 순항하고 있대요. 오는 27일 결승 진출을 다툴 예정이래요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDQ2MTU2MjYtaW1hZ2UuanBn.jpg",
-    "s": "https://api.openverse.org/v1/images/164c4ad3-6ad6-43b9-8f19-24a369ca4b7e/thumb/?format=json",
-    "by": "thewhitehouse",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/8708672/photo-image-public-domain-person-white"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
-  },
   "한화오션": {
    "why": "다쏘시스템과 한화오션이 조선 특화 AI 기술을 공동 개발한다고 해요.",
    "topic": "다쏘시스템 한화오션 AI 개발",
@@ -18553,35 +18490,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWDzji6-90x00FjdQUUgN-a14M4UcCop-GjXK_Vr213kMsQJ9SVIjZSkGY1U"
   },
-  "서희원": {
-   "why": "구준엽과 고(故) 서희원의 타이베이 신혼집이 매입가보다 약 8억 원 낮게 팔렸대요.",
-   "topic": "구준엽 故서희원 신혼집 매각",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury apartment building taipei"
-   },
-   "img": "https://img1.newsis.com/2025/02/05/NISI20250205_0001763111_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261226_0003924500",
-   "story": "구준엽과 고(故) 서희원의 타이베이 신혼집이 매입가보다 약 8억 원 낮게 팔렸대요. 해당 고급 주택은 약 138억 원에 매각된 것으로 알려졌어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3806/9036255305_0263e83bf9_b.jpg",
-    "s": "https://api.openverse.org/v1/images/caf9dd2b-2990-471f-853d-52c6e7619507/thumb/?format=json",
-    "by": "準建築人手札網站 Forgemind ArchiMedia",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44343967@N00/9036255305"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGrGqVDucKK2jNULWFdqBgT2tXqeJbKBIeUl6bB_FF4xR82ixjoAEQGR0U_tI"
-  },
   "조상우": {
    "why": "KIA의 선수 영입과 투수 가치 상승에 대한 전망이 나왔대요.",
    "topic": "KIA 조상우 관련 보도",
@@ -18611,34 +18519,80 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQysfzSb2wZr9z8td0s8-gFOS4vCTy4hDEDnQwidUwh57KH0LIXMbVIBAj-QCU"
   },
-  "박승규": {
-   "why": "KS 타율 5할을 기록한 9라운더 박승규가 2027년 활약을 다짐했대요.",
-   "topic": "삼성 박승규 KS 활약",
+  "김국희": {
+   "why": "가수에서 대통령 곁을 지키는 비서실장으로 완벽 변신했대요.",
+   "topic": "배우 김국희 비서실장 변신",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
+    "t": "person",
+    "q": "김국희"
    },
-   "img": "https://www.chosun.com/resizer/v2/5EBP5VWW7BEILIPMBGHJZ25MAI.jpg?auth=5b3412bce882bd38006f8b1f1dc61ba649657f0fb9b713ca1a00cea5d57d10f4&width=530&height=278&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/",
-   "story": "KS 타율 5할을 기록한 9라운더 박승규가 2027년 활약을 다짐했대요. 308억 원에 계약한 구자욱이 떠난 자리를 채울지 주목받고 있어요.",
+   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
+   "imgs": "MBC",
+   "imgu": "https://m.imbc.com/enews/view/529462",
+   "story": "배우 김국희가 넷플릭스 영화 크로스 2에서 대통령을 보좌하는 비서실장으로 변신했어요. 가수에서 대통령 곁을 지키는 비서실장으로 분해 차분한 카리스마와 묵직한 존재감을 발휘했대요. 또한 차승원과 함께 출연한 작품이 글로벌 2위에 오르며 화제가 되었어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/KIMGUKHEE.jpg/960px-KIMGUKHEE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/KIMGUKHEE.jpg/960px-KIMGUKHEE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "PARKJAEHWAN4U",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:KIMGUKHEE.jpg"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZKYxHvDQYNqZCWiZ5riCqSBHNX1CNuZreJdZW51607HdMB9ahkn-P6XPK5d4"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTqc6nccmy_nmC3F2z3EZAvF8PTGcMydwlAMFMNJ8AFCXXxxrLMQISi6Z5k30"
+  },
+  "보일러": {
+   "why": "냉방하며 버린 열로 온수까지 쓰는 EHS 올인원을 출시했대요.",
+   "topic": "삼성 에어컨 보일러 출시",
+   "tag": "",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "heat pump boiler"
+   },
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227015300003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227015300003",
+   "story": "삼성전자가 실외기 한 대로 공기 냉방과 바닥 난방, 급탕을 모두 제공하는 가정용 히트펌프 EHS 올인원을 국내에 출시했어요. 냉방하며 버린 열로 온수까지 쓰는 고효율 제품이래요. 에어컨과 보일러를 따로 둘 필요 없이 하나로 통합한 것이 특징이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
+  },
+  "네이버클라우드": {
+   "why": "사이버 공격으로 일부 고객사 관리자 정보가 유출됐대요.",
+   "topic": "네이버클라우드 해킹 정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cyber attack server room"
+   },
+   "img": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/25/desk_20261225_202024_1_17_Large.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
+   "story": "네이버클라우드의 공공기관용 서비스가 사이버 공격을 받아 일부 고객사의 관리자 정보가 유출됐어요. 이로 인해 국내 클라우드 서비스 사업자의 안전성 평가 실효성 논란이 일고 있어요. 이에 따라 전체 고객을 대상으로 긴급 보안 조치가 시행되었대요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwW9cHjPNlmtOtwNekW9nfgrHr7Fd08g0XSxJ6WbbG7wC_0nS_44IxXZ_DWHk"
   },
   "폭음": {
    "why": "조금씩 자주 마시는 것과 가끔 폭음하는 것 중 어떤 게 더 안 좋을지 다뤘대요.",
@@ -18669,9 +18623,30 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-dg3QO7ncML6EVjILiKzk2QyRj4xJ-foH5sPW1YXz_O4uUEzAQAJ1x0livhI"
   },
-  "김국희": {
-   "why": "가수에서 대통령 곁을 지키는 비서실장으로 완벽 변신했대요.",
-   "topic": "배우 김국희 비서실장 변신",
+  "트와이스": {
+   "why": "신동엽, 성시경 옆에서 기 안 죽는 진행이 빛났대요.",
+   "topic": "트와이스 나연 진행 활약",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "kpop girl group concert"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MY3WEZBRHFSTGYRQHFRTCMZTG4.jpg?auth=604e376b237a85cea39b987347c041e31277a4df3138e82422d754a60541c6db&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/",
+   "story": "트와이스 멤버 나연이 제40회 KBS 연예대상 MC로 참석했어요. 신동엽, 성시경과 함께 시상식 진행을 맡았어요. 두 사람 옆에서도 기 안 죽는 매끄러운 진행이 빛났대요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4SbAfDzOYiIp7Gme9-f5FcT6bWsWeWTRjIV-RkQGK7ru2x5xVSM7ewqqRTQs"
+  },
+  "서희원": {
+   "why": "구준엽과 고(故) 서희원의 타이베이 신혼집이 매입가보다 약 8억 원 낮게 팔렸대요.",
+   "topic": "구준엽 故서희원 신혼집 매각",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18679,24 +18654,111 @@
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "김국희"
+    "t": "thing",
+    "q": "luxury apartment building taipei"
    },
-   "img": "https://img.imbc.com/commons/2018/image/enews/meta_enter.jpg",
-   "imgs": "MBC",
-   "imgu": "https://m.imbc.com/enews/view/529462",
-   "story": "배우 김국희가 넷플릭스 영화 크로스 2에서 대통령을 보좌하는 비서실장으로 변신했어요. 가수에서 대통령 곁을 지키는 비서실장으로 분해 차분한 카리스마와 묵직한 존재감을 발휘했대요. 또한 차승원과 함께 출연한 작품이 글로벌 2위에 오르며 화제가 되었어요.",
+   "img": "https://img1.newsis.com/2025/02/05/NISI20250205_0001763111_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261226_0003924500",
+   "story": "구준엽과 고(故) 서희원의 타이베이 신혼집이 매입가보다 약 8억 원 낮게 팔렸대요. 해당 고급 주택은 약 138억 원에 매각된 것으로 알려졌어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/KIMGUKHEE.jpg/960px-KIMGUKHEE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/KIMGUKHEE.jpg/960px-KIMGUKHEE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "PARKJAEHWAN4U",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:KIMGUKHEE.jpg"
+    "u": "https://live.staticflickr.com/3806/9036255305_0263e83bf9_b.jpg",
+    "s": "https://api.openverse.org/v1/images/caf9dd2b-2990-471f-853d-52c6e7619507/thumb/?format=json",
+    "by": "準建築人手札網站 Forgemind ArchiMedia",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44343967@N00/9036255305"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTqc6nccmy_nmC3F2z3EZAvF8PTGcMydwlAMFMNJ8AFCXXxxrLMQISi6Z5k30"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGrGqVDucKK2jNULWFdqBgT2tXqeJbKBIeUl6bB_FF4xR82ixjoAEQGR0U_tI"
+  },
+  "박정우": {
+   "why": "김호령이 떠난 KIA 외야의 중심을 잡아야 한대요.",
+   "topic": "KIA 외야수 박정우",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball outfielder"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GUZWKYZTMQ2GEOLEGRQTEY3EGE.jpg?auth=272d2353607cfdb530ce6a44343322e1ac8615f509212fc74b923e6903abe56c&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
+   "story": "김호령이 키움 히어로즈와 4년 최대 55억원에 계약하며 KIA 타이거즈를 떠났어요. 김호령이 떠난 KIA 외야의 중심을 박정우가 잡아야 한대요. 박정우는 11년 차를 맞아 백업을 청산하고 새 희망이 될 수 있을지 주목돼요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sunset_HS_with_baseball_outfield_and_fence_in_foreground_%282016%29.jpg",
+    "s": "https://api.openverse.org/v1/images/56599651-5ab9-44fd-ac89-8d48fe1abc94/thumb/?format=json",
+    "by": "Steve Morgan",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=74092726"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRkoh89ujIhhG8fu92XkPjikbZrzGWMkYealv3L58h2SjJmIUY2Fe1VRlIdQNo"
+  },
+  "박승규": {
+   "why": "KS 타율 5할을 기록한 9라운더 박승규가 2027년 활약을 다짐했대요.",
+   "topic": "삼성 박승규 KS 활약",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://www.chosun.com/resizer/v2/5EBP5VWW7BEILIPMBGHJZ25MAI.jpg?auth=5b3412bce882bd38006f8b1f1dc61ba649657f0fb9b713ca1a00cea5d57d10f4&width=530&height=278&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/baseball/2026/12/26/MJTDENZVMIYGEZDBMU3TKOJYG4/",
+   "story": "KS 타율 5할을 기록한 9라운더 박승규가 2027년 활약을 다짐했대요. 308억 원에 계약한 구자욱이 떠난 자리를 채울지 주목받고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZKYxHvDQYNqZCWiZ5riCqSBHNX1CNuZreJdZW51607HdMB9ahkn-P6XPK5d4"
+  },
+  "하계 올림픽 탁구 혼합 복식": {
+   "why": "세계 1위 임종훈-신유빈 조가 탁구 종합선수권 4강에 안착했대요.",
+   "topic": "임종훈 신유빈 탁구 4강 진출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "table tennis match"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269280.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1",
+   "story": "세계 1위 임종훈-신유빈 조가 탁구 종합선수권 4강에 안착했어요. 대회 2연패를 향해 순항하고 있대요. 오는 27일 결승 진출을 다툴 예정이래요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL2ZsNTE2NDQ2MTU2MjYtaW1hZ2UuanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/164c4ad3-6ad6-43b9-8f19-24a369ca4b7e/thumb/?format=json",
+    "by": "thewhitehouse",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/8708672/photo-image-public-domain-person-white"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-U0AjVYcESh0sKC07qxSzqnDEzx2WidIDyuJ6sSaSzQcKqDG4EKVcClEj7Bk"
   }
  },
  "recent": [
@@ -19477,32 +19539,6 @@
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "충남대",
-   "news": [
-    {
-     "t": "통합신청서 연내 제출해야 하는데…충남대 통합 재심의는 내년?",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8745563",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQn7GFyFdkS8jReU8dgMOzJe0mRSfDwfyOpmHkJQAr46l6F7p6IqvkbmbQNEdA"
-    },
-    {
-     "t": "충남대 \"평의원회에 연내 재심사 요청\"…공주대 평의원회, 심사 보류(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261222123851063",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyFv15xKG3Igz3SjNiAP9JKYbfasly9Oh2TvAAq83TpZmH8RPs7a8is374HvY"
-    },
-    {
-     "t": "통합 시한 코앞…충남대, 평의원회에 재심의 호소",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261222170958t77",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAQb_aDZh4G-h6GUeHczzyQxtdc-5mRrHEYB1-E8-5kEnrkZTkC4emdfDL634"
-    }
-   ],
-   "at": "2026-12-24 11:16",
-   "sec": "사회",
-   "sec2": []
   },
   {
    "kw": "천소윤",
@@ -28020,7 +28056,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThcPYlVjsov3faExZT92CsaMUnGxbRsTWg20_n8yNQXk_kPwEkfRq5CnXASwo"
     }
    ],
-   "at": "2026-12-27 11:16",
+   "at": "2026-12-27 11:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28046,7 +28082,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTrfV7lyilO5fxOLf0KcYxY3qNHgeNTdXX_J6v1GE1vxGamuqJSvp5Wc76H88E"
     }
    ],
-   "at": "2026-12-27 11:16",
+   "at": "2026-12-27 11:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28072,7 +28108,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtJq5Gl8OETXzMju7vhu4Lsix-IWpV9EC482sig0lpzrUZLeDeRPz2NNklWT8"
     }
    ],
-   "at": "2026-12-27 11:16",
+   "at": "2026-12-27 11:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28124,7 +28160,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "at": "2026-12-27 11:16",
+   "at": "2026-12-27 11:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28150,18 +28186,186 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0olE3B9iplq_vmlvmPvafv-gdm5LcOxW0ZGehkUjD8EW1K6d6jbXqdfWoJ6c"
     }
    ],
-   "at": "2026-12-27 11:16",
+   "at": "2026-12-27 11:31",
    "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "보일러",
+   "news": [
+    {
+     "t": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+     "u": "https://www.yna.co.kr/view/AKR20261227015300003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
+    },
+    {
+     "t": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
+     "u": "https://www.etnews.com/20261227000020",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS68Awtfo1uhZA9krjmP39jOejcj8zh_0Osus1shUX4_hqB2D1pbvJvaOxxf7Y"
+    },
+    {
+     "t": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE5Rr-GlNv7_UbBzy1z40z_a_6fUsJGgJ5wJN2tdC6NYHxyReDZUs2oHBQCNI"
+    }
+   ],
+   "at": "2026-12-27 11:31",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "네이버클라우드",
+   "news": [
+    {
+     "t": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwW9cHjPNlmtOtwNekW9nfgrHr7Fd08g0XSxJ6WbbG7wC_0nS_44IxXZ_DWHk"
+    },
+    {
+     "t": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+     "u": "https://zdnet.co.kr/view/?no=20261225205751",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1sOJEQn6gSpD-8SjbBJepro_mbs_k21rVIatwDrBZDB6wxt2oJSDbHYtHGE"
+    },
+    {
+     "t": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148245",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAqVffh6gfUzmzOjlHzFibM6AB_zxtvnrOoaTfT-VAHps1gRoLykehypMR4H8"
+    }
+   ],
+   "at": "2026-12-27 11:31",
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "트와이스",
+   "news": [
+    {
+     "t": "[포토] 나연, 한 컷",
+     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/",
+     "s": "조선일보"
+    },
+    {
+     "t": "트와이스 나연, 달라진 얼굴? 일 잘하면 됐지‥신동엽 성시경 옆 기 안 죽는 진행 빛났다[KBS 연예대상③]",
+     "u": "https://m.newsen.com/news_view.php?uid=202612262037476110",
+     "s": "뉴스엔",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4SbAfDzOYiIp7Gme9-f5FcT6bWsWeWTRjIV-RkQGK7ru2x5xVSM7ewqqRTQs"
+    },
+    {
+     "t": "[영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상)",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529493",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSONfafq4XJxELo5z22-BSh5yYIdlfNZKJ3-mis4dWLYo4JJ7i96ITdBnvN618"
+    }
+   ],
+   "at": "2026-12-27 11:31",
+   "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 11:16",
+ "updated": "2026-12-27 11:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "보일러",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "삼성전자, 고효율 가정용 히트펌프 EHS 올인원 국내 출시",
+     "u": "https://www.yna.co.kr/view/AKR20261227015300003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0mnhfw9eOF-nyitEWMh2VPxG8GT1ZueLRdYFb-sp5ubCF-T4JZVkjMZCU2I"
+    },
+    {
+     "t": "냉방하며 버린 열로 온수까지…삼성전자, 실외기 한 대로 끝낸 'EHS 올인원' 출시",
+     "u": "https://www.etnews.com/20261227000020",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS68Awtfo1uhZA9krjmP39jOejcj8zh_0Osus1shUX4_hqB2D1pbvJvaOxxf7Y"
+    },
+    {
+     "t": "삼성전자, 에어컨+보일러 'EHS 올인원' 국내 출시",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451366",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTE5Rr-GlNv7_UbBzy1z40z_a_6fUsJGgJ5wJN2tdC6NYHxyReDZUs2oHBQCNI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "네이버클라우드",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwW9cHjPNlmtOtwNekW9nfgrHr7Fd08g0XSxJ6WbbG7wC_0nS_44IxXZ_DWHk"
+    },
+    {
+     "t": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+     "u": "https://zdnet.co.kr/view/?no=20261225205751",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1sOJEQn6gSpD-8SjbBJepro_mbs_k21rVIatwDrBZDB6wxt2oJSDbHYtHGE"
+    },
+    {
+     "t": "네이버클라우드 공공기관용 서비스 해킹... 일부 고객사 관리자 정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148245",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAqVffh6gfUzmzOjlHzFibM6AB_zxtvnrOoaTfT-VAHps1gRoLykehypMR4H8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "트와이스",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[포토] 나연, 한 컷",
+     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/26/GY2GENBRGRRTSZBXHE2GKOBSGQ/",
+     "s": "조선일보"
+    },
+    {
+     "t": "트와이스 나연, 달라진 얼굴? 일 잘하면 됐지‥신동엽 성시경 옆 기 안 죽는 진행 빛났다[KBS 연예대상③]",
+     "u": "https://m.newsen.com/news_view.php?uid=202612262037476110",
+     "s": "뉴스엔",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4SbAfDzOYiIp7Gme9-f5FcT6bWsWeWTRjIV-RkQGK7ru2x5xVSM7ewqqRTQs"
+    },
+    {
+     "t": "[영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상)",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/529493",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSONfafq4XJxELo5z22-BSh5yYIdlfNZKJ3-mis4dWLYo4JJ7i96ITdBnvN618"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
   {
    "kw": "하계 올림픽 탁구 혼합 복식",
    "traffic": "500+",
@@ -28185,8 +28389,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ78m9qzy4zLMTANENT3U_KLiGSJly8sY_cK3-u02IK1n1-ICVM0ggQb7wN4sk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28213,8 +28417,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0olE3B9iplq_vmlvmPvafv-gdm5LcOxW0ZGehkUjD8EW1K6d6jbXqdfWoJ6c"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "생활",
    "sec2": []
   },
@@ -28242,7 +28446,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28270,7 +28474,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -28298,43 +28502,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "한화오션",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
-     "u": "https://www.yna.co.kr/view/MYH20261226004100038",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRne30t3rhd_tnIJ6rhnXWplggQLkKws1vxqQhEK870sV5I83qOAU6FvEGaZ28"
-    },
-    {
-     "t": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
-     "u": "https://www.greened.kr/news/articleView.html?idxno=358687",
-     "s": "녹색경제신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
-    },
-    {
-     "t": "성탄절에도 일하던 조선소 작업자 추락사…트레일러·고소차 충돌",
-     "u": "https://www.donga.com/news/Society/article/all/20261226/135268868/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8VpjWWvVrmkO070tg_H15IYRqHB7-qr8X_CBF0ZHDYwL7AMf_L8XzBua44CI"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "조상우",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "150억 나성범 마지막 해에 100억 홍창기가 왔다… 올봄 터지면 KIA '조기 다년계약' 버튼 누를수도",
@@ -28361,90 +28535,34 @@
    "sec2": []
   },
   {
-   "kw": "김국희",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "김국희, 또 다른 얼굴…가수→비서실장 완벽 변신 (크로스2)",
-     "u": "https://m.imbc.com/enews/view/529462",
-     "s": "MBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTqc6nccmy_nmC3F2z3EZAvF8PTGcMydwlAMFMNJ8AFCXXxxrLMQISi6Z5k30"
-    },
-    {
-     "t": "‘천천히 강렬하게’ 톱가수 맞나? 김국희, 대통령 곁 지키는 든든한 조력자 ('크로스2')",
-     "u": "https://www.koreadaily.com/article/20261226003333007",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8m_VeFFbHFTc_Y8bT72DVRZHe1S1VM3FVYZLIPqpVOZRk_WKQoCauhCAyNOg"
-    },
-    {
-     "t": "차인표, 24년차 윤경호에 \"신인인 줄\"…'무례' 갑론을박 [Oh!쎈 이슈]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/25/GU4GGYRTGA4WENRSHBSTQOBZME/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjXhr3UMGS_v3d_usf5H3SSEN6d8BTI1serr3WjA5RGwuk81KRRxjKkIT42VQ"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "lg이노텍",
+   "kw": "한화오션",
    "traffic": "",
    "news": [
     {
-     "t": "삼성전기 MLCC 부산 8000억 투입, AI 서버 공급난에 2028년 양산",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855277",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAOObc3XdMG2pG2GdeZXtXMsTCaqgdMzPVvUnzmN2Eu-0eRrvpRbEhHHQP1mE"
+     "t": "경남 거제 한화오션서 40대 근로자 추락해 숨져",
+     "u": "https://www.yna.co.kr/view/MYH20261226004100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRne30t3rhd_tnIJ6rhnXWplggQLkKws1vxqQhEK870sV5I83qOAU6FvEGaZ28"
     },
     {
-     "t": "질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 `맑음`",
-     "u": "https://m.ddaily.co.kr/page/view/2026122417124306917",
-     "s": "디지털데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZXJ1aBjL6cndASwq-Z1e_KC9MiZA98YQiTLziSbilFpX6054FVOia5pKo9GU"
+     "t": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=358687",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
     },
     {
-     "t": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
-     "u": "https://www.hankyung.com/article/202612251927i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz_REBX9l1yan---GADwhcXNKk4bR0gxuVzvgYTwvQArpU_UM0O_gEKhvpXDM"
+     "t": "성탄절에도 일하던 조선소 작업자 추락사…트레일러·고소차 충돌",
+     "u": "https://www.donga.com/news/Society/article/all/20261226/135268868/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8VpjWWvVrmkO070tg_H15IYRqHB7-qr8X_CBF0ZHDYwL7AMf_L8XzBua44CI"
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "경제",
+   "d": -4,
+   "sec": "IT",
    "sec2": [
-    "IT"
+    "경제"
    ]
-  },
-  {
-   "kw": "부동산",
-   "traffic": "",
-   "news": [
-    {
-     "t": "부동산 상위 1% 되려면 34억원 필요… 1년 만에 4억원↑",
-     "u": "https://biz.chosun.com/policy/policy_sub/2026/12/27/CQ6ZV565NBEWTHEEXHE3JOQAVM/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzbx3jgEQ_djaQ2Idxfxkw_8v8dcQBxPfti2GzSZaz6SMX644wIdl453TzqI"
-    },
-    {
-     "t": "34억 있어야 상위 1%…중위값은 1000만원 줄어 'K자 양극화'",
-     "u": "https://www.hankyung.com/article/202612273728i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv-QvGdqhVn9e2HPz_cSf3zKDpAXYE2iBrYkEnIT8PICXulThrowveMwsmdYo"
-    },
-    {
-     "t": "난 월세 사는데 친구는 “부모님이 집 해주셨어”…청년층 ‘자산 불평등’ 이 정도라니",
-     "u": "https://www.sedaily.com/article/20131132",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7rN5yRWRh81oYQDqS71oiwu0NXjmn9z-C7TVBX29TXV0juND9Ib9tTgYIo6M"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
-   "sec2": []
   }
  ]
 }
