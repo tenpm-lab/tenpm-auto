@@ -1,0 +1,24 @@
+name: 밥판사 사진 후보 모으기
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [recipe/sheets.py]
+permissions:
+  contents: write
+
+jobs:
+  sheets:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - run: |
+          git config user.name recipe-bot
+          git config user.email recipe-bot@users.noreply.github.com
+          python recipe/sheets.py
