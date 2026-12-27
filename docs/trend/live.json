@@ -534,7 +534,7 @@
   {
    "kw": "재판",
    "first": "05:47",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -564,7 +564,7 @@
   {
    "kw": "박서진",
    "first": "06:31",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -572,12 +572,6 @@
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8749055",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI"
-    },
-    {
-     "t": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-     "u": "https://www.mk.co.kr/news/hot-issues/12243545",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
     },
     {
      "t": "[ET포토] 김종민, '올해의 예능인상 수상'",
@@ -598,7 +592,7 @@
   {
    "kw": "소득세",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -629,7 +623,7 @@
   {
    "kw": "김다현",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -659,7 +653,7 @@
   {
    "kw": "신인감독 김연경",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 3,
    "news": [
     {
@@ -689,7 +683,7 @@
   {
    "kw": "이라크",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 6,
    "news": [
     {
@@ -18064,6 +18058,37 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF4w48YLxXsU7p-TZW4mDgD2r7VaKzZSp16vdcD728soB3FN8pzpEHN-xo4es"
   },
+  "신인감독 김연경": {
+   "why": "신인감독 김연경의 원더독스가 수퍼스를 꺾고 기적을 완성할지 관심을 모으고 있대요.",
+   "topic": "신인감독 김연경 원더독스",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball match court"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855589_443576_4858_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "http://www.jemin.com/news/articleView.html?idxno=855589",
+   "story": "신인감독 김연경의 원더독스가 수퍼스를 상대로 마지막 경기를 펼쳤대요. 77일간의 도전을 마친 원더독스가 프로 구단 창단 꿈을 이룰지 관심을 모으고 있대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2610/3952332816_a670c734bc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a1c4c6fc-1f6d-499d-9613-a58da83027f3/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/3952332816"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
+  },
   "이라크": {
    "why": "유조선 5척이 피격된 이라크에서 천궁-II 결제 지연 틈타 튀르키예와 프랑스가 공략하고 있대요.",
    "topic": "유조선 피격된 이라크",
@@ -18094,66 +18119,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=134721929"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHR0cofLKS1JhRMSUeQiD1q7quSlkIcT_AnlE0aeqCSNuUVEg7gdOt1u6vt8c"
-  },
-  "재판": {
-   "why": "법원이 2주간 휴정에 들어가지만 내란 혐의 관련 재판은 계속 진행된대요.",
-   "topic": "법원 동계 휴정기 계엄 재판 지속",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "supreme court building"
-   },
-   "img": "https://img9.yna.co.kr/photo/cms/2026/08/12/72/PCM20260812000172990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261226048300004",
-   "story": "전국 법원이 2주간 겨울철 휴정기에 들어가요. 하지만 윤석열 전 대통령 등의 12·3 비상계엄 관련 재판은 계속 진행된대요. 연말 나흘 내내 사건을 심리하고 내달 7일에는 윤석열과 신원식의 증인신문이 열려요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
-    "s": "https://api.openverse.org/v1/images/33baeb4b-a835-4c28-a1d5-0bae5aeed556/thumb/?format=json",
-    "by": "Joe Ravi",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=16959908"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
-  },
-  "박서진": {
-   "why": "박서진이 KBS 연예대상서 3년 연속 트로피를 받았대요.",
-   "topic": "박서진 연예대상 3년 연속 수상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135273587.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20261228/135273586/1",
-   "story": "트로트 가수 박서진이 2026 KBS 연예대상에서 올해의 예능인상을 받았대요. 2024년 신인상과 이듬해 최우수상을 거쳐 올해는 대상 후보까지 올랐어요. KBS 2TV 살림하는 남자들 시즌2 등을 통해 3년 연속 수상하며 예능에서의 존재감을 증명했어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   }
   },
   "소득세": {
    "why": "근로소득세 과세 체계 개편은 결정된 바가 없대요.",
@@ -18218,36 +18183,65 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3njNzP-fE9IkJGsz-ldDdJQxbO8d1BaXl2AQ4cvwWR7XvVAeJGCwKkBnhxnc"
   },
-  "신인감독 김연경": {
-   "why": "신인감독 김연경의 원더독스가 수퍼스를 꺾고 기적을 완성할지 관심을 모으고 있대요.",
-   "topic": "신인감독 김연경 원더독스",
+  "박서진": {
+   "why": "박서진이 KBS 연예대상서 3년 연속 트로피를 받았대요.",
+   "topic": "박서진 연예대상 3년 연속 수상",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award ceremony"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135273587.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Culture/article/all/20261228/135273586/1",
+   "story": "트로트 가수 박서진이 2026 KBS 연예대상에서 올해의 예능인상을 받았대요. 2024년 신인상과 이듬해 최우수상을 거쳐 올해는 대상 후보까지 올랐어요. KBS 2TV 살림하는 남자들 시즌2 등을 통해 3년 연속 수상하며 예능에서의 존재감을 증명했어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   }
+  },
+  "재판": {
+   "why": "법원이 2주간 휴정에 들어가지만 내란 혐의 관련 재판은 계속 진행된대요.",
+   "topic": "법원 동계 휴정기 계엄 재판 지속",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
    "sec2": [
-    "연예"
+    "정치"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "volleyball match court"
+    "q": "supreme court building"
    },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855589_443576_4858_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "http://www.jemin.com/news/articleView.html?idxno=855589",
-   "story": "신인감독 김연경의 원더독스가 수퍼스를 상대로 마지막 경기를 펼쳤대요. 77일간의 도전을 마친 원더독스가 프로 구단 창단 꿈을 이룰지 관심을 모으고 있대요.",
+   "img": "https://img9.yna.co.kr/photo/cms/2026/08/12/72/PCM20260812000172990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261226048300004",
+   "story": "전국 법원이 2주간 겨울철 휴정기에 들어가요. 하지만 윤석열 전 대통령 등의 12·3 비상계엄 관련 재판은 계속 진행된대요. 연말 나흘 내내 사건을 심리하고 내달 7일에는 윤석열과 신원식의 증인신문이 열려요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/2610/3952332816_a670c734bc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a1c4c6fc-1f6d-499d-9613-a58da83027f3/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/3952332816"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+    "s": "https://api.openverse.org/v1/images/33baeb4b-a835-4c28-a1d5-0bae5aeed556/thumb/?format=json",
+    "by": "Joe Ravi",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=16959908"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
   }
  },
  "recent": [
@@ -27611,7 +27605,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BjdUFHg1c0wOVYjCEmW1pPIvz5GCFnWjCJVQCFyTFHQaYQCXZnhhWN-_Qd0"
     }
    ],
-   "at": "2026-12-28 07:28",
+   "at": "2026-12-28 07:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -27627,12 +27621,6 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI"
     },
     {
-     "t": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-     "u": "https://www.mk.co.kr/news/hot-issues/12243545",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
-    },
-    {
      "t": "[ET포토] 김종민, '올해의 예능인상 수상'",
      "u": "https://www.etnews.com/20261227000162",
      "s": "전자신문",
@@ -27645,7 +27633,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
     }
    ],
-   "at": "2026-12-28 07:28",
+   "at": "2026-12-28 07:31",
    "sec": "연예",
    "sec2": []
   },
@@ -27671,7 +27659,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
     }
    ],
-   "at": "2026-12-28 07:28",
+   "at": "2026-12-28 07:31",
    "sec": "경제",
    "sec2": [
     "정치",
@@ -27700,7 +27688,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSyTzVz4jNvD5qNeqQdlvo4oiKHSKCn_Wde5JUjifKsbPwSc-S58eZuk053A"
     }
    ],
-   "at": "2026-12-28 07:28",
+   "at": "2026-12-28 07:31",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -27728,7 +27716,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "at": "2026-12-28 07:28",
+   "at": "2026-12-28 07:31",
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -27756,7 +27744,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5KO55yxj1KN_CICQgwSoyNmrlZNVgTgHyF18WAYWGP7io_Q4QA4-qQMQwM2w"
     }
    ],
-   "at": "2026-12-28 07:28",
+   "at": "2026-12-28 07:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27764,7 +27752,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-28 07:28",
+ "updated": "2026-12-28 07:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -27793,7 +27781,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -27824,7 +27812,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSyTzVz4jNvD5qNeqQdlvo4oiKHSKCn_Wde5JUjifKsbPwSc-S58eZuk053A"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": [
@@ -27854,7 +27842,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": [
@@ -27872,12 +27860,6 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI"
     },
     {
-     "t": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-     "u": "https://www.mk.co.kr/news/hot-issues/12243545",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
-    },
-    {
      "t": "[ET포토] 김종민, '올해의 예능인상 수상'",
      "u": "https://www.etnews.com/20261227000162",
      "s": "전자신문",
@@ -27890,8 +27872,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -27918,8 +27900,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BjdUFHg1c0wOVYjCEmW1pPIvz5GCFnWjCJVQCFyTFHQaYQCXZnhhWN-_Qd0"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -27948,7 +27930,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5KO55yxj1KN_CICQgwSoyNmrlZNVgTgHyF18WAYWGP7io_Q4QA4-qQMQwM2w"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -27978,8 +27960,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmlgB0D5DIvUWCuj7DI2PWTjT_pYlFmltDHiyDGr0UYSec5dQw4YGztqPbUFg"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28006,8 +27988,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3X9ycP3zzY-_udla0-cvcWN_j_Nps1hpzdsBCq4tKASR0dyFAuuam8-99W2U"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28034,8 +28016,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1xSX9ypY-OzTdFm7c0X0TXfgTg5vLcMvjB_Z2nQ1LnMzLF3B4DFtZHoV5QJ4"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28062,8 +28044,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEZg_DbofqIT9PFXzyPor50Cdn3rxutjoByp6Q4GCLqmFljiQ3o2KTHpJgQ_4"
     }
    ],
-   "mark": "down",
-   "d": -7,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
