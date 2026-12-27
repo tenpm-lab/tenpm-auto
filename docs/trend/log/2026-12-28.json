@@ -5,7 +5,7 @@
 "kw": "청담동",
 "best": 1,
 "first": "00:01",
-"last": "00:32",
+"last": "00:57",
 "sec": "경제",
 "why": "김태희와 비가 살던 집이 세 번 유찰되고 이정재와 정우성 빌딩이 적자를 기록했대요.",
 "ev": "",
@@ -30,7 +30,7 @@
 "kw": "원더독스",
 "best": 1,
 "first": "00:16",
-"last": "00:32",
+"last": "00:57",
 "sec": "스포츠",
 "why": "김연경이 감독인 원더독스가 수퍼스를 상대로 마지막 승부를 펼쳤대요.",
 "ev": "",
@@ -52,10 +52,35 @@
 ]
 },
 {
+"kw": "첼시",
+"best": 1,
+"first": "00:57",
+"last": "00:57",
+"sec": "스포츠",
+"why": "첼시 시절에 전혀 후회 없다고 자신감을 드러냈대요.",
+"ev": "",
+"topic": "첼시 감독 경질 후유증",
+"story": "첼시가 27일 코번트리 원정 경기를 앞두고 있어요. 첼시 시절에 대해 전혀 후회 없다고 자신감을 드러냈대요. 이번 경기에서 반등을 노리고 있어요.",
+"news": [
+{
+"t": "양민혁 철저히 외면하고 25년 만에 PL 승격하더니...'18개월 만 경질' 첼시 시절에 \"전혀 후회 없어\" 자신감",
+"u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829",
+"s": "포포투",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReqd8vK7rOfZkLvQ1AOttT31_z8vu0i6OacosgJ9-g6GC9OZGUVv3F4xgwwZY"
+},
+{
+"t": "코벤트리 대 첼시 예측: 원정팀은 선수 부족으로 어려움을 겪을 것으로 예상됩니다.",
+"u": "https://www.vietnam.vn/ko/nhan-dinh-coventry-vs-chelsea-doi-khach-dau-dau-vi-thieu-nguoi",
+"s": "Vietnam.vn",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvinYZpD7K-lg-rWymqpQRc-B2OUCA-UYmvIi75h-wJ0pMCBqFmsRw2fZ351M"
+}
+]
+},
+{
 "kw": "한국경제신문사",
 "best": 2,
 "first": "00:01",
-"last": "00:32",
+"last": "00:57",
 "sec": "생활",
 "why": "요즘 여성들 사이에서 꽃무늬 스커트 등 겨울옷이 불티나게 팔리고 있대요.",
 "ev": "",
@@ -69,16 +94,47 @@
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTn9ktMnsYtASeJWkQEGM3Jv7SJBZ92m_NL0deZT7NNz0IUXjBho5dNuTw7pog"
 },
 {
-"t": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담",
-"u": "https://www.yna.co.kr/view/AKR20261226038900002",
-"s": "연합뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS08r4dM9YsgXyt7qF8rGJsly5QprQBCqtgH4rcThOjW3Ico_mop773IJdTsmU"
+"t": "강만수 외환위기 회고 “과욕과 무지가 부른 재앙”",
+"u": "https://news.jkn.co.kr/post/1201019",
+"s": "재경일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_kPTybDuoYxGmMeBZyktFQkNYScryz2J6yBjenS3zRUOUdAK12HU-pqF-JqE"
 },
 {
-"t": "4.2%에서 2.9%까지...편차 큰 내년 성장 전망",
-"u": "https://www.ytn.co.kr/_cs/_ln_0102_202612270522254935_005.html",
-"s": "YTN",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3PwGh2eFruvmcs9oS8nD_NOkjvwY1hSjLf1i2bC4-r_XwVZT5eY1YgKo_sb8"
+"t": "태국 밧화 폭락이 방아쇠…넉달 뒤 '충격의 IMF행'",
+"u": "https://www.hankyung.com/article/2026122741621",
+"s": "한국경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0VtgZSGpzGXDGc3e6ikV7p_YMCMn3EEgPZLxmrtQUvBqRW9X_c-56tu6vHYU"
+}
+]
+},
+{
+"kw": "제니",
+"best": 2,
+"first": "00:57",
+"last": "00:57",
+"sec": "경제",
+"why": "제니가 200억에 산 옛 대사관 건물을 허물고 6층 빌딩을 지을 예정이래요.",
+"ev": "",
+"topic": "제니 용산 빌딩 신축",
+"story": "블랙핑크 제니가 지난해 200억 원에 매입한 옛 대사관 건물을 허물었어요. 그 자리에 지하 2층에서 지상 6층 규모의 빌딩을 지을 예정이래요.",
+"news": [
+{
+"t": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
+"u": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257",
+"s": "이데일리",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSMfKY-ant2HXabwh7bNCPf1h-0RFZuu01JLcAxVP85fTKIaEhXkRO6tVG1_f0"
+},
+{
+"t": "제니, ’250억’ 현금으로 용산 집중 투자..부동산 전문가도 “잘 샀다” 평가 [Oh!쎈 이슈]",
+"u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HE2GIMZQMY2DCYTDMU2GGYRVGU/",
+"s": "Chosunbiz",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPFS2W__5kpPofxOlR7U47qmFUpdaxr03niJK87qquQbfQNeNOdy78lCD48HY"
+},
+{
+"t": "제니, 200억에 산 옛 대사관 건물 허물더니…6층 빌딩 짓는다",
+"u": "https://www.mt.co.kr/society/2026/12/27/2026122717305924520",
+"s": "머니투데이",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2lE5dBBpKQKNya-NwICWHxgXCsr3ftEf9gpim6SIjCD1943E92-C3lXaQsEc"
 }
 ]
 },
@@ -86,7 +142,7 @@
 "kw": "김지영",
 "best": 3,
 "first": "00:01",
-"last": "00:32",
+"last": "00:57",
 "sec": "스포츠",
 "why": "KB스타즈 경기서 12점과 6어시스트를 기록했대요.",
 "ev": "",
