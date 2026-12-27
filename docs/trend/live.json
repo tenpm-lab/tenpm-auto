@@ -563,7 +563,7 @@
   {
    "kw": "김영철",
    "first": "08:01",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -579,10 +579,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSv5iq80FPfEho12SJk0_Waq5Psc1NnU2Oer08F9pRbUmblt0rBN7L-KAiHV8"
     },
     {
-     "t": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
-     "u": "https://www.mk.co.kr/news/entertain/12243367",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77ajIJxTfIYTjB-c3YqavFc7hAPFJULlXn0sunrMJBIZDzBaedBaMSRitWkA"
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
     }
    ],
    "sec": "경제",
@@ -593,7 +593,7 @@
   {
    "kw": "예금",
    "first": "08:16",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -621,7 +621,7 @@
   {
    "kw": "배우",
    "first": "08:16",
-   "last": "09:01",
+   "last": "09:16",
    "best": 3,
    "news": [
     {
@@ -649,7 +649,7 @@
   {
    "kw": "xrp 레저",
    "first": "08:25",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -679,9 +679,15 @@
   {
    "kw": "증여",
    "first": "08:25",
-   "last": "09:01",
+   "last": "09:16",
    "best": 2,
    "news": [
+    {
+     "t": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923188",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN_pgA3pqLP9h64ZF8x9eDxOhyn85HSQ6K3TOMKyEVx7n6FBKnGlizZKaakQ"
+    },
     {
      "t": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
      "u": "https://www.fnnews.com/news/202612241706418925",
@@ -693,12 +699,6 @@
      "u": "https://www.hankyung.com/article/2026122260726",
      "s": "한국경제",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2XHbicxhV75OSxZrXpviml2wzswSD9pV69fni2Bcl0Dydr6p91ksM-m5VY"
-    },
-    {
-     "t": "자산가 연말 증여 문의 증가…절세 한도 점검",
-     "u": "https://news.jkn.co.kr/post/1199492",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPrr4F5shCCDc0x34typxchgiSG2YZ5bzTdOHUo7CgYRCTSxOi8VeEvQPC52k"
     }
    ],
    "sec": "경제",
@@ -18116,6 +18116,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
   },
+  "예금": {
+   "why": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요.",
+   "topic": "시중은행 저축은행 예금 금리 인상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank interest rate"
+   },
+   "img": "https://stock.mk.co.kr/photos/20260910/PYH2026083004250001300_P4.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1156658",
+   "story": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요. 조건 없이 연 4%대 이자를 주는 정기예금이 다시 등장했어요. 저축은행들은 유동성 확보를 위해 수신 경쟁에 나서는 모습이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6096/7017903011_2f85ffa4c8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fe7c8d04-baf6-4757-99e3-99daf905b56f/thumb/?format=json",
+    "by": "Poster Boy NYC",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/26296445@N05/7017903011"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwz4e_TyEw-5gpy-44S3dSQKyq0dm8tnByVH65Gg7eqW33cqjrZ7qWL7S73zY"
+  },
   "증여": {
    "why": "남편이 이혼하기 직전에 9억 원짜리 아파트를 시누이에게 증여했대요.",
    "topic": "이혼 직전 남편 아파트 증여",
@@ -18147,34 +18176,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu0Q0H2ilQNuTqqSJdNJfdKrfoJlgXTM4uWfalPoYIN-7nutmQ-M5zU80kkZg"
   },
-  "예금": {
-   "why": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요.",
-   "topic": "시중은행 저축은행 예금 금리 인상",
+  "배우": {
+   "why": "영화 에이리언과 터미네이터 등에 출연한 할리우드 배우 랜스 헨릭슨이 별세했대요.",
+   "topic": "랜스 헨릭슨 별세",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "bank interest rate"
+    "q": "funeral wreath"
    },
-   "img": "https://stock.mk.co.kr/photos/20260910/PYH2026083004250001300_P4.jpg",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1156658",
-   "story": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요. 조건 없이 연 4%대 이자를 주는 정기예금이 다시 등장했어요. 저축은행들은 유동성 확보를 위해 수신 경쟁에 나서는 모습이에요.",
+   "img": "https://img8.yna.co.kr/photo/ap/2026/12/21/PAP20261221241101009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222005300075",
+   "story": "김무열과 이선빈 등이 SBS 새 드라마 미스터 바코드 주연으로 출연을 확정했어요. 이 드라마는 은퇴한 비밀첩보요원이 편의점 아저씨가 되어 활약하는 내용을 담았어요. 2027년 하반기에 방송될 예정이에요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/6096/7017903011_2f85ffa4c8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fe7c8d04-baf6-4757-99e3-99daf905b56f/thumb/?format=json",
-    "by": "Poster Boy NYC",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/26296445@N05/7017903011"
+    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA3ZDI1LWltYWdlLmpwZw.jpg",
+    "s": "https://api.openverse.org/v1/images/c216cdcf-267e-4130-82be-92243ee1af94/thumb/?format=json",
+    "by": "thegetty",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/14256246/funeral-wreath"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwz4e_TyEw-5gpy-44S3dSQKyq0dm8tnByVH65Gg7eqW33cqjrZ7qWL7S73zY"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0fmkZZ-zhCOSSzVRtjnDqNilbKYkDZZ83pNN_5EuaK78aNnXePM3MpqyLQWM"
   },
   "xrp 레저": {
    "why": "리플과 XRPL 재단이 내년 양자 내성 체계로 전환을 추진한대요.",
@@ -18206,35 +18235,6 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/138742018@N05/38759177582"
    }
-  },
-  "배우": {
-   "why": "영화 에이리언과 터미네이터 등에 출연한 할리우드 배우 랜스 헨릭슨이 별세했대요.",
-   "topic": "랜스 헨릭슨 별세",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "funeral wreath"
-   },
-   "img": "https://img8.yna.co.kr/photo/ap/2026/12/21/PAP20261221241101009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222005300075",
-   "story": "김무열과 이선빈 등이 SBS 새 드라마 미스터 바코드 주연으로 출연을 확정했어요. 이 드라마는 은퇴한 비밀첩보요원이 편의점 아저씨가 되어 활약하는 내용을 담았어요. 2027년 하반기에 방송될 예정이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAyL2xyL2dldHR5MTA3ZDI1LWltYWdlLmpwZw.jpg",
-    "s": "https://api.openverse.org/v1/images/c216cdcf-267e-4130-82be-92243ee1af94/thumb/?format=json",
-    "by": "thegetty",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/14256246/funeral-wreath"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0fmkZZ-zhCOSSzVRtjnDqNilbKYkDZZ83pNN_5EuaK78aNnXePM3MpqyLQWM"
   },
   "김영철": {
    "why": "주식과 코인을 잘 안 한다던 김영철이 6억여 원의 주식이 24억여 원이 된 셈법을 밝혔대요.",
@@ -18538,32 +18538,6 @@
    "sec2": [
     "IT"
    ]
-  },
-  {
-   "kw": "나스닥 100",
-   "news": [
-    {
-     "t": "제프리스, 앤트로픽 '최선호주' 재확인…주가 10%↑",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451127",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPk1LVKzHMVShJk3Kk5yN4sq1-xTU5rUPOTs903fub4-rmTCirqBZyukbA_1g"
-    },
-    {
-     "t": "앤스로픽, 시티 성장성 낙관적 평가에 주가 10% 급등",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01453046645681800",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
-    },
-    {
-     "t": "앤트로픽, 2조 달러 몸값 시험대…AI 투자 수익성에 쏠린 시선",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=854643",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBn7UBvM5S0hieAWV5uwj8wRNNI6Jn7dRxMuiJP-0BNiTkeA6JFOMahwrOMd4"
-    }
-   ],
-   "at": "2026-12-24 09:02",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "불",
@@ -18881,60 +18855,6 @@
    ],
    "at": "2026-12-24 09:17",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "암호화폐",
-   "news": [
-    {
-     "t": "UAE 실세, 트럼프 가상화폐 사업서 철수…美민주 조사 대비 관측",
-     "u": "https://www.yna.co.kr/view/AKR20261224002900072",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTdv_1BFKJp-bQRdGTDEEtVOr81Hh2fVeX2s7VAHx5AU4RF9u5MG71BjCELW8"
-    },
-    {
-     "t": "UAE, 트럼프 코인사 지분 49% 털었다…민주당 의회 장악 직전 기부",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01748246645681800",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0834ox-BJrcVnarWou2eOnnwOTDdc8tgdjd636bus7dpzbtF0E-HzuQyi_1k"
-    },
-    {
-     "t": "트럼프 일가에 6700억 투자한 UAE 왕실 실세…민주당이 美 의회 장악하자 전액 기부하고 손 뗐다",
-     "u": "https://www.chosun.com/international/international_general/2026/12/24/FZJ7PWAXEVFH3H2WPWSTVBE7LE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgEG8XrJrI3wiaghX5Xaqt6B44LN_owXtnzbpX9xPSXZrP42bMNHvLh4JDKg"
-    }
-   ],
-   "at": "2026-12-24 09:02",
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "대한민국의 교육부 장관",
-   "news": [
-    {
-     "t": "하마평 쏟아지더니 ‘뚝’… “교육부 장관 제3의 인물 검토 가능성”",
-     "u": "https://news.unn.net/news/articleView.html?idxno=603053",
-     "s": "한국대학신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkmSM7u7w03V_r2tVmCFzBe4TAhKZYduAhoQjnwnieCPCubk0lxO2SSeMSD_k"
-    },
-    {
-     "t": "교육부 장관 공백 한달... 본부 고위직 이탈 움직임",
-     "u": "https://www.etoday.co.kr/news/view/2664716",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmgK1saeXh1iN0m8tNiEMlTgvlcKfjBKIJRJi0hlMBuMxLJRxCUvPlAq7pDwo"
-    },
-    {
-     "t": "교육부 장관 공백 한 달…새 대입 앞두고 길어지는 '대행 체제'",
-     "u": "https://www.news1.kr/society/education/6394172",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQdZjDYp7fXWiKSUIJO8BD_fF6zAlNkUYbsrzQyLklC8L24DasIAMHguiNMQLw"
-    }
-   ],
-   "at": "2026-12-24 09:02",
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -23797,7 +23717,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbQ5Qdqytn9VM8RtdfYLszEXHJR3JgtuDuOJF1sOAO6RCewxBpgf7eQ-sU-EE"
     }
    ],
-   "at": "2026-12-27 09:01",
+   "at": "2026-12-27 09:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27875,13 +27795,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSv5iq80FPfEho12SJk0_Waq5Psc1NnU2Oer08F9pRbUmblt0rBN7L-KAiHV8"
     },
     {
-     "t": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
-     "u": "https://www.mk.co.kr/news/entertain/12243367",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77ajIJxTfIYTjB-c3YqavFc7hAPFJULlXn0sunrMJBIZDzBaedBaMSRitWkA"
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
     }
    ],
-   "at": "2026-12-27 09:01",
+   "at": "2026-12-27 09:16",
    "sec": "경제",
    "sec2": [
     "연예"
@@ -27909,7 +27829,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_jBpmGcCeKxJ468VoZ151CYAEjFttDN0-miVBQqJWfjS-4_b8JFUAL5HRqys"
     }
    ],
-   "at": "2026-12-27 09:01",
+   "at": "2026-12-27 09:16",
    "sec": "경제",
    "sec2": []
   },
@@ -27935,13 +27855,19 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM9_QPDe7eLAJa_bd3aeR2uYUuzERo8TMhit0IKqUEunWjAqSNCPtIEJgMtpk"
     }
    ],
-   "at": "2026-12-27 09:01",
+   "at": "2026-12-27 09:16",
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "증여",
    "news": [
+    {
+     "t": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923188",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN_pgA3pqLP9h64ZF8x9eDxOhyn85HSQ6K3TOMKyEVx7n6FBKnGlizZKaakQ"
+    },
     {
      "t": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
      "u": "https://www.fnnews.com/news/202612241706418925",
@@ -27953,15 +27879,9 @@
      "u": "https://www.hankyung.com/article/2026122260726",
      "s": "한국경제",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2XHbicxhV75OSxZrXpviml2wzswSD9pV69fni2Bcl0Dydr6p91ksM-m5VY"
-    },
-    {
-     "t": "자산가 연말 증여 문의 증가…절세 한도 점검",
-     "u": "https://news.jkn.co.kr/post/1199492",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPrr4F5shCCDc0x34typxchgiSG2YZ5bzTdOHUo7CgYRCTSxOi8VeEvQPC52k"
     }
    ],
-   "at": "2026-12-27 09:01",
+   "at": "2026-12-27 09:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27969,7 +27889,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-27 09:01",
+ "updated": "2026-12-27 09:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28010,6 +27930,12 @@
    "traffic": "500+",
    "news": [
     {
+     "t": "금융소득·연금 수령 나눠서…세금 줄이는 은행 PB 전략은?[연말 절세 막차③]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923188",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHN_pgA3pqLP9h64ZF8x9eDxOhyn85HSQ6K3TOMKyEVx7n6FBKnGlizZKaakQ"
+    },
+    {
      "t": "주가보다 높은 매수청구가격…세금 떼고도 유리할까[세무 재테크 Q&A]",
      "u": "https://www.fnnews.com/news/202612241706418925",
      "s": "파이낸셜뉴스",
@@ -28020,12 +27946,6 @@
      "u": "https://www.hankyung.com/article/2026122260726",
      "s": "한국경제",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2XHbicxhV75OSxZrXpviml2wzswSD9pV69fni2Bcl0Dydr6p91ksM-m5VY"
-    },
-    {
-     "t": "자산가 연말 증여 문의 증가…절세 한도 점검",
-     "u": "https://news.jkn.co.kr/post/1199492",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPrr4F5shCCDc0x34typxchgiSG2YZ5bzTdOHUo7CgYRCTSxOi8VeEvQPC52k"
     }
    ],
    "mark": "same",
@@ -28037,7 +27957,7 @@
   },
   {
    "kw": "예금",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
@@ -28065,7 +27985,7 @@
   },
   {
    "kw": "김영철",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "news": [
     {
      "t": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
@@ -28080,10 +28000,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSv5iq80FPfEho12SJk0_Waq5Psc1NnU2Oer08F9pRbUmblt0rBN7L-KAiHV8"
     },
     {
-     "t": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
-     "u": "https://www.mk.co.kr/news/entertain/12243367",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT77ajIJxTfIYTjB-c3YqavFc7hAPFJULlXn0sunrMJBIZDzBaedBaMSRitWkA"
+     "t": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
     }
    ],
    "mark": "same",
@@ -28095,7 +28015,7 @@
   },
   {
    "kw": "배우",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "비밀첩보요원에서 미용실 원장으로…이선빈, ‘미스터 바코드’ 합류",
