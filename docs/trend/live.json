@@ -592,7 +592,7 @@
   {
    "kw": "소득세",
    "first": "07:28",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -623,7 +623,7 @@
   {
    "kw": "김다현",
    "first": "07:28",
-   "last": "07:46",
+   "last": "08:01",
    "best": 2,
    "news": [
     {
@@ -653,7 +653,7 @@
   {
    "kw": "신인감독 김연경",
    "first": "07:28",
-   "last": "07:46",
+   "last": "08:01",
    "best": 3,
    "news": [
     {
@@ -713,7 +713,7 @@
   {
    "kw": "날씨",
    "first": "07:46",
-   "last": "07:46",
+   "last": "08:01",
    "best": 1,
    "news": [
     {
@@ -723,19 +723,47 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYES24Mpn6plKzBWQuIhMwMbGEDQKHsAGCzbZsnFvrNd8PNuvion1vMudQxYI"
     },
     {
-     "t": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ34TfP3tX_2xLsrcM3vOSCakRU3SoRYFM4bJ_vTbRUU17j_N-jYa5m40NV6ZQ"
-    },
-    {
      "t": "경기 포천·가평에 대설주의보 해제",
      "u": "https://www.yna.co.kr/view/AKR20261228007400527",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
+    },
+    {
+     "t": "출근길 교통안전 유의하세요···곳곳 아침까지 눈발",
+     "u": "https://www.khan.co.kr/article/202612280703001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcLq6xA8YjocQznayp8-Y7WyJKJHRbuj5Hm0TMfNsKYhl2zzVOEnLLQwdKhjM"
     }
    ],
    "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "조세",
+   "first": "08:01",
+   "last": "08:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "다국적기업, 법정세율 하락했는데 실효세율은 상승 [글로벌 TAX]",
+     "u": "https://m.joseilbo.com/news/view.htm?newsid=582647",
+     "s": "조세일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiTMRPJnOg8tm8zPNIG56dnPtJn2t_6quhITnLoKRoo9SNz5qIVOXPYOYhI7s"
+    },
+    {
+     "t": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어",
+     "u": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978360",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOJFnAn75wejzj2S_90m6nZgXrrOguSq5KU04OyU9MlXhhTycdXnxPZOQ6szI"
+    },
+    {
+     "t": "글로벌 기업은 세금도 글로벌하게? - 영상 | 멀티미디어",
+     "u": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978354",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs_233SLi2MU1uPKZNNo3ubi3lAX7v46IDU3sB9lIl_k8XECYcGWO-O738-2Y"
+    }
+   ],
+   "sec": "경제",
    "sec2": []
   }
  ],
@@ -15763,35 +15791,6 @@
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc3_iWwi4A5qdjFWPBeWjBwxpILW1HRvR9ayQLMgSgor_V7MiLu9_jZM-q8vw"
   },
-  "조세": {
-   "why": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요.",
-   "topic": "다주택자 양도세 중과 완화",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "real estate tax building"
-   },
-   "img": "https://www.joseilbo.com/gisa_img/17980159371798015937_seo000.jpg",
-   "imgs": "조세일보",
-   "imgu": "https://m.joseilbo.com/news/view.htm?newsid=582527",
-   "story": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요. 1세대1주택자가 거주할 경우 종합부동산세가 줄어들 수 있다는 정부안이 국회에 제출되었어요. 한국조세정책학회는 전기차 국내생산촉진세제 도입을 촉구했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYa5dwJzrp7xPHFmBOfEP5ofkP_QUYP0WvLiq7HiaQcHl1pSTB5pQZ5PAY17w",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/35/Berlin%2C_Mitte%2C_Franz%C3%B6sische_Stra%C3%9Fe%2C_Postamt_W8.jpg",
-    "s": "https://api.openverse.org/v1/images/e2256a07-a346-4d2e-87d6-ea15dee99226/thumb/?format=json",
-    "by": "Jörg Zägel",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=7195779"
-   }
-  },
   "주식시장": {
    "why": "주식시장이 계속해서 큰 폭으로 휘청거리고 있대요.",
    "topic": "계속 휘청이는 주식시장",
@@ -18086,6 +18085,38 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6pFCzKKzs8AOqkRAXxIhRPnTdJmPwJlwNIvFDAQSwFsUmqLtAzmGjbIcCgl0"
   },
+  "소득세": {
+   "why": "근로소득세 과세 체계 개편은 결정된 바가 없대요.",
+   "topic": "근로소득세 과세 체계 개편",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "정치",
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tax return document"
+   },
+   "img": "https://img.hankyung.com/photo/202612/99.42454284.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122741201",
+   "story": "근로소득세 과세 체계 개편은 결정된 바가 없대요. 중국은 부자들의 해외 재산까지 뒤져 소득세 360조원을 거둘 전망이래요. 노란우산은 연내 가입하면 최대 600만원을 소득공제해 준대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8069/8194658323_44342ddc6b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/58a08357-f7e0-4a96-bfed-5da5443765d6/thumb/?format=json",
+    "by": "ccPixs.com",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvy1CZR9a8-InZ0HMD5hN_MCEMuj7iyPMUp2e6qBTl0D7h2oNeTFmDNQcTAU"
+  },
   "김다현": {
    "why": "진안군이 가수 김다현의 자작곡 마이산을 전국에 알린대요.",
    "topic": "가수 김다현 자작곡 마이산",
@@ -18117,34 +18148,34 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3njNzP-fE9IkJGsz-ldDdJQxbO8d1BaXl2AQ4cvwWR7XvVAeJGCwKkBnhxnc"
   },
-  "날씨": {
-   "why": "성탄절 연휴에 최강 한파가 들이닥치고 서해안을 중심으로 많은 눈이 내렸대요.",
-   "topic": "성탄절 연휴 최강 한파",
+  "조세": {
+   "why": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요.",
+   "topic": "다주택자 양도세 중과 완화",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
+   "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "heavy snow winter cold"
+    "q": "real estate tax building"
    },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122417275069759_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
-   "story": "전국 곳곳에 눈이 내리고 아침 최저기온이 영하권으로 떨어졌어요. 어제 내린 눈이 얼어붙으면서 출근길 빙판길과 도로 살얼음에 주의하셔야 해요. 기상청은 일부 지역의 대설주의보를 해제했어요.",
+   "img": "https://www.joseilbo.com/gisa_img/17980159371798015937_seo000.jpg",
+   "imgs": "조세일보",
+   "imgu": "https://m.joseilbo.com/news/view.htm?newsid=582527",
+   "story": "조세 개편이 본격화되면서 부동산 세제가 실거주 중심으로 바뀐대요. 10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐어요. 앞으로 부동산 세제 개편이 어떻게 적용될지 지켜봐야 해요.",
    "sd": "2026-12-28",
    "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYa5dwJzrp7xPHFmBOfEP5ofkP_QUYP0WvLiq7HiaQcHl1pSTB5pQZ5PAY17w",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
-    "by": "Dominic's pics",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/35/Berlin%2C_Mitte%2C_Franz%C3%B6sische_Stra%C3%9Fe%2C_Postamt_W8.jpg",
+    "s": "https://api.openverse.org/v1/images/e2256a07-a346-4d2e-87d6-ea15dee99226/thumb/?format=json",
+    "by": "Jörg Zägel",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=7195779"
+   }
   },
   "신인감독 김연경": {
    "why": "신인감독 김연경의 원더독스가 수퍼스를 꺾고 기적을 완성할지 관심을 모으고 있대요.",
@@ -18177,37 +18208,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2pZ2Ecc985aAMCmiY7Zx3QQtB0SMF6M5ALzAdJCy9-0Q054vbOTD8lTMFswU"
   },
-  "소득세": {
-   "why": "근로소득세 과세 체계 개편은 결정된 바가 없대요.",
-   "topic": "근로소득세 과세 체계 개편",
+  "날씨": {
+   "why": "성탄절 연휴에 최강 한파가 들이닥치고 서해안을 중심으로 많은 눈이 내렸대요.",
+   "topic": "성탄절 연휴 최강 한파",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "사회"
-   ],
+   "sec": "생활",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "tax return document"
+    "q": "heavy snow winter cold"
    },
-   "img": "https://img.hankyung.com/photo/202612/99.42454284.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122741201",
-   "story": "근로소득세 과세 체계 개편은 결정된 바가 없대요. 중국은 부자들의 해외 재산까지 뒤져 소득세 360조원을 거둘 전망이래요. 노란우산은 연내 가입하면 최대 600만원을 소득공제해 준대요.",
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026122417275069759_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/society/2026/12/25/2026122417275069759",
+   "story": "전국 곳곳에 눈이 내리고 아침 최저기온이 영하권으로 떨어졌어요. 어제 내린 눈이 얼어붙으면서 출근길 빙판길과 도로 살얼음에 주의하셔야 해요. 기상청은 일부 지역의 대설주의보를 해제했어요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/8069/8194658323_44342ddc6b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/58a08357-f7e0-4a96-bfed-5da5443765d6/thumb/?format=json",
-    "by": "ccPixs.com",
+    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
+    "by": "Dominic's pics",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
+    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdvy1CZR9a8-InZ0HMD5hN_MCEMuj7iyPMUp2e6qBTl0D7h2oNeTFmDNQcTAU"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM5RUd_RYeYzLbGlI2amr6Rr7iTeWMK6WeE-ju2EgR-wbidoXLAOtLh9nJI2g"
   }
  },
  "recent": [
@@ -18614,87 +18642,6 @@
    ]
   },
   {
-   "kw": "엘레나 리바키나",
-   "news": [
-    {
-     "t": "여자 테니스 최강자들 한국에… 설레는 크리스마스",
-     "u": "https://www.chosun.com/international/international_general/2026/12/25/CVHWTY4MNNBFFONKMYDSAPNKTY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtqw3u4VgEzFhLn7OxZ2ZCNmHCMZdGXy3a9KPUKOo_JImdnK2wbVulP4fx_Us"
-    },
-    {
-     "t": "포즈 취한 아리나 사발렌카",
-     "u": "https://www.yna.co.kr/view/PYH20261224148000061",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV3i5vDLkpSWinWK3JNTtyd-NkNVjmmwJSirka071zw7JHSxcw5Y6e8RoXD9Y"
-    },
-    {
-     "t": "사발렌카-오사카… 세계 최정상 6명 인천서 격돌",
-     "u": "https://www.donga.com/news/Sports/article/all/20261225/135264723/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvfEseSQMvsoobY4nRJWIPZaqSPqnVnCkosgkL4KlBA64xkKptfI5h_7rVUFk"
-    }
-   ],
-   "at": "2026-12-25 07:46",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "피파",
-   "news": [
-    {
-     "t": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-     "u": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
-     "s": "금강일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc"
-    },
-    {
-     "t": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
-     "u": "https://www.osen.co.kr/article/G1112927098",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpwMiCdiaue6G0rlZ_1BXEhbkKhyPt_Gio4o-0sinUIzoCZQFQzm7Kpe_iL6I"
-    },
-    {
-     "t": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
-     "u": "https://www.etoday.co.kr/news/view/2663961",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUCqv6FYIKqKoAEdAVb_QVvFMUMJaUf8sqrHapcmMfA8TUeuHQ8HAM5621zw0"
-    }
-   ],
-   "at": "2026-12-25 07:46",
-   "sec": "경제",
-   "sec2": [
-    "스포츠",
-    "IT"
-   ]
-  },
-  {
-   "kw": "표승주",
-   "news": [
-    {
-     "t": "흥국생명, ‘최하위’ SOOP 꺾고 2연패 탈출…5위 도약",
-     "u": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
-    },
-    {
-     "t": "‘킨델란 27점·서채현 교체 적중’ 흥국생명, SOOP 3-1 제압…2연패 탈출·5위 도약",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855012",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZsm8pz5Wp1st4LZJCc5mdp_VEJ0uVNf5rxdkTRqtSHH5ZinKbbn01tMzvo70"
-    },
-    {
-     "t": "[사진]아쉬운 김세진 감독",
-     "u": "https://www.chosun.com/sports/sports_photo/2026/12/24/MU3TCY3BGJTDQY3GGFTDMM3DHE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKIfB0GMEkF6WnJH80RpMLh8Seg0T_GA8QdTyFFh0Xoo4rsaSkPHrdPRruP4A"
-    }
-   ],
-   "at": "2026-12-25 07:46",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "이마트",
    "news": [
     {
@@ -18758,19 +18705,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYES24Mpn6plKzBWQuIhMwMbGEDQKHsAGCzbZsnFvrNd8PNuvion1vMudQxYI"
     },
     {
-     "t": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ34TfP3tX_2xLsrcM3vOSCakRU3SoRYFM4bJ_vTbRUU17j_N-jYa5m40NV6ZQ"
-    },
-    {
      "t": "경기 포천·가평에 대설주의보 해제",
      "u": "https://www.yna.co.kr/view/AKR20261228007400527",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
+    },
+    {
+     "t": "출근길 교통안전 유의하세요···곳곳 아침까지 눈발",
+     "u": "https://www.khan.co.kr/article/202612280703001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcLq6xA8YjocQznayp8-Y7WyJKJHRbuj5Hm0TMfNsKYhl2zzVOEnLLQwdKhjM"
     }
    ],
-   "at": "2026-12-28 07:46",
+   "at": "2026-12-28 08:01",
    "sec": "생활",
    "sec2": []
   },
@@ -25307,25 +25254,25 @@
    "kw": "조세",
    "news": [
     {
-     "t": "[전문가 칼럼] 싸우지 않고도 이기는 사람",
-     "u": "https://tfmedia.co.kr/mobile/article.html?no=210119",
-     "s": "조세금융신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_UyKeoYn9Jptx6R-gk2FY-E7wrdpGI8KYs4wcFCFsJo0YL0rdz-kBc1vG7bo"
-    },
-    {
-     "t": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
-     "u": "https://m.joseilbo.com/news/view.htm?newsid=582527",
+     "t": "다국적기업, 법정세율 하락했는데 실효세율은 상승 [글로벌 TAX]",
+     "u": "https://m.joseilbo.com/news/view.htm?newsid=582647",
      "s": "조세일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYa5dwJzrp7xPHFmBOfEP5ofkP_QUYP0WvLiq7HiaQcHl1pSTB5pQZ5PAY17w"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiTMRPJnOg8tm8zPNIG56dnPtJn2t_6quhITnLoKRoo9SNz5qIVOXPYOYhI7s"
     },
     {
-     "t": "[경제포커스] 부동산 세금의 시간, 선거의 시간",
-     "u": "https://www.chosun.com/opinion/economic_focus/2026/12/23/3EYTN6RTYJAUDMDLFMTRGKXQMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsV6Z4OD16HqbmLC9xDY2JxrJSul6b-ZLZtFs_4i6-N_Zm3kqp8GYqjSyuBn0"
+     "t": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어",
+     "u": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978360",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOJFnAn75wejzj2S_90m6nZgXrrOguSq5KU04OyU9MlXhhTycdXnxPZOQ6szI"
+    },
+    {
+     "t": "글로벌 기업은 세금도 글로벌하게? - 영상 | 멀티미디어",
+     "u": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978354",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs_233SLi2MU1uPKZNNo3ubi3lAX7v46IDU3sB9lIl_k8XECYcGWO-O738-2Y"
     }
    ],
-   "at": "2026-12-27 15:01",
+   "at": "2026-12-28 08:01",
    "sec": "경제",
    "sec2": []
   },
@@ -27517,7 +27464,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
     }
    ],
-   "at": "2026-12-28 07:46",
+   "at": "2026-12-28 08:01",
    "sec": "경제",
    "sec2": [
     "정치",
@@ -27546,7 +27493,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSyTzVz4jNvD5qNeqQdlvo4oiKHSKCn_Wde5JUjifKsbPwSc-S58eZuk053A"
     }
    ],
-   "at": "2026-12-28 07:46",
+   "at": "2026-12-28 08:01",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -27574,7 +27521,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
     }
    ],
-   "at": "2026-12-28 07:46",
+   "at": "2026-12-28 08:01",
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -27610,15 +27557,43 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-28 07:46",
+ "updated": "2026-12-28 08:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "조세",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "다국적기업, 법정세율 하락했는데 실효세율은 상승 [글로벌 TAX]",
+     "u": "https://m.joseilbo.com/news/view.htm?newsid=582647",
+     "s": "조세일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiTMRPJnOg8tm8zPNIG56dnPtJn2t_6quhITnLoKRoo9SNz5qIVOXPYOYhI7s"
+    },
+    {
+     "t": "세금에도 글로벌 국룰이 있다?! 디지털세와 글로벌 최저한세 15% - 영상 | 멀티미디어",
+     "u": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978360",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOJFnAn75wejzj2S_90m6nZgXrrOguSq5KU04OyU9MlXhhTycdXnxPZOQ6szI"
+    },
+    {
+     "t": "글로벌 기업은 세금도 글로벌하게? - 영상 | 멀티미디어",
+     "u": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148978354",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs_233SLi2MU1uPKZNNo3ubi3lAX7v46IDU3sB9lIl_k8XECYcGWO-O738-2Y"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
    "kw": "날씨",
-   "traffic": "200000+",
+   "traffic": "500000+",
    "news": [
     {
      "t": "중부지방 많은 눈‥출근길 '빙판' 주의",
@@ -27627,52 +27602,22 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYES24Mpn6plKzBWQuIhMwMbGEDQKHsAGCzbZsnFvrNd8PNuvion1vMudQxYI"
     },
     {
-     "t": "얼굴까지 꽁꽁 싸맨 출근길…빙판길 주의",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261228072930DZC",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ34TfP3tX_2xLsrcM3vOSCakRU3SoRYFM4bJ_vTbRUU17j_N-jYa5m40NV6ZQ"
-    },
-    {
      "t": "경기 포천·가평에 대설주의보 해제",
      "u": "https://www.yna.co.kr/view/AKR20261228007400527",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
+    },
+    {
+     "t": "출근길 교통안전 유의하세요···곳곳 아침까지 눈발",
+     "u": "https://www.khan.co.kr/article/202612280703001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcLq6xA8YjocQznayp8-Y7WyJKJHRbuj5Hm0TMfNsKYhl2zzVOEnLLQwdKhjM"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
-  },
-  {
-   "kw": "김다현",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”",
-     "u": "https://www.hitech.co.kr/news/articleView.html?idxno=64345",
-     "s": "하이테크정보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3njNzP-fE9IkJGsz-ldDdJQxbO8d1BaXl2AQ4cvwWR7XvVAeJGCwKkBnhxnc"
-    },
-    {
-     "t": "진안군, 김다현 자작곡 ‘마이산’으로 전국에 알린다",
-     "u": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119670",
-     "s": "동방일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjTLT48IHRiU8Z_RkyRQOm8ulbfi-IQfjAF0BH2ffOoJTiJqjOVKEf1d7i3Bw"
-    },
-    {
-     "t": "미스트롯2 출신 가수 김다현, 노래로 ‘진안 마이산’ 전국에 알린다",
-     "u": "https://www.jjan.kr/article/20261227500116",
-     "s": "전북일보 인터넷신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSyTzVz4jNvD5qNeqQdlvo4oiKHSKCn_Wde5JUjifKsbPwSc-S58eZuk053A"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ]
   },
   {
    "kw": "소득세",
@@ -27697,12 +27642,42 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrlB3QeVNCAZ3UgGV3dCCtLCI76ajhLuQACSZ-0bLmFRxK_985JJEk0Kr4k0U"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "정치",
     "사회"
+   ]
+  },
+  {
+   "kw": "김다현",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "\"재능 없이 노력하면 시간 낭비?\"---열일곱 가수 김다현 “시간이 늦는 거죠”",
+     "u": "https://www.hitech.co.kr/news/articleView.html?idxno=64345",
+     "s": "하이테크정보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3njNzP-fE9IkJGsz-ldDdJQxbO8d1BaXl2AQ4cvwWR7XvVAeJGCwKkBnhxnc"
+    },
+    {
+     "t": "진안군, 김다현 자작곡 ‘마이산’으로 전국에 알린다",
+     "u": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=119670",
+     "s": "동방일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjTLT48IHRiU8Z_RkyRQOm8ulbfi-IQfjAF0BH2ffOoJTiJqjOVKEf1d7i3Bw"
+    },
+    {
+     "t": "미스트롯2 출신 가수 김다현, 노래로 ‘진안 마이산’ 전국에 알린다",
+     "u": "https://www.jjan.kr/article/20261227500116",
+     "s": "전북일보 인터넷신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSyTzVz4jNvD5qNeqQdlvo4oiKHSKCn_Wde5JUjifKsbPwSc-S58eZuk053A"
+    }
+   ],
+   "mark": "down",
+   "d": -2,
+   "sec": "연예",
+   "sec2": [
+    "생활"
    ]
   },
   {
@@ -27758,8 +27733,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BjdUFHg1c0wOVYjCEmW1pPIvz5GCFnWjCJVQCFyTFHQaYQCXZnhhWN-_Qd0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -27789,7 +27764,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -27872,34 +27847,6 @@
      "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102725",
      "s": "포포투",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3X9ycP3zzY-_udla0-cvcWN_j_Nps1hpzdsBCq4tKASR0dyFAuuam8-99W2U"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "크리스털 팰리스 대 아스널",
-   "traffic": "",
-   "news": [
-    {
-     "t": "크리스털 팰리스, 아스널과 1-1 무승부…선두 지켜",
-     "u": "https://news.jkn.co.kr/post/1201451",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfdNbcAPdTIoEZG1TKbyOYIinnX8tT16v43fSd0YHsQrdXcE22ifq27wjny3o"
-    },
-    {
-     "t": "프리미어리그: 미켈 아르테타와 토마스 프랑크, 11번째 맞대결 예고",
-     "u": "https://m.dongqiudi.com/ko/article/100106742",
-     "s": "懂球帝",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_qgvXBjI9SA0cE2OQgyMcIjjzHrOR7ffJSymW8PMrQ2Ynhbz7bF6BEDDe7Dc"
-    },
-    {
-     "t": "프리미어 리그 크리스탈 팰리스 대 아스날 축구 예측",
-     "u": "https://ko.laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-crystal-palace-vs-arsenal-tai-premier-league-1823486.ldo",
-     "s": "Laodong.vn",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1xSX9ypY-OzTdFm7c0X0TXfgTg5vLcMvjB_Z2nQ1LnMzLF3B4DFtZHoV5QJ4"
     }
    ],
    "mark": "down",
