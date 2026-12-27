@@ -563,7 +563,7 @@
   {
    "kw": "김영철",
    "first": "08:01",
-   "last": "09:16",
+   "last": "09:31",
    "best": 1,
    "news": [
     {
@@ -593,7 +593,7 @@
   {
    "kw": "예금",
    "first": "08:16",
-   "last": "09:16",
+   "last": "09:31",
    "best": 1,
    "news": [
     {
@@ -649,7 +649,7 @@
   {
    "kw": "xrp 레저",
    "first": "08:25",
-   "last": "09:16",
+   "last": "09:31",
    "best": 1,
    "news": [
     {
@@ -679,7 +679,7 @@
   {
    "kw": "증여",
    "first": "08:25",
-   "last": "09:16",
+   "last": "09:31",
    "best": 2,
    "news": [
     {
@@ -705,38 +705,39 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "이재명",
+   "first": "09:31",
+   "last": "09:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워치]",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpem3HTU4fw8d9I5_6R2L35poln_RF5orQsuXF07Y2tnPN8l4-zBPLahwbHcM"
+    },
+    {
+     "t": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
+     "u": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4T-H-IVrHkyiM7mJjBWorUgf9wurXKEP3GqrgmLSOcfQ4VizHz0Hnjm57HPY"
+    },
+    {
+     "t": "설탕·밀가루·전분당…식품 원재료 가격 담합 파문[다사다난 식품업계①]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923392",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-zMUpCr4nFDKRjlg96Vprv4iogymnJgOsX1SGf8z7ommGa3zKWEbrJwUk6A"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "억만장자": {
-   "why": "32세에 숨진 자산가가 유언장 없이 떠나면서 1조4700억 유산이 골칫거리가 되었대요.",
-   "topic": "32세 코인 갑부 사망 유산",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom gavel money"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122101002484300260581.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=02168086645680816&mediaCodeNo=257",
-   "story": "미국의 암호화폐 기업 온도파이낸스를 창업한 32세 네이선 올먼이 유언장 없이 1조4700억원의 재산을 남기고 사망했어요. 고인이 경영권 승계 계획을 세워두지 않아 유족들과 동료들이 법정 다툼을 벌이고 있대요. 델라웨어 법원은 어머니 캐슬린 올먼 측의 CEO 선임을 인정했어요.",
-   "sd": "2026-12-22",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/54686367330_693b83db67_b.jpg",
-    "s": "https://api.openverse.org/v1/images/94e342fb-f5c6-4cff-813e-6c15a7d6a2c9/thumb/?format=json",
-    "by": "exit78",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/28826830@N00/54686367330"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRcOd62W3cVMeIshiRzhEVYd3MUs1NSDzeGqmSdZ9NwhDhkFYIM9R6CVO4nY0A"
-  },
   "광화문 마켓": {
    "why": "연말 분위기를 물씬 풍기는 산타마을과 회전목마 등으로 직장인들의 발길을 사로잡았대요.",
    "topic": "광화문 크리스마스 마켓",
@@ -18116,66 +18117,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTvWAxHXLpvG6yv0JgjiC3303WfoXxbZvaf6jQiDJr3bmtIqG9Ybo8ZGKiQCJE"
   },
-  "예금": {
-   "why": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요.",
-   "topic": "시중은행 저축은행 예금 금리 인상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank interest rate"
-   },
-   "img": "https://stock.mk.co.kr/photos/20260910/PYH2026083004250001300_P4.jpg",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1156658",
-   "story": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요. 조건 없이 연 4%대 이자를 주는 정기예금이 다시 등장했어요. 저축은행들은 유동성 확보를 위해 수신 경쟁에 나서는 모습이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6096/7017903011_2f85ffa4c8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fe7c8d04-baf6-4757-99e3-99daf905b56f/thumb/?format=json",
-    "by": "Poster Boy NYC",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/26296445@N05/7017903011"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwz4e_TyEw-5gpy-44S3dSQKyq0dm8tnByVH65Gg7eqW33cqjrZ7qWL7S73zY"
-  },
-  "증여": {
-   "why": "남편이 이혼하기 직전에 9억 원짜리 아파트를 시누이에게 증여했대요.",
-   "topic": "이혼 직전 남편 아파트 증여",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment building exterior"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/26/news-p.v1.20261226.0008ec5378eb41d193568b3ee05d641e_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11641370",
-   "story": "17년 결혼 생활 끝에 이혼을 통보한 아내가 남편이 부부가 함께 마련한 아파트를 자기 여동생에게 몰래 증여한 사실을 알게 됐대요. 남편이 이혼하기 직전 9억 원짜리 아파트를 시누이에게 증여해 법적 조언을 구하고 있대요. 앞으로 재산분할과 처분 취소 관련 대응을 지켜봐야 해요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/F._E._Cottrell_apartment_building%2C_exterior_views%2C_2019_-_DPLA_-_73378317f7f2dc5712dafe1f84da9eb5_%28page_3%29.jpg",
-    "s": "https://api.openverse.org/v1/images/03039060-1dea-43b1-9c10-359d91bf6a02/thumb/?format=json",
-    "by": "Dewees, John Michael",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=159955297"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu0Q0H2ilQNuTqqSJdNJfdKrfoJlgXTM4uWfalPoYIN-7nutmQ-M5zU80kkZg"
-  },
   "배우": {
    "why": "영화 에이리언과 터미네이터 등에 출연한 할리우드 배우 랜스 헨릭슨이 별세했대요.",
    "topic": "랜스 헨릭슨 별세",
@@ -18204,6 +18145,59 @@
     "src": "https://www.rawpixel.com/image/14256246/funeral-wreath"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0fmkZZ-zhCOSSzVRtjnDqNilbKYkDZZ83pNN_5EuaK78aNnXePM3MpqyLQWM"
+  },
+  "이재명": {
+   "why": "공정위의 담합 엄벌주의와 과징금 폭탄에 대해 흡족해했대요.",
+   "topic": "이재명 과징금 4.7조원 흡족",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "antitrust gavel document"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003164400331341.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
+   "story": "이재명 대통령이 핵추진 잠수함 건조 절차에 착수하고 미국과 핵연료 조달 협의를 진행 중이에요. 공정위의 4.7조 원 과징금과 엄벌주의에 대해 흡족해했다는 보도가 나왔어요. 국회에서는 필리버스터 철회를 요청하며 대법원장 탄핵 입장을 표명하라고 요구했어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpem3HTU4fw8d9I5_6R2L35poln_RF5orQsuXF07Y2tnPN8l4-zBPLahwbHcM"
+  },
+  "예금": {
+   "why": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요.",
+   "topic": "시중은행 저축은행 예금 금리 인상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank interest rate"
+   },
+   "img": "https://stock.mk.co.kr/photos/20260910/PYH2026083004250001300_P4.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1156658",
+   "story": "시장금리 상승을 반영해 은행권과 저축은행에서 예금 금리를 올렸대요. 조건 없이 연 4%대 이자를 주는 정기예금이 다시 등장했어요. 저축은행들은 유동성 확보를 위해 수신 경쟁에 나서는 모습이에요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6096/7017903011_2f85ffa4c8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fe7c8d04-baf6-4757-99e3-99daf905b56f/thumb/?format=json",
+    "by": "Poster Boy NYC",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/26296445@N05/7017903011"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwz4e_TyEw-5gpy-44S3dSQKyq0dm8tnByVH65Gg7eqW33cqjrZ7qWL7S73zY"
   },
   "xrp 레저": {
    "why": "리플과 XRPL 재단이 내년 양자 내성 체계로 전환을 추진한대요.",
@@ -18235,6 +18229,37 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/138742018@N05/38759177582"
    }
+  },
+  "증여": {
+   "why": "남편이 이혼하기 직전에 9억 원짜리 아파트를 시누이에게 증여했대요.",
+   "topic": "이혼 직전 남편 아파트 증여",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "apartment building exterior"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/26/news-p.v1.20261226.0008ec5378eb41d193568b3ee05d641e_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11641370",
+   "story": "17년 결혼 생활 끝에 이혼을 통보한 아내가 남편이 부부가 함께 마련한 아파트를 자기 여동생에게 몰래 증여한 사실을 알게 됐대요. 남편이 이혼하기 직전 9억 원짜리 아파트를 시누이에게 증여해 법적 조언을 구하고 있대요. 앞으로 재산분할과 처분 취소 관련 대응을 지켜봐야 해요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/4a/F._E._Cottrell_apartment_building%2C_exterior_views%2C_2019_-_DPLA_-_73378317f7f2dc5712dafe1f84da9eb5_%28page_3%29.jpg",
+    "s": "https://api.openverse.org/v1/images/03039060-1dea-43b1-9c10-359d91bf6a02/thumb/?format=json",
+    "by": "Dewees, John Michael",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=159955297"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTu0Q0H2ilQNuTqqSJdNJfdKrfoJlgXTM4uWfalPoYIN-7nutmQ-M5zU80kkZg"
   },
   "김영철": {
    "why": "주식과 코인을 잘 안 한다던 김영철이 6억여 원의 주식이 24억여 원이 된 셈법을 밝혔대요.",
@@ -18829,32 +18854,6 @@
    ],
    "at": "2026-12-24 09:32",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "홍윤화",
-   "news": [
-    {
-     "t": "‘40㎏ 감량 후 요요’ 홍윤화…“지나가는데 주차차단기 열려”",
-     "u": "https://www.donga.com/news/Culture/article/all/20261224/135259683/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWWujSMsaunk3iFZBwM5f2T2EWFr4b26ffgHC5ukbCeh0bv1cBoK2Y8NTrhPo"
-    },
-    {
-     "t": "'40kg 감량→요요' 홍윤화, 살 얼마나 쪘으면..\"주차장 지날때 차단기 올라가\" 충격",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/23/G42WCNZUMRRDMYJWHEZWKOBXMU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDaXLatxoUX95UBEsJa70FxG7U3qdr7k5L2eyNoqlb6ACLMnYAiIa-xbFjg3A"
-    },
-    {
-     "t": "홍윤화, 40㎏ 감량 후 요요…주차 차단기 일화에 신기루도 경험자",
-     "u": "https://www.sportsseoul.com/news/read/1658260",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs-sBVE0XmAwEKIppPy0MMhDfZTY8hUYg_Er6tWmQoIGTDlVLiU1tPcLONamQ"
-    }
-   ],
-   "at": "2026-12-24 09:17",
-   "sec": "연예",
    "sec2": []
   },
   {
@@ -23717,7 +23716,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbQ5Qdqytn9VM8RtdfYLszEXHJR3JgtuDuOJF1sOAO6RCewxBpgf7eQ-sU-EE"
     }
    ],
-   "at": "2026-12-27 09:16",
+   "at": "2026-12-27 09:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27801,7 +27800,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
     }
    ],
-   "at": "2026-12-27 09:16",
+   "at": "2026-12-27 09:31",
    "sec": "경제",
    "sec2": [
     "연예"
@@ -27829,7 +27828,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_jBpmGcCeKxJ468VoZ151CYAEjFttDN0-miVBQqJWfjS-4_b8JFUAL5HRqys"
     }
    ],
-   "at": "2026-12-27 09:16",
+   "at": "2026-12-27 09:31",
    "sec": "경제",
    "sec2": []
   },
@@ -27881,20 +27880,78 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2XHbicxhV75OSxZrXpviml2wzswSD9pV69fni2Bcl0Dydr6p91ksM-m5VY"
     }
    ],
-   "at": "2026-12-27 09:16",
+   "at": "2026-12-27 09:31",
    "sec": "경제",
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "이재명",
+   "news": [
+    {
+     "t": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워치]",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpem3HTU4fw8d9I5_6R2L35poln_RF5orQsuXF07Y2tnPN8l4-zBPLahwbHcM"
+    },
+    {
+     "t": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
+     "u": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4T-H-IVrHkyiM7mJjBWorUgf9wurXKEP3GqrgmLSOcfQ4VizHz0Hnjm57HPY"
+    },
+    {
+     "t": "설탕·밀가루·전분당…식품 원재료 가격 담합 파문[다사다난 식품업계①]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923392",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-zMUpCr4nFDKRjlg96Vprv4iogymnJgOsX1SGf8z7ommGa3zKWEbrJwUk6A"
+    }
+   ],
+   "at": "2026-12-27 09:31",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-27 09:16",
+ "updated": "2026-12-27 09:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "이재명",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "과징금 4.7조원에 흡족한 이재명…칼로 만든 개혁의 함정[청와대 머니워치]",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01357926645682456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpem3HTU4fw8d9I5_6R2L35poln_RF5orQsuXF07Y2tnPN8l4-zBPLahwbHcM"
+    },
+    {
+     "t": "공정위 ‘담합 엄벌주의’… 기업들, 과징금 폭탄에 줄소송",
+     "u": "https://www.chosun.com/economy/economy_general/2026/12/26/R7GUAN2SYBEFTPYYZ7R5IO6LD4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4T-H-IVrHkyiM7mJjBWorUgf9wurXKEP3GqrgmLSOcfQ4VizHz0Hnjm57HPY"
+    },
+    {
+     "t": "설탕·밀가루·전분당…식품 원재료 가격 담합 파문[다사다난 식품업계①]",
+     "u": "https://www.newsis.com/view/NISX20261224_0003923392",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-zMUpCr4nFDKRjlg96Vprv4iogymnJgOsX1SGf8z7ommGa3zKWEbrJwUk6A"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ]
+  },
   {
    "kw": "xrp 레저",
    "traffic": "500+",
@@ -27918,8 +27975,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbQ5Qdqytn9VM8RtdfYLszEXHJR3JgtuDuOJF1sOAO6RCewxBpgf7eQ-sU-EE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27948,8 +28005,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgD2XHbicxhV75OSxZrXpviml2wzswSD9pV69fni2Bcl0Dydr6p91ksM-m5VY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27978,8 +28035,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_jBpmGcCeKxJ468VoZ151CYAEjFttDN0-miVBQqJWfjS-4_b8JFUAL5HRqys"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -28006,8 +28063,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHQiAVW0jxdgRP1YUGXoH8iNQm2HOaorOOR96kWXnHE3XLHdPvByqhjGi_LKE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "연예"
@@ -28015,7 +28072,7 @@
   },
   {
    "kw": "배우",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "비밀첩보요원에서 미용실 원장으로…이선빈, ‘미스터 바코드’ 합류",
@@ -28036,8 +28093,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM9_QPDe7eLAJa_bd3aeR2uYUuzERo8TMhit0IKqUEunWjAqSNCPtIEJgMtpk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28064,8 +28121,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnbnY-LjX778_ViAa714wyaS7PWhO5IZBzcg4OqytDwIlTZxkIfoj5nCNs5F0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28091,8 +28148,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUnXcouMdtNYlTgYyW8msw347AGySMPBkbJ4TEp8kSun5-iERkFkNm6k6eKKo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28120,7 +28177,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28145,34 +28202,6 @@
      "u": "https://sports.khan.co.kr/article/202612270328003",
      "s": "스포츠경향",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDh8hK8T0zRV9HV1aFlgPY7L5ovlOWPca9IGSL6Olml1EDKmWdEFfX0iS24y8"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "헐 시티 대 리버풀",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'에건 동점골' 헐시티, 리버풀 1-1 무승부…EPL 홈 무패 행진·리버풀 승점 30",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=855389",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgQg3Rm9N_H0Q7gEg-F6Ojju9mRyOzyFIUkrxOwQAMc8z4WJc0Pf-BLZw39AE"
-    },
-    {
-     "t": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
-     "u": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
-    },
-    {
-     "t": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
-     "u": "https://www.besteleven.com/news/articleView.html?idxno=315160",
-     "s": "베스트일레븐",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0IaMxjvnqkA-JTBM0wkZSQyAGQT6Ej1Qsn8BmH6z-dabFsImP8meit11wgg"
     }
    ],
    "mark": "down",
