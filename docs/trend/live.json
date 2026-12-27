@@ -2653,7 +2653,7 @@
   {
    "kw": "숲",
    "first": "19:31",
-   "last": "20:17",
+   "last": "20:31",
    "best": 4,
    "news": [
     {
@@ -2681,7 +2681,7 @@
   {
    "kw": "아프리카",
    "first": "19:32",
-   "last": "20:17",
+   "last": "20:31",
    "best": 1,
    "news": [
     {
@@ -2709,7 +2709,7 @@
   {
    "kw": "달력",
    "first": "19:32",
-   "last": "20:17",
+   "last": "20:31",
    "best": 2,
    "news": [
     {
@@ -2737,7 +2737,7 @@
   {
    "kw": "허찬미",
    "first": "19:32",
-   "last": "20:17",
+   "last": "20:31",
    "best": 3,
    "news": [
     {
@@ -2765,7 +2765,7 @@
   {
    "kw": "메가프로젝트",
    "first": "20:01",
-   "last": "20:17",
+   "last": "20:31",
    "best": 1,
    "news": [
     {
@@ -2795,7 +2795,7 @@
   {
    "kw": "영탁",
    "first": "20:01",
-   "last": "20:17",
+   "last": "20:31",
    "best": 2,
    "news": [
     {
@@ -2825,7 +2825,7 @@
   {
    "kw": "김재중",
    "first": "20:17",
-   "last": "20:17",
+   "last": "20:31",
    "best": 1,
    "news": [
     {
@@ -2852,7 +2852,7 @@
   {
    "kw": "1박2일",
    "first": "20:17",
-   "last": "20:17",
+   "last": "20:31",
    "best": 2,
    "news": [
     {
@@ -2875,6 +2875,34 @@
     }
    ],
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "소방관",
+   "first": "20:31",
+   "last": "20:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세",
+     "u": "https://www.yna.co.kr/view/AKR20261227034600065",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjw1UPSCdKc8j3vpnUhTvTEuRh9WE6u0SSBnLdJgljlz88vX5FdPIJrFPau_U"
+    },
+    {
+     "t": "소방관 첫 혈관육종 공무상 재해 인정…김영국 소방관 별세",
+     "u": "https://www.donga.com/news/People/article/all/20261227/135272969/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmivsc672tvIgCiP6zGZKYFIY2-jt9sGOm2zoNiAdDzI_E58JFV3lTyiNODSw"
+    },
+    {
+     "t": "혈관육종암 첫 공상 인정 인천 김영국 소방관 별세…동료 권익 향상에도 헌신",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045328",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-4zYO39upi_fM98xPLjU4YPQjrzVcSh093zrVIq0D0xJ_4G3RMeTHYeqpop8"
+    }
+   ],
+   "sec": "사회",
    "sec2": []
   }
  ],
@@ -20211,63 +20239,94 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPZFnEsFGBCsYx_rG6PICYq7C6S6xSxtZxtmvqgcv0JpK27EnGn6XnxbwdmNU"
   },
-  "숲": {
-   "why": "에이아이가 스트리머 방송을 분석하고 기획하는 플랫폼으로 개편했대요.",
-   "topic": "SOOP AI 방송 분석",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "artificial intelligence data analysis"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226048600017_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261226048600017",
-   "story": "인터넷 방송 플랫폼 SOOP이 인공지능을 활용해 스트리머의 방송 분석과 콘텐츠 기획을 지원하는 플랫폼으로 개편했어요. 최영우 SOOP 대표는 내년 스트리머 콘텐츠 지원금을 50억원으로 늘린다고 밝혔어요. 이용자들은 AI를 통해 다시보기 영상에서 원하는 장면을 찾을 수 있게 돼요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5631/21277740410_5769a1bd83_b.jpg",
-    "s": "https://api.openverse.org/v1/images/49b123bc-3e59-4d6f-be33-d37cf4d092a7/thumb/?format=json",
-    "by": "itsc2015",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/136150275@N07/21277740410"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR021znTq1QQzgu6KfXZQT45igL-ewXElamnzsEAO0Ma3Z-aSj2FY_wZvZsLYY"
-  },
-  "김재중": {
-   "why": "김재중이 어머니의 암 투병 사실을 고백하며 오래 살았으면 좋겠다고 전했어요.",
-   "topic": "김재중 어머니 암 투병",
-   "tag": "",
+  "허찬미": {
+   "why": "허찬미가 송가인표 진도 대파김치를 팬 5명에게 쏜다고 밝혔대요.",
+   "topic": "허찬미 대파김치 선물",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "김재중"
+    "t": "thing",
+    "q": "green onion kimchi"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.cb19630468fc4cca8542f19181c0c7b2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243410",
-   "story": "김재중이 2026 KBS 연예대상에서 인기상을 수상했어요. 데뷔 23주년 기념일에 받은 상이라 더욱 뜻깊었답니다. 수상 소감에서 어머니의 암 투병 사실을 고백하며 오래오래 건강하셨으면 좋겠다고 전했어요.",
+   "img": "https://cdn.jnilbo.com/news/photo/202612/90000098625_640142_5924.png",
+   "imgs": "전남일보|진일보",
+   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000098625",
+   "story": "트로트 가수 허찬미가 연말을 맞아 팬 5명에게 송가인표 진도 대파김치와 염색약을 선물한다고 밝혔대요. 이는 동료 가수 송가인과 손잡은 지역상생 프로젝트 제품을 직접 소개하며 마련한 이벤트예요. 최근 방송된 예능에서는 춤을 추며 안정적인 라이브를 선보여 김용빈과의 재대결에서 승리했어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg/960px-20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg/960px-20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "K-POPIT 케이팝잇",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:20230829_Kim_Jae-joong_(%EA%B9%80%EC%9E%AC%EC%A4%91).jpg"
+    "u": "https://live.staticflickr.com/5222/5644543616_d48f3b2176_b.jpg",
+    "s": "https://api.openverse.org/v1/images/547ccf68-3260-42fd-b628-ff0ebc715a3f/thumb/?format=json",
+    "by": "Roshan Vyas",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/77108445@N00/5644543616"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeEoS3tffiKIR50mYJVBvhDhbzmGFvo4LELIYipGc70MO6wWFE-yySsum8uMk"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmYAQErz45T0w9gHU11sSkBdIpjejKHSiCICZcgJ2IEd6OWJqjsLSuhAAMOKo"
+  },
+  "영탁": {
+   "why": "영탁 팬모임 산탁클로스가 5년째 소양무지개동산에 크리스마스 나눔을 이어갔대요.",
+   "topic": "영탁 팬모임 5년째 후원",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "christmas donation charity"
+   },
+   "img": "https://file.sportsseoul.com/news/cms/2026/12/24/news-p.v1.20261224.53a78b42f9244067850aadab20617f84_T1.jpg",
+   "imgs": "스포츠서울",
+   "imgu": "https://www.sportsseoul.com/news/read/1658681",
+   "story": "가수 영탁의 팬모임 산탁클로스가 크리스마스를 맞아 부산의 아동복지시설 소양무지개동산에 후원금을 전달했대요. 5년째 이어져 온 이번 나눔에서는 맞춤형 의류와 손편지뿐만 아니라 아이들의 성장 공간 조성 사업도 지원했대요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5514/31040474420_15608800ec_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82d89bfa-9c72-46db-a842-c7cdad032daf/thumb/?format=json",
+    "by": "sjpowermac",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/41890311@N06/31040474420"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHpHLGvSlrJ9WuZP6FoveaCf2nldfZZdMWs1pZicKfckS6wRQLsawz9aAQU30"
+  },
+  "소방관": {
+   "why": "혈관육종 공상을 인정받은 김영국 소방관이 8년 투병 끝에 별세했대요.",
+   "topic": "김영국 소방관 별세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "firefighter uniform memorial"
+   },
+   "img": "https://img6.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227034600065_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227034600065",
+   "story": "소방관 중 처음으로 혈관육종을 공무상 재해로 인정받은 김영국 소방관이 8년간의 투병 끝에 세상을 떠났대요. 고인은 투병 중에도 동료 권익 향상에 헌신하며 직접 출동 기록을 모았다고 해요. 향년 46세로 별세한 고인의 소식에 많은 이들이 안타까움을 표하고 있어요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2522/3935767972_a46d7da98a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0adfa986-43aa-4586-b51e-20d95f392993/thumb/?format=json",
+    "by": "Beverly & Pack",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10101046@N06/3935767972"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjw1UPSCdKc8j3vpnUhTvTEuRh9WE6u0SSBnLdJgljlz88vX5FdPIJrFPau_U"
   },
   "달력": {
    "why": "2021년 달력이 2027년 달력과 날짜와 요일이 완전히 똑같아서 다시 쓸 수 있대요.",
@@ -20356,34 +20415,63 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoZmUgHyuGZ2Li1k28pG4gxBbGdLkb4e8OaBtrHT1AeSX2-SqDSUiSelTc3uo"
   },
-  "허찬미": {
-   "why": "허찬미가 송가인표 진도 대파김치를 팬 5명에게 쏜다고 밝혔대요.",
-   "topic": "허찬미 대파김치 선물",
-   "tag": "스포츠",
+  "김재중": {
+   "why": "김재중이 어머니의 암 투병 사실을 고백하며 오래 살았으면 좋겠다고 전했어요.",
+   "topic": "김재중 어머니 암 투병",
+   "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "green onion kimchi"
+    "t": "person",
+    "q": "김재중"
    },
-   "img": "https://cdn.jnilbo.com/news/photo/202612/90000098625_640142_5924.png",
-   "imgs": "전남일보|진일보",
-   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000098625",
-   "story": "트로트 가수 허찬미가 연말을 맞아 팬 5명에게 송가인표 진도 대파김치와 염색약을 선물한다고 밝혔대요. 이는 동료 가수 송가인과 손잡은 지역상생 프로젝트 제품을 직접 소개하며 마련한 이벤트예요. 최근 방송된 예능에서는 춤을 추며 안정적인 라이브를 선보여 김용빈과의 재대결에서 승리했어요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.cb19630468fc4cca8542f19181c0c7b2_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243410",
+   "story": "김재중이 2026 KBS 연예대상에서 인기상을 수상했어요. 데뷔 23주년 기념일에 받은 상이라 더욱 뜻깊었답니다. 수상 소감에서 어머니의 암 투병 사실을 고백하며 오래오래 건강하셨으면 좋겠다고 전했어요.",
    "sd": "2026-12-27",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5222/5644543616_d48f3b2176_b.jpg",
-    "s": "https://api.openverse.org/v1/images/547ccf68-3260-42fd-b628-ff0ebc715a3f/thumb/?format=json",
-    "by": "Roshan Vyas",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/77108445@N00/5644543616"
+    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg/960px-20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg/960px-20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "by": "K-POPIT 케이팝잇",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:20230829_Kim_Jae-joong_(%EA%B9%80%EC%9E%AC%EC%A4%91).jpg"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmYAQErz45T0w9gHU11sSkBdIpjejKHSiCICZcgJ2IEd6OWJqjsLSuhAAMOKo"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeEoS3tffiKIR50mYJVBvhDhbzmGFvo4LELIYipGc70MO6wWFE-yySsum8uMk"
+  },
+  "숲": {
+   "why": "에이아이가 스트리머 방송을 분석하고 기획하는 플랫폼으로 개편했대요.",
+   "topic": "SOOP AI 방송 분석",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "artificial intelligence data analysis"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226048600017_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261226048600017",
+   "story": "인터넷 방송 플랫폼 SOOP이 인공지능을 활용해 스트리머의 방송 분석과 콘텐츠 기획을 지원하는 플랫폼으로 개편했어요. 최영우 SOOP 대표는 내년 스트리머 콘텐츠 지원금을 50억원으로 늘린다고 밝혔어요. 이용자들은 AI를 통해 다시보기 영상에서 원하는 장면을 찾을 수 있게 돼요.",
+   "sd": "2026-12-27",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5631/21277740410_5769a1bd83_b.jpg",
+    "s": "https://api.openverse.org/v1/images/49b123bc-3e59-4d6f-be33-d37cf4d092a7/thumb/?format=json",
+    "by": "itsc2015",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/136150275@N07/21277740410"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR021znTq1QQzgu6KfXZQT45igL-ewXElamnzsEAO0Ma3Z-aSj2FY_wZvZsLYY"
   },
   "메가프로젝트": {
    "why": "AI 시대에 대응하기 위한 3대 메가프로젝트와 인프라 확충 방안이 논의되었대요.",
@@ -20415,37 +20503,6 @@
     "src": "https://www.flickr.com/photos/121483302@N02/14696937320"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJyZA-dh4j2yLtTtlMVXu7IkRyGEXNmA70meIsytG-aZ9Pw05_8nfM9aIKueQ"
-  },
-  "영탁": {
-   "why": "영탁 팬모임 산탁클로스가 5년째 소양무지개동산에 크리스마스 나눔을 이어갔대요.",
-   "topic": "영탁 팬모임 5년째 후원",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas donation charity"
-   },
-   "img": "https://file.sportsseoul.com/news/cms/2026/12/24/news-p.v1.20261224.53a78b42f9244067850aadab20617f84_T1.jpg",
-   "imgs": "스포츠서울",
-   "imgu": "https://www.sportsseoul.com/news/read/1658681",
-   "story": "가수 영탁의 팬모임 산탁클로스가 크리스마스를 맞아 부산의 아동복지시설 소양무지개동산에 후원금을 전달했대요. 5년째 이어져 온 이번 나눔에서는 맞춤형 의류와 손편지뿐만 아니라 아이들의 성장 공간 조성 사업도 지원했대요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5514/31040474420_15608800ec_b.jpg",
-    "s": "https://api.openverse.org/v1/images/82d89bfa-9c72-46db-a842-c7cdad032daf/thumb/?format=json",
-    "by": "sjpowermac",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/41890311@N06/31040474420"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHpHLGvSlrJ9WuZP6FoveaCf2nldfZZdMWs1pZicKfckS6wRQLsawz9aAQU30"
   }
  },
  "recent": [
@@ -29483,7 +29540,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZ1zOKIw301QJensBxDlVTZUNZ7gin6-H5855bBxS1WPsfCn3O9CN5DkSuCTE"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29509,7 +29566,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0yiwfp7OZMGa71mdtO94s0isaBf3CwoEOwqszhhwAs_Ir5qpkoODUQ6phaGU"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "생활",
    "sec2": []
   },
@@ -29535,7 +29592,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRx7-n-DfzLWVxdEIfD6OlFubO6Qs2-rUFdGOj0zWGyXQ-tSGGqScTpZMIv2E"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29561,7 +29618,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTf5wylz0mw0ixWD4G66LWC-gJ2u4xcvBPfq8IHHm23-Gfz5iwPyIKkpbuWsc"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "IT",
    "sec2": []
   },
@@ -29587,7 +29644,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSro-JyQr7FgegLrRZvPJIuCsj9W_CCm6qRyTTZoxADAnzyZ5-1yW96gYx45NI"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29615,7 +29672,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjfFYQu4FtTwF_AX1WYcDaSxYDxq-Bq6TxBp-yiYL_3OGiTuJ-R5k6-Zr9Hh0"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29642,7 +29699,7 @@
      "s": "조선일보"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29668,18 +29725,72 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtJIjydd9jCSxvAKJK2VyALj6o1hq_cbMOQsk4GDqZzWkNKGLoNroTTXcqtjU"
     }
    ],
-   "at": "2026-12-27 20:17",
+   "at": "2026-12-27 20:31",
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "소방관",
+   "news": [
+    {
+     "t": "혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세",
+     "u": "https://www.yna.co.kr/view/AKR20261227034600065",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjw1UPSCdKc8j3vpnUhTvTEuRh9WE6u0SSBnLdJgljlz88vX5FdPIJrFPau_U"
+    },
+    {
+     "t": "소방관 첫 혈관육종 공무상 재해 인정…김영국 소방관 별세",
+     "u": "https://www.donga.com/news/People/article/all/20261227/135272969/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmivsc672tvIgCiP6zGZKYFIY2-jt9sGOm2zoNiAdDzI_E58JFV3lTyiNODSw"
+    },
+    {
+     "t": "혈관육종암 첫 공상 인정 인천 김영국 소방관 별세…동료 권익 향상에도 헌신",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045328",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-4zYO39upi_fM98xPLjU4YPQjrzVcSh093zrVIq0D0xJ_4G3RMeTHYeqpop8"
+    }
+   ],
+   "at": "2026-12-27 20:31",
+   "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-27 20:17",
+ "updated": "2026-12-27 20:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "소방관",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "혈관육종 공상 인정받은 김영국 소방관, 8년 투병 끝 별세",
+     "u": "https://www.yna.co.kr/view/AKR20261227034600065",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjw1UPSCdKc8j3vpnUhTvTEuRh9WE6u0SSBnLdJgljlz88vX5FdPIJrFPau_U"
+    },
+    {
+     "t": "소방관 첫 혈관육종 공무상 재해 인정…김영국 소방관 별세",
+     "u": "https://www.donga.com/news/People/article/all/20261227/135272969/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmivsc672tvIgCiP6zGZKYFIY2-jt9sGOm2zoNiAdDzI_E58JFV3lTyiNODSw"
+    },
+    {
+     "t": "혈관육종암 첫 공상 인정 인천 김영국 소방관 별세…동료 권익 향상에도 헌신",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045328",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-4zYO39upi_fM98xPLjU4YPQjrzVcSh093zrVIq0D0xJ_4G3RMeTHYeqpop8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
   {
    "kw": "김재중",
    "traffic": "200+",
@@ -29702,8 +29813,8 @@
      "s": "조선일보"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -29730,8 +29841,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtJIjydd9jCSxvAKJK2VyALj6o1hq_cbMOQsk4GDqZzWkNKGLoNroTTXcqtjU"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -29759,7 +29870,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29789,7 +29900,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -29819,7 +29930,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29847,7 +29958,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -29875,7 +29986,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -29903,7 +30014,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "IT",
    "sec2": []
   },
@@ -29936,34 +30047,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "역주행",
-   "traffic": "",
-   "news": [
-    {
-     "t": "4세 손녀 태우고 음주운전…역주행하다 SUV 들이받은 60대 남성",
-     "u": "https://www.donga.com/news/Society/article/all/20261227/135269941/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6FIN75h0MwM7X0cM4g9e49Rb6VazKs958KB6VfFGjjdmQ3V7sdm5wDw5FOYA"
-    },
-    {
-     "t": "고창 30㎝ 폭설 속 만취 역주행…미성년 손녀 등 3명 다쳐",
-     "u": "https://www.yna.co.kr/view/AKR20261226051800055",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDGh-O0W6yB2Rzvkez0GxuVhhGwLti5HN8GlEgctTzK3tpS9efDCVeN4s2RGM"
-    },
-    {
-     "t": "어린 아이 태우고…음주운전한 엄마·할아버지",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261227132003nwh",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmWiKXao1IwXw74DiF9L-jJ3jMsGRIyyfcmQRL1rzkv2slbmHeQwkUzgZDbSQ"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "사회",
-   "sec2": []
   }
  ]
 }
