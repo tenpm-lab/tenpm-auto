@@ -3372,7 +3372,7 @@
   {
    "kw": "이스라엘",
    "first": "18:16",
-   "last": "21:17",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3458,7 +3458,7 @@
   {
    "kw": "강남구",
    "first": "18:16",
-   "last": "21:17",
+   "last": "21:31",
    "best": 3,
    "news": [
     {
@@ -3488,7 +3488,7 @@
   {
    "kw": "파라타항공",
    "first": "18:16",
-   "last": "20:16",
+   "last": "21:31",
    "best": 4,
    "news": [
     {
@@ -3518,7 +3518,7 @@
   {
    "kw": "여운국",
    "first": "19:33",
-   "last": "21:17",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3546,7 +3546,7 @@
   {
    "kw": "편의점",
    "first": "19:33",
-   "last": "21:17",
+   "last": "21:31",
    "best": 2,
    "news": [
     {
@@ -3576,7 +3576,7 @@
   {
    "kw": "준장",
    "first": "19:33",
-   "last": "21:17",
+   "last": "21:31",
    "best": 3,
    "news": [
     {
@@ -3598,7 +3598,7 @@
   {
    "kw": "노종면",
    "first": "19:33",
-   "last": "21:17",
+   "last": "21:31",
    "best": 4,
    "news": [
     {
@@ -3626,11 +3626,11 @@
   {
    "kw": "장동혁",
    "first": "19:46",
-   "last": "21:17",
+   "last": "21:31",
    "best": 5,
    "news": [
     {
-     "t": "정점식 \"대법원장 탄핵 기각, 똘똘 뭉쳐 막아야\"‥단합 강조",
+     "t": "정점식 \"대법원장 탄핵 기각 위해 똘똘 뭉쳐야\"‥단합 강조",
      "u": "https://imnews.imbc.com/news/2026/politics/article/10003686_36911.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSioGwmJHDU_kJmNq4mcjt67RNedPHImMRJ__2WC5w1-iOOruacO6zWhscYMz4"
@@ -3654,7 +3654,7 @@
   {
    "kw": "이상순",
    "first": "20:46",
-   "last": "21:17",
+   "last": "21:31",
    "best": 1,
    "news": [
     {
@@ -3680,6 +3680,34 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "원주 db 대 수원 kt",
+   "first": "21:31",
+   "last": "21:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+     "u": "https://www.yna.co.kr/view/AKR20261228125700009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNdRwtpqa2DK7MTurLO1JM52i0z1FwdyFNvw4jArMANYDvlbSU3Xab9Ne6CM8"
+    },
+    {
+     "t": "[단독] 한학자 ‘15억 판검사 로비’ 개입 정황…진술서에 \"긴밀한 자금 지원\"",
+     "u": "https://news.jtbc.co.kr/article/NB12334719",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumCAwLLTU_j_e79ZEryIXOQS0ooQ14OQOI1Gj0Tvzne7FYIGf8dz0zaIqD5w"
+    },
+    {
+     "t": "'정교유착' 한학자 2심 징역 2년 4개월로 가중‥\"법질서 무시 의구심\"",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003006_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiErjSlB9I3OGAawY4PMBctCc0Bxl4aKkSfqW2HCZqvUt5dbDhqGljb1aDMcU"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
@@ -20952,6 +20980,35 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT2F2uJRNpjNDGuxxmeLTL_ns9Yl_WAumfRXmKNNTW77yltfp-EzFHHdxlwpk"
   },
+  "탄핵": {
+   "why": "탄핵심판이 시작되면 프레임이 바뀔 것이며 기각돼도 거취와는 무관하다고 했대요.",
+   "topic": "김민석 탄핵심판 입장 표명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly korea"
+   },
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/28/20261228095758396001.png",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335043",
+   "story": "탄핵심판이 시작되면 프레임이 바뀔 것이며 기각돼도 거취와는 무관하다고 했대요. 김민석 더불어민주당 대표가 조희대 대법원장 탄핵 취소를 주장한 의원의 징계 필요성을 언급했대요. 국민의힘은 대법원장 보복 탄핵을 즉각 철회하라고 촉구했대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7007/6518531821_5b503211e2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fc12e2c9-c655-40cc-a0bb-ff63cf368a6f/thumb/?format=json",
+    "by": "U.S. Army Korea (Historical Image Archiv",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28486074@N08/6518531821"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDP_6bZtYZKyEgzfohxhzA83XS5_LKZf5ONx4B-hQ1QR761V4heEEdWWKEDqY"
+  },
   "파라타항공": {
    "why": "파라타항공이 대한항공 다음으로 국제선 손님이 늘며 운항 신뢰성을 입증했대요.",
    "topic": "파라타항공 국제선 증가",
@@ -20982,66 +21039,6 @@
     "src": "https://www.flickr.com/photos/18090920@N07/4820389847"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMmtvcXOADcoAW-yTO4NvsQWos_2zzpcqPkONnljXezicpI9ffd-0c-K0pBMM"
-  },
-  "이스라엘": {
-   "why": "추경호 대구시장이 주한 이스라엘 대사를 접견해 경제와 문화 교류를 논의했대요.",
-   "topic": "대구시 이스라엘 대사 접견",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "diplomatic meeting handshake"
-   },
-   "img": "https://cdn.gukjenews.com/news/photo/202612/3794461_3983770_455.jpg",
-   "imgs": "국제뉴스",
-   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
-   "story": "추경호 대구시장이 주한 이스라엘 대사를 접견해 경제와 문화 교류를 논의했대요. 이스라엘군이 레바논에서 헤즈볼라 군사령관을 제거하며 이틀 연속 공습에 나섰대요. 중동 정세에 대한 우려와 함께 평화가 찾아오기를 바란다는 입장을 나눴대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Meeting_Between_H.E._Professor_Mohamed_A._Qubaty_and_His_Majesty_King_Felipe_VI_of_Spain.jpg",
-    "s": "https://api.openverse.org/v1/images/8f9cc37b-9d6b-4377-8a78-a8e08cfc545c/thumb/?format=json",
-    "by": "YemenHistory7",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=167468406"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsu7WmSeRNotGSJsQTqGAVJjRq6Df2OFs7XSkzHMLrqRgyYoLUPwvY9ziN2gU"
-  },
-  "준장": {
-   "why": "육군 장성 진급 인사를 앞두고 준장 심사위원 배정이 공개됐대요.",
-   "topic": "육군 준장 심사위원 구성",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korean army general"
-   },
-   "img": "https://cdn.obsnews.co.kr/news/thumbnail/202612/1548428_747538_3629_v150.jpg",
-   "imgs": "OBS경인TV",
-   "imgu": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
-   "story": "육군 장성 진급 인사를 앞두고 준장 심사위원 배정이 공개됐대요. 세 개 반으로 분류된 준장 심사위원들은 각 반별로 육사 출신 2명에 비육사 출신 3명씩 편성됐어요. 특정 출신을 절반 이하로 맞춘 것으로 확인됐어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8035/7935634092_6cffc79243_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b9068e46-ce35-4a40-9a1e-a8cf66a5c7f0/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/7935634092"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqp_jeui_eL5lV3oXqSnuG_Y5fp5AzE3lMhgrkGXcEL9RF93YKRS9g2eV_swA"
   },
   "편의점": {
    "why": "CU 점주와 근무자 등 4만 8천여 명의 개인정보가 유출됐대요.",
@@ -21074,95 +21071,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzIBudb5Kb98d49yKRY0uUzuNxJAtrQhIucGVpbaEs-6VcvIoygv5IKHszAbM"
   },
-  "여운국": {
-   "why": "새 정부 첫 검찰총장 후보 4명에 여운국 변호사가 포함됐대요.",
-   "topic": "여운국 검찰총장 후보 지명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "prosecutor general office"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/28/tmddk307_20261228_160017_7e0cb2fb.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003636_36918.html",
-   "story": "새 정부 첫 검찰총장 후보 4명에 여운국 변호사가 포함됐대요. 검찰총장후보추천위원회가 정부과천청사에서 회의를 열고 후보를 압축했어요. 검사 2명과 판사 출신 2명이 후보로 선정됐어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/44/Meeting_at_the_Prosecutor_General%27s_Office.jpg",
-    "s": "https://api.openverse.org/v1/images/8ea98069-5c40-44e1-8401-465b4f66b6d0/thumb/?format=json",
-    "by": "Former UN Special Rapporteur on assembly",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=149454681"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5gIJ6IqE9MC80xEVBWGprW5F8mqRin0E5_J78iwJyyBiE8bmoahYC05SINEo"
-  },
-  "장동혁": {
-   "why": "원로들의 대통합 촉구가 장동혁의 싸움 동력을 떨어뜨린대요.",
-   "topic": "장동혁 리더십 비판",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "political press conference"
-   },
-   "img": "https://www.chosun.com/resizer/v2/CHS54ULBP5D3LFMFONIHKNGSNA.jpg?auth=33a913beee09280e7d3f43cbe0fe2434a81cf03def988cf0fb956bf731b4a55f&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/",
-   "story": "장동혁 국민의힘 대표가 4박 5일간 194km 도보 행진을 마치고 국회에 도착했어요. 조희대 대법원장 탄핵 기각과 이재명 대표 재판 재개를 촉구했대요. 향후 강력한 투쟁을 이어갈 예정이에요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
-    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
-    "by": "Phil Roeder",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdW7Pl7Bl88hM0zshv9P4QT_S86_tfPQgZ7-z5iLd9nVmWDn_YxzecCppzFxg"
-  },
-  "이상순": {
-   "why": "미주신경 기능 저하 후유증으로 침대에 누워 있다고 고백했대요.",
-   "topic": "이상순 미주신경 저하 투병",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "medical hospital bed"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273350.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
-   "story": "이상순이 미주신경 기능 저하 후유증을 겪은 뒤의 근황을 직접 고백했어요. 기절 직전까지 가는 증상 탓에 현재는 라디오 DJ 외에는 대부분 침대에 누워 지낸대요. 건강을 과신했던 점을 반성하며 규칙적인 생활을 실천하고 있다고 해요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1570/23883227710_7dff93629c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/45440615-b45f-4f75-80ab-7442264f7e67/thumb/?format=json",
-    "by": "Presidencia de la República Mexicana",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/90642778@N05/23883227710"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPWBxCBkcIy0XUgYnimIR7nBYbYKBmMKxUwnG6J4WFXRIDfnxbxy1nZq22Y2U"
-  },
   "노종면": {
    "why": "이재명 파기환송 당시 고법 판사를 탄핵하자는 당내 주장이 나왔대요.",
    "topic": "노종면 판사 탄핵 발언",
@@ -21191,6 +21099,35 @@
     "src": "https://www.flickr.com/photos/28486074@N08/6518531821"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScQmk5Q_0ycZD3_FfgU90wBHoCcGD8-M3G0rE91hdmesYpYnDQfM_Ys-p2rRk"
+  },
+  "준장": {
+   "why": "육군 장성 진급 인사를 앞두고 준장 심사위원 배정이 공개됐대요.",
+   "topic": "육군 준장 심사위원 구성",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korean army general"
+   },
+   "img": "https://cdn.obsnews.co.kr/news/thumbnail/202612/1548428_747538_3629_v150.jpg",
+   "imgs": "OBS경인TV",
+   "imgu": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+   "story": "육군 장성 진급 인사를 앞두고 준장 심사위원 배정이 공개됐대요. 세 개 반으로 분류된 준장 심사위원들은 각 반별로 육사 출신 2명에 비육사 출신 3명씩 편성됐어요. 특정 출신을 절반 이하로 맞춘 것으로 확인됐어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8035/7935634092_6cffc79243_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b9068e46-ce35-4a40-9a1e-a8cf66a5c7f0/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/7935634092"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqp_jeui_eL5lV3oXqSnuG_Y5fp5AzE3lMhgrkGXcEL9RF93YKRS9g2eV_swA"
   },
   "강남구": {
    "why": "서울 아파트값이 4주 연속 하락하며 3년 8개월 만에 최대폭으로 내렸대요.",
@@ -21223,9 +21160,112 @@
    "sd": "2026-12-28",
    "st": 0
   },
-  "탄핵": {
-   "why": "탄핵심판이 시작되면 프레임이 바뀔 것이며 기각돼도 거취와는 무관하다고 했대요.",
-   "topic": "김민석 탄핵심판 입장 표명",
+  "이상순": {
+   "why": "미주신경 기능 저하 후유증으로 침대에 누워 있다고 고백했대요.",
+   "topic": "이상순 미주신경 저하 투병",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "medical hospital bed"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273350.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
+   "story": "이상순이 미주신경 기능 저하 후유증을 겪은 뒤의 근황을 직접 고백했어요. 기절 직전까지 가는 증상 탓에 현재는 라디오 DJ 외에는 대부분 침대에 누워 지낸대요. 건강을 과신했던 점을 반성하며 규칙적인 생활을 실천하고 있다고 해요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1570/23883227710_7dff93629c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/45440615-b45f-4f75-80ab-7442264f7e67/thumb/?format=json",
+    "by": "Presidencia de la República Mexicana",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/90642778@N05/23883227710"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPWBxCBkcIy0XUgYnimIR7nBYbYKBmMKxUwnG6J4WFXRIDfnxbxy1nZq22Y2U"
+  },
+  "원주 db 대 수원 kt": {
+   "why": "",
+   "tag": "",
+   "by": "기사",
+   "topic": "",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img9.yna.co.kr/photo/etc/af/2026/12/27/PAF20261227015001009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228125700009"
+  },
+  "여운국": {
+   "why": "새 정부 첫 검찰총장 후보 4명에 여운국 변호사가 포함됐대요.",
+   "topic": "여운국 검찰총장 후보 지명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "prosecutor general office"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/28/tmddk307_20261228_160017_7e0cb2fb.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003636_36918.html",
+   "story": "새 정부 첫 검찰총장 후보 4명에 여운국 변호사가 포함됐대요. 검찰총장후보추천위원회가 정부과천청사에서 회의를 열고 후보를 압축했어요. 검사 2명과 판사 출신 2명이 후보로 선정됐어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/44/Meeting_at_the_Prosecutor_General%27s_Office.jpg",
+    "s": "https://api.openverse.org/v1/images/8ea98069-5c40-44e1-8401-465b4f66b6d0/thumb/?format=json",
+    "by": "Former UN Special Rapporteur on assembly",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149454681"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5gIJ6IqE9MC80xEVBWGprW5F8mqRin0E5_J78iwJyyBiE8bmoahYC05SINEo"
+  },
+  "이스라엘": {
+   "why": "추경호 대구시장이 주한 이스라엘 대사를 접견해 경제와 문화 교류를 논의했대요.",
+   "topic": "대구시 이스라엘 대사 접견",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "diplomatic meeting handshake"
+   },
+   "img": "https://cdn.gukjenews.com/news/photo/202612/3794461_3983770_455.jpg",
+   "imgs": "국제뉴스",
+   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+   "story": "추경호 대구시장이 주한 이스라엘 대사를 접견해 경제와 문화 교류를 논의했대요. 이스라엘군이 레바논에서 헤즈볼라 군사령관을 제거하며 이틀 연속 공습에 나섰대요. 중동 정세에 대한 우려와 함께 평화가 찾아오기를 바란다는 입장을 나눴대요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Meeting_Between_H.E._Professor_Mohamed_A._Qubaty_and_His_Majesty_King_Felipe_VI_of_Spain.jpg",
+    "s": "https://api.openverse.org/v1/images/8f9cc37b-9d6b-4377-8a78-a8e08cfc545c/thumb/?format=json",
+    "by": "YemenHistory7",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=167468406"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsu7WmSeRNotGSJsQTqGAVJjRq6Df2OFs7XSkzHMLrqRgyYoLUPwvY9ziN2gU"
+  },
+  "장동혁": {
+   "why": "원로들의 대통합 촉구가 장동혁의 싸움 동력을 떨어뜨린대요.",
+   "topic": "장동혁 리더십 비판",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -21234,23 +21274,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "national assembly korea"
+    "q": "political press conference"
    },
-   "img": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/28/20261228095758396001.png",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12335043",
-   "story": "탄핵심판이 시작되면 프레임이 바뀔 것이며 기각돼도 거취와는 무관하다고 했대요. 김민석 더불어민주당 대표가 조희대 대법원장 탄핵 취소를 주장한 의원의 징계 필요성을 언급했대요. 국민의힘은 대법원장 보복 탄핵을 즉각 철회하라고 촉구했대요.",
+   "img": "https://www.chosun.com/resizer/v2/CHS54ULBP5D3LFMFONIHKNGSNA.jpg?auth=33a913beee09280e7d3f43cbe0fe2434a81cf03def988cf0fb956bf731b4a55f&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/",
+   "story": "장동혁 국민의힘 대표가 4박 5일간 194km 도보 행진을 마치고 국회에 도착했어요. 조희대 대법원장 탄핵 기각과 이재명 대표 재판 재개를 촉구했대요. 향후 강력한 투쟁을 이어갈 예정이에요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7007/6518531821_5b503211e2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fc12e2c9-c655-40cc-a0bb-ff63cf368a6f/thumb/?format=json",
-    "by": "U.S. Army Korea (Historical Image Archiv",
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28486074@N08/6518531821"
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDP_6bZtYZKyEgzfohxhzA83XS5_LKZf5ONx4B-hQ1QR761V4heEEdWWKEDqY"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdW7Pl7Bl88hM0zshv9P4QT_S86_tfPQgZ7-z5iLd9nVmWDn_YxzecCppzFxg"
   }
  },
  "recent": [
@@ -30519,7 +30559,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXSQRCfkPuag1cM9yKNIKhtsLOSl1wf9HjYksWqCjhJvBxJwhl1csslhLrTtw"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "정치",
    "sec2": [
     "경제"
@@ -30599,7 +30639,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZgklB5BOp1KwzAI4zfrQLrjZoQ43O5HIohoAL1M4mTyvB_23MCCjBhS-laJ4"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30627,7 +30667,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJ1wrxb8povGcGFG-Rv07gYhvRv0bx_5H_BT96ErMAyoEld2FxHwy8vvV7txE"
     }
    ],
-   "at": "2026-12-28 20:16",
+   "at": "2026-12-28 21:31",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -30655,7 +30695,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMCoLIpQovuaZLLvHMKrNgyWU7Xqz-F0WCy6mwTY1YOyCoVs5l4lQqNJmuW9Y"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30681,7 +30721,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSuVvuAZnmXc8qpUBRU9zHCltSDEFpAwJCNQpYaKCL2p7_id5uXlQetDjjo94"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30703,7 +30743,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEVYrAemcnARhgufAvRQaCjNOYz8gYzXeP1PvxP5iGFz_jyY3oltmEjMmc6QI"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30729,7 +30769,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3gAYHy2UkQs_MdjaUIOMIp5rnzB6mhpUzrFOJuVfHfWFj1ppddOOoCkZq8sg"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30737,7 +30777,7 @@
    "kw": "장동혁",
    "news": [
     {
-     "t": "정점식 \"대법원장 탄핵 기각, 똘똘 뭉쳐 막아야\"‥단합 강조",
+     "t": "정점식 \"대법원장 탄핵 기각 위해 똘똘 뭉쳐야\"‥단합 강조",
      "u": "https://imnews.imbc.com/news/2026/politics/article/10003686_36911.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSioGwmJHDU_kJmNq4mcjt67RNedPHImMRJ__2WC5w1-iOOruacO6zWhscYMz4"
@@ -30755,7 +30795,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdMcGXJayNZhGQYtmSzPXnvIOufjivDfiLnFwr1Qu01fcKX1-QnU19ebbjj5o"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30781,15 +30821,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxMqEK0qiTLIVssRhZvi1Y6hvRBKY6K1fAH-I2aSWvRJhNkwAMPUECj8BjBig"
     }
    ],
-   "at": "2026-12-28 21:17",
+   "at": "2026-12-28 21:31",
    "sec": "연예",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "원주 db 대 수원 kt",
+   "news": [
+    {
+     "t": "[긴급] 트럼프 \"쿠바 공습, 완전히 성공적\"",
+     "u": "https://www.yna.co.kr/view/AKR20261228125700009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNdRwtpqa2DK7MTurLO1JM52i0z1FwdyFNvw4jArMANYDvlbSU3Xab9Ne6CM8"
+    },
+    {
+     "t": "[단독] 한학자 ‘15억 판검사 로비’ 개입 정황…진술서에 \"긴밀한 자금 지원\"",
+     "u": "https://news.jtbc.co.kr/article/NB12334719",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumCAwLLTU_j_e79ZEryIXOQS0ooQ14OQOI1Gj0Tvzne7FYIGf8dz0zaIqD5w"
+    },
+    {
+     "t": "'정교유착' 한학자 2심 징역 2년 4개월로 가중‥\"법질서 무시 의구심\"",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003006_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiErjSlB9I3OGAawY4PMBctCc0Bxl4aKkSfqW2HCZqvUt5dbDhqGljb1aDMcU"
+    }
+   ],
+   "at": "2026-12-28 21:31",
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-28 21:17",
+ "updated": "2026-12-28 21:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30848,8 +30914,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMCoLIpQovuaZLLvHMKrNgyWU7Xqz-F0WCy6mwTY1YOyCoVs5l4lQqNJmuW9Y"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30876,8 +30942,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSuVvuAZnmXc8qpUBRU9zHCltSDEFpAwJCNQpYaKCL2p7_id5uXlQetDjjo94"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -30900,8 +30966,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEVYrAemcnARhgufAvRQaCjNOYz8gYzXeP1PvxP5iGFz_jyY3oltmEjMmc6QI"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30928,8 +30994,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3gAYHy2UkQs_MdjaUIOMIp5rnzB6mhpUzrFOJuVfHfWFj1ppddOOoCkZq8sg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -30938,7 +31004,7 @@
    "traffic": "500+",
    "news": [
     {
-     "t": "정점식 \"대법원장 탄핵 기각, 똘똘 뭉쳐 막아야\"‥단합 강조",
+     "t": "정점식 \"대법원장 탄핵 기각 위해 똘똘 뭉쳐야\"‥단합 강조",
      "u": "https://imnews.imbc.com/news/2026/politics/article/10003686_36911.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSioGwmJHDU_kJmNq4mcjt67RNedPHImMRJ__2WC5w1-iOOruacO6zWhscYMz4"
@@ -30956,8 +31022,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdMcGXJayNZhGQYtmSzPXnvIOufjivDfiLnFwr1Qu01fcKX1-QnU19ebbjj5o"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -30984,8 +31050,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXSQRCfkPuag1cM9yKNIKhtsLOSl1wf9HjYksWqCjhJvBxJwhl1csslhLrTtw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "경제"
@@ -31014,44 +31080,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZgklB5BOp1KwzAI4zfrQLrjZoQ43O5HIohoAL1M4mTyvB_23MCCjBhS-laJ4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
    ]
   },
   {
-   "kw": "탄핵",
-   "traffic": "10000+",
-   "news": [
-    {
-     "t": "헌재 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
-     "u": "https://www.chosun.com/national/court_law/2026/12/28/EJHSHKUMAVFZDGA4NWV37LXVF4/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQwUH985rsdLVvjuae85uJeP4WRAkLR718aergM8b_QCFSOphI03mzzPtVim8"
-    },
-    {
-     "t": "[속보]헌재 “현 단계선 김상환·오영준 회피 안해...각하 없이 진행”",
-     "u": "https://www.khan.co.kr/article/202612281822001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_cYnXQBMdhQM-Dnasht7f8j1DE7Vt-rIQkU4sKgcjFfwLNqSRWXfRaOqIPA8"
-    },
-    {
-     "t": "헌재, 민주당 의원 동생도 대법관 피추천자 남편도 재판서 안 뺀다",
-     "u": "https://www.munhwa.com/article/11641766",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoS2IpqNu2YnPKt_xtBhXYe5z3cybGVWe7LhmRvT1W7_lQpoAKXW9Aray6NSw"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
    "kw": "파라타항공",
-   "traffic": "",
+   "traffic": "200+",
    "news": [
     {
      "t": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
@@ -31078,6 +31116,33 @@
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "탄핵",
+   "traffic": "",
+   "news": [
+    {
+     "t": "헌재 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
+     "u": "https://www.chosun.com/national/court_law/2026/12/28/EJHSHKUMAVFZDGA4NWV37LXVF4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQwUH985rsdLVvjuae85uJeP4WRAkLR718aergM8b_QCFSOphI03mzzPtVim8"
+    },
+    {
+     "t": "[속보]헌재 “현 단계선 김상환·오영준 회피 안해...각하 없이 진행”",
+     "u": "https://www.khan.co.kr/article/202612281822001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_cYnXQBMdhQM-Dnasht7f8j1DE7Vt-rIQkU4sKgcjFfwLNqSRWXfRaOqIPA8"
+    },
+    {
+     "t": "헌재, 민주당 의원 동생도 대법관 피추천자 남편도 재판서 안 뺀다",
+     "u": "https://www.munhwa.com/article/11641766",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoS2IpqNu2YnPKt_xtBhXYe5z3cybGVWe7LhmRvT1W7_lQpoAKXW9Aray6NSw"
+    }
+   ],
+   "mark": "down",
+   "d": 0,
+   "sec": "정치"
   }
  ]
 }
