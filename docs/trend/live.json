@@ -4,7 +4,7 @@
   {
    "kw": "서울 이랜드 fc",
    "first": "00:02",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -292,7 +292,7 @@
   {
    "kw": "달 착륙",
    "first": "00:16",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -314,7 +314,7 @@
   {
    "kw": "카카오",
    "first": "00:16",
-   "last": "03:01",
+   "last": "03:16",
    "best": 2,
    "news": [
     {
@@ -343,7 +343,7 @@
   {
    "kw": "화사",
    "first": "00:16",
-   "last": "03:01",
+   "last": "03:16",
    "best": 3,
    "news": [
     {
@@ -371,7 +371,7 @@
   {
    "kw": "옥주현",
    "first": "00:46",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -399,7 +399,7 @@
   {
    "kw": "삼성",
    "first": "01:01",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -415,10 +415,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
     },
     {
-     "t": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
-     "u": "https://www.yna.co.kr/view/AKR20261228083200083",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
+     "t": "SK하이닉스, 차세대 HBM4E 8단 제품 양산 개시",
+     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612281605281457",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR3fMeV58ckv6FI_pI7N4ZrCqYt7oXhW6Is3-l7S3gScpU3eSQYleKplDeziM"
     }
    ],
    "sec": "경제",
@@ -429,7 +429,7 @@
   {
    "kw": "롯데그룹",
    "first": "01:16",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -459,7 +459,7 @@
   {
    "kw": "에이티즈",
    "first": "01:16",
-   "last": "03:01",
+   "last": "03:16",
    "best": 7,
    "news": [
     {
@@ -487,7 +487,7 @@
   {
    "kw": "전라남도",
    "first": "01:46",
-   "last": "03:01",
+   "last": "03:16",
    "best": 1,
    "news": [
     {
@@ -17876,9 +17876,9 @@
    "ft": 1,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVlYMHt_TLCkaRZ46aE7A5GZkBwvjTPCwgc4MhfN8h6h3DlLsHkvtGEGhNhiM"
   },
-  "화사": {
-   "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
-   "topic": "화사 30분 공연료 4억원설",
+  "옥주현": {
+   "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
+   "topic": "핑클 설특집 완전체 컴백",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -17887,23 +17887,163 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "concert stage microphone"
+    "q": "girl group concert"
    },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228145411Oi7_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
-   "story": "가수가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요. 엔비디아의 주요 협력사인 대만 기가바이트의 송년회 초청으로 화제가 됐어요. 프로모터 측은 전혀 사실이 아니라고 반박했어요.",
+   "img": "https://biz.chosun.com/resizer/v2/GRQTKZRUMYYDCMZVG4ZTSMDEG4.png?auth=b9d69de6c3c1b663bab105f29fa4e9d6882d25def7caf52005efe9c66ce4ebe9&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
+   "story": "핑클이 22년 만에 완전체로 KBS 설 특집 '나우핑클'에 출연한대요. 이효리, 옥주현, 이진, 성유리 멤버들이 나란히 열혈 홍보에 나섰어요. 내년 2월 7일 컴백쇼가 공개될 예정이에요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4076/4946114680_d1f08b637f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/71bd13a5-6afd-4b8d-9b00-8eaa29b8ebc6/thumb/?format=json",
-    "by": "Photo Cindy",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
+    "u": "https://live.staticflickr.com/3609/3472005894_117b4175b0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d68af4c1-c42a-493b-bf0b-7a1700a944e8/thumb/?format=json",
+    "by": "UNC - CFC - USFK",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35352823@N06/3472005894"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
+  },
+  "달 착륙": {
+   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
+   "topic": "달 착륙 영상 조작 의혹",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "moon landing footage"
+   },
+   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
+   "imgs": "주간경향",
+   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
+   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
+    "by": "USDAgov",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
+  },
+  "전라남도": {
+   "why": "대한전문건설협회 전라남도회가 5년 연속으로 미래인재 육성에 힘을 보태며 꿈실현금을 기탁했대요.",
+   "topic": "전남전문건설협회 장학금 기탁",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "donation scholarship check"
+   },
+   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281634221653_0.jpg",
+   "imgs": "노컷뉴스",
+   "imgu": "https://www.nocutnews.co.kr/news/6628040",
+   "story": "대한전문건설협회 전라남도회가 전남교육꿈실현재단에 꿈실현금 1,000만 원을 기탁했어요. 이번 기탁은 5년 연속으로 미래인재 육성에 힘을 보탠 것이래요. 기탁식에는 강성진 회장과 서배실 수석부회장, 김대중 교육감이 참석해 나눔의 시간을 가졌어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5249/5278464181_a474f4f5a7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d7efb723-8959-4f11-be1f-d2159b2182a0/thumb/?format=json",
+    "by": "Kheel Center, Cornell University Library",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/38445726@N04/5278464181"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE"
+  },
+  "카카오": {
+   "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
+   "topic": "카카오클라우드 해킹 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cloud server hacking"
+   },
+   "img": "https://img0.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227029200017",
+   "story": "카카오클라우드가 뚫리면서 개인정보가 유출됐대요. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 접근했어요. 비밀번호 일부가 해독되고 인증정보까지 유출됐대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3xsnNHR8Ixdxr43mnDXgs1FVowOAqCoHVLf1gAj-PuWWXbFg5zW5hsDu4078"
+  },
+  "에이티즈": {
+   "why": "에이티즈 우영이 전세기를 타는 반전 이유를 밝혔대요.",
+   "topic": "에이티즈 우영 전세기 이유",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "airplane cabin interior"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GVQTMZJYHE4GEYRUMNQTQMRVGY.png?auth=2388b127f5b3b7c15d944b39ecb8f11a446535da6214d9aaa0c1c1bb74636ccf&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
+   "story": "그룹 에이티즈 멤버 우영이 해외 투어 시 전세기를 이용하는 이유를 공개했어요. 돈이 많아서가 아니라 일반 항공권보다 더 싸서 타는 거래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2007/2251734153_8769b3bbd7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/88a5f2fe-f960-4948-9174-2e3a737930f2/thumb/?format=json",
+    "by": "In Memoriam: PhillipC",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/42033648@N00/2251734153"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
+  },
+  "서울 이랜드 fc": {
+   "why": "K리그2 베스트 11급 수비수인 김주성을 영입했대요.",
+   "topic": "서울E 풀백 김주성 영입",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GYYTSZRRGEYDQYZRMRTDAOJWMQ.jpg?auth=4992e9b4ff848bf767e2c63aa3b3083e17358bdfab4079246140cb883d06a595&width=530&height=278&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/",
+   "story": "프로축구 K리그2 서울 이랜드가 멀티 수비수 김주성을 영입했어요. 177㎝와 73㎏의 체격을 갖춘 김주성은 왼쪽 측면 수비수로 활약해요. 서울 이랜드는 김주성의 합류로 측면 수비를 보강하고 승격을 노려요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnFOebyaByz-msiJa0iUug2AbuNahDwiqb6F_AfpZvCvhj6gI1s9K0llnvQQ4",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Incheon_Soccer_Stadium_2.JPG",
+    "s": "https://api.openverse.org/v1/images/3f9a2cc9-61ba-473c-b2b8-91f8018df306/thumb/?format=json",
+    "by": "Waka77",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
+   }
   },
   "롯데그룹": {
    "why": "롯데그룹 계열사들이 김장과 채용박람회 등 맞춤형 사회공헌 활동을 진행했대요.",
@@ -17936,58 +18076,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFLucrLtH-gK2q5HMj_KiETi7XUz1EHkYHNhSc-T3fHue5nuJtHAxzpYDW-6k"
   },
-  "카카오": {
-   "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
-   "topic": "카카오클라우드 해킹 개인정보 유출",
+  "화사": {
+   "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
+   "topic": "화사 30분 공연료 4억원설",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cloud server hacking"
-   },
-   "img": "https://img0.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227029200017",
-   "story": "카카오클라우드가 뚫리면서 개인정보가 유출됐대요. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 접근했어요. 비밀번호 일부가 해독되고 인증정보까지 유출됐대요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3xsnNHR8Ixdxr43mnDXgs1FVowOAqCoHVLf1gAj-PuWWXbFg5zW5hsDu4078"
-  },
-  "달 착륙": {
-   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
-   "topic": "달 착륙 영상 조작 의혹",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "moon landing footage"
+    "q": "concert stage microphone"
    },
-   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
-   "imgs": "주간경향",
-   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
-   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228145411Oi7_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
+   "story": "가수가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요. 엔비디아의 주요 협력사인 대만 기가바이트의 송년회 초청으로 화제가 됐어요. 프로모터 측은 전혀 사실이 아니라고 반박했어요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
-    "by": "USDAgov",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
+    "u": "https://live.staticflickr.com/4076/4946114680_d1f08b637f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/71bd13a5-6afd-4b8d-9b00-8eaa29b8ebc6/thumb/?format=json",
+    "by": "Photo Cindy",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
   },
   "삼성": {
    "why": "SK하이닉스가 3D 적층 디램을 넥스트 HBM으로 낙점하며 삼성과 정면 승부를 벌이게 됐대요.",
@@ -18019,122 +18135,6 @@
     "src": "https://www.flickr.com/photos/44124348109@N01/28799579322"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
-  },
-  "서울 이랜드 fc": {
-   "why": "K리그2 베스트 11급 수비수인 김주성을 영입했대요.",
-   "topic": "서울E 풀백 김주성 영입",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium"
-   },
-   "img": "https://www.chosun.com/resizer/v2/GYYTSZRRGEYDQYZRMRTDAOJWMQ.jpg?auth=4992e9b4ff848bf767e2c63aa3b3083e17358bdfab4079246140cb883d06a595&width=530&height=278&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/",
-   "story": "프로축구 K리그2 서울 이랜드가 멀티 수비수 김주성을 영입했어요. 177㎝와 73㎏의 체격을 갖춘 김주성은 왼쪽 측면 수비수로 활약해요. 서울 이랜드는 김주성의 합류로 측면 수비를 보강하고 승격을 노려요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnFOebyaByz-msiJa0iUug2AbuNahDwiqb6F_AfpZvCvhj6gI1s9K0llnvQQ4",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Incheon_Soccer_Stadium_2.JPG",
-    "s": "https://api.openverse.org/v1/images/3f9a2cc9-61ba-473c-b2b8-91f8018df306/thumb/?format=json",
-    "by": "Waka77",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
-   }
-  },
-  "전라남도": {
-   "why": "대한전문건설협회 전라남도회가 5년 연속으로 미래인재 육성에 힘을 보태며 꿈실현금을 기탁했대요.",
-   "topic": "전남전문건설협회 장학금 기탁",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "donation scholarship check"
-   },
-   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281634221653_0.jpg",
-   "imgs": "노컷뉴스",
-   "imgu": "https://www.nocutnews.co.kr/news/6628040",
-   "story": "대한전문건설협회 전라남도회가 전남교육꿈실현재단에 꿈실현금 1,000만 원을 기탁했어요. 이번 기탁은 5년 연속으로 미래인재 육성에 힘을 보탠 것이래요. 기탁식에는 강성진 회장과 서배실 수석부회장, 김대중 교육감이 참석해 나눔의 시간을 가졌어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5249/5278464181_a474f4f5a7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d7efb723-8959-4f11-be1f-d2159b2182a0/thumb/?format=json",
-    "by": "Kheel Center, Cornell University Library",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/38445726@N04/5278464181"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE"
-  },
-  "에이티즈": {
-   "why": "에이티즈 우영이 전세기를 타는 반전 이유를 밝혔대요.",
-   "topic": "에이티즈 우영 전세기 이유",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "airplane cabin interior"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GVQTMZJYHE4GEYRUMNQTQMRVGY.png?auth=2388b127f5b3b7c15d944b39ecb8f11a446535da6214d9aaa0c1c1bb74636ccf&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
-   "story": "그룹 에이티즈 멤버 우영이 해외 투어 시 전세기를 이용하는 이유를 공개했어요. 돈이 많아서가 아니라 일반 항공권보다 더 싸서 타는 거래요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2007/2251734153_8769b3bbd7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/88a5f2fe-f960-4948-9174-2e3a737930f2/thumb/?format=json",
-    "by": "In Memoriam: PhillipC",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/42033648@N00/2251734153"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
-  },
-  "옥주현": {
-   "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
-   "topic": "핑클 설특집 완전체 컴백",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "girl group concert"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GRQTKZRUMYYDCMZVG4ZTSMDEG4.png?auth=b9d69de6c3c1b663bab105f29fa4e9d6882d25def7caf52005efe9c66ce4ebe9&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
-   "story": "핑클이 22년 만에 완전체로 KBS 설 특집 '나우핑클'에 출연한대요. 이효리, 옥주현, 이진, 성유리 멤버들이 나란히 열혈 홍보에 나섰어요. 내년 2월 7일 컴백쇼가 공개될 예정이에요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3609/3472005894_117b4175b0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d68af4c1-c42a-493b-bf0b-7a1700a944e8/thumb/?format=json",
-    "by": "UNC - CFC - USFK",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35352823@N06/3472005894"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
   }
  },
  "recent": [
@@ -18457,32 +18457,6 @@
    "sec2": []
   },
   {
-   "kw": "성시경",
-   "news": [
-    {
-     "t": "신승훈 X 성시경 - Silver Bells | KBS 261225 방송",
-     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC16&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480",
-     "s": "대한민국 대표 공영미디어 KBS",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWhgFkiMODrmPpToMkzhzORgWDgDuAYAx121G2MG8n4VetpfcPLHiGvxxDDyU"
-    },
-    {
-     "t": "\"꼴보기 싫어\" 로이킴, 장발→'미사' 소지섭 충격 변신..규현도 졌다? ('고막남친')",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MMZDGMJWMI4DMMZQGEYGKZTFHA/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRSWHDb46JGZmr25TkHtscNy1G3-nNyYbZcnUEv-YbRVO-BDqaapKJMqE8mdI0"
-    },
-    {
-     "t": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
-     "u": "https://www.koreadaily.com/article/20261225063437448",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnrqrt66-eABpzGXGeDpcTwS3A3E98eeK9q4WrSqDb0BP-4ZckcPUbZ6S6I7w"
-    }
-   ],
-   "at": "2026-12-26 03:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "배준호",
    "news": [
     {
@@ -18506,32 +18480,6 @@
    ],
    "at": "2026-12-26 07:17",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "미디어오늘",
-   "news": [
-    {
-     "t": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU4x4yy0pVgW4ZDn2XmXhdahsw2P95PMbbo_1dq7hM0SNffeo0OISinBCZQm8"
-    },
-    {
-     "t": "[무등의 아침] 신장식 “이언주, 조희대 탄핵 소추 철회 주장…철새는 바람의 방향을 살핀다”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8748480",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDn8vmulBF9AtcaaFP5sv02nz6zGNpRWrndO67NWhwFjjsmkCNX3RQ7WeEiNI"
-    },
-    {
-     "t": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxs4s-QxsMXwb9wZw6UrzrIc5618u286LTAEe4NKRWdYLEyXU2kCsHPQG5mhA"
-    }
-   ],
-   "at": "2026-12-26 03:01",
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -27639,7 +27587,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQplWCBasuFVmf4T2_fgp5gMfMl8FV7dAHhGfEa2a53Vg4E8ajYu8uIZpfiJXg"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27687,7 +27635,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdNGU-JL4xE-PvmrPtOKXt880mwerTmnlTDHooKlQr4X1YyMtNinPqrnqRkHc"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "IT",
    "sec2": []
   },
@@ -27712,7 +27660,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRqsRLSpQ383mOvBVSBEs7w9zoKDf2h9AAo8iGyvp-Nc1MIX5LWpce_7Wxdd0"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -27740,7 +27688,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27766,7 +27714,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx3eqd4PG8tLcWHieYVz1sjy1bms0d9k-_vaV3GGFHewXCO9SriGYoXUvOMQ"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27786,13 +27734,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
     },
     {
-     "t": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
-     "u": "https://www.yna.co.kr/view/AKR20261228083200083",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
+     "t": "SK하이닉스, 차세대 HBM4E 8단 제품 양산 개시",
+     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612281605281457",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR3fMeV58ckv6FI_pI7N4ZrCqYt7oXhW6Is3-l7S3gScpU3eSQYleKplDeziM"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27820,7 +27768,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTg34qRgYiBaX7R55lkZL1qQTTRR7lB7Y94UWmPaA7YWbMyUSvYzoGWTTBl84"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27848,7 +27796,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTyucqCvi1qp-FkuJhMI7TBgwogN-P792lf9U7kB1cNbR4co9OshOsDju8HOQ"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27874,13 +27822,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWOFk8Hg1i9yKGHg5OzzBQMa2ZSavoM3V9pmwkGRzLmmR0R73wNxFEgX_jg5M"
     }
    ],
-   "at": "2026-12-29 03:01",
+   "at": "2026-12-29 03:16",
    "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 03:01",
+ "updated": "2026-12-29 03:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -27961,10 +27909,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
     },
     {
-     "t": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
-     "u": "https://www.yna.co.kr/view/AKR20261228083200083",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
+     "t": "SK하이닉스, 차세대 HBM4E 8단 제품 양산 개시",
+     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612281605281457",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR3fMeV58ckv6FI_pI7N4ZrCqYt7oXhW6Is3-l7S3gScpU3eSQYleKplDeziM"
     }
    ],
    "mark": "same",
