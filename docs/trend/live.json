@@ -1768,7 +1768,7 @@
   {
    "kw": "로봇",
    "first": "12:47",
-   "last": "13:01",
+   "last": "13:16",
    "best": 1,
    "news": [
     {
@@ -1798,7 +1798,7 @@
   {
    "kw": "이지현",
    "first": "12:47",
-   "last": "13:01",
+   "last": "13:16",
    "best": 2,
    "news": [
     {
@@ -1826,7 +1826,7 @@
   {
    "kw": "포포비치",
    "first": "12:47",
-   "last": "13:01",
+   "last": "13:16",
    "best": 3,
    "news": [
     {
@@ -1836,16 +1836,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp7uoVYajT4NS9wCfxLHBMpBtQc1G4xNYQ0htq75CNUNrjefPIdfohPFs5DtQ"
     },
     {
-     "t": "포포비치 호주 축구대표팀 감독 사임…클럽팀 사령탑 복귀 도전",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912169",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvaT32pqtnvaXGqaQkimtkCsNcrdgvjspDIQk0YlBT5aEkijMDFNjHSQ6Y-Hk"
-    },
-    {
      "t": "호주 국대 감독이 한국에 온다...토니 포포비치, K리그 팀과 계약 합의",
      "u": "https://www.mk.co.kr/news/sports/12244038",
      "s": "매일경제",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2-OwlV1HGMMD7x_BHmCoAbXVjLdcwfQ6v3mot9Zv1Sil87asdBGcmdSmu0dU"
+    },
+    {
+     "t": "라이벌은 새 감독과 출발하는데... 울산은 아직도 빈자리",
+     "u": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003297641",
+     "s": "오마이스타",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThLZWBdoWDaKy7ILcSuMykjktO7P65Ez41vxbkPv9GgpZeaRt9k5sz333OB2A"
     }
    ],
    "sec": "스포츠",
@@ -1854,7 +1854,7 @@
   {
    "kw": "이기인",
    "first": "13:01",
-   "last": "13:01",
+   "last": "13:16",
    "best": 1,
    "news": [
     {
@@ -1877,14 +1877,12 @@
     }
    ],
    "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
+   "sec2": []
   },
   {
    "kw": "한국고속철도",
    "first": "13:01",
-   "last": "13:01",
+   "last": "13:16",
    "best": 2,
    "news": [
     {
@@ -1910,100 +1908,121 @@
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "조진웅",
+   "first": "13:16",
+   "last": "13:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12243862",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOtwoFlWPN-YnYSBO7KUqfXuQRN8z2K9e1X8ofYYBTADhJbaks0Voklzidz8"
+    },
+    {
+     "t": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855623",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvq4k2LTGF4Czp5EQWHEH65UjI8DUwAZDUjmtZGFsR2hmJ53pWWaGKy-QJg9c"
+    },
+    {
+     "t": "조진웅 시신 사라져…조우진 대통령 후보 됐다 (두번째 시그널)",
+     "u": "https://sports.donga.com/ent/article/all/20261227/135269718/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQfUXHcRD1ISqrhJru9PZSze1AkBQHhWClV3AwfTp27iOolL7OtEtJ91nM2kI"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "황현필",
+   "first": "13:16",
+   "last": "13:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyKo8KUA2Pl_znpDFzMH5VPolWvO5WlFlDc7sMPKs9oP0UQm2qJspwd3TWvqo"
+    },
+    {
+     "t": "\"대학생 방향성 잘못\" vs \"청심이 천심\"...역사 강사들의 엇갈린 평가",
+     "u": "https://news.jtbc.co.kr/article/NB12335068",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9NoqfZl__vczKnJ_UspsDvt_1WCR6fCW6X-4Y-4djDpRCBpN01TjZSzBZYbw"
+    },
+    {
+     "t": "의견 갈린 한국사 강사…“방향성 잘못” vs “靑心이 天心”",
+     "u": "https://ichannela.com/news/detail/000000566268.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo1Zf1bwYQltSNJTgRyJQr80P9KnjUW388RFrTBJjuWov-DCgQwlw6t54Rv20"
+    }
+   ],
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "서민금융진흥원",
+   "first": "13:16",
+   "last": "13:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
+     "u": "https://www.yna.co.kr/view/AKR20261228050800002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUv5mwZHJXCdBWg0e9q0UqepSBwstfpRrmiLfr4TmKAh3PQPQLN3UC7GK24"
+    },
+    {
+     "t": "금융권 지원사업 한눈에…서금원, 통합 안내 서비스 개시",
+     "u": "https://www.ajunews.com/view/20261228094148948",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVRLzjhLIT_Tm_HuIwxRtGNQfaUNyNBCsu5nmz2JpINXEEG6k7q8INtdb_oeQ"
+    },
+    {
+     "t": "생계부터 창업까지, 5대 금융지주 지원사업 135개 ‘한눈에’",
+     "u": "https://mbiz.heraldcorp.com/article/10981414",
+     "s": "헤럴드경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeha6kRVMl-pMhggtVg6Gh2qS_tNOpqE5kfUQLDe2BzXvfnxXMGLFidqtCdlM"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "고성군",
+   "first": "13:16",
+   "last": "13:16",
+   "best": 6,
+   "news": [
+    {
+     "t": "전남광주 3개 자치구, 분산특구 추가 지정",
+     "u": "https://www.yna.co.kr/view/AKR20261227020600054",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw7HSh5-0HYOxjRjumT2Of0c_MC4OmQUtzD7tqix_XGWGduWrjevBVcd6IOI"
+    },
+    {
+     "t": "인천 무의도 분산에너지 특구 지정…주민 전기료 20% 절감 기대",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010461",
+     "s": "아시아투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxTIN4S2euZiO6h8lvAWXc542fnW9UAAmpWjZfnT6ePkF66I3p2c2IiBWkyjs"
+    },
+    {
+     "t": "충주시·진천군, 분산에너지 특화지역 선정",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120037",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_RxUZOwp5TGWqBmKV5YuVgckRC0a9NbCesAA3-pXZNgpTFzG4bmLc7uBIU9g"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "삼성sdi": {
-   "why": "헝가리 공장 사용승인 절차 정지로 주가가 6퍼센트 급락했대요.",
-   "topic": "삼성SDI 헝가리 공장 제동",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "factory manufacturing plant"
-   },
-   "img": "https://cdn.safetimes.co.kr/news/thumbnail/202612/248783_160061_4019_v150.jpg",
-   "imgs": "세이프타임즈",
-   "imgu": "https://www.safetimes.co.kr/news/articleView.html?idxno=248783",
-   "story": "삼성SDI 헝가리 공장의 증설 제동으로 주가가 6퍼센트 급락했어요. 헝가리 건축 당국이 공장 내 2개 건물 증축분에 대한 사용승인 절차를 정지했기 때문인데요. 기관은 5거래일 연속 순매도했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6238/6220899642_cbdfdd08d1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8c01fadc-05ae-4a1a-b399-aeb9b0405964/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/6220899642"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIW4n5lYTLX8m-5X-MxOnJVGqJDjNNyceHtN8zrMhsu-AOxpsk0Rs6WcSpMco"
-  },
-  "정미애": {
-   "why": "가요무대 제1978회에 문희옥·최유나·정미애·김국환 등이 총출동한대요.",
-   "topic": "정미애 가요무대 총출동",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "정미애"
-   },
-   "img": "https://cdn.gukjenews.com/news/photo/202612/3788974_3977181_5620.jpg",
-   "imgs": "국제뉴스",
-   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3788974",
-   "story": "가요무대 제1978회 12월 신청곡 편에 정미애가 출연했어요. 방송에서 정미애와 조성환이 부부를 함께 불렀어요. 이번 방송에는 문희옥, 최유나, 김국환 등 16명이 출연해 14곡을 선보였어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/99/%EC%A0%95%EB%AF%B8%EC%95%A0_%EA%B0%80%EC%88%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/9/99/%EC%A0%95%EB%AF%B8%EC%95%A0_%EA%B0%80%EC%88%98.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "NewsInStar",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:%EC%A0%95%EB%AF%B8%EC%95%A0_%EA%B0%80%EC%88%98.jpg"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2RzEh2NYA4dH2VZPepmSHzrtf7iMPBz4_6Hd-lXXpNqz7b8ih81A4uyxXpyY"
-  },
-  "추경호": {
-   "why": "대구시가 개인택시조합 예산 집행 의혹 조사에 착수했대요.",
-   "topic": "대구시 개인택시조합 조사",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "taxi station"
-   },
-   "img": "https://dimg.donga.com/wps/SPORTS/IMAGE/2026/12/23/135252373.1.jpg",
-   "imgs": "스포츠동아",
-   "imgu": "https://sports.donga.com/region/article/all/20261223/135252299/1",
-   "story": "대구시가 대구개인택시운송사업조합의 예산 집행 과정에 대한 조사에 착수했어요. 조합 대의원들이 특별판공비와 직원 연봉 인상 등에 문제를 제기하며 진정을 낸 데 따른 것이에요. 추경호 대구시장은 관계 부서에 철저한 사실관계 규명을 지시했어요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Bus_and_taxi_station_in_Gitega_%286908583203%29.jpg",
-    "s": "https://api.openverse.org/v1/images/49719366-1428-47d6-ba3a-994c5ccaeea5/thumb/?format=json",
-    "by": "SuSanA Secretariat",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=36508237"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4J6g6zSMhqjhrrfycUkFXMGPZRuGekQHoutcBDZ5xCk3DPbETF5_WJ8AzcOY"
-  },
   "의용소방대": {
    "why": "울산소방본부가 의용소방대 활동성과를 공유하고 지역 안전망을 강화했대요.",
    "topic": "의용소방대 활동성과 공유",
@@ -19288,95 +19307,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjhlTDkLXlifzUKZsHZYa_-gaZhtWY4taL1AfXiLXFwLAIhWr2hMRQyr7vLWU"
   },
-  "포포비치": {
-   "why": "호주 축구대표팀 감독직에서 사임하고 클럽팀 복귀에 도전한대요.",
-   "topic": "포포비치 호주 국대 감독 사임",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer coach sideline"
-   },
-   "img": "https://img5.yna.co.kr/photo/ap/2026/12/28/PAP20261228132501009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228054351007",
-   "story": "토니 포포비치 호주 축구대표팀 감독이 사임했어요. 프로팀 사령탑 복귀를 위해 호주 대표팀 지휘봉을 내려놓았어요. 차기 행선지로는 K리그 클럽팀 부임이 유력하게 거론되고 있어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3763/10586043946_f159539418_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dde42c2e-9b02-4871-8392-97b95157a993/thumb/?format=json",
-    "by": "MSC U15 Green",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/97059097@N07/10586043946"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp7uoVYajT4NS9wCfxLHBMpBtQc1G4xNYQ0htq75CNUNrjefPIdfohPFs5DtQ"
-  },
-  "한국고속철도": {
-   "why": "서울에서 홍성까지 2시간 거리인 곳을 41분 만에 가는 서해안 KTX 건설이 본격화된대요.",
-   "topic": "서해안 KTX 건설 본격화",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "high speed train"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/27/news-p.v1.20261227.9b7ed1fe86da4e7b98b6498babca24ce_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612271525001",
-   "story": "서울에서 홍성까지 2시간 걸리던 거리를 41분 만에 가는 서해안 KTX 건설이 본격화된대요. 국토교통부는 서해선과 경부고속선을 잇는 연결선 철도 건설사업 기본계획을 28일에 확정하고 고시한다고 밝혔어요. 2035년 개통을 목표로 총사업비 6,794억원이 투입되며 충남 서해안권의 수도권 접근성이 좋아질 전망이에요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7146/6432929425_bf5657c42c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3aa6f198-6fd9-4200-8548-b0bd9a3fd554/thumb/?format=json",
-    "by": "roger4336",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/24736216@N07/6432929425"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc_Oc8UuoM2YwIjjFmaJTuC8WK9Rew4uEcVZmtvVDF37ehl9CAsdd6NLbaEPU"
-  },
-  "이지현": {
-   "why": "미용실 주 1일 근무설에 대해 몸이 부서져라 일한다고 해명했대요.",
-   "topic": "이지현 미용실 주 1일 근무 해명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "hair salon scissors and comb"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20261228.54c5432c191c40d2beca7ad1d174a309_R.jpeg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/hot-issues/12243971",
-   "story": "그룹 쥬얼리 출신 이지현이 미용실 주 1일 근무설을 직접 해명했어요. 주 5일 오픈부터 저녁까지 몸이 부서져라 일하고 있다고 밝혔어요. 잘못된 정보로 속상한 심경을 토로하며 방송 촬영까지 주 엿새를 일한다고 전했어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://cdn.stocksnap.io/img-thumbs/960w/A5M4RVGZKE.jpg",
-    "s": "https://api.openverse.org/v1/images/42e7c65c-a886-4c1e-ad9b-6582b453e2a9/thumb/?format=json",
-    "by": "Candace McDaniel",
-    "lic": "CC0 1.0",
-    "src": "https://stocksnap.io/photo/scissors-comb-A5M4RVGZKE"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuCwNrdBJA7aNj7Vk-edVnH1x1laWfDE7wn9g-9LKvSGDpN5qmhsQBob-AIsg"
-  },
   "제프리 힌턴": {
    "why": "AI 대부 제프리 힌턴이 내년에 체르노빌 같은 AI 대재앙이 올 수 있다고 경고했대요.",
    "topic": "제프리 힌턴 AI 대재앙 경고",
@@ -19405,37 +19335,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=169910694"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFZvWyoKVxGFwvKr00FGxAjfyI9d0TM29aV6JCNW9_dzw8NGv-fQRqtcvfyrE"
-  },
-  "로봇": {
-   "why": "CES서 엔비디아와 손잡고 AI 연마 로봇을 처음 공개했대요.",
-   "topic": "두산로보틱스 AI 로봇 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "industrial robot arm"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228040400003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228040400003",
-   "story": "두산로보틱스가 CES 2027 엔비디아 쇼케이스에서 AI 연마 로봇을 처음 공개해요. 인공지능이 조건 설정부터 결과 검증까지 수행하는 기술이에요. 내년 1월 미국 라스베이거스에서 열리는 전시회에서 선보일 예정이에요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/85/KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg",
-    "s": "https://api.openverse.org/v1/images/99fc84b1-1727-428a-8af4-e00e40bfbbc1/thumb/?format=json",
-    "by": "Oleg Yunakov",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=177417029"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfctvMkzBPMZNAfTlk_aVCMp1WuHAuvJTdtNJZxYkMnBoooG0--MCCE9j3TGc"
   },
   "한전": {
    "why": "한전의 괌 발전기 실수 정전으로 이틀간 순환정전이 발생했대요.",
@@ -19497,20 +19396,270 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScnLLI4gZgq5sJ3PtjkKKr4NRDJiqTcZ6Ye2JKnOsF0lj8zORDOU29YaNnVtQ"
   },
-  "이기인": {
-   "why": "이기인 이에 감사, 이토록 빨리 국민통합 이루다니 비꼬아",
+  "포포비치": {
+   "why": "호주 축구대표팀 감독직에서 사임하고 클럽팀 복귀에 도전한대요.",
+   "topic": "포포비치 호주 국대 감독 사임",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "",
-   "n": 1,
+   "sec": "스포츠",
+   "sec2": [],
    "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer coach sideline"
+   },
+   "img": "https://img5.yna.co.kr/photo/ap/2026/12/28/PAP20261228132501009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228054351007",
+   "story": "토니 포포비치 호주 축구대표팀 감독이 사임했어요. 프로팀 사령탑 복귀를 위해 호주 대표팀 지휘봉을 내려놓았어요. 차기 행선지로는 K리그 클럽팀 부임이 유력하게 거론되고 있어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3763/10586043946_f159539418_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dde42c2e-9b02-4871-8392-97b95157a993/thumb/?format=json",
+    "by": "MSC U15 Green",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/97059097@N07/10586043946"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp7uoVYajT4NS9wCfxLHBMpBtQc1G4xNYQ0htq75CNUNrjefPIdfohPFs5DtQ"
+  },
+  "서민금융진흥원": {
+   "why": "서민금융진흥원이 사회공헌과 금융권 지원사업을 한눈에 볼 수 있는 통합 안내 서비스를 개시했대요.",
+   "topic": "서민금융진흥원 통합 서비스 개시",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank service counter"
+   },
+   "img": "https://img0.yna.co.kr/photo/cms/2022/10/06/52/PCM20221006000052990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228050800002",
+   "story": "서민금융진흥원이 금융권 사회공헌사업 정보를 한눈에 볼 수 있는 통합 안내 서비스를 개시했대요. 생계부터 창업까지 135개의 지원사업을 쉽게 확인할 수 있어요. 경제적 어려움을 겪는 국민의 접근성이 높아질 것으로 보여요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/5c/HK_WTSD_Wong_Tai_Sin_District_%E7%89%9B%E6%B1%A0%E7%81%A3_Ngau_Chi_Wan_%E5%BD%A9%E8%99%B9%E7%AB%99_MTR_Choi_Hung_Station_concourse_shop_Hang_Seng_Bank_service_counters_August_2022_Px3.jpg",
+    "s": "https://api.openverse.org/v1/images/99633a71-4774-42cb-9b32-2f730e92e8da/thumb/?format=json",
+    "by": "TMMSUMERA LVINGO",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=121684074"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUv5mwZHJXCdBWg0e9q0UqepSBwstfpRrmiLfr4TmKAh3PQPQLN3UC7GK24"
+  },
+  "로봇": {
+   "why": "CES서 엔비디아와 손잡고 AI 연마 로봇을 처음 공개했대요.",
+   "topic": "두산로보틱스 AI 로봇 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "industrial robot arm"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228040400003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228040400003",
+   "story": "두산로보틱스가 CES 2027 엔비디아 쇼케이스에서 AI 연마 로봇을 처음 공개해요. 인공지능이 조건 설정부터 결과 검증까지 수행하는 기술이에요. 내년 1월 미국 라스베이거스에서 열리는 전시회에서 선보일 예정이에요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/85/KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg",
+    "s": "https://api.openverse.org/v1/images/99fc84b1-1727-428a-8af4-e00e40bfbbc1/thumb/?format=json",
+    "by": "Oleg Yunakov",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=177417029"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfctvMkzBPMZNAfTlk_aVCMp1WuHAuvJTdtNJZxYkMnBoooG0--MCCE9j3TGc"
+  },
+  "고성군": {
+   "why": "인천 무의도와 충주시 등이 분산에너지 특화지역으로 선정되거나 특구로 추가 지정되었대요.",
+   "topic": "고성군 분산에너지 특구",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "solar power plant"
+   },
+   "img": "https://img0.yna.co.kr/photo/cms/2026/07/15/67/PCM20260715000067990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227020600054",
+   "story": "강원 고성군이 도내 최초로 분산에너지 특화지역 공모사업에 선정되었대요. 인천 무의도와 충주시 등도 특화지역으로 함께 지정되었어요. 지역에서 생산한 에너지를 직접 소비하는 사업이 본격 추진될 예정이에요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Solar_Power_Plant_Keetmanshoop.jpg",
+    "s": "https://api.openverse.org/v1/images/8abc4391-b78e-4842-8c3b-8a606aff8baa/thumb/?format=json",
+    "by": "Hp.Baumeler",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=63539189"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw7HSh5-0HYOxjRjumT2Of0c_MC4OmQUtzD7tqix_XGWGduWrjevBVcd6IOI"
+  },
+  "이지현": {
+   "why": "미용실 주 1일 근무설에 대해 몸이 부서져라 일한다고 해명했대요.",
+   "topic": "이지현 미용실 주 1일 근무 해명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "hair salon scissors and comb"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20261228.54c5432c191c40d2beca7ad1d174a309_R.jpeg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/hot-issues/12243971",
+   "story": "그룹 쥬얼리 출신 이지현이 미용실 주 1일 근무설을 직접 해명했어요. 주 5일 오픈부터 저녁까지 몸이 부서져라 일하고 있다고 밝혔어요. 잘못된 정보로 속상한 심경을 토로하며 방송 촬영까지 주 엿새를 일한다고 전했어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://cdn.stocksnap.io/img-thumbs/960w/A5M4RVGZKE.jpg",
+    "s": "https://api.openverse.org/v1/images/42e7c65c-a886-4c1e-ad9b-6582b453e2a9/thumb/?format=json",
+    "by": "Candace McDaniel",
+    "lic": "CC0 1.0",
+    "src": "https://stocksnap.io/photo/scissors-comb-A5M4RVGZKE"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSuCwNrdBJA7aNj7Vk-edVnH1x1laWfDE7wn9g-9LKvSGDpN5qmhsQBob-AIsg"
+  },
+  "이기인": {
+   "why": "개혁신당 이기인이 대통령을 향해 청와대 밖으로 나와 학생들의 목소리를 들어야 한다고 비판했대요.",
+   "topic": "이기인 개혁신당 비대위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "political press conference"
+   },
    "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135274728.1.jpg",
    "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Politics/article/all/20261228/135274535/1"
+   "imgu": "https://www.donga.com/news/Politics/article/all/20261228/135274535/1",
+   "story": "개혁신당 이기인 비상대책위원장이 대통령을 향해 청와대 밖으로 나와 학생들의 목소리를 들어야 한다고 촉구했대요. 대학가와 청소년들의 조희대 대법원장 탄핵소추 반대 집회가 이어지는 상황에서 나왔어요. 향후 정치권의 대응이 주목돼요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc0SaaTCzRN7NtBenJs4i1sY3q-YSWzcTSu_IB0cwCYHAVU8Bf13jkM5jspBM"
+  },
+  "조진웅": {
+   "why": "소년범 논란이 불거진 배우 조진웅이 오늘 연예계에서 진짜 은퇴를 한대요.",
+   "topic": "조진웅 연예계 은퇴",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "microphone press conference"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20261228.cadd63b56c094e3d8e95ada1c5bc90bb_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243862",
+   "story": "소년범 논란이 불거진 배우 조진웅이 오늘 연예계에서 진짜 은퇴를 한대요. 은퇴작인 tvN 드라마 두번째 시그널도 오늘 최종회가 방송돼요. 조진웅의 마지막 모습이 어떻게 그려질지 관심이 모이고 있어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3133/2858261316_40a63f6dd5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7d1d7d7f-cbf4-490d-bf5b-1cf6175e9ef4/thumb/?format=json",
+    "by": "jdlasica",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36521958135@N01/2858261316"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOtwoFlWPN-YnYSBO7KUqfXuQRN8z2K9e1X8ofYYBTADhJbaks0Voklzidz8"
+  },
+  "한국고속철도": {
+   "why": "서울에서 홍성까지 2시간 거리인 곳을 41분 만에 가는 서해안 KTX 건설이 본격화된대요.",
+   "topic": "서해안 KTX 건설 본격화",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "high speed train"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/27/news-p.v1.20261227.9b7ed1fe86da4e7b98b6498babca24ce_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612271525001",
+   "story": "서울에서 홍성까지 2시간 걸리던 거리를 41분 만에 가는 서해안 KTX 건설이 본격화된대요. 국토교통부는 서해선과 경부고속선을 잇는 연결선 철도 건설사업 기본계획을 28일에 확정하고 고시한다고 밝혔어요. 2035년 개통을 목표로 총사업비 6,794억원이 투입되며 충남 서해안권의 수도권 접근성이 좋아질 전망이에요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7146/6432929425_bf5657c42c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3aa6f198-6fd9-4200-8548-b0bd9a3fd554/thumb/?format=json",
+    "by": "roger4336",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/24736216@N07/6432929425"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc_Oc8UuoM2YwIjjFmaJTuC8WK9Rew4uEcVZmtvVDF37ehl9CAsdd6NLbaEPU"
+  },
+  "황현필": {
+   "why": "역사 강사 황현필이 민주당을 떠나며 나쁜 어른들에 이용당하지 않길 바란다고 당부했대요.",
+   "topic": "황현필 민주당 탈당",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "podium microphone press"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261227/AKR20261227152403JhJ_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
+   "story": "역사 강사 황현필이 민주당을 떠나며 나쁜 어른들에 이용당하지 않길 바란다고 당부했대요. 조희대 대법원장 탄핵소추에 반대하는 대학생들의 주장을 반박하는 등 엇갈린 시각이 나오고 있어요. 앞으로 교육계와 정치권의 반응이 주목돼요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbG9jMjAyMDczNTAyMC1pbWFnZS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/acec9fb3-8210-4ea7-9e2b-f4182aa074ba/thumb/?format=json",
+    "by": "libraryofcongress",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/6312321/president-jimmy-carter-press-conference"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyKo8KUA2Pl_znpDFzMH5VPolWvO5WlFlDc7sMPKs9oP0UQm2qJspwd3TWvqo"
   }
  },
  "recent": [
@@ -19912,32 +20061,6 @@
    ],
    "at": "2026-12-28 12:31",
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "차승원",
-   "news": [
-    {
-     "t": "설현도 보고 입틀막! 차승원의 [1등 제육볶음]👍 고추장 없이 양념 20겹 입힌 극한의 레이어드 | KBS 261224 방송",
-     "u": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC2&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-     "s": "대한민국 대표 공영미디어 KBS",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT10vbw-f2_mPgCjVRHMACoyx6VBcH4Lscdpo6nBd7xcy3dBY7AqBZedVg12aQ"
-    },
-    {
-     "t": "'뒤태미인' 설현, 공유와 '매일' 만나는 사이였다..\"그 헬스장 어디야\"",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GA4WCYLGMU2TQYZSMZRTANRSMQ/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5aGQipSacIbaSjcy9Ac3UqstV2JStvc-MdS5GcXyE8bE3Kx-kKCkL3lAmpAs"
-    },
-    {
-     "t": "“뭐 이것밖에 못 해?” 김설현, 헬스장만 가면 마주치는 공유",
-     "u": "https://www.sportsseoul.com/news/read/1658692",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzAJolrsRS_E_PjjGWRgeqF2E5IQCwGMYA_svlaMs5-rMJ8EAPine7L-Ytdw"
-    }
-   ],
-   "at": "2026-12-25 13:01",
-   "sec": "생활",
    "sec2": []
   },
   {
@@ -28589,7 +28712,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkOhySh6kBqDGnj7fTnGqeR9rtDYyedlyG6RV9vdrvog-QJvMppFP_AsUPJRQ"
     }
    ],
-   "at": "2026-12-28 13:01",
+   "at": "2026-12-28 13:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28617,7 +28740,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDZ3Ke9KvlFPwP208WCJSoLNnP_vR9woKJvoDeV8PtPOFM6dwWi6EUsUerOao"
     }
    ],
-   "at": "2026-12-28 13:01",
+   "at": "2026-12-28 13:16",
    "sec": "연예",
    "sec2": []
   },
@@ -28631,19 +28754,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp7uoVYajT4NS9wCfxLHBMpBtQc1G4xNYQ0htq75CNUNrjefPIdfohPFs5DtQ"
     },
     {
-     "t": "포포비치 호주 축구대표팀 감독 사임…클럽팀 사령탑 복귀 도전",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912169",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvaT32pqtnvaXGqaQkimtkCsNcrdgvjspDIQk0YlBT5aEkijMDFNjHSQ6Y-Hk"
-    },
-    {
      "t": "호주 국대 감독이 한국에 온다...토니 포포비치, K리그 팀과 계약 합의",
      "u": "https://www.mk.co.kr/news/sports/12244038",
      "s": "매일경제",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2-OwlV1HGMMD7x_BHmCoAbXVjLdcwfQ6v3mot9Zv1Sil87asdBGcmdSmu0dU"
+    },
+    {
+     "t": "라이벌은 새 감독과 출발하는데... 울산은 아직도 빈자리",
+     "u": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003297641",
+     "s": "오마이스타",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThLZWBdoWDaKy7ILcSuMykjktO7P65Ez41vxbkPv9GgpZeaRt9k5sz333OB2A"
     }
    ],
-   "at": "2026-12-28 13:01",
+   "at": "2026-12-28 13:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28669,11 +28792,9 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy9O85c8cgNicm_HocCsgrXQ7GdIjp3fpXDzUdNekGMYwhHAufJ_n7EXbsdGk"
     }
    ],
-   "at": "2026-12-28 13:01",
+   "at": "2026-12-28 13:16",
    "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
+   "sec2": []
   },
   {
    "kw": "한국고속철도",
@@ -28697,20 +28818,236 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoLahLst7dlWNH043-PyErTsgdCniY183zBQTrmoL_yPToKvbAmzrwb0xs-L4"
     }
    ],
-   "at": "2026-12-28 13:01",
+   "at": "2026-12-28 13:16",
    "sec": "사회",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "조진웅",
+   "news": [
+    {
+     "t": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12243862",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOtwoFlWPN-YnYSBO7KUqfXuQRN8z2K9e1X8ofYYBTADhJbaks0Voklzidz8"
+    },
+    {
+     "t": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855623",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvq4k2LTGF4Czp5EQWHEH65UjI8DUwAZDUjmtZGFsR2hmJ53pWWaGKy-QJg9c"
+    },
+    {
+     "t": "조진웅 시신 사라져…조우진 대통령 후보 됐다 (두번째 시그널)",
+     "u": "https://sports.donga.com/ent/article/all/20261227/135269718/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQfUXHcRD1ISqrhJru9PZSze1AkBQHhWClV3AwfTp27iOolL7OtEtJ91nM2kI"
+    }
+   ],
+   "at": "2026-12-28 13:16",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "황현필",
+   "news": [
+    {
+     "t": "\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyKo8KUA2Pl_znpDFzMH5VPolWvO5WlFlDc7sMPKs9oP0UQm2qJspwd3TWvqo"
+    },
+    {
+     "t": "\"대학생 방향성 잘못\" vs \"청심이 천심\"...역사 강사들의 엇갈린 평가",
+     "u": "https://news.jtbc.co.kr/article/NB12335068",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9NoqfZl__vczKnJ_UspsDvt_1WCR6fCW6X-4Y-4djDpRCBpN01TjZSzBZYbw"
+    },
+    {
+     "t": "의견 갈린 한국사 강사…“방향성 잘못” vs “靑心이 天心”",
+     "u": "https://ichannela.com/news/detail/000000566268.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo1Zf1bwYQltSNJTgRyJQr80P9KnjUW388RFrTBJjuWov-DCgQwlw6t54Rv20"
+    }
+   ],
+   "at": "2026-12-28 13:16",
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "서민금융진흥원",
+   "news": [
+    {
+     "t": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
+     "u": "https://www.yna.co.kr/view/AKR20261228050800002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUv5mwZHJXCdBWg0e9q0UqepSBwstfpRrmiLfr4TmKAh3PQPQLN3UC7GK24"
+    },
+    {
+     "t": "금융권 지원사업 한눈에…서금원, 통합 안내 서비스 개시",
+     "u": "https://www.ajunews.com/view/20261228094148948",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVRLzjhLIT_Tm_HuIwxRtGNQfaUNyNBCsu5nmz2JpINXEEG6k7q8INtdb_oeQ"
+    },
+    {
+     "t": "생계부터 창업까지, 5대 금융지주 지원사업 135개 ‘한눈에’",
+     "u": "https://mbiz.heraldcorp.com/article/10981414",
+     "s": "헤럴드경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeha6kRVMl-pMhggtVg6Gh2qS_tNOpqE5kfUQLDe2BzXvfnxXMGLFidqtCdlM"
+    }
+   ],
+   "at": "2026-12-28 13:16",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "고성군",
+   "news": [
+    {
+     "t": "전남광주 3개 자치구, 분산특구 추가 지정",
+     "u": "https://www.yna.co.kr/view/AKR20261227020600054",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw7HSh5-0HYOxjRjumT2Of0c_MC4OmQUtzD7tqix_XGWGduWrjevBVcd6IOI"
+    },
+    {
+     "t": "인천 무의도 분산에너지 특구 지정…주민 전기료 20% 절감 기대",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010461",
+     "s": "아시아투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxTIN4S2euZiO6h8lvAWXc542fnW9UAAmpWjZfnT6ePkF66I3p2c2IiBWkyjs"
+    },
+    {
+     "t": "충주시·진천군, 분산에너지 특화지역 선정",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120037",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_RxUZOwp5TGWqBmKV5YuVgckRC0a9NbCesAA3-pXZNgpTFzG4bmLc7uBIU9g"
+    }
+   ],
+   "at": "2026-12-28 13:16",
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-28 13:01",
+ "updated": "2026-12-28 13:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "조진웅",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12243862",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOtwoFlWPN-YnYSBO7KUqfXuQRN8z2K9e1X8ofYYBTADhJbaks0Voklzidz8"
+    },
+    {
+     "t": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=855623",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvq4k2LTGF4Czp5EQWHEH65UjI8DUwAZDUjmtZGFsR2hmJ53pWWaGKy-QJg9c"
+    },
+    {
+     "t": "조진웅 시신 사라져…조우진 대통령 후보 됐다 (두번째 시그널)",
+     "u": "https://sports.donga.com/ent/article/all/20261227/135269718/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQfUXHcRD1ISqrhJru9PZSze1AkBQHhWClV3AwfTp27iOolL7OtEtJ91nM2kI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "황현필",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "\"나쁜 어른들에 이용당하지 않길\"…황현필, 민주당 떠나며 남긴 당부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227152403JhJ",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyKo8KUA2Pl_znpDFzMH5VPolWvO5WlFlDc7sMPKs9oP0UQm2qJspwd3TWvqo"
+    },
+    {
+     "t": "\"대학생 방향성 잘못\" vs \"청심이 천심\"...역사 강사들의 엇갈린 평가",
+     "u": "https://news.jtbc.co.kr/article/NB12335068",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9NoqfZl__vczKnJ_UspsDvt_1WCR6fCW6X-4Y-4djDpRCBpN01TjZSzBZYbw"
+    },
+    {
+     "t": "의견 갈린 한국사 강사…“방향성 잘못” vs “靑心이 天心”",
+     "u": "https://ichannela.com/news/detail/000000566268.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQo1Zf1bwYQltSNJTgRyJQr80P9KnjUW388RFrTBJjuWov-DCgQwlw6t54Rv20"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
+  {
+   "kw": "서민금융진흥원",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[경제스냅] 서민금융진흥원, '사회공헌 한눈에' 서비스 개시",
+     "u": "https://www.yna.co.kr/view/AKR20261228050800002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUv5mwZHJXCdBWg0e9q0UqepSBwstfpRrmiLfr4TmKAh3PQPQLN3UC7GK24"
+    },
+    {
+     "t": "금융권 지원사업 한눈에…서금원, 통합 안내 서비스 개시",
+     "u": "https://www.ajunews.com/view/20261228094148948",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVRLzjhLIT_Tm_HuIwxRtGNQfaUNyNBCsu5nmz2JpINXEEG6k7q8INtdb_oeQ"
+    },
+    {
+     "t": "생계부터 창업까지, 5대 금융지주 지원사업 135개 ‘한눈에’",
+     "u": "https://mbiz.heraldcorp.com/article/10981414",
+     "s": "헤럴드경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeha6kRVMl-pMhggtVg6Gh2qS_tNOpqE5kfUQLDe2BzXvfnxXMGLFidqtCdlM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "이기인",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "이기인 “李에 감사…이토록 빨리 국민통합 이루다니” 비꼬아",
+     "u": "https://www.donga.com/news/Politics/article/all/20261228/135274535/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQc0SaaTCzRN7NtBenJs4i1sY3q-YSWzcTSu_IB0cwCYHAVU8Bf13jkM5jspBM"
+    },
+    {
+     "t": "개혁신당 \"이 대통령, 靑 밖으로 나와 학생들 목소리 들어야\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261228110331G3I",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_Ith4u4UnlCDlKrbX_TFGaXhSsrDQG6Xz2GGTr9QwHVMeiWuF-eAUj3VrIbQ"
+    },
+    {
+     "t": "개혁신당 비상대책위원회의",
+     "u": "https://www.newsis.com/view/NISI20261228_0021580869",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTy9O85c8cgNicm_HocCsgrXQ7GdIjp3fpXDzUdNekGMYwhHAufJ_n7EXbsdGk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": []
+  },
   {
    "kw": "한국고속철도",
    "traffic": "500+",
@@ -28734,12 +29071,40 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRoLahLst7dlWNH043-PyErTsgdCniY183zBQTrmoL_yPToKvbAmzrwb0xs-L4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "경제"
    ]
+  },
+  {
+   "kw": "고성군",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "전남광주 3개 자치구, 분산특구 추가 지정",
+     "u": "https://www.yna.co.kr/view/AKR20261227020600054",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTw7HSh5-0HYOxjRjumT2Of0c_MC4OmQUtzD7tqix_XGWGduWrjevBVcd6IOI"
+    },
+    {
+     "t": "인천 무의도 분산에너지 특구 지정…주민 전기료 20% 절감 기대",
+     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010461",
+     "s": "아시아투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxTIN4S2euZiO6h8lvAWXc542fnW9UAAmpWjZfnT6ePkF66I3p2c2IiBWkyjs"
+    },
+    {
+     "t": "충주시·진천군, 분산에너지 특화지역 선정",
+     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120037",
+     "s": "충청매일",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_RxUZOwp5TGWqBmKV5YuVgckRC0a9NbCesAA3-pXZNgpTFzG4bmLc7uBIU9g"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
   },
   {
    "kw": "로봇",
@@ -28765,7 +29130,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28795,7 +29160,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "연예",
    "sec2": []
   },
@@ -28810,26 +29175,26 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp7uoVYajT4NS9wCfxLHBMpBtQc1G4xNYQ0htq75CNUNrjefPIdfohPFs5DtQ"
     },
     {
-     "t": "포포비치 호주 축구대표팀 감독 사임…클럽팀 사령탑 복귀 도전",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912169",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvaT32pqtnvaXGqaQkimtkCsNcrdgvjspDIQk0YlBT5aEkijMDFNjHSQ6Y-Hk"
-    },
-    {
      "t": "호주 국대 감독이 한국에 온다...토니 포포비치, K리그 팀과 계약 합의",
      "u": "https://www.mk.co.kr/news/sports/12244038",
      "s": "매일경제",
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2-OwlV1HGMMD7x_BHmCoAbXVjLdcwfQ6v3mot9Zv1Sil87asdBGcmdSmu0dU"
+    },
+    {
+     "t": "라이벌은 새 감독과 출발하는데... 울산은 아직도 빈자리",
+     "u": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003297641",
+     "s": "오마이스타",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThLZWBdoWDaKy7ILcSuMykjktO7P65Ez41vxbkPv9GgpZeaRt9k5sz333OB2A"
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "경남신문",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "합천군, 지역사랑상품권 운영평가 ′전국 최우수′…특교세 3.5억 확보",
@@ -28839,152 +29204,9 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "제프리 힌턴",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "‘AI 대부’ 힌턴 \"내년에 ‘체르노빌’ 같은 AI 대재앙 가능성\"",
-     "u": "https://www.hankyung.com/article/202612284785i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFZvWyoKVxGFwvKr00FGxAjfyI9d0TM29aV6JCNW9_dzw8NGv-fQRqtcvfyrE"
-    },
-    {
-     "t": "“내년 체르노빌 원전 사고 같은 ‘AI 대재앙’ 올 수도”···‘AI 대부’ 힌턴의 경고",
-     "u": "https://www.khan.co.kr/article/202612280811001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKpSpJdOemMpR3x8N4XI81V6kQKdb5vwgUdKcpqmXPmzaYG6Csx_6khcbGluk"
-    },
-    {
-     "t": "'인공지능의 대부,' “AI, 인간을 내버려두지 않을 것” 강력 경고",
-     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=726926",
-     "s": "뉴스타운",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREYxWj7b1o7S4MMN-nWXVFiM-aD2KIKVlEoNm9cZSUxr1rJi9IADGDgK_t-C8"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "IT",
-   "sec2": []
-  },
-  {
-   "kw": "한전",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "[단독] 한전 괌 발전기 실수로 멈춰…이틀간 순환정전",
-     "u": "https://www.jabon.co.kr/news/articleView.html?idxno=10603",
-     "s": "자본시장뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQurVTXPYf-I9LxRDUHwxdJyx-pgfvhhWk1izwj8HI-sPRO8TduDRlTSMCoKig"
-    },
-    {
-     "t": "[취재수첩] 갈피 못 잡는 전기요금 체계",
-     "u": "https://www.hankyung.com/article/2026122741481",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS968MTs036fhg83aEgy5EMjUZDfNcMbP0ewZrZy9nWxOPYkXWbDLoRK3086_c"
-    },
-    {
-     "t": "‘지산지소’ 취지 무색해진 지역요금제, 울산의 기여도 외면해선 안 된다",
-     "u": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065573905846279",
-     "s": "울산종합일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMsbDxFL9YnAoVCfYKyNqiYYvHraYBz5FL-SIDopTHSBPFob5-9OioINKHMtk"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "김민재",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'김민재가 뒤집었다!' 獨 매체 전반기 결산서 타 제압... \"이탈리아 시절 괴물이 돌아왔다\"",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/27/GY3DCZJZHE3DOMLDHAYTCZLDGM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9oqmDmbBRl6h3oFafEvW17Cvei5AOXZy7a0AUmtFmzktAhjixnhcwXuvIMyI"
-    },
-    {
-     "t": "아스널·토트넘·맨유 다 노린다! 김민재, 무려 9개 구단 러브콜... 뮌헨은 \"팔까 말까\" 214억 연봉' 딜레마",
-     "u": "https://www.mt.co.kr/sports/2026/12/28/2026122811032548907",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBHbCh9_cozm8lohUuDKDelW0WHZDksk5uradKBPz5KMGl0fZ1LqqTdkZ2gWI"
-    },
-    {
-     "t": "이런 선수가 대한민국 국가대표라니…독일 매체, '뮌헨 주전' 김민재 전반기 활약에 호평 일색! \"나폴리 시절 KIM의 별명은 '괴물'이었다\"",
-     "u": "https://m.news.nate.com/view/20261226n06979?mid=s22",
-     "s": "네이트",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTWpNsEwo215l1QkFvtJak_qZbH2aOQDukllgwPm4j-1HQ12k8r2-pxgSA2VM"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "정의선",
-   "traffic": "",
-   "news": [
-    {
-     "t": "경찰, ‘라벨갈이 논란’ 현대차 경영진 수사 나서... 고발인 조사",
-     "u": "https://www.chosun.com/national/national_general/2026/12/28/2JKFW5CSUVCFFO55CZLJ7OVFRE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjhlTDkLXlifzUKZsHZYa_-gaZhtWY4taL1AfXiLXFwLAIhWr2hMRQyr7vLWU"
-    },
-    {
-     "t": "[단독] ‘불량 엔진 부품’ 의혹…시민단체, 정의선 회장 또 고발",
-     "u": "https://www.segye.com/newsView/20261222511660",
-     "s": "세계일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQETfsLdOc0lXtZp47U8REXpTnC4GMJVpPqBBoBWBkIYF3602ug_vRTHf2_1IE"
-    },
-    {
-     "t": "정의선 현대차그룹 회장, 중국 협력업체 불량 부품 납품 의혹으로 추가 고발당해",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3459929",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi1iKWaM2JRv_OTok5jgjMiZ5sCPv6S02RwAqIWQyEby84h8w5c50o3OODuYc"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "난방",
-   "traffic": "",
-   "news": [
-    {
-     "t": "가정용 히트펌프·콜드체인설비, 고효율에너지 기자재 인증 포함",
-     "u": "https://www.yna.co.kr/view/AKR20261226023600530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkSwvAWHYWxVwRMIrR-drOtN0B17h8_WVdVybn3h5dJQVWOMrsVcS4UeOntMM"
-    },
-    {
-     "t": "고효율에너지 기자재 품목 확대… 기기부문 고효율화로 에너지 절감 유도",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=464239",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    },
-    {
-     "t": "가정용 히트펌프 고효율 인증 도입…난방·급탕 전기화 가속",
-     "u": "https://www.etnews.com/20261226000004",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCrKV-QNnENgga6YLtlYkgAGN14Sr3Oq3kuo1l5IBAJBT0i1uZSNREw9PjoyQ"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "경제"
   }
  ]
 }
