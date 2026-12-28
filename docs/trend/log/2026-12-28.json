@@ -453,7 +453,7 @@
 "kw": "갑질",
 "best": 1,
 "first": "09:31",
-"last": "10:31",
+"last": "10:47",
 "sec": "경제",
 "why": "노조가 이해욱 회장의 갑질과 관련해 경찰에 고소할 예정이래요.",
 "ev": "",
@@ -472,7 +472,7 @@
 "kw": "관광객",
 "best": 1,
 "first": "09:47",
-"last": "10:31",
+"last": "10:47",
 "sec": "생활",
 "why": "2027년 새해 연휴 기간 동안 많은 관광객들이 몰려들고 있대요.",
 "ev": "",
@@ -480,16 +480,16 @@
 "story": "LF 헤지스 명동 매장의 올해 외국인 매출이 80% 증가했대요. K패션의 인기에 힘입어 패션업계가 외국인 관광객을 대상으로 마케팅을 강화하고 있어요. 앞으로도 외국인 관광객을 장기적인 고객으로 확보하기 위한 전략이 이어질 것으로 보여요.",
 "news": [
 {
-"t": "외국인 관광객 누적 2115만 명…비수도권 입국 전년비 28.5% ↑",
-"u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978729&pWise=main&pWiseMain=A2",
-"s": "대한민국 정책브리핑",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkDQzLWS3n99gO6SKhjn6b8pgvWbe5eMycTXrcHSCeM2GPVNHO3VEW91eM-7w"
+"t": "제주 관광객에 감동…미담 주인공 감사패",
+"u": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403749",
+"s": "제주도민일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHiFZdrOfJOGf6wX5ULAvMWBPoEvUew0oJEwMUAVL9l6f_wZ3VOrIrwAWr-oU"
 },
 {
-"t": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
-"u": "https://www.yna.co.kr/view/AKR20261225040800004",
-"s": "연합뉴스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShHCBWkbsC5j1Jq9m3WQt9ZgwU7dIIRwnwnA_3OKmPOEdHyeZuDTw1QhywYcc"
+"t": "제주관광공사, 관광객 감동·선행 주인공들에 감사패 전달",
+"u": "http://www.sukbakmagazine.com/news/articleView.html?idxno=70443",
+"s": "숙박매거진",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQElftXn5sApS0qw4FhfkQnbC6d1iiG5L7FVQYUV0okZKOg_Qjh-8sFLhsUCeQ"
 }
 ]
 },
@@ -497,7 +497,7 @@
 "kw": "장례",
 "best": 1,
 "first": "10:01",
-"last": "10:31",
+"last": "10:47",
 "sec": "경제",
 "why": "사망자가 늘어도 장례식장 경영환경은 제각각이고 유족들은 영수증에 한숨을 쉰대요.",
 "ev": "",
@@ -552,6 +552,37 @@
 "u": "https://www.khan.co.kr/article/202612280600111",
 "s": "경향신문",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQfsprmsZlMYTzc_uFiTHMjs-3wZ_PRDeXMN4rIL2RpkOX6Fc_7QfSbvbXcOxA"
+}
+]
+},
+{
+"kw": "수출규제",
+"best": 1,
+"first": "10:47",
+"last": "10:47",
+"sec": "경제",
+"why": "도널드 트럼프의 대중국 반도체 수출통제 법안이 서명 없이 발효될 거래요.",
+"ev": "",
+"topic": "트럼프 대중국 반도체 수출통제",
+"story": "도널드 트럼프 미국 대통령이 대중국 반도체 수출통제 법안에 서명하지 않겠다고 밝혔어요. 이 법안은 대통령 서명 없이 발효될 거래요. 이 영향으로 코스피가 하락세를 보이고 있대요.",
+"news": [
+{
+"t": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯",
+"u": "https://www.khan.co.kr/article/202612280848001",
+"s": "경향신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL_8z8UpCbtbFaDCq_bAuZlVoCcYyayeBAYtyTzW-pIUUE3nnmRjkAdjglbGA"
+},
+{
+"t": "트럼프 \"대중국 반도체 수출통제 법안, 서명 않고 발효 허용\"",
+"u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912020",
+"s": "SBS 뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1rBAFsy-cuIL_jeKM1BnfEaV6g1iNwc16GYfb86_DwBl9Vs3cBcNwz9kTN6o"
+},
+{
+"t": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+"u": "https://imnews.imbc.com/news/2026/econo/article/10003535_36932.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjrxJjZuailmRSu8m-9OYOCVFtig1iQqSJnq4-jUQoJjvf5qNb9YClYXQPOaY"
 }
 ]
 },
@@ -746,7 +777,7 @@
 "kw": "투자",
 "best": 2,
 "first": "09:47",
-"last": "10:31",
+"last": "10:47",
 "sec": "경제",
 "why": "작년 벤처기업 매출이 251조원을 기록해 4대 그룹을 웃돌았대요.",
 "ev": "큰돈",
@@ -758,6 +789,31 @@
 "u": "https://zdnet.co.kr/view/?no=20261228082928",
 "s": "지디넷코리아",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsNWg7gi-0NQM8KbAnPFG6ajSkC60h-i-wG3RUVZvrdGqYITTh6402JQxyz-g"
+}
+]
+},
+{
+"kw": "지역화폐",
+"best": 2,
+"first": "10:47",
+"last": "10:47",
+"sec": "경제",
+"why": "웹케시 등이 포함된 지역화폐 테마가 상승세를 보이고 있대요.",
+"ev": "",
+"topic": "지역화폐 관련주 상승세",
+"story": "지역화폐 테마 종목들이 상승세를 보이고 있어요. 파주시는 새해부터 걷기 챌린지를 경기지역화폐 앱으로 통합해 운영한대요. 전주시 등 지자체들도 지역화폐 발행을 확대하고 있대요.",
+"news": [
+{
+"t": "지역화폐株, 실적 좋아졌는데 주가는 4분의 1토막… 국민배당으로 반전 올까",
+"u": "https://weekly.donga.com/List/article/all/11/6513049/1",
+"s": "주간동아",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFXB7S0IEYr9GW5O_clVETD7TxDWIRa1GqgA2N_MaXaJdW06A6gL1g3sIvaGY"
+},
+{
+"t": "특징주, 웹케시-지역화폐 테마 상승세에 10.12% ↑",
+"u": "https://stock.mk.co.kr/news/view/1221645",
+"s": "매일경제 마켓",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw-p3puL1E4ZXaAiO4b7SBtIb9l5J1MDBklPbNigMTXF-l0bAxJ4iRXG0RPJw"
 }
 ]
 },
@@ -902,7 +958,7 @@
 "kw": "삼성증권",
 "best": 3,
 "first": "09:47",
-"last": "10:31",
+"last": "10:47",
 "sec": "경제",
 "why": "홈페이지 서비스를 28일부터 내년 1월 3일까지 운영 중단한대요.",
 "ev": "",
@@ -927,7 +983,7 @@
 "kw": "구제역",
 "best": 3,
 "first": "10:29",
-"last": "10:31",
+"last": "10:47",
 "sec": "사회",
 "why": "농장 5곳에서 구제역이 추가로 발생해 가축 151마리를 처분했대요.",
 "ev": "",
@@ -941,16 +997,47 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLKARpJU0Dyz1n4CTTXWMqKbeOTTUGrJa_CCTufZPKrF9lZpuvIbxlhU4iAIE"
 },
 {
-"t": "충북도, 구제역 추가 확산 차단 총력…긴급백신·이동 제한",
-"u": "https://www.newspim.com/news/view/20261228000210",
-"s": "뉴스핌",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-1B0hfJEZrCTp1Zvc5nsHYb3-eqF9DD_2bushMZaMKj2pu3R671ljMkkaAtM"
+"t": "신용한 지사, 구제역 예방 특별지시 시군 시달…\"방역 강화\"",
+"u": "https://www.newsis.com/view/NISX20261228_0003925488",
+"s": "뉴시스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxlaMQZt3HZWDnZgSepivMrl3k8SrmQGhTA-u35txSZIWi8PEeoYoSPo7uCdc"
 },
 {
 "t": "[속보] 성탄절 구제역 5건 무더기 확진…청주 돼지 1곳·충주 염소 4곳",
 "u": "https://www.pigpeople.net/news/article.html?no=20588",
 "s": "돼지와사람",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhnkNbZhJwqlL7HOHIieA9UCy-XxCQm9fu39MyLswyK5vVas8JLrF3jQ8iDQQ"
+}
+]
+},
+{
+"kw": "중동",
+"best": 3,
+"first": "10:47",
+"last": "10:47",
+"sec": "정치",
+"why": "미국 밴스와 베센트가 이란에 직접협상을 제안하는 서한을 보냈대요.",
+"ev": "",
+"topic": "미국 이란 직접협상 제안",
+"story": "미국의 JD 밴스 부통령과 스콧 베선트 재무장관이 이달 초 이란에 직접 협상을 제안하는 서한을 보냈대요. 하지만 이란은 이에 무응답으로 일관하고 있대요.",
+"news": [
+{
+"t": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
+"u": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEmRnm0hXkXAGPx8VhyCiAqfggV0PYJfFU-oTdmU5uzxmybk9lNpWsVGZggZ4"
+},
+{
+"t": "美밴스·베선트, 이란에 직접협상 제안 서한…이란은 무응답",
+"u": "https://www.yna.co.kr/view/AKR20261228006600071",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQA8W6xvF0byh81T20G9GpgWUfWsPoG8yXd5quqhZwESSc1bA5l23ttSPKx9qU"
+},
+{
+"t": "미국 밴스·베센트, 이란에 직접협상 제안 서한…이란은 무응답",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8749253",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsNC7LWZz8yLKjsfiUGtdkkZ93c5ggCRw4RLVmM1YrXIa9O_Q0LmszZAk2fag"
 }
 ]
 },
@@ -1038,6 +1125,37 @@
 "u": "https://www.fnnews.com/news/202612270119032864",
 "s": "파이낸셜뉴스",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXG-s5yEo9pjXQCb5U9EW0fLTs5M9a-XbwgmB2uM9_foekygepe29iMT4nPXQ"
+}
+]
+},
+{
+"kw": "연세대학교",
+"best": 4,
+"first": "10:47",
+"last": "10:47",
+"sec": "사회",
+"why": "연세대에서 계좌번호와 주민번호 등 개인정보가 유출돼 수사를 의뢰했대요.",
+"ev": "",
+"topic": "연세대 개인정보 유출 수사",
+"story": "연세대학교에서 외부인의 불법 접근으로 개인정보가 유출되는 사고가 발생했어요. 주민번호와 계좌번호 등 민감한 정보가 포함됐대요. 학교 측은 경찰에 수사를 의뢰했어요.",
+"news": [
+{
+"t": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
+"u": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjS0lYLqt2yua0E854VYcSmjBBIB_dnXJ0xybBLcRwro5bv1N8g_hA5k3s4E8"
+},
+{
+"t": "연세대서 계좌번호 등 개인정보 유출…수사 의뢰",
+"u": "https://www.yna.co.kr/view/MYH20261227008300038",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQP32oD0UXpZ30evRWG3kDTsJxBFRTKenomugXOxGapSS2ecatbPaMfIiLG5rA"
+},
+{
+"t": "연세대 두달만에 또 개인정보 사고…주민번호·병역정보까지 유출",
+"u": "https://www.khan.co.kr/article/202612271432001",
+"s": "경향신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS518nBco7yyW-TAd7xC6bIViWIBQR6nh1rElriq2lHjjQMb5wHHJvnoFh5w5I"
 }
 ]
 },
