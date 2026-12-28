@@ -428,10 +428,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR3fMeV58ckv6FI_pI7N4ZrCqYt7oXhW6Is3-l7S3gScpU3eSQYleKplDeziM"
     }
    ],
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
+   "sec": "IT",
+   "sec2": []
   },
   {
    "kw": "롯데그룹",
@@ -494,7 +492,7 @@
   {
    "kw": "전라남도",
    "first": "01:46",
-   "last": "07:30",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -522,7 +520,7 @@
   {
    "kw": "박수홍",
    "first": "06:16",
-   "last": "07:30",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -580,7 +578,7 @@
   {
    "kw": "자동차",
    "first": "06:46",
-   "last": "07:30",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -608,7 +606,7 @@
   {
    "kw": "반도체",
    "first": "07:30",
-   "last": "07:30",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -639,7 +637,7 @@
   {
    "kw": "kbo 리그",
    "first": "07:30",
-   "last": "07:30",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -669,7 +667,7 @@
   {
    "kw": "한화오션",
    "first": "07:30",
-   "last": "07:30",
+   "last": "07:31",
    "best": 3,
    "news": [
     {
@@ -699,7 +697,7 @@
   {
    "kw": "아파트",
    "first": "07:30",
-   "last": "07:30",
+   "last": "07:31",
    "best": 4,
    "news": [
     {
@@ -729,7 +727,7 @@
   {
    "kw": "축구 선수",
    "first": "07:30",
-   "last": "07:30",
+   "last": "07:31",
    "best": 6,
    "news": [
     {
@@ -759,7 +757,7 @@
   {
    "kw": "카리나",
    "first": "07:30",
-   "last": "07:30",
+   "last": "07:31",
    "best": 7,
    "news": [
     {
@@ -18068,21 +18066,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
   },
-  "자동차": {
-   "why": "중국 2026년 자동차 리콜 1,081만 건",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 2,
-   "ai": 2,
-   "iqt": 1,
-   "imgt": 1,
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228031400003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228031400003"
-  },
   "롯데그룹": {
    "why": "롯데그룹 계열사들이 김장과 채용박람회 등 맞춤형 사회공헌 활동을 진행했대요.",
    "topic": "롯데그룹 계열사 사회공헌",
@@ -18136,80 +18119,15 @@
    "story": "미국의 쿠바 공습과 반도체 규제 여파로 뉴욕증시가 일제히 하락했대요. 미·중 반도체 수출 통제 강화법과 쿠바 공습 등이 기술주 약세를 이끌었어요. 이번 하락세가 새해 증시에 어떤 영향을 줄지 주목돼요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTSPAeDlxQWJlWZgusPvRQMe341kWI0nxRUYrnC5JtVqSDxMjYN3INm1jNZbQ"
-  },
-  "자동차": {
-   "why": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요.",
-   "topic": "현대차그룹 미국 안전평가",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "crash test car"
-   },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228031400003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228031400003",
-   "story": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요. 미국 고속도로 안전보험협회의 2026년 연간 평가에서 18개 차종이 선정됐어요. 고강도 시험을 앞세워 글로벌 자동차 그룹 중 최다 기록을 세웠어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYywOIbRSd74M-iydiBjlPxlEOGINqxM6ZWFIeqHjNXmt2B6cWSmFxc_kK2ZI"
-  },
-  "박수홍": {
-   "why": "박수홍과 김다예의 딸이 승무원에게 친화력을 보이며 폭풍 성장한 근황을 전했어요.",
-   "topic": "박수홍 딸 폭풍 성장 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baby girl smiling"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GA4WCYZZMI3TMNZUHFSDINRRGA.jpg?auth=56044bae937d3bac7c423e698885eedf89f264a38ceb6022e5561c566b69776e&width=600&height=315&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/MMYWENJRHBTGIYZTMFSDMNBWMM/",
-   "story": "박수홍과 김다예 부부가 딸의 근황을 공개했어요. 비행기 안에서 승무원에게 인사를 건네는 등 남다른 친화력을 보였어요. 훌쩍 자라 아빠를 쏙 빼닮은 이목구비가 눈길을 끌어요.",
-   "sd": "2026-12-29",
-   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTSPAeDlxQWJlWZgusPvRQMe341kWI0nxRUYrnC5JtVqSDxMjYN3INm1jNZbQ",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7013/6696296919_22699faa8e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5a16ca36-c9c7-4c64-96e7-4c35f8a6ce78/thumb/?format=json",
-    "by": "thelesleyshow",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35925030@N05/6696296919"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-  },
-  "축구 선수": {
-   "why": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요.",
-   "topic": "파주 사태 축구단 실태",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/28/.cache/512/20261228580404.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261228580403",
-   "story": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요. 파주프런티어FC 구단 이사회가 감사 처분에 대한 재심의를 요청했으나 기각됐어요. 임금 체불과 예산 삭감으로 파주와 김포의 리그 참가 여부가 불투명해졌어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQjLAfSJSoA2kr4OI-RB62u_ryr4k6wcow5t4NHe_9oldkpg3GV5I9jAgwEJg"
+    "u": "https://live.staticflickr.com/5256/13973770865_d217e53ba9_b.jpg",
+    "s": "https://api.openverse.org/v1/images/37e725ab-b311-407d-9f6f-d141405c492b/thumb/?format=json",
+    "by": "train_photos",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/99279135@N05/13973770865"
+   }
   },
   "전라남도": {
    "why": "대한전문건설협회 전라남도회가 5년 연속으로 미래인재 육성에 힘을 보태며 꿈실현금을 기탁했대요.",
@@ -18240,6 +18158,35 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE"
   },
+  "박수홍": {
+   "why": "박수홍과 김다예의 딸이 승무원에게 친화력을 보이며 폭풍 성장한 근황을 전했어요.",
+   "topic": "박수홍 딸 폭풍 성장 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baby girl smiling"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GA4WCYZZMI3TMNZUHFSDINRRGA.jpg?auth=56044bae937d3bac7c423e698885eedf89f264a38ceb6022e5561c566b69776e&width=600&height=315&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/MMYWENJRHBTGIYZTMFSDMNBWMM/",
+   "story": "박수홍과 김다예 부부가 딸의 근황을 공개했어요. 비행기 안에서 승무원에게 인사를 건네는 등 남다른 친화력을 보였어요. 훌쩍 자라 아빠를 쏙 빼닮은 이목구비가 눈길을 끌어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7013/6696296919_22699faa8e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5a16ca36-c9c7-4c64-96e7-4c35f8a6ce78/thumb/?format=json",
+    "by": "thelesleyshow",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35925030@N05/6696296919"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
+  },
   "한화오션": {
    "why": "다쏘시스템과 한화오션이 조선 특화 AI 기술을 공동 개발한다고 해요.",
    "topic": "다쏘시스템 한화오션 AI 개발",
@@ -18259,7 +18206,7 @@
    "imgs": "Chosunbiz",
    "imgu": "https://biz.chosun.com/it-science/ict/2026/12/21/ME4TS4JXURBQVANZ24YN7FPNKA/",
    "sd": "2026-12-29",
-   "st": 1,
+   "st": 0,
    "ft": 1,
    "fi": {
     "u": "https://live.staticflickr.com/5567/14696937320_c76e4b8646_b.jpg",
@@ -18268,7 +18215,8 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/121483302@N02/14696937320"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWDzji6-90x00FjdQUUgN-a14M4UcCop-GjXK_Vr213kMsQJ9SVIjZSkGY1U"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWDzji6-90x00FjdQUUgN-a14M4UcCop-GjXK_Vr213kMsQJ9SVIjZSkGY1U",
+   "story": "25일 크리스마스에 한화오션 거제사업장에서 40대 원청 정규직 근로자가 작업 중 사망하는 사고가 발생했어요. 이 중대재해 발생으로 거제조선소는 일시 생산중단에 들어갔으며 29일 작업 재개 예정이에요. 이번 사고로 한화오션은 생산중단과 함께 압수수색 등 초비상 상황을 맞이했어요."
   },
   "카리나": {
    "why": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요.",
@@ -18289,30 +18237,8 @@
    "story": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요. 미국 TC 캔들러가 발표한 2026 세계에서 가장 아름다운 얼굴 100인에서 선정됐어요. 한국 가수와 배우 중 가장 높은 순위를 기록했어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWlZhfWrMOuZ26Ca2sHGPqvqw8FbdbGvXK1zuH6vAbF6sDOUoALXuxasJxSq4"
-  },
-  "아파트": {
-   "why": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요.",
-   "topic": "도심 블록형 기본주택 논의",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern apartment building"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122901003423700359121.jpg",
-   "imgs": "마켓인",
-   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01866326645683440",
-   "story": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요. 국가건축정책위원회가 대단지 아파트와 다세대·다가구 사이의 중층·중밀 주택을 모색했어요. 저층주거지 대안개발을 위한 토론회를 열어 실현 방안을 논의했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kL5RUH_SPvEm30iNgDhXHtg_Bkp-EpfkuvU7IuRVeYqQr-ZJMTkbosIDGgc"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWlZhfWrMOuZ26Ca2sHGPqvqw8FbdbGvXK1zuH6vAbF6sDOUoALXuxasJxSq4",
+   "ft": 1
   },
   "kbo 리그": {
    "why": "CJ ENM이 KBO리그 유무선 중계권을 2031년까지 5년 연장했대요.",
@@ -18335,7 +18261,120 @@
    "story": "CJ ENM이 KBO리그 유무선 중계권을 2031년까지 5년 연장했대요. KBOP와 계약을 체결하며 2027년부터 5년간 시범경기와 포스트시즌 등을 독점 중계해요. 역대 최고액 수준의 이번 계약으로 티빙이 프로야구 전 경기를 이어가게 됐어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-P_7i7oY_nn8xuq1hvIeg_dNXIpQM4MyRcB1qG_Xn3N3u_28iQ1GByGp7wsw"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-P_7i7oY_nn8xuq1hvIeg_dNXIpQM4MyRcB1qG_Xn3N3u_28iQ1GByGp7wsw",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
+    "by": "https://www.flickr.com/people/redjef25/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
+   }
+  },
+  "아파트": {
+   "why": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요.",
+   "topic": "도심 블록형 기본주택 논의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern apartment building"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122901003423700359121.jpg",
+   "imgs": "마켓인",
+   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01866326645683440",
+   "story": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요. 국가건축정책위원회가 대단지 아파트와 다세대·다가구 사이의 중층·중밀 주택을 모색했어요. 저층주거지 대안개발을 위한 토론회를 열어 실현 방안을 논의했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kL5RUH_SPvEm30iNgDhXHtg_Bkp-EpfkuvU7IuRVeYqQr-ZJMTkbosIDGgc",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Row_of_modern_apartment_buildings_at_the_Meuse_river_in_the_city_of_Li%C3%A8ge.jpg",
+    "s": "https://api.openverse.org/v1/images/15dbb617-6698-4489-8135-f7b53c6b67a8/thumb/?format=json",
+    "by": "Choinowski",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=152029600"
+   }
+  },
+  "축구 선수": {
+   "why": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요.",
+   "topic": "파주 사태 축구단 실태",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/28/.cache/512/20261228580404.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261228580403",
+   "story": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요. 파주프런티어FC 구단 이사회가 감사 처분에 대한 재심의를 요청했으나 기각됐어요. 임금 체불과 예산 삭감으로 파주와 김포의 리그 참가 여부가 불투명해졌어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQjLAfSJSoA2kr4OI-RB62u_ryr4k6wcow5t4NHe_9oldkpg3GV5I9jAgwEJg",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   }
+  },
+  "자동차": {
+   "why": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요.",
+   "topic": "현대차그룹 미국 안전평가",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "crash test car"
+   },
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228031400003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228031400003",
+   "story": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요. 미국 고속도로 안전보험협회의 2026년 연간 평가에서 18개 차종이 선정됐어요. 고강도 시험을 앞세워 글로벌 자동차 그룹 중 최다 기록을 세웠어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYywOIbRSd74M-iydiBjlPxlEOGINqxM6ZWFIeqHjNXmt2B6cWSmFxc_kK2ZI",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Crash_test_car_from_the_West_Germany_USA_zone_before_120278145.jpg",
+    "s": "https://api.openverse.org/v1/images/7c465400-02a4-4ca5-b418-395feb276ae6/thumb/?format=json",
+    "by": "Kalispera Dell",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=41219617"
+   }
+  },
+  "삼성": {
+   "why": "삼성과 정면 승부",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "삼성 승부",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img.hankyung.com/photo/202612/01.46864990.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612285925i"
   }
  },
  "recent": [
@@ -21973,7 +22012,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -27845,10 +27884,8 @@
     }
    ],
    "at": "2026-12-29 07:01",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
+   "sec": "IT",
+   "sec2": []
   },
   {
    "kw": "롯데그룹",
@@ -27926,7 +27963,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST9cIgr7biL7U8ONCO8Re0PO8JXPfeImZ9MdZWvdCyVpF6Tbmblo4u8Q0AtOY"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "사회",
    "sec2": []
   },
@@ -27952,7 +27989,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyWm1xg5N2nWYylhVVcAUTO8z_Rh1lEehTZkR1yLq84ZJ1KIh62r-vapClwvI"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28006,7 +28043,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFPKTzo6vFN8wppoD1WynNnul4QfZm9vMB3Y_ltPNhb3KCfCYBOxx8s0bwdQU"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28032,7 +28069,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnWc3IjjL_6xbGfycDTTeWmUancHePlUugx_PudhZ4UAoO_raVYc0VRdpN_o"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "경제",
    "sec2": [
     "정치",
@@ -28061,7 +28098,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB8sAHltU8e2eXxT7I5CK3r-ic162ERuEIxvDzRNVWInYqqnbZC-aI5n1UnNQ"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "스포츠",
    "sec2": [
     "경제"
@@ -28089,7 +28126,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5xcRifaRtCc1ANK4DvHWuN4Mb8__shMkRXAmN4UBZ_T8OdTp8Dm8T26HN4qo"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28117,7 +28154,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOqqM8X0zcQyamC4er7027PG_paGGuu8hgq1r3CComaqp0pF0q5k9qjpYK4dE"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "스포츠",
    "sec2": [
     "사회"
@@ -28145,13 +28182,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusO7mdE3spqS4c9fIzc4zilWTTrJw4iRQz72Jnyga8koP9_qGCcAD-P_A-ys"
     }
    ],
-   "at": "2026-12-29 07:30",
+   "at": "2026-12-29 07:31",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 07:30",
+ "updated": "2026-12-29 07:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28180,7 +28217,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnWc3IjjL_6xbGfycDTTeWmUancHePlUugx_PudhZ4UAoO_raVYc0VRdpN_o"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -28211,7 +28248,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB8sAHltU8e2eXxT7I5CK3r-ic162ERuEIxvDzRNVWInYqqnbZC-aI5n1UnNQ"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": [
@@ -28241,7 +28278,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "IT",
    "sec2": [
@@ -28271,7 +28308,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5xcRifaRtCc1ANK4DvHWuN4Mb8__shMkRXAmN4UBZ_T8OdTp8Dm8T26HN4qo"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": [
@@ -28301,7 +28338,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFPKTzo6vFN8wppoD1WynNnul4QfZm9vMB3Y_ltPNhb3KCfCYBOxx8s0bwdQU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -28329,7 +28366,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOqqM8X0zcQyamC4er7027PG_paGGuu8hgq1r3CComaqp0pF0q5k9qjpYK4dE"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": [
@@ -28359,7 +28396,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusO7mdE3spqS4c9fIzc4zilWTTrJw4iRQz72Jnyga8koP9_qGCcAD-P_A-ys"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -28387,8 +28424,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyWm1xg5N2nWYylhVVcAUTO8z_Rh1lEehTZkR1yLq84ZJ1KIh62r-vapClwvI"
     }
    ],
-   "mark": "down",
-   "d": -7,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28415,37 +28452,37 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST9cIgr7biL7U8ONCO8Re0PO8JXPfeImZ9MdZWvdCyVpF6Tbmblo4u8Q0AtOY"
     }
    ],
-   "mark": "down",
-   "d": -7,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
   {
-   "kw": "달 착륙",
+   "kw": "옥주현",
    "traffic": "",
    "news": [
     {
-     "t": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
-     "u": "https://weekly.khan.co.kr/article/202612281611001",
-     "s": "주간경향",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
+     "t": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749736",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
     },
     {
-     "t": "달 착륙 조작설, AI가 54년 전 영상을 분석했더니…중력가속도 1.75의 의미는? > 뉴스",
-     "u": "https://www.xn--z92b13lg5f73m.com/bbs/board.php?bo_table=news&wr_id=3625",
-     "s": "진해신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTY2jRMe5BIVz54NRo1xRXn8a89D6l3wzQOJxynAH3wswHI-vyaE_zitXU92k"
+     "t": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdh413_ZOHTNuVnULDhLFF4ph1dZZk5DTVO_X6oyXdCqjcE0DcHB8SqfjhA9w"
     },
     {
-     "t": "달 착륙 조작설 반박할 새 단서…AI가 계산한 중력가속도",
-     "u": "https://dosyahaber.com/post/ko-c054af3a-17537384628869",
-     "s": "Dosya Haber",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdNGU-JL4xE-PvmrPtOKXt880mwerTmnlTDHooKlQr4X1YyMtNinPqrnqRkHc"
+     "t": "핑클, 2월 설특집쇼 ‘나우핑클’ 선보인다",
+     "u": "https://www.munhwa.com/article/11641729",
+     "s": "문화일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU1OaXA1_igXD8DoK38tG5tHmXqDwv6wAcYQnhwvQf5NnEkIKNByyXFyNmwY"
     }
    ],
    "mark": "down",
-   "d": -4,
-   "sec": "IT",
+   "d": 0,
+   "sec": "연예",
    "sec2": []
   }
  ]
