@@ -3090,7 +3090,7 @@
   {
    "kw": "미국 쿠바",
    "first": "17:16",
-   "last": "17:45",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3120,7 +3120,7 @@
   {
    "kw": "사미자",
    "first": "17:16",
-   "last": "17:45",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -3178,7 +3178,7 @@
   {
    "kw": "sk그룹",
    "first": "17:31",
-   "last": "17:45",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3208,7 +3208,7 @@
   {
    "kw": "더 시즌즈 - 성시경의 고막남친",
    "first": "17:31",
-   "last": "17:45",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -3266,7 +3266,7 @@
   {
    "kw": "권력 분립",
    "first": "17:45",
-   "last": "17:45",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3294,7 +3294,7 @@
   {
    "kw": "황연주",
    "first": "17:45",
-   "last": "17:45",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -3322,7 +3322,7 @@
   {
    "kw": "방탄소년단",
    "first": "17:45",
-   "last": "17:45",
+   "last": "17:46",
    "best": 3,
    "news": [
     {
@@ -3344,7 +3344,7 @@
   {
    "kw": "이해욱",
    "first": "17:45",
-   "last": "17:45",
+   "last": "17:46",
    "best": 4,
    "news": [
     {
@@ -3361,9 +3361,9 @@
     },
     {
      "t": "한겨울 바닥에 앉은 건설노동자",
-     "u": "https://www.nocutnews.co.kr/news/6627800",
+     "u": "https://www.nocutnews.co.kr/news/6627797",
      "s": "노컷뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVPgmTk62rdOMQU-vIjOCXPp0B3UwTvP1FzPisABpLALSawpOo06KsilXEaU8"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtNYc8G2R4TxY-8TgX2CvB67P9fkHQk761LlVJkoIpKunT5oCoQnkJQpwpio"
     }
    ],
    "sec": "경제",
@@ -20702,34 +20702,36 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoxUZ_Fs_4UYaqyZzM87TCHZJumVMJDflCh7Y09cO9MH7kTe-0e-9KRK_ENXI"
   },
-  "권력 분립": {
-   "why": "국회 토론회에서 대학생들이 조희대 대법원장 탄핵에 쓴소리를 냈대요.",
-   "topic": "대학생 조희대 탄핵 비판",
+  "sk그룹": {
+   "why": "SK하이닉스 핵심조직이 서린빌딩으로 이전하고 AI 중심의 성장을 추진한대요.",
+   "topic": "SK그룹 최태원 반도체 승부수",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
-   "sec2": [],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "national assembly building"
+    "q": "corporate office building"
    },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/28/lyj0411_20261228_150043_99319fb1.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html",
-   "story": "국회 토론회에서 대학생들이 조희대 대법원장 탄핵에 쓴소리를 냈대요. 조희대 대법원장 탄핵을 규탄하는 대학가 반발이 이어지는 가운데 일부 학교 총학생회장들이 국회를 찾았어요. 전국 40여개 대학에서 학생총회가 열리는 등 관련 논쟁이 이어지고 있어요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20240926.34fca6f95b59406aa259d983f31ba279_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12244126",
+   "story": "SK하이닉스 핵심조직이 서린빌딩으로 이전하고 AI 중심의 성장을 추진한대요. CEO 직속 코퍼레이트 센터가 전략·재무·법무를 총괄하고 AI인프라와 홍보도 이전할 예정이래요. 고성능 메모리와 데이터센터 연산 효율을 높여 AI 연산 비용을 낮춘대요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nigeria%27s_National_Assembly_Building_with_the_Mace.jpg",
-    "s": "https://api.openverse.org/v1/images/c65a0d12-1c7a-4ba7-b1a2-08841bcc94fa/thumb/?format=json",
-    "by": "Kabusa16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
+    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
+    "by": "Harrison Keely",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT2F2uJRNpjNDGuxxmeLTL_ns9Yl_WAumfRXmKNNTW77yltfp-EzFHHdxlwpk"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSag5DCYBY1vxhHZXd_lUqePZCvLa3p6vzWsS-ps1hLi31uInyrn5-11zgahZU"
   },
   "사미자": {
    "why": "86세 사미자가 수입이 없는데도 건보료를 월 120만 원 낸다고 밝혔대요.",
@@ -20791,6 +20793,93 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWldM32be24SyecVN5ucjpIzhSal1u8egeJ2suenaufpYKupH7EcNNZbrpWL0"
   },
+  "권력 분립": {
+   "why": "국회 토론회에서 대학생들이 조희대 대법원장 탄핵에 쓴소리를 냈대요.",
+   "topic": "대학생 조희대 탄핵 비판",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national assembly building"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/28/lyj0411_20261228_150043_99319fb1.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html",
+   "story": "국회 토론회에서 대학생들이 조희대 대법원장 탄핵에 쓴소리를 냈대요. 조희대 대법원장 탄핵을 규탄하는 대학가 반발이 이어지는 가운데 일부 학교 총학생회장들이 국회를 찾았어요. 전국 40여개 대학에서 학생총회가 열리는 등 관련 논쟁이 이어지고 있어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nigeria%27s_National_Assembly_Building_with_the_Mace.jpg",
+    "s": "https://api.openverse.org/v1/images/c65a0d12-1c7a-4ba7-b1a2-08841bcc94fa/thumb/?format=json",
+    "by": "Kabusa16",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT2F2uJRNpjNDGuxxmeLTL_ns9Yl_WAumfRXmKNNTW77yltfp-EzFHHdxlwpk"
+  },
+  "황연주": {
+   "why": "현대건설이 31일 홈경기에서 황연주 은퇴식을 연대요.",
+   "topic": "황연주 배구선수 은퇴식",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volleyball match stadium"
+   },
+   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228122300007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228122300007",
+   "story": "현대건설이 31일 홈경기에서 황연주 은퇴식을 연대요. 여자 프로배구 현대건설 배구단은 31일 수원체육관에서 한국도로공사와 경기를 치러요. 이 경기에서 V리그 레전드 황연주 선수의 공식 은퇴식이 개최돼요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6013/5897117697_d13618643d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/73362e8f-fa4a-477a-9d7d-9d1a58ba06ba/thumb/?format=json",
+    "by": "BrazilWomenBeach",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64746305@N05/5897117697"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaV7HlUnvUyQXYNjKDWtl7dzjRP3xUxle4mveHk_uFe5c9qVSWXEnhBlv67EY"
+  },
+  "더 시즌즈 - 성시경의 고막남친": {
+   "why": "크리스마스 특집에 출연해 솔로 관객을 달래고 깜짝 영상편지를 보냈대요.",
+   "topic": "성시경의 고막남친 신승훈 출연",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "music concert stage"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/HAZDANTEGVQWMZTFGZSWGMZZME.png?auth=e5d4e8fb0abe3eb5bfe960863b975a7af1a546ce83e87861d7a853503a204fe2&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/",
+   "story": "크리스마스 특집에 출연해 솔로 관객을 달래고 깜짝 영상편지를 보냈대요. KBS 2TV 뮤직 토크쇼에서 너무 외롭다 눈물이 난다 특집이 공개되었어요. 신승훈, 로이킴, 규현, 이영지, 지창욱, 스트레이 키즈가 게스트로 출연했어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3498/3735171010_90582fc99c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/db36ff42-8e04-4a54-8cfb-d980645b541b/thumb/?format=json",
+    "by": "Anirudh Koul",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/84856173@N00/3735171010"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBxhCtOToe3ChBI9KBp5xn3NJULj2aLhftKDYPDgGSJvHXw60Fr37L2j_fMSw"
+  },
   "미국 쿠바": {
    "why": "트럼프 미군이 쿠바를 정밀 타격해 완전히 성공적이라고 밝혔대요.",
    "topic": "미군의 쿠바 정밀 타격",
@@ -20850,95 +20939,6 @@
     "src": "https://www.flickr.com/photos/124247024@N07/14090438714"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdhr_Ujay7VkjXZ180zKykooyDfryp_jA-qxowSEi9b8Cvgevzpx4xkaBInkU"
-  },
-  "sk그룹": {
-   "why": "SK하이닉스 핵심조직이 서린빌딩으로 이전하고 AI 중심의 성장을 추진한대요.",
-   "topic": "SK그룹 최태원 반도체 승부수",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "corporate office building"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/28/news-p.v1.20240926.34fca6f95b59406aa259d983f31ba279_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12244126",
-   "story": "SK하이닉스 핵심조직이 서린빌딩으로 이전하고 AI 중심의 성장을 추진한대요. CEO 직속 코퍼레이트 센터가 전략·재무·법무를 총괄하고 AI인프라와 홍보도 이전할 예정이래요. 고성능 메모리와 데이터센터 연산 효율을 높여 AI 연산 비용을 낮춘대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
-    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
-    "by": "Harrison Keely",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSag5DCYBY1vxhHZXd_lUqePZCvLa3p6vzWsS-ps1hLi31uInyrn5-11zgahZU"
-  },
-  "황연주": {
-   "why": "현대건설이 31일 홈경기에서 황연주 은퇴식을 연대요.",
-   "topic": "황연주 배구선수 은퇴식",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball match stadium"
-   },
-   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228122300007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228122300007",
-   "story": "현대건설이 31일 홈경기에서 황연주 은퇴식을 연대요. 여자 프로배구 현대건설 배구단은 31일 수원체육관에서 한국도로공사와 경기를 치러요. 이 경기에서 V리그 레전드 황연주 선수의 공식 은퇴식이 개최돼요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6013/5897117697_d13618643d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/73362e8f-fa4a-477a-9d7d-9d1a58ba06ba/thumb/?format=json",
-    "by": "BrazilWomenBeach",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64746305@N05/5897117697"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaV7HlUnvUyQXYNjKDWtl7dzjRP3xUxle4mveHk_uFe5c9qVSWXEnhBlv67EY"
-  },
-  "더 시즌즈 - 성시경의 고막남친": {
-   "why": "크리스마스 특집에 출연해 솔로 관객을 달래고 깜짝 영상편지를 보냈대요.",
-   "topic": "성시경의 고막남친 신승훈 출연",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "music concert stage"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/HAZDANTEGVQWMZTFGZSWGMZZME.png?auth=e5d4e8fb0abe3eb5bfe960863b975a7af1a546ce83e87861d7a853503a204fe2&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/",
-   "story": "크리스마스 특집에 출연해 솔로 관객을 달래고 깜짝 영상편지를 보냈대요. KBS 2TV 뮤직 토크쇼에서 너무 외롭다 눈물이 난다 특집이 공개되었어요. 신승훈, 로이킴, 규현, 이영지, 지창욱, 스트레이 키즈가 게스트로 출연했어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3498/3735171010_90582fc99c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/db36ff42-8e04-4a54-8cfb-d980645b541b/thumb/?format=json",
-    "by": "Anirudh Koul",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/84856173@N00/3735171010"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBxhCtOToe3ChBI9KBp5xn3NJULj2aLhftKDYPDgGSJvHXw60Fr37L2j_fMSw"
   }
  },
  "recent": [
@@ -30471,7 +30471,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTLHa8kkc0m_I3CcLKjg9yYnzC04b0PWA2IO2hzNs0CwbNh2tXk9DkDeP0KIM"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30499,7 +30499,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMa_4acErbDvUQOSY-OsPauxtocGhDFa5XAAXumD22apoN_HuEwulR0CbgYZg"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -30553,7 +30553,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAOF12H3pa6-BL7HgF93jZ6JWxeoUtwPcbYa5b9JhH0Cur_kLqDdKft2eSDmQ"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30581,7 +30581,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThZfttpMDZoq8VId_Tc7TJX3PBreWTU8d_X0UQ6oAzZO8gGD_BGez8iwQAwC0"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "연예",
    "sec2": []
   },
@@ -30635,7 +30635,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnmy8c8MQJe9qJvGhxNfDA7sk5q8X6HMlItJTBTX0997VR3h8kl-x6Tr_zhNs"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "정치",
    "sec2": []
   },
@@ -30661,7 +30661,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPOYnXLrJI8rDhjrUbqgQT_tdUSNp3qilcUt_60nLmZQjUmT4HefUCeoGbTgk"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30681,7 +30681,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGVl63ns1mlNAmrRG0vqCVbLdVS8abjyLekX5qe1k4wcS0V2-UYr59fnQo9k"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "연예",
    "sec2": []
   },
@@ -30702,18 +30702,18 @@
     },
     {
      "t": "한겨울 바닥에 앉은 건설노동자",
-     "u": "https://www.nocutnews.co.kr/news/6627800",
+     "u": "https://www.nocutnews.co.kr/news/6627797",
      "s": "노컷뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVPgmTk62rdOMQU-vIjOCXPp0B3UwTvP1FzPisABpLALSawpOo06KsilXEaU8"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtNYc8G2R4TxY-8TgX2CvB67P9fkHQk761LlVJkoIpKunT5oCoQnkJQpwpio"
     }
    ],
-   "at": "2026-12-28 17:45",
+   "at": "2026-12-28 17:46",
    "sec": "경제",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-28 17:45",
+ "updated": "2026-12-28 17:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30742,7 +30742,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnmy8c8MQJe9qJvGhxNfDA7sk5q8X6HMlItJTBTX0997VR3h8kl-x6Tr_zhNs"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": []
@@ -30770,7 +30770,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPOYnXLrJI8rDhjrUbqgQT_tdUSNp3qilcUt_60nLmZQjUmT4HefUCeoGbTgk"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -30792,7 +30792,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRYGVl63ns1mlNAmrRG0vqCVbLdVS8abjyLekX5qe1k4wcS0V2-UYr59fnQo9k"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -30815,12 +30815,12 @@
     },
     {
      "t": "한겨울 바닥에 앉은 건설노동자",
-     "u": "https://www.nocutnews.co.kr/news/6627800",
+     "u": "https://www.nocutnews.co.kr/news/6627797",
      "s": "노컷뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVPgmTk62rdOMQU-vIjOCXPp0B3UwTvP1FzPisABpLALSawpOo06KsilXEaU8"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMtNYc8G2R4TxY-8TgX2CvB67P9fkHQk761LlVJkoIpKunT5oCoQnkJQpwpio"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -30848,8 +30848,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAOF12H3pa6-BL7HgF93jZ6JWxeoUtwPcbYa5b9JhH0Cur_kLqDdKft2eSDmQ"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30878,8 +30878,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThZfttpMDZoq8VId_Tc7TJX3PBreWTU8d_X0UQ6oAzZO8gGD_BGez8iwQAwC0"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -30906,8 +30906,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTLHa8kkc0m_I3CcLKjg9yYnzC04b0PWA2IO2hzNs0CwbNh2tXk9DkDeP0KIM"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30936,8 +30936,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMa_4acErbDvUQOSY-OsPauxtocGhDFa5XAAXumD22apoN_HuEwulR0CbgYZg"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -30966,8 +30966,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtClTh5RW6-T0if96sWdbTtoZdx8AZZmlA4X-Hs1SGg0DP__Pi0jfWlLHFIgo"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -30994,8 +30994,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJtJgtFRoUPFcvKXB2g5ToYDKltfzaOI7t5gGy2FKfOiEC6k0YwrYj4mNPElw"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "연예"
