@@ -4,7 +4,7 @@
   {
    "kw": "서울 이랜드 fc",
    "first": "00:02",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -62,7 +62,7 @@
   {
    "kw": "서울 경전철 서부선",
    "first": "00:02",
-   "last": "01:01",
+   "last": "01:16",
    "best": 3,
    "news": [
     {
@@ -292,7 +292,7 @@
   {
    "kw": "달 착륙",
    "first": "00:16",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -320,7 +320,7 @@
   {
    "kw": "카카오",
    "first": "00:16",
-   "last": "01:01",
+   "last": "01:16",
    "best": 2,
    "news": [
     {
@@ -350,7 +350,7 @@
   {
    "kw": "화사",
    "first": "00:16",
-   "last": "01:01",
+   "last": "01:16",
    "best": 3,
    "news": [
     {
@@ -366,10 +366,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
     },
     {
-     "t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
-     "u": "https://www.mk.co.kr/news/hot-issues/12244593",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
+     "t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
     }
    ],
    "sec": "연예",
@@ -378,7 +378,7 @@
   {
    "kw": "옥주현",
    "first": "00:46",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -406,7 +406,7 @@
   {
    "kw": "삼성",
    "first": "01:01",
-   "last": "01:01",
+   "last": "01:16",
    "best": 1,
    "news": [
     {
@@ -432,60 +432,67 @@
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "롯데그룹",
+   "first": "01:16",
+   "last": "01:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "롯데그룹, 김장·채용박람회·드림카페·워터파크… 계열사별 맞춤형 사회공헌",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122817333981766",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFLucrLtH-gK2q5HMj_KiETi7XUz1EHkYHNhSc-T3fHue5nuJtHAxzpYDW-6k"
+    },
+    {
+     "t": "소화전·지팡이·창틀…동네 곳곳 묻어난다 기업의 '보이지 않는 손'",
+     "u": "https://www.hankyung.com/article/2026122849861",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBLAYlq5OIcGHdykXyFkmRNvDtFZg5tc1-r3DiOytbkI4PFhL1q7xN51U3EqI"
+    },
+    {
+     "t": "겨울을 따뜻하게 하는 ‘자이언츠의 나눔’…롯데 선후배 한 자리에! 지역사회 나눔 활동 진행",
+     "u": "https://www.sportsseoul.com/news/read/1657991",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyGMt2htXq6eTL2APALqz45y1f4JPQHsWkHGxVtnbY93vFPlUBn69-W9PkKXM"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "에이티즈",
+   "first": "01:16",
+   "last": "01:16",
+   "best": 7,
+   "news": [
+    {
+     "t": "신동엽, '재산 400~500억설'에 입 열었다..\"대대로 잘 살았다\" (짠한형)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
+    },
+    {
+     "t": "“전세기가 더 싸다” 에이티즈 우영, 돈 많이 벌어서 타는 줄 알았는데…반전 이유",
+     "u": "https://www.sportsseoul.com/news/read/1659240",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGws1dzb8YGDLjpyqzY7v7LNJ7a7_CSc5fNk9GUBZFJNCoL8JzNKr_y96Gsn4"
+    },
+    {
+     "t": "에이티즈 우영, 신동엽 삼킨 '불후' 성대모사…대폭소",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6400803",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjoYDv_YKOSTWYY6mEXeJdjJddBGaPDa7j1Yu0PbZ6Npd6S0hsfLJV9jyGT7c"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "수지": {
-   "why": "수지가 송혜교와 두바이에서 먼저 다가가 말을 걸어 친해졌다고 밝혔대요.",
-   "topic": "수지 송혜교 친해진 계기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "수지 (가수)"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135256212.3.png",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20261223/135256308/2",
-   "story": "배우 수지가 tvN '유 퀴즈 온 더 블럭'에 출연해 혹독했던 데뷔 시절을 털어놨어요. 송혜교와는 두바이에서 먼저 다가가 말을 걸어 친해졌다고 밝혔대요. 유재석은 수지와 같은 체육관에 다닌다고 인연을 공개했어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRIGjTOFBm_QIuLIFp4nsEO8Dx8RRJKCUX8n1Z05bLfZ4b98LS7Uiz9llmY7pk"
-  },
-  "배구": {
-   "why": "한국전력이 우리카드를 5세트 접전 끝에 꺾고 선두를 탈환했대요.",
-   "topic": "한국전력 우리카드 꺾고 1위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball game match"
-   },
-   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223180300007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223180300007",
-   "story": "남자프로배구 한국전력이 우리카드를 5세트 접전 끝에 꺾었어요. 2연승을 달린 한국전력은 선두를 탈환하며 1위로 도약했대요. 우리카드는 5위에 머물렀어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6013/5897117697_d13618643d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/73362e8f-fa4a-477a-9d7d-9d1a58ba06ba/thumb/?format=json",
-    "by": "BrazilWomenBeach",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64746305@N05/5897117697"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWDJMevHN8GmF5pdEnr_5oUFNX2SZxiShAiJ7c8u4B-7Kwbz4Y13yVmbuJgnc"
-  },
   "항공 승무원": {
    "why": "대한항공과 아시아나의 통합을 두고 도약과 독점에 대한 우려가 나왔대요.",
    "topic": "대한항공 아시아나 합병 전망",
@@ -17795,62 +17802,9 @@
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvcJRR0Ng_NK8vujJTlgNIMwwR1mxdjk2hNwor-0cnKckbGnkWE8O6sjyD_rc"
   },
-  "화사": {
-   "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
-   "topic": "화사 30분 공연료 4억원설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "concert stage microphone"
-   },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228145411Oi7_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
-   "story": "가수가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요. 엔비디아의 주요 협력사인 대만 기가바이트의 송년회 초청으로 화제가 됐어요. 프로모터 측은 전혀 사실이 아니라고 반박했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4076/4946114680_d1f08b637f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/71bd13a5-6afd-4b8d-9b00-8eaa29b8ebc6/thumb/?format=json",
-    "by": "Photo Cindy",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
-  },
-  "카카오": {
-   "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
-   "topic": "카카오클라우드 해킹 개인정보 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cloud server hacking"
-   },
-   "img": "https://img0.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227029200017",
-   "story": "카카오클라우드가 뚫리면서 개인정보가 유출됐대요. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 접근했어요. 비밀번호 일부가 해독되고 인증정보까지 유출됐대요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3xsnNHR8Ixdxr43mnDXgs1FVowOAqCoHVLf1gAj-PuWWXbFg5zW5hsDu4078"
-  },
-  "서울 경전철 서부선": {
-   "why": "민간사업자 모집 재공고에도 유찰되어 재정사업으로 전환을 추진한대요.",
-   "topic": "서울 서부선 재정사업 전환",
+  "소비": {
+   "why": "회 네 점을 남기고 환불을 요구하는 사연이 전해졌대요.",
+   "topic": "거지 소비 환불 논란",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -17861,23 +17815,105 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "subway station"
+    "q": "delivery food refund box"
    },
-   "img": "https://img.khan.co.kr/news/2026/12/28/news-p.v1.20261228.4e22d4f3a3994c2f85cb5a0c233fd07e_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612281828001",
-   "story": "서울 서부선 도시철도 민간투자사업 협상대상자 모집이 최종 유찰됐어요. 참여한 민간사업자가 없어 민자사업은 결국 무산됐어요. 이에 따라 서울시는 서부선 사업을 재정사업으로 전환해 추진해요.",
+   "img": "https://img.hankyung.com/photo/202612/01.46835168.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612239164i",
+   "story": "나주시의 올해 주요 관광지 방문객이 500만 명을 돌파했어요. 관광객 증가가 숙박과 음식점 등 지역 내 소비 확대로 이어졌어요. 체류형 관광 정책의 성과가 나타나고 있어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5pXm9T9LJ3U_GjqKV9a0yD0ppizWVsf1efOaKXtOKcgnoK4Hmj8rCQUTcPbs",
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVlYMHt_TLCkaRZ46aE7A5GZkBwvjTPCwgc4MhfN8h6h3DlLsHkvtGEGhNhiM"
+  },
+  "다산정약용함": {
+   "why": "최신예 이지스구축함 다산정약용함의 취역식이 열렸대요.",
+   "topic": "다산정약용함 해군 취역",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "warship at sea"
+   },
+   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281451511767_0.jpg",
+   "imgs": "부산노컷",
+   "imgu": "https://bs.nocutnews.co.kr/news/6627955",
+   "story": "최신예 이지스구축함 다산정약용함의 해군 취역식이 열렸어요. 부산해군기지에서 정식 전력으로 편입됐어요. 북한의 핵과 미사일 위협에 대응하는 핵심 전력으로 운용돼요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR183V403VUQWfD0EeRUdoMb857KTIZpgU1OcApaf683t6aYpiWCxLLnDYwuiM",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/8333/8139585399_75cc17aed1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/27db1640-629f-4dc4-ae98-44fa2069caa7/thumb/?format=json",
-    "by": "MTAPhotos",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/61135621@N03/8139585399"
+    "u": "https://iip.smk.dk/iiif/jp2/kw52jc384_KMSsp657.tif.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
+    "s": "https://api.openverse.org/v1/images/7d1011f3-660c-4883-a29e-8d8a7363d281/thumb/?format=json",
+    "by": "Beecq, Jan Karel Donatus van",
+    "lic": "PD 1.0",
+    "src": "https://open.smk.dk/en/artwork/image/KMSsp657"
    }
+  },
+  "에이티즈": {
+   "why": "에이티즈 우영이 전세기를 타는 반전 이유를 밝혔대요.",
+   "topic": "에이티즈 우영 전세기 이유",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "airplane cabin interior"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GVQTMZJYHE4GEYRUMNQTQMRVGY.png?auth=2388b127f5b3b7c15d944b39ecb8f11a446535da6214d9aaa0c1c1bb74636ccf&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
+   "story": "그룹 에이티즈 멤버 우영이 해외 투어 시 전세기를 이용하는 이유를 공개했어요. 돈이 많아서가 아니라 일반 항공권보다 더 싸서 타는 거래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2007/2251734153_8769b3bbd7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/88a5f2fe-f960-4948-9174-2e3a737930f2/thumb/?format=json",
+    "by": "In Memoriam: PhillipC",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/42033648@N00/2251734153"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
+  },
+  "롯데그룹": {
+   "why": "롯데그룹 계열사들이 김장과 채용박람회 등 맞춤형 사회공헌 활동을 진행했대요.",
+   "topic": "롯데그룹 계열사 사회공헌",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "volunteer work sharing"
+   },
+   "img": "https://www.busan.com/nas/wcms/wcms_data/photos/2026/12/28/2026122817333355663_l.jpg",
+   "imgs": "부산일보",
+   "imgu": "https://www.busan.com/view/busan/view.php?code=2026122817333981766",
+   "story": "롯데그룹 계열사들이 김장과 채용박람회 등 맞춤형 사회공헌 활동을 진행했대요. 부산 롯데그룹 계열사들이 사회공헌 활동을 확대하고 있어요. 롯데는 저소득층과 자립준비청년에 70억을 전달했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3442/3303155124_3f1f098b0f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f4f97ad2-73c2-4c4d-905c-3307ccc8f2d4/thumb/?format=json",
+    "by": "Brian Glanz",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88978189@N00/3303155124"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFLucrLtH-gK2q5HMj_KiETi7XUz1EHkYHNhSc-T3fHue5nuJtHAxzpYDW-6k"
   },
   "삼성": {
    "why": "SK하이닉스가 3D 적층 디램을 넥스트 HBM으로 낙점하며 삼성과 정면 승부를 벌이게 됐대요.",
@@ -17909,6 +17945,59 @@
     "src": "https://www.flickr.com/photos/44124348109@N01/28799579322"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+  },
+  "달 착륙": {
+   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
+   "topic": "달 착륙 영상 조작 의혹",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "moon landing footage"
+   },
+   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
+   "imgs": "주간경향",
+   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
+   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
+    "by": "USDAgov",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
+  },
+  "카카오": {
+   "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
+   "topic": "카카오클라우드 해킹 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cloud server hacking"
+   },
+   "img": "https://img0.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227029200017",
+   "story": "카카오클라우드가 뚫리면서 개인정보가 유출됐대요. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 접근했어요. 비밀번호 일부가 해독되고 인증정보까지 유출됐대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3xsnNHR8Ixdxr43mnDXgs1FVowOAqCoHVLf1gAj-PuWWXbFg5zW5hsDu4078"
   },
   "옥주현": {
    "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
@@ -17968,9 +18057,9 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
    }
   },
-  "소비": {
-   "why": "회 네 점을 남기고 환불을 요구하는 사연이 전해졌대요.",
-   "topic": "거지 소비 환불 논란",
+  "서울 경전철 서부선": {
+   "why": "민간사업자 모집 재공고에도 유찰되어 재정사업으로 전환을 추진한대요.",
+   "topic": "서울 서부선 재정사업 전환",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -17981,74 +18070,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "delivery food refund box"
+    "q": "subway station"
    },
-   "img": "https://img.hankyung.com/photo/202612/01.46835168.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612239164i",
-   "story": "나주시의 올해 주요 관광지 방문객이 500만 명을 돌파했어요. 관광객 증가가 숙박과 음식점 등 지역 내 소비 확대로 이어졌어요. 체류형 관광 정책의 성과가 나타나고 있어요.",
+   "img": "https://img.khan.co.kr/news/2026/12/28/news-p.v1.20261228.4e22d4f3a3994c2f85cb5a0c233fd07e_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612281828001",
+   "story": "서울 서부선 도시철도 민간투자사업 협상대상자 모집이 최종 유찰됐어요. 참여한 민간사업자가 없어 민자사업은 결국 무산됐어요. 이에 따라 서울시는 서부선 사업을 재정사업으로 전환해 추진해요.",
    "sd": "2026-12-29",
    "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVlYMHt_TLCkaRZ46aE7A5GZkBwvjTPCwgc4MhfN8h6h3DlLsHkvtGEGhNhiM"
-  },
-  "달 착륙": {
-   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
-   "topic": "달 착륙 영상 조작 의혹",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "moon landing footage"
-   },
-   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
-   "imgs": "주간경향",
-   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
-   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
-   "sd": "2026-12-29",
-   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5pXm9T9LJ3U_GjqKV9a0yD0ppizWVsf1efOaKXtOKcgnoK4Hmj8rCQUTcPbs",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
-    "by": "USDAgov",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
-  },
-  "다산정약용함": {
-   "why": "최신예 이지스구축함 다산정약용함의 취역식이 열렸대요.",
-   "topic": "다산정약용함 해군 취역",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "warship at sea"
-   },
-   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281451511767_0.jpg",
-   "imgs": "부산노컷",
-   "imgu": "https://bs.nocutnews.co.kr/news/6627955",
-   "story": "최신예 이지스구축함 다산정약용함의 해군 취역식이 열렸어요. 부산해군기지에서 정식 전력으로 편입됐어요. 북한의 핵과 미사일 위협에 대응하는 핵심 전력으로 운용돼요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR183V403VUQWfD0EeRUdoMb857KTIZpgU1OcApaf683t6aYpiWCxLLnDYwuiM",
-   "ft": 1,
-   "fi": {
-    "u": "https://iip.smk.dk/iiif/jp2/kw52jc384_KMSsp657.tif.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
-    "s": "https://api.openverse.org/v1/images/7d1011f3-660c-4883-a29e-8d8a7363d281/thumb/?format=json",
-    "by": "Beecq, Jan Karel Donatus van",
-    "lic": "PD 1.0",
-    "src": "https://open.smk.dk/en/artwork/image/KMSsp657"
+    "u": "https://live.staticflickr.com/8333/8139585399_75cc17aed1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/27db1640-629f-4dc4-ae98-44fa2069caa7/thumb/?format=json",
+    "by": "MTAPhotos",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/61135621@N03/8139585399"
    }
+  },
+  "화사": {
+   "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
+   "topic": "화사 30분 공연료 4억원설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "concert stage microphone"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228145411Oi7_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
+   "story": "가수가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요. 엔비디아의 주요 협력사인 대만 기가바이트의 송년회 초청으로 화제가 됐어요. 프로모터 측은 전혀 사실이 아니라고 반박했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4076/4946114680_d1f08b637f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/71bd13a5-6afd-4b8d-9b00-8eaa29b8ebc6/thumb/?format=json",
+    "by": "Photo Cindy",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
   }
  },
  "recent": [
@@ -18319,32 +18386,6 @@
    "sec2": [
     "IT"
    ]
-  },
-  {
-   "kw": "성심당",
-   "news": [
-    {
-     "t": "올해도 긴 줄…크리스마스 행복 나눠요",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747855",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOFMxwkK2IaUYAadq_czdpj695-dj0xaKHnpZIxzVBfzUEB95JYAKSCBnyJ2Q"
-    },
-    {
-     "t": "\"추워도 이건 꼭 사야죠\"…크리스마스 새벽 2시부터 '북새통'",
-     "u": "https://www.hankyung.com/article/2026122522267",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqp3bMR0EkisudUXgR5DqDQTa8P7b1oHv-Cs1-RVohdW-uyoRHrNAZcU34bhI"
-    },
-    {
-     "t": "성심당 '딸기시루' 구하려 새벽부터 오픈런…구매대행 수수료만 15만 원 기현상",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3792926",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1ROgRCwMueSWqYSYkqUoFbv8ry9Y4HmRkQF2UVdYrpH1KMhoMEDqPsHC0_PM"
-    }
-   ],
-   "at": "2026-12-26 01:01",
-   "sec": "생활",
-   "sec2": []
   },
   {
    "kw": "로이킴",
@@ -27607,7 +27648,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQplWCBasuFVmf4T2_fgp5gMfMl8FV7dAHhGfEa2a53Vg4E8ajYu8uIZpfiJXg"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27633,7 +27674,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAOEMZcr_uYnbmHAcosoyyAsJq8OmiyOiJlFPnBUuB0g0CM0K1wNTAOAZ30Iw"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -27661,7 +27702,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6gFUBAog931ghJSGvG1OxNd1f3wU_tvv-XWvH2z0AkUVr6jh2y9UwbzUMXJM"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "IT",
    "sec2": []
   },
@@ -27687,7 +27728,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlmTMxAVkRxqZJi6CYRFuNaJv_bDo0kqP7ykbS9lzseMWSwpFocTDioYTHAVQ"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -27709,13 +27750,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
     },
     {
-     "t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
-     "u": "https://www.mk.co.kr/news/hot-issues/12244593",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
+     "t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27741,7 +27782,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx3eqd4PG8tLcWHieYVz1sjy1bms0d9k-_vaV3GGFHewXCO9SriGYoXUvOMQ"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27767,23 +27808,107 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
     }
    ],
-   "at": "2026-12-29 01:01",
+   "at": "2026-12-29 01:16",
    "sec": "경제",
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "롯데그룹",
+   "news": [
+    {
+     "t": "롯데그룹, 김장·채용박람회·드림카페·워터파크… 계열사별 맞춤형 사회공헌",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122817333981766",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFLucrLtH-gK2q5HMj_KiETi7XUz1EHkYHNhSc-T3fHue5nuJtHAxzpYDW-6k"
+    },
+    {
+     "t": "소화전·지팡이·창틀…동네 곳곳 묻어난다 기업의 '보이지 않는 손'",
+     "u": "https://www.hankyung.com/article/2026122849861",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBLAYlq5OIcGHdykXyFkmRNvDtFZg5tc1-r3DiOytbkI4PFhL1q7xN51U3EqI"
+    },
+    {
+     "t": "겨울을 따뜻하게 하는 ‘자이언츠의 나눔’…롯데 선후배 한 자리에! 지역사회 나눔 활동 진행",
+     "u": "https://www.sportsseoul.com/news/read/1657991",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyGMt2htXq6eTL2APALqz45y1f4JPQHsWkHGxVtnbY93vFPlUBn69-W9PkKXM"
+    }
+   ],
+   "at": "2026-12-29 01:16",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "에이티즈",
+   "news": [
+    {
+     "t": "신동엽, '재산 400~500억설'에 입 열었다..\"대대로 잘 살았다\" (짠한형)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
+    },
+    {
+     "t": "“전세기가 더 싸다” 에이티즈 우영, 돈 많이 벌어서 타는 줄 알았는데…반전 이유",
+     "u": "https://www.sportsseoul.com/news/read/1659240",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGws1dzb8YGDLjpyqzY7v7LNJ7a7_CSc5fNk9GUBZFJNCoL8JzNKr_y96Gsn4"
+    },
+    {
+     "t": "에이티즈 우영, 신동엽 삼킨 '불후' 성대모사…대폭소",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6400803",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjoYDv_YKOSTWYY6mEXeJdjJddBGaPDa7j1Yu0PbZ6Npd6S0hsfLJV9jyGT7c"
+    }
+   ],
+   "at": "2026-12-29 01:16",
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 01:01",
+ "updated": "2026-12-29 01:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "롯데그룹",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "롯데그룹, 김장·채용박람회·드림카페·워터파크… 계열사별 맞춤형 사회공헌",
+     "u": "https://www.busan.com/view/busan/view.php?code=2026122817333981766",
+     "s": "부산일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFLucrLtH-gK2q5HMj_KiETi7XUz1EHkYHNhSc-T3fHue5nuJtHAxzpYDW-6k"
+    },
+    {
+     "t": "소화전·지팡이·창틀…동네 곳곳 묻어난다 기업의 '보이지 않는 손'",
+     "u": "https://www.hankyung.com/article/2026122849861",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBLAYlq5OIcGHdykXyFkmRNvDtFZg5tc1-r3DiOytbkI4PFhL1q7xN51U3EqI"
+    },
+    {
+     "t": "겨울을 따뜻하게 하는 ‘자이언츠의 나눔’…롯데 선후배 한 자리에! 지역사회 나눔 활동 진행",
+     "u": "https://www.sportsseoul.com/news/read/1657991",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyGMt2htXq6eTL2APALqz45y1f4JPQHsWkHGxVtnbY93vFPlUBn69-W9PkKXM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
    "kw": "삼성",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
@@ -27804,8 +27929,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27841,7 +27966,7 @@
   },
   {
    "kw": "달 착륙",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
@@ -27914,14 +28039,42 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
     },
     {
-     "t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
-     "u": "https://www.mk.co.kr/news/hot-issues/12244593",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
+     "t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
     }
    ],
    "mark": "down",
    "d": -1,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "에이티즈",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "신동엽, '재산 400~500억설'에 입 열었다..\"대대로 잘 살았다\" (짠한형)",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/28/GM2TIZDEGY2DAMJZMU3GGOLFGE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
+    },
+    {
+     "t": "“전세기가 더 싸다” 에이티즈 우영, 돈 많이 벌어서 타는 줄 알았는데…반전 이유",
+     "u": "https://www.sportsseoul.com/news/read/1659240",
+     "s": "스포츠서울",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGws1dzb8YGDLjpyqzY7v7LNJ7a7_CSc5fNk9GUBZFJNCoL8JzNKr_y96Gsn4"
+    },
+    {
+     "t": "에이티즈 우영, 신동엽 삼킨 '불후' 성대모사…대폭소",
+     "u": "https://www.news1.kr/entertain/broadcast-tv/6400803",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjoYDv_YKOSTWYY6mEXeJdjJddBGaPDa7j1Yu0PbZ6Npd6S0hsfLJV9jyGT7c"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -27949,7 +28102,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -27977,7 +28130,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -27985,7 +28138,7 @@
   },
   {
    "kw": "소비",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "대구시, 소비진작 대책 강화…내년 예산 두배로 늘린다",
@@ -28007,67 +28160,11 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
    ]
-  },
-  {
-   "kw": "다산정약용함",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "최신예 이지스구축함 '다산정약용함' 해군 취역식 열려",
-     "u": "https://bs.nocutnews.co.kr/news/6627955",
-     "s": "부산노컷",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR183V403VUQWfD0EeRUdoMb857KTIZpgU1OcApaf683t6aYpiWCxLLnDYwuiM"
-    },
-    {
-     "t": "'다산정약용함' 취역…최신예 이지스구축함 2번함 해군 전력 편입",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855869",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY-9LeqMSlpmaekAf06BEXqvJepKIz9K7BtX-tS_mBij9t2WT85hVpS49L6NE"
-    },
-    {
-     "t": "최신예 이지스구축함 ‘다산정약용함’ 취역…해양기반 한국형 3축체계 강화",
-     "u": "https://www.segye.com/newsView/20261228508332",
-     "s": "세계일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBJnCefzPUsHGX_n5eJQ35LzQwuOeiwBO6-UYNUYCBBl7Cwq0fdd22bqtfJl8"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "박홍근",
-   "traffic": "",
-   "news": [
-    {
-     "t": "박홍근 \"조희대 탄핵 타이밍 아쉬워…與갈등, 주도권 문제도\"",
-     "u": "https://www.yna.co.kr/view/AKR20261228119400002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvcJRR0Ng_NK8vujJTlgNIMwwR1mxdjk2hNwor-0cnKckbGnkWE8O6sjyD_rc"
-    },
-    {
-     "t": "박홍근 기획처 장관 “대법원장 탄핵소추 타이밍 판단 아쉬워”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749731",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwA5WxW_K24cse6AqppLPz-Z_FszCuvuwI-e1ykebSz_GAW6zeZ4gbpvOOnvU"
-    },
-    {
-     "t": "박균택 의원 \"위헌·위법 반복한 조희대 탄핵소추 불가피\"…연휴기간 분주한 행보",
-     "u": "https://news.tf.co.kr/read/national/2405790.htm",
-     "s": "더팩트",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzvE3GrgTbBWoVZRNKi_V0YYMnQrstLLI5u1OWqOFAd4d0eVMihUtLCpxE16g"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "정치",
-   "sec2": []
   }
  ]
 }
