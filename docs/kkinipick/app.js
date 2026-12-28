@@ -90,7 +90,7 @@ async function load() {
     byId[o.id] = o; return o;
   }) }));
   VOCAB = Object.keys(count).sort((a, b) => count[b] - count[a]);
-  fixNames(); DISH.forEach(d => { DMAP[d.name] = coreOf(d); dropOff(d, DMAP[d.name]); });
+  fixNames(); DISH.forEach(d => { DMAP[d.name] = coreOf(d); dropOff(d, DMAP[d.name]); addMain(d); });
   groupDishes();
   DISH.forEach(d => d.pop = Math.max(...d.rs.map(r => r.views)));
 }
@@ -129,6 +129,50 @@ function coreOf(d) {
   const re = /파스타|스파게티|까르보나라|알리오/.test(name) ? PASTA : /냉면|국수|칼국수|쫄면|우동|소바|라면|라멘|짜장면|탄탄면|우육면|울면|비빔면|콩국수|짬뽕$/.test(name) ? NOODLE : null;
   if (re && !core.some(x => re.test(x.label))) core.push({ label: top.find(c => re.test(c)) || (re === PASTA ? '파스타면' : '면'), ok: n => re.test(n) });
   return core;
+}
+
+// 12/28 사장님 "간장게장인데 필수 재료에 게가 없다": 영상 설명란에 양념만 적혀 주재료가 빠지거나 '선택'으로 온 것.
+// [요리 이름, 보여줄 이름, 재료 이름] — 이름에 주재료가 있는 요리는 그 재료를 반드시 필수로 넣는다
+const MAINS = [
+  [/게장|꽃게/, '꽃게', /^(?!.*(육수|액|젓|맛살)).*(꽃게|^게$|암게|숫게|돌게|양념게)/],
+  [/새우(?!젓)|대하|깐쇼|감바스/, '새우', /^(?!.*(젓|가루|액)).*(새우|대하)/], [/오징어/, '오징어', /오징어(?!젓)/], [/낙지|낙곱새/, '낙지', /낙지/],
+  [/주꾸미|쭈꾸미/, '주꾸미', /주꾸미|쭈꾸미/], [/문어/, '문어', /문어/], [/전복/, '전복', /전복/], [/장어/, '장어', /장어(?!소스)/],
+  [/연어/, '연어', /연어/], [/고등어/, '고등어', /고등어/], [/갈치/, '갈치', /갈치(?!속젓|액)/], [/^조기|굴비/, '조기', /^조기|굴비/],
+  [/아귀/, '아귀', /아귀|아구/], [/^대구(탕|지리|매운탕|전|조림)/, '대구', /대구(?!.*육수)/], [/코다리/, '코다리', /코다리|명태/],
+  [/황태/, '황태', /황태|북어|먹태/], [/명태/, '명태', /명태|코다리/], [/동태/, '동태', /명태|동태/], [/꼬막/, '꼬막', /꼬막/], [/바지락/, '바지락', /바지락/],
+  [/홍합/, '홍합', /홍합/], [/조개/, '조개', /조개(?!.*다시)|바지락|홍합|가리비|모시|백합/], [/^(생)?굴(국|밥|전|무침|짬뽕)|매생이굴/, '굴', /^(생|석화|봉지)?굴$|^석화|생굴/],
+  [/닭|찜닭|라조기|^백숙|삼계탕/, '닭', /^(?!.*(육수|스톡|파우더|다시)).*(닭|치킨|영계)/], [/오리(?!올리오)/, '오리', /^(?!.*(리고|엔탈)).*오리/],
+  [/소고기|쇠고기|한우/, '소고기', /^(?!.*(다시|육수)).*(소고기|쇠고기|한우|우삼겹|차돌|양지|사태|국거리|우둔|홍두깨|채끝|등심|안심|부채살|목심|갈비)/],
+  [/돼지/, '돼지고기', /^(?!.*육수).*(돼지|삼겹|목살|앞다리|뒷다리|갈비|껍데기|안심|등심)/],
+  [/떡갈비/, '다진 고기', /고기|갈비|민찌|패티/], [/^(?!.*(닭|떡)).*갈비/, '갈비', /갈비|LA/], [/곱창|막창/, '곱창', /곱창|막창|대창/], [/족발/, '족발', /족/],
+  [/두부/, '두부', /두부/], [/계란|달걀/, '계란', /계란|달걀|노른자/], [/콩나물/, '콩나물', /콩나물/], [/버섯/, '버섯', /버섯/],
+  [/어묵/, '어묵', /어묵|오뎅/], [/스팸/, '스팸', /스팸|^햄/], [/햄(?!버거)/, '햄', /햄|스팸|소시지|소세지|비엔나/], [/만두/, '만두', /만두/],
+  [/치즈/, '치즈', /치즈/], [/참치/, '참치', /참치(?!액|진국|소스)/], [/멸치(주먹밥|볶음|김밥)/, '멸치', /멸치(?!액|육수|다시|가루)/],
+  [/김치(찌개|찜|볶음|전|국|만두|말이|덮밥|우동|비빔|죽)|(햄|고등어|참치|스팸)김치/, '김치', /^(?!.*(국물|양념|액)).*(김치|묵은지|신김치)/],
+  [/^배추김치|^김치$|^백김치/, '배추', /배추/], [/파김치/, '쪽파', /파/], [/갓김치/, '갓', /^(돌산)?갓/], [/총각김치/, '총각무', /총각|알타리/], [/열무김치/, '열무', /열무/],
+];
+function addMain(d) {
+  const name = d.name.replace(/ /g, '');
+  for (const [dish, label, re] of MAINS) {
+    if (!dish.test(name)) continue;
+    const is = c => re.test(c.replace(/ /g, ''));
+    // 주재료도 없고 제목에 요리 이름·주재료도 없는 영상은 잘못 섞인 것(문어숙회에 '비빔국수') → 뺀다
+    const keep = d.rs.filter(r => r.ing.some(x => is(x.c)) || r.title.replace(/ /g, '').includes(name) || r.title.includes(label) || dish.test(r.title.replace(/ /g, '')));
+    if (keep.length) {
+      if (PICK[d.name] && d.rs.some(r => !keep.includes(r) && PICK[d.name].startsWith(r.id + '/'))) delete PICK[d.name];
+      d.rs = keep;
+    }
+    for (const r of d.rs) {
+      let hit = r.ing.filter(x => is(x.c) && x.r && !x.b);
+      if (!hit.length) {
+        const opt = r.ing.find(x => is(x.c));
+        if (opt) { opt.r = 1; opt.b = 0; hit = [opt]; }
+        else { hit = [{ n: label, q: '영상 확인', c: label, r: 1, b: 0 }]; r.ing.unshift(hit[0]); }
+      }
+      // 냉장고에 '꽃게'가 있으면 레시피의 '암꽃게'도 있는 것
+      for (const x of hit) x.m = is;
+    }
+  }
 }
 
 // 이름 끝이 같은 요리는 한 묶음: 에그토스트·프렌치토스트 → 토스트
@@ -197,7 +241,7 @@ const ORDER = ['채소', '고기·해산물', '계란·두부·유제품', '밥�
 const groupOf = n => (GROUPS.find(([, r]) => r.test(n)) || ['밥·면·기타'])[0];
 
 /* ---------- 맞춰보기 ---------- */
-const have = x => (S.basic && x.b) || S.fridge.some(f => covers(f.n, x.c));
+const have = x => (S.basic && x.b) || S.fridge.some(f => covers(f.n, x.c) || (x.m && x.m(f.n)));
 const lack = r => (DMAP[r.dish] || []).filter(k => !S.fridge.some(f => k.ok(f.n)) && !r.ing.some(x => k.ok(x.c) && have(x))).map(k => k.label);
 const miss = r => [...new Set([...lack(r), ...r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c)])];
 const used = r => [...new Set(S.fridge.filter(f => r.ing.some(x => covers(f.n, x.c))).map(f => f.n))];
