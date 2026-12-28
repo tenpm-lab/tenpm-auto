@@ -4,7 +4,7 @@
   {
    "kw": "서울 이랜드 fc",
    "first": "00:02",
-   "last": "04:01",
+   "last": "04:16",
    "best": 1,
    "news": [
     {
@@ -292,7 +292,7 @@
   {
    "kw": "달 착륙",
    "first": "00:16",
-   "last": "04:01",
+   "last": "04:16",
    "best": 1,
    "news": [
     {
@@ -320,7 +320,7 @@
   {
    "kw": "카카오",
    "first": "00:16",
-   "last": "04:01",
+   "last": "04:16",
    "best": 2,
    "news": [
     {
@@ -350,7 +350,7 @@
   {
    "kw": "화사",
    "first": "00:16",
-   "last": "04:01",
+   "last": "04:16",
    "best": 3,
    "news": [
     {
@@ -378,7 +378,7 @@
   {
    "kw": "옥주현",
    "first": "00:46",
-   "last": "04:01",
+   "last": "04:16",
    "best": 1,
    "news": [
     {
@@ -406,7 +406,7 @@
   {
    "kw": "삼성",
    "first": "01:01",
-   "last": "04:01",
+   "last": "04:16",
    "best": 1,
    "news": [
     {
@@ -436,7 +436,7 @@
   {
    "kw": "롯데그룹",
    "first": "01:16",
-   "last": "04:01",
+   "last": "04:16",
    "best": 1,
    "news": [
     {
@@ -466,7 +466,7 @@
   {
    "kw": "에이티즈",
    "first": "01:16",
-   "last": "04:01",
+   "last": "04:16",
    "best": 7,
    "news": [
     {
@@ -494,7 +494,7 @@
   {
    "kw": "전라남도",
    "first": "01:46",
-   "last": "04:01",
+   "last": "04:16",
    "best": 1,
    "news": [
     {
@@ -17912,116 +17912,34 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
    }
   },
-  "화사": {
-   "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
-   "topic": "화사 30분 공연료 4억원설",
+  "전라남도": {
+   "why": "대한전문건설협회 전라남도회가 5년 연속으로 미래인재 육성에 힘을 보태며 꿈실현금을 기탁했대요.",
+   "topic": "전남전문건설협회 장학금 기탁",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "concert stage microphone"
+    "q": "donation scholarship check"
    },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228145411Oi7_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
-   "story": "가수가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요. 엔비디아의 주요 협력사인 대만 기가바이트의 송년회 초청으로 화제가 됐어요. 프로모터 측은 전혀 사실이 아니라고 반박했어요.",
+   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281634221653_0.jpg",
+   "imgs": "노컷뉴스",
+   "imgu": "https://www.nocutnews.co.kr/news/6628040",
+   "story": "대한전문건설협회 전라남도회가 전남교육꿈실현재단에 꿈실현금 1,000만 원을 기탁했어요. 이번 기탁은 5년 연속으로 미래인재 육성에 힘을 보탠 것이래요. 기탁식에는 강성진 회장과 서배실 수석부회장, 김대중 교육감이 참석해 나눔의 시간을 가졌어요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4076/4946114680_d1f08b637f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/71bd13a5-6afd-4b8d-9b00-8eaa29b8ebc6/thumb/?format=json",
-    "by": "Photo Cindy",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
-  },
-  "달 착륙": {
-   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
-   "topic": "달 착륙 영상 조작 의혹",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "moon landing footage"
-   },
-   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
-   "imgs": "주간경향",
-   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
-   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
-    "by": "USDAgov",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
-  },
-  "카카오": {
-   "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
-   "topic": "카카오클라우드 해킹 개인정보 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cloud server hacking"
-   },
-   "img": "https://img0.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227029200017",
-   "story": "카카오클라우드가 뚫리면서 개인정보가 유출됐대요. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 접근했어요. 비밀번호 일부가 해독되고 인증정보까지 유출됐대요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3xsnNHR8Ixdxr43mnDXgs1FVowOAqCoHVLf1gAj-PuWWXbFg5zW5hsDu4078"
-  },
-  "옥주현": {
-   "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
-   "topic": "핑클 설특집 완전체 컴백",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "girl group concert"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GRQTKZRUMYYDCMZVG4ZTSMDEG4.png?auth=b9d69de6c3c1b663bab105f29fa4e9d6882d25def7caf52005efe9c66ce4ebe9&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
-   "story": "핑클이 22년 만에 완전체로 KBS 설 특집 '나우핑클'에 출연한대요. 이효리, 옥주현, 이진, 성유리 멤버들이 나란히 열혈 홍보에 나섰어요. 내년 2월 7일 컴백쇼가 공개될 예정이에요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3609/3472005894_117b4175b0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d68af4c1-c42a-493b-bf0b-7a1700a944e8/thumb/?format=json",
-    "by": "UNC - CFC - USFK",
+    "u": "https://live.staticflickr.com/5249/5278464181_a474f4f5a7_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d7efb723-8959-4f11-be1f-d2159b2182a0/thumb/?format=json",
+    "by": "Kheel Center, Cornell University Library",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35352823@N06/3472005894"
+    "src": "https://www.flickr.com/photos/38445726@N04/5278464181"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE"
   },
   "에이티즈": {
    "why": "에이티즈 우영이 전세기를 타는 반전 이유를 밝혔대요.",
@@ -18052,34 +17970,89 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT72hRRJ_oExd8DFM595KG1r3Ft6mZop2OEB3QEwB7NywJe6BhWQv3XP6lNfbY"
   },
-  "전라남도": {
-   "why": "대한전문건설협회 전라남도회가 5년 연속으로 미래인재 육성에 힘을 보태며 꿈실현금을 기탁했대요.",
-   "topic": "전남전문건설협회 장학금 기탁",
+  "카카오": {
+   "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
+   "topic": "카카오클라우드 해킹 개인정보 유출",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [],
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "donation scholarship check"
+    "q": "cloud server hacking"
    },
-   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281634221653_0.jpg",
-   "imgs": "노컷뉴스",
-   "imgu": "https://www.nocutnews.co.kr/news/6628040",
-   "story": "대한전문건설협회 전라남도회가 전남교육꿈실현재단에 꿈실현금 1,000만 원을 기탁했어요. 이번 기탁은 5년 연속으로 미래인재 육성에 힘을 보탠 것이래요. 기탁식에는 강성진 회장과 서배실 수석부회장, 김대중 교육감이 참석해 나눔의 시간을 가졌어요.",
+   "img": "https://img0.yna.co.kr/photo/cms/2022/06/02/05/PCM20220602000005990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227029200017",
+   "story": "카카오클라우드가 뚫리면서 개인정보가 유출됐대요. 외부 공격자가 관리자 계정을 탈취해 내부 시스템에 접근했어요. 비밀번호 일부가 해독되고 인증정보까지 유출됐대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3xsnNHR8Ixdxr43mnDXgs1FVowOAqCoHVLf1gAj-PuWWXbFg5zW5hsDu4078"
+  },
+  "삼성": {
+   "why": "SK하이닉스가 3D 적층 디램을 넥스트 HBM으로 낙점하며 삼성과 정면 승부를 벌이게 됐대요.",
+   "topic": "삼성 SK하이닉스 HBM4E 경쟁",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "computer memory chip"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46864990.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612285925i",
+   "story": "SK하이닉스가 3D 적층 디램을 차세대 HBM으로 낙점하면서 삼성과 정면 승부를 벌이게 됐대요. 7세대 AI메모리 HBM4E 패권 경쟁이 본격화된 모습이에요. 빅테크 고객들의 요구가 커지는 가운데 양사의 향후 행보가 주목돼요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5249/5278464181_a474f4f5a7_b.jpg",
-    "s": "https://api.openverse.org/v1/images/d7efb723-8959-4f11-be1f-d2159b2182a0/thumb/?format=json",
-    "by": "Kheel Center, Cornell University Library",
+    "u": "https://live.staticflickr.com/7594/28799579322_f9e3ce8511_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b52e7dfb-5b36-417b-8387-f8d7fd8c07e3/thumb/?format=json",
+    "by": "jurvetson",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/38445726@N04/5278464181"
+    "src": "https://www.flickr.com/photos/44124348109@N01/28799579322"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+  },
+  "화사": {
+   "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
+   "topic": "화사 30분 공연료 4억원설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "concert stage microphone"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228145411Oi7_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7",
+   "story": "가수가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요. 엔비디아의 주요 협력사인 대만 기가바이트의 송년회 초청으로 화제가 됐어요. 프로모터 측은 전혀 사실이 아니라고 반박했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4076/4946114680_d1f08b637f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/71bd13a5-6afd-4b8d-9b00-8eaa29b8ebc6/thumb/?format=json",
+    "by": "Photo Cindy",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
   },
   "롯데그룹": {
    "why": "롯데그룹 계열사들이 김장과 채용박람회 등 맞춤형 사회공헌 활동을 진행했대요.",
@@ -18112,36 +18085,63 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFLucrLtH-gK2q5HMj_KiETi7XUz1EHkYHNhSc-T3fHue5nuJtHAxzpYDW-6k"
   },
-  "삼성": {
-   "why": "SK하이닉스가 3D 적층 디램을 넥스트 HBM으로 낙점하며 삼성과 정면 승부를 벌이게 됐대요.",
-   "topic": "삼성 SK하이닉스 HBM4E 경쟁",
+  "옥주현": {
+   "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
+   "topic": "핑클 설특집 완전체 컴백",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
+   "sec": "연예",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "computer memory chip"
+    "q": "girl group concert"
    },
-   "img": "https://img.hankyung.com/photo/202612/01.46864990.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612285925i",
-   "story": "SK하이닉스가 3D 적층 디램을 차세대 HBM으로 낙점하면서 삼성과 정면 승부를 벌이게 됐대요. 7세대 AI메모리 HBM4E 패권 경쟁이 본격화된 모습이에요. 빅테크 고객들의 요구가 커지는 가운데 양사의 향후 행보가 주목돼요.",
+   "img": "https://biz.chosun.com/resizer/v2/GRQTKZRUMYYDCMZVG4ZTSMDEG4.png?auth=b9d69de6c3c1b663bab105f29fa4e9d6882d25def7caf52005efe9c66ce4ebe9&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
+   "story": "핑클이 22년 만에 완전체로 KBS 설 특집 '나우핑클'에 출연한대요. 이효리, 옥주현, 이진, 성유리 멤버들이 나란히 열혈 홍보에 나섰어요. 내년 2월 7일 컴백쇼가 공개될 예정이에요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/7594/28799579322_f9e3ce8511_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b52e7dfb-5b36-417b-8387-f8d7fd8c07e3/thumb/?format=json",
-    "by": "jurvetson",
+    "u": "https://live.staticflickr.com/3609/3472005894_117b4175b0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d68af4c1-c42a-493b-bf0b-7a1700a944e8/thumb/?format=json",
+    "by": "UNC - CFC - USFK",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/28799579322"
+    "src": "https://www.flickr.com/photos/35352823@N06/3472005894"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
+  },
+  "달 착륙": {
+   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
+   "topic": "달 착륙 영상 조작 의혹",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "moon landing footage"
+   },
+   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
+   "imgs": "주간경향",
+   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
+   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
+    "by": "USDAgov",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
   }
  },
  "recent": [
@@ -18435,32 +18435,6 @@
    ],
    "at": "2026-12-26 05:01",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "너의 그라운드",
-   "news": [
-    {
-     "t": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=855097",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNh57AzNBPd3fR_vByX0bxpxEsNLXik9mDEWWRUi7iiwfxX11WVrOtWsx357o"
-    },
-    {
-     "t": "정수민, 공명 재기 서사에 힘 더한다..'너의 그라운드' OST 참여",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/HAYWCMRUGMZWCYRRGU2WIMZRGE/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdBh8PbHaEKfhW0d9HYQCuRS0OXmuNykIyzw1vG6jPXe8tdJ9iNXOxwpqt44E"
-    },
-    {
-     "t": "'미스터 션샤인' 도미가 얄미운 내야수?!…고우림, '너의 그라운드' 합류",
-     "u": "https://www.etnews.com/20261224000188",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDVwqpbIKPAzjRn7zbh2i6kCMDajfGEF7kwCt5TOsrjK63SFyPfoQbG8JYtHA"
-    }
-   ],
-   "at": "2026-12-26 04:02",
-   "sec": "연예",
    "sec2": []
   },
   {
@@ -27594,7 +27568,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQplWCBasuFVmf4T2_fgp5gMfMl8FV7dAHhGfEa2a53Vg4E8ajYu8uIZpfiJXg"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27648,7 +27622,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdNGU-JL4xE-PvmrPtOKXt880mwerTmnlTDHooKlQr4X1YyMtNinPqrnqRkHc"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "IT",
    "sec2": []
   },
@@ -27674,7 +27648,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRqsRLSpQ383mOvBVSBEs7w9zoKDf2h9AAo8iGyvp-Nc1MIX5LWpce_7Wxdd0"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -27702,7 +27676,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27728,7 +27702,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU1OaXA1_igXD8DoK38tG5tHmXqDwv6wAcYQnhwvQf5NnEkIKNByyXFyNmwY"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27754,7 +27728,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZgZNOx-19-vOF7pwbcy3wF-gvzoK8D84u2Qp3bO1NchZBYmdSac_5Xl_ee-0"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -27782,7 +27756,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTg34qRgYiBaX7R55lkZL1qQTTRR7lB7Y94UWmPaA7YWbMyUSvYzoGWTTBl84"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -27810,7 +27784,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTyucqCvi1qp-FkuJhMI7TBgwogN-P792lf9U7kB1cNbR4co9OshOsDju8HOQ"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "연예",
    "sec2": []
   },
@@ -27836,13 +27810,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWOFk8Hg1i9yKGHg5OzzBQMa2ZSavoM3V9pmwkGRzLmmR0R73wNxFEgX_jg5M"
     }
    ],
-   "at": "2026-12-29 04:01",
+   "at": "2026-12-29 04:16",
    "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 04:01",
+ "updated": "2026-12-29 04:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
