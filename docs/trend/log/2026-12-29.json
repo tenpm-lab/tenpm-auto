@@ -95,6 +95,25 @@
 ]
 },
 {
+"kw": "삼성",
+"best": 1,
+"first": "01:01",
+"last": "07:01",
+"sec": "IT",
+"why": "SK하이닉스가 차세대 HBM4E 양산을 시작하며 삼성과 AI 메모리 패권 경쟁에 나섰대요.",
+"ev": "",
+"topic": "SK하이닉스 HBM4E 양산 개시",
+"story": "",
+"news": [
+{
+"t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+"u": "https://www.hankyung.com/article/202612285925i",
+"s": "한국경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+}
+]
+},
+{
 "kw": "롯데그룹",
 "best": 1,
 "first": "01:16",
@@ -191,7 +210,7 @@
 "kw": "자동차",
 "best": 1,
 "first": "06:46",
-"last": "07:31",
+"last": "07:47",
 "sec": "경제",
 "why": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요.",
 "ev": "",
@@ -222,7 +241,7 @@
 "kw": "반도체",
 "best": 1,
 "first": "07:30",
-"last": "07:31",
+"last": "07:47",
 "sec": "경제",
 "why": "미국의 쿠바 공습과 반도체 규제 여파로 뉴욕증시가 일제히 하락했대요.",
 "ev": "",
@@ -230,10 +249,10 @@
 "story": "미국의 쿠바 공습과 반도체 규제 여파로 뉴욕증시가 일제히 하락했대요. 미·중 반도체 수출 통제 강화법과 쿠바 공습 등이 기술주 약세를 이끌었어요. 이번 하락세가 새해 증시에 어떤 영향을 줄지 주목돼요.",
 "news": [
 {
-"t": "뉴욕증시, 美쿠바 공습-반도체 규제 여파에 일제히 하락",
-"u": "https://www.donga.com/news/Inter/article/all/20261229/135280785/1",
-"s": "동아일보",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrzYq4sNPEBso_qAt_9WfQ-lQVcrUPb9hQbA0UhHvpVIuF0IAgnDTsIRAMLhk"
+"t": "中 반도체 규제·쿠바 공습에 뉴욕증시 ↓…AI 투자 불안 확산[월스트리트in]",
+"u": "https://www.edaily.co.kr/News/Read?newsId=02184486645683440&mediaCodeNo=257",
+"s": "이데일리",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx73HIB5yHvetT2C9t_O1NI2Znnn2NTyxfkCZfXZmfPR3YQfZ9bR6paJRPr6c"
 }
 ]
 },
@@ -316,7 +335,7 @@
 "kw": "kbo 리그",
 "best": 2,
 "first": "07:30",
-"last": "07:31",
+"last": "07:47",
 "sec": "스포츠",
 "why": "CJ ENM이 KBO리그 유무선 중계권을 2031년까지 5년 연장했대요.",
 "ev": "",
@@ -334,6 +353,37 @@
 "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451525",
 "s": "연합인포맥스",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB8sAHltU8e2eXxT7I5CK3r-ic162ERuEIxvDzRNVWInYqqnbZC-aI5n1UnNQ"
+}
+]
+},
+{
+"kw": "연차",
+"best": 2,
+"first": "07:47",
+"last": "07:47",
+"sec": "생활",
+"why": "연차를 활용해 길게 쉴 수 있는 연말연시 휴가법이 소개됐대요.",
+"ev": "",
+"topic": "연차 쓰고 열흘 쉬는 법",
+"story": "올해 직장인들의 연차 소진율이 82.3%로 상승했어요. 하지만 5일 이상 길게 휴가를 쓴 근로자 비율은 낮아졌고, 여행보다 휴식을 선호하는 경향을 보였어요. 연차를 마음대로 쓰지 못한다는 응답도 31.1%로 나타났어요.",
+"news": [
+{
+"t": "국민 10명 중 7명 문화예술행사 관람‥소득별 격차는 더 커져",
+"u": "https://imnews.imbc.com/news/2026/econo/article/10003540_36932.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeaBx3slUTYnwSU2sUngzZJApXrC93c8eTAGDk4BFf_pJaguInjd1N25pJ8G0"
+},
+{
+"t": "올해 문화예술 관람률은? 영화·공연↑ 미술·클래식↓",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8749354",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqmFMlj9ffw2JtSwmSsRGRM3qBaGx76HyCD5HdTEA-8uiyHeDYpRRblz9ileg"
+},
+{
+"t": "국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대",
+"u": "https://go.seoul.co.kr/news/prnewsView.php?id=464248",
+"s": "서울Pn",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
 }
 ]
 },
@@ -403,7 +453,7 @@
 "kw": "한화오션",
 "best": 3,
 "first": "07:30",
-"last": "07:31",
+"last": "07:47",
 "sec": "IT",
 "why": "다쏘시스템과 한화오션이 조선 특화 AI 기술을 공동 개발한다고 해요.",
 "ev": "",
@@ -465,7 +515,7 @@
 "kw": "아파트",
 "best": 4,
 "first": "07:30",
-"last": "07:31",
+"last": "07:47",
 "sec": "경제",
 "why": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요.",
 "ev": "",
@@ -473,22 +523,22 @@
 "story": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요. 국가건축정책위원회가 대단지 아파트와 다세대·다가구 사이의 중층·중밀 주택을 모색했어요. 저층주거지 대안개발을 위한 토론회를 열어 실현 방안을 논의했어요.",
 "news": [
 {
-"t": "아파트와 빌라 사이 대안은…‘도심블록형 기본주택’ 토론회",
-"u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01866326645683440",
-"s": "마켓인",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kL5RUH_SPvEm30iNgDhXHtg_Bkp-EpfkuvU7IuRVeYqQr-ZJMTkbosIDGgc"
+"t": "독일 레버쿠젠서 4층 아파트 붕괴…1명 사망·10여명 실종",
+"u": "https://www.yna.co.kr/view/AKR20261228151700098",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGf1t-QhYn_j6akcPiJd--zTM5ErEKpaUgvSaCj0fSFK3-2PNgrsCjNjodkIg"
 },
 {
-"t": "초고층 아파트도·빌라도 아닌 ‘중간집’… 도심블록형 기본주택 공론화",
-"u": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/MRXFEZMPXNC7BFNPEBYNPIV4RI/",
-"s": "Chosunbiz",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRV1GAoIBKmTv4OteKnnUyhsF_X2VXLUWA_di1DHstaxSjeA5Hc8GQi4FrGRU"
+"t": "독일 4층 아파트 붕괴‥2명 사망·10여 명 실종",
+"u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003779_37012.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOQ40ZahY4AOmy7KUtkgu7kL1tO-8DuYVkhIO4c9WlZOgUdQoBAFwwVS8B5-4"
 },
 {
-"t": "아파트·빌라 사이 '중간주택' 모색…국건위, 도심 블록형 개발 논의",
-"u": "https://www.fnnews.com/news/202612281613268943",
-"s": "파이낸셜뉴스",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5xcRifaRtCc1ANK4DvHWuN4Mb8__shMkRXAmN4UBZ_T8OdTp8Dm8T26HN4qo"
+"t": "독일서 4층 아파트 붕괴…6명 사상·10여 명 매몰",
+"u": "https://www.yonhapnewstv.co.kr/news/MYH20261229054216dJI",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbG02hnDo34SPfT44kAkoXAGlUuTa2V_l1CgGc27HBv8A0MPwEHfoao29zPeM"
 }
 ]
 },
@@ -540,7 +590,7 @@
 "kw": "축구 선수",
 "best": 6,
 "first": "07:30",
-"last": "07:31",
+"last": "07:47",
 "sec": "스포츠",
 "why": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요.",
 "ev": "",
@@ -627,7 +677,7 @@
 "kw": "카리나",
 "best": 7,
 "first": "07:30",
-"last": "07:31",
+"last": "07:47",
 "sec": "연예",
 "why": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요.",
 "ev": "",
@@ -641,16 +691,16 @@
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWlZhfWrMOuZ26Ca2sHGPqvqw8FbdbGvXK1zuH6vAbF6sDOUoALXuxasJxSq4"
 },
 {
+"t": "카리나 2위·로제 8위...세계서 '가장 아름다운 얼굴' 1위는?",
+"u": "https://www.mt.co.kr/entertainment/2026/12/29/2026122906404118246",
+"s": "머니투데이",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyhicXXsaYh4ure0cwqQvFLLqWahsytLEuRW4GXB7bQ1ZMS2aQcnhooKPtCao"
+},
+{
 "t": "에스파 카리나, '세계에서 가장 아름다운 얼굴' 2위…장원영·쯔위는 몇 위?",
 "u": "https://www.ajunews.com/view/20261229064141237",
 "s": "아주경제",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0BItN9DU_GcnSv4OayWEPz0faDEAFqB-XBkE-ZYCeHCq7Hst-NCwqL7NNxws"
-},
-{
-"t": "카리나, 세계 미모 2위…지난해 1위 로제는 8위",
-"u": "https://sports.donga.com/ent/article/all/20261228/135279896/1",
-"s": "스포츠동아",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQusO7mdE3spqS4c9fIzc4zilWTTrJw4iRQz72Jnyga8koP9_qGCcAD-P_A-ys"
 }
 ]
 },
