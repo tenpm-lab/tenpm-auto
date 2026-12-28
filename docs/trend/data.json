@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "dokssal-challenge",
@@ -11875,7 +11875,8 @@
    "seen": "2026-12-12",
    "added": "2026-12-12",
    "auto": 1,
-   "first": "2025-02-17"
+   "first": "2025-02-17",
+   "fc": "2026-12-29"
   },
   {
    "id": "a7121bf43",
@@ -11897,7 +11898,8 @@
    "seen": "2026-12-12",
    "added": "2026-12-12",
    "auto": 1,
-   "first": ""
+   "first": "",
+   "fc": "2026-12-29"
   },
   {
    "id": "a009ec857",
@@ -11919,7 +11921,8 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "first": ""
+   "first": "",
+   "fc": "2026-12-29"
   },
   {
    "id": "a025b9acd",
@@ -11941,7 +11944,8 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "first": ""
+   "first": "",
+   "fc": "2026-12-29"
   },
   {
    "id": "a1cafbde3",
@@ -11949,11 +11953,10 @@
    "cat": "먹거리",
    "status": "rising",
    "since": "2026년 11월",
-   "one": "투썸플레이스의 스초생 케이크 위에 크림을 얹은 신메뉴",
-   "why": "대표 인기 케이크를 풍성한 크림으로 재해석한 홀리데이 제품이라서래요",
-   "body": "투썸플레이스의 시그니처 케이크인 '스트로베리 초콜릿 생크림'을 재해석한 '크림탑 스초생'의 줄임말이에요. 초콜릿 시트와 생딸기 위에 부드러운 크림을 풍성하게 올려 연말 홈파티용으로 인기예요.",
+   "one": "투썸플레이스가 스초생을 재해석해 선보인 케이크",
+   "why": "투썸플레이스의 시그니처를 재해석한 홀리데이 신제품이라서래요",
+   "body": "투썸플레이스가 시그니처 케이크인 스초생을 재해석해 선보인 크림탑 스초생의 줄임말이에요. 올겨울 총 9종의 홀리데이 신제품 라인업 중 하나로 출시되었어요.",
    "org": "크(림탑) 초(콜릿) 생(크림)",
-   "example": "올해 크리스마스 케이크는 크초생으로 예약할까 봐",
    "src": [
     {
      "t": "고구마팜 · 오늘의 뉴스클리핑과 커머스 트렌드",
@@ -11964,7 +11967,8 @@
    "added": "2026-12-13",
    "auto": 1,
    "first": "2026-11-11",
-   "fresh": 1
+   "fresh": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a2fd8bb64",
@@ -11990,7 +11994,8 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "first": "2026-05-11"
+   "first": "2026-05-11",
+   "fc": "2026-12-29"
   },
   {
    "id": "a2badb72f",
@@ -12020,7 +12025,8 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "first": "2026-10-01"
+   "first": "2026-10-01",
+   "fc": "2026-12-29"
   },
   {
    "id": "a58a11311",
@@ -12042,7 +12048,8 @@
    "seen": "2026-12-13",
    "added": "2026-12-13",
    "auto": 1,
-   "first": "2020-01-03"
+   "first": "2020-01-03",
+   "fc": "2026-12-29"
   },
   {
    "id": "a72c85450",
@@ -12069,7 +12076,8 @@
    "added": "2026-12-13",
    "auto": 1,
    "first": "2026-12-13",
-   "fresh": 1
+   "fresh": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a58a2467d",
@@ -12077,11 +12085,10 @@
    "cat": "말",
    "status": "rising",
    "since": "2026년 12월",
-   "one": "악당 캐릭터의 반전 매력이나 서사를 상상하는 밈",
-   "why": "빌런 캐릭터의 숨겨진 사정을 붙여 노는 패러디가 유행했대요",
-   "body": "악역 캐릭터에게 엉뚱하거나 짠한 설정을 부여해보는 놀이예요. 사연이 있는 빌런이라는 유쾌한 반전으로 공감과 웃음을 자아내요.",
+   "one": "빌런 등장 장면에 현실적인 상황을 더하는 챌린지",
+   "why": "카리스마 넘쳐야 할 빌런의 하찮은 모습을 담아 인기래요",
+   "body": "영화 속 빌런의 등장 장면에 현실적인 상황을 더하는 챌린지예요. 카리스마가 있어야 할 빌런의 하찮은 모습을 보여주는 것이 핵심이에요. 해외 틱톡과 릴스를 중심으로 많은 인기를 얻고 있어요.",
    "org": "",
-   "example": "빌런인데 00이라면 솔직히 이해해 줘야 함",
    "src": [
     {
      "t": "트렌드어워드 · [Trend A Word #667] 빌런도 다 사정이 있다!",
@@ -12092,7 +12099,8 @@
    "added": "2026-12-13",
    "auto": 1,
    "word": 1,
-   "first": ""
+   "first": "",
+   "fc": "2026-12-29"
   },
   {
    "id": "a4ddc93b0",
@@ -12154,11 +12162,10 @@
    "cat": "말",
    "status": "rising",
    "since": "2026년 11월",
-   "one": "인물 간의 관계성과 서사를 위트 있게 표현한 밈",
-   "why": "특정 관계 구도를 패러디하고 과몰입하는 흐름으로 떴대요",
-   "body": "진영이라는 인물과 화자 사이의 독특한 케미를 담아내는 유행어예요. 둘 사이의 묘한 관계성에 과몰입하며 유쾌하게 소비되고 있어요.",
+   "one": "배우 박진영을 위해 만든 노래이자 챌린지 밈",
+   "why": "유튜브에서 공개된 중독성 있는 자작곡이 챌린지로 번졌대요",
+   "body": "유튜브 콘텐츠 '디바마을 퀸가비'에서 또또가 배우 박진영을 직접 만나 부른 자작곡이에요. 특유의 중독성으로 인해 네컷 사진이나 드라마 영상을 합치는 챌린지로 바이럴되고 있어요.",
    "org": "",
-   "example": "진영과 나… 도대체 무슨 사이인지 모르겠음",
    "src": [
     {
      "t": "트렌드어워드 · [Trend A Word #665] 진영과 나… 도대체 무슨 사이일까?",
@@ -12174,7 +12181,8 @@
    "auto": 1,
    "first": "2026-11-15",
    "fresh": 1,
-   "word": 1
+   "word": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a26016d8a",
@@ -12611,7 +12619,8 @@
    "seen": "2026-08-07",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-08-07"
+   "first": "2026-08-07",
+   "fc": "2026-12-29"
   },
   {
    "id": "a9513194d",
@@ -12619,11 +12628,10 @@
    "cat": "말",
    "status": "fading",
    "since": "2026년 8월",
-   "one": "업무 전후의 극단적 상태 변화를 담은 비교 밈",
-   "why": "출근 전후로 급격히 지치는 현실에 공감해서 떴대요",
-   "body": "일을 시작하기 전 초롱초롱한 모습과 끝난 후 녹초가 된 상태를 대비하는 비포애프터 릴스예요. 직장인과 학생들 사이에서 깊은 현실 공감을 얻고 있어요.",
+   "one": "일하기 전후의 기력 변화를 비교하는 비포애프터 밈",
+   "why": "일 시작 전과 후의 극명한 기력 차이에 공감해서 유행이 된 밈이래요",
+   "body": "일을 시작할 때의 초롱초롱한 모습과 끝난 직후 기력이 방전된 상태를 대비해서 보여주는 밈이에요. 공감성이 높아 일이 아닌 운동 등 다양한 분야에서도 활용할 수 있어요.",
    "org": "",
-   "example": "퇴근길 거울 보니까 완전 일하기전제모습이고요 밈 그 자체임",
    "src": [
     {
      "t": "트렌드어워드 · [Trend A Word #600] 일이 이렇게 무섭습니다",
@@ -12634,7 +12642,8 @@
    "added": "2026-12-14",
    "auto": 1,
    "first": "2026-08-06",
-   "word": 1
+   "word": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a8afe47d7",
@@ -12656,7 +12665,8 @@
    "seen": "2026-08-05",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-08-05"
+   "first": "2026-08-05",
+   "fc": "2026-12-29"
   },
   {
    "id": "a53d3b898",
@@ -12678,7 +12688,8 @@
    "seen": "2026-08-04",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-08-04"
+   "first": "2026-08-04",
+   "fc": "2026-12-29"
   },
   {
    "id": "a9054949f",
@@ -12701,7 +12712,8 @@
    "added": "2026-12-14",
    "auto": 1,
    "first": "2026-08-03",
-   "word": 1
+   "word": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a8e96cd66",
@@ -12723,7 +12735,8 @@
    "seen": "2026-07-30",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-07-30"
+   "first": "2026-07-30",
+   "fc": "2026-12-29"
   },
   {
    "id": "acf42895b",
@@ -12774,7 +12787,8 @@
    "added": "2026-12-14",
    "auto": 1,
    "first": "2026-07-24",
-   "word": 1
+   "word": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a059c2a82",
@@ -12797,7 +12811,8 @@
    "added": "2026-12-14",
    "auto": 1,
    "first": "2026-07-10",
-   "word": 1
+   "word": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a7a51ae5d",
@@ -12819,7 +12834,8 @@
    "seen": "2026-07-09",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-07-09"
+   "first": "2026-07-09",
+   "fc": "2026-12-29"
   },
   {
    "id": "a19ff1684",
@@ -13435,7 +13451,7 @@
      "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40MThkUjVMZGpnZnMyYVNyS2lHYzJRakF1cVI3cmszWkxLLThOZjF2NVdJY0tMelZlbndaamxPb3RBcVFlRUJ3eFJCcw?oc=5"
     }
    ],
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "added": "2026-12-14",
    "auto": 1,
    "first": "2026-03-17",
@@ -16015,7 +16031,8 @@
    "seen": "2026-11-29",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2023-03-02"
+   "first": "2023-03-02",
+   "fc": "2026-12-29"
   },
   {
    "id": "a1a051865",
@@ -16611,7 +16628,8 @@
    "seen": "2026-11-22",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2022-07-14"
+   "first": "2022-07-14",
+   "fc": "2026-12-29"
   },
   {
    "id": "ae0c81e21",
@@ -16870,11 +16888,10 @@
    "cat": "온라인",
    "status": "rising",
    "since": "2026년 11월",
-   "one": "사람이 트리처럼 분장하거나 장식하는 크리스마스 놀이",
-   "why": "연말 크리스마스 분위기를 내는 놀이로 주목받았대요",
-   "body": "크리스마스 시즌을 맞아 사람이 직접 트리 모양의 옷이나 장식 소품을 두르고 즐기는 연말 놀이예요. SNS상에서 재미있고 유쾌한 사진과 숏폼 영상으로 인증하며 인기를 끌고 있어요.",
+   "one": "춤추는 사람 영상을 모아 트리 모양으로 꾸민 숏폼",
+   "why": "크리스마스를 맞아 타임라인을 점령한 인기 숏폼이래요",
+   "body": "노래에 맞춰 춤추는 사람 영상을 복제해 트리 모양으로 모아서 꾸미는 숏폼 영상이에요. 영상 편집 프로그램으로 배경을 지우고 크리스마스 분위기가 나도록 효과를 더해 만들어요. 반려동물이나 캐릭터를 활용해 다양하게 제작하며 유행하고 있어요.",
    "org": "",
-   "example": "우리 이번 연말 파티 때 인간 트리 콘셉트로 사진 찍을래?",
    "src": [
     {
      "t": "트렌드어워드 · [Trend A Word #674] 아 크리스마스 하나도 기대 안 되네 (트리를 열심히 만들며)",
@@ -16892,7 +16909,8 @@
    "seen": "2026-12-13",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-11-27"
+   "first": "2026-11-27",
+   "fc": "2026-12-29"
   },
   {
    "id": "aa28ddde2",
@@ -17135,7 +17153,8 @@
    "added": "2026-12-14",
    "auto": 1,
    "first": "2026-11-16",
-   "fresh": 1
+   "fresh": 1,
+   "fc": "2026-12-29"
   },
   {
    "id": "a978b4ac7",
@@ -17143,11 +17162,10 @@
    "cat": "먹거리",
    "status": "rising",
    "since": "2026년 12월",
-   "one": "소포장된 여러 가지 차를 무작위로 골라 마시는 유행",
-   "why": "차 문화 유행 속 소포장 차 맛보기 콘텐츠가 인기래요",
-   "body": "다양한 맛의 미니 병차나 압차를 매일 무작위로 골라 우려 마시는 힐링 트렌드예요. SNS를 중심으로 하루 한 잔의 소소한 설렘을 주는 일상 콘텐츠로 퍼지고 있어요.",
+   "one": "소포장된 미니 병차를 매일 마시고 기록하는 챌린지",
+   "why": "하루에 하나씩 차를 마시며 평점을 공유한대요",
+   "body": "타오바오 등에서 구매한 미니 병차를 하루 하나씩 우려 마시는 트렌드예요. 30일 동안 다양한 차를 맛보고 평점을 공유하는 티 챌린지 형태로 즐겨요.",
    "org": "",
-   "example": "오늘 아침에는 랜덤 차 뽑아서 마셔봐야지",
    "src": [
     {
      "t": "고구마팜 · 올겨울 떠오르는 트렌드는? 타임라인을 채운 겨울 소재 15선",
@@ -17157,7 +17175,8 @@
    "seen": "2026-12-14",
    "added": "2026-12-14",
    "auto": 1,
-   "first": ""
+   "first": "",
+   "fc": "2026-12-29"
   },
   {
    "id": "a0a41c6fa",
@@ -17179,7 +17198,8 @@
    "seen": "2026-12-14",
    "added": "2026-12-14",
    "auto": 1,
-   "first": ""
+   "first": "",
+   "fc": "2026-12-29"
   },
   {
    "id": "a01ac0b02",
@@ -17202,10 +17222,11 @@
      "u": "https://youtu.be/8DrFTOEzphk"
     }
    ],
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "added": "2026-12-14",
    "auto": 1,
-   "first": "2026-12-14"
+   "first": "2026-12-14",
+   "fc": "2026-12-29"
   },
   {
    "id": "a1329c026",
@@ -19785,7 +19806,7 @@
      "u": "https://youtu.be/_F_0SgXwXso"
     }
    ],
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "added": "2026-12-17",
    "auto": 1,
    "first": "2026-12-08",
@@ -21708,7 +21729,7 @@
      "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XcW4teEE0cl9qNExxTGpUUDVydGFYZzgxbWpJVmU2SG9Kd0JucjZFcUtWaEJOWTN5TFlMaXVwMVdUbjI4Y1IyZjBjTlljZUppTjhzTHZR?oc=5"
     }
    ],
-   "seen": "2026-12-27",
+   "seen": "2026-12-29",
    "added": "2026-12-28",
    "auto": 1,
    "first": "2026-12-03",
@@ -21888,7 +21909,7 @@
      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTTZJTHNYNmFJaEFBWHhjdUZ1LTR6WHlYQzNqUTBxckVablZxRWFlYzQ2dV81NkkwZVdDTXB3ODZWNzFUMnYycE80TUYzYmd4SHVBeWxPNXJ0MFN6clZCQXE3ckJSRXpHSjdQTU9Wc011RE5jUEExU3lQazE5aHpueXo5MmY3S3VEQVlHbV9UTGFqLW_SAacBQVVfeXFMT0VMdm5RMjI4RHRyVDE2QW5sWXN1R1V3OEJPNjlGVzMyU3JOUlhJSHhseGZFVnViU3JyTjVJYkR5LW5laXVqb2ZGcFpBY3FEeWpHaTBSYTNmUTBjcmRCOTdrdU9sN1V2Si1MM1kzUlVFdzNDZjFmY1pWQ2Y4M2VmYy15MzJ0cHpJSmFBSmlXcUdkaERGUFJ4TjN2elRtUWxvUWpySTRpSmM?oc=5"
     }
    ],
-   "seen": "2026-12-28",
+   "seen": "2026-12-29",
    "added": "2026-12-28",
    "auto": 1,
    "first": "2026-12-28",
@@ -22000,6 +22021,69 @@
    ],
    "seen": "2026-12-28",
    "added": "2026-12-28"
+  },
+  {
+   "id": "aec25dcb2",
+   "name": "쪽파라면",
+   "cat": "먹거리",
+   "status": "rising",
+   "since": "2026년 12월",
+   "one": "통쪽파를 통째로 듬뿍 넣어 끓이는 라면 조리법",
+   "why": "크리에이터 먹방 영상에서 시작해 SNS로 퍼졌대요",
+   "body": "쪽파를 자르지 않고 통째로 넣어 시원하고 알싸한 풍미를 극대화하는 라면 레시피예요. 간단하면서도 색다른 비주얼로 SNS에서 인증샷과 따라 끓이기 유행이 이어지고 있어요.",
+   "org": "",
+   "example": "오늘 야식으로 통쪽파 사 와서 쪽파라면 끓여 먹자",
+   "src": [
+    {
+     "t": "유튜브·밈잘알 · 쪽파라면, 왜 파를 안 썰고 통째로 넣을까? #Shorts",
+     "u": "https://youtu.be/SbXSvqbQXh8"
+    },
+    {
+     "t": "이투데이 · 젼언니 '쪽파라면' 레시피 SNS서 확산",
+     "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TYXdDLU9xSV8xbnM3b1RYd0ZmMGZUWTNRcE5DRkZsWWw4Q00tYmpxcEIzeVB1VVhmWU1ZZk9QbjFUa3pYQnFMNFBST1FZaEd2WWY2eg?oc=5"
+    },
+    {
+     "t": "이투데이 · 젼언니 '쪽파라면' 레시피 SNS서 확",
+     "u": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VcG9fOGhuLUlGOFc2MjJhdks2ZWlkd2hKcWZ4RElhV0RlOFpRenBhVlpkTUJwRzhSQUpfZjVQT3hQNjRCSWV5dmRJZ2FWZHA1T0h4TUN3aTRNTWE2bVFaM3kyckRKV1Qw?oc=5"
+    }
+   ],
+   "seen": "2026-12-27",
+   "added": "2026-12-29",
+   "auto": 1,
+   "first": "2026-12-21",
+   "fc": "2026-12-29"
+  },
+  {
+   "id": "a5c9d1dd8",
+   "name": "허니버터칩 청양트러플맛",
+   "cat": "먹거리",
+   "status": "rising",
+   "since": "2026년 11월",
+   "one": "매콤한 청양고추와 트러플 풍미를 더한 감자칩",
+   "why": "출시 한 달 만에 200만 봉지가 팔리며 대란이 났대요",
+   "body": "달콤한 허니버터칩에 알싸한 청양고추 맛과 트러플 향미를 접목한 이색 스낵이에요. 편의점 재고 조회 앱을 켤 만큼 간식 마니아들 사이에서 뜨거운 반응을 얻었어요.",
+   "org": "",
+   "example": "집 앞 편의점에 허니버터칩 청양트러플맛 딱 두 봉지 남았대",
+   "src": [
+    {
+     "t": "https://www.diarypoint.com/ · 허니버터칩 청양트러플맛 한 달 200만 봉지…편의점 재고 앱 조회법",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvRHc1MU9GQUhaWXZ5SVI3WmxBakoyRk5jR0NEbURvelBtWGFfdlZKelByd19wWUV4Mm9UQ1F5SnhIU0szTkFkS0E5aHVlUTdCYlM2TjNndy1nYlRGdG1FOEtzeWZxNmF0N0Jz?oc=5"
+    },
+    {
+     "t": "스트레이트뉴스 · 해태, '허니버터칩 청양트러플맛' 출시 한 달 만에 200만 봉지 판매",
+     "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sbGg4Rmt1ckNIQlgwS2Q0UkptYnJETnJrdlp6ZjJWXzZsR2E2VFR4cEpqNnluWlhESDlDNFhYTDI4QVoyU29jS0R0NEszaXVTUWxOeV9Fd24wMnU2M1FIZDZ5UmJOSTYyaW9HWGtlN3N3WkHSAXdBVV95cUxQSmZ1SG5PTEJ4eVE0VFVNaWpaZWhieEx1aWQ3N0k5R2tlZ2xPOHFocXRVRVEzTldfc2NUTlQwVm1vRElBTk1JdkRiZkhyaWxYd05HV0haODFvc29XbHk1Q2RRY3dmMlpiZVE5cGlBZF9yY25fV3dGNA?oc=5"
+    },
+    {
+     "t": "서울경제 · “충격적으로 맛있다” vs “이게 허니버터칩?”…호불호 갈린 ‘허니버터칩 청양트러플맛’ [신상 언박싱]",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pcER4SDJFZ1c2cnZkWmNpd1lRQ3ZBd01ObkI1SFRDU0t3UFRVbkEwWXcyQ2NxZFFzQkphSTJIYlB3VXZvc1YxQUZ6dmZid1RTOXfSAVNBVV95cUxOZWdLQnkyN1NqZEx1bG9YWlZVMnNlRkc1aU9NWlM0NnY0SVk5ajloMVh4a2JJcWFSTjFIWFNkNkFReEtqZWJ3T0Fhc1NEaHpUQXNSOA?oc=5"
+    }
+   ],
+   "seen": "2026-12-28",
+   "added": "2026-12-29",
+   "auto": 1,
+   "first": "2026-11-26",
+   "fresh": 1,
+   "fc": "2026-12-29"
   }
  ]
 }
