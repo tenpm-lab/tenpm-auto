@@ -580,7 +580,7 @@
   {
    "kw": "자동차",
    "first": "06:46",
-   "last": "08:02",
+   "last": "08:17",
    "best": 1,
    "news": [
     {
@@ -608,7 +608,7 @@
   {
    "kw": "반도체",
    "first": "07:30",
-   "last": "08:02",
+   "last": "08:17",
    "best": 1,
    "news": [
     {
@@ -624,10 +624,10 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3cHggfU93OO2ruE0OpN3J9X1R1kdaA1tTCh6tlur2Vkf7ZUNN6nFt1S-412E"
     },
     {
-     "t": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261229064726TDS",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnWc3IjjL_6xbGfycDTTeWmUancHePlUugx_PudhZ4UAoO_raVYc0VRdpN_o"
+     "t": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261229010351072",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxXOzVaaxorWIGwAcoM9ePhM15fzMOAEiR7VwSn7GP6-kqgMJQ6Anj7OaiUYo"
     }
    ],
    "sec": "경제",
@@ -639,7 +639,7 @@
   {
    "kw": "kbo 리그",
    "first": "07:30",
-   "last": "08:02",
+   "last": "08:17",
    "best": 2,
    "news": [
     {
@@ -669,7 +669,7 @@
   {
    "kw": "한화오션",
    "first": "07:30",
-   "last": "08:02",
+   "last": "08:17",
    "best": 3,
    "news": [
     {
@@ -699,7 +699,7 @@
   {
    "kw": "아파트",
    "first": "07:30",
-   "last": "08:02",
+   "last": "08:17",
    "best": 4,
    "news": [
     {
@@ -787,7 +787,7 @@
   {
    "kw": "광주경찰청",
    "first": "07:47",
-   "last": "08:02",
+   "last": "08:17",
    "best": 1,
    "news": [
     {
@@ -815,7 +815,7 @@
   {
    "kw": "연차",
    "first": "07:47",
-   "last": "08:02",
+   "last": "08:17",
    "best": 2,
    "news": [
     {
@@ -839,38 +839,37 @@
    ],
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "항소",
+   "first": "08:17",
+   "last": "08:17",
+   "best": 8,
+   "news": [
+    {
+     "t": "공소청, '사드기밀 유출' 정의용·정경두 항소 포기…서주석만 항소",
+     "u": "https://www.news1.kr/society/court-prosecution/6400717",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ27a_l39WTJb8-I5mlV2fjy0eYWMACH55M_gcFih8Vb0oqnQPkExYSxAKjQ18"
+    },
+    {
+     "t": "[속보] 법관대표회의 임시회의 종료, 대법원장 탄핵 공동 입장 발표",
+     "u": "https://www.hankyung.com/article/2026122130037",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeYt9FB_amrW9-fLWKYmhP6dBJ_l7jHN-I3dzLNIKsIpCcZZUw0eKh9LzdBFU"
+    },
+    {
+     "t": "‘사드 기밀 유출’ 문 정부 안보라인, 선고유예·징역형 집유 선고",
+     "u": "https://www.koreadaily.com/article/20261220222045058",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJM2qr-1JL0RlSR0hidt54G4a6Y0UfFt9gQ3l0D7HKsJpaIUHcAdBc5iIxmTg"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "고려대": {
-   "why": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요.",
-   "topic": "고려대 장학기금 1억 기부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university donation ceremony"
-   },
-   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261223202104076760204ead079118023320059.jpg&nmt=12",
-   "imgs": "로이슈",
-   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612232020179541204ead0791_12",
-   "story": "김상빈·김홍빈 형제 부부가 모친을 기리며 고려대에 1억 원을 기부했대요. 고려대는 지난 22일 본관 총장실에서 기부식을 열고 장학기금을 전달받았어요. 이 기금은 경제학과 학생들을 위한 박해숙 장학기금으로 쓰일 예정이에요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/54686423850_bb792dcbdb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/68ee41cb-6017-4f74-b0d1-702fe966364d/thumb/?format=json",
-    "by": "exit78",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/28826830@N00/54686423850"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTubo47D25NSMRpY8WPDpgccNDpD3yYl8b2CIVG4MssreDuhJq73CAX6GNWKW8"
-  },
   "국가보안법 폐지": {
    "why": "범여권에서 안보 공백 우려에도 국가보안법 폐지를 추진하고 있대요.",
    "topic": "국가보안법 폐지 추진",
@@ -9530,28 +9529,6 @@
     "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
    }
   },
-  "항소": {
-   "why": "성추행 신고를 무마하려고 막말을 한 출연연 간부가 항소심에서도 벌금형을 선고받았대요.",
-   "topic": "성추행 신고 무마 시도 간부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korean courtroom"
-   },
-   "img": "https://img1.yna.co.kr/photo/cms/2024/02/26/12/PCM20240226000112990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261224153800063",
-   "story": "성추행 피해를 신고한 여직원에게 막말을 하고 신고를 무마하려 한 정부출연연구기관 전직 간부가 항소심에서도 벌금형을 선고받았대요. 법원은 이를 불리한 처우라고 재차 판단했어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvwXYuZbku4LIaTldhFaji49UUI4mFqZBYu-7Kpp3t5a-O8SXRJu-i85dKls"
-  },
   "육상 경기": {
    "why": "올림픽에 두 번 출전했던 남아공 육상 스타가 28세의 나이로 돌연 사망했대요.",
    "topic": "남아공 육상 스타 사망",
@@ -18175,6 +18152,90 @@
     "q": "computer memory chip"
    }
   },
+  "카리나": {
+   "why": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요.",
+   "topic": "카리나 세계 미모 2위",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "카리나"
+   },
+   "img": "https://img1.newsis.com/2026/11/14/NISI20261114_0021532627_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261228_0003926581",
+   "story": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요. 미국 TC 캔들러가 발표한 2026 세계에서 가장 아름다운 얼굴 100인에서 선정됐어요. 한국 가수와 배우 중 가장 높은 순위를 기록했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWlZhfWrMOuZ26Ca2sHGPqvqw8FbdbGvXK1zuH6vAbF6sDOUoALXuxasJxSq4",
+   "ft": 1
+  },
+  "축구 선수": {
+   "why": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요.",
+   "topic": "파주 사태 축구단 실태",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium match"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/28/.cache/512/20261228580404.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261228580403",
+   "story": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요. 파주프런티어FC 구단 이사회가 감사 처분에 대한 재심의를 요청했으나 기각됐어요. 임금 체불과 예산 삭감으로 파주와 김포의 리그 참가 여부가 불투명해졌어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQjLAfSJSoA2kr4OI-RB62u_ryr4k6wcow5t4NHe_9oldkpg3GV5I9jAgwEJg",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
+    "by": "pbkwee",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+   }
+  },
+  "아파트": {
+   "why": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요.",
+   "topic": "도심 블록형 기본주택 논의",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern apartment building"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122901003423700359121.jpg",
+   "imgs": "마켓인",
+   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01866326645683440",
+   "story": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요. 국가건축정책위원회가 대단지 아파트와 다세대·다가구 사이의 중층·중밀 주택을 모색했어요. 저층주거지 대안개발을 위한 토론회를 열어 실현 방안을 논의했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kL5RUH_SPvEm30iNgDhXHtg_Bkp-EpfkuvU7IuRVeYqQr-ZJMTkbosIDGgc",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Row_of_modern_apartment_buildings_at_the_Meuse_river_in_the_city_of_Li%C3%A8ge.jpg",
+    "s": "https://api.openverse.org/v1/images/15dbb617-6698-4489-8135-f7b53c6b67a8/thumb/?format=json",
+    "by": "Choinowski",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=152029600"
+   }
+  },
   "광주경찰청": {
    "why": "순경 합격자의 70%가 여성이라 치안 역량이 충분하다고 밝혔대요.",
    "topic": "광주경찰청 순경 여경 비율",
@@ -18203,88 +18264,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=98805980"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr6W8GvPk4hPGD4cx26l4b2oxyk4dBfG4NQwGG_Jm2IP0OnqsW4kOmw7H3FI0"
-  },
-  "자동차": {
-   "why": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요.",
-   "topic": "현대차그룹 미국 안전평가",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "crash test car"
-   },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228031400003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228031400003",
-   "story": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요. 미국 고속도로 안전보험협회의 2026년 연간 평가에서 18개 차종이 선정됐어요. 고강도 시험을 앞세워 글로벌 자동차 그룹 중 최다 기록을 세웠어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYywOIbRSd74M-iydiBjlPxlEOGINqxM6ZWFIeqHjNXmt2B6cWSmFxc_kK2ZI",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Crash_test_car_from_the_West_Germany_USA_zone_before_120278145.jpg",
-    "s": "https://api.openverse.org/v1/images/7c465400-02a4-4ca5-b418-395feb276ae6/thumb/?format=json",
-    "by": "Kalispera Dell",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=41219617"
-   }
-  },
-  "한화오션": {
-   "why": "다쏘시스템과 한화오션이 조선 특화 AI 기술을 공동 개발한다고 해요.",
-   "topic": "다쏘시스템 한화오션 AI 개발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "artificial intelligence technology"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/YT2VEAEJ7FFV7NUAOAJ5VXTD2U.jpg?auth=54cc9edb33ba4ad5d58840e43ed1fcbfd8f4d43ab6f255a2c53e663c20f8f7bc&width=1200&height=630&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/it-science/ict/2026/12/21/ME4TS4JXURBQVANZ24YN7FPNKA/",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5567/14696937320_c76e4b8646_b.jpg",
-    "s": "https://api.openverse.org/v1/images/341bb0af-7b2e-445e-ae2d-5a6bf6d809f1/thumb/?format=json",
-    "by": "theglobalpanorama",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/121483302@N02/14696937320"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWDzji6-90x00FjdQUUgN-a14M4UcCop-GjXK_Vr213kMsQJ9SVIjZSkGY1U",
-   "story": "25일 크리스마스에 한화오션 거제사업장에서 40대 원청 정규직 근로자가 작업 중 사망하는 사고가 발생했어요. 이 중대재해 발생으로 거제조선소는 일시 생산중단에 들어갔으며 29일 작업 재개 예정이에요. 이번 사고로 한화오션은 생산중단과 함께 압수수색 등 초비상 상황을 맞이했어요."
-  },
-  "카리나": {
-   "why": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요.",
-   "topic": "카리나 세계 미모 2위",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "카리나"
-   },
-   "img": "https://img1.newsis.com/2026/11/14/NISI20261114_0021532627_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261228_0003926581",
-   "story": "에스파 카리나가 세계에서 가장 아름다운 얼굴 2위에 올랐대요. 미국 TC 캔들러가 발표한 2026 세계에서 가장 아름다운 얼굴 100인에서 선정됐어요. 한국 가수와 배우 중 가장 높은 순위를 기록했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWlZhfWrMOuZ26Ca2sHGPqvqw8FbdbGvXK1zuH6vAbF6sDOUoALXuxasJxSq4",
-   "ft": 1
   },
   "연차": {
    "why": "연차를 활용해 길게 쉴 수 있는 연말연시 휴가법이 소개됐대요.",
@@ -18346,66 +18325,64 @@
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
    }
   },
-  "아파트": {
-   "why": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요.",
-   "topic": "도심 블록형 기본주택 논의",
+  "한화오션": {
+   "why": "다쏘시스템과 한화오션이 조선 특화 AI 기술을 공동 개발한다고 해요.",
+   "topic": "다쏘시스템 한화오션 AI 개발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "artificial intelligence technology"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/YT2VEAEJ7FFV7NUAOAJ5VXTD2U.jpg?auth=54cc9edb33ba4ad5d58840e43ed1fcbfd8f4d43ab6f255a2c53e663c20f8f7bc&width=1200&height=630&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/it-science/ict/2026/12/21/ME4TS4JXURBQVANZ24YN7FPNKA/",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5567/14696937320_c76e4b8646_b.jpg",
+    "s": "https://api.openverse.org/v1/images/341bb0af-7b2e-445e-ae2d-5a6bf6d809f1/thumb/?format=json",
+    "by": "theglobalpanorama",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/121483302@N02/14696937320"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmWDzji6-90x00FjdQUUgN-a14M4UcCop-GjXK_Vr213kMsQJ9SVIjZSkGY1U",
+   "story": "25일 크리스마스에 한화오션 거제사업장에서 40대 원청 정규직 근로자가 작업 중 사망하는 사고가 발생했어요. 이 중대재해 발생으로 거제조선소는 일시 생산중단에 들어갔으며 29일 작업 재개 예정이에요. 이번 사고로 한화오션은 생산중단과 함께 압수수색 등 초비상 상황을 맞이했어요."
+  },
+  "자동차": {
+   "why": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요.",
+   "topic": "현대차그룹 미국 안전평가",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "modern apartment building"
+    "q": "crash test car"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122901003423700359121.jpg",
-   "imgs": "마켓인",
-   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01866326645683440",
-   "story": "국건위가 아파트와 빌라 사이 대안으로 도심블록형 기본주택을 논의했대요. 국가건축정책위원회가 대단지 아파트와 다세대·다가구 사이의 중층·중밀 주택을 모색했어요. 저층주거지 대안개발을 위한 토론회를 열어 실현 방안을 논의했어요.",
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228031400003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228031400003",
+   "story": "현대차그룹이 미국 IIHS 충돌 안전평가에서 3년 연속 최다 수상했대요. 미국 고속도로 안전보험협회의 2026년 연간 평가에서 18개 차종이 선정됐어요. 고강도 시험을 앞세워 글로벌 자동차 그룹 중 최다 기록을 세웠어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_kL5RUH_SPvEm30iNgDhXHtg_Bkp-EpfkuvU7IuRVeYqQr-ZJMTkbosIDGgc",
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYywOIbRSd74M-iydiBjlPxlEOGINqxM6ZWFIeqHjNXmt2B6cWSmFxc_kK2ZI",
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Row_of_modern_apartment_buildings_at_the_Meuse_river_in_the_city_of_Li%C3%A8ge.jpg",
-    "s": "https://api.openverse.org/v1/images/15dbb617-6698-4489-8135-f7b53c6b67a8/thumb/?format=json",
-    "by": "Choinowski",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=152029600"
-   }
-  },
-  "축구 선수": {
-   "why": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요.",
-   "topic": "파주 사태 축구단 실태",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium match"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/28/.cache/512/20261228580404.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261228580403",
-   "story": "파주 사태로 프로 축구선수가 월급을 받지 못하는 현실이 드러났대요. 파주프런티어FC 구단 이사회가 감사 처분에 대한 재심의를 요청했으나 기각됐어요. 임금 체불과 예산 삭감으로 파주와 김포의 리그 참가 여부가 불투명해졌어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQjLAfSJSoA2kr4OI-RB62u_ryr4k6wcow5t4NHe_9oldkpg3GV5I9jAgwEJg",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8286/7794221892_2db05a6c93_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c9b7a366-843f-4d0f-a6e2-f19a0eb5c7d5/thumb/?format=json",
-    "by": "pbkwee",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Crash_test_car_from_the_West_Germany_USA_zone_before_120278145.jpg",
+    "s": "https://api.openverse.org/v1/images/7c465400-02a4-4ca5-b418-395feb276ae6/thumb/?format=json",
+    "by": "Kalispera Dell",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=41219617"
    }
   },
   "반도체": {
@@ -18439,6 +18416,28 @@
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/99279135@N05/13973770865"
    }
+  },
+  "항소": {
+   "why": "성추행 신고를 무마하려고 막말을 한 출연연 간부가 항소심에서도 벌금형을 선고받았대요.",
+   "topic": "성추행 신고 무마 시도 간부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korean courtroom"
+   },
+   "img": "https://img1.yna.co.kr/photo/cms/2024/02/26/12/PCM20240226000112990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261224153800063",
+   "story": "공소청이 문재인 정부 시절 사드 기밀을 유출한 혐의로 1심에서 선고유예 판결을 받은 정의용 전 국가안보실장과 정경두 전 국방부 장관에 대해 항소를 포기했어요. 서주석 전 국가안보실 1차장은 항소했다고 해요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvwXYuZbku4LIaTldhFaji49UUI4mFqZBYu-7Kpp3t5a-O8SXRJu-i85dKls"
   }
  },
  "recent": [
@@ -18709,60 +18708,6 @@
    "sec2": []
   },
   {
-   "kw": "재난지원금",
-   "news": [
-    {
-     "t": "일조량 부족…시설 재배 작물도 직격탄",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8747698",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMINHU5edhTbY4PzWRFALwN4qVx1d_HKJ24nJxwW8FR5mV2TgFleR77OQY_9A"
-    },
-    {
-     "t": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261224108251030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSle6qFB5IlToLlT-aSpe1FMBOnNmrYBauVkxraZP6nbfueGIkCc6_6Aqh9xRM"
-    },
-    {
-     "t": "이상기후 피해 경남 시금치·사과 농가, 재난지원금 받는다",
-     "u": "https://www.busan.com/view/busan/view.php?code=2026122510340179762",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_Cqk_yW5v2gWDE0-hNkN8ME2ykz9fEE9N8iMV9bF_-tuKEDdZdaA6rz1ZtZI"
-    }
-   ],
-   "at": "2026-12-26 08:16",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "뉴욕 대 샌안토니오",
-   "news": [
-    {
-     "t": "‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93-91 제압…파이널 리매치 설욕",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855222",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQBbwSAPvyapnHKrdi-UWs6fUr9Uw6CIkdgPoMwmMtMh7W2JvilhZIOossy-Z4"
-    },
-    {
-     "t": "NBA 소셜미디어 영상 조회수 1위 ‘외계인’ 웸바냐마",
-     "u": "https://www.chosun.com/sports/sports_general/2026/12/26/B4AYDMK3FFGFTJZCGTBNNMACLU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqWwLRGRIrlfpTisEdAPxzwhd7BX_49wztq1tqfuZTHA7v0WIigWfBingYaq0"
-    },
-    {
-     "t": "‘웸반야마 25점·16리바운드’ 샌안토니오, 브루클린에 94-90 역전승",
-     "u": "https://www.etoday.co.kr/news/view/2665115",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRlEUsyH8M__u7n3pk90mnrqXaPhpNFq2Tz3UUOBc2DFDDREZFAzgg2GvJkXs"
-    }
-   ],
-   "at": "2026-12-26 08:16",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "김혜성",
    "news": [
     {
@@ -18840,35 +18785,6 @@
    "sec": "정치",
    "sec2": [
     "사회"
-   ]
-  },
-  {
-   "kw": "조선일보",
-   "news": [
-    {
-     "t": "주민 설득해 1630억 청사 지었는데… 5년 만에 지방행",
-     "u": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYvHZDtLOkfIPmTg0c1z-ZXeN1e6vxDFxDkHsXT9WFJOGGALf6fOvSiYEDE1U"
-    },
-    {
-     "t": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
-     "u": "https://www.newsis.com/view/NISX20261224_0003923780",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGJ3n0xNiZf89dMEsb0OgEaf5obAqRV0_KTT-ACv8Rda4Z9676c8MiEGx12SM"
-    },
-    {
-     "t": "세종 이전에 한은 노조 “죽창 들고 청와대”...민주당 “누구 향해 죽창 드나”",
-     "u": "https://www.sedaily.com/article/20131100",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSI7IliT-Pp3clVyJi-C6vAnYO4KztnOVgOYBq1mLO0kgahzstB5K5xOacVJG0"
-    }
-   ],
-   "at": "2026-12-26 08:16",
-   "sec": "사회",
-   "sec2": [
-    "정치",
-    "경제"
    ]
   },
   {
@@ -20265,25 +20181,25 @@
    "kw": "항소",
    "news": [
     {
-     "t": "\"딸 있는 아빠들 그럴수도\"…성추행 신고 여직원에 막말 출연연 간부 벌금",
-     "u": "https://www.yna.co.kr/view/AKR20261224153800063",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxvwXYuZbku4LIaTldhFaji49UUI4mFqZBYu-7Kpp3t5a-O8SXRJu-i85dKls"
+     "t": "공소청, '사드기밀 유출' 정의용·정경두 항소 포기…서주석만 항소",
+     "u": "https://www.news1.kr/society/court-prosecution/6400717",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ27a_l39WTJb8-I5mlV2fjy0eYWMACH55M_gcFih8Vb0oqnQPkExYSxAKjQ18"
     },
     {
-     "t": "“딸 둔 아빠 그럴 수도 있어”...추행 신고 무마 시도에 항소심도 벌금형",
-     "u": "https://www.kyeonggi.com/article/20261226580015",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1ZTXD7IbtOOM4irzTWwdFzmBBxniIqwzE2m1tmciNIrpPCHJLlNh9qGdBRFk"
+     "t": "[속보] 법관대표회의 임시회의 종료, 대법원장 탄핵 공동 입장 발표",
+     "u": "https://www.hankyung.com/article/2026122130037",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeYt9FB_amrW9-fLWKYmhP6dBJ_l7jHN-I3dzLNIKsIpCcZZUw0eKh9LzdBFU"
     },
     {
-     "t": "추행 피해 호소에 \"신고되면 감점\" 화학硏 산하 센터장, 항소심도 벌금형",
-     "u": "https://www.newsis.com/view/NISX20261224_0003923661",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvaFbxAAqHKvdCmI7s_Gr0UM_4zGV4Jl_FfP5VkKp0GUcequBqOsl3R1yaBWs"
+     "t": "‘사드 기밀 유출’ 문 정부 안보라인, 선고유예·징역형 집유 선고",
+     "u": "https://www.koreadaily.com/article/20261220222045058",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJM2qr-1JL0RlSR0hidt54G4a6Y0UfFt9gQ3l0D7HKsJpaIUHcAdBc5iIxmTg"
     }
    ],
-   "at": "2026-12-26 16:31",
+   "at": "2026-12-29 08:17",
    "sec": "사회",
    "sec2": []
   },
@@ -21970,7 +21886,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28003,7 +27919,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFPKTzo6vFN8wppoD1WynNnul4QfZm9vMB3Y_ltPNhb3KCfCYBOxx8s0bwdQU"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "경제",
    "sec2": []
   },
@@ -28023,13 +27939,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3cHggfU93OO2ruE0OpN3J9X1R1kdaA1tTCh6tlur2Vkf7ZUNN6nFt1S-412E"
     },
     {
-     "t": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261229064726TDS",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnWc3IjjL_6xbGfycDTTeWmUancHePlUugx_PudhZ4UAoO_raVYc0VRdpN_o"
+     "t": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261229010351072",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxXOzVaaxorWIGwAcoM9ePhM15fzMOAEiR7VwSn7GP6-kqgMJQ6Anj7OaiUYo"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "경제",
    "sec2": [
     "정치",
@@ -28058,7 +27974,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB8sAHltU8e2eXxT7I5CK3r-ic162ERuEIxvDzRNVWInYqqnbZC-aI5n1UnNQ"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "스포츠",
    "sec2": [
     "경제"
@@ -28086,7 +28002,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbG02hnDo34SPfT44kAkoXAGlUuTa2V_l1CgGc27HBv8A0MPwEHfoao29zPeM"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28168,7 +28084,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32OBklnm9gLTfaAEjIyaj3I_YDS8AHGUd0IqhsDEyL2QsYcSwJzD4X1OuPmw"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "사회",
    "sec2": []
   },
@@ -28194,13 +28110,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "at": "2026-12-29 08:02",
+   "at": "2026-12-29 08:17",
    "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 08:02",
+ "updated": "2026-12-29 08:17",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28229,14 +28145,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32OBklnm9gLTfaAEjIyaj3I_YDS8AHGUd0IqhsDEyL2QsYcSwJzD4X1OuPmw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "연차",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "국민 10명 중 7명 문화예술행사 관람‥소득별 격차는 더 커져",
@@ -28257,8 +28173,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -28279,14 +28195,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3cHggfU93OO2ruE0OpN3J9X1R1kdaA1tTCh6tlur2Vkf7ZUNN6nFt1S-412E"
     },
     {
-     "t": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261229064726TDS",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQnWc3IjjL_6xbGfycDTTeWmUancHePlUugx_PudhZ4UAoO_raVYc0VRdpN_o"
+     "t": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261229010351072",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxXOzVaaxorWIGwAcoM9ePhM15fzMOAEiR7VwSn7GP6-kqgMJQ6Anj7OaiUYo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "정치",
@@ -28316,8 +28232,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB8sAHltU8e2eXxT7I5CK3r-ic162ERuEIxvDzRNVWInYqqnbZC-aI5n1UnNQ"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": [
     "경제"
@@ -28346,8 +28262,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2iJSuDgG1SfBkuNiPYM208Eyy6890ogieXETiRalsErMQSB7zSwqYVGICTAY"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28376,8 +28292,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbG02hnDo34SPfT44kAkoXAGlUuTa2V_l1CgGc27HBv8A0MPwEHfoao29zPeM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28406,14 +28322,42 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRFPKTzo6vFN8wppoD1WynNnul4QfZm9vMB3Y_ltPNhb3KCfCYBOxx8s0bwdQU"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
   {
-   "kw": "축구 선수",
+   "kw": "항소",
    "traffic": "100+",
+   "news": [
+    {
+     "t": "공소청, '사드기밀 유출' 정의용·정경두 항소 포기…서주석만 항소",
+     "u": "https://www.news1.kr/society/court-prosecution/6400717",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ27a_l39WTJb8-I5mlV2fjy0eYWMACH55M_gcFih8Vb0oqnQPkExYSxAKjQ18"
+    },
+    {
+     "t": "[속보] 법관대표회의 임시회의 종료, 대법원장 탄핵 공동 입장 발표",
+     "u": "https://www.hankyung.com/article/2026122130037",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeYt9FB_amrW9-fLWKYmhP6dBJ_l7jHN-I3dzLNIKsIpCcZZUw0eKh9LzdBFU"
+    },
+    {
+     "t": "‘사드 기밀 유출’ 문 정부 안보라인, 선고유예·징역형 집유 선고",
+     "u": "https://www.koreadaily.com/article/20261220222045058",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJM2qr-1JL0RlSR0hidt54G4a6Y0UfFt9gQ3l0D7HKsJpaIUHcAdBc5iIxmTg"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "축구 선수",
+   "traffic": "",
    "news": [
     {
      "t": "파주시, 파주프런티어FC 재심의 요청 전면 기각…감사 처분 유지",
@@ -28443,7 +28387,7 @@
   },
   {
    "kw": "카리나",
-   "traffic": "10000+",
+   "traffic": "",
    "news": [
     {
      "t": "카리나, '세계서 가장 아름다운 얼굴' 2위…1위는?",
@@ -28467,34 +28411,6 @@
    "mark": "down",
    "d": -1,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "전라남도",
-   "traffic": "",
-   "news": [
-    {
-     "t": "함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정",
-     "u": "https://sports.donga.com/region/article/all/20261228/135276659/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzB5CkbcNbLRW43z1cuVW57sctslHxRC1HZW_TU4PyoGfg9QLx42l0QBsdt38"
-    },
-    {
-     "t": "화순군보건소, 보건사업 평가 6관왕…특별교부세 5천만 원 확보",
-     "u": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122816574470163",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTviM_0UAaASekhM2pDAE-EkkDbM52boLCgjHw0m-d7QQb-S4IwP74pwxzY1wI"
-    },
-    {
-     "t": "영광군보건소, 보건의료 우수…기관 표창 5개 수상",
-     "u": "https://www.newsis.com/view/NISX20261222_0003918856",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST9cIgr7biL7U8ONCO8Re0PO8JXPfeImZ9MdZWvdCyVpF6Tbmblo4u8Q0AtOY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
    "sec2": []
   }
  ]
