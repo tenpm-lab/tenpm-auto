@@ -846,7 +846,7 @@
 "kw": "보일러",
 "best": 1,
 "first": "14:16",
-"last": "14:31",
+"last": "14:46",
 "sec": "IT",
 "why": "냉방하며 버린 열로 온수까지 쓰는 EHS 올인원을 출시했대요.",
 "ev": "신상",
@@ -877,19 +877,13 @@
 "kw": "땅집고",
 "best": 1,
 "first": "14:31",
-"last": "14:31",
+"last": "14:46",
 "sec": "경제",
 "why": "강남 대치동 남서울종합시장 부지가 14층 주상복합으로 탈바꿈한다고 해요.",
 "ev": "",
 "topic": "대치동 남서울시장 주상복합 변신",
 "story": "강남 대치동 남서울종합시장 부지가 14층 주상복합으로 탈바꿈한다고 해요. 코미디언 허경환은 9세 연하 비연예인 여성과의 결혼과 임신 소식을 알렸어요. 코미디언 양세찬은 주가가 떨어질 때마다 추가 매수에 나서 90%에 달하는 손실을 봤다고 털어놨어요.",
 "news": [
-{
-"t": "양세형은 100억대 홍대 건물주…동생은 '땅치고 후회', 주식 -90% 손실",
-"u": "https://realty.chosun.com/site/data/html_dir/2026/12/25/2026122502186.html",
-"s": "땅집고",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJBbUWh9ec1qGCakNfsiSqs5Vwo3UQo5YOznQGdAMUq_eIXDtO6Mcy6t_V-U"
-},
 {
 "t": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
 "u": "https://www.mk.co.kr/news/hot-issues/12243896",
@@ -901,6 +895,12 @@
 "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
 "s": "조선일보",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9jDMfQCu8GtxlKSGxKJrG7i7nuG8CbMotYs5ikU6dXogSehAflBOLFelZe6I"
+},
+{
+"t": "‘결혼’ 허경환, 서장훈에 축의금 5억 원 요구…김광규는 “30만 원 이상 안 해”",
+"u": "https://www.donga.com/news/Entertainment/article/all/20261228/135274476/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpKunKUHnFgPoyvLrvppkWUi3-pwV1PORdXsmZnbpB-txdsZCcoyUWmjLC9Zw"
 }
 ]
 },
@@ -1289,7 +1289,7 @@
 "kw": "한국경제신문",
 "best": 2,
 "first": "14:16",
-"last": "14:31",
+"last": "14:46",
 "sec": "사회",
 "why": "영하의 한파 속에서 주말 도심 찬반집회가 열렸대요.",
 "ev": "",
@@ -1320,7 +1320,7 @@
 "kw": "공군",
 "best": 2,
 "first": "14:31",
-"last": "14:31",
+"last": "14:46",
 "sec": "사회",
 "why": "부대장이 스텔스기 부대 조종사들에게 코스프레 분장을 시켜 논란이래요.",
 "ev": "",
@@ -1682,7 +1682,7 @@
 "kw": "kb국민은행",
 "best": 3,
 "first": "14:16",
-"last": "14:31",
+"last": "14:46",
 "sec": "경제",
 "why": "최고 연 4.1%의 공동구매 정기예금을 출시했대요.",
 "ev": "신상",
@@ -1707,7 +1707,7 @@
 "kw": "온통대전",
 "best": 3,
 "first": "14:31",
-"last": "14:31",
+"last": "14:46",
 "sec": "경제",
 "why": "내년 온통대전 충전 한도와 캐시백 혜택이 커진다고 해요.",
 "ev": "",
@@ -1731,6 +1731,25 @@
 "u": "https://www.dtnews24.com/news/articleView.html?idxno=818994",
 "s": "디트NEWS24",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAlx4_7y4hufJdmxzfkT_M4Z6VW1BQEnc7fALNHF2T-rNIQaJOmOceXYdcBf4"
+}
+]
+},
+{
+"kw": "스코티 셰플러",
+"best": 3,
+"first": "14:46",
+"last": "14:46",
+"sec": "스포츠",
+"why": "PGA 투어에서 샷 한 번에 783만 원을 벌었다고 해요.",
+"ev": "",
+"topic": "스코티 셰플러 상금",
+"story": "올 시즌 미국프로골프 투어 총상금이 7,499억 원에 달했어요. 스코티 셰플러는 샷 한 번에 783만 원을 벌며 단일 시즌 최다 상금 기록을 세웠어요.",
+"news": [
+{
+"t": "PGA 투어 역대 최고 돈잔치… 셰플러, 샷 한 번에 783만원",
+"u": "https://www.seoul.co.kr/news/peoples/2026/12/28/20261228023002",
+"s": "서울신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqOpskWmx4mlCf7rK8qDOp0Jnuyjkg8_KQCM9WH2WXo8e3H-cMlPQN9s9Fmr4"
 }
 ]
 },
@@ -1881,7 +1900,7 @@
 "kw": "스테픈 커리",
 "best": 4,
 "first": "14:31",
-"last": "14:31",
+"last": "14:46",
 "sec": "스포츠",
 "why": "스테픈 커리가 잦은 부상과 팔꿈치 부상으로 결장하며 팀이 2연패를 당했대요.",
 "ev": "",
@@ -1893,12 +1912,6 @@
 "u": "https://www.mydaily.co.kr/page/view/2026122813445069030",
 "s": "마이데일리",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPVbV08H9PBBfuFt6pp3JRN5JAfR7vXWDX-E32FRuVZRUFPfS3LZq3aTE3_Ts"
-},
-{
-"t": "'와' 슈퍼루키 美쳤다... 대역전패 위기→클러치 지배하며 GSW 구원! 커리 부상 투혼까지 더하며 3연패 탈출",
-"u": "http://www.rookie.co.kr/news/articleView.html?idxno=133388",
-"s": "루키",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKZDtL_GwMNugvAMMF58xNemLNFQsSs9WopFgr3PWX8Az3vYrdytN_qILkyos"
 }
 ]
 },

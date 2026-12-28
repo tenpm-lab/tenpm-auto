@@ -2054,7 +2054,7 @@
   {
    "kw": "보일러",
    "first": "14:16",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2084,7 +2084,7 @@
   {
    "kw": "한국경제신문",
    "first": "14:16",
-   "last": "14:31",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2114,7 +2114,7 @@
   {
    "kw": "kb국민은행",
    "first": "14:16",
-   "last": "14:31",
+   "last": "14:46",
    "best": 3,
    "news": [
     {
@@ -2142,15 +2142,9 @@
   {
    "kw": "땅집고",
    "first": "14:31",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
-    {
-     "t": "양세형은 100억대 홍대 건물주…동생은 '땅치고 후회', 주식 -90% 손실",
-     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/25/2026122502186.html",
-     "s": "땅집고",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJBbUWh9ec1qGCakNfsiSqs5Vwo3UQo5YOznQGdAMUq_eIXDtO6Mcy6t_V-U"
-    },
     {
      "t": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
      "u": "https://www.mk.co.kr/news/hot-issues/12243896",
@@ -2162,6 +2156,12 @@
      "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9jDMfQCu8GtxlKSGxKJrG7i7nuG8CbMotYs5ikU6dXogSehAflBOLFelZe6I"
+    },
+    {
+     "t": "‘결혼’ 허경환, 서장훈에 축의금 5억 원 요구…김광규는 “30만 원 이상 안 해”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261228/135274476/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpKunKUHnFgPoyvLrvppkWUi3-pwV1PORdXsmZnbpB-txdsZCcoyUWmjLC9Zw"
     }
    ],
    "sec": "경제",
@@ -2170,7 +2170,7 @@
   {
    "kw": "공군",
    "first": "14:31",
-   "last": "14:31",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2186,10 +2186,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9uoBeobLgL-ARjtANr6BR0o7kkMWZyutaH4TiEdiYW_yI5ulvVDtT2c-fR3o"
     },
     {
-     "t": "스텔스기 부대의 '코스프레 데이'… F-35A 17전비, 근무평정 앞두고 분장 동원 논란",
-     "u": "https://www.newspim.com/news/view/20261228000481",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_CGOOG_cjsuHbHcjHRf8626-e_pBOEYpgTroe8VaarjKnSQ5-8qEKUS4uZwM"
+     "t": "최정예 전투기 조종사에 백설공주 분장놀이 제안한 비행단장",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925499",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUBafpoWdTRghnFTGLGXmfPdB7u3yzPDJ2ovXO7sxqFXLiGWt-6rME6HN1D68"
     }
    ],
    "sec": "사회",
@@ -2198,7 +2198,7 @@
   {
    "kw": "온통대전",
    "first": "14:31",
-   "last": "14:31",
+   "last": "14:46",
    "best": 3,
    "news": [
     {
@@ -2228,9 +2228,15 @@
   {
    "kw": "스테픈 커리",
    "first": "14:31",
-   "last": "14:31",
+   "last": "14:46",
    "best": 4,
    "news": [
+    {
+     "t": "[골든스테이트 미네소타] 코디 윌리엄스, 긴팔로 쑥~",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3794355",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlzNk9yhI2TIangHlKKt_t9TpLnXQgeXKlSkUWig-KW-JYLTqYh-clx5vF31w"
+    },
     {
      "t": "28점 11리바 더블더블…골든스테이트 3연패 끊은 신인 렌더보그",
      "u": "https://www.kukinews.com/article/view/kuk202612280086",
@@ -2242,50 +2248,43 @@
      "u": "https://www.mydaily.co.kr/page/view/2026122813445069030",
      "s": "마이데일리",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPVbV08H9PBBfuFt6pp3JRN5JAfR7vXWDX-E32FRuVZRUFPfS3LZq3aTE3_Ts"
-    },
-    {
-     "t": "'와' 슈퍼루키 美쳤다... 대역전패 위기→클러치 지배하며 GSW 구원! 커리 부상 투혼까지 더하며 3연패 탈출",
-     "u": "http://www.rookie.co.kr/news/articleView.html?idxno=133388",
-     "s": "루키",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKZDtL_GwMNugvAMMF58xNemLNFQsSs9WopFgr3PWX8Az3vYrdytN_qILkyos"
     }
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "스코티 셰플러",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "PGA 투어 평균 상금은 33억…3명 중 2명은 평균 이하",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfbGIr4mOU4FuYqDOHHATufA6qWIVA74Fhk39wIDUZne-pYzx9NHsJNcgMQ9I"
+    },
+    {
+     "t": "PGA 투어 총상금 7499억원 시대…김시우 137억원으로 전체 10위",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925325",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCZRGBofxG3MTLJDumQphaUVCU8Nd0RJPmubKu-eKA8V4uMPO3IHtOM8pNdzI"
+    },
+    {
+     "t": "PGA 투어 역대 최고 돈잔치… 셰플러, 샷 한 번에 783만원",
+     "u": "https://www.seoul.co.kr/news/peoples/2026/12/28/20261228023002",
+     "s": "서울신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqOpskWmx4mlCf7rK8qDOp0Jnuyjkg8_KQCM9WH2WXo8e3H-cMlPQN9s9Fmr4"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "계약직": {
-   "why": "내년 공공기관 총인건비가 3.9% 인상되면서 저임금과 비정규직 처우 개선이 강화된대요.",
-   "topic": "공공기관 비정규직 처우 개선",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "office worker meeting"
-   },
-   "img": "https://cdn.labortoday.co.kr/news/thumbnail/202612/238377_116686_0226_v150.jpg",
-   "imgs": "매일노동뉴스",
-   "imgu": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377",
-   "story": "내년 공공기관 총인건비가 3.9% 인상되면서 저임금과 비정규직 처우 개선이 강화된대요. 정부는 무기계약직 복지3종의 총인건비 산정 제외 대상을 확대하고 재난·재해 대응 초과근무수당 요건도 완화하기로 했어요. 통폐합을 조기에 이행하는 공공기관은 인건비 인상률 5.9%와 특별수당을 지원받는대요.",
-   "sd": "2026-12-23",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4034/4320245924_b8f945a7f8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/874e1bb6-c0e9-416c-a2fc-23c3451132ce/thumb/?format=json",
-    "by": "Alan Cleaver",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/11121568@N06/4320245924"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzCvhFZG18PxJod7shrMtGjjt5WRPPsrrcTHKG4vcSNl_yJewPHIW-p5KR2CY"
-  },
   "케이크": {
    "why": "편의점과 업계에서 다양한 가격대의 크리스마스 케이크 판매를 실시한대요.",
    "topic": "크리스마스 케이크 판매",
@@ -19633,67 +19632,58 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQc_Oc8UuoM2YwIjjFmaJTuC8WK9Rew4uEcVZmtvVDF37ehl9CAsdd6NLbaEPU"
   },
-  "한국경제신문": {
-   "why": "영하의 한파 속에서 주말 도심 찬반집회가 열렸대요.",
-   "topic": "영하 한파 속 도심 찬반집회",
+  "과천선": {
+   "why": "국토부에서 위례과천선과 CTX 사업자 선정 절차를 착수했대요.",
+   "topic": "위례과천선 사업자 공고",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
    "sec2": [
-    "정치"
+    "경제"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "protest crowd winter"
+    "q": "subway construction site"
    },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226043000004_03_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261226043000004",
-   "story": "체감온도가 영하 20도까지 떨어진 주말 서울 도심에서 대법원장 탄핵을 둘러싼 찬반집회가 열렸어요. 외국인 매도세로 코스피가 1% 하락하고 삼성전자와 SK하이닉스도 동반 약세를 보였어요. 사법부는 헌정사상 첫 대법원장 탄핵소추 등 격랑의 한 해를 보냈어요.",
+   "img": "https://img1.newsis.com/2026/10/23/NISI20261023_0021501494_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261228_0003925392",
+   "story": "국토교통부가 위례과천선과 충청권 광역급행열차의 민간사업자 선정 절차에 착수했어요. 이번 제3자 제안공고를 통해 위례과천선 양재IC역 신설 추진의 근거가 마련되었어요. 정부는 앞으로 120일 동안 사업자 선정 일정을 진행할 예정이에요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/6162/6220435090_3169523dfc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c4ae1e8b-c346-4977-853c-79da95d9ddc2/thumb/?format=json",
-    "by": "david_shankbone",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/27865228@N06/6220435090"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Subway_construction_site_of_Beijing_Chaoyang_Railway_Station_%2820210921153945%29.jpg",
+    "s": "https://api.openverse.org/v1/images/95d28dbb-a830-4e29-af06-13fc21cc3cab/thumb/?format=json",
+    "by": "N509FZ",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=110285757"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFvoIxw3J1bSZot0gjafcr08bz-AQx4IekuM6nKUsnG1MtmvbZXTROQB_8Crg"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA1Qb1TRDoOL_9AsAXf832pp3fRYOsrHuGlrDijEOZpYLiE2PhBW4-yMMEE6U"
   },
-  "온통대전": {
-   "why": "내년 온통대전 충전 한도와 캐시백 혜택이 커진다고 해요.",
-   "topic": "대전시 온통대전 혜택 확대",
-   "tag": "",
+  "스테픈 커리": {
+   "why": "스테픈 커리가 잦은 부상과 팔꿈치 부상으로 결장하며 팀이 2연패를 당했대요.",
+   "topic": "스테픈 커리 팔꿈치 부상",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "스포츠",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "credit card payment"
+    "q": "basketball injury timeout"
    },
-   "img": "https://img.khan.co.kr/news/2026/12/28/news-p.v1.20261228.9c584e6ebb4e4c1d8a962ac4fb112312_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612281023001",
-   "story": "대전시가 내년부터 지역화폐인 온통대전을 1조 5000억 원 이상 발행한다고 해요. 월 충전 한도는 50만 원으로 확대되고 기본 캐시백 11%가 적용돼요. 명절과 지역 소비 축제 기간에는 캐시백 지급률이 최대 16%까지 높아져요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261113.4b20f78a23554d68ac2d5c636ddf6c90_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/sports/12236291",
+   "story": "골든스테이트 워리어스가 미네소타 팀버울브스와의 경기에서 105-104로 승리하며 3연패를 끊었어요. 스테픈 커리도 3연패 탈출에 기여했어요. 하지만 슈퍼스타의 무릎 부상 우려가 나와 팀이 울상이에요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mobile_portable_ticket_sale_debit_and_credit_card_payment_machine_reader%2C_money_bag_with_money_changer_coin_dispenser%2C_etc._for_ticket_sale_on_car_ferry_%28billettkj%C3%B8p_p%C3%A5_bilferge%29_Venjaneset-Hattvik_line%2C_Norway_2018-03-21_A.jpg",
-    "s": "https://api.openverse.org/v1/images/abd29ef2-b468-4eda-bb06-2056eaa170ce/thumb/?format=json",
-    "by": "Wolfmann",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=67569384"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR43SUoco0Y-TYONO3WJmGGXoqMuHheOESOY2V4M14C8lEK7tnYfm0mZ4FMVKI"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY5tekQK_sZq0piZi0qZo6IepW43uFmzt_AKpETPnFA7CPKIOiEyoDw3XcTds"
   },
   "보일러": {
    "why": "냉방하며 버린 열로 온수까지 쓰는 EHS 올인원을 출시했대요.",
@@ -19726,66 +19716,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=7113276"
    }
   },
-  "과천선": {
-   "why": "국토부에서 위례과천선과 CTX 사업자 선정 절차를 착수했대요.",
-   "topic": "위례과천선 사업자 공고",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "subway construction site"
-   },
-   "img": "https://img1.newsis.com/2026/10/23/NISI20261023_0021501494_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261228_0003925392",
-   "story": "국토교통부가 위례과천선과 충청권 광역급행열차의 민간사업자 선정 절차에 착수했어요. 이번 제3자 제안공고를 통해 위례과천선 양재IC역 신설 추진의 근거가 마련되었어요. 정부는 앞으로 120일 동안 사업자 선정 일정을 진행할 예정이에요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Subway_construction_site_of_Beijing_Chaoyang_Railway_Station_%2820210921153945%29.jpg",
-    "s": "https://api.openverse.org/v1/images/95d28dbb-a830-4e29-af06-13fc21cc3cab/thumb/?format=json",
-    "by": "N509FZ",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=110285757"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA1Qb1TRDoOL_9AsAXf832pp3fRYOsrHuGlrDijEOZpYLiE2PhBW4-yMMEE6U"
-  },
-  "공군": {
-   "why": "부대장이 스텔스기 부대 조종사들에게 코스프레 분장을 시켜 논란이래요.",
-   "topic": "공군 F35 조종사 분장 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fighter jet cockpit"
-   },
-   "img": "https://www.chosun.com/resizer/v2/IVPMFXVJ3BFV7AEFHA47YMENIQ.png?auth=d803e28146bd4d52ccc6fb30bcc9573d47627107ccfe8343f0c4199e8f1409a7&width=377&height=197&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/diplomacy-defense/2026/12/28/PE2VFLSXZJGSHMSA2WG3TDVEBQ/",
-   "story": "충북 청주 공군 제17전투비행단장이 F-35 조종사와 부대원들에게 만화와 게임 캐릭터 분장을 지시한 사실이 알려졌어요. 부대장의 제안으로 코스프레 행사가 열리면서 군 기강 해이라는 비판이 제기됐어요. 군은 환경 행사 일환이라 해명했어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/707/20634571889_94d4d7a8f1_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f16f0a65-bd75-4a00-ace7-c35591b7e0c8/thumb/?format=json",
-    "by": "Glen Bowman",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/10978503@N00/20634571889"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH9PFCB4RVQ3CEf3i3ktvkG-KEqV7XBcd2TVjCvKlAv4F-IQ4Ig1wMjAU9xYA"
-  },
   "땅집고": {
    "why": "강남 대치동 남서울종합시장 부지가 14층 주상복합으로 탈바꿈한다고 해요.",
    "topic": "대치동 남서울시장 주상복합 변신",
@@ -19815,27 +19745,36 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPs348WojpaFZv1ftJcGiRrIhV0coA0db1xwI7hmT_GQyVPMPssfIf_s596rM"
   },
-  "스테픈 커리": {
-   "why": "스테픈 커리가 잦은 부상과 팔꿈치 부상으로 결장하며 팀이 2연패를 당했대요.",
-   "topic": "스테픈 커리 팔꿈치 부상",
-   "tag": "스포츠",
+  "한국경제신문": {
+   "why": "영하의 한파 속에서 주말 도심 찬반집회가 열렸대요.",
+   "topic": "영하 한파 속 도심 찬반집회",
+   "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "basketball injury timeout"
+    "q": "protest crowd winter"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/17/news-p.v1.20261113.4b20f78a23554d68ac2d5c636ddf6c90_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/sports/12236291",
-   "story": "골든스테이트 워리어스가 미네소타 팀버울브스와의 경기에서 105-104로 승리하며 3연패를 끊었어요. 스테픈 커리도 3연패 탈출에 기여했어요. 하지만 슈퍼스타의 무릎 부상 우려가 나와 팀이 울상이에요.",
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226043000004_03_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261226043000004",
+   "story": "체감온도가 영하 20도까지 떨어진 주말 서울 도심에서 대법원장 탄핵을 둘러싼 찬반집회가 열렸어요. 외국인 매도세로 코스피가 1% 하락하고 삼성전자와 SK하이닉스도 동반 약세를 보였어요. 사법부는 헌정사상 첫 대법원장 탄핵소추 등 격랑의 한 해를 보냈어요.",
    "sd": "2026-12-28",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY5tekQK_sZq0piZi0qZo6IepW43uFmzt_AKpETPnFA7CPKIOiEyoDw3XcTds"
+   "fi": {
+    "u": "https://live.staticflickr.com/6162/6220435090_3169523dfc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c4ae1e8b-c346-4977-853c-79da95d9ddc2/thumb/?format=json",
+    "by": "david_shankbone",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/27865228@N06/6220435090"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFvoIxw3J1bSZot0gjafcr08bz-AQx4IekuM6nKUsnG1MtmvbZXTROQB_8Crg"
   },
   "kb국민은행": {
    "why": "최고 연 4.1%의 공동구매 정기예금을 출시했대요.",
@@ -19865,6 +19804,97 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=44819512"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThBJAV49_Y1XyaMy48MtBHXLN8C-qumpJHKmLxwoAySA93a575PwP5QRwRNFE"
+  },
+  "스코티 셰플러": {
+   "why": "PGA 투어에서 샷 한 번에 783만 원을 벌었다고 해요.",
+   "topic": "스코티 셰플러 상금",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "golf championship trophy"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122701003211700336151.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
+   "story": "올 시즌 미국프로골프 투어 총상금이 7,499억 원에 달했어요. 스코티 셰플러는 샷 한 번에 783만 원을 벌며 단일 시즌 최다 상금 기록을 세웠어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7282/9095180269_2b8682e69b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/31f6b84b-b461-4a64-82f7-b06ae0852ca5/thumb/?format=json",
+    "by": "Andrew Campbell Photography",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44419774@N04/9095180269"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfbGIr4mOU4FuYqDOHHATufA6qWIVA74Fhk39wIDUZne-pYzx9NHsJNcgMQ9I"
+  },
+  "온통대전": {
+   "why": "내년 온통대전 충전 한도와 캐시백 혜택이 커진다고 해요.",
+   "topic": "대전시 온통대전 혜택 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "credit card payment"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/28/news-p.v1.20261228.9c584e6ebb4e4c1d8a962ac4fb112312_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612281023001",
+   "story": "대전시가 내년부터 지역화폐인 온통대전을 1조 5000억 원 이상 발행한다고 해요. 월 충전 한도는 50만 원으로 확대되고 기본 캐시백 11%가 적용돼요. 명절과 지역 소비 축제 기간에는 캐시백 지급률이 최대 16%까지 높아져요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/Mobile_portable_ticket_sale_debit_and_credit_card_payment_machine_reader%2C_money_bag_with_money_changer_coin_dispenser%2C_etc._for_ticket_sale_on_car_ferry_%28billettkj%C3%B8p_p%C3%A5_bilferge%29_Venjaneset-Hattvik_line%2C_Norway_2018-03-21_A.jpg",
+    "s": "https://api.openverse.org/v1/images/abd29ef2-b468-4eda-bb06-2056eaa170ce/thumb/?format=json",
+    "by": "Wolfmann",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=67569384"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR43SUoco0Y-TYONO3WJmGGXoqMuHheOESOY2V4M14C8lEK7tnYfm0mZ4FMVKI"
+  },
+  "공군": {
+   "why": "부대장이 스텔스기 부대 조종사들에게 코스프레 분장을 시켜 논란이래요.",
+   "topic": "공군 F35 조종사 분장 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "fighter jet cockpit"
+   },
+   "img": "https://www.chosun.com/resizer/v2/IVPMFXVJ3BFV7AEFHA47YMENIQ.png?auth=d803e28146bd4d52ccc6fb30bcc9573d47627107ccfe8343f0c4199e8f1409a7&width=377&height=197&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/diplomacy-defense/2026/12/28/PE2VFLSXZJGSHMSA2WG3TDVEBQ/",
+   "story": "충북 청주 공군 제17전투비행단장이 F-35 조종사와 부대원들에게 만화와 게임 캐릭터 분장을 지시한 사실이 알려졌어요. 부대장의 제안으로 코스프레 행사가 열리면서 군 기강 해이라는 비판이 제기됐어요. 군은 환경 행사 일환이라 해명했어요.",
+   "sd": "2026-12-28",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/707/20634571889_94d4d7a8f1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f16f0a65-bd75-4a00-ace7-c35591b7e0c8/thumb/?format=json",
+    "by": "Glen Bowman",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10978503@N00/20634571889"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQH9PFCB4RVQ3CEf3i3ktvkG-KEqV7XBcd2TVjCvKlAv4F-IQ4Ig1wMjAU9xYA"
   }
  },
  "recent": [
@@ -20110,6 +20140,12 @@
    "kw": "스테픈 커리",
    "news": [
     {
+     "t": "[골든스테이트 미네소타] 코디 윌리엄스, 긴팔로 쑥~",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3794355",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlzNk9yhI2TIangHlKKt_t9TpLnXQgeXKlSkUWig-KW-JYLTqYh-clx5vF31w"
+    },
+    {
      "t": "28점 11리바 더블더블…골든스테이트 3연패 끊은 신인 렌더보그",
      "u": "https://www.kukinews.com/article/view/kuk202612280086",
      "s": "쿠키뉴스",
@@ -20120,15 +20156,9 @@
      "u": "https://www.mydaily.co.kr/page/view/2026122813445069030",
      "s": "마이데일리",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPVbV08H9PBBfuFt6pp3JRN5JAfR7vXWDX-E32FRuVZRUFPfS3LZq3aTE3_Ts"
-    },
-    {
-     "t": "'와' 슈퍼루키 美쳤다... 대역전패 위기→클러치 지배하며 GSW 구원! 커리 부상 투혼까지 더하며 3연패 탈출",
-     "u": "http://www.rookie.co.kr/news/articleView.html?idxno=133388",
-     "s": "루키",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKZDtL_GwMNugvAMMF58xNemLNFQsSs9WopFgr3PWX8Az3vYrdytN_qILkyos"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -20486,12 +20516,6 @@
    "kw": "땅집고",
    "news": [
     {
-     "t": "양세형은 100억대 홍대 건물주…동생은 '땅치고 후회', 주식 -90% 손실",
-     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/25/2026122502186.html",
-     "s": "땅집고",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJBbUWh9ec1qGCakNfsiSqs5Vwo3UQo5YOznQGdAMUq_eIXDtO6Mcy6t_V-U"
-    },
-    {
      "t": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
      "u": "https://www.mk.co.kr/news/hot-issues/12243896",
      "s": "매일경제",
@@ -20502,9 +20526,15 @@
      "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9jDMfQCu8GtxlKSGxKJrG7i7nuG8CbMotYs5ikU6dXogSehAflBOLFelZe6I"
+    },
+    {
+     "t": "‘결혼’ 허경환, 서장훈에 축의금 5억 원 요구…김광규는 “30만 원 이상 안 해”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261228/135274476/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpKunKUHnFgPoyvLrvppkWUi3-pwV1PORdXsmZnbpB-txdsZCcoyUWmjLC9Zw"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -25198,7 +25228,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKRcSOBrLGc7FquMA2Wh41tsRj7gqIfc6gsx3X19pv9GZQRyUDEMNILltSVe4"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28969,7 +28999,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzm9jwEc78aVYpjMGtD2ZTWFzuStG9I-S9669kUPj1dYevqNbvawVNecRYsCs"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28997,7 +29027,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwz4e_TyEw-5gpy-44S3dSQKyq0dm8tnByVH65Gg7eqW33cqjrZ7qWL7S73zY"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29017,13 +29047,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9uoBeobLgL-ARjtANr6BR0o7kkMWZyutaH4TiEdiYW_yI5ulvVDtT2c-fR3o"
     },
     {
-     "t": "스텔스기 부대의 '코스프레 데이'… F-35A 17전비, 근무평정 앞두고 분장 동원 논란",
-     "u": "https://www.newspim.com/news/view/20261228000481",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_CGOOG_cjsuHbHcjHRf8626-e_pBOEYpgTroe8VaarjKnSQ5-8qEKUS4uZwM"
+     "t": "최정예 전투기 조종사에 백설공주 분장놀이 제안한 비행단장",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925499",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUBafpoWdTRghnFTGLGXmfPdB7u3yzPDJ2ovXO7sxqFXLiGWt-6rME6HN1D68"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "사회",
    "sec2": []
   },
@@ -29049,15 +29079,43 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAlx4_7y4hufJdmxzfkT_M4Z6VW1BQEnc7fALNHF2T-rNIQaJOmOceXYdcBf4"
     }
    ],
-   "at": "2026-12-28 14:31",
+   "at": "2026-12-28 14:46",
    "sec": "경제",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "스코티 셰플러",
+   "news": [
+    {
+     "t": "PGA 투어 평균 상금은 33억…3명 중 2명은 평균 이하",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfbGIr4mOU4FuYqDOHHATufA6qWIVA74Fhk39wIDUZne-pYzx9NHsJNcgMQ9I"
+    },
+    {
+     "t": "PGA 투어 총상금 7499억원 시대…김시우 137억원으로 전체 10위",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925325",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCZRGBofxG3MTLJDumQphaUVCU8Nd0RJPmubKu-eKA8V4uMPO3IHtOM8pNdzI"
+    },
+    {
+     "t": "PGA 투어 역대 최고 돈잔치… 셰플러, 샷 한 번에 783만원",
+     "u": "https://www.seoul.co.kr/news/peoples/2026/12/28/20261228023002",
+     "s": "서울신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqOpskWmx4mlCf7rK8qDOp0Jnuyjkg8_KQCM9WH2WXo8e3H-cMlPQN9s9Fmr4"
+    }
+   ],
+   "at": "2026-12-28 14:46",
+   "sec": "스포츠",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-28 14:31",
+ "updated": "2026-12-28 14:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29067,12 +29125,6 @@
    "kw": "땅집고",
    "traffic": "2000+",
    "news": [
-    {
-     "t": "양세형은 100억대 홍대 건물주…동생은 '땅치고 후회', 주식 -90% 손실",
-     "u": "https://realty.chosun.com/site/data/html_dir/2026/12/25/2026122502186.html",
-     "s": "땅집고",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMJBbUWh9ec1qGCakNfsiSqs5Vwo3UQo5YOznQGdAMUq_eIXDtO6Mcy6t_V-U"
-    },
     {
      "t": "허경환, 9세 연하 예비신부에 애정…“저보다 훨씬 나은 분”",
      "u": "https://www.mk.co.kr/news/hot-issues/12243896",
@@ -29084,16 +29136,22 @@
      "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GM4TSMBXMY3WCZBUGM4TCZJRGQ/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9jDMfQCu8GtxlKSGxKJrG7i7nuG8CbMotYs5ikU6dXogSehAflBOLFelZe6I"
+    },
+    {
+     "t": "‘결혼’ 허경환, 서장훈에 축의금 5억 원 요구…김광규는 “30만 원 이상 안 해”",
+     "u": "https://www.donga.com/news/Entertainment/article/all/20261228/135274476/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpKunKUHnFgPoyvLrvppkWUi3-pwV1PORdXsmZnbpB-txdsZCcoyUWmjLC9Zw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "공군",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "백설공주 옷까지… 최정예 F-35 조종사들 분장시킨 비행단장",
@@ -29108,16 +29166,46 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9uoBeobLgL-ARjtANr6BR0o7kkMWZyutaH4TiEdiYW_yI5ulvVDtT2c-fR3o"
     },
     {
-     "t": "스텔스기 부대의 '코스프레 데이'… F-35A 17전비, 근무평정 앞두고 분장 동원 논란",
-     "u": "https://www.newspim.com/news/view/20261228000481",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_CGOOG_cjsuHbHcjHRf8626-e_pBOEYpgTroe8VaarjKnSQ5-8qEKUS4uZwM"
+     "t": "최정예 전투기 조종사에 백설공주 분장놀이 제안한 비행단장",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925499",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUBafpoWdTRghnFTGLGXmfPdB7u3yzPDJ2ovXO7sxqFXLiGWt-6rME6HN1D68"
+    }
+   ],
+   "mark": "same",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "스코티 셰플러",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "PGA 투어 평균 상금은 33억…3명 중 2명은 평균 이하",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01849926645682784&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfbGIr4mOU4FuYqDOHHATufA6qWIVA74Fhk39wIDUZne-pYzx9NHsJNcgMQ9I"
+    },
+    {
+     "t": "PGA 투어 총상금 7499억원 시대…김시우 137억원으로 전체 10위",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925325",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCZRGBofxG3MTLJDumQphaUVCU8Nd0RJPmubKu-eKA8V4uMPO3IHtOM8pNdzI"
+    },
+    {
+     "t": "PGA 투어 역대 최고 돈잔치… 셰플러, 샷 한 번에 783만원",
+     "u": "https://www.seoul.co.kr/news/peoples/2026/12/28/20261228023002",
+     "s": "서울신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqOpskWmx4mlCf7rK8qDOp0Jnuyjkg8_KQCM9WH2WXo8e3H-cMlPQN9s9Fmr4"
     }
    ],
    "mark": "new",
    "d": 0,
-   "sec": "사회",
-   "sec2": []
+   "sec": "스포츠",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "온통대전",
@@ -29142,8 +29230,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAlx4_7y4hufJdmxzfkT_M4Z6VW1BQEnc7fALNHF2T-rNIQaJOmOceXYdcBf4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -29153,6 +29241,12 @@
    "kw": "스테픈 커리",
    "traffic": "200+",
    "news": [
+    {
+     "t": "[골든스테이트 미네소타] 코디 윌리엄스, 긴팔로 쑥~",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3794355",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRlzNk9yhI2TIangHlKKt_t9TpLnXQgeXKlSkUWig-KW-JYLTqYh-clx5vF31w"
+    },
     {
      "t": "28점 11리바 더블더블…골든스테이트 3연패 끊은 신인 렌더보그",
      "u": "https://www.kukinews.com/article/view/kuk202612280086",
@@ -29164,16 +29258,10 @@
      "u": "https://www.mydaily.co.kr/page/view/2026122813445069030",
      "s": "마이데일리",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPVbV08H9PBBfuFt6pp3JRN5JAfR7vXWDX-E32FRuVZRUFPfS3LZq3aTE3_Ts"
-    },
-    {
-     "t": "'와' 슈퍼루키 美쳤다... 대역전패 위기→클러치 지배하며 GSW 구원! 커리 부상 투혼까지 더하며 3연패 탈출",
-     "u": "http://www.rookie.co.kr/news/articleView.html?idxno=133388",
-     "s": "루키",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKZDtL_GwMNugvAMMF58xNemLNFQsSs9WopFgr3PWX8Az3vYrdytN_qILkyos"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29201,7 +29289,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29231,7 +29319,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -29261,13 +29349,13 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "과천선",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "이소영 의원 “위례과천선 양재IC역 신설 추진 근거 마련”",
@@ -29289,7 +29377,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29321,34 +29409,6 @@
    "mark": "down",
    "d": -1,
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "조진웅",
-   "traffic": "",
-   "news": [
-    {
-     "t": "‘소년범 논란’ 조진웅, 오늘 진짜 연예계 은퇴…‘두번째 시그널’ 오늘 종영",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12243862",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSOtwoFlWPN-YnYSBO7KUqfXuQRN8z2K9e1X8ofYYBTADhJbaks0Voklzidz8"
-    },
-    {
-     "t": "‘두번째 시그널’ 오늘 밤 최종회…사라진 이재한, 마지막 무전이 바꿀 운명은",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855623",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvq4k2LTGF4Czp5EQWHEH65UjI8DUwAZDUjmtZGFsR2hmJ53pWWaGKy-QJg9c"
-    },
-    {
-     "t": "조진웅 시신 사라져…조우진 대통령 후보 됐다 (두번째 시그널)",
-     "u": "https://sports.donga.com/ent/article/all/20261227/135269718/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQfUXHcRD1ISqrhJru9PZSze1AkBQHhWClV3AwfTp27iOolL7OtEtJ91nM2kI"
-    }
-   ],
-   "mark": "down",
-   "d": -5,
-   "sec": "연예",
    "sec2": []
   }
  ]
