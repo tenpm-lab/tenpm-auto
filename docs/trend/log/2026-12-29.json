@@ -5,7 +5,7 @@
 "kw": "서울 이랜드 fc",
 "best": 1,
 "first": "00:02",
-"last": "00:46",
+"last": "01:01",
 "sec": "스포츠",
 "why": "K리그2 베스트 11급 수비수인 김주성을 영입했대요.",
 "ev": "이적",
@@ -36,7 +36,7 @@
 "kw": "달 착륙",
 "best": 1,
 "first": "00:16",
-"last": "00:46",
+"last": "01:01",
 "sec": "IT",
 "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
 "ev": "",
@@ -55,7 +55,7 @@
 "kw": "옥주현",
 "best": 1,
 "first": "00:46",
-"last": "00:46",
+"last": "01:01",
 "sec": "연예",
 "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
 "ev": "",
@@ -83,10 +83,29 @@
 ]
 },
 {
+"kw": "삼성",
+"best": 1,
+"first": "01:01",
+"last": "01:01",
+"sec": "경제",
+"why": "SK하이닉스가 3D 적층 디램을 넥스트 HBM으로 낙점하며 삼성과 정면 승부를 벌이게 됐대요.",
+"ev": "",
+"topic": "삼성 SK하이닉스 HBM4E 경쟁",
+"story": "SK하이닉스가 3D 적층 디램을 차세대 HBM으로 낙점하면서 삼성과 정면 승부를 벌이게 됐대요. 7세대 AI메모리 HBM4E 패권 경쟁이 본격화된 모습이에요. 빅테크 고객들의 요구가 커지는 가운데 양사의 향후 행보가 주목돼요.",
+"news": [
+{
+"t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+"u": "https://www.hankyung.com/article/202612285925i",
+"s": "한국경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+}
+]
+},
+{
 "kw": "소비",
 "best": 2,
 "first": "00:02",
-"last": "00:46",
+"last": "01:01",
 "sec": "사회",
 "why": "회 네 점을 남기고 환불을 요구하는 사연이 전해졌대요.",
 "ev": "",
@@ -105,7 +124,7 @@
 "kw": "카카오",
 "best": 2,
 "first": "00:16",
-"last": "00:46",
+"last": "01:01",
 "sec": "IT",
 "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
 "ev": "",
@@ -130,7 +149,7 @@
 "kw": "서울 경전철 서부선",
 "best": 3,
 "first": "00:02",
-"last": "00:46",
+"last": "01:01",
 "sec": "사회",
 "why": "민간사업자 모집 재공고에도 유찰되어 재정사업으로 전환을 추진한대요.",
 "ev": "",
@@ -161,7 +180,7 @@
 "kw": "화사",
 "best": 3,
 "first": "00:16",
-"last": "00:46",
+"last": "01:01",
 "sec": "연예",
 "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
 "ev": "",
@@ -181,10 +200,10 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
 },
 {
-"t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
-"u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-"s": "조선일보",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
+"t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
+"u": "https://www.mk.co.kr/news/hot-issues/12244593",
+"s": "매일경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
 }
 ]
 },
@@ -192,7 +211,7 @@
 "kw": "다산정약용함",
 "best": 4,
 "first": "00:02",
-"last": "00:46",
+"last": "01:01",
 "sec": "사회",
 "why": "최신예 이지스구축함 다산정약용함의 취역식이 열렸대요.",
 "ev": "",

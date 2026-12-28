@@ -4,7 +4,7 @@
   {
    "kw": "서울 이랜드 fc",
    "first": "00:02",
-   "last": "00:46",
+   "last": "01:01",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "소비",
    "first": "00:02",
-   "last": "00:46",
+   "last": "01:01",
    "best": 2,
    "news": [
     {
@@ -62,7 +62,7 @@
   {
    "kw": "서울 경전철 서부선",
    "first": "00:02",
-   "last": "00:46",
+   "last": "01:01",
    "best": 3,
    "news": [
     {
@@ -92,7 +92,7 @@
   {
    "kw": "다산정약용함",
    "first": "00:02",
-   "last": "00:46",
+   "last": "01:01",
    "best": 4,
    "news": [
     {
@@ -292,7 +292,7 @@
   {
    "kw": "달 착륙",
    "first": "00:16",
-   "last": "00:46",
+   "last": "01:01",
    "best": 1,
    "news": [
     {
@@ -320,7 +320,7 @@
   {
    "kw": "카카오",
    "first": "00:16",
-   "last": "00:46",
+   "last": "01:01",
    "best": 2,
    "news": [
     {
@@ -350,7 +350,7 @@
   {
    "kw": "화사",
    "first": "00:16",
-   "last": "00:46",
+   "last": "01:01",
    "best": 3,
    "news": [
     {
@@ -366,10 +366,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
     },
     {
-     "t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
+     "t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
+     "u": "https://www.mk.co.kr/news/hot-issues/12244593",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
     }
    ],
    "sec": "연예",
@@ -378,7 +378,7 @@
   {
    "kw": "옥주현",
    "first": "00:46",
-   "last": "00:46",
+   "last": "01:01",
    "best": 1,
    "news": [
     {
@@ -402,38 +402,39 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "삼성",
+   "first": "01:01",
+   "last": "01:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+     "u": "https://www.hankyung.com/article/202612285925i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+    },
+    {
+     "t": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+     "u": "https://dbr.donga.com/kfocus/view/article_no/4244",
+     "s": "동아비즈니스리뷰",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
+    },
+    {
+     "t": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
+     "u": "https://www.yna.co.kr/view/AKR20261228083200083",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "제주대 총학생회장": {
-   "why": "학생총회 파행 여파로 총학생회장 사퇴 요구와 탄핵이 추진되고 있대요.",
-   "topic": "제주대 총학생회장 사퇴 요구",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university student protest"
-   },
-   "img": "https://cdn.jejusori.net/news/photo/202612/509604_516441_403.jpg",
-   "imgs": "제주의소리",
-   "imgu": "https://www.jejusori.net/news/articleView.html?idxno=509604",
-   "story": "21년 만에 열린 제주대학교 전체학생총회가 의사진행 갈등 끝에 파행으로 마무리됐어요. 대법원장 탄핵소추 규탄 결의안을 채택한 뒤 공공기관 이전 안건 긴급 상정에 반발이 일었어요. 총학생회의 의사진행을 둘러싼 갈등으로 총학생회장 사퇴 요구와 탄핵이 추진되고 있어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Bangladesh_private_University_students_protests_against_the_imposition_of_vat.JPG",
-    "s": "https://api.openverse.org/v1/images/f6fc82d8-d7ad-416e-ac52-e221c5f0f883/thumb/?format=json",
-    "by": "Mushfiqur Rahman Himel",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=43197519"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_wSmyI-o1OfoPQwfkZEhDCg1qiwRLQ-b7G1sSE0pzLJpCLTg8eCclVCx79S0"
-  },
   "수지": {
    "why": "수지가 송혜교와 두바이에서 먼저 다가가 말을 걸어 친해졌다고 밝혔대요.",
    "topic": "수지 송혜교 친해진 계기",
@@ -17772,34 +17773,27 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs8ivTVNqKhxNItKVW3bE5GIbG5rOWh5ar2pA7wwmJWVLEn8GGxOcIv7JB-8"
   },
-  "다산정약용함": {
-   "why": "최신예 이지스구축함 다산정약용함의 취역식이 열렸대요.",
-   "topic": "다산정약용함 해군 취역",
+  "박홍근": {
+   "why": "박홍근 의원이 조희대 대법원장 탄핵소추 타이밍이 아쉬웠다고 밝혔대요.",
+   "topic": "박홍근 조희대 탄핵 타이밍 언급",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "warship at sea"
+    "t": "person",
+    "q": "박홍근"
    },
-   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281451511767_0.jpg",
-   "imgs": "부산노컷",
-   "imgu": "https://bs.nocutnews.co.kr/news/6627955",
-   "story": "최신예 이지스구축함 다산정약용함의 해군 취역식이 열렸어요. 부산해군기지에서 정식 전력으로 편입됐어요. 북한의 핵과 미사일 위협에 대응하는 핵심 전력으로 운용돼요.",
+   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220590001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228119400002",
+   "story": "박홍근 기획예산처 장관이 조희대 대법원장 탄핵소추 타이밍이 아쉬웠다고 밝혔어요. 여권 내 주도권 다툼과 과정 관리에 쓴소리를 냈어요. 또한 한국형 시장안정화예비분 제도를 내년 1월부터 시행한다고 밝혔어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR183V403VUQWfD0EeRUdoMb857KTIZpgU1OcApaf683t6aYpiWCxLLnDYwuiM",
    "ft": 1,
-   "fi": {
-    "u": "https://iip.smk.dk/iiif/jp2/kw52jc384_KMSsp657.tif.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
-    "s": "https://api.openverse.org/v1/images/7d1011f3-660c-4883-a29e-8d8a7363d281/thumb/?format=json",
-    "by": "Beecq, Jan Karel Donatus van",
-    "lic": "PD 1.0",
-    "src": "https://open.smk.dk/en/artwork/image/KMSsp657"
-   }
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvcJRR0Ng_NK8vujJTlgNIMwwR1mxdjk2hNwor-0cnKckbGnkWE8O6sjyD_rc"
   },
   "화사": {
    "why": "화사가 30분 노래하고 4억 원을 받았다는 대만 기업 송년회 출연료설이 돌았대요.",
@@ -17829,35 +17823,6 @@
     "src": "https://www.flickr.com/photos/13631562@N00/4946114680"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
-  },
-  "달 착륙": {
-   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
-   "topic": "달 착륙 영상 조작 의혹",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "moon landing footage"
-   },
-   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
-   "imgs": "주간경향",
-   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
-   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
-    "by": "USDAgov",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
   },
   "카카오": {
    "why": "관리자 계정이 탈취되면서 카카오클라우드가 뚫리고 개인정보가 유출됐대요.",
@@ -17913,6 +17878,37 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/61135621@N03/8139585399"
    }
+  },
+  "삼성": {
+   "why": "SK하이닉스가 3D 적층 디램을 넥스트 HBM으로 낙점하며 삼성과 정면 승부를 벌이게 됐대요.",
+   "topic": "삼성 SK하이닉스 HBM4E 경쟁",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "computer memory chip"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46864990.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612285925i",
+   "story": "SK하이닉스가 3D 적층 디램을 차세대 HBM으로 낙점하면서 삼성과 정면 승부를 벌이게 됐대요. 7세대 AI메모리 HBM4E 패권 경쟁이 본격화된 모습이에요. 빅테크 고객들의 요구가 커지는 가운데 양사의 향후 행보가 주목돼요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7594/28799579322_f9e3ce8511_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b52e7dfb-5b36-417b-8387-f8d7fd8c07e3/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/28799579322"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
   },
   "옥주현": {
    "why": "핑클이 22년 만에 완전체로 KBS 설 특집 나우핑클에 출연한대요.",
@@ -17972,28 +17968,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
    }
   },
-  "박홍근": {
-   "why": "박홍근 의원이 조희대 대법원장 탄핵소추 타이밍이 아쉬웠다고 밝혔대요.",
-   "topic": "박홍근 조희대 탄핵 타이밍 언급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "박홍근"
-   },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/22/PYH2026122220590001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228119400002",
-   "story": "박홍근 기획예산처 장관이 조희대 대법원장 탄핵소추 타이밍이 아쉬웠다고 밝혔어요. 여권 내 주도권 다툼과 과정 관리에 쓴소리를 냈어요. 또한 한국형 시장안정화예비분 제도를 내년 1월부터 시행한다고 밝혔어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvcJRR0Ng_NK8vujJTlgNIMwwR1mxdjk2hNwor-0cnKckbGnkWE8O6sjyD_rc"
-  },
   "소비": {
    "why": "회 네 점을 남기고 환불을 요구하는 사연이 전해졌대요.",
    "topic": "거지 소비 환불 논란",
@@ -18017,6 +17991,64 @@
    "st": 0,
    "ft": 1,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVlYMHt_TLCkaRZ46aE7A5GZkBwvjTPCwgc4MhfN8h6h3DlLsHkvtGEGhNhiM"
+  },
+  "달 착륙": {
+   "why": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요.",
+   "topic": "달 착륙 영상 조작 의혹",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "moon landing footage"
+   },
+   "img": "https://img.khan.co.kr/weekly/2026/12/28/news-p.v1.20261225.005419ef1de54a80a1d90e36a653beca_P1.gif",
+   "imgs": "주간경향",
+   "imgu": "https://weekly.khan.co.kr/article/202612281611001",
+   "story": "AI가 달 착륙 영상에서 조작의 또 다른 증거를 찾아냈대요. 미국 항공우주국은 2028년 달 표면 복귀를 목표로 하고 있어요. 중국도 2027년 달 착륙선 첫 시험비행을 계획 중이래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/48334825582_b4e7e5a8f6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5b12475a-4a11-40a6-8def-ccc9b14dd44b/thumb/?format=json",
+    "by": "USDAgov",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/41284017@N08/48334825582"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTc2y9tfMT2QyBcCY8hvg9BauDNIbTcgr-CRfdHsimYROszO18STGGylJlpJGY"
+  },
+  "다산정약용함": {
+   "why": "최신예 이지스구축함 다산정약용함의 취역식이 열렸대요.",
+   "topic": "다산정약용함 해군 취역",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "warship at sea"
+   },
+   "img": "https://file2.nocutnews.co.kr/newsroom/image/2026/12/28/202612281451511767_0.jpg",
+   "imgs": "부산노컷",
+   "imgu": "https://bs.nocutnews.co.kr/news/6627955",
+   "story": "최신예 이지스구축함 다산정약용함의 해군 취역식이 열렸어요. 부산해군기지에서 정식 전력으로 편입됐어요. 북한의 핵과 미사일 위협에 대응하는 핵심 전력으로 운용돼요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR183V403VUQWfD0EeRUdoMb857KTIZpgU1OcApaf683t6aYpiWCxLLnDYwuiM",
+   "ft": 1,
+   "fi": {
+    "u": "https://iip.smk.dk/iiif/jp2/kw52jc384_KMSsp657.tif.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
+    "s": "https://api.openverse.org/v1/images/7d1011f3-660c-4883-a29e-8d8a7363d281/thumb/?format=json",
+    "by": "Beecq, Jan Karel Donatus van",
+    "lic": "PD 1.0",
+    "src": "https://open.smk.dk/en/artwork/image/KMSsp657"
+   }
   }
  },
  "recent": [
@@ -18339,34 +18371,6 @@
    "at": "2026-12-26 21:31",
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "유로",
-   "news": [
-    {
-     "t": "올해 달러 7.9% 뛰었다…4년만 최대 상승률 눈앞",
-     "u": "https://www.yna.co.kr/view/AKR20261225016900009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToNtZaWwAaG5KvaJ4w7SY33wPG8JDPmTvl2kjq24kzyMyEYroyOI9aYS-8UHU"
-    },
-    {
-     "t": "美달러화 올해 8% 넘게 상승…4년 만에 최대 강세",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=04273846645681800",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsZwY-LG-nlQZjvRyxkY8nrjQAaiN0WRnhJayAjZrWXlsjQiUAVvfklOgB2e4"
-    },
-    {
-     "t": "\"유로·엔화도 맥 못 췄는데\"…달러 강세 속 원화의 반전",
-     "u": "https://www.hankyung.com/article/2026122518987",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSW2Foaf8gtRlGuRi-Y3VjnX8QLkxH1z_IioYCzY_VpSa2kjAhJUKKW1LsvaBY"
-    }
-   ],
-   "at": "2026-12-26 00:46",
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ]
   },
   {
    "kw": "시가총액",
@@ -20365,7 +20369,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRswU3451IDmkp5NwDh5UU32qO6Cz0ucoUpBCXL7xmDUSJaAW9A4_JEnX5it2k"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -27525,7 +27529,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBJnCefzPUsHGX_n5eJQ35LzQwuOeiwBO6-UYNUYCBBl7Cwq0fdd22bqtfJl8"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "사회",
    "sec2": []
   },
@@ -27603,7 +27607,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQplWCBasuFVmf4T2_fgp5gMfMl8FV7dAHhGfEa2a53Vg4E8ajYu8uIZpfiJXg"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -27629,7 +27633,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAOEMZcr_uYnbmHAcosoyyAsJq8OmiyOiJlFPnBUuB0g0CM0K1wNTAOAZ30Iw"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -27657,7 +27661,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ6gFUBAog931ghJSGvG1OxNd1f3wU_tvv-XWvH2z0AkUVr6jh2y9UwbzUMXJM"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "IT",
    "sec2": []
   },
@@ -27683,7 +27687,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlmTMxAVkRxqZJi6CYRFuNaJv_bDo0kqP7ykbS9lzseMWSwpFocTDioYTHAVQ"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -27705,13 +27709,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
     },
     {
-     "t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
+     "t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
+     "u": "https://www.mk.co.kr/news/hot-issues/12244593",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "연예",
    "sec2": []
   },
@@ -27737,18 +27741,76 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx3eqd4PG8tLcWHieYVz1sjy1bms0d9k-_vaV3GGFHewXCO9SriGYoXUvOMQ"
     }
    ],
-   "at": "2026-12-29 00:46",
+   "at": "2026-12-29 01:01",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "삼성",
+   "news": [
+    {
+     "t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+     "u": "https://www.hankyung.com/article/202612285925i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+    },
+    {
+     "t": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+     "u": "https://dbr.donga.com/kfocus/view/article_no/4244",
+     "s": "동아비즈니스리뷰",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
+    },
+    {
+     "t": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
+     "u": "https://www.yna.co.kr/view/AKR20261228083200083",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
+    }
+   ],
+   "at": "2026-12-29 01:01",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-29 00:46",
+ "updated": "2026-12-29 01:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "삼성",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+     "u": "https://www.hankyung.com/article/202612285925i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
+    },
+    {
+     "t": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+     "u": "https://dbr.donga.com/kfocus/view/article_no/4244",
+     "s": "동아비즈니스리뷰",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
+    },
+    {
+     "t": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
+     "u": "https://www.yna.co.kr/view/AKR20261228083200083",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcVOFvYNq_GVcPfVJzes4MRCdq_vzNmaMD2LiU0D2wuo3izvSKyVaQd36DoPo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
   {
    "kw": "옥주현",
    "traffic": "1000+",
@@ -27772,8 +27834,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFx3eqd4PG8tLcWHieYVz1sjy1bms0d9k-_vaV3GGFHewXCO9SriGYoXUvOMQ"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -27852,10 +27914,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtOvmPqp4834l0mCK1wGfIkVwWL26tvXgYoXkGC_JcvUPGK2ZFwEPlVkA1iEc"
     },
     {
-     "t": "화사, 30분 노래하고 '4억' 받았다? 대만 기업 송년회 출연료설에 현지 '들썩' [핫피플]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
+     "t": "‘젠슨 황 픽’ 화사, 대만 행사 4억 출연료설에…프로모터 측 “전혀 사실 아냐”",
+     "u": "https://www.mk.co.kr/news/hot-issues/12244593",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVsIEGf6CHSdpLsjGybp7fmmOzukKMKbcHg8TKEh7lXt1NihbHrEZXujx5wF4"
     }
    ],
    "mark": "down",
@@ -27981,7 +28043,7 @@
   },
   {
    "kw": "박홍근",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "박홍근 \"조희대 탄핵 타이밍 아쉬워…與갈등, 주도권 문제도\"",
@@ -28006,36 +28068,6 @@
    "d": -1,
    "sec": "정치",
    "sec2": []
-  },
-  {
-   "kw": "삼성 갤럭시 z 폴드 6",
-   "traffic": "",
-   "news": [
-    {
-     "t": "갤럭시Z폴드9, S펜 돌아오나…삼성 노트 앱에서 단서 포착",
-     "u": "https://zdnet.co.kr/view/?no=20261228163115",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzs8ivTVNqKhxNItKVW3bE5GIbG5rOWh5ar2pA7wwmJWVLEn8GGxOcIv7JB-8"
-    },
-    {
-     "t": "삼성전자, 폴더블 디지타이저 기술 美 특허…S펜 돌아오나",
-     "u": "https://www.etoday.co.kr/news/view/2665097",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4sMUzSQHZQofwIhTFjkHQT5uyEA0vdNkxCskpn_3qEpJa39w_LORDXzXoZo8"
-    },
-    {
-     "t": "‘Z 플렉스’ 상표 출원한 삼성전자, 차세대 폼팩터로 초격차 이어갈까",
-     "u": "http://www.ftoday.co.kr/news/articleView.html?idxno=372644",
-     "s": "파이낸셜투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSv05jChadoagLLa_7cYYoSZ-yQY0NUpETOf3LDZeEYGNZX_q_3YUCM-hxzg"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
   }
  ]
 }
