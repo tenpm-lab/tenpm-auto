@@ -268,8 +268,8 @@ const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{E
 const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
 // 시간은 AI 어림값(meta.json), 인분은 영상에 적힌 값이 먼저
 const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; return [m ? `약 ${m >= 60 ? Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + m % 60 + '분' : '') : m + '분'}` : '', n ? `${r.serv ? '' : '약 '}${String(n).replace(/인분$/, '')}인분` : ''].filter(Boolean).join(' · '); };
-// 양념 빼고 모든 재료에 분량이 있는 레시피 (12/29 사장님 "얼만큼 들어가야 하는지도 나와야 해")
-const full = r => r.ing.every(x => x.b || (x.q && x.q !== '영상 확인'));
+// 양념까지 모든 재료에 분량이 있는 레시피 (12/29 사장님 "얼만큼 들어가야 하는지도 나와야 해")
+const full = r => r.ing.every(x => x.q && x.q !== '영상 확인');
 const gist = r => { const m = mains(r); return `${when(r) ? when(r) + ' · ' : ''}재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${showDish ? ' · ' + esc(r.dish) : ''} · 조회 ${man(r.views)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
