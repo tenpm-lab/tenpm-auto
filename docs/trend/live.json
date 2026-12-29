@@ -871,7 +871,7 @@
   {
    "kw": "스크린골프",
    "first": "08:32",
-   "last": "09:31",
+   "last": "09:46",
    "best": 1,
    "news": [
     {
@@ -901,7 +901,7 @@
   {
    "kw": "이동건",
    "first": "08:32",
-   "last": "09:31",
+   "last": "09:46",
    "best": 2,
    "news": [
     {
@@ -985,7 +985,7 @@
   {
    "kw": "육군",
    "first": "09:01",
-   "last": "09:31",
+   "last": "09:46",
    "best": 1,
    "news": [
     {
@@ -1013,7 +1013,7 @@
   {
    "kw": "가스 터빈",
    "first": "09:01",
-   "last": "09:31",
+   "last": "09:46",
    "best": 2,
    "news": [
     {
@@ -1041,7 +1041,7 @@
   {
    "kw": "고향사랑기부제",
    "first": "09:16",
-   "last": "09:31",
+   "last": "09:46",
    "best": 1,
    "news": [
     {
@@ -1069,7 +1069,7 @@
   {
    "kw": "투수",
    "first": "09:16",
-   "last": "09:31",
+   "last": "09:46",
    "best": 2,
    "news": [
     {
@@ -1093,33 +1093,37 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "공무원 노동조합",
+   "first": "09:46",
+   "last": "09:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "u": "https://nuriilbo.com/news/article.html?no=968587",
+     "s": "누리일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0sfCoJi9p5eZfOQd9O0Hy0RDiQji_SmE8KZJGm9WrwGNdwUspvsgeEW3YZw"
+    },
+    {
+     "t": "파주시공무원노조, 최병갑 부시장에 공로패 전달",
+     "u": "https://www.pajutimes.com/news/articleView.html?idxno=51981",
+     "s": "파주타임스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlCX79qlpDuX5GW0UeXKZYdoWjHP0XikeDGhxu7ZY9ywp14CCgFJkCyJXTD1s"
+    },
+    {
+     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "u": "https://www.hksisaeconomy.com/news/article.html?no=1334575",
+     "s": "한국시사경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHN1b1dAXGYlhjhJ4fVs_Ba9qizHg0EyhwHJafehnpmVuIsP9SzCcjtnz9BA"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "전기 자동차": {
-   "why": "토요타가 내년에 전고체 배터리를 탑재한 전기차를 공개한대요.",
-   "topic": "토요타 전고체 전기차 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "electric car solid state battery"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026121709412113673_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/living/2026/12/17/2026121709412113673",
-   "story": "토요타가 이르면 내년에 전고체 배터리를 탑재한 첫 전기차를 공개할 예정이래요. 차세대 배터리 상용화를 앞두고 한·중·일 기업들이 생산 능력 확충에 속도를 내고 있어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlHNSfm0kTgZaX7T24PjXWFcIfvukR70CS9XB-CIRnJLydHUfy7l5X-bXf1z0"
-  },
   "현대카드": {
    "why": "정태영 부회장이 해킹 2주 만에 직접 사과했대요.",
    "topic": "현대카드 해킹 사고 사과",
@@ -18422,37 +18426,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr6W8GvPk4hPGD4cx26l4b2oxyk4dBfG4NQwGG_Jm2IP0OnqsW4kOmw7H3FI0"
   },
-  "스크린골프": {
-   "why": "미국 스크린 골프 인구가 1060만명이며 80%가 40대 이하래요.",
-   "topic": "스크린골프 미국 인구 1060만명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "스포츠"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "indoor golf simulator"
-   },
-   "img": "https://img9.yna.co.kr/photo/reuters/2026/12/28/PRU20261228087101009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228071300007",
-   "story": "미국 스크린 골프 인구가 1060만명이며 80%가 40대 이하래요. 타이거 우즈와 김주형이 TGL 개막전에서 패배했어요. 반면 김시우는 스크린골프 리그 데뷔전에서 승리를 거뒀어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_KXJQBfMxVz3LUSpPpkNU6Z_MZ3FfBo6P-j71kQWi5Axoc4LOjin0hiFWCe8",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/82/Indoor_golf_simulator.JPG",
-    "s": "https://api.openverse.org/v1/images/9573f665-31f7-4415-9de8-92e69db549c2/thumb/?format=json",
-    "by": "Ohconfucius",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=17775120"
-   }
-  },
   "대중교통": {
    "why": "부산시가 지속가능 교통도시 평가에서 2년 연속 최우상을 받았대요.",
    "topic": "지속가능 교통도시 평가",
@@ -18511,35 +18484,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCYMMOZpehLr_SznwxzudH7ymKyYoHDG3ZkzsZp7xALkNrjOiVLQrySjv_TNU"
   },
-  "투수": {
-   "why": "프로야구 NC가 메이저리그에서 활약한 투수 우드포드를 영입했대요.",
-   "topic": "NC 다이노스 투수 우드포드 영입",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball pitcher throwing"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MRSWKNZVGVQWMNDFGJTDOMLEMM.jpg?auth=7ab58fe2c89b37378af71e3db94cbf0ceda426ab57bb8f835defb400d7d3d47f&width=530&height=278&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/29/G5QTKMTBMU2DQNTDG44WINBSME/",
-   "story": "프로야구 NC가 메이저리그에서 7시즌 동안 활약한 투수 우드포드를 영입했어요. 계약금 14만 달러와 연봉 56만 달러 등 총액 90만 달러의 조건이에요. 우드포드는 등록명 '우드포드'로 팀에서 활약할 예정이에요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2227/2121364107_932c048748_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a5f8d732-8084-4e2d-9ee8-114c82596702/thumb/?format=json",
-    "by": "PhotopediaPhotos",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12150723@N06/2121364107"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4NZLYx7tQS4ZY-I9FglDfwGfSdMZOOsUuEkYfWq1EhRKg2BPcsjGdyjDeFGo"
-  },
   "육군": {
    "why": "병사 부족 현실화로 내년부터 육군 학교기관 2곳에 민간 인력을 시범 투입한대요.",
    "topic": "육군 부대 경비 민간 투입",
@@ -18569,6 +18513,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1OWLKWFit1G157AdVRWpf_tqQVnuM94gPCmr-eI-g9DvV1D4hUmpJJuJn-8U"
   },
+  "공무원 노동조합": {
+   "why": "파주시통합공무원노동조합이 최병갑 부시장에 공로패를 전달했대요.",
+   "topic": "파주시공무원노조 공로패 전달",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "plaque award"
+   },
+   "img": "https://www.nuriilbo.com/data/photos/portnews/202612/20261229080149-93551.jpg",
+   "imgs": "누리일보",
+   "imgu": "https://nuriilbo.com/news/article.html?no=968587",
+   "story": "파주시통합공무원노동조합이 최병갑 부시장에게 공로패를 전달했어요. 노사 간 화합과 신뢰를 높이는 데 기여한 공로를 기리기 위해서래요. 재임 기간 조합원의 목소리에 귀 기울여 준 점에 감사의 뜻을 전했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gowan_A_Criminal_Mind_Platinum_Plaque_Award_Presentation.jpg",
+    "s": "https://api.openverse.org/v1/images/f49dcc66-0498-4c79-9b12-6bbea73ba48e/thumb/?format=json",
+    "by": "Goldrecorddaddy",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=74268249"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0sfCoJi9p5eZfOQd9O0Hy0RDiQji_SmE8KZJGm9WrwGNdwUspvsgeEW3YZw"
+  },
   "고향사랑기부제": {
    "why": "인천시가 세무사회와 고향사랑기부제 활성화를 위한 협약을 맺었대요.",
    "topic": "인천시 고향사랑기부 활성화 협약",
@@ -18597,6 +18570,66 @@
     "src": "https://www.flickr.com/photos/39528550@N02/8565584120"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUg3IPOriIXhGem-0P_LGe7EMY3mnn5lbVo5eGUm9HhCfp259QFruL7BKjquk"
+  },
+  "투수": {
+   "why": "프로야구 NC가 메이저리그에서 활약한 투수 우드포드를 영입했대요.",
+   "topic": "NC 다이노스 투수 우드포드 영입",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball pitcher throwing"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MRSWKNZVGVQWMNDFGJTDOMLEMM.jpg?auth=7ab58fe2c89b37378af71e3db94cbf0ceda426ab57bb8f835defb400d7d3d47f&width=530&height=278&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/baseball/2026/12/29/G5QTKMTBMU2DQNTDG44WINBSME/",
+   "story": "프로야구 NC가 메이저리그에서 7시즌 동안 활약한 투수 우드포드를 영입했어요. 계약금 14만 달러와 연봉 56만 달러 등 총액 90만 달러의 조건이에요. 우드포드는 등록명 '우드포드'로 팀에서 활약할 예정이에요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2227/2121364107_932c048748_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5f8d732-8084-4e2d-9ee8-114c82596702/thumb/?format=json",
+    "by": "PhotopediaPhotos",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12150723@N06/2121364107"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4NZLYx7tQS4ZY-I9FglDfwGfSdMZOOsUuEkYfWq1EhRKg2BPcsjGdyjDeFGo"
+  },
+  "스크린골프": {
+   "why": "미국 스크린 골프 인구가 1060만명이며 80%가 40대 이하래요.",
+   "topic": "스크린골프 미국 인구 1060만명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "스포츠"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "indoor golf simulator"
+   },
+   "img": "https://img9.yna.co.kr/photo/reuters/2026/12/28/PRU20261228087101009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228071300007",
+   "story": "미국 스크린 골프 인구가 1060만명이며 80%가 40대 이하래요. 타이거 우즈와 김주형이 TGL 개막전에서 패배했어요. 반면 김시우는 스크린골프 리그 데뷔전에서 승리를 거뒀어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_KXJQBfMxVz3LUSpPpkNU6Z_MZ3FfBo6P-j71kQWi5Axoc4LOjin0hiFWCe8",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/82/Indoor_golf_simulator.JPG",
+    "s": "https://api.openverse.org/v1/images/9573f665-31f7-4415-9de8-92e69db549c2/thumb/?format=json",
+    "by": "Ohconfucius",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=17775120"
+   }
   },
   "이동건": {
    "why": "조윤희가 방송에서 이동건과의 결혼생활에 대해 입을 열었대요.",
@@ -18948,58 +18981,6 @@
    "sec2": []
   },
   {
-   "kw": "적금",
-   "news": [
-    {
-     "t": "진짜 연 8% 맞나?…예·적금 금리조건 이곳에서 한눈에",
-     "u": "https://www.hankyung.com/article/202612241095i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQeMwezD_7EQ28JMLhFsPepzB4u4HdIjHVROsKsdqLUwG6BehP0UUeKrOhS1V8"
-    },
-    {
-     "t": "생애주기 맞춤형 상품 쉽게 찾는다…상품공시시스템 개선",
-     "u": "https://www.yna.co.kr/view/AKR20261223072200002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB3AX_HgJaOZt55mQOag5IgY1_nwSzUXaCpn_cFFHp3JyW3heEJ92zca7w1Og"
-    },
-    {
-     "t": "금융상품 비교공시시스템서 고령자·청년 특화상품 검색 쉬워진다",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=03703126645681472",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW0De5xFpLBtayjU3v7912bPH-aT3kVyCGXaDrfh4ib-oY1zsmBTep4rgghrA"
-    }
-   ],
-   "at": "2026-12-26 09:31",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "sk하이닉스",
-   "news": [
-    {
-     "t": "삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소",
-     "u": "https://www.donga.com/news/Society/article/all/20261225/135266393/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYhTArZItjSMe3vvTJNXvpCGMZVdEPu6A6ztbxn88s3JB6egjWj6Yd2a4FArU"
-    },
-    {
-     "t": "삼성 동기·로펌 前대표의 '3900억 기술 유출' 전말…SK하닉 협력사 등록까지",
-     "u": "https://www.news1.kr/society/court-prosecution/6398466",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZS3iNrSI7ZLSeAhm5OB0lagurY2rcfJ_Fcvi0vKcpjC3uF63dQtAhLtwUP8c"
-    },
-    {
-     "t": "[취재일기] 기술 털고 법망 뚫는 ‘내부자들’",
-     "u": "https://www.sisajournal.com/news/articleView.html?idxno=397805",
-     "s": "시사저널",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9tH_WbsxskLKHVGSi_kb27FngVP5tH2bnPyY3JPnAPz3d6o4deKCO9EdIqXc"
-    }
-   ],
-   "at": "2026-12-26 09:31",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "육군",
    "news": [
     {
@@ -19021,7 +19002,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0VWN5oVfUUvzjv4lgwOHCCG9RligAuuTdcMyZZkKbMQwKTuUNeovFcdQvvHs"
     }
    ],
-   "at": "2026-12-29 09:31",
+   "at": "2026-12-29 09:46",
    "sec": "사회",
    "sec2": []
   },
@@ -27974,7 +27955,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv4T4lZhhE7VChxTgeI-0-0trLXvwViEMupOFoesBkPnjNXLa56bzD1S_lIsA"
     }
    ],
-   "at": "2026-12-29 09:31",
+   "at": "2026-12-29 09:46",
    "sec": "생활",
    "sec2": [
     "스포츠"
@@ -28002,7 +27983,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY5fnQpZD6Sjj5vkX7bhrfSL3uGFT5qmGnSg_8ZegsZl25Oz0Toj4z2Qd8ybk"
     }
    ],
-   "at": "2026-12-29 09:31",
+   "at": "2026-12-29 09:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28080,7 +28061,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDqztQGAvX_gMX9KXx5n1JJzZ82fq2RJ5-4LhympAfo1-aFQ273vpNFqpMnbs"
     }
    ],
-   "at": "2026-12-29 09:31",
+   "at": "2026-12-29 09:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28106,7 +28087,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqrl76MuNgxvDLjgcWQMRMyd1q8fjjaDTRLKGhSk7g4QwnRfqsK33j86AZaZA"
     }
    ],
-   "at": "2026-12-29 09:31",
+   "at": "2026-12-29 09:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28132,18 +28113,72 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdE62vmbRf2CNDbUvbS1JM2Nc5QkxiUgl7alwOs_Hr_aEF1NT-y2pSwzQ9vqs"
     }
    ],
-   "at": "2026-12-29 09:31",
+   "at": "2026-12-29 09:46",
    "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "공무원 노동조합",
+   "news": [
+    {
+     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "u": "https://nuriilbo.com/news/article.html?no=968587",
+     "s": "누리일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0sfCoJi9p5eZfOQd9O0Hy0RDiQji_SmE8KZJGm9WrwGNdwUspvsgeEW3YZw"
+    },
+    {
+     "t": "파주시공무원노조, 최병갑 부시장에 공로패 전달",
+     "u": "https://www.pajutimes.com/news/articleView.html?idxno=51981",
+     "s": "파주타임스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlCX79qlpDuX5GW0UeXKZYdoWjHP0XikeDGhxu7ZY9ywp14CCgFJkCyJXTD1s"
+    },
+    {
+     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "u": "https://www.hksisaeconomy.com/news/article.html?no=1334575",
+     "s": "한국시사경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHN1b1dAXGYlhjhJ4fVs_Ba9qizHg0EyhwHJafehnpmVuIsP9SzCcjtnz9BA"
+    }
+   ],
+   "at": "2026-12-29 09:46",
+   "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 09:31",
+ "updated": "2026-12-29 09:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "공무원 노동조합",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "u": "https://nuriilbo.com/news/article.html?no=968587",
+     "s": "누리일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy0sfCoJi9p5eZfOQd9O0Hy0RDiQji_SmE8KZJGm9WrwGNdwUspvsgeEW3YZw"
+    },
+    {
+     "t": "파주시공무원노조, 최병갑 부시장에 공로패 전달",
+     "u": "https://www.pajutimes.com/news/articleView.html?idxno=51981",
+     "s": "파주타임스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTlCX79qlpDuX5GW0UeXKZYdoWjHP0XikeDGhxu7ZY9ywp14CCgFJkCyJXTD1s"
+    },
+    {
+     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
+     "u": "https://www.hksisaeconomy.com/news/article.html?no=1334575",
+     "s": "한국시사경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHN1b1dAXGYlhjhJ4fVs_Ba9qizHg0EyhwHJafehnpmVuIsP9SzCcjtnz9BA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
   {
    "kw": "고향사랑기부제",
    "traffic": "200+",
@@ -28167,8 +28202,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqrl76MuNgxvDLjgcWQMRMyd1q8fjjaDTRLKGhSk7g4QwnRfqsK33j86AZaZA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28195,8 +28230,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdE62vmbRf2CNDbUvbS1JM2Nc5QkxiUgl7alwOs_Hr_aEF1NT-y2pSwzQ9vqs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28223,8 +28258,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0VWN5oVfUUvzjv4lgwOHCCG9RligAuuTdcMyZZkKbMQwKTuUNeovFcdQvvHs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28251,44 +28286,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDqztQGAvX_gMX9KXx5n1JJzZ82fq2RJ5-4LhympAfo1-aFQ273vpNFqpMnbs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
   {
-   "kw": "스크린골프",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나",
-     "u": "https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4sLKguAjj2hJl61WmrWheLQPXzJorwQAEwVAQ_5U5TnnT35f2AxxgXyTuEOM"
-    },
-    {
-     "t": "홍현지, 골프존 차이나 오픈 첫 한국인 우승…총상금 2,000만 위안",
-     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3794728",
-     "s": "국제뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSSK9CC5fxsr6Lad1h8Hhd3GKoOeOKGlMTdqAf19HzR43XV_6smTX7-fB2rxE"
-    },
-    {
-     "t": "홍현지 10억 잭팟에 우즈까지 출격, 필드 넘보는 스크린골프",
-     "u": "https://www.dailian.co.kr/news/view/1732313/%ED%99%8D%ED%98%84%EC%A7%80-10%EC%96%B5-%EC%9E%AD%ED%8C%9F-%EC%9A%B0%EC%A6%88-%EC%B6%9C%EA%B2%A9-%ED%95%84%EB%93%9C-2026",
-     "s": "데일리안",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv4T4lZhhE7VChxTgeI-0-0trLXvwViEMupOFoesBkPnjNXLa56bzD1S_lIsA"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
-   "sec2": [
-    "스포츠"
-   ]
-  },
-  {
    "kw": "이동건",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "여배우 일상 맞나요? 반려견 관리에 진심인 한보름의 동물농장급 하루 | #솔로라서2 EP.04 SBS Plus 매주 (월) 밤 8시 40분",
@@ -28315,8 +28320,38 @@
    "sec2": []
   },
   {
+   "kw": "스크린골프",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나",
+     "u": "https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4sLKguAjj2hJl61WmrWheLQPXzJorwQAEwVAQ_5U5TnnT35f2AxxgXyTuEOM"
+    },
+    {
+     "t": "홍현지, 골프존 차이나 오픈 첫 한국인 우승…총상금 2,000만 위안",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3794728",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSSK9CC5fxsr6Lad1h8Hhd3GKoOeOKGlMTdqAf19HzR43XV_6smTX7-fB2rxE"
+    },
+    {
+     "t": "홍현지 10억 잭팟에 우즈까지 출격, 필드 넘보는 스크린골프",
+     "u": "https://www.dailian.co.kr/news/view/1732313/%ED%99%8D%ED%98%84%EC%A7%80-10%EC%96%B5-%EC%9E%AD%ED%8C%9F-%EC%9A%B0%EC%A6%88-%EC%B6%9C%EA%B2%A9-%ED%95%84%EB%93%9C-2026",
+     "s": "데일리안",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv4T4lZhhE7VChxTgeI-0-0trLXvwViEMupOFoesBkPnjNXLa56bzD1S_lIsA"
+    }
+   ],
+   "mark": "down",
+   "d": -2,
+   "sec": "생활",
+   "sec2": [
+    "스포츠"
+   ]
+  },
+  {
    "kw": "대중교통",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "[부산소식] 부산시, 지속가능 교통도시 평가 2년 연속 최우수상",
@@ -28337,8 +28372,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvM1vs7uFc_4jCeEkKYzGqfLk-hhsA6F0mEcJcFhxxxmBEMATPtnqpeW8Mqi0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28365,8 +28400,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32OBklnm9gLTfaAEjIyaj3I_YDS8AHGUd0IqhsDEyL2QsYcSwJzD4X1OuPmw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28393,41 +28428,10 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
-  },
-  {
-   "kw": "반도체",
-   "traffic": "",
-   "news": [
-    {
-     "t": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261229010351072",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxXOzVaaxorWIGwAcoM9ePhM15fzMOAEiR7VwSn7GP6-kqgMJQ6Anj7OaiUYo"
-    },
-    {
-     "t": "쿠바 때린 트럼프에도 유가는 뒷걸음 … 시장은 이란을 봤다",
-     "u": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950025.html",
-     "s": "뉴데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0kg9f_NlBjqPOqDGwIHA5rkf4G8GdggO3v-iyGH4c4xqrWSi4kNP8PQmk7IM"
-    },
-    {
-     "t": "中 반도체 규제·쿠바 공습에 뉴욕증시 ↓…AI 투자 불안 확산[월스트리트in]",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02184486645683440&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx73HIB5yHvetT2C9t_O1NI2Znnn2NTyxfkCZfXZmfPR3YQfZ9bR6paJRPr6c"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "정치",
-    "IT"
-   ]
   }
  ]
 }
