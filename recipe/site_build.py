@@ -1,5 +1,6 @@
 """recipe/data/*.json → docs/kkinipick/data.json (끼니픽 화면용). 자체 점수는 싣지 않고 유튜브 수치는 그대로만."""
 import json, glob, pathlib
+import mixed
 here = pathlib.Path(__file__).parent
 src = here / "data"
 out = here.parent / "docs" / "kkinipick" / "data.json"
@@ -16,10 +17,11 @@ def qty(rid, x):
     if not x.get("qv") and x.get("n") in V.get(rid, {}).get("w", []) and any(c.isdigit() for c in q): return ""
     return q
 # 첫 화면이 빨리 뜨게 만드는 순서는 steps.json 으로 나눔(data.json 에는 개수 ns 만)
-for f in sorted(glob.glob(str(src / "*.json"))):
-    d = json.load(open(f, encoding="utf-8"))
+docs = [json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(str(src / "*.json")))]
+keep = mixed.clean([(d["menu"], d["recipes"]) for d in docs])   # 다른 요리 영상 섞인 것 빼기
+for d in docs:
     rs = []
-    for r in d["recipes"]:
+    for r in keep[d["menu"]]:
         ing = [[x.get("n", "").replace("무우", "무"), qty(r["id"], x), 0 if x.get("r") == 0 else 1, 1 if x.get("b") == 1 else 0] for x in r.get("ing") or []]
         if not ing: continue
         o = {"id": r["id"], "t": r["title"], "ch": r["ch"].strip(), "v": r.get("views") or 0, "l": r.get("likes") or 0,

@@ -342,9 +342,9 @@ function browse(title) {
 /* ---------- 화면 ---------- */
 // 화면 이동은 브라우저 방문 기록에 쌓는다 (폰 뒤로 가기·화살표가 같이 움직이게)
 let cur = { v: 'home' };
-const st = { q: '', home: '', limit: 10, near: 10, sort: '', group: '채소', sf: 'all' };
+const st = { q: '', home: '', limit: 10, near: 10, rl: 15, sort: '', group: '채소', sf: 'all' };
 history.scrollRestoration = 'manual';
-const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, near: st.near, now: st.now, soon: st.soon, sort: st.sort, kind: st.kind, home: st.home });
+const entry = (n, y) => ({ ...cur, n, y, limit: st.limit, near: st.near, rl: st.rl, now: st.now, soon: st.soon, sort: st.sort, kind: st.kind, home: st.home });
 const depth = () => history.state?.n || 0;
 function go(v, arg, replace = false) {
   const same = v === cur.v && arg === cur.arg;
@@ -354,7 +354,7 @@ function go(v, arg, replace = false) {
   render(); scrollTo(0, 0);
 }
 function show(p) {
-  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 10; st.home = p.home || ''; st.near = p.near || 10; st.now = p.now; st.soon = p.soon; st.sort = p.sort || ''; st.kind = p.kind || '';
+  cur = { v: p.v, arg: p.arg }; st.limit = p.limit || 10; st.rl = p.rl || 15; st.home = p.home || ''; st.near = p.near || 10; st.now = p.now; st.soon = p.soon; st.sort = p.sort || ''; st.kind = p.kind || '';
   if (cur.v === 'review' && !st.rv) st.rv = reviewForm(cur.arg);
   render(); scrollTo(0, p.y || 0);
 }
@@ -434,13 +434,13 @@ const V = {
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
     const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${sure(r) ? `<span class="tag">${sure(r) === 2 ? '분량 ✓' : '분량 ✓ 영상'}</span>` : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
     const sv = S.saved.includes(r.id), my = S.rev[r.id];
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
-    const row = x => { const h = have(x); return `<div class="ing"><span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span><span class="grow">${esc(x.n)} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(x.q || '영상 확인')}</span></div>`; };
+    const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(x.n)} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(x.q || '영상 확인')}</span></div>`; };
     const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
     return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:22px">${esc(r.title)}</h1><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
     </div>
@@ -775,8 +775,9 @@ document.addEventListener('click', e => {
   if (d.tab) { st.q = ''; go(d.tab); }
   else if (d.go) go(d.go);
   else if ('back' in d) back();
+  else if ('morerec' in d) { st.rl += 30; redraw(scrollY); }
   else if ('more' in d) { st.limit += 20; render(); }
-  else if (d.dish) { st.sort = ''; go('dish', d.dish); st.kind = ''; render(); }
+  else if (d.dish) { st.sort = ''; st.rl = 15; go('dish', d.dish); st.kind = ''; render(); }
   else if (d.wrong) report(d.wrong, d.why);
   else if (d.rec) go('rec', d.rec);
   else if (d.group) { st.group = d.group; render(); }
@@ -799,8 +800,8 @@ document.addEventListener('click', e => {
   else if ('shut' in d) closeSpin();
   else if (d.go2) { hideSpin(); st.sort = ''; go('dish', d.go2, true); st.kind = ''; render(); }   // 룰렛 칸의 방문 기록을 요리 화면으로 바꿈
   else if ('clear' in d) { if (t.dataset.sure) { S.fridge = []; keep(); render(); } else { t.dataset.sure = 1; t.textContent = '한 번 더 누르면 비워요'; } }
-  else if (d.sort) { st.sort = d.sort; render(); }
-  else if ('kind' in d) { st.kind = d.kind; render(); }
+  else if (d.sort) { st.sort = d.sort; st.rl = 15; render(); }
+  else if ('kind' in d) { st.kind = d.kind; st.rl = 15; render(); }
   else if (d.sf) { st.sf = d.sf; render(); }
   else if (d.save) { const id = d.save; S.saved = S.saved.includes(id) ? S.saved.filter(x => x !== id) : [id, ...S.saved]; keep(); render(); }
   else if ('random' in d) { const ids = S.saved.filter(i => byId[i]); const id = ids[Math.floor(Math.random() * ids.length)]; toast('오늘은 ' + byId[id].dish + '!'); go('rec', id); }
