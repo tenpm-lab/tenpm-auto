@@ -637,7 +637,7 @@
   {
    "kw": "원자력 잠수함",
    "first": "06:46",
-   "last": "07:01",
+   "last": "07:28",
    "best": 1,
    "news": [
     {
@@ -693,28 +693,144 @@
    "sec2": []
   },
   {
-   "kw": "kia 타이거즈",
-   "first": "07:01",
-   "last": "07:01",
+   "kw": "의사",
+   "first": "07:28",
+   "last": "07:28",
    "best": 1,
    "news": [
     {
-     "t": "200승 앞둔 양현종도 안심 못한다...박터지는 KIA 국내파 선발경쟁, 정상도전의 동력일까",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/29/MZTDMMZTMRSDMOBQMM2DIYZZGA/",
+     "t": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
+    },
+    {
+     "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148318",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzszr8JJmFwvqt-Vx2XEaIjcNKN_8lReIA3Q12G5ZxVgqmC83fM2UvQvcPSDc"
+    },
+    {
+     "t": "의사 면허번호까지 털렸다…의협·메디스태프 잇단 해킹",
+     "u": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPSl4u3PAHGvek686MhmEI7-rdfzqHvvdFCaTkIo0XmxEaZvJEn8D3qHeAuS8"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "경제",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 2,
+   "news": [
+    {
+     "t": "“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책대출 봤더니 [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8749220",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
+    },
+    {
+     "t": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229130900002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgnZ5XtJ-_YtZsg7wXX9ueZniezv2AeE-_FyHJ1wSLCDhzrKBA9EfcQ-YO8KI"
+    },
+    {
+     "t": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 “더 나빠질 것”…최우선 국정과제 ‘민생경제 활성화’",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318827",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "세르비아",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 3,
+   "news": [
+    {
+     "t": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
+     "u": "https://www.hankyung.com/article/2026122865631",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
+    },
+    {
+     "t": "세르비아 폭발 조사에 러 참여?…총리 지명자 \"가능성 배제 안해\"",
+     "u": "https://www.yna.co.kr/view/AKR20261230003700081",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStFzZcygIZc15vhh2_8rbko5IJMg1em6pNN7Uum_nPcJO3MZqkUNaxvKK0R0g"
+    },
+    {
+     "t": "[여명] 청년의 상식이 바꾼 2026년",
+     "u": "https://www.sedaily.com/article/20132385",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "kia 타이거즈",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 4,
+   "news": [
+    {
+     "t": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa5Z5K3uZkWHmQT0GKQwS06h4HzBmrx0yFwCJxjMRVc-n6VC_8cL-MgyB384M"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
     },
     {
-     "t": "“내 자리 없다, 살아남아야 한다”…2년 만에 두 자릿수 승리, 그러나 경쟁 강조한 대투수",
-     "u": "https://sports.donga.com/sports/article/all/20261229/135277719/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9piGVs2wo1Mo2IAJ7pYplfITTf3nz-wfuz0hmih9_8TieSgTN9jizWSkrnZk"
+     "t": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xahjk83FOOYcuB2hDyrGzYNYNbL61oqlGnvMgdFvI532Jy4MuUdoRU0w9sc"
     },
     {
-     "t": "100억 홍창기도, 56억 전상현도 잡았다… 다만, KIA의 마지막 퍼즐은 아직 해결하지 못했다",
-     "u": "https://www.fnnews.com/news/202612280056487649",
+     "t": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
+     "u": "https://mydaily.co.kr/page/view/2026122923363067937",
+     "s": "마이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "스완지 시티 대 qpr",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 6,
+   "news": [
+    {
+     "t": "엄지성, 시즌 5호 도움…3경기 연속 공격포인트",
+     "u": "https://www.yna.co.kr/view/MYH20261227009100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRym_hhQHeLXWScrDic8LWKI3wjbpfVi6lQpcqRnoGqvYGP17jIxKWC61FLgmU"
+    },
+    {
+     "t": "\"126G 뛴 브라질 윙어는 멕시코행, 엄지성은 재계약론!\" 24세 한국인이 바꾼 스완지 측면의 권력 지형",
+     "u": "https://www.fnnews.com/news/202612280151185745",
      "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJjqbBzucTfhxUzy-B0C56KqJiiNPpo-dIx3IA-HvzuJ2BO8D5hiNx75_UulM"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4GtbzE2PZ8ozYKuiUKFEflaR359-W8BGDeq9jjihGQ0YDpQhkV4xBj8rS_KY"
+    },
+    {
+     "t": "스완지 엄지성, 시즌 5호 도움으로 3경기 연속 공격포인트…팀은 무승부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227093624O0Y",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH7JNqaCqaL8P58AX3S-uHB6wq6ZYji_1pofH2YwZxQcj-23_qFqvBl0w3zGA"
     }
    ],
    "sec": "스포츠",
@@ -722,126 +838,6 @@
   }
  ],
  "why": {
-  "신차": {
-   "why": "SUV 완전변경부터 PBV까지 총력전에 나선다고 했대요.",
-   "topic": "현대차기아 2027년 신차 공세",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "new car release"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122401003066200321511.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=03890086645681800&mediaCodeNo=257",
-   "story": "현대자동차와 기아가 2027년 주력 차종의 상품성 개선과 전동화 신차를 앞세워 판매 확대에 나섰어요. 국내에서는 스포츠유틸리티차가 선봉에 서고 해외에서는 맞춤형 하이브리드와 전기차를 투입한대요. 완성차 수요 둔화와 중국 업체의 공세에 맞서 총력전을 펼칠 예정이에요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3742/12500657845_f7c9678669_b.jpg",
-    "s": "https://api.openverse.org/v1/images/df252a3d-7b26-4622-bb22-ba936ed23d30/thumb/?format=json",
-    "by": "charles cars",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/92622665@N08/12500657845"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbwmomV7aV9GN88iiB8D17gbZTRivD0SHrudDrJ-eIjy0tzPqxa8o_aq2xFQU"
-  },
-  "임혜진": {
-   "why": "임혜진 치어리더가 빛이 나는 미소를 지어 보였대요.",
-   "topic": "임혜진 치어리더 미소",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cheerleader smiling"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GJRWIODGHFSTOOBUMU3DQMRZMQ.jpg?auth=ba80c66f23e1ac955dcc7fb11afc03c9d748723af7ed6bf034f740d6e7e14b1d&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/sports/sports_photo/2026/12/23/GA2TMM3FGY2DCMZRGY2DMYLEHE/",
-   "story": "서울 송파구 잠실학생체육관에서 프로농구 경기가 열렸어요. 경기 중 치어리더들의 응원과 활약이 이어졌어요. 이날 서울 삼성은 수원 KT를 상대로 승리를 거뒀어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2926/13913601218_aaa4373efe_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ef453985-0d54-4db0-8ac3-8376ec870006/thumb/?format=json",
-    "by": "kennethkonica",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/38912465@N00/13913601218"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW8RbZ1jCXsu0pINnpKY9rkJa0G1fQC7Ylua3lC0TjjWeZuolw9CzAxAlk0yk"
-  },
-  "원희": {
-   "why": "이정현과 아일릿이 만나 1,300만 뷰 챌린지를 함께했대요.",
-   "topic": "아일릿 원희 이정현 만남",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "korean idol group"
-   },
-   "img": "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/24/6b2d1463b8062ecd5b7ec865/thumbnail/6b2d1463b8062ecd5b7ec865_upload_1798119603985.jpg",
-   "imgs": "대한민국 대표 공영미디어 KBS",
-   "imgu": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026232547-01-000_MFSC5&program_code=T2019-0286&program_id=PS-2026232547-01-000&section_code=04&broadcast_complete_yn=N&section_id=10742",
-   "story": "가수 이정현의 집에 아일릿 윤아와 원희가 방문했어요. 이정현과 아일릿이 함께 찍은 챌린지 영상은 1,300만 뷰를 돌파했어요. 이정현은 과거 전성기 시절 미남 연예인에게 고백받았던 일화를 공개했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2843/10491849356_97b46e7c08_b.jpg",
-    "s": "https://api.openverse.org/v1/images/88553a89-8629-4337-9c2f-13c2f495158b/thumb/?format=json",
-    "by": "noeljordan",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/89209149@N02/10491849356"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEDR6dnCN8jmb_KRbvWGIprDMrhd3Isjf0rEbBpb13IIJWRRFQV0SESr7FNB8"
-  },
-  "이지영": {
-   "why": "인강 중단 예고와 함께 크리스마스이브에 중대 발표를 한다고 했대요.",
-   "topic": "일타강사 이지영 중대발표",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "online lecture"
-   },
-   "img": "https://i3n.news1.kr/system/photos/2024/11/8/6975179/high.jpg",
-   "imgs": "뉴스1",
-   "imgu": "https://www.news1.kr/society/education/6398590",
-   "story": "사회탐구 영역 일타 강사 이지영이 이투스의 개인 수강권 판매 중단에 반발했어요. 학생들의 수강료 부담을 낮추기로 한 약속이 지켜지지 않았다며 인터넷 강의 공급을 중단하겠다고 밝혔어요. 크리스마스이브에 라이브 방송을 통해 중대 발표를 예고했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3944/33427265652_0e6e22c36e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e6c51d82-df8a-4aab-abad-ed8fd64a0318/thumb/?format=json",
-    "by": "fifikins",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/25925793@N00/33427265652"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTq2xym5D6o53c1Kh6xay2zjuU5CnYNDKuFSiP6Xuhc-cw3cJnp0o_dPn26EC0"
-  },
   "해리포터 ott": {
    "why": "크리스마스에 맞춰 HBO 해리포터 시리즈가 공개된대요.",
    "topic": "HBO 해리포터 시리즈 공개",
@@ -18140,7 +18136,36 @@
     "lic": "CC BY 2.0",
     "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUsMDvkxiztQ4K-Aq3sDJP662P_M7B8YQCn-VHCF2ID5q3y4auyIW1s2Tpomc"
+  },
+  "mbc 방송연예대상": {
+   "why": "최근 논란에 대해 방송에서 90도로 고개 숙여 사과했대요.",
+   "topic": "전현무 연예대상 사과",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trophy award ceremony"
+   },
+   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228094004nRW_01_i.jpg",
+   "imgs": "연합뉴스TV",
+   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228094004nRW",
+   "story": "2026 MBC 방송연예대상이 개최됐어요. 김연경이 여성 운동선수 최초로 대상을 수상했어요. 전현무는 올해의 예능인 상을 받고 최근 논란에 대해 사과했어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkX9HBjkfaBCbJPTcg9aEe9TT8CQ4k-vhSpgjPwy1gNr6lh6QiEIEd6-BtoRE"
   },
   "프리미어리그": {
    "why": "홀란이 뉴캐슬전에서 1골 1도움을 기록했대요.",
@@ -18229,7 +18254,187 @@
     "lic": "CC BY-SA 3.0",
     "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
    },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuRXsfziQbkCBI_FvzxEArFiZ9vjG-OLETZVARdp61-EdJ8ohRivLkkFvAI9E"
+  },
+  "원자력 잠수함": {
+   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
+   "topic": "한국형 핵잠수함 건조 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nuclear submarine"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
+   "story": "정부가 내년에 한국형 핵추진잠수함 상세설계와 건조로 직행해 연료 구상을 추진하고 있어요. 우라늄 덩어리를 들여와 직접 만들고, 원자로는 국내 자체 개발하며 연료만 미국에서 이전받는 방안이에요. 통상적인 개발 과정의 기술 수준을 이미 확보했다는 판단에서 추진 중이래요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
+    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
+    "by": "Allocer",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
+   },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
+  },
+  "세르비아": {
+   "why": "대학생들이 주도한 시위로 세르비아 대통령 집권 체제에 큰 변화가 생겼대요.",
+   "topic": "세르비아 대학생 반정부 시위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "protest crowd banner"
+   },
+   "img": "https://img.hankyung.com/photo/202612/AA.46867601.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122865631",
+   "story": "대학생들이 주도한 시위로 세르비아 대통령 집권 체제에 큰 변화가 생겼대요. 학생운동 지지 후보가 대선에서 압승을 거뒀어요. 14년 만에 정권 교체가 이루어졌어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1587/26306695106_86a6dea572_b.jpg",
+    "s": "https://api.openverse.org/v1/images/8b683e29-0f40-416e-8df6-d6c64029d52e/thumb/?format=json",
+    "by": "Roger Blackwell",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10630857@N04/26306695106"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
+  },
+  "의사": {
+   "why": "대한의사협회와 메디스태프가 해킹당해 의사 면허와 학력 등 개인정보가 유출됐대요.",
+   "topic": "대한의사협회 해킹 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data breach cybersecurity"
+   },
+   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612291103166527_h.jpg",
+   "imgs": "YTN 사이언스",
+   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
+   "story": "대한의사협회와 메디스태프가 해킹당해 의사 면허와 학력 등 개인정보가 유출됐대요. 의료계 주요 플랫폼이 잇따라 털리면서 2차 피해 우려가 커졌어요. 보이스피싱 등의 피해를 막기 위한 대책이 주목돼요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
+    "by": "Visual Content",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
+  },
+  "kia 타이거즈": {
+   "why": "전 KIA 거포 위즈덤이 일본프로야구 한신에 입단했대요.",
+   "topic": "KIA 출신 위즈덤 한신 입단",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium"
+   },
+   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227011900007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227011900007",
+   "story": "KIA 타이거즈에서 활약했던 거포 위즈덤이 일본프로야구 한신에 입단했대요. 투수 김대유는 17년 현역 생활을 마치고 은퇴를 선언했어요. 팀은 새로운 시즌을 위한 선발 경쟁에 돌입했어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
+    "by": "https://www.flickr.com/people/redjef25/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
+  },
+  "경제": {
+   "why": "월 1만 원씩 빚을 갚는 내년 신설 정책대출과 민생대책 등이 소개됐대요.",
+   "topic": "내년 신설 정책대출 발표",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean traditional market"
+   },
+   "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810190001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229130900002",
+   "story": "월 1만 원씩 빚을 갚는 내년 신설 정책대출과 민생대책 등이 소개됐대요. 국민 과반은 내년 경제 상황이 더 나빠질 것으로 전망했어요. 민생경제 활성화가 최우선 과제로 꼽혔어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3188/3050490720_18a660c10f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0ccf6fa6-ef83-440f-999b-b085cc5d74c4/thumb/?format=json",
+    "by": "Luke Hoagland",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31116845@N07/3050490720"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
+  },
+  "스완지 시티 대 qpr": {
+   "why": "엄지성 선수가 시즌 5호 도움을 기록하며 3경기 연속 공격포인트를 올렸대요.",
+   "topic": "엄지성 시즌 5호 도움 기록",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer player running"
+   },
+   "img": "https://img4.yna.co.kr/mpic/YH/2026/12/27/MYH20261227009100038_P1.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/MYH20261227009100038",
+   "story": "스완지시티의 엄지성 선수가 시즌 5호 도움을 기록하며 3경기 연속 공격포인트를 올렸대요. 팀은 울버햄프턴과의 원정 경기에서 무승부를 기록했어요. 엄지성은 팀의 측면 핵심 선수로 주목받고 있어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://pd.w.org/2025/01/644679a7b36bb3495.78506315-2048x1365.jpg",
+    "s": "https://api.openverse.org/v1/images/cf88ec50-f8fd-46b8-bbea-8fb7c804e5c5/thumb/?format=json",
+    "by": "Pablo Moratinos",
+    "lic": "CC0 1.0",
+    "src": "https://wordpress.org/photos/photo/644679a7b3/"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRym_hhQHeLXWScrDic8LWKI3wjbpfVi6lQpcqRnoGqvYGP17jIxKWC61FLgmU"
   }
  },
  "recent": [
@@ -18900,25 +19105,25 @@
    "kw": "kia 타이거즈",
    "news": [
     {
-     "t": "200승 앞둔 양현종도 안심 못한다...박터지는 KIA 국내파 선발경쟁, 정상도전의 동력일까",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/29/MZTDMMZTMRSDMOBQMM2DIYZZGA/",
+     "t": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa5Z5K3uZkWHmQT0GKQwS06h4HzBmrx0yFwCJxjMRVc-n6VC_8cL-MgyB384M"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
     },
     {
-     "t": "“내 자리 없다, 살아남아야 한다”…2년 만에 두 자릿수 승리, 그러나 경쟁 강조한 대투수",
-     "u": "https://sports.donga.com/sports/article/all/20261229/135277719/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9piGVs2wo1Mo2IAJ7pYplfITTf3nz-wfuz0hmih9_8TieSgTN9jizWSkrnZk"
+     "t": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xahjk83FOOYcuB2hDyrGzYNYNbL61oqlGnvMgdFvI532Jy4MuUdoRU0w9sc"
     },
     {
-     "t": "100억 홍창기도, 56억 전상현도 잡았다… 다만, KIA의 마지막 퍼즐은 아직 해결하지 못했다",
-     "u": "https://www.fnnews.com/news/202612280056487649",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJjqbBzucTfhxUzy-B0C56KqJiiNPpo-dIx3IA-HvzuJ2BO8D5hiNx75_UulM"
+     "t": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
+     "u": "https://mydaily.co.kr/page/view/2026122923363067937",
+     "s": "마이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
-   "at": "2026-12-30 07:01",
+   "at": "2026-12-30 07:28",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28187,7 +28392,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATwEODLmDZROxPpC4aVHFzLgmoiNEc_B4lSqzThFqKMoz2GJ3tZo7BBeAMxY"
     }
    ],
-   "at": "2026-12-30 07:01",
+   "at": "2026-12-30 07:28",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28218,36 +28423,232 @@
    "at": "2026-12-30 06:46",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "의사",
+   "news": [
+    {
+     "t": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
+    },
+    {
+     "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148318",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzszr8JJmFwvqt-Vx2XEaIjcNKN_8lReIA3Q12G5ZxVgqmC83fM2UvQvcPSDc"
+    },
+    {
+     "t": "의사 면허번호까지 털렸다…의협·메디스태프 잇단 해킹",
+     "u": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPSl4u3PAHGvek686MhmEI7-rdfzqHvvdFCaTkIo0XmxEaZvJEn8D3qHeAuS8"
+    }
+   ],
+   "at": "2026-12-30 07:28",
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "경제",
+   "news": [
+    {
+     "t": "“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책대출 봤더니 [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8749220",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
+    },
+    {
+     "t": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229130900002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgnZ5XtJ-_YtZsg7wXX9ueZniezv2AeE-_FyHJ1wSLCDhzrKBA9EfcQ-YO8KI"
+    },
+    {
+     "t": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 “더 나빠질 것”…최우선 국정과제 ‘민생경제 활성화’",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318827",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
+    }
+   ],
+   "at": "2026-12-30 07:28",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "세르비아",
+   "news": [
+    {
+     "t": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
+     "u": "https://www.hankyung.com/article/2026122865631",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
+    },
+    {
+     "t": "세르비아 폭발 조사에 러 참여?…총리 지명자 \"가능성 배제 안해\"",
+     "u": "https://www.yna.co.kr/view/AKR20261230003700081",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStFzZcygIZc15vhh2_8rbko5IJMg1em6pNN7Uum_nPcJO3MZqkUNaxvKK0R0g"
+    },
+    {
+     "t": "[여명] 청년의 상식이 바꾼 2026년",
+     "u": "https://www.sedaily.com/article/20132385",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
+    }
+   ],
+   "at": "2026-12-30 07:28",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "스완지 시티 대 qpr",
+   "news": [
+    {
+     "t": "엄지성, 시즌 5호 도움…3경기 연속 공격포인트",
+     "u": "https://www.yna.co.kr/view/MYH20261227009100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRym_hhQHeLXWScrDic8LWKI3wjbpfVi6lQpcqRnoGqvYGP17jIxKWC61FLgmU"
+    },
+    {
+     "t": "\"126G 뛴 브라질 윙어는 멕시코행, 엄지성은 재계약론!\" 24세 한국인이 바꾼 스완지 측면의 권력 지형",
+     "u": "https://www.fnnews.com/news/202612280151185745",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4GtbzE2PZ8ozYKuiUKFEflaR359-W8BGDeq9jjihGQ0YDpQhkV4xBj8rS_KY"
+    },
+    {
+     "t": "스완지 엄지성, 시즌 5호 도움으로 3경기 연속 공격포인트…팀은 무승부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227093624O0Y",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH7JNqaCqaL8P58AX3S-uHB6wq6ZYji_1pofH2YwZxQcj-23_qFqvBl0w3zGA"
+    }
+   ],
+   "at": "2026-12-30 07:28",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-30 07:01",
+ "updated": "2026-12-30 07:28",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "kia 타이거즈",
-   "traffic": "500+",
+   "kw": "의사",
+   "traffic": "100+",
    "news": [
     {
-     "t": "200승 앞둔 양현종도 안심 못한다...박터지는 KIA 국내파 선발경쟁, 정상도전의 동력일까",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/29/MZTDMMZTMRSDMOBQMM2DIYZZGA/",
+     "t": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
+     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
+     "s": "YTN 사이언스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
+    },
+    {
+     "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148318",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzszr8JJmFwvqt-Vx2XEaIjcNKN_8lReIA3Q12G5ZxVgqmC83fM2UvQvcPSDc"
+    },
+    {
+     "t": "의사 면허번호까지 털렸다…의협·메디스태프 잇단 해킹",
+     "u": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPSl4u3PAHGvek686MhmEI7-rdfzqHvvdFCaTkIo0XmxEaZvJEn8D3qHeAuS8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "경제",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책대출 봤더니 [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8749220",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
+    },
+    {
+     "t": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229130900002",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgnZ5XtJ-_YtZsg7wXX9ueZniezv2AeE-_FyHJ1wSLCDhzrKBA9EfcQ-YO8KI"
+    },
+    {
+     "t": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 “더 나빠질 것”…최우선 국정과제 ‘민생경제 활성화’",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318827",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "세르비아",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
+     "u": "https://www.hankyung.com/article/2026122865631",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
+    },
+    {
+     "t": "세르비아 폭발 조사에 러 참여?…총리 지명자 \"가능성 배제 안해\"",
+     "u": "https://www.yna.co.kr/view/AKR20261230003700081",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStFzZcygIZc15vhh2_8rbko5IJMg1em6pNN7Uum_nPcJO3MZqkUNaxvKK0R0g"
+    },
+    {
+     "t": "[여명] 청년의 상식이 바꾼 2026년",
+     "u": "https://www.sedaily.com/article/20132385",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "kia 타이거즈",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRa5Z5K3uZkWHmQT0GKQwS06h4HzBmrx0yFwCJxjMRVc-n6VC_8cL-MgyB384M"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
     },
     {
-     "t": "“내 자리 없다, 살아남아야 한다”…2년 만에 두 자릿수 승리, 그러나 경쟁 강조한 대투수",
-     "u": "https://sports.donga.com/sports/article/all/20261229/135277719/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9piGVs2wo1Mo2IAJ7pYplfITTf3nz-wfuz0hmih9_8TieSgTN9jizWSkrnZk"
+     "t": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xahjk83FOOYcuB2hDyrGzYNYNbL61oqlGnvMgdFvI532Jy4MuUdoRU0w9sc"
     },
     {
-     "t": "100억 홍창기도, 56억 전상현도 잡았다… 다만, KIA의 마지막 퍼즐은 아직 해결하지 못했다",
-     "u": "https://www.fnnews.com/news/202612280056487649",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSJjqbBzucTfhxUzy-B0C56KqJiiNPpo-dIx3IA-HvzuJ2BO8D5hiNx75_UulM"
+     "t": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
+     "u": "https://mydaily.co.kr/page/view/2026122923363067937",
+     "s": "마이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
    "mark": "new",
@@ -28279,73 +28680,43 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -4,
    "sec": "정치",
    "sec2": [
     "사회"
    ]
   },
   {
-   "kw": "김대유",
+   "kw": "스완지 시티 대 qpr",
    "traffic": "200+",
    "news": [
     {
-     "t": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
+     "t": "엄지성, 시즌 5호 도움…3경기 연속 공격포인트",
+     "u": "https://www.yna.co.kr/view/MYH20261227009100038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRym_hhQHeLXWScrDic8LWKI3wjbpfVi6lQpcqRnoGqvYGP17jIxKWC61FLgmU"
     },
     {
-     "t": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
-     "u": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xahjk83FOOYcuB2hDyrGzYNYNbL61oqlGnvMgdFvI532Jy4MuUdoRU0w9sc"
+     "t": "\"126G 뛴 브라질 윙어는 멕시코행, 엄지성은 재계약론!\" 24세 한국인이 바꾼 스완지 측면의 권력 지형",
+     "u": "https://www.fnnews.com/news/202612280151185745",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4GtbzE2PZ8ozYKuiUKFEflaR359-W8BGDeq9jjihGQ0YDpQhkV4xBj8rS_KY"
     },
     {
-     "t": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
-     "u": "https://mydaily.co.kr/page/view/2026122923363067937",
-     "s": "마이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
+     "t": "스완지 엄지성, 시즌 5호 도움으로 3경기 연속 공격포인트…팀은 무승부",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261227093624O0Y",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH7JNqaCqaL8P58AX3S-uHB6wq6ZYji_1pofH2YwZxQcj-23_qFqvBl0w3zGA"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "new",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "생계",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "안동시, '찾아가는 복지 안내 서비스' 올해 일정 마무리",
-     "u": "https://skbnews.kr/news/article.html?no=93151",
-     "s": "신경북뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYRcK0NDKV-4oFL-FVA6weCWNQYWKha9Wku8IWseFwF3F-wTPL2MBgHFubqL4"
-    },
-    {
-     "t": "이웃 이름 몰라도 복지로에 위기 알릴 수 있다",
-     "u": "https://www.vegannews.co.kr/news/article.html?no=430518",
-     "s": "비건뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZzishqJslVeMiy0NEdgYapjP4CMcI2Eq-UJJ7eIc_b37A86zsZM_jA7Icz_o"
-    },
-    {
-     "t": "안동시, 경로당 찾아가는 복지 안내 올해 일정 마무리",
-     "u": "https://www.kbnews.kr/news/230370/%EC%95%88%EB%8F%99%EC%8B%9C-%EA%B2%BD%EB%A1%9C%EB%8B%B9-%EC%B0%BE%EC%95%84%EA%B0%80%EB%8A%94-%EB%B3%B5%EC%A7%80-%EC%95%88%EB%82%B4-%EC%98%AC%ED%95%B4-%EC%9D%BC%EC%A0%95-%EB%A7%88%EB%AC%B4%EB%A6%AC",
-     "s": "경북뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSun3iT5BsDuT2dw9N7UJ2p3vMaEM5XPOnuEl2ebG0J6kh4X9uTnbB99C6QlIY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
    "kw": "mbc 방송연예대상",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
@@ -28367,13 +28738,71 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
   {
+   "kw": "생계",
+   "traffic": "",
+   "news": [
+    {
+     "t": "사회보장정보시스템 연도전환 실시…일부 서비스 제한",
+     "u": "https://www.yna.co.kr/view/AKR20261229074500530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm6lOCllOnUNGcbu4ip0z0grW9wZDUzI3t3_T5chxoMasfvUzkOB1_NX4G5Zs"
+    },
+    {
+     "t": "‘복지급여’ 온라인 신청 일시 중단…증명서 발급은 정상",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750910",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBGBU1oDnMpq0-rksh_5er2nqQ0cjTJKYkTiAdKz8fTVhJysfvn5QRBviOZsI"
+    },
+    {
+     "t": "복지제도 변경에 '복지로' 일시 제한…증명서는 정상 발급",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927267",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWzrNOVUYbox3WPJXRB4EI7DH5F-JOFSeikbonz3mmxEAK7k4QYayG_RSkDk"
+    }
+   ],
+   "mark": "down",
+   "d": -5,
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "김대유",
+   "traffic": "",
+   "news": [
+    {
+     "t": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
+     "u": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
+    },
+    {
+     "t": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
+     "u": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xahjk83FOOYcuB2hDyrGzYNYNbL61oqlGnvMgdFvI532Jy4MuUdoRU0w9sc"
+    },
+    {
+     "t": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
+     "u": "https://mydaily.co.kr/page/view/2026122923363067937",
+     "s": "마이데일리",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
+    }
+   ],
+   "mark": "down",
+   "d": -7,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
    "kw": "프리미어리그",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "이럴 수가! '대안이 없다' EPL 17위 맨유…'경고 누적 위기' 브루노 페르난데스, 선덜랜드전 선발 출전 예상",
@@ -28395,120 +28824,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "클라라",
-   "traffic": "",
-   "news": [
-    {
-     "t": "한우 플렉스~ 클라라 VS 말리는 엄마ㅋㅋㅋ 슬쩍 카트 채우는 코리아나 리더 | #솔로라서2 EP.04 SBS Plus 매주 (월) 밤 8시 40분",
-     "u": "https://programs.sbs.co.kr/plus/solo2/clip/90887/22000641753",
-     "s": "programs.sbs.co.kr",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuRXsfziQbkCBI_FvzxEArFiZ9vjG-OLETZVARdp61-EdJ8ohRivLkkFvAI9E"
-    },
-    {
-     "t": "클라라, 13년 전 ‘레깅스’ 시구 패션 해명 “몸매 좋아 보이고 싶어, 물의 일으켜 죄송” (솔로라서 2)",
-     "u": "https://sports.khan.co.kr/article/202612290810003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm9zVzia2nTxXcHTgzYCKd1L-43l0Isd2K0nUUqhqWVqo6Sau64nJeUPvDugg"
-    },
-    {
-     "t": "클라라, '코리아나 리더' 父 검진 결과에 눈물 \"더 챙겨드려야겠다\" (솔로라서2)",
-     "u": "https://biz.chosun.com/entertainment/tv/2026/12/29/GU4TGNDDMMZWMOLDGNTDIYLGMU/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "토트넘",
-   "traffic": "",
-   "news": [
-    {
-     "t": "EPL 러브콜 받는 오현규…유망주들은 ’혹한기’",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261229233700N30",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUsMDvkxiztQ4K-Aq3sDJP662P_M7B8YQCn-VHCF2ID5q3y4auyIW1s2Tpomc"
-    },
-    {
-     "t": "맨유·토트넘·나폴리 이어 브라이튼까지.. '12월 5골' 오현규, 벌써 7개 구단 이적설→428억이면 베식타시 역사 쓴다",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/29/GM4GCNZTMUZDOMZRGY2GEMZUMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXdcNQcoIrqD-IYxTDpzrTn9SNw4ETm_FWzepQgiCPWaX5gfSDRtrTAlU5RH4"
-    },
-    {
-     "t": "교체로 5경기 5골…오현규, 16번째 한국인 프리미어리거 될까",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011378",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcST_qR3D_kzpIfyk1Wc80DXZrAx8MO1UtovEAtqhFdM8wh7dYyjgKR8Vgz2q2g"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "토트넘 대 브라이턴",
-   "traffic": "",
-   "news": [
-    {
-     "t": "\"더 뛰고 더 슈팅하고 더 드리블하라!\" '1022억 토트넘 공격수' 명단 제외→데제르비의 공개 질책 \"진실은 누가 봐도 충분치않다는 것\"",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/29/G5RWKNJWMI4DENBRGRTDKYZZHA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi8eRPIxY22H-6PKbyW_68UgycHSh89H_tf3QV5Znj3gsYmIZsE1jnlGXBLSw"
-    },
-    {
-     "t": "\"충격\" 토트넘 파격 결단, '8000만 파운드' 리버풀 핵심 코디 각포 영입 정조준…\"미래지켜봐야 한다\"",
-     "u": "https://www.sportschosun.com/football/2026-12-28/202612280100163740012267",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfq-c5Q9j6ETtfzMuu6oK2ueeRLPO5moK3l17HumwqJm19xdidTR_jp5Vxktc"
-    },
-    {
-     "t": "무려 1020억 쏟아부었는데 고작 '1골'…마르무시 공개적으로 비판한 데 제르비 \"지금 모습으로는 충분치 않다\"",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%86%E1%85%AE%E1%84%85%E1%85%A7-1020%E1%84%8B%E1%85%A5%E1%86%A8-%E1%84%8A%E1%85%A9%E1%86%AE%E1%84%8B%E1%85%A1%E1%84%87%E1%85%AE%E1%84%8B%E1%85%A5%E1%86%BB%E1%84%82%E1%85%B3%E1%86%AB%E1%84%83%E1%85%A6-%E1%84%80%E1%85%A9%E1%84%8C%E1%85%A1%E1%86%A8-1%E1%84%80%E1%85%A9%E1%86%AF--%E1%84%86%E1%85%A1%E1%84%85%E1%85%B3%E1%84%86%E1%85%AE%E1%84%89%E1%85%B5-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%80%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%87%E1%85%B5%E1%84%91%E1%85%A1%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%A6-%E1%84%8C%E1%85%A6%E1%84%85%E1%85%B3%E1%84%87%E1%85%B5-%E1%84%8C%E1%85%B5%E1%84%80%E1%85%B3%E1%86%B7-%E1%84%86%E1%85%A9%E1%84%89%E1%85%B3%E1%86%B8%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8E%E1%85%AE%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%A1%E1%86%AD%E1%84%83%E1%85%A1/blt3535a79992528d21",
-     "s": "Goal.com",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpxWx3XTUzYunt2ymoUKOgGUsi1UX-wMAsNO1ZzQIQZs3a-EHdjvPxLbFfdVY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "임현주",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'얌체 퇴사 논란' 임현주, MBC 결별 후 첫 '방송' 복귀…손내민 모교",
-     "u": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GVQWINBWGI3WGYZVMFSWEZBWMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqe9O0kB0zFDELE6Um22SYtz-LFfQ1WlavG4QQHbYqMUehE4ZpNOkzfYYnHPE"
-    },
-    {
-     "t": "MBC 떠난 임현주 아나운서, 퇴사 한 달 만에 모교 서울대서 ‘첫 고정’ 꿰찼다",
-     "u": "https://www.sportsseoul.com/news/read/1659214",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7J08glT0RKNfrs8-YCmbRX4jNlz_h1w2uXFVBs5evPHefQSHPeDjNHnAk-TE"
-    },
-    {
-     "t": "창업 선언하더니? 임현주, 첫 '고정 MC' 로 복귀..'축하' 봇물 [핫피플]",
-     "u": "https://www.osen.co.kr/article/G1112929188",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDCviRzmIsaLudOGRZ1wefHnLwFN0PR3LE-NrV-U6iuJsGx5v_6W61jSdHa3I"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
    "sec2": []
   }
  ]
