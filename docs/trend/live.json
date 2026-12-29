@@ -1929,7 +1929,7 @@
   {
    "kw": "등반",
    "first": "13:46",
-   "last": "14:44",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -1985,7 +1985,7 @@
   {
    "kw": "공공기관",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2013,7 +2013,7 @@
   {
    "kw": "클로드",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 2,
    "news": [
     {
@@ -2041,7 +2041,7 @@
   {
    "kw": "회사",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 3,
    "news": [
     {
@@ -2069,7 +2069,7 @@
   {
    "kw": "수수료",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 4,
    "news": [
     {
@@ -2097,7 +2097,7 @@
   {
    "kw": "의정부시",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 5,
    "news": [
     {
@@ -2127,7 +2127,7 @@
   {
    "kw": "승헌쓰",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 6,
    "news": [
     {
@@ -2154,7 +2154,7 @@
   {
    "kw": "한국배구연맹",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 7,
    "news": [
     {
@@ -2181,7 +2181,7 @@
   {
    "kw": "가격",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 8,
    "news": [
     {
@@ -2211,7 +2211,7 @@
   {
    "kw": "공연",
    "first": "14:44",
-   "last": "14:44",
+   "last": "14:46",
    "best": 9,
    "news": [
     {
@@ -19547,35 +19547,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwz4e_TyEw-5gpy-44S3dSQKyq0dm8tnByVH65Gg7eqW33cqjrZ7qWL7S73zY"
   },
-  "등반": {
-   "why": "겨울철 한라산 산악사고와 탈진이 지속되어 안전한 하산을 당부했대요.",
-   "topic": "겨울 한라산 등반 안전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "snowy mountain hiking"
-   },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2025/01/01/PYH2025010102410005600_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229062800056",
-   "story": "겨울철 한라산에서 산악사고와 탈진이 지속되고 있대요. 최근 5년간 구조된 탐방객 7명 중 1명이 탈진 환자였어요. 제주도는 무리한 산행을 경고하며 안전한 하산을 당부했대요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5592/30680772903_334ea42949_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f202af69-c915-455c-a6ff-9efd3cb52cb6/thumb/?format=json",
-    "by": "Dimitry B",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/61533954@N00/30680772903"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlqCOMBqpLmEOkvjXygqg5x373iu3wLEMCVWfnY1QJakXDKlx39u7ZuIKhXtw"
-  },
   "태극기": {
    "why": "송혜교와 공유가 출연하는 800억 대작 드라마에서 태극기 고증 논란이 불거졌대요.",
    "topic": "넷플릭스 대작 태극기 고증 오류",
@@ -19605,27 +19576,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSL-8_Dibv3B8hnWYl4urYpYuL_JMQAmjeuQrbH4obJndSWXQyAT7J76i54YZQ"
   },
-  "회사": {
-   "why": "국외계열사를 통한 우회출자가 여전하다고 분석됐대요.",
-   "topic": "지주회사 규제 사각지대",
+  "클로드": {
+   "why": "앤트로픽의 클로드 데스크톱이 이용자 정보를 무단 수집했다는 논란이 일었대요.",
+   "topic": "클로드 무단 정보 수집",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "IT",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "corporate office building"
+    "q": "computer keyboard and mouse"
    },
-   "img": "https://img8.yna.co.kr/photo/cms/2026/05/30/15/PCM20260530000015990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229064200002",
-   "story": "공정거래위원회가 지주회사 소유·출자 현황 및 수익 구조를 공개했어요. 지주회사 체제 밖 계열사가 늘고 총수 지분율이 상승했대요. 편법적 지배력 확대와 사익편취 가능성을 점검해야 한다는 경쟁당국의 지적이 나왔어요.",
+   "img": "https://biz.chosun.com/resizer/v2/OMAGRRJ4FRMNRD5BTTZSSGGWSI.jpg?auth=f0925db6c7cf93567956c9329c219b4fcbb21eb0db45dbf35ff1df8ff4ce5dfc&width=1200&height=630&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/it-science/ict/2026/12/29/7AH6SM75TNCNTDYJWFBITZXJWM/",
+   "story": "앤트로픽의 클로드 데스크톱 앱이 이용자 정보를 무단 수집했다는 논란이 일었대요. 윈도우 오프라인 테스트에서 기기 검사 모듈이 시스템을 조회해 보고서를 생성한 사실이 드러났어요. 논란이 커지자 앤트로픽은 해당 점검 도구를 끄고 관련 모듈을 삭제했대요.",
    "sd": "2026-12-29",
    "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM-eH-xuG1sl8RQgoj4VaRbhSxl0pwaJfpOFF2Z8ElFnU-o1RP3GUAc4RaFSg",
    "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0SNrW7iVWLs1ZeAZIx8RyE4gcXwSQGPHwZMSKn2U16JSFXLQivSfDL6zqJIw"
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/ed/A_computer_keyboard_and_mouse_are_positioned_on_a_wooden_des.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/1de411c4-0b30-48a6-a19b-516b832acabe/thumb/?format=json",
+    "by": "Shixart1985",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=196950475"
+   }
   },
   "한국배구연맹": {
    "why": "한국배구연맹, 구단해체 언급한 OK저축은행에 공식 입장 요구",
@@ -19634,9 +19612,9 @@
    "g": 1,
    "ev": "",
    "topic": "",
-   "n": 1,
+   "n": 2,
+   "ai": 2,
    "iqt": 1,
-   "ai": 1,
    "imgt": 1,
    "img": "https://img5.yna.co.kr/photo/yna/YH/2026/03/15/PYH2026031507050005100_P4.jpg",
    "imgs": "연합뉴스",
@@ -19663,90 +19641,15 @@
    "story": "서울 가락시장의 주요 농산물 거래 가격과 등락 품목이 공개됐대요. 한 주간 거래된 품목 중 수박 등이 상승세를 보였어요. 정부는 온실가스 배출권 가격 급등락을 막기 위한 가격안정화 제도를 내년 1월 시행할 예정이래요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFfrcK3iQP-YHXA0f-Kx81dehTOl6rRIylKazI_ytlSVfFNewaqBCol2gN6A"
-  },
-  "공연": {
-   "why": "화사가 대만 기업 송년회에서 30분 공연하고 4억 원을 받았다는 설이 불거졌대요.",
-   "topic": "화사 대만 송년회 출연료설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "화사 (가수)"
-   },
-   "img": "https://www.chosun.com/resizer/v2/G4ZWMM3CGNTDENRRME3WKMBYHE.jpg?auth=d7fe992763473611ae389a1c7f8f576b1096f5c611a659d5e1bf3d3918ca6bf7&width=600&height=315&focal=280,144",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-   "st": 1,
-   "sd": "2026-12-29",
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk"
-  },
-  "회사": {
-   "why": "지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요.",
-   "topic": "지주회사 규제 사각지대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern corporate office"
-   },
-   "img": "https://img8.yna.co.kr/photo/cms/2026/05/30/15/PCM20260530000015990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229064200002",
-   "story": "공정거래위원회가 2026년 지주회사 소유 및 출자 현황을 공개했어요. 지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요. 경쟁당국은 편법적 지배력 확대와 사익편취 가능성을 계속 점검해야 한다고 지적했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaDYlfu2HlfESDkbP7NgSIqEKLTlOFY8UaLUSaAmKhosd38ttouo5vKc0aURE"
-  },
-  "클로드": {
-   "why": "앤트로픽의 클로드 데스크톱이 이용자 정보를 무단 수집했다는 논란이 일었대요.",
-   "topic": "클로드 무단 정보 수집",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "computer keyboard and mouse"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/OMAGRRJ4FRMNRD5BTTZSSGGWSI.jpg?auth=f0925db6c7cf93567956c9329c219b4fcbb21eb0db45dbf35ff1df8ff4ce5dfc&width=1200&height=630&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/it-science/ict/2026/12/29/7AH6SM75TNCNTDYJWFBITZXJWM/",
-   "story": "앤트로픽의 클로드 데스크톱 앱이 이용자 정보를 무단 수집했다는 논란이 일었대요. 윈도우 오프라인 테스트에서 기기 검사 모듈이 시스템을 조회해 보고서를 생성한 사실이 드러났어요. 논란이 커지자 앤트로픽은 해당 점검 도구를 끄고 관련 모듈을 삭제했대요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTM-eH-xuG1sl8RQgoj4VaRbhSxl0pwaJfpOFF2Z8ElFnU-o1RP3GUAc4RaFSg"
-  },
-  "공공기관": {
-   "why": "대통령의 공공기관 이전 관련 발언을 두고 야권의 비판이 이어졌대요.",
-   "topic": "공공기관 이전 발언 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "government building"
-   },
-   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/04/13/PYH2026041317750005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229110100001",
-   "story": "이재명 대통령의 공공기관 이전 관련 발언을 두고 야권의 비판이 이어졌대요. 국민의힘과 무소속 한동훈 의원은 대통령의 발언이 저열한 선동이자 민심에 대한 공격명령이라고 비판했어요. 반면 이 대통령은 머뭇거림 없이 공공기관 지방 이전을 시행하겠다는 의지를 재확인했대요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuwe2PpNDvAI1A3SmkJmySpZXgLZvTVmjeTcZ-dnvvmA4PGmlzas71q83EoCE"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFfrcK3iQP-YHXA0f-Kx81dehTOl6rRIylKazI_ytlSVfFNewaqBCol2gN6A",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Beijing_Glorious_Land_Agricultural_Wholesale_Market%2C_e-Commerce_building_%2820230628152544%29.jpg",
+    "s": "https://api.openverse.org/v1/images/53fa8bb9-2294-4ceb-8c46-6d3266fb4343/thumb/?format=json",
+    "by": "N509FZ",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=133706055"
+   }
   },
   "수수료": {
    "why": "보험설계사 수수료를 4년에 나눠 준대요.",
@@ -19777,6 +19680,28 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROwhrDMyPhJt2KgiEH1yS9JO7lA4NwrFG-EkrHZYjU6Jagu1yMdq3Y1942Q5U"
   },
+  "승헌쓰": {
+   "why": "승헌쓰가 연말을 맞아 1억 원을 통 크게 기부하고 자필 편지로 감사 인사를 전했대요.",
+   "topic": "승헌쓰 연말 1억 기부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "승헌쓰"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/29/news-p.v1.20261229.1d336e7ea9564fc0a3ab1afabb6c1668_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/hot-issues/12244960",
+   "story": "유튜버 승헌쓰가 누리꾼과의 설전 논란 이후 연말을 맞아 1억 원을 기부했어요. 긴 해명 대신 자필 편지를 통해 늘 감사하는 마음으로 살고 있다고 전했대요. 찰스엔터는 승헌쓰를 두둔하다 악성 댓글이 쏟아지자 결국 댓글창을 폐쇄했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTneAce_rMjL6moEi0IsBfpIJlEI8v2785PakxcLVAI7lkATWEZfdYTWQjQ9Io",
+   "ft": 1
+  },
   "등반": {
    "why": "겨울철 한라산 산악사고와 탈진이 지속되어 안전한 하산을 당부했대요.",
    "topic": "겨울 한라산 등반 안전",
@@ -19806,6 +19731,85 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlqCOMBqpLmEOkvjXygqg5x373iu3wLEMCVWfnY1QJakXDKlx39u7ZuIKhXtw"
   },
+  "공공기관": {
+   "why": "대통령의 공공기관 이전 관련 발언을 두고 야권의 비판이 이어졌대요.",
+   "topic": "공공기관 이전 발언 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "government building"
+   },
+   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/04/13/PYH2026041317750005300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229110100001",
+   "story": "이재명 대통령의 공공기관 이전 관련 발언을 두고 야권의 비판이 이어졌대요. 국민의힘과 무소속 한동훈 의원은 대통령의 발언이 저열한 선동이자 민심에 대한 공격명령이라고 비판했어요. 반면 이 대통령은 머뭇거림 없이 공공기관 지방 이전을 시행하겠다는 의지를 재확인했대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuwe2PpNDvAI1A3SmkJmySpZXgLZvTVmjeTcZ-dnvvmA4PGmlzas71q83EoCE",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8459/8014301850_ac68b72452_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b48213c3-b991-464a-8466-72ff6ecd2adf/thumb/?format=json",
+    "by": "Takashi(aes256)",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/46151146@N04/8014301850"
+   }
+  },
+  "회사": {
+   "why": "지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요.",
+   "topic": "지주회사 규제 사각지대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern corporate office"
+   },
+   "img": "https://img8.yna.co.kr/photo/cms/2026/05/30/15/PCM20260530000015990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229064200002",
+   "story": "공정거래위원회가 2026년 지주회사 소유 및 출자 현황을 공개했어요. 지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요. 경쟁당국은 편법적 지배력 확대와 사익편취 가능성을 계속 점검해야 한다고 지적했어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaDYlfu2HlfESDkbP7NgSIqEKLTlOFY8UaLUSaAmKhosd38ttouo5vKc0aURE",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1412/1264424156_24f4571b10_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9ceafcbe-ebf3-44b7-9b41-ac298701e29f/thumb/?format=json",
+    "by": "mark sebastian",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/71865026@N00/1264424156"
+   }
+  },
+  "공연": {
+   "why": "화사가 대만 기업 송년회에서 30분 공연하고 4억 원을 받았다는 설이 불거졌대요.",
+   "topic": "화사 대만 송년회 출연료설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "화사 (가수)"
+   },
+   "img": "https://www.chosun.com/resizer/v2/G4ZWMM3CGNTDENRRME3WKMBYHE.jpg?auth=d7fe992763473611ae389a1c7f8f576b1096f5c611a659d5e1bf3d3918ca6bf7&width=600&height=315&focal=280,144",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+   "st": 0,
+   "sd": "2026-12-29",
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk",
+   "story": "가수 화사가 대만 IT 기업 기가바이트 송년회에서 30분간 공연하고 4억 원을 받았다는 설이 불거졌어요. 현지 매체들은 제보를 바탕으로 출연료를 보도했으나 공식 확인된 액수는 아니에요. 프로모터 측은 전혀 사실이 아니라고 밝혔어요."
+  },
   "의정부시": {
    "why": "의정부시가 태릉 국제스케이트장 대체시설 유치전에 본격적으로 나섰대요.",
    "topic": "의정부시 국제스케이트장 유치",
@@ -19827,28 +19831,15 @@
    "story": "경기 의정부시가 태릉 국제스케이트장 대체시설 유치전에 본격적으로 나섰대요. 의정부시는 유치추진위원회 출범식을 열고 기자회견을 개최했어요. 46만 시민의 힘을 모아 반드시 유치하겠다는 각오를 밝혔대요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6dBznPIWz8jOdi4FOXTiE-RITWlnxyKvzRZIGYMBCU5hvYtNS37cTqVH2Nhg"
-  },
-  "승헌쓰": {
-   "why": "승헌쓰가 연말을 맞아 1억 원을 통 크게 기부하고 자필 편지로 감사 인사를 전했대요.",
-   "topic": "승헌쓰 연말 1억 기부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "승헌쓰"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/29/news-p.v1.20261229.1d336e7ea9564fc0a3ab1afabb6c1668_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/hot-issues/12244960",
-   "story": "유튜버 승헌쓰가 누리꾼과의 설전 논란 이후 연말을 맞아 1억 원을 기부했어요. 긴 해명 대신 자필 편지를 통해 늘 감사하는 마음으로 살고 있다고 전했대요. 찰스엔터는 승헌쓰를 두둔하다 악성 댓글이 쏟아지자 결국 댓글창을 폐쇄했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTneAce_rMjL6moEi0IsBfpIJlEI8v2785PakxcLVAI7lkATWEZfdYTWQjQ9Io"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6dBznPIWz8jOdi4FOXTiE-RITWlnxyKvzRZIGYMBCU5hvYtNS37cTqVH2Nhg",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6/76176231_983dc86e8a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/eeb5bb12-7dbc-44a7-a917-77f4e60ac115/thumb/?format=json",
+    "by": "Sister72",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/79874304@N00/76176231"
+   }
   }
  },
  "recent": [
@@ -29277,7 +29268,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2nmHMft4huI_IbdXbEPt3sNeur-oldTmZyAS4a80N7DmAsl7r-kBPWu1_s_k"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "생활",
    "sec2": []
   },
@@ -29329,7 +29320,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTygWDWTiY6fEcXteJLhzTuDoKt9hqoCicF9A3PxSpIQq7NFa7BOm3Yx__hIl0"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "정치",
    "sec2": []
   },
@@ -29355,7 +29346,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmJseWY5euALpZ7f6AS__0NOuNFD7ol7TicRgCGzhFq0Qsn9s1WAOjnZSyzWc"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "IT",
    "sec2": []
   },
@@ -29381,7 +29372,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29407,7 +29398,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj44PJ_bUk_qFcMCjp0eM0P4UOmfPewjeLQAxwfe0lwFKpu1mafhBMV08Xd2g"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29433,7 +29424,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmylJykwrQ1F1qCgDv5z3VzNSPDEBUURH6MMraZpsKwFS-y590ph0yoZ_xt_8"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "사회",
    "sec2": [
     "스포츠"
@@ -29460,7 +29451,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJSSHo6nku8IDTiseI1NN2WnA48d1HFnBEdrU3BiGY9JXW9M-3aiVrv4hLjLg"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29485,7 +29476,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLShfJHxUfis-IxICTnv4HLIBPellYHPCBX1jQHkT3USVLA26Leed7is4hRII"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29511,7 +29502,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROhYSFXibTW7feUXJG9Jnb9TJfv_GEYWSMOg46-lVs9SZ3KBjPa8xzVTeG6yA"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -29539,13 +29530,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
     }
    ],
-   "at": "2026-12-29 14:44",
+   "at": "2026-12-29 14:46",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 14:44",
+ "updated": "2026-12-29 14:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29574,7 +29565,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTygWDWTiY6fEcXteJLhzTuDoKt9hqoCicF9A3PxSpIQq7NFa7BOm3Yx__hIl0"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": []
@@ -29602,7 +29593,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmJseWY5euALpZ7f6AS__0NOuNFD7ol7TicRgCGzhFq0Qsn9s1WAOjnZSyzWc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "IT",
    "sec2": []
@@ -29630,7 +29621,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -29658,7 +29649,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj44PJ_bUk_qFcMCjp0eM0P4UOmfPewjeLQAxwfe0lwFKpu1mafhBMV08Xd2g"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -29686,7 +29677,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmylJykwrQ1F1qCgDv5z3VzNSPDEBUURH6MMraZpsKwFS-y590ph0yoZ_xt_8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -29715,7 +29706,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJSSHo6nku8IDTiseI1NN2WnA48d1HFnBEdrU3BiGY9JXW9M-3aiVrv4hLjLg"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -29743,8 +29734,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROhYSFXibTW7feUXJG9Jnb9TJfv_GEYWSMOg46-lVs9SZ3KBjPa8xzVTeG6yA"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -29773,8 +29764,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzDzPbBPwFAODyjV8y_FGXAgeLmcBD68DyvOO3w3e6BLNqtcb_YLUE381zq98"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -29802,31 +29793,31 @@
     }
    ],
    "mark": "down",
-   "d": -9,
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
   {
-   "kw": "다이소",
+   "kw": "가수",
    "traffic": "",
    "news": [
     {
-     "t": "대원제약 ‘대원헬스’, 다이소 입점…건강식품 14종 출시",
-     "u": "https://www.mk.co.kr/news/it/12244478",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0SNrW7iVWLs1ZeAZIx8RyE4gcXwSQGPHwZMSKn2U16JSFXLQivSfDL6zqJIw"
+     "t": "LG생활건강, 두피과학 브랜드 '닥터노비드' 앰버서더에 가수 존박 발탁",
+     "u": "https://www.etnews.com/20261229000126",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVaA4ASH9SZEtK3ECDRaGqCD8A_X_iTBh2KZLKtOAgnZHAR1RsLaqLaHN4RfE"
     },
     {
-     "t": "\"가성비 소비자 잡자\"…다이소 향하는 제약사들",
-     "u": "https://www.newsis.com/view/NISX20261228_0003926505",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxi4znhDHPv9VGwQAA_VDmBi7Xi-FZgxvNsKEiM2O8NWZZz6_VTWxc1ZbWcvg"
+     "t": "유튜브서 랩 실력 뽐낸 존박, LG생활건강 닥터노비드 얼굴 됐다",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=358877",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLQYm4BCjdpc1MWSuIUUdSUdMwOzKWl6uWUg_pkeCDIhFSyEC1dHPBVXy0sPI"
     },
     {
-     "t": "대원제약, 다이소에 짜먹는 스틱 등 건강식품 14종 출시",
-     "u": "https://www.news1.kr/bio/pharmaceutical-bio/6399924",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbHakQwJKC4WiNB69eKMN4Ppj5-DjjgbBu3PBp7Bazmhtrh9oqprjX3AfsePU"
+     "t": "LG생활건강 닥터노비드, 브랜드 앰버서더로 존박 발탁",
+     "u": "https://www.fnnews.com/news/202612290845401248",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0QxAmLOaqdw6c9MFIgQZjsrYHsvkPmDtZAQVYxAN0M6JIvgkb15hUxDY6f9o"
     }
    ],
    "mark": "down",
