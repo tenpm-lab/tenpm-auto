@@ -637,7 +637,7 @@
   {
    "kw": "원자력 잠수함",
    "first": "06:46",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -695,15 +695,9 @@
   {
    "kw": "의사",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
-    {
-     "t": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
-     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
-    },
     {
      "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
      "u": "https://www.boannews.com/news/articleView.html?idxno=148318",
@@ -715,6 +709,12 @@
      "u": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
      "s": "마켓인",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPSl4u3PAHGvek686MhmEI7-rdfzqHvvdFCaTkIo0XmxEaZvJEn8D3qHeAuS8"
+    },
+    {
+     "t": "의협·미소몰·메디스태프…동시다발로 뚫린 의료계",
+     "u": "https://www.hankyung.com/article/2026122992631",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaLzhvv1TaBll6dKXzSEAtC2nHKoS1_Bnvn25UTBTZC19at353vvcrWiploN4"
     }
    ],
    "sec": "사회",
@@ -725,7 +725,7 @@
   {
    "kw": "경제",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -753,7 +753,7 @@
   {
    "kw": "세르비아",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 3,
    "news": [
     {
@@ -783,7 +783,7 @@
   {
    "kw": "kia 타이거즈",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 4,
    "news": [
     {
@@ -811,7 +811,7 @@
   {
    "kw": "스완지 시티 대 qpr",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 6,
    "news": [
     {
@@ -18109,64 +18109,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm6lOCllOnUNGcbu4ip0z0grW9wZDUzI3t3_T5chxoMasfvUzkOB1_NX4G5Zs"
   },
-  "kia 타이거즈": {
-   "why": "전 KIA 거포 위즈덤이 일본프로야구 한신에 입단했대요.",
-   "topic": "KIA 출신 위즈덤 한신 입단",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball stadium"
-   },
-   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227011900007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227011900007",
-   "story": "KIA 타이거즈가 외국인 투수 3인방과 재계약하며 선발진을 구축했어요. 200승에 도전하는 양현종과 영건들이 선발 자리를 두고 경쟁하고 있어요. 치열한 내부 경쟁이 팀의 새로운 동력이 될지 주목돼요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
-    "by": "https://www.flickr.com/people/redjef25/",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUsMDvkxiztQ4K-Aq3sDJP662P_M7B8YQCn-VHCF2ID5q3y4auyIW1s2Tpomc"
-  },
-  "mbc 방송연예대상": {
-   "why": "최근 논란에 대해 방송에서 90도로 고개 숙여 사과했대요.",
-   "topic": "전현무 연예대상 사과",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://media.yonhapnewstv.co.kr/article/AKR/20261228/AKR20261228094004nRW_01_i.jpg",
-   "imgs": "연합뉴스TV",
-   "imgu": "https://www.yonhapnewstv.co.kr/news/AKR20261228094004nRW",
-   "story": "2026 MBC 방송연예대상이 개최됐어요. 김연경이 여성 운동선수 최초로 대상을 수상했어요. 전현무는 올해의 예능인 상을 받고 최근 논란에 대해 사과했어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSkX9HBjkfaBCbJPTcg9aEe9TT8CQ4k-vhSpgjPwy1gNr6lh6QiEIEd6-BtoRE"
-  },
   "프리미어리그": {
    "why": "홀란이 뉴캐슬전에서 1골 1도움을 기록했대요.",
    "topic": "홀란 EPL 통산 128골",
@@ -18224,130 +18166,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=176973398"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
-  },
-  "원자력 잠수함": {
-   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
-   "topic": "한국형 핵잠수함 건조 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nuclear submarine"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
-   "story": "정부가 내년에 한국형 핵추진잠수함 상세설계와 건조로 직행해 연료 구상을 추진하고 있어요. 우라늄 덩어리를 들여와 직접 만들고, 원자로는 국내 자체 개발하며 연료만 미국에서 이전받는 방안이에요. 통상적인 개발 과정의 기술 수준을 이미 확보했다는 판단에서 추진 중이래요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
-    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
-    "by": "Allocer",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuRXsfziQbkCBI_FvzxEArFiZ9vjG-OLETZVARdp61-EdJ8ohRivLkkFvAI9E"
-  },
-  "원자력 잠수함": {
-   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
-   "topic": "한국형 핵잠수함 건조 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nuclear submarine"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
-   "story": "정부가 내년에 한국형 핵추진잠수함 상세설계와 건조로 직행해 연료 구상을 추진하고 있어요. 우라늄 덩어리를 들여와 직접 만들고, 원자로는 국내 자체 개발하며 연료만 미국에서 이전받는 방안이에요. 통상적인 개발 과정의 기술 수준을 이미 확보했다는 판단에서 추진 중이래요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
-    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
-    "by": "Allocer",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
-  },
-  "세르비아": {
-   "why": "대학생들이 주도한 시위로 세르비아 대통령 집권 체제에 큰 변화가 생겼대요.",
-   "topic": "세르비아 대학생 반정부 시위",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "protest crowd banner"
-   },
-   "img": "https://img.hankyung.com/photo/202612/AA.46867601.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2026122865631",
-   "story": "대학생들이 주도한 시위로 세르비아 대통령 집권 체제에 큰 변화가 생겼대요. 학생운동 지지 후보가 대선에서 압승을 거뒀어요. 14년 만에 정권 교체가 이루어졌어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1587/26306695106_86a6dea572_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8b683e29-0f40-416e-8df6-d6c64029d52e/thumb/?format=json",
-    "by": "Roger Blackwell",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/10630857@N04/26306695106"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
-  },
-  "의사": {
-   "why": "대한의사협회와 메디스태프가 해킹당해 의사 면허와 학력 등 개인정보가 유출됐대요.",
-   "topic": "대한의사협회 해킹 개인정보 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "data breach cybersecurity"
-   },
-   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612291103166527_h.jpg",
-   "imgs": "YTN 사이언스",
-   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
-   "story": "대한의사협회와 메디스태프가 해킹당해 의사 면허와 학력 등 개인정보가 유출됐대요. 의료계 주요 플랫폼이 잇따라 털리면서 2차 피해 우려가 커졌어요. 보이스피싱 등의 피해를 막기 위한 대책이 주목돼요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
-    "by": "Visual Content",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
   },
   "kia 타이거즈": {
    "why": "전 KIA 거포 위즈덤이 일본프로야구 한신에 입단했대요.",
@@ -18407,6 +18225,37 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
   },
+  "원자력 잠수함": {
+   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
+   "topic": "한국형 핵잠수함 건조 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nuclear submarine"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
+   "story": "정부가 내년에 한국형 핵추진잠수함 상세설계와 건조로 직행해 연료 구상을 추진하고 있어요. 우라늄 덩어리를 들여와 직접 만들고, 원자로는 국내 자체 개발하며 연료만 미국에서 이전받는 방안이에요. 통상적인 개발 과정의 기술 수준을 이미 확보했다는 판단에서 추진 중이래요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
+    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
+    "by": "Allocer",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
+  },
   "스완지 시티 대 qpr": {
    "why": "엄지성 선수가 시즌 5호 도움을 기록하며 3경기 연속 공격포인트를 올렸대요.",
    "topic": "엄지성 시즌 5호 도움 기록",
@@ -18435,6 +18284,68 @@
     "src": "https://wordpress.org/photos/photo/644679a7b3/"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRym_hhQHeLXWScrDic8LWKI3wjbpfVi6lQpcqRnoGqvYGP17jIxKWC61FLgmU"
+  },
+  "의사": {
+   "why": "대한의사협회와 메디스태프가 해킹당해 의사 면허와 학력 등 개인정보가 유출됐대요.",
+   "topic": "대한의사협회 해킹 개인정보 유출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data breach cybersecurity"
+   },
+   "img": "https://imgscience.ytn.co.kr/sciencetv/jpg/vod0082/2026/202612291103166527_h.jpg",
+   "imgs": "YTN 사이언스",
+   "imgu": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
+   "story": "대한의사협회와 메디스태프가 해킹당해 의사 면허와 학력 등 개인정보가 유출됐대요. 의료계 주요 플랫폼이 잇따라 털리면서 2차 피해 우려가 커졌어요. 보이스피싱 등의 피해를 막기 위한 대책이 주목돼요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
+    "by": "Visual Content",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
+  },
+  "세르비아": {
+   "why": "대학생들이 주도한 시위로 세르비아 대통령 집권 체제에 큰 변화가 생겼대요.",
+   "topic": "세르비아 대학생 반정부 시위",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "protest crowd banner"
+   },
+   "img": "https://img.hankyung.com/photo/202612/AA.46867601.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2026122865631",
+   "story": "대학생들이 주도한 시위로 세르비아 대통령 집권 체제에 큰 변화가 생겼대요. 학생운동 지지 후보가 대선에서 압승을 거뒀어요. 14년 만에 정권 교체가 이루어졌어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1587/26306695106_86a6dea572_b.jpg",
+    "s": "https://api.openverse.org/v1/images/8b683e29-0f40-416e-8df6-d6c64029d52e/thumb/?format=json",
+    "by": "Roger Blackwell",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10630857@N04/26306695106"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
   }
  },
  "recent": [
@@ -19123,7 +19034,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
-   "at": "2026-12-30 07:28",
+   "at": "2026-12-30 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28392,7 +28303,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATwEODLmDZROxPpC4aVHFzLgmoiNEc_B4lSqzThFqKMoz2GJ3tZo7BBeAMxY"
     }
    ],
-   "at": "2026-12-30 07:28",
+   "at": "2026-12-30 07:31",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28428,12 +28339,6 @@
    "kw": "의사",
    "news": [
     {
-     "t": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
-     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
-    },
-    {
      "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
      "u": "https://www.boannews.com/news/articleView.html?idxno=148318",
      "s": "보안뉴스",
@@ -28444,9 +28349,15 @@
      "u": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
      "s": "마켓인",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPSl4u3PAHGvek686MhmEI7-rdfzqHvvdFCaTkIo0XmxEaZvJEn8D3qHeAuS8"
+    },
+    {
+     "t": "의협·미소몰·메디스태프…동시다발로 뚫린 의료계",
+     "u": "https://www.hankyung.com/article/2026122992631",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaLzhvv1TaBll6dKXzSEAtC2nHKoS1_Bnvn25UTBTZC19at353vvcrWiploN4"
     }
    ],
-   "at": "2026-12-30 07:28",
+   "at": "2026-12-30 07:31",
    "sec": "사회",
    "sec2": [
     "IT"
@@ -28474,7 +28385,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
     }
    ],
-   "at": "2026-12-30 07:28",
+   "at": "2026-12-30 07:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28500,7 +28411,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
     }
    ],
-   "at": "2026-12-30 07:28",
+   "at": "2026-12-30 07:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28528,13 +28439,13 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH7JNqaCqaL8P58AX3S-uHB6wq6ZYji_1pofH2YwZxQcj-23_qFqvBl0w3zGA"
     }
    ],
-   "at": "2026-12-30 07:28",
+   "at": "2026-12-30 07:31",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-30 07:28",
+ "updated": "2026-12-30 07:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28544,12 +28455,6 @@
    "kw": "의사",
    "traffic": "100+",
    "news": [
-    {
-     "t": "대한의사협회 홈페이지 해킹...\"의사 면허·학력 유출\"",
-     "u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612291103166527",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxrUvkhqhaZjDXN_i-6r7FX8mzB33SJIOk-6pldV3reSJn3tHjRklE7DTKQU"
-    },
     {
      "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
      "u": "https://www.boannews.com/news/articleView.html?idxno=148318",
@@ -28561,9 +28466,15 @@
      "u": "https://marketin.edaily.co.kr/News/Read?newsId=05434966645683440",
      "s": "마켓인",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPSl4u3PAHGvek686MhmEI7-rdfzqHvvdFCaTkIo0XmxEaZvJEn8D3qHeAuS8"
+    },
+    {
+     "t": "의협·미소몰·메디스태프…동시다발로 뚫린 의료계",
+     "u": "https://www.hankyung.com/article/2026122992631",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaLzhvv1TaBll6dKXzSEAtC2nHKoS1_Bnvn25UTBTZC19at353vvcrWiploN4"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -28593,7 +28504,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
    "sec2": []
@@ -28621,7 +28532,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -28651,7 +28562,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -28679,8 +28590,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATwEODLmDZROxPpC4aVHFzLgmoiNEc_B4lSqzThFqKMoz2GJ3tZo7BBeAMxY"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28709,7 +28620,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH7JNqaCqaL8P58AX3S-uHB6wq6ZYji_1pofH2YwZxQcj-23_qFqvBl0w3zGA"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -28737,8 +28648,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNxlyr2kR8XdH4e2J6ZhPge_qkb4SStg7yj-1SXR6ywLvKpU7pD4mq1-czmuc"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28747,26 +28658,26 @@
    "traffic": "",
    "news": [
     {
-     "t": "사회보장정보시스템 연도전환 실시…일부 서비스 제한",
-     "u": "https://www.yna.co.kr/view/AKR20261229074500530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRm6lOCllOnUNGcbu4ip0z0grW9wZDUzI3t3_T5chxoMasfvUzkOB1_NX4G5Zs"
+     "t": "안동시, '찾아가는 복지 안내 서비스' 올해 일정 마무리",
+     "u": "https://skbnews.kr/news/article.html?no=93151",
+     "s": "신경북뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYRcK0NDKV-4oFL-FVA6weCWNQYWKha9Wku8IWseFwF3F-wTPL2MBgHFubqL4"
     },
     {
-     "t": "‘복지급여’ 온라인 신청 일시 중단…증명서 발급은 정상",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750910",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBGBU1oDnMpq0-rksh_5er2nqQ0cjTJKYkTiAdKz8fTVhJysfvn5QRBviOZsI"
+     "t": "이웃 이름 몰라도 복지로에 위기 알릴 수 있다",
+     "u": "https://www.vegannews.co.kr/news/article.html?no=430518",
+     "s": "비건뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZzishqJslVeMiy0NEdgYapjP4CMcI2Eq-UJJ7eIc_b37A86zsZM_jA7Icz_o"
     },
     {
-     "t": "복지제도 변경에 '복지로' 일시 제한…증명서는 정상 발급",
-     "u": "https://www.newsis.com/view/NISX20261229_0003927267",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrWzrNOVUYbox3WPJXRB4EI7DH5F-JOFSeikbonz3mmxEAK7k4QYayG_RSkDk"
+     "t": "안동시, 경로당 찾아가는 복지 안내 올해 일정 마무리",
+     "u": "https://www.kbnews.kr/news/230370/%EC%95%88%EB%8F%99%EC%8B%9C-%EA%B2%BD%EB%A1%9C%EB%8B%B9-%EC%B0%BE%EC%95%84%EA%B0%80%EB%8A%94-%EB%B3%B5%EC%A7%80-%EC%95%88%EB%82%B4-%EC%98%AC%ED%95%B4-%EC%9D%BC%EC%A0%95-%EB%A7%88%EB%AC%B4%EB%A6%AC",
+     "s": "경북뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSun3iT5BsDuT2dw9N7UJ2p3vMaEM5XPOnuEl2ebG0J6kh4X9uTnbB99C6QlIY"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "생활"
@@ -28795,8 +28706,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
-   "mark": "down",
-   "d": -7,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28823,8 +28734,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPG_YDem8-zMNsAycqFAzanbZJaI6SS630CjEnXZrPYaCIJY1rSLxWtsCXmQk"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   }
