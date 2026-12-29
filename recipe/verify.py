@@ -97,6 +97,12 @@ def main():
             tot[video + " " + s] += 1
             if s in ("이름없음", "분량불일치"):
                 samp[video + " " + s].append(f'{menu}|{i.get("n")}|{i.get("q")}|{vid}')
+        for i, s in res:
+            if s == "분량불일치" and not r.get("sv") and re.search(r"\d", str(i.get("q"))):
+                ks = names(i.get("n", ""))
+                near = [x.strip()[:60] for x in norm(desc[vid]).split("\n") if any(k in flat(x) for k in ks)]
+                tot["숫자불일치(글)"] += 1
+                samp["숫자불일치(글)"].append(f'{i.get("n")}|{i.get("q")}|원문: {" / ".join(near[:3])}')
         bad = [i.get("n") for i, s in res if s == "이름없음"]
         wrong = [i.get("n") for i, s in res if s == "분량불일치" and not r.get("sv")]
         empty = sum(1 for i, s in res if s == "분량빔" and i.get("r") != 0 and i.get("b") != 1)
