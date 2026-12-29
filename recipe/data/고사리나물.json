@@ -610,7 +610,8 @@
    "minutes": null,
    "level": 2,
    "score": 49,
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-18",
+   "vt": 1
   },
   {
    "id": "JmiW-dD1RqM",
@@ -681,9 +682,10 @@
     },
     {
      "n": "깨소금",
-     "q": "",
+     "q": "1큰술(8g)",
      "r": 0,
-     "b": 0
+     "b": 0,
+     "qv": 1
     }
    ],
    "steps": [
@@ -698,7 +700,8 @@
    "minutes": null,
    "level": 2,
    "score": 48,
-   "fetched": "2026-12-18"
+   "fetched": "2026-12-18",
+   "vt": 1
   }
  ]
 }
