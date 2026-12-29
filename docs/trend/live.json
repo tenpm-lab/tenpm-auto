@@ -695,7 +695,7 @@
   {
    "kw": "의사",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -725,7 +725,7 @@
   {
    "kw": "경제",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -753,7 +753,7 @@
   {
    "kw": "세르비아",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 3,
    "news": [
     {
@@ -783,7 +783,7 @@
   {
    "kw": "kia 타이거즈",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 4,
    "news": [
     {
@@ -835,41 +835,65 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "최불암",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "[2026 우리 곁을 떠난 사람들 : 문화]국민배우 안성기·최불암, 60년 연극 무대 지킨 이호재…‘행동하는 수행자’ 명진 스님",
+     "u": "https://www.khan.co.kr/article/202612292044005",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPcliQINdI6DnAzU239G2KUw4zzSdfcdXD0ooNxDVS3IikbYAZIrI6V8VcXo"
+    },
+    {
+     "t": "명성에 걸맞는 아름다운 죽음 : 국민에 대한 또 하나의 봉사이다[김학준 칼럼]",
+     "u": "https://news.unn.net/news/articleView.html?idxno=603154",
+     "s": "한국대학신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVgVXIMqj6Z0QzhVRksXrh15Az4BNLSJqTphxluXf2em9OKPdoODaSBA6GshQ"
+    },
+    {
+     "t": "[2026 연예계 3대 뉴스] 안방극장 지킨 두 거목… 국민배우들의 마지막 인사",
+     "u": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548488",
+     "s": "OBS경인TV",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnoCvpiZ91909L2x6MMOfTblDKHcRMxev1rL7IlIYdsN3XMaok42ePVOni7tQ"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "사고",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "[사설]‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다",
+     "u": "https://www.donga.com/news/Opinion/article/all/20261229/135287965/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv-v_masjd7kbHcVA9WzQ121pgyVa7j8i1oZR5ziMYNttlK3rWFKNYxGKGlCk"
+    },
+    {
+     "t": "서소문 고가 97% 부식‥\"사고 전 사실상 붕괴\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004091_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm3FYL3aaUYGfP5nGM2G5cwbR753pfoXFNjDpGt3U6rzbQ90OXJOi76pUX77U"
+    },
+    {
+     "t": "시설물 4곳 중 1곳꼴 30년 노후… 건설사 새 먹거리 ‘해체’",
+     "u": "https://m.ekn.kr/view.php?key=20261229028319168",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6arW0kUbHLboUG3YbIcnEFvenntNg6HD7-ML01Vlqo7HOQqtVbcu8EJ82Jlw"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "해리포터 ott": {
-   "why": "크리스마스에 맞춰 HBO 해리포터 시리즈가 공개된대요.",
-   "topic": "HBO 해리포터 시리즈 공개",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "IT",
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "harry potter castle"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223031500030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223031500030",
-   "story": "크리스마스에 맞춰 HBO 해리포터 시리즈가 공개된대요. 쿠팡플레이에서 국내 독점 스트리밍으로 만날 수 있어요. 쿠팡은 25일까지 해리포터 상품 구매 고객에게 기프트카드를 증정하는 이벤트도 진행해요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/Harry_Potter_Castle_in_Universal_Studio_Japan_on_June_17th%2C_2016.jpg",
-    "s": "https://api.openverse.org/v1/images/ca1d7035-79d1-487e-919c-4ce06473d3df/thumb/?format=json",
-    "by": "Choi2451",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=81433729"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyGNOQd4W7fTiY0RNqYpzLl8tR1cxPsKGccFd5viZKIRkHHZsMq1jRGw-MIzA"
-  },
   "서태지": {
    "why": "기억을 잃어가는 부모님을 돌보느라 새 앨범이 지연되고 있대요.",
    "topic": "서태지 부모님 건강 근황",
@@ -6958,35 +6982,6 @@
     "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_p1O3SnEBOTsk9VqmdXf3EAjk_jhLIabZ-s-tFCF3rfLizC54RRoct029HKQ"
-  },
-  "사고": {
-   "why": "진도 해상에서 화물선끼리 충돌해 벙커C유가 유출되고 선장 등이 입건됐대요.",
-   "topic": "진도 해상 화물선 충돌 사고",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cargo ship collision oil spill"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/26/tmddk307_20261226_154107_be9506a3.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003291_36918.html",
-   "story": "술을 마시고 어린 자녀 2명을 태운 채 차를 몰다 사고를 낸 30대 여성이 입건되었대요. 대전에서 만취 상태로 운전하다 택시를 들이받고 차량이 뒤집히는 사고가 발생했어요. 운전자는 면허취소 수준의 음주 상태였던 것으로 전해졌어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mediterranean_slick_ESA401009.jpg",
-    "s": "https://api.openverse.org/v1/images/84909563-7bc8-4d2c-961a-c4043f7efaeb/thumb/?format=json",
-    "by": "European Space Agency",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=73728868"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRND8lV7zaGiANGI_0IR9gyptfqzFPDe4Qsww3IgP29OEWMaRJ__DTj4SJ4NSc"
   },
   "한갱": {
    "why": "SOOP에서 열리는 16회 스트리머 대상 시상식에 참석해요.",
@@ -18167,64 +18162,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
   },
-  "kia 타이거즈": {
-   "why": "전 KIA 거포 위즈덤이 일본프로야구 한신에 입단했대요.",
-   "topic": "KIA 출신 위즈덤 한신 입단",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball stadium"
-   },
-   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227011900007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227011900007",
-   "story": "KIA 타이거즈에서 활약했던 거포 위즈덤이 일본프로야구 한신에 입단했대요. 투수 김대유는 17년 현역 생활을 마치고 은퇴를 선언했어요. 팀은 새로운 시즌을 위한 선발 경쟁에 돌입했어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
-    "by": "https://www.flickr.com/people/redjef25/",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
-  },
-  "경제": {
-   "why": "월 1만 원씩 빚을 갚는 내년 신설 정책대출과 민생대책 등이 소개됐대요.",
-   "topic": "내년 신설 정책대출 발표",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "korean traditional market"
-   },
-   "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810190001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229130900002",
-   "story": "월 1만 원씩 빚을 갚는 내년 신설 정책대출과 민생대책 등이 소개됐대요. 국민 과반은 내년 경제 상황이 더 나빠질 것으로 전망했어요. 민생경제 활성화가 최우선 과제로 꼽혔어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3188/3050490720_18a660c10f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0ccf6fa6-ef83-440f-999b-b085cc5d74c4/thumb/?format=json",
-    "by": "Luke Hoagland",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31116845@N07/3050490720"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
-  },
   "원자력 잠수함": {
    "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
    "topic": "한국형 핵잠수함 건조 추진",
@@ -18346,6 +18283,115 @@
     "src": "https://www.flickr.com/photos/10630857@N04/26306695106"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuYhfh3xrT1QkcmtpUuNBvEtZwSPNe33TKy1tigjGPoeTtWzlg-pQaIK6UfPM"
+  },
+  "경제": {
+   "why": "월 1만 원씩 빚을 갚는 내년 신설 정책대출과 민생대책 등이 소개됐대요.",
+   "topic": "내년 신설 정책대출 발표",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean traditional market"
+   },
+   "img": "https://img2.yna.co.kr/photo/yna/YH/2026/12/28/PYH2026122810190001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229130900002",
+   "story": "월 1만 원씩 빚을 갚는 내년 신설 정책대출과 민생대책 등이 소개됐대요. 국민 과반은 내년 경제 상황이 더 나빠질 것으로 전망했어요. 민생경제 활성화가 최우선 과제로 꼽혔어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3188/3050490720_18a660c10f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0ccf6fa6-ef83-440f-999b-b085cc5d74c4/thumb/?format=json",
+    "by": "Luke Hoagland",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31116845@N07/3050490720"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
+  },
+  "kia 타이거즈": {
+   "why": "전 KIA 거포 위즈덤이 일본프로야구 한신에 입단했대요.",
+   "topic": "KIA 출신 위즈덤 한신 입단",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium"
+   },
+   "img": "https://img2.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227011900007_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261227011900007",
+   "story": "KIA 타이거즈에서 활약했던 거포 위즈덤이 일본프로야구 한신에 입단했대요. 투수 김대유는 17년 현역 생활을 마치고 은퇴를 선언했어요. 팀은 새로운 시즌을 위한 선발 경쟁에 돌입했어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
+    "by": "https://www.flickr.com/people/redjef25/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-eF6efJxaJ020FMvpiMQsIZ7YhM8gdUsc9eQ-hMoWNESZOKb-u-Bq0yrJ70Q"
+  },
+  "최불암": {
+   "why": "안성기 최불암 등 거목들이 동료를 향해 마지막 인사를 전했대요.",
+   "topic": "최불암 안성기 동료 추모",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral wreath chrysanthemum"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/29/l_2026123001000730900086634.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612292044005",
+   "story": "안성기, 최불암 등 문화예술계 거목들이 잇달아 세상을 떠났대요. 오랜 세월 대중과 함께해 온 배우들의 별세 소식에 동료들의 추모가 이어졌대요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPcliQINdI6DnAzU239G2KUw4zzSdfcdXD0ooNxDVS3IikbYAZIrI6V8VcXo"
+  },
+  "사고": {
+   "why": "진도 해상에서 화물선끼리 충돌해 벙커C유가 유출되고 선장 등이 입건됐대요.",
+   "topic": "진도 해상 화물선 충돌 사고",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cargo ship collision oil spill"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/26/tmddk307_20261226_154107_be9506a3.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003291_36918.html",
+   "story": "서울 서소문 고가차도 사고는 낡은 교량의 안정성을 검토하지 않고 무리하게 철거하다 발생한 걸로 조사됐대요. 붕괴 12시간 전에 나타난 조짐의 심각성도 잘못 판단해 참변으로 이어졌대요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mediterranean_slick_ESA401009.jpg",
+    "s": "https://api.openverse.org/v1/images/84909563-7bc8-4d2c-961a-c4043f7efaeb/thumb/?format=json",
+    "by": "European Space Agency",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=73728868"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRND8lV7zaGiANGI_0IR9gyptfqzFPDe4Qsww3IgP29OEWMaRJ__DTj4SJ4NSc"
   }
  },
  "recent": [
@@ -18663,32 +18709,6 @@
    ],
    "at": "2026-12-29 10:32",
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "헐 시티 대 리버풀",
-   "news": [
-    {
-     "t": "'에건 동점골' 헐시티, 리버풀 1-1 무승부…EPL 홈 무패 행진·리버풀 승점 30",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=855389",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgQg3Rm9N_H0Q7gEg-F6Ojju9mRyOzyFIUkrxOwQAMc8z4WJc0Pf-BLZw39AE"
-    },
-    {
-     "t": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
-     "u": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdgT_1JGptsEhKhEQ7WHcomA1frxEEpGm-v78WJW5q_WBSklPfLiOe-LC7zVQ"
-    },
-    {
-     "t": "판 다이크 언제 돌아오는 거야? 복귀 시점 못 잡는 이라올라 감독의 답답함, “최근 거의 훈련하지 못했다”",
-     "u": "https://www.besteleven.com/news/articleView.html?idxno=315160",
-     "s": "베스트일레븐",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc0IaMxjvnqkA-JTBM0wkZSQyAGQT6Ej1Qsn8BmH6z-dabFsImP8meit11wgg"
-    }
-   ],
-   "at": "2026-12-27 07:31",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -19034,7 +19054,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
-   "at": "2026-12-30 07:31",
+   "at": "2026-12-30 07:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28357,7 +28377,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaLzhvv1TaBll6dKXzSEAtC2nHKoS1_Bnvn25UTBTZC19at353vvcrWiploN4"
     }
    ],
-   "at": "2026-12-30 07:31",
+   "at": "2026-12-30 07:46",
    "sec": "사회",
    "sec2": [
     "IT"
@@ -28385,7 +28405,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
     }
    ],
-   "at": "2026-12-30 07:31",
+   "at": "2026-12-30 07:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28411,7 +28431,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
     }
    ],
-   "at": "2026-12-30 07:31",
+   "at": "2026-12-30 07:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28442,18 +28462,126 @@
    "at": "2026-12-30 07:31",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "최불암",
+   "news": [
+    {
+     "t": "[2026 우리 곁을 떠난 사람들 : 문화]국민배우 안성기·최불암, 60년 연극 무대 지킨 이호재…‘행동하는 수행자’ 명진 스님",
+     "u": "https://www.khan.co.kr/article/202612292044005",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPcliQINdI6DnAzU239G2KUw4zzSdfcdXD0ooNxDVS3IikbYAZIrI6V8VcXo"
+    },
+    {
+     "t": "명성에 걸맞는 아름다운 죽음 : 국민에 대한 또 하나의 봉사이다[김학준 칼럼]",
+     "u": "https://news.unn.net/news/articleView.html?idxno=603154",
+     "s": "한국대학신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVgVXIMqj6Z0QzhVRksXrh15Az4BNLSJqTphxluXf2em9OKPdoODaSBA6GshQ"
+    },
+    {
+     "t": "[2026 연예계 3대 뉴스] 안방극장 지킨 두 거목… 국민배우들의 마지막 인사",
+     "u": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548488",
+     "s": "OBS경인TV",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnoCvpiZ91909L2x6MMOfTblDKHcRMxev1rL7IlIYdsN3XMaok42ePVOni7tQ"
+    }
+   ],
+   "at": "2026-12-30 07:46",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "사고",
+   "news": [
+    {
+     "t": "[사설]‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다",
+     "u": "https://www.donga.com/news/Opinion/article/all/20261229/135287965/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv-v_masjd7kbHcVA9WzQ121pgyVa7j8i1oZR5ziMYNttlK3rWFKNYxGKGlCk"
+    },
+    {
+     "t": "서소문 고가 97% 부식‥\"사고 전 사실상 붕괴\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004091_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm3FYL3aaUYGfP5nGM2G5cwbR753pfoXFNjDpGt3U6rzbQ90OXJOi76pUX77U"
+    },
+    {
+     "t": "시설물 4곳 중 1곳꼴 30년 노후… 건설사 새 먹거리 ‘해체’",
+     "u": "https://m.ekn.kr/view.php?key=20261229028319168",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6arW0kUbHLboUG3YbIcnEFvenntNg6HD7-ML01Vlqo7HOQqtVbcu8EJ82Jlw"
+    }
+   ],
+   "at": "2026-12-30 07:46",
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-30 07:31",
+ "updated": "2026-12-30 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "최불암",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[2026 우리 곁을 떠난 사람들 : 문화]국민배우 안성기·최불암, 60년 연극 무대 지킨 이호재…‘행동하는 수행자’ 명진 스님",
+     "u": "https://www.khan.co.kr/article/202612292044005",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaPcliQINdI6DnAzU239G2KUw4zzSdfcdXD0ooNxDVS3IikbYAZIrI6V8VcXo"
+    },
+    {
+     "t": "명성에 걸맞는 아름다운 죽음 : 국민에 대한 또 하나의 봉사이다[김학준 칼럼]",
+     "u": "https://news.unn.net/news/articleView.html?idxno=603154",
+     "s": "한국대학신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVgVXIMqj6Z0QzhVRksXrh15Az4BNLSJqTphxluXf2em9OKPdoODaSBA6GshQ"
+    },
+    {
+     "t": "[2026 연예계 3대 뉴스] 안방극장 지킨 두 거목… 국민배우들의 마지막 인사",
+     "u": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548488",
+     "s": "OBS경인TV",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnoCvpiZ91909L2x6MMOfTblDKHcRMxev1rL7IlIYdsN3XMaok42ePVOni7tQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "사고",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "[사설]‘붕괴 조짐 경시-무단 계획 변경’이 서소문 고가 참변 불렀다",
+     "u": "https://www.donga.com/news/Opinion/article/all/20261229/135287965/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTv-v_masjd7kbHcVA9WzQ121pgyVa7j8i1oZR5ziMYNttlK3rWFKNYxGKGlCk"
+    },
+    {
+     "t": "서소문 고가 97% 부식‥\"사고 전 사실상 붕괴\"",
+     "u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004091_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQm3FYL3aaUYGfP5nGM2G5cwbR753pfoXFNjDpGt3U6rzbQ90OXJOi76pUX77U"
+    },
+    {
+     "t": "시설물 4곳 중 1곳꼴 30년 노후… 건설사 새 먹거리 ‘해체’",
+     "u": "https://m.ekn.kr/view.php?key=20261229028319168",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6arW0kUbHLboUG3YbIcnEFvenntNg6HD7-ML01Vlqo7HOQqtVbcu8EJ82Jlw"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
    "kw": "의사",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "의료인 커뮤니티 플랫폼 ‘메디스태프’, 외부 공격으로 개인정보 유출",
@@ -28474,8 +28602,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaLzhvv1TaBll6dKXzSEAtC2nHKoS1_Bnvn25UTBTZC19at353vvcrWiploN4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "IT"
@@ -28483,7 +28611,7 @@
   },
   {
    "kw": "경제",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책대출 봤더니 [잇슈 머니]",
@@ -28504,14 +28632,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "세르비아",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "대학생들이 나라 뒤집었다…'12년 집권' 대통령의 몰락",
@@ -28532,8 +28660,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCQvi92sdk2_JN790at91UswNKT08CoYnLDhY3xXCJhA-nlHPrBIriYDHEwgU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28562,14 +28690,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "원자력 잠수함",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
@@ -28590,8 +28718,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATwEODLmDZROxPpC4aVHFzLgmoiNEc_B4lSqzThFqKMoz2GJ3tZo7BBeAMxY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28599,7 +28727,7 @@
   },
   {
    "kw": "스완지 시티 대 qpr",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "엄지성, 시즌 5호 도움…3경기 연속 공격포인트",
@@ -28620,8 +28748,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTH7JNqaCqaL8P58AX3S-uHB6wq6ZYji_1pofH2YwZxQcj-23_qFqvBl0w3zGA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28648,8 +28776,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNxlyr2kR8XdH4e2J6ZhPge_qkb4SStg7yj-1SXR6ywLvKpU7pD4mq1-czmuc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -28676,68 +28804,12 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSun3iT5BsDuT2dw9N7UJ2p3vMaEM5XPOnuEl2ebG0J6kh4X9uTnbB99C6QlIY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "김대유",
-   "traffic": "",
-   "news": [
-    {
-     "t": "5년 전 LG 필승조로 꽃피웠던 50홀드 좌완, 17년 선수 생활 마침표…\"돌아보면 좋은 기억이 훨씬 더 많다\"",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/30/MZQTCN3GGY2WGM3DGQ3TCY3DGA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
-    },
-    {
-     "t": "[오피셜] 아! '전격 은퇴' 공식발표, KIA 유니폼 벗는다 '17년 현역 생활' 아듀!... \"팬 여러분 덕분에 여기까지 올 수 있었다\"",
-     "u": "https://www.mt.co.kr/sports/2026/12/30/2026123001443791153",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7xahjk83FOOYcuB2hDyrGzYNYNbL61oqlGnvMgdFvI532Jy4MuUdoRU0w9sc"
-    },
-    {
-     "t": "전격 선언! '넥센→SK→KT→LG→KIA' 35살 투수, 충격 방출→결국 유니폼 벗는다…\"선수 김대유 시간 마무리되지만, 팬들 덕분에\"",
-     "u": "https://mydaily.co.kr/page/view/2026122923363067937",
-     "s": "마이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQliZL-nj6xCDEoEZ-jnq3mP6YoWg6VTTYSIFnivNmZQQ5Cr99PCs6DOdM2tFw"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "프리미어리그",
-   "traffic": "",
-   "news": [
-    {
-     "t": "이럴 수가! '대안이 없다' EPL 17위 맨유…'경고 누적 위기' 브루노 페르난데스, 선덜랜드전 선발 출전 예상",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/29/MJRTCZBSMY2TMNTCGFTGIZJZMQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRloz9jTva6RHVhlgp5IRuircMHFdPo_jRSb9MYJiK4UDhgZamGfrLD5ItC6Q"
-    },
-    {
-     "t": "[오피셜]맨체스터 유나이티드 공식발표, 하늘이 포체티노 감독 안 버렸다...리산드로 극적 훈련 복귀→쿠냐-더 리흐트 선덜랜드전 출전 불투명",
-     "u": "https://www.sportschosun.com/football/2026-12-30/202612300100170540012668",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdOBJ0mSkMcC54w9u1-fomfWJaPKw1B6SUBSV6zu9bgezUJglaHuyHkdaJFXU"
-    },
-    {
-     "t": "[오피셜] 맨유에 그나마 호재, 선덜랜드도 부상 악몽 중...브로비-자카 모두 심각한 부상 당해! 추가 이탈자, 2026년 내 복귀 미정",
-     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701496",
-     "s": "인터풋볼",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPG_YDem8-zMNsAycqFAzanbZJaI6SS630CjEnXZrPYaCIJY1rSLxWtsCXmQk"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
   }
  ]
 }
