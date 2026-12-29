@@ -1,11 +1,10 @@
-# 뚜둥 방문자 (12/29 23:02 기준)
+# 뚜둥 방문자 (12/30 00:03 기준)
 
-- 오늘 10명 · 어제 6명
-- 최근 7일 87명 (그 전 7일 247명)
+- 오늘 0명 · 어제 11명
+- 최근 7일 80명 (그 전 7일 191명)
 
 ## 날짜별
 
-- 2026-12-16 64
 - 2026-12-17 66
 - 2026-12-18 40
 - 2026-12-19 5
@@ -18,19 +17,20 @@
 - 2026-12-26 46
 - 2026-12-27 8
 - 2026-12-28 6
-- 2026-12-29 10
+- 2026-12-29 11
+- 2026-12-30 0
 
 ## 많이 본 페이지 (7일)
 
-- 47 · / 뚜둥 — 실검이 돌아왔다
+- 42 · / 뚜둥 — 실검이 돌아왔다
 - 3 · shorts-cat/키워드 쇼츠 분류 키워드
 - 3 · shorts-cat/유행어·밈 쇼츠 분류 유행어·밈
 - 3 · rank-cat/rank/챌린지 순위 쇼츠 분류
 - 3 · rank-cat/rank/키워드 순위 쇼츠 분류
 - 3 · shorts-5 쇼츠 5장
 - 2 · share/link 공유 누름
-- 2 · /w/yoajung.html 요아정 뜻 — 토핑을 골라 먹는 요거트 아이스크림 | 뚜둥
 - 2 · rank-cat/rank/유행어·밈 순위 쇼츠 분류
+- 1 · /w/pumpkin.html #pumpkinpatch 호박 영상 뜻 — 호박으로 얼굴을 가리는 착시 영상 | 뚜둥
 - 1 · /w/jeoreul.html (여기서부터 잔인함) 뜻 — 반전 앞에 붙여 긴장감을 주는 말 | 뚜둥
 - 1 · /w/jecheolcore.html 제철코어 뜻 — 지금 아니면 못 하는 계절 경험에 지갑을 여는 것 | 뚜둥
 - 1 · /w/fauxzempic.html 포젬픽 뜻 — 주사 없이 갸름한 얼굴을 약속하는 화장품. 가짜(Faux) + 오젬픽 | 뚜둥
@@ -44,9 +44,8 @@
 
 ## 들어온 곳 (7일)
 
-- 77 · (바로 들어옴)
+- 71 · (바로 들어옴)
 - 1 · Google
-- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/chaekeopkwae.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/siseongbi.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/dupe.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/fauxzempic.html
