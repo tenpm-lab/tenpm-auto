@@ -84,7 +84,7 @@ async function load() {
   try { META = await (await fetch('meta.json', { cache: 'no-cache' })).json(); } catch (e) {}
   const count = {};
   DISH = rows.map(d => ({ name: d.m, upd: d.u, rs: d.r.map(r => {
-    const o = { id: r.id, title: r.t, ch: r.ch, views: r.v, likes: r.l, steps: Array(r.ns || 0).fill(''), serv: r.p, sv: r.sv, chef: r.c, dish: d.m,
+    const o = { id: r.id, title: r.t, ch: r.ch, views: r.v, likes: r.l, steps: Array(r.ns || 0).fill(''), serv: r.p, sv: r.sv, vq: r.vq, chef: r.c, dish: d.m,
       ing: r.g.map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
     for (const x of o.ing) if (!x.b) count[x.c] = (count[x.c] || 0) + 1;
     byId[o.id] = o; return o;
@@ -270,6 +270,8 @@ const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
 const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; return [m ? `약 ${m >= 60 ? Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + m % 60 + '분' : '') : m + '분'}` : '', n ? `${r.serv ? '' : '약 '}${String(n).replace(/인분$/, '')}인분` : ''].filter(Boolean).join(' · '); };
 // 양념까지 모든 재료에 분량이 있는 레시피 (12/29 사장님 "얼만큼 들어가야 하는지도 나와야 해")
 const full = r => r.ing.every(x => x.q && x.q !== '영상 확인');
+// 2 = 제작자 설명란에 분량이 다 있음, 1 = 다 있지만 일부는 영상에서 AI 가 읽음, 0 = 빈 곳 있음
+const sure = r => !full(r) ? 0 : r.vq ? 1 : 2;
 const gist = r => { const m = mains(r); return `${when(r) ? when(r) + ' · ' : ''}재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${showDish ? ' · ' + esc(r.dish) : ''} · 조회 ${man(r.views)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
@@ -394,12 +396,12 @@ const V = {
     const kind = d.kinds.includes(st.kind) ? st.kind : '';
     const pool = kind ? d.rs.filter(r => r.dish === kind) : d.rs;
     const mine = S.fridge.length > 0;
-    const byMine = (a, b) => miss(a).length - miss(b).length || used(b).length - used(a).length || b.views - a.views;
-    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '조회순', likes: '좋아요순', chef: '셰프' };
-    const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
-    const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort(sort === 'mine' ? byMine : sort === 'likes' ? (a, b) => b.likes - a.likes : (a, b) => b.views - a.views);
+    const byMine = (a, b) => miss(a).length - miss(b).length || sure(b) - sure(a) || used(b).length - used(a).length || b.views - a.views;
+    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), sure: '분량 확실한 순', views: '조회순', likes: '좋아요순', chef: '셰프' };
+    const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'sure';
+    const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort(sort === 'mine' ? byMine : sort === 'likes' ? (a, b) => b.likes - a.likes : sort === 'sure' ? (a, b) => sure(b) - sure(a) || b.views - a.views : (a, b) => b.views - a.views);
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
-    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${full(r) ? '<span class="tag">분량 ✓</span>' : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
+    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${sure(r) ? `<span class="tag">${sure(r) === 2 ? '분량 ✓' : '분량 ✓ 영상'}</span>` : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
     return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
   },

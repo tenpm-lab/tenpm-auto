@@ -27,6 +27,7 @@ for f in sorted(glob.glob(str(src / "*.json"))):
         if r.get("steps"): steps[r["id"]] = r["steps"]
         if r.get("servings"): o["p"] = r["servings"]
         if r.get("sv"): o["sv"] = 1
+        if any(x.get("qv") for x in r.get("ing") or []): o["vq"] = 1   # 영상에서 AI 가 읽은 분량이 섞임
         if o["ch"] in CHEF: o["c"] = 1
         rs.append(o)
     if rs: rows.append({"m": d["menu"], "u": d.get("updated", ""), "r": rs})
