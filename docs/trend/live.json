@@ -1213,7 +1213,7 @@
   {
    "kw": "성빈",
    "first": "10:32",
-   "last": "11:17",
+   "last": "11:22",
    "best": 1,
    "news": [
     {
@@ -1241,7 +1241,7 @@
   {
    "kw": "돔 경기장",
    "first": "10:32",
-   "last": "11:17",
+   "last": "11:22",
    "best": 2,
    "news": [
     {
@@ -1268,8 +1268,8 @@
   },
   {
    "kw": "서울시교육청",
-   "first": "11:05",
-   "last": "11:17",
+   "first": "11:22",
+   "last": "11:22",
    "best": 1,
    "news": [
     {
@@ -1295,39 +1295,9 @@
    "sec2": []
   },
   {
-   "kw": "추미애",
-   "first": "11:05",
-   "last": "11:05",
-   "best": 2,
-   "news": [
-    {
-     "t": "[신년인터뷰] ⑨ 남종섭 경기도의장 \"지방재정 개선 시급\"",
-     "u": "https://www.yna.co.kr/view/AKR20261223145000061",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsXrcccY-QaSUApcFeOgkSDF6EpWDk2ryJcYIBmx5Ob5Un1VpPyjPA4jxvSao"
-    },
-    {
-     "t": "집값 4분의 1로 내 집 마련…도민의 일상 바꾸는 경기도",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02204166645683440&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ-Pe8Fcv704mQb_1hedcWzn6P4SjZ6r3HidAV-6K9cj1EzGL4WYaeUfmS2MU"
-    },
-    {
-     "t": "[기획] 2027년 고양시민의 삶, 무엇이 달라지나… ‘돌아온 청년기본소득’과 ‘장항동 독립영화관’, 그리고 남은 숙제",
-     "u": "https://www.greened.kr/news/articleView.html?idxno=358781",
-     "s": "녹색경제신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvoRF-L3wxcXlzL0VKYP-iXuYMQqo9dG2ei6zgyMSMrc642W5tqcQsUTa1H54"
-    }
-   ],
-   "sec": "스포츠",
-   "sec2": [
-    "연예"
-   ]
-  },
-  {
    "kw": "재산세",
-   "first": "11:05",
-   "last": "11:17",
+   "first": "11:22",
+   "last": "11:22",
    "best": 2,
    "news": [
     {
@@ -1354,8 +1324,8 @@
   },
   {
    "kw": "방학",
-   "first": "11:05",
-   "last": "11:17",
+   "first": "11:22",
+   "last": "11:22",
    "best": 3,
    "news": [
     {
@@ -1377,15 +1347,15 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS31-CkG3HcHBJSD_G87f6Dn1yq9x5cH3l0w9OeWUa1yfNYgDytiY3muTPK7g"
     }
    ],
-   "sec": "사회",
+   "sec": "생활",
    "sec2": [
-    "생활"
+    "사회"
    ]
   },
   {
    "kw": "송가인",
-   "first": "11:05",
-   "last": "11:17",
+   "first": "11:22",
+   "last": "11:22",
    "best": 4,
    "news": [
     {
@@ -1412,8 +1382,8 @@
   },
   {
    "kw": "cj제일제당",
-   "first": "11:05",
-   "last": "11:17",
+   "first": "11:22",
+   "last": "11:22",
    "best": 5,
    "news": [
     {
@@ -1435,15 +1405,15 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
     }
    ],
-   "sec": "연예",
+   "sec": "생활",
    "sec2": [
     "경제"
    ]
   },
   {
    "kw": "고향사랑기부",
-   "first": "11:05",
-   "last": "11:17",
+   "first": "11:22",
+   "last": "11:22",
    "best": 6,
    "news": [
     {
@@ -1472,6 +1442,35 @@
   }
  ],
  "why": {
+  "포스코": {
+   "why": "포스코가 중소기업과 상생 강화를 위해 8년간 협력기금 140억원을 출연했대요.",
+   "topic": "포스코 중소기업 상생 기금 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "steel manufacturing plant"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223159500053_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223159500053",
+   "story": "포스코가 중소기업과 상생 강화를 위해 8년간 협력기금 140억원을 출연했대요. 포스코는 2019년부터 올해까지 중소기업 상생협력기금을 지원해 왔어요. 앞으로 중소기업 스마트화와 AI 전환 등을 도울 예정이래요.",
+   "sd": "2026-12-24",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/6858583426_2e3d8e493a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/878b6887-a64f-442a-8756-e1e7b996f1d1/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/6858583426"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPacSHZ9_z-t2g18SvVh8NrELLIl1silIlsd3AyRSfb318Xs4Pr1YHYq5ERyg"
+  },
   "산타": {
    "why": "학부모 10명 중 7명이 산타클로스의 비밀을 알게 되는 시기가 초등학교 3학년이라고 답했대요.",
    "topic": "초등학생 산타 존재 여부",
@@ -18788,69 +18787,70 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwDngIr28HGw2I0d9Bgzv9FE14rBw0gN0bBfWaTWoCpLNuushK0F3CLFEOJCc"
   },
-  "추미애": {
-   "why": "추미애, 전국체전 5연패 일군 경기체육인 격려",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 1,
-   "iqt": 1,
-   "ai": 2,
-   "imgt": 1,
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223145000061_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223145000061"
-  },
-  "cj제일제당": {
-   "why": "한샘이 흑백요리사 시즌3 공식 파트너사로 2년 연속 참여한대요.",
-   "topic": "흑백요리사 시즌3 파트너사 참여",
+  "고향사랑기부": {
+   "why": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지 임박했대요.",
+   "topic": "고향사랑기부제 연말정산 마감",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "경제",
    "sec2": [
-    "경제"
+    "생활"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "cooking competition show"
+    "q": "donation box charity"
    },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228039100030_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228039100030",
-   "story": "CJ제일제당이 넷플릭스 예능 흑백요리사 시즌3의 파트너사로 참여해요. 지난 시즌 협업으로 520억의 매출을 기록한 바 있어요. 이번 시즌에는 협업 제품과 식재료를 더 확대할 예정이래요.",
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfOTYg/MDAxNzk3NTU2NjgwNjI1.40Xp8WgmWJgtJkRtMPWCuAovtbA1rn0GtWqq88dki7Qg.myhsN31qylpKwRfpLnNQfBVExOXvtY9L5I-wNUyR4cog.JPEG/%EC%98%AC%ED%95%B4%EA%B0%80_%EA%B0%80%EA%B8%B0_%EC%A0%84%EC%97%90_%EA%BC%AD_%EC%B1%99%EA%B2%A8%EC%95%BC_%ED%95%A0_%EC%84%B8%EC%A0%9C_%ED%98%9C%ED%83%9D_2026.12.24.jpg",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4252",
+   "story": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지예요. 20만 원 기부 시 최대 20만 4천 원의 혜택을 받을 수 있어요. 마감일에는 접속이 몰릴 수 있어 미리 신청하는 것이 좋아요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4018/4456538609_4c823ca70f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/4008c899-f310-4ac1-8439-2363f9e7934b/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4456538609"
+    "u": "https://live.staticflickr.com/2795/4539301856_57a30c43bd_b.jpg",
+    "s": "https://api.openverse.org/v1/images/840615ae-4b47-4705-8d77-6ec3be203e55/thumb/?format=json",
+    "by": "HowardLake",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/53941041@N00/4539301856"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
   },
-  "재산세": {
-   "why": "군 점유 사유지 재산세 2800만원 규모 감면",
+  "방학": {
+   "why": "돌봄서비스 활성화와 초등 돌봄 공백 해소를 위한 협력 방안을 논의했대요.",
+   "topic": "평택시 초등 틈새돌봄 사업 확대",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "사유지 재산세",
-   "n": 2,
-   "ai": 2,
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
-   "imgt": 1,
-   "img": "https://img9.yna.co.kr/photo/cms/2024/12/14/11/PCM20241214000111060_P4.jpg",
+   "iq": {
+    "t": "thing",
+    "q": "children after school care"
+   },
+   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/28/RPR20261228004400353_01_i_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228058300060"
+   "imgu": "https://www.yna.co.kr/view/RPR20261228004400353",
+   "story": "경기 평택시가 초등 돌봄 공백 해소를 위한 회의를 개최했어요. 대구남부교육지원청은 겨울방학 동안 동네틈새안전망을 운영해요. 방학 중 돌봄서비스 활성화를 위한 방안이 논의되고 있어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6117/6354613497_e7f1731ed1_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f80408c0-dfb3-4038-8df6-e1a543819e12/thumb/?format=json",
+    "by": "Arian Zwegers",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/67769030@N07/6354613497"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c"
   },
   "송가인": {
-   "why": "진진경과 알고보니혼수상태가 명곡 서울의 달을 리메이크해 발매했대요.",
+   "why": "진진경과 알고보니혼수상태가 송가인의 명곡 서울의 달을 리메이크한 음원을 발매한대요.",
    "topic": "송가인 서울의 달 리메이크",
    "tag": "스포츠",
    "by": "AI",
@@ -18859,22 +18859,22 @@
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "music recording studio"
+    "t": "person",
+    "q": "송가인"
    },
    "img": "https://img.newspim.com/news/2026/12/29/2612290823317110_399_tc.jpg",
    "imgs": "뉴스핌",
    "imgu": "https://www.newspim.com/news/view/20261229000057",
-   "story": "가수 진진경이 송가인의 대표곡 서울의 달을 리메이크해요. 작곡가 듀오 알고보니혼수상태와 함께 작업했어요. 음원은 내년 1월 1일 정오에 발매돼요.",
+   "story": "가수 진진경이 작곡가 듀오 알고보니혼수상태와 함께 송가인의 대표곡 '서울의 달'을 리메이크해요. 새해 첫날인 1월 1일 정오에 음원이 발매돼요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Music_Record_Studio_in_the_City_of_Maiduguri_Nigeria_%282%29.jpg",
-    "s": "https://api.openverse.org/v1/images/06dfefc4-6094-4356-a2b7-9c6b0fbca6f5/thumb/?format=json",
-    "by": "Majalam",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=146687934"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/29/%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/2/29/%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "K-POPIT 케이팝잇",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA"
   },
@@ -18907,34 +18907,20 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300"
   },
-  "서울시교육청": {
-   "why": "학생들에게 유용한 3,747곳의 교육시설 정보를 담은 지도를 공개했대요.",
-   "topic": "서울시교육청 교육자원 지도 공개",
+  "재산세": {
+   "why": "군 점유 사유지 재산세 2800만원 규모 감면",
    "tag": "",
-   "by": "AI",
+   "by": "기사",
+   "g": 1,
    "ev": "",
-   "sec": "사회",
-   "sec2": [],
+   "topic": "사유지 재산세",
+   "n": 1,
    "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "map of seoul"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228145000530_01_i_P4.jpg",
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img9.yna.co.kr/photo/cms/2024/12/14/11/PCM20241214000111060_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228145000530",
-   "story": "서울시교육청이 교육자원 3,747곳을 한 지도에서 볼 수 있는 지도를 공개했어요. 도서관과 공공시설 등 우리 동네 배움터 정보를 담고 있어요. PC와 모바일로 이용할 수 있어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Map_of_Seoul%27s_legal-status_neighborhood_in_January_2020.png",
-    "s": "https://api.openverse.org/v1/images/3b559786-b272-43b1-a34c-4be2891833cd/thumb/?format=json",
-    "by": "지도제작부",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=93076012"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w"
+   "imgu": "https://www.yna.co.kr/view/AKR20261228058300060"
   },
   "돔 경기장": {
    "why": "부산 북항 등 돔구장 후보 지역 발표가 진행되었대요.",
@@ -18965,67 +18951,65 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh67Id-X838U1NK7QXNxm9JCntIXi_3uW-TJ294v-yQEeUW3e-0mSRgkCMRzY"
   },
-  "방학": {
-   "why": "평택시가 초등 돌봄 공백 해소를 위해 틈새돌봄 사업을 확대했대요.",
-   "topic": "평택시 초등 돌봄 공백 해소",
+  "서울시교육청": {
+   "why": "학생들에게 유용한 3,747곳의 교육시설 정보를 담은 지도를 공개했대요.",
+   "topic": "서울시교육청 교육자원 지도 공개",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "elementary school classroom"
+    "q": "school map education"
    },
-   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/28/RPR20261228004400353_01_i_P4.jpg",
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228145000530_01_i_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/RPR20261228004400353",
-   "story": "평택시가 초등 돌봄 공백 해소를 위해 틈새돌봄 사업을 확대했어요. 지역 중심의 돌봄서비스 활성화를 위해 관계기관 회의를 개최했대요. 앞으로 겨울방학 기간 돌봄서비스가 어떻게 확대될지 주목돼요.",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228145000530",
+   "story": "서울시교육청이 교육자원 3,747곳을 한 지도에서 찾아볼 수 있는 '서울 교육 자원 지도'를 공개했어요. PC와 모바일로 이용할 수 있어요. 우리 동네 배움터를 한눈에 찾을 수 있어 편리해요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Rittenhouse_Elementary_School_classroom.jpg",
-    "s": "https://api.openverse.org/v1/images/9940b5bf-eb00-49b1-a90e-a0e191da90c8/thumb/?format=json",
-    "by": "Gagegs",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=25771176"
+    "u": "https://live.staticflickr.com/7265/7117368815_57fd0fc8c3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/af57038b-a852-4373-ad7e-476539d72781/thumb/?format=json",
+    "by": "Grand Canyon NPS",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/50693818@N08/7117368815"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w"
   },
-  "고향사랑기부": {
-   "why": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지 임박했대요.",
-   "topic": "고향사랑기부제 연말정산 마감 임박",
+  "cj제일제당": {
+   "why": "한샘이 흑백요리사 시즌3에 2년 연속 공식 파트너사로 참여한다고 해요.",
+   "topic": "흑백요리사 시즌3 파트너사 참여",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "생활",
    "sec2": [
-    "생활"
+    "경제"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "donation box charity"
+    "q": "cooking competition show"
    },
-   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfOTYg/MDAxNzk3NTU2NjgwNjI1.40Xp8WgmWJgtJkRtMPWCuAovtbA1rn0GtWqq88dki7Qg.myhsN31qylpKwRfpLnNQfBVExOXvtY9L5I-wNUyR4cog.JPEG/%EC%98%AC%ED%95%B4%EA%B0%80_%EA%B0%80%EA%B8%B0_%EC%A0%84%EC%97%90_%EA%BC%AD_%EC%B1%99%EA%B2%A8%EC%95%BC_%ED%95%A0_%EC%84%B8%EC%A0%9C_%ED%98%9C%ED%83%9D_2026.12.24.jpg",
-   "imgs": "네이버페이 머니스토리",
-   "imgu": "https://story.pay.naver.com/content/4252",
-   "story": "고향사랑기부제 연말정산 마감이 임박했어요. 올해 세제 혜택을 받으려면 12월 31일 밤 11시 30분까지 기부 결제를 마쳐야 해요. 마감일에 접속이 몰릴 수 있어 미리 신청하는 것이 좋아요.",
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228039100030_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228039100030",
+   "story": "CJ제일제당이 넷플릭스 예능 '흑백요리사: 요리 계급 전쟁 시즌3'의 공식 스페셜 파트너사로 참여해요. 시즌2 협업으로 520억 원의 매출을 기록했어요. 이번 시즌3는 내년 1월 5일에 첫 공개돼요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/2795/4539301856_57a30c43bd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/840615ae-4b47-4705-8d77-6ec3be203e55/thumb/?format=json",
-    "by": "HowardLake",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/53941041@N00/4539301856"
+    "u": "https://live.staticflickr.com/4018/4456538609_4c823ca70f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/4008c899-f310-4ac1-8439-2363f9e7934b/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4456538609"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw"
   }
  },
  "recent": [
@@ -28356,7 +28340,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxdu17NvShto23UknryEI3si_bDGtcHF9IhUZ0dCHgCzJUXl9V33PcsCroXqM"
     }
    ],
-   "at": "2026-12-29 11:17",
+   "at": "2026-12-29 11:22",
    "sec": "연예",
    "sec2": []
   },
@@ -28382,7 +28366,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgUnC9YAs3Oe7TOLRJ4W9xeKK3haIY615WD0TcYIAdNZ0uUerT2h-b6ho8vQc"
     }
    ],
-   "at": "2026-12-29 11:17",
+   "at": "2026-12-29 11:22",
    "sec": "사회",
    "sec2": []
   },
@@ -28408,37 +28392,9 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
     }
    ],
-   "at": "2026-12-29 11:17",
+   "at": "2026-12-29 11:22",
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "추미애",
-   "news": [
-    {
-     "t": "[신년인터뷰] ⑨ 남종섭 경기도의장 \"지방재정 개선 시급\"",
-     "u": "https://www.yna.co.kr/view/AKR20261223145000061",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsXrcccY-QaSUApcFeOgkSDF6EpWDk2ryJcYIBmx5Ob5Un1VpPyjPA4jxvSao"
-    },
-    {
-     "t": "집값 4분의 1로 내 집 마련…도민의 일상 바꾸는 경기도",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02204166645683440&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ-Pe8Fcv704mQb_1hedcWzn6P4SjZ6r3HidAV-6K9cj1EzGL4WYaeUfmS2MU"
-    },
-    {
-     "t": "[기획] 2027년 고양시민의 삶, 무엇이 달라지나… ‘돌아온 청년기본소득’과 ‘장항동 독립영화관’, 그리고 남은 숙제",
-     "u": "https://www.greened.kr/news/articleView.html?idxno=358781",
-     "s": "녹색경제신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvoRF-L3wxcXlzL0VKYP-iXuYMQqo9dG2ei6zgyMSMrc642W5tqcQsUTa1H54"
-    }
-   ],
-   "at": "2026-12-29 11:05",
-   "sec": "스포츠",
-   "sec2": [
-    "연예"
-   ]
   },
   {
    "kw": "재산세",
@@ -28462,7 +28418,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBCEfQ5L-s96UQW29TlBTC29gr-jce84p8QvsxMxbsYus5Q8yZiZ83D1oDu3w"
     }
    ],
-   "at": "2026-12-29 11:17",
+   "at": "2026-12-29 11:22",
    "sec": "경제",
    "sec2": []
   },
@@ -28488,10 +28444,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS31-CkG3HcHBJSD_G87f6Dn1yq9x5cH3l0w9OeWUa1yfNYgDytiY3muTPK7g"
     }
    ],
-   "at": "2026-12-29 11:17",
-   "sec": "사회",
+   "at": "2026-12-29 11:22",
+   "sec": "생활",
    "sec2": [
-    "생활"
+    "사회"
    ]
   },
   {
@@ -28516,7 +28472,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW3B3SbOet_vuE0WqxHUcAFGVLUUz7sYgfRiGp-2OO9mpvKnuTfilG5BVfjeo"
     }
    ],
-   "at": "2026-12-29 11:17",
+   "at": "2026-12-29 11:22",
    "sec": "연예",
    "sec2": []
   },
@@ -28542,8 +28498,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
     }
    ],
-   "at": "2026-12-29 11:17",
-   "sec": "연예",
+   "at": "2026-12-29 11:22",
+   "sec": "생활",
    "sec2": [
     "경제"
    ]
@@ -28570,7 +28526,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
     }
    ],
-   "at": "2026-12-29 11:17",
+   "at": "2026-12-29 11:22",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28578,7 +28534,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-29 11:17",
+ "updated": "2026-12-29 11:22",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28607,7 +28563,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
     }
    ],
-   "mark": "same",
+   "mark": "new",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -28637,9 +28593,9 @@
    ],
    "mark": "new",
    "d": 0,
-   "sec": "사회",
+   "sec": "생활",
    "sec2": [
-    "생활"
+    "사회"
    ]
   },
   {
@@ -28665,8 +28621,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW3B3SbOet_vuE0WqxHUcAFGVLUUz7sYgfRiGp-2OO9mpvKnuTfilG5BVfjeo"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "new",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28695,7 +28651,7 @@
    ],
    "mark": "new",
    "d": 0,
-   "sec": "연예",
+   "sec": "생활",
    "sec2": [
     "경제"
    ]
@@ -28723,8 +28679,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "new",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28754,7 +28710,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -6,
    "sec": "연예",
    "sec2": []
   },
@@ -28782,7 +28738,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -6,
    "sec": "사회",
    "sec2": []
   },
@@ -28838,8 +28794,9 @@
     }
    ],
    "mark": "down",
-   "d": 0,
-   "sec": "사회"
+   "d": -4,
+   "sec": "사회",
+   "sec2": []
   },
   {
    "kw": "광주공항",
