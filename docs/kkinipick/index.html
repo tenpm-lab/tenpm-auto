@@ -311,6 +311,10 @@ html:has(.veil){overflow:hidden}
 .veil,.sheet{overscroll-behavior:contain}
 @media (min-width:700px){.veil{align-items:center;padding:24px}.veil .sheet{max-height:100%;border-radius:28px}.veil .sheet .tabs{flex-wrap:wrap;overflow:visible}}
 @media (min-width:700px) and (max-height:820px){.veil{padding:12px}.veil .sheet{zoom:.82}}
+/* 순서마다 쓰는 재료·분량 (12/29) */
+.uses{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.uses>span{background:#FFF3D6;color:#5B4A1E;border-radius:10px;padding:4px 10px;font-size:14px}.uses em{font-style:normal;font-weight:800}
+.cook .uses>span{background:#3A352A;color:#FFE7A8;font-size:17px;padding:7px 12px}
+.allin{font-size:15px;color:#D9D2C5}.allin summary{cursor:pointer;padding:8px 0;font-weight:700}.allin div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #3A3834}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -321,7 +325,7 @@ html:has(.veil){overflow:hidden}
 <input type="file" id="file" accept="image/*" multiple hidden>
 <script src="judge.js?v=20261226"></script>
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous" defer></script>
-<script src="app.js?v=1229m"></script>
+<script src="app.js?v=1229n"></script>
 <script src="home.js?v=20261226c"></script>
 </body>
 </html>
