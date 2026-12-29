@@ -183,7 +183,7 @@ JSON 배열로만 답해: [{"vid":"영상 id","ok":true,"ing":[{"n":"재료","q"
 
 
 def extract(menu, vids):
-    body = "\n\n".join(f"영상 id: {v['id']}\n요리: {menu}\n제목: {v['title']}\n설명란:\n{v['_desc']}" for v in vids)
+    body = "\n\n".join(f"영상 id: {v['id']}\n요리: {v.get('menu') or menu}\n제목: {v['title']}\n설명란:\n{v['_desc']}" for v in vids)
     req = urllib.request.Request(
         f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent?key={GEM}",
         data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + body}]}],

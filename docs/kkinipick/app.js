@@ -268,6 +268,8 @@ const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{E
 const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
 // 시간은 AI 어림값(meta.json), 인분은 영상에 적힌 값이 먼저
 const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; return [m ? `약 ${m >= 60 ? Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + m % 60 + '분' : '') : m + '분'}` : '', n ? `${r.serv ? '' : '약 '}${String(n).replace(/인분$/, '')}인분` : ''].filter(Boolean).join(' · '); };
+// 양념 빼고 모든 재료에 분량이 있는 레시피 (12/29 사장님 "얼만큼 들어가야 하는지도 나와야 해")
+const full = r => r.ing.every(x => x.b || (x.q && x.q !== '영상 확인'));
 const gist = r => { const m = mains(r); return `${when(r) ? when(r) + ' · ' : ''}재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${showDish ? ' · ' + esc(r.dish) : ''} · 조회 ${man(r.views)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
 
@@ -397,7 +399,7 @@ const V = {
     const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
     const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort(sort === 'mine' ? byMine : sort === 'likes' ? (a, b) => b.likes - a.likes : (a, b) => b.views - a.views);
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
-    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
+    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${full(r) ? '<span class="tag">분량 ✓</span>' : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
     return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}</div>`;
   },
@@ -405,7 +407,7 @@ const V = {
     const r = byId[cur.arg]; if (!r) return V.home();
     const sv = S.saved.includes(r.id), my = S.rev[r.id];
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
-    const row = x => { const h = have(x); return `<div class="ing"><span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span><span class="grow">${esc(x.n)} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(x.q || '적당량')}</span></div>`; };
+    const row = x => { const h = have(x); return `<div class="ing"><span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span><span class="grow">${esc(x.n)} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(x.q || '영상 확인')}</span></div>`; };
     const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
     return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:22px">${esc(r.title)}</h1><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
     <div style="margin-top:12px">${player(r, true)}</div>
@@ -413,6 +415,7 @@ const V = {
     <div class="act3">${EMBED ? `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener"><img src="https://www.gstatic.com/youtube/img/branding/favicon/favicon_192x192.png" alt="">유튜브</a>` : ''}<button class="line" data-share="r">${SHARE}공유하기</button><button class="line" data-save="${esc(r.id)}" aria-pressed="${sv}" style="${sv ? 'background:var(--ink);color:#fff' : ''}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="${sv ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>${sv ? '저장됨' : '저장'}</button></div></div>
     ${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}
     ${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
+    <div class="pad" style="padding-top:4px"><p class="sub" style="margin:0 0 8px">재료·분량은 영상 설명과 영상을 AI가 정리한 것이라 틀릴 수 있어요. '영상 확인'은 분량을 알 수 없는 재료예요.</p><button class="line" data-wrong="${esc(r.id)}">재료·분량이 틀렸어요</button></div>
     <div class="sec"><div class="sh"><h2>만드는 순서</h2></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}</span></div>`).join('') + `<p class="sub">${r.sv ? '영상' : '영상 설명'}을 보고 AI가 정리한 순서라 틀릴 수 있어요. 원본 영상도 확인해 주세요.</p>` : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
     <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div>${my ? `<div class="box">★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : '<div class="empty">아직 평가가 없어요.</div>'}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">지금은 평가가 이 기기에만 저장돼요.</p></div>${r.steps.length ? `<div class="stick"><button class="cta" data-cook="${esc(r.id)}">👩‍🍳 요리 시작하기</button></div>` : ''}`;
   },
@@ -679,6 +682,16 @@ const redraw = y => { render(); scrollTo(0, y); };
 
 /* ---------- 누르기 ---------- */
 document.addEventListener('error', e => { if (e.target.matches?.('.tile img')) e.target.remove(); }, true);
+// 틀린 레시피 신고 → 뚜둥 시트 '의견'(문의 화면과 같은 곳)
+const REPORT_URL = 'https://script.google.com/macros/s/AKfycbwydSrbO4yQS74IJBeZzXElEPiyGcjCCBOc-52920DOjyKj_fhKYa9C2fN8Zz2b0exL/exec';
+async function report(id) {
+  const r = byId[id], text = (prompt('어디가 틀렸나요? (예: 게가 빠졌어요, 간장 양이 달라요)') || '').trim();
+  if (!r || !text) return;
+  try {
+    await fetch(REPORT_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ kind: 'idea', type: '한마디', text: `[밥판사 오류] ${r.dish} ${id}: ${text.slice(0, 300)}`, contact: '', ua: '밥판사 신고' }) });
+    toast('알려 주셔서 고마워요. 확인해서 고칠게요.');
+  } catch (e) { toast('보내지 못했어요. 잠시 뒤에 다시 눌러 주세요.'); }
+}
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   const d = t.dataset;
@@ -687,6 +700,7 @@ document.addEventListener('click', e => {
   else if ('back' in d) back();
   else if ('more' in d) { st.limit += 20; render(); }
   else if (d.dish) { st.sort = ''; go('dish', d.dish); st.kind = ''; render(); }
+  else if (d.wrong) report(d.wrong);
   else if (d.rec) go('rec', d.rec);
   else if (d.group) { st.group = d.group; render(); }
   else if (d.buy) { S.buy = S.buy.includes(d.buy) ? S.buy.filter(n => n !== d.buy) : [...S.buy, d.buy]; keep(); const y = scrollY; redraw(y); }

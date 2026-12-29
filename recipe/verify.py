@@ -67,7 +67,7 @@ def check(rec, text):
             if not m:
                 continue
             f = flat(m.group(1))
-            if re.search(r"분|초|도|약|총|각|씩|후|물$|정도|기준|만$|불$", f) or any(k in f or f in k for k in have):
+            if re.search(r"계량|종이컵|숟가락|레시피|재료|양념$|님$|때$|있다면|끓|목록|^파우더$", f) or re.search(r"분|초|도|약|총|각|씩|후|물$|정도|기준|만$|불$", f) or any(k in f or f in k for k in have):
                 continue
             lost.append(f)
     return res, lost
