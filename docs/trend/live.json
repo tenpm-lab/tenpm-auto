@@ -1269,7 +1269,7 @@
   {
    "kw": "서울시교육청",
    "first": "11:22",
-   "last": "11:22",
+   "last": "11:31",
    "best": 1,
    "news": [
     {
@@ -1297,7 +1297,7 @@
   {
    "kw": "재산세",
    "first": "11:22",
-   "last": "11:22",
+   "last": "11:31",
    "best": 2,
    "news": [
     {
@@ -1320,12 +1320,14 @@
     }
    ],
    "sec": "경제",
-   "sec2": []
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "방학",
    "first": "11:22",
-   "last": "11:22",
+   "last": "11:31",
    "best": 3,
    "news": [
     {
@@ -1355,7 +1357,7 @@
   {
    "kw": "송가인",
    "first": "11:22",
-   "last": "11:22",
+   "last": "11:31",
    "best": 4,
    "news": [
     {
@@ -1383,7 +1385,7 @@
   {
    "kw": "cj제일제당",
    "first": "11:22",
-   "last": "11:22",
+   "last": "11:31",
    "best": 5,
    "news": [
     {
@@ -1413,93 +1415,123 @@
   {
    "kw": "고향사랑기부",
    "first": "11:22",
-   "last": "11:22",
+   "last": "11:31",
    "best": 6,
    "news": [
     {
-     "t": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
-     "u": "https://story.pay.naver.com/content/4252",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
+     "t": "광주 남구, 고향사랑 기부금 '217억 시대' 활짝",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298258",
+     "s": "OhmyNews",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZCsxy7nOTBvU3hrCm9kom6YNz5ICBR4vqU6zhLgfOYdx7lJnxQv1yazAB7zU"
     },
     {
-     "t": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855943",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6jGw2RwzKUvrxuUoCx3KHL-uNPYa2QrpEwj-k_kOHnGexb-X3xdLJ0qZxnfk"
+     "t": "포천 고향사랑기부제 모금액 전년比 2.5배↑…홍보·답례품 효과",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02030326645683112&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtIp2T3dxZfOQuTp7i4c_nJPaTp02vBV0_MkF4ZkM2g3SLsnBPmqqBE4WcUsU"
     },
     {
-     "t": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
-     "u": "https://stock.mk.co.kr/news/view/1224597",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
+     "t": "남원에 모인 21억 원의 마음…교육·복지·지역경제로",
+     "u": "https://m.inews24.com/v/9992501",
+     "s": "아이뉴스24",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTETwWVvAsVRaQdMuMNlfHLsBCmxfkP6k0KhnXZAOtCFgWeuknsMoXZvhqfHQk"
     }
    ],
    "sec": "경제",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "투자 전략",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "삼전닉스는 빠졌다, 내년 상승 기대되는 주식 TOP 5",
+     "u": "https://www.chosun.com/economy/money/2026/12/29/SQFTQW225NHDBK2TDFGCFU23F4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnkjtK5g5DExm0hWItYm9TZ6NrTuvywiZn3vY0VCvSjOb8dD5t-6XBNoA_aeI"
+    },
+    {
+     "t": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToZjxY6TFQXW3HCmlJgNx6n1loLX40jjpolUKk__QyUIedeeBsbE0AX7VVpR8"
+    },
+    {
+     "t": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+     "u": "https://www.fnnews.com/news/202612290817361787",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKfYohi1C_4O9zJOyXGYbUc_HuUds4sgO3vRJPtSBbVbaf5mEcZ6ShhmbOREM"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "팔당대교",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKwF2FAuxTS_PbF98MUiAkTUz6PxdOvjMcbtNIfH_rU_URDR-QRkfbEVqTMZM"
+    },
+    {
+     "t": "팔당대교~와부 5.1㎞, 29일 전면 개통…남양주시, 상습 정체 ‘숨통’",
+     "u": "https://www.kyeonggi.com/article/20261228580493",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsIag1hIIMTGBaZzs7z0jciu-Wd4pi65W7CKJ2UgyxENLedURaB36sOzu2070"
+    },
+    {
+     "t": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
+     "u": "https://www.yna.co.kr/view/AKR20261228135900062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKQ7_pQC40Z6PaDyhudKhYRWMOq1_E2F-ed2jLEkY8A4XEfenFJr_yzNdLzu0"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "추미애",
+   "first": "11:31",
+   "last": "11:31",
+   "best": 4,
+   "news": [
+    {
+     "t": "세입 줄고 빚은 급증… 경기도 가용재원, 내후년 10분의 1로",
+     "u": "https://www.kyeongin.com/article/1777804",
+     "s": "경인일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdN7Fd9LOMOgoPC0LAqYl9unVWcrWwoelNrmFli2C3Qh9xhSExU7zEUAKMeKY"
+    },
+    {
+     "t": "주택 공급 늘어도 道 세수 증가는 ‘글쎄’",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045310",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3n-4TL4Gu7uuZs51Mgi2rWAUSIsN7wRYKhvFsJjaMoTYgWpxaW4COkhhmVdg"
+    },
+    {
+     "t": "“취득세 4년 새 3조 원 감소… 주택공급 늘어도 재정 부담 커지는 구조”",
+     "u": "http://www.gimponews.kr/news/articleView.html?idxno=11475",
+     "s": "김포오늘뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKnMCVPYpX1j2yougiFhw7WmqGDxH4i7BSLDphwxGePfW2mGHMgSfMXG5sqlg"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "포스코": {
-   "why": "포스코가 중소기업과 상생 강화를 위해 8년간 협력기금 140억원을 출연했대요.",
-   "topic": "포스코 중소기업 상생 기금 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "steel manufacturing plant"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223159500053_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223159500053",
-   "story": "포스코가 중소기업과 상생 강화를 위해 8년간 협력기금 140억원을 출연했대요. 포스코는 2019년부터 올해까지 중소기업 상생협력기금을 지원해 왔어요. 앞으로 중소기업 스마트화와 AI 전환 등을 도울 예정이래요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/6858583426_2e3d8e493a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/878b6887-a64f-442a-8756-e1e7b996f1d1/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/6858583426"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPacSHZ9_z-t2g18SvVh8NrELLIl1silIlsd3AyRSfb318Xs4Pr1YHYq5ERyg"
-  },
-  "산타": {
-   "why": "학부모 10명 중 7명이 산타클로스의 비밀을 알게 되는 시기가 초등학교 3학년이라고 답했대요.",
-   "topic": "초등학생 산타 존재 여부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "santa claus gift"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/17/.cache/512/20261217580036.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261217580032",
-   "story": "연말을 맞아 주식시장에서 반도체와 바이오 등 산타랠리 수혜 종목들이 주목을 받고 있어요. 미 증시에서도 4년 만에 산타 랠리가 나타날 수 있다는 전망이 나왔어요. 현대차 노사는 취약계층 아동에게 파란산타 선물을 기탁하기도 했대요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5502/31241700331_cabbfffbcd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/43bdfdb1-ebda-4ff5-9015-439f9c000ee6/thumb/?format=json",
-    "by": "homethods",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/146625745@N08/31241700331"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiwvyewA78nOFQF7a4pD5Oqjpy2G9nDAWDyGIs5UwgT_QJ3g2RMwLA-GAT6mc"
-  },
   "항공사": {
    "why": "대한항공 통합 첫날 미주노선 60만원 싼 운임이 신설되었대요.",
    "topic": "대한항공 아시아나 통합",
@@ -18787,36 +18819,123 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwDngIr28HGw2I0d9Bgzv9FE14rBw0gN0bBfWaTWoCpLNuushK0F3CLFEOJCc"
   },
-  "고향사랑기부": {
-   "why": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지 임박했대요.",
-   "topic": "고향사랑기부제 연말정산 마감",
+  "성빈": {
+   "why": "성동일의 딸 성빈이 무용 전공으로 4개 대학에 합격했대요.",
+   "topic": "성동일 딸 성빈 대학 합격",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university acceptance letter"
+   },
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/28/rcv.NEWSIS.NEWSIS.20261228.NISI20261228_0002333674_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20131738",
+   "story": "배우 성동일의 딸 성빈이 2027학년도 대학입시에서 무용 전공으로 4개 대학에 합격했어요. 성빈이 다니는 무용학원이 공식 계정을 통해 성균관대, 용인대, 중앙대, 동덕여대 합격 소식을 전해 화제예요. 일반고에서 예고로 편입해 노력한 끝에 명문대 합격증을 싹쓸이했답니다.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3906/15037473547_2056780a26_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f3acae1d-350e-4b4a-8de2-b1da4c9af916/thumb/?format=json",
+    "by": "Shook Photos",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24724221@N07/15037473547"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300"
+  },
+  "돔 경기장": {
+   "why": "부산 북항 등 돔구장 후보 지역 발표가 진행되었대요.",
+   "topic": "돔구장 후보지 발표",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball dome stadium"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229049100051_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229049100051",
+   "story": "공연과 프로스포츠 경기를 즐길 수 있는 복합형 돔구장 유치 경쟁이 막바지에 접어들었어요. 문화체육관광부의 돔구장 공모 평가에서 부산 북항 후보지와 관련해 발표가 진행되었어요. 연말 최종 후보지 선정을 앞두고 각 지자체가 유치 경쟁을 벌이고 있어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e5/A-bomb_dome_at_night.jpg",
+    "s": "https://api.openverse.org/v1/images/dd0911d7-2d10-45c3-bea8-7b53259d9543/thumb/?format=json",
+    "by": "FrottingPencil",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=4289406"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh67Id-X838U1NK7QXNxm9JCntIXi_3uW-TJ294v-yQEeUW3e-0mSRgkCMRzY"
+  },
+  "투자 전략": {
+   "why": "내년에 상승이 기대되는 주식 TOP 5가 발표됐대요.",
+   "topic": "내년 상승 기대 주식",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market chart"
+   },
+   "img": "https://www.chosun.com/resizer/v2/RX7VHPSJJFBEPPRYSVV4ZYKQKI.jpg?auth=d90dfdfe006c8584d059979909ee56a97db9b7968c6652adfd9500332f87fd65&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/economy/money/2026/12/29/SQFTQW225NHDBK2TDFGCFU23F4/",
+   "story": "내년에 상승이 기대되는 주식 TOP 5가 발표됐대요. 윤지호 경제평론가는 내년 증시를 낮은 변동성의 장세로 예측했어요. 반도체주의 고마진 경계와 함께 투자 전략을 다변화할 것을 권고했대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stock_market_charts_illustration.jpg",
+    "s": "https://api.openverse.org/v1/images/cffa00db-ca69-420d-a971-2298091df7b4/thumb/?format=json",
+    "by": "Unknown authorUnknown author",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnkjtK5g5DExm0hWItYm9TZ6NrTuvywiZn3vY0VCvSjOb8dD5t-6XBNoA_aeI"
+  },
+  "재산세": {
+   "why": "동두천시가 군사시설 내 사유지 74필지에 세제 혜택을 적용했대요.",
+   "topic": "동두천시 사유지 재산세 혜택",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "경제",
    "sec2": [
-    "생활"
+    "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "donation box charity"
+    "q": "property tax document"
    },
-   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfOTYg/MDAxNzk3NTU2NjgwNjI1.40Xp8WgmWJgtJkRtMPWCuAovtbA1rn0GtWqq88dki7Qg.myhsN31qylpKwRfpLnNQfBVExOXvtY9L5I-wNUyR4cog.JPEG/%EC%98%AC%ED%95%B4%EA%B0%80_%EA%B0%80%EA%B8%B0_%EC%A0%84%EC%97%90_%EA%BC%AD_%EC%B1%99%EA%B2%A8%EC%95%BC_%ED%95%A0_%EC%84%B8%EC%A0%9C_%ED%98%9C%ED%83%9D_2026.12.24.jpg",
-   "imgs": "네이버페이 머니스토리",
-   "imgu": "https://story.pay.naver.com/content/4252",
-   "story": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지예요. 20만 원 기부 시 최대 20만 4천 원의 혜택을 받을 수 있어요. 마감일에는 접속이 몰릴 수 있어 미리 신청하는 것이 좋아요.",
+   "img": "https://img9.yna.co.kr/photo/cms/2024/12/14/11/PCM20241214000111060_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228058300060",
+   "story": "동두천시가 군사시설 내 사유지 74필지에 세제 혜택을 적용했대요. 군부대에 묶여 재산권 불이익을 받던 개인 토지의 세 부담을 덜어준 거래요. 이번 조치로 2,800만 원 규모의 감면이 이루어졌대요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/2795/4539301856_57a30c43bd_b.jpg",
-    "s": "https://api.openverse.org/v1/images/840615ae-4b47-4705-8d77-6ec3be203e55/thumb/?format=json",
-    "by": "HowardLake",
+    "u": "https://live.staticflickr.com/4150/4964468959_ba2035875f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b6e144e7-f022-41f6-8ea9-d1edae373a03/thumb/?format=json",
+    "by": "666isMONEY ☮ ♥ & ☠",
     "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/53941041@N00/4539301856"
+    "src": "https://www.flickr.com/photos/32645377@N06/4964468959"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyd7YikkrFePzecSm4_R_-JUu8jsJyeaajFWHC21NdhBQdVQrN5duSzwa0U2k"
   },
   "방학": {
    "why": "돌봄서비스 활성화와 초등 돌봄 공백 해소를 위한 협력 방안을 논의했대요.",
@@ -18849,137 +18968,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c"
   },
-  "송가인": {
-   "why": "진진경과 알고보니혼수상태가 송가인의 명곡 서울의 달을 리메이크한 음원을 발매한대요.",
-   "topic": "송가인 서울의 달 리메이크",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "송가인"
-   },
-   "img": "https://img.newspim.com/news/2026/12/29/2612290823317110_399_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20261229000057",
-   "story": "가수 진진경이 작곡가 듀오 알고보니혼수상태와 함께 송가인의 대표곡 '서울의 달'을 리메이크해요. 새해 첫날인 1월 1일 정오에 음원이 발매돼요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/29/%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/2/29/%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "K-POPIT 케이팝잇",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA"
-  },
-  "성빈": {
-   "why": "성동일의 딸 성빈이 무용 전공으로 4개 대학에 합격했대요.",
-   "topic": "성동일 딸 성빈 대학 합격",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university acceptance letter"
-   },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/28/rcv.NEWSIS.NEWSIS.20261228.NISI20261228_0002333674_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20131738",
-   "story": "배우 성동일의 딸 성빈이 2027학년도 대학입시에서 무용 전공으로 4개 대학에 합격했어요. 성빈이 다니는 무용학원이 공식 계정을 통해 성균관대, 용인대, 중앙대, 동덕여대 합격 소식을 전해 화제예요. 일반고에서 예고로 편입해 노력한 끝에 명문대 합격증을 싹쓸이했답니다.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3906/15037473547_2056780a26_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f3acae1d-350e-4b4a-8de2-b1da4c9af916/thumb/?format=json",
-    "by": "Shook Photos",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24724221@N07/15037473547"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300"
-  },
-  "재산세": {
-   "why": "군 점유 사유지 재산세 2800만원 규모 감면",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "사유지 재산세",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img9.yna.co.kr/photo/cms/2024/12/14/11/PCM20241214000111060_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228058300060"
-  },
-  "돔 경기장": {
-   "why": "부산 북항 등 돔구장 후보 지역 발표가 진행되었대요.",
-   "topic": "돔구장 후보지 발표",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball dome stadium"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229049100051_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229049100051",
-   "story": "공연과 프로스포츠 경기를 즐길 수 있는 복합형 돔구장 유치 경쟁이 막바지에 접어들었어요. 문화체육관광부의 돔구장 공모 평가에서 부산 북항 후보지와 관련해 발표가 진행되었어요. 연말 최종 후보지 선정을 앞두고 각 지자체가 유치 경쟁을 벌이고 있어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e5/A-bomb_dome_at_night.jpg",
-    "s": "https://api.openverse.org/v1/images/dd0911d7-2d10-45c3-bea8-7b53259d9543/thumb/?format=json",
-    "by": "FrottingPencil",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=4289406"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh67Id-X838U1NK7QXNxm9JCntIXi_3uW-TJ294v-yQEeUW3e-0mSRgkCMRzY"
-  },
-  "서울시교육청": {
-   "why": "학생들에게 유용한 3,747곳의 교육시설 정보를 담은 지도를 공개했대요.",
-   "topic": "서울시교육청 교육자원 지도 공개",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "school map education"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228145000530_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228145000530",
-   "story": "서울시교육청이 교육자원 3,747곳을 한 지도에서 찾아볼 수 있는 '서울 교육 자원 지도'를 공개했어요. PC와 모바일로 이용할 수 있어요. 우리 동네 배움터를 한눈에 찾을 수 있어 편리해요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7265/7117368815_57fd0fc8c3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/af57038b-a852-4373-ad7e-476539d72781/thumb/?format=json",
-    "by": "Grand Canyon NPS",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/50693818@N08/7117368815"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w"
-  },
   "cj제일제당": {
    "why": "한샘이 흑백요리사 시즌3에 2년 연속 공식 파트너사로 참여한다고 해요.",
    "topic": "흑백요리사 시즌3 파트너사 참여",
@@ -19010,6 +18998,141 @@
     "src": "https://www.flickr.com/photos/36281822@N08/4456538609"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw"
+  },
+  "추미애": {
+   "why": "추미애, 전국체전 5연패 일군 경기체육인 격려",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://wimg.kyeongin.com/news/cms/2026/12/28/news-p.v1.20261228.8d0c5b31139945c69777e4c47c40e352_R.jpg",
+   "imgs": "경인일보",
+   "imgu": "https://www.kyeongin.com/article/1777804"
+  },
+  "팔당대교": {
+   "why": "팔당대교에서 와부까지 5.1㎞ 구간이 29일에 전면 개통된대요.",
+   "topic": "팔당~와부 국도 개통",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "highway traffic bridge"
+   },
+   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/28/0f9de7e61029be87a1bd419b9d8d15eb.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+   "story": "팔당대교에서 와부까지 5.1㎞ 구간이 29일에 전면 개통된대요. 남양주시와 하남시를 잇는 상습 정체 구간의 확장공사가 마무리된 거래요. 이번 개통으로 상습 정체가 해소될 것으로 기대된대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8282/7708598880_3fa0098361_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0704bc1f-3933-4082-9339-320857e297ee/thumb/?format=json",
+    "by": "George Lu",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/59328895@N00/7708598880"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKwF2FAuxTS_PbF98MUiAkTUz6PxdOvjMcbtNIfH_rU_URDR-QRkfbEVqTMZM"
+  },
+  "고향사랑기부": {
+   "why": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지 임박했대요.",
+   "topic": "고향사랑기부제 연말정산 마감",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "donation box charity"
+   },
+   "img": "https://moneystory-phinf.pstatic.net/MjAyNjEyMThfOTYg/MDAxNzk3NTU2NjgwNjI1.40Xp8WgmWJgtJkRtMPWCuAovtbA1rn0GtWqq88dki7Qg.myhsN31qylpKwRfpLnNQfBVExOXvtY9L5I-wNUyR4cog.JPEG/%EC%98%AC%ED%95%B4%EA%B0%80_%EA%B0%80%EA%B8%B0_%EC%A0%84%EC%97%90_%EA%BC%AD_%EC%B1%99%EA%B2%A8%EC%95%BC_%ED%95%A0_%EC%84%B8%EC%A0%9C_%ED%98%9C%ED%83%9D_2026.12.24.jpg",
+   "imgs": "네이버페이 머니스토리",
+   "imgu": "https://story.pay.naver.com/content/4252",
+   "story": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지예요. 20만 원 기부 시 최대 20만 4천 원의 혜택을 받을 수 있어요. 마감일에는 접속이 몰릴 수 있어 미리 신청하는 것이 좋아요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2795/4539301856_57a30c43bd_b.jpg",
+    "s": "https://api.openverse.org/v1/images/840615ae-4b47-4705-8d77-6ec3be203e55/thumb/?format=json",
+    "by": "HowardLake",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/53941041@N00/4539301856"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
+  },
+  "송가인": {
+   "why": "진진경과 알고보니혼수상태가 송가인의 명곡 서울의 달을 리메이크한 음원을 발매한대요.",
+   "topic": "송가인 서울의 달 리메이크",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "송가인"
+   },
+   "img": "https://img.newspim.com/news/2026/12/29/2612290823317110_399_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261229000057",
+   "story": "가수 진진경이 작곡가 듀오 알고보니혼수상태와 함께 송가인의 대표곡 '서울의 달'을 리메이크해요. 새해 첫날인 1월 1일 정오에 음원이 발매돼요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/29/%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/2/29/%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "K-POPIT 케이팝잇",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:%EC%86%A1%EA%B0%80%EC%9D%B8_%EC%8A%A4%EB%AC%BC_0010_Song_Ga-in.png"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA"
+  },
+  "서울시교육청": {
+   "why": "학생들에게 유용한 3,747곳의 교육시설 정보를 담은 지도를 공개했대요.",
+   "topic": "서울시교육청 교육자원 지도 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "school map education"
+   },
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228145000530_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228145000530",
+   "story": "서울시교육청이 교육자원 3,747곳을 한 지도에서 찾아볼 수 있는 '서울 교육 자원 지도'를 공개했어요. PC와 모바일로 이용할 수 있어요. 우리 동네 배움터를 한눈에 찾을 수 있어 편리해요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7265/7117368815_57fd0fc8c3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/af57038b-a852-4373-ad7e-476539d72781/thumb/?format=json",
+    "by": "Grand Canyon NPS",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/50693818@N08/7117368815"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w"
   }
  },
  "recent": [
@@ -28392,7 +28515,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
     }
    ],
-   "at": "2026-12-29 11:22",
+   "at": "2026-12-29 11:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28418,9 +28541,11 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBCEfQ5L-s96UQW29TlBTC29gr-jce84p8QvsxMxbsYus5Q8yZiZ83D1oDu3w"
     }
    ],
-   "at": "2026-12-29 11:22",
+   "at": "2026-12-29 11:31",
    "sec": "경제",
-   "sec2": []
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "방학",
@@ -28444,7 +28569,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS31-CkG3HcHBJSD_G87f6Dn1yq9x5cH3l0w9OeWUa1yfNYgDytiY3muTPK7g"
     }
    ],
-   "at": "2026-12-29 11:22",
+   "at": "2026-12-29 11:31",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -28472,7 +28597,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW3B3SbOet_vuE0WqxHUcAFGVLUUz7sYgfRiGp-2OO9mpvKnuTfilG5BVfjeo"
     }
    ],
-   "at": "2026-12-29 11:22",
+   "at": "2026-12-29 11:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28498,7 +28623,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
     }
    ],
-   "at": "2026-12-29 11:22",
+   "at": "2026-12-29 11:31",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -28508,38 +28633,178 @@
    "kw": "고향사랑기부",
    "news": [
     {
-     "t": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
-     "u": "https://story.pay.naver.com/content/4252",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
+     "t": "광주 남구, 고향사랑 기부금 '217억 시대' 활짝",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298258",
+     "s": "OhmyNews",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZCsxy7nOTBvU3hrCm9kom6YNz5ICBR4vqU6zhLgfOYdx7lJnxQv1yazAB7zU"
     },
     {
-     "t": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855943",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6jGw2RwzKUvrxuUoCx3KHL-uNPYa2QrpEwj-k_kOHnGexb-X3xdLJ0qZxnfk"
+     "t": "포천 고향사랑기부제 모금액 전년比 2.5배↑…홍보·답례품 효과",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02030326645683112&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtIp2T3dxZfOQuTp7i4c_nJPaTp02vBV0_MkF4ZkM2g3SLsnBPmqqBE4WcUsU"
     },
     {
-     "t": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
-     "u": "https://stock.mk.co.kr/news/view/1224597",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
+     "t": "남원에 모인 21억 원의 마음…교육·복지·지역경제로",
+     "u": "https://m.inews24.com/v/9992501",
+     "s": "아이뉴스24",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTETwWVvAsVRaQdMuMNlfHLsBCmxfkP6k0KhnXZAOtCFgWeuknsMoXZvhqfHQk"
     }
    ],
-   "at": "2026-12-29 11:22",
+   "at": "2026-12-29 11:31",
    "sec": "경제",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "투자 전략",
+   "news": [
+    {
+     "t": "삼전닉스는 빠졌다, 내년 상승 기대되는 주식 TOP 5",
+     "u": "https://www.chosun.com/economy/money/2026/12/29/SQFTQW225NHDBK2TDFGCFU23F4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnkjtK5g5DExm0hWItYm9TZ6NrTuvywiZn3vY0VCvSjOb8dD5t-6XBNoA_aeI"
+    },
+    {
+     "t": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToZjxY6TFQXW3HCmlJgNx6n1loLX40jjpolUKk__QyUIedeeBsbE0AX7VVpR8"
+    },
+    {
+     "t": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+     "u": "https://www.fnnews.com/news/202612290817361787",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKfYohi1C_4O9zJOyXGYbUc_HuUds4sgO3vRJPtSBbVbaf5mEcZ6ShhmbOREM"
+    }
+   ],
+   "at": "2026-12-29 11:31",
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "팔당대교",
+   "news": [
+    {
+     "t": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKwF2FAuxTS_PbF98MUiAkTUz6PxdOvjMcbtNIfH_rU_URDR-QRkfbEVqTMZM"
+    },
+    {
+     "t": "팔당대교~와부 5.1㎞, 29일 전면 개통…남양주시, 상습 정체 ‘숨통’",
+     "u": "https://www.kyeonggi.com/article/20261228580493",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsIag1hIIMTGBaZzs7z0jciu-Wd4pi65W7CKJ2UgyxENLedURaB36sOzu2070"
+    },
+    {
+     "t": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
+     "u": "https://www.yna.co.kr/view/AKR20261228135900062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKQ7_pQC40Z6PaDyhudKhYRWMOq1_E2F-ed2jLEkY8A4XEfenFJr_yzNdLzu0"
+    }
+   ],
+   "at": "2026-12-29 11:31",
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "추미애",
+   "news": [
+    {
+     "t": "세입 줄고 빚은 급증… 경기도 가용재원, 내후년 10분의 1로",
+     "u": "https://www.kyeongin.com/article/1777804",
+     "s": "경인일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdN7Fd9LOMOgoPC0LAqYl9unVWcrWwoelNrmFli2C3Qh9xhSExU7zEUAKMeKY"
+    },
+    {
+     "t": "주택 공급 늘어도 道 세수 증가는 ‘글쎄’",
+     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045310",
+     "s": "기호일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3n-4TL4Gu7uuZs51Mgi2rWAUSIsN7wRYKhvFsJjaMoTYgWpxaW4COkhhmVdg"
+    },
+    {
+     "t": "“취득세 4년 새 3조 원 감소… 주택공급 늘어도 재정 부담 커지는 구조”",
+     "u": "http://www.gimponews.kr/news/articleView.html?idxno=11475",
+     "s": "김포오늘뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKnMCVPYpX1j2yougiFhw7WmqGDxH4i7BSLDphwxGePfW2mGHMgSfMXG5sqlg"
+    }
+   ],
+   "at": "2026-12-29 11:31",
+   "sec": "스포츠",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-29 11:22",
+ "updated": "2026-12-29 11:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "투자 전략",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "삼전닉스는 빠졌다, 내년 상승 기대되는 주식 TOP 5",
+     "u": "https://www.chosun.com/economy/money/2026/12/29/SQFTQW225NHDBK2TDFGCFU23F4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSnkjtK5g5DExm0hWItYm9TZ6NrTuvywiZn3vY0VCvSjOb8dD5t-6XBNoA_aeI"
+    },
+    {
+     "t": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToZjxY6TFQXW3HCmlJgNx6n1loLX40jjpolUKk__QyUIedeeBsbE0AX7VVpR8"
+    },
+    {
+     "t": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+     "u": "https://www.fnnews.com/news/202612290817361787",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKfYohi1C_4O9zJOyXGYbUc_HuUds4sgO3vRJPtSBbVbaf5mEcZ6ShhmbOREM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "팔당대교",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKwF2FAuxTS_PbF98MUiAkTUz6PxdOvjMcbtNIfH_rU_URDR-QRkfbEVqTMZM"
+    },
+    {
+     "t": "팔당대교~와부 5.1㎞, 29일 전면 개통…남양주시, 상습 정체 ‘숨통’",
+     "u": "https://www.kyeonggi.com/article/20261228580493",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsIag1hIIMTGBaZzs7z0jciu-Wd4pi65W7CKJ2UgyxENLedURaB36sOzu2070"
+    },
+    {
+     "t": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
+     "u": "https://www.yna.co.kr/view/AKR20261228135900062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKQ7_pQC40Z6PaDyhudKhYRWMOq1_E2F-ed2jLEkY8A4XEfenFJr_yzNdLzu0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
+  },
   {
    "kw": "서울시교육청",
    "traffic": "200+",
@@ -28563,10 +28828,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "재산세",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
+     "u": "https://www.yna.co.kr/view/AKR20261228058300060",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyd7YikkrFePzecSm4_R_-JUu8jsJyeaajFWHC21NdhBQdVQrN5duSzwa0U2k"
+    },
+    {
+     "t": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+     "u": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
+     "s": "주간한국",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOJxZ4w2aHIIkmPIRppQzDHg76SOGMLemTRY0VX6pmU3loeGoDBI4i3jVCB60"
+    },
+    {
+     "t": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
+     "u": "https://www.sedaily.com/article/20131452",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBCEfQ5L-s96UQW29TlBTC29gr-jce84p8QvsxMxbsYus5Q8yZiZ83D1oDu3w"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   },
   {
    "kw": "방학",
@@ -28591,8 +28886,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS31-CkG3HcHBJSD_G87f6Dn1yq9x5cH3l0w9OeWUa1yfNYgDytiY3muTPK7g"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -28621,8 +28916,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW3B3SbOet_vuE0WqxHUcAFGVLUUz7sYgfRiGp-2OO9mpvKnuTfilG5BVfjeo"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
@@ -28649,8 +28944,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -28658,29 +28953,29 @@
   },
   {
    "kw": "고향사랑기부",
-   "traffic": "200+",
+   "traffic": "100+",
    "news": [
     {
-     "t": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
-     "u": "https://story.pay.naver.com/content/4252",
-     "s": "네이버페이 머니스토리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
+     "t": "광주 남구, 고향사랑 기부금 '217억 시대' 활짝",
+     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298258",
+     "s": "OhmyNews",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZCsxy7nOTBvU3hrCm9kom6YNz5ICBR4vqU6zhLgfOYdx7lJnxQv1yazAB7zU"
     },
     {
-     "t": "고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원 기부 땐 최대 20만4천원 혜택",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855943",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6jGw2RwzKUvrxuUoCx3KHL-uNPYa2QrpEwj-k_kOHnGexb-X3xdLJ0qZxnfk"
+     "t": "포천 고향사랑기부제 모금액 전년比 2.5배↑…홍보·답례품 효과",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=02030326645683112&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtIp2T3dxZfOQuTp7i4c_nJPaTp02vBV0_MkF4ZkM2g3SLsnBPmqqBE4WcUsU"
     },
     {
-     "t": "롯데멤버스, 고향기부 강화…\"10만원 기부 시 15만원 상당 혜택\"",
-     "u": "https://stock.mk.co.kr/news/view/1224597",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
+     "t": "남원에 모인 21억 원의 마음…교육·복지·지역경제로",
+     "u": "https://m.inews24.com/v/9992501",
+     "s": "아이뉴스24",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTETwWVvAsVRaQdMuMNlfHLsBCmxfkP6k0KhnXZAOtCFgWeuknsMoXZvhqfHQk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28688,7 +28983,7 @@
   },
   {
    "kw": "성빈",
-   "traffic": "5000+",
+   "traffic": "",
    "news": [
     {
      "t": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
@@ -28710,13 +29005,13 @@
     }
    ],
    "mark": "down",
-   "d": -6,
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "돔 경기장",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "부산 북항 돔구장 발표평가…전재수 시장이 직접 PPT 발표",
@@ -28735,90 +29030,6 @@
      "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261228.22006005875",
      "s": "국제신문",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgUnC9YAs3Oe7TOLRJ4W9xeKK3haIY615WD0TcYIAdNZ0uUerT2h-b6ho8vQc"
-    }
-   ],
-   "mark": "down",
-   "d": -6,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "고향사랑기부제",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[인천소식] 인천시·세무사회, 고향사랑기부제 활성화 협약",
-     "u": "https://www.yna.co.kr/view/AKR20261228096200065",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRUg3IPOriIXhGem-0P_LGe7EMY3mnn5lbVo5eGUm9HhCfp259QFruL7BKjquk"
-    },
-    {
-     "t": "인천시 고향사랑기부금 모금 ‘흥행 참패’",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045462",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf5OX2QZ_tQ-fumWLqyrkrN1kRKCMs8g9zvG656pbVfXYD0K5wIxvfoYcEpcs"
-    },
-    {
-     "t": "인천시, 인천지방세무사회와 ‘인천고향사랑기부제’ 활성화 협약",
-     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=726979",
-     "s": "뉴스타운",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQqrl76MuNgxvDLjgcWQMRMyd1q8fjjaDTRLKGhSk7g4QwnRfqsK33j86AZaZA"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "공무원 노동조합",
-   "traffic": "",
-   "news": [
-    {
-     "t": "파주시 공무원노조, 최병갑 부시장에 공로패 전달",
-     "u": "https://www.kyeongin.com/article/1777837",
-     "s": "경인일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM9a2bow653idPVxGXXkf3BsSXGHwwvQGPvfsWJXuyjd1jSuOikeuVjVHWNHE"
-    },
-    {
-     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
-     "u": "https://www.joongdo.co.kr/web/view.php?key=20261229010009681",
-     "s": "중도일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNoVUSQu5dhDGumN7JGYpeIsUJK_furdaTV3bTyqbtyuhQX-9F7YJBs2SWzg4"
-    },
-    {
-     "t": "파주시통합공무원노동조합, 최병갑 부시장에 공로패 전달",
-     "u": "https://www.hksisaeconomy.com/news/article.html?no=1334575",
-     "s": "한국시사경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPHN1b1dAXGYlhjhJ4fVs_Ba9qizHg0EyhwHJafehnpmVuIsP9SzCcjtnz9BA"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "광주공항",
-   "traffic": "",
-   "news": [
-    {
-     "t": "광주 軍공항 '이전 주변지역'에 전남 무안군…지원사업 대상",
-     "u": "https://www.yna.co.kr/view/AKR20261228142100001",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwDngIr28HGw2I0d9Bgzv9FE14rBw0gN0bBfWaTWoCpLNuushK0F3CLFEOJCc"
-    },
-    {
-     "t": "[보도자료] 국무조정실장 주재 광주 군 공항 이전사업 지원위원회",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=464525",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    },
-    {
-     "t": "광주 군공항 무안 이전 주민투표 내년 2∼3월 전망",
-     "u": "https://stock.mk.co.kr/news/view/1224489",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRinLeIqexZuNgl33CYqi5suINtHOPwXdf164FTc8RqcbWrSgU15Fi9Gw93nxI"
     }
    ],
    "mark": "down",
