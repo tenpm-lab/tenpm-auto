@@ -571,7 +571,7 @@ function drawSpin(strip) {
   ${order ? '' : `<div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>`}
   ${catChips(order ? TAKEOUT : DISH.filter(d => isMain(d.name) && catOf(d.name) !== '반찬').map(d => d.name), sp.cat, k => `data-scat="${k}"`)}
   ${stage}
-  ${state === 'done' ? (order ? `<button class="cta" data-again>항소하기 (다시)</button>` : `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>`) : `<button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button>`}</div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '판결받기'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
+  ${state !== 'done' ? `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '판결받기'}</button>` : order ? `<button class="cta" data-again>항소하기 (다시)</button>` : `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */
