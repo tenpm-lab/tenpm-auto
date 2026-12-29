@@ -479,20 +479,24 @@ let sp = null;
 const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><b>오늘 뭐 먹지?</b><span class="ask">못 정하겠으면<br>메뉴 하나를 골라 드려요</span><span class="go">메뉴 골라 줘</span></span>${JUDGE}</button></div>`;
 // 을/를
 const eul = w => { const c = w.charCodeAt(w.length - 1) - 0xAC00; return c >= 0 && c < 11172 && c % 28 ? '을' : '를'; };
+// 시켜먹을 때 후보: 가게에서 흔히 파는 것 (12/29 사장님 "해먹을지 시켜먹을지에 따라 선택지가 달라지는게")
+const TAKEOUT = '치킨 닭강정 피자 햄버거 족발 보쌈 삼겹살구이 갈비찜 찜닭 닭볶음탕 닭발 곱창볶음 곱창전골 감자탕 뼈해장국 돼지국밥 순댓국 부대찌개 냉면 아귀찜 해물찜 회 초밥 회덮밥 사케동 돈가스 라멘 우동 짜장면 짬뽕 탕수육 깐풍기 마라탕 마라샹궈 쌀국수 팟타이 분짜 떡볶이 김밥 라볶이 쫄면 제육덮밥 전복죽 파스타 스테이크 샌드위치 타코 샤브샤브 연어포케 샐러드 케이크 팥빙수'.split(' ');
+const orderList = () => TAKEOUT.map(n => ({ d: DISH.find(d => d.name === n) || { name: n, kinds: [], rs: [] }, m: [], u: [] }));
 function spinList() {
+  if (sp.how === 'order') return orderList().filter(f => catOk(f.d.name, sp.cat));
   let list = S.fridge.length ? fits().filter(f => f.m.length <= (sp.pool === 'now' ? 0 : 2)) : [];
   if (sp.pool === 'all' || !S.fridge.length) list = DISH.filter(d => isMain(d.name)).sort((a, b) => b.pop - a.pop).slice(0, 150).map(fit);
   return list.filter(f => isMain(f.d.name) && catOk(f.d.name, sp.cat));
 }
 function openSpin() {
-  sp = { pool: S.fridge.length ? 'near' : 'all', cat: '전체', hit: null, t: 0, state: 'ready' };
+  sp = { how: null, pool: S.fridge.length ? 'near' : 'all', cat: '전체', hit: null, t: 0, state: 'ready' };
   history.pushState(entry(depth() + 1, scrollY), '');
   drawSpin();
 }
 function hideSpin() { if (!sp) return; clearTimeout(sp.t); sp = null; $('#spin').innerHTML = ''; }
 function closeSpin() { if (sp) history.back(); }
 const spinBusy = () => sp.state === 'spinning' || sp.state === 'stopping';
-function pickSpin(key, v) { if (spinBusy()) return; sp[key] = v; sp.state = 'ready'; sp.hit = null; drawSpin(); }
+function pickSpin(key, v) { if (spinBusy()) return; if (key === 'how') sp.cat = '전체'; sp[key] = v; sp.state = 'ready'; sp.hit = null; drawSpin(); }
 const ROW = 104;   // 돌아가는 칸 높이(index.html 의 .slot 과 같아야 함)
 const slot = f => `<div class="slot">${photo(f.d.name, picked(f.d)).replace(' loading="lazy"', '')}<b>${esc(f.d.name)}</b></div>`;
 const any = l => l[Math.floor(Math.random() * l.length)];
@@ -555,15 +559,19 @@ function stopSpin() {
 function drawSpin(strip) {
   const chip = (on, attr, label) => `<button class="tab${on ? ' on' : ''}" ${attr}>${label}</button>`;
   const f = sp.hit, state = sp.state, n = spinList().length;
+  const order = sp.how === 'order';
+  const top = `<div class="sh mid"><h2 class="serif">오늘의 판결</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>`;
+  const hows = `<div class="hows${sp.how ? ' small' : ''}">${[['cook', '🍳', '해먹을래'], ['order', '🛵', '시켜먹을래']].map(([k, i, t]) => `<button class="${sp.how === k ? 'on' : ''}" data-how="${k}" aria-pressed="${sp.how === k}"><i aria-hidden="true">${i}</i>${t}</button>`).join('')}</div>`;
+  if (!sp.how) { $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결">${top}<p class="sub" style="text-align:center;margin:4px 0 14px">먼저 정해 주세요</p>${hows}</div></div>`; return; }
   const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
     : state === 'ready' ? `<button class="reel dicebtn" data-again>${JUDGE}<strong>눌러서 판결받기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
     : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">${JUDGE}</span></div>`
-    : `<div class="reel stop" aria-live="polite"><span class="doc">판결문</span>${JUDGE}${photo(f.d.name, picked(f.d))}<p class="ruling">피고는 오늘<br><strong>${esc(f.d.name)}</strong>${eul(f.d.name)} 먹는다.</p><p class="reason">${!S.fridge.length ? '이유: 요즘 많이 찾는 메뉴임이 인정된다.' : f.m.length ? '' : '이유: 냉장고에 필요한 재료가 모두 있다.'}</p>${S.fridge.length && f.m.length ? missText(f.m) : ''}<span class="seal" aria-hidden="true">밥판사<br>확정</span><span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#D3321F', '#D9A447', '#1B2440', '#2E7D5B'][i % 4]}"></i>`).join('')}</span></div>`;
-  $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결"><div class="sh mid"><h2 class="serif">오늘의 판결</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>
-  <div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>
-  ${catChips(DISH.filter(d => isMain(d.name) && catOf(d.name) !== '반찬').map(d => d.name), sp.cat, k => `data-scat="${k}"`)}
+    : `<div class="reel stop" aria-live="polite"><span class="doc">판결문</span>${JUDGE}${photo(f.d.name, picked(f.d))}<p class="ruling">피고는 오늘<br><strong>${esc(f.d.name)}</strong>${eul(f.d.name)} 먹는다.</p><p class="reason">${order ? '이유: 오늘은 불을 켜지 않아도 된다고 인정된다.' : !S.fridge.length ? '이유: 요즘 많이 찾는 메뉴임이 인정된다.' : f.m.length ? '' : '이유: 냉장고에 필요한 재료가 모두 있다.'}</p>${!order && S.fridge.length && f.m.length ? missText(f.m) : ''}<span class="seal" aria-hidden="true">밥판사<br>확정</span><span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#D3321F', '#D9A447', '#1B2440', '#2E7D5B'][i % 4]}"></i>`).join('')}</span></div>`;
+  $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결">${top}${hows}
+  ${order ? '' : `<div class="tabs">${S.fridge.length ? chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만') + chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK') : ''}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div>`}
+  ${catChips(order ? TAKEOUT : DISH.filter(d => isMain(d.name) && catOf(d.name) !== '반찬').map(d => d.name), sp.cat, k => `data-scat="${k}"`)}
   ${stage}
-  ${state === 'done' ? `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button></div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '판결받기'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
+  ${state === 'done' ? `<div class="two"><button class="line" data-again>항소하기 (다시)</button>${order ? `<a class="cta" href="https://map.naver.com/p/search/${encodeURIComponent(f.d.name)}" target="_blank" rel="noopener">주변 가게 찾기</a>` : `<button class="cta" data-go2="${esc(f.d.name)}">이 요리 보기</button>`}</div>` : `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '판결받기'}</button>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
 }
 
 /* ---------- 요리 모드 ---------- */
@@ -750,6 +758,7 @@ document.addEventListener('click', e => {
   else if ('morenear' in d) { st.near += 10; render(); }
   else if ('other' in d) { st.pk = (st.pk || 0) + 1; const y = scrollY; render(); scrollTo(0, y); }
   else if ('spin' in d) openSpin();
+  else if (d.how) pickSpin('how', d.how);
   else if (d.spool) pickSpin('pool', d.spool);
   else if (d.scat) pickSpin('cat', d.scat);
   else if (d.fast) setFast(d.fast === '1');
