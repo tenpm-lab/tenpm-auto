@@ -1,0 +1,17 @@
+name: 밥판사 댓글 분량 시험
+on:
+  push:
+    branches: [main]
+    paths: [recipe/probe.py]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python recipe/probe.py
+        env:
+          RECIPE_YOUTUBE_KEY: ${{ secrets.RECIPE_YOUTUBE_KEY }}
