@@ -1,0 +1,36 @@
+name: 밥판사 빠진 재료 시험
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/recipe_fix.yml]
+permissions:
+  contents: write
+concurrency:
+  group: recipe
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python recipe/fix_missing.py
+        env:
+          RECIPE_YOUTUBE_KEY: ${{ secrets.RECIPE_YOUTUBE_KEY }}
+          RECIPE_GEMINI_KEY: ${{ secrets.RECIPE_GEMINI_KEY }}
+          FIX_MAX: "16"
+      - run: python recipe/site_build.py
+      - name: 저장
+        run: |
+          git config user.name recipe-bot
+          git config user.email recipe-bot@users.noreply.github.com
+          git add recipe/data docs/kkinipick
+          git diff --cached --quiet && exit 0
+          git commit -m "밥판사 빠진 재료 채움"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
