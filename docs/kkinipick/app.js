@@ -176,7 +176,9 @@ function addMain(d) {
 }
 
 // 이름 끝이 같은 요리는 한 묶음: 에그토스트·프렌치토스트 → 토스트
-const SAME = { '돈까스': '돈가스', '치즈돈까스': '치즈돈가스', '감자채볶음': '감자볶음', '쭈꾸미볶음': '주꾸미볶음', '오코노미야키': '오코노미야끼', '토마토달걀볶음': '토마토계란볶음', '소세지야채볶음': '소시지야채볶음', '감잣국': '감자국', '가지볶음중식': '가지볶음', '청국장찌개': '청국장', '김치부침개': '김치전' };
+const SAME = { '돈까스': '돈가스', '치즈돈까스': '치즈돈가스', '감자채볶음': '감자볶음', '쭈꾸미볶음': '주꾸미볶음', '오코노미야키': '오코노미야끼', '토마토달걀볶음': '토마토계란볶음', '소세지야채볶음': '소시지야채볶음', '감잣국': '감자국', '가지볶음중식': '가지볶음', '청국장찌개': '청국장', '김치부침개': '김치전',
+  // 12/29 사장님 "소시지 볶음은 같은데 두 개나 있네" — 같은 요리 합치기
+  '비엔나소시지볶음': '소시지야채볶음', '나시고렝': '나시고랭', '미고렝': '미고랭', '콥샐러드': '코브샐러드', '크로켓': '고로케', '마라볶음': '마라샹궈', '스팸전': '스팸구이', '호박나물': '애호박볶음', '감자채전': '감자전', '간짜장': '짜장면', '핫케이크': '팬케이크', '버섯솥밥': '버섯밥', '두부부침': '두부전', '굴비구이': '조기구이', '멸치국수': '잔치국수', '어묵국': '어묵탕', '갈치조림찌개': '갈치조림' };
 const APART = new Set(['탕수육>수육', '순두부찌개>두부찌개']);
 function groupDishes() {
   const names = new Set(DISH.map(d => d.name));
@@ -234,17 +236,16 @@ const NATION = [
 const natMemo = {};
 const nation = n => natMemo[n] ??= (NATION.find(([, r]) => r.test(n.replace(/ /g, ''))) || ['한식'])[0];
 // 배달앱처럼 분류 하나 (12/29 사장님 "분류군이 지저분해보여… 배민 요기요 같은 느낌으로"). 요리마다 딱 한 칸
-const CATS = [['밥·죽', '🍚'], ['국·찌개', '🍲'], ['면', '🍜'], ['반찬', '🥢'], ['고기', '🥩'], ['치킨', '🍗'], ['해산물', '🐟'], ['분식', '🍢'], ['간식', '🍰'], ['중식', '🥟'], ['일식', '🍣'], ['양식', '🍝'], ['아시안', '🍛'], ['샐러드', '🥗']];
+const CATS = [['밥·죽', '🍚'], ['국·찌개', '🍲'], ['면', '🍜'], ['반찬', '🥢'], ['고기·치킨', '🍗'], ['해산물', '🐟'], ['분식·간식', '🍢'], ['중식', '🥟'], ['일식', '🍣'], ['양식', '🍝'], ['아시안', '🍛']];
 const SNACK = /케이크|쿠키|머핀|마들렌|브라우니|스콘|푸딩|티라미수|빙수|화채|수정과|식혜|인절미|경단|호떡|붕어빵|계란빵|꽃빵|바나나빵|와플|맛탕|카스테라|약과|약밥|약식|양갱|화전|송편|꿀떡|도넛|꽈배기|마카롱|아이스크림|스무디|그래놀라|요거트볼|오트밀|치즈볼|치즈스틱|나초|연근칩|고구마(스틱|튀김|빵)|군고구마|찐감자|옥수수찜|^누룽지$|마늘빵|감자빵/;
 const BUNSIK = /떡볶이|라볶이|떡꼬치|순대볶음|김밥|김말이|튀김$|어묵꼬치|^(군|물|왕|김치|튀김|새우)?만두$|핫도그|길거리토스트|주먹밥|쫄면|라면$|소떡/;
 const catMemo = {};
 const catOf = name => catMemo[name] ??= (n => {
-  if (SNACK.test(n)) return '간식';
-  if (BUNSIK.test(n)) return '분식';
-  if (/샐러드|^포케$|연어포케|채소스틱/.test(n)) return '샐러드';
+  if (SNACK.test(n) || BUNSIK.test(n)) return '분식·간식';
+  if (/샐러드|^포케$|연어포케|채소스틱/.test(n)) return '양식';
   if (nation(n) !== '한식') return nation(n);
-  if (/치킨|닭강정|파닭/.test(n) && !/덮밥|스테이크/.test(n)) return '치킨';
-  const k = cuisine(n); return k === '분식·간식' ? '분식' : k;
+  if (/치킨|닭강정|파닭/.test(n) && !/덮밥|스테이크/.test(n)) return '고기·치킨';
+  const k = cuisine(n); return k === '고기' ? '고기·치킨' : k;
 })(name.replace(/ /g, ''));
 const catOk = (name, v) => !v || v === '전체' || catOf(name) === v;
 const catChips = (names, on, attr) => {
@@ -327,7 +328,7 @@ function tryHome() {
 
 // 홈의 '종류로 찾기'
 function browse(title) {
-  const all = [...DISH].sort((a, b) => isMain(b.name) - isMain(a.name) || b.pop - a.pop), k = st.home || '전체';
+  const all = [...DISH].sort((a, b) => (b.rs.length >= 5) - (a.rs.length >= 5) || isMain(b.name) - isMain(a.name) || b.pop - a.pop), k = st.home || '전체';
   const list = all.filter(d => catOk(d.name, k));
   return `<div class="sec"><div class="sh"><h2>${title}</h2><span class="sub">${list.length}개 요리</span></div><div class="cats">${[['전체', '🍽️'], ...CATS].map(([x, i]) => `<button class="${k === x ? 'on' : ''}" data-cat="home" data-v="${x}" aria-pressed="${k === x}"><i aria-hidden="true">${i}</i>${x}</button>`).join('')}</div>${list.slice(0, st.limit).map(d => dishRow(fit(d))).join('')}${list.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>`;
 }

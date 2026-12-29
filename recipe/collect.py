@@ -31,7 +31,7 @@ YT = os.environ.get("RECIPE_YOUTUBE_KEY", "")
 GEM = os.environ.get("RECIPE_GEMINI_KEY", "")
 MAX_MENUS = int(os.environ.get("MAX_MENUS", "45"))
 PER_MENU = 15   # 12/27 사장님 "요리랑 레시피 종류도 늘려야" 10→15 (영상 정보는 같은 1점, 댓글만 몇 점 더)
-TOPUP = 10      # 하루 몫 중 레시피가 적은(4개 이하) 옛 요리를 다시 검색하는 수
+TOPUP = 25      # 하루 몫 중 레시피가 적은(4개 이하) 옛 요리를 다시 검색하는 수 (12/29 사장님 "요리당 최소 5개" 10→25)
 THIN = 4
 CEL_PER_MENU = 4   # 유명인 레시피 추가 몫
 GOOD = re.compile(r"맛있|존맛|대박|성공|최고|따라\s*했|해\s*먹었|해먹었|만들어\s*봤|만들어봤|맛나|감사합니다|강추|인생")
@@ -355,7 +355,7 @@ def main():
             n = len(json.loads(p.read_text(encoding="utf-8"))["recipes"])
             if n <= THIN:
                 thin.append((n, m))
-    thin = [m for _, m in sorted(thin)][:min(TOPUP, MAX_MENUS // 4)]
+    thin = [m for _, m in sorted(thin)][:min(TOPUP, MAX_MENUS // 2)]
     new = [m for m in menus() if m not in st["done"] and m not in st["empty"]][:MAX_MENUS - len(thin)]
     todo = thin + new
     today = datetime.now(KST).strftime("%Y-%m-%d")
