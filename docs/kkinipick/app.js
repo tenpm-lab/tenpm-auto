@@ -396,9 +396,9 @@ const V = {
     const kind = d.kinds.includes(st.kind) ? st.kind : '';
     const pool = kind ? d.rs.filter(r => r.dish === kind) : d.rs;
     const mine = S.fridge.length > 0;
-    const byMine = (a, b) => miss(a).length - miss(b).length || sure(b) - sure(a) || used(b).length - used(a).length || b.views - a.views;
-    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), sure: '분량 확실한 순', views: '조회순', likes: '좋아요순', chef: '셰프' };
-    const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'sure';
+    const byMine = (a, b) => miss(a).length - miss(b).length || used(b).length - used(a).length || b.views - a.views;
+    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '조회순', likes: '좋아요순', sure: '분량 있는 순', chef: '셰프' };
+    const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
     const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort(sort === 'mine' ? byMine : sort === 'likes' ? (a, b) => b.likes - a.likes : sort === 'sure' ? (a, b) => sure(b) - sure(a) || b.views - a.views : (a, b) => b.views - a.views);
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
     const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${sure(r) ? `<span class="tag">${sure(r) === 2 ? '분량 ✓' : '분량 ✓ 영상'}</span>` : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
