@@ -306,6 +306,11 @@ h2 em{color:var(--red)}
 .shr{width:22px;height:22px;border-radius:6px;vertical-align:-6px;margin-right:7px}
 .cats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:0 0 14px}.cats button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0;border:1px solid transparent;border-radius:14px;background:#fff;color:inherit;font:inherit;font-size:12px;font-weight:700;white-space:nowrap}.cats i{font-style:normal;font-size:26px;line-height:1.1}.cats button.on{background:#1B2440;color:#fff}
 .hows{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}.hows button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:130px;border:0;border-radius:20px;background:#fff;color:inherit;font:inherit;font-weight:800;font-size:17px}.hows i{font-style:normal;font-size:44px}.hows.small button{flex-direction:row;min-height:48px;border-radius:24px;font-size:15px}.hows.small i{font-size:20px}.hows button.on{background:#1B2440;color:#fff}
+/* 룰렛 창: 떠 있는 동안 뒤 화면은 멈추고, PC처럼 넓은 화면에선 가운데에 (12/29) */
+html:has(.veil){overflow:hidden}
+.veil,.sheet{overscroll-behavior:contain}
+@media (min-width:700px){.veil{align-items:center;padding:24px}.veil .sheet{max-height:100%;border-radius:28px}.veil .sheet .tabs{flex-wrap:wrap;overflow:visible}}
+@media (min-width:700px) and (max-height:820px){.veil{padding:12px}.veil .sheet{zoom:.82}}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -316,7 +321,7 @@ h2 em{color:var(--red)}
 <input type="file" id="file" accept="image/*" multiple hidden>
 <script src="judge.js?v=20261226"></script>
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous" defer></script>
-<script src="app.js?v=1229k"></script>
+<script src="app.js?v=1229l"></script>
 <script src="home.js?v=20261226c"></script>
 </body>
 </html>
