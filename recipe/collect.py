@@ -258,8 +258,8 @@ def fill_steps():
     print(f"영상으로 채울 것 {len(rows)}개 (그중 상위 3개에 드는 것 {sum(1 for x in rows if not x[0])}개)")
     done = tried = busy = 0
     t0 = time.time()
-    # 모델마다 무료 한도가 따로라, 하나가 다 차면 다음 flash-lite 로 (12/29 시험에서 3.5 한도가 차도 3.1 은 됨)
-    models = [model()] + [m for m in _alts() if m != model() and "flash-lite" in m]
+    # 모델마다 무료 한도가 따로라 2개까지 씀 (12/29 시험에서 3.5 한도가 차도 3.1 은 됨). 나머지는 사진 검사·시간 어림 몫으로 남김
+    models = ([model()] + [m for m in _alts() if m != model() and "flash-lite" in m])[:2]
     for _, _, p, vid in rows[:VIDEO_MAX]:
         if not models:
             print("제미나이 영상 하루 한도 다 씀 → 내일 이어서")

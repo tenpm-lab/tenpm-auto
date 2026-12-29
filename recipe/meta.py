@@ -13,21 +13,30 @@ PROMPT = """아래 레시피마다 집에서 만들 때 걸리는 시간(분, �
 JSON 배열로만 답해: [{"i":번호,"m":30,"s":2}]"""
 
 
+MODELS = []   # 영상 읽기가 앞의 flash-lite 2개를 쓰므로 여기는 그다음 것부터 (12/29)
+
+
 def ask(rows):
+    if not MODELS:
+        MODELS.extend([m for m in C._alts() if "flash-lite" in m][2:] + [C.model()])
     body = "\n\n".join(f"번호 {i}\n요리: {m} / {r['t'][:60]}\n재료: " + ", ".join(f"{g[0]} {g[1]}".strip() for g in r["g"][:20])
                        + "\n순서: " + " / ".join(r["s"]) for i, (m, r) in enumerate(rows))
-    req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{C.model()}:generateContent?key={C.GEM}",
+    def request():
+        return urllib.request.Request(
+        f"https://generativelanguage.googleapis.com/v1beta/models/{MODELS[0]}:generateContent?key={C.GEM}",
         data=json.dumps({"contents": [{"parts": [{"text": PROMPT + "\n\n" + body}]}],
                          "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}).encode(),
         headers={"Content-Type": "application/json"}, method="POST")
-    for i in range(4):
+    for i in range(8):
         try:
-            with urllib.request.urlopen(req, timeout=180) as r:
+            with urllib.request.urlopen(request(), timeout=180) as r:
                 txt = json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
             return json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
         except urllib.error.HTTPError as e:
-            print("  제미나이", e.code)
+            print("  제미나이", MODELS[0], e.code)
+            if e.code in (404, 429) and len(MODELS) > 1:
+                MODELS.pop(0)
+                continue
             if e.code not in (429, 500, 502, 503, 504):
                 return None
             time.sleep(20 * (i + 1))
