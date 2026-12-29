@@ -2382,7 +2382,7 @@
   {
    "kw": "두산 베어스",
    "first": "16:17",
-   "last": "16:47",
+   "last": "17:01",
    "best": 1,
    "news": [
     {
@@ -2468,7 +2468,7 @@
   {
    "kw": "술",
    "first": "16:31",
-   "last": "16:47",
+   "last": "17:01",
    "best": 1,
    "news": [
     {
@@ -2496,7 +2496,7 @@
   {
    "kw": "농구",
    "first": "16:31",
-   "last": "16:47",
+   "last": "17:01",
    "best": 2,
    "news": [
     {
@@ -2526,7 +2526,7 @@
   {
    "kw": "주가조작",
    "first": "16:47",
-   "last": "16:47",
+   "last": "17:01",
    "best": 1,
    "news": [
     {
@@ -2556,7 +2556,7 @@
   {
    "kw": "카카오클라우드",
    "first": "16:47",
-   "last": "16:47",
+   "last": "17:01",
    "best": 2,
    "news": [
     {
@@ -2586,7 +2586,7 @@
   {
    "kw": "휴머노이드",
    "first": "16:47",
-   "last": "16:47",
+   "last": "17:01",
    "best": 3,
    "news": [
     {
@@ -2612,69 +2612,125 @@
    "sec2": [
     "생활"
    ]
-  }
- ],
- "why": {
-  "사업": {
-   "why": "제천시가 의림지 모노레일 조성 및 운영을 BOT 방식으로 추진한대요.",
-   "topic": "제천시 의림지 모노레일 사업",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+  },
+  {
+   "kw": "노화",
+   "first": "17:01",
+   "last": "17:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "살 빼는 약이 노화까지 늦춘다?…생쥐 수명 12% 늘어",
+     "u": "https://www.mk.co.kr/news/society/12245068",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV2drFBWZHwW8dafwNuYxpWAhMtQm6_EE7zU7oWjnU504KPlJKw6_NBye6co0"
+    },
+    {
+     "t": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
+     "u": "https://www.hankyung.com/article/202612297169H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx-S5jL58bj1KG2PEhQL2VUElDVp6Cv2qqOhzJJrVUWl206jQD0m78z9BYYlc"
+    },
+    {
+     "t": "같은 값이면 마운자로가 위고비보다 효과 커…합병증 예방도 앞서",
+     "u": "https://ichannela.com/news/detail/000000566567.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPjsqlEr9dFqIlaNJzYmikXe3FpeKvg8zRGTO_gkSOjIiqrTjpf_7vvx2IzGA"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "김병주",
+   "first": "17:01",
+   "last": "17:01",
+   "best": 2,
+   "news": [
+    {
+     "t": "[속보] ‘홈플러스 사태’ MBK 부회장 등 기소…김병주는 불기소",
+     "u": "https://news.jtbc.co.kr/article/NB12335297",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNpTZgMA4GH5zNadLhUboSin5aR9WXv7JcYcbbkLQdk0ZYmM2exHn0dxmibdI"
+    },
+    {
+     "t": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003907_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTScLECC5CIWwH7ddT3zRoNlOEFANTffWyKjvjsJBUOveB0Mrn9jqcQPpZedMA"
+    },
+    {
+     "t": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229132300030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs1zWPs8ieHkUYIQK4RIuB3rNOXG-gS2oNUoMex6bokl_FVloKcbJoc4FMLrE"
+    }
+   ],
    "sec": "경제",
    "sec2": [
     "사회"
+   ]
+  },
+  {
+   "kw": "기술",
+   "first": "17:01",
+   "last": "17:01",
+   "best": 3,
+   "news": [
+    {
+     "t": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229038400003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZf8DyWUf1Huxefn79s4m7Ga9Gr3d6UAeAV02vgN6LYvt0Xot78osfstvJMB4"
+    },
+    {
+     "t": "경제계 “수출 1조달러 안주 안 돼, AI·제도 혁신으로 재도약”...주요 단체 신년사",
+     "u": "https://www.etnews.com/20261229000305",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQABc67Qkpv9lSoOv7clGNjJVL7koIQBz1bQYTMelx2AXODczJChVSGZXAwWY"
+    },
+    {
+     "t": "재계 \"2027년은 AI 시대‥신산업 뛰어들 수 있게 규제 정비해야\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10003867_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOJLI0zevASx6JT3Ev3Zg0gPFNJNaBm-55pXNKYeodfsXxDCAjpIwqrmDWIQU"
+    }
    ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "railway monorail construction"
-   },
-   "img": "https://i3n.news1.kr/system/photos/2026/12/16/8265597/high.jpg",
-   "imgs": "뉴스1",
-   "imgu": "https://www.news1.kr/local/sejong-chungbuk/6397796",
-   "story": "충북 제천시가 의림지 모노레일 조성과 운영을 BOT 방식으로 추진해요. 민간사업자가 시설을 조성한 뒤 20년간 운영하는 방식이에요. 제천시는 의림지모노레일 주식회사와 관련 사업협약을 체결했어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/5/56/Road_Machines_%28Drayton%29_Ltd_monorail%2C_Tanat_Valley_Light_Railway.jpg",
-    "s": "https://api.openverse.org/v1/images/e5ff2575-af63-4066-a44f-2858f21a1268/thumb/?format=json",
-    "by": "Tk420",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=74300235"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCR_dan9E-2s6ZTpvQVsVy79Qji5l009qG8UMRCdJ7Jk2n5c717LpPzq7qRPo"
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   },
-  "천소윤": {
-   "why": "천소윤 치어리더가 배구장에서 완벽한 미모를 뽐냈대요.",
-   "topic": "천소윤 치어리더 완벽 미모",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cheerleader volleyball court"
-   },
-   "img": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/my/2026/12/23/2026122012100461532_l.jpg",
-   "imgs": "네이트",
-   "imgu": "https://sports.news.nate.com/view/20261223n26357",
-   "story": "천소윤 치어리더가 배구장에서 완벽한 미모를 뽐냈대요. 경기도 화성종합경기타운 실내체육관에서 배구 경기가 열렸어요. 배구장을 찾은 치어리더들의 모습이 화제가 되었어요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3461/3308190994_be483400fc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c4198651-8b48-48f0-abc3-8b9663fc80f7/thumb/?format=json",
-    "by": "DeusXFlorida (11,059,330 views) - thanks",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8363028@N08/3308190994"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjGilXpgY2UoPZrV9X0z7dIzvUyLQRZmapykYpuXq_NsDKvqlulyPJlp88B8"
-  },
+  {
+   "kw": "금은방",
+   "first": "17:01",
+   "last": "17:01",
+   "best": 4,
+   "news": [
+    {
+     "t": "종로 금은방서 1억원어치 훔치고 흉기위협 50대 구속 송치",
+     "u": "https://www.yna.co.kr/view/AKR20261229088400004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVR3wHOsx5KhXPKWUQdq7lEiFtdb2iCEhlFMGXoWe11gYsmxAfiUjC6qxuzhI"
+    },
+    {
+     "t": "종로 금은방서 1억 원어치 귀금속 훔친 50대 남성 구속 송치",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750704",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXH2uh0oxVAPdnBYUDPGivuwACjE5G__ZkMrzaus8pweq0CsHLi9CDu34I21c"
+    },
+    {
+     "t": "금은방서 귀금속 훔치고 제지하는 행인 위협…50대 송치",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927440",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3561DJd3qfNMUcrS6vDcH-TsBt-2UQjJszOnJDwZoYP6ciPgXwgbVxOyVgOg"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  }
+ ],
+ "why": {
   "사모펀드": {
    "why": "사모펀드가 인수한 기업의 햄버거 가격 인상으로 물가인상 우려가 커졌대요.",
    "topic": "사모펀드 물가인상 우려",
@@ -6860,35 +6916,6 @@
     "src": "https://www.flickr.com/photos/30346812@N07/6838259119"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXKqTz7YIkeDEd6eaJ2ArmIbFY99C2P8Jvw9AzHaRDT6LoXJFkm8AMSbgcpnA"
-  },
-  "노화": {
-   "why": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템들이 소개되었대요.",
-   "topic": "저속 노화 스킨케어 아이템",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "anti aging skincare cosmetics"
-   },
-   "img": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b2a29f215c31-scaled-1920x1080.jpg?x=1920&y=1869&ver=1.1.94",
-   "imgs": "보그 코리아 (Vogue Korea)",
-   "imgu": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/",
-   "story": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템들이 소개되었대요. 피부 장수를 위한 핵심 성분인 NAD를 담은 일곱 가지 제품이 추천되었어요. 비싼 NMN 대신 저렴한 비타민 B3를 고함량으로 섭취하는 시도는 주의해야 한대요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4181/34575591246_93e32ae913_b.jpg",
-    "s": "https://api.openverse.org/v1/images/94b53030-bd4f-49cb-90cb-192960e8fe91/thumb/?format=json",
-    "by": "AGRONAUTI",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/142579396@N03/34575591246"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw0QpbqURSW6_egVh9B8_YzQcQq-VjL-ZNFSHm6mNgTET6Al6fuaTZqnusS18"
   },
   "세종역": {
    "why": "청주 오송 주민들이 고속철도 세종 연결선을 철회해야 한다고 주장했대요.",
@@ -16449,37 +16476,6 @@
    "st": 0,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPyuu4M49cIQrC4kinsiC0xzwpQUjwazFq1Yv2JlAU9-NgXVP7eR3n0N_MKyI"
   },
-  "기술": {
-   "why": "한화시스템이 지상·공중·우주를 잇는 차세대 군 통신망 기술 개발에 착수했대요.",
-   "topic": "한화시스템 군 통신망 기술 개발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military communication network"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135276158.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20261228/135276184/1",
-   "story": "한화시스템이 국방기술진흥연구소가 발주한 무기체계 패키지형 핵심기술 개발 과제 3건의 총괄주관기관으로 선정됐어요. 지상과 공중, 우주를 잇는 차세대 군 통신망 기술 개발에 착수했다고 28일 밝혔어요. 3건 모두 2030년까지 개발할 예정이에요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7186/6919860641_943798fc5e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f77eaaeb-93fb-4dd5-aeae-379df39a27c1/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/6919860641"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAEjSCrGtBdvIHZmcNIn_F4Sv6LWXpJbzGN9eQ8dboDxKlqf7H3yuiXj10fO0"
-  },
   "이선균": {
    "why": "고 이선균의 3주기를 맞아 동료들의 추모와 회고가 이어졌대요.",
    "topic": "고 이선균 3주기 추모",
@@ -19922,64 +19918,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6633MjtyePI0H-M4GEihmjUpV73ku03Nz-DT7IgoKjqlHO9DZVDRxmjYqQ-w"
   },
-  "술": {
-   "why": "술 좀 그만 마시란 말에 격분해 아내를 흉기로 살해했대요.",
-   "topic": "술 마시고 아내 살해한 60대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "police station investigation"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135282546.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Society/article/all/20261229/135282526/1",
-   "story": "60대 남성이 생일 축하 자리에서 술을 그만 마시라는 아내를 흉기로 찔러 살해했어요. 가족들과 술을 마시던 중 아내의 말에 격분해 범행을 저질렀대요. 경찰은 도주 우려가 있다며 남성에 대한 구속영장을 발부했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3151/5829972182_80f0d7e794_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5ffca755-3a7a-432b-88b1-a9c4cea83853/thumb/?format=json",
-    "by": "Chris Yarzab",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/10957255@N08/5829972182"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmB11Z2pAB7iGNbyuK-5XQbrqskSxbi5ZyRB1ML9X_HCb37PfmybrcEkwVqpo"
-  },
-  "두산 베어스": {
-   "why": "FA 영입 없이 험난한 내부 육성에 나선대요.",
-   "topic": "두산 베어스 FA 시장",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball stadium"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MEYDSY3GMUYDCOJVGM2WMNBUGY.jpg?auth=4abd7cdbf5746818f94270e08400f5bdccc6f82dd880b51c1981d1de3bd22c70&width=700&height=367&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/25/MUYWMNBWGE3WGYRTGQ4TQYRUGI/",
-   "story": "프로야구 LG가 FA 박동원의 보상선수로 두산 내야수 박지훈을 지명했어요. 박지훈이 팀을 떠나면서 두산은 새로운 내야진 구축에 나섰어요. 두 팀의 엇갈린 스토브리그 행보가 새 시즌 라이벌전으로 이어질지 주목돼요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
-    "by": "https://www.flickr.com/people/redjef25/",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgexn5JRamU7F7Jecny6tS54GspdzbtntXkCCtl_uZ9Lp89j9LWjh1K6FyI8w"
-  },
   "엔화": {
    "why": "일본 정부가 올해 환율 개입에 221조원을 투입했으나 엔저를 막지 못했대요.",
    "topic": "엔화 환율 개입과 엔저",
@@ -20008,29 +19946,6 @@
     "src": "https://www.flickr.com/photos/68532869@N08/15406553603"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu24aepTOkhvLrMvWXBe8H9m2MAB719hKbWNzf3uspxBNCDt3k-8Bsv_xM8hs"
-  },
-  "카카오클라우드": {
-   "why": "카카오클라우드도 해킹으로 인해 개인 및 접속인증 정보가 유출되었대요.",
-   "topic": "카카오클라우드 정보 유출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "data breach cyber security"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/29/muyeon5556_20261229_132109_f0ec0f40.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html",
-   "story": "카카오클라우드도 해킹으로 인해 개인 및 접속인증 정보가 유출되었대요. NHN클라우드와 네이버클라우드에 이어 국내 클라우드 3사가 줄줄이 해킹을 당했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7j3XlGYtA53-vvUAtCI-2hr4JVvVkrGNmyc1WRwrhAfYY2lJKQTXdL7LyRBQ"
   },
   "임창정": {
    "why": "서하얀이 임창정과 신혼 같은 분위기를 자아내며 마중 나온 모습을 공개했대요.",
@@ -20092,6 +20007,245 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7FQdmRaP3GYK4pAZRG6XzZOWsVnvMBL4mHnKPBpINmOzRk0scu4t-ILiiSBw"
   },
+  "사랑이 온다": {
+   "why": "박유나가 배정남에게 직진 고백을 했대요.",
+   "topic": "사랑이 온다 박유나 삼각 로맨스",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "romance drama scene"
+   },
+   "img": "https://cdn.newsinside.kr/news/photo/202612/5082082_944701_460.jpg",
+   "imgs": "뉴스인사이드",
+   "imgu": "https://www.newsinside.kr/news/articleView.html?idxno=5082082",
+   "story": "KBS 2TV 주말드라마 '사랑이 온다'에서 배정남을 둘러싼 삼각 로맨스가 본격화됐어요. 박유나는 배정남에게 직접 좋아한다고 고백했어요. 앞으로 이들의 러브라인이 어떻게 전개될지 기대를 모으고 있어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPtrW5gh8QRbUWTUOdXy11PtgwkVuLbJc_UNA69qIVd6t52rXW41JsObMu1YM",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3439/3262033850_ea9a9892cf_b.jpg",
+    "s": "https://api.openverse.org/v1/images/90b7ddb8-c25d-4918-957b-507269b6dfe6/thumb/?format=json",
+    "by": "rafeejewell",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/23004521@N02/3262033850"
+   }
+  },
+  "두산 베어스": {
+   "why": "FA 영입 없이 험난한 내부 육성에 나선대요.",
+   "topic": "두산 베어스 FA 시장",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball stadium"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MEYDSY3GMUYDCOJVGM2WMNBUGY.jpg?auth=4abd7cdbf5746818f94270e08400f5bdccc6f82dd880b51c1981d1de3bd22c70&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/baseball/2026/12/25/MUYWMNBWGE3WGYRTGQ4TQYRUGI/",
+   "story": "프로야구 LG가 FA 박동원의 보상선수로 두산 내야수 박지훈을 지명했어요. 박지훈이 팀을 떠나면서 두산은 새로운 내야진 구축에 나섰어요. 두 팀의 엇갈린 스토브리그 행보가 새 시즌 라이벌전으로 이어질지 주목돼요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/00/Munhak_Baseball_Stadium_20150711_SK_vs_Kia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/c3f3169a-3577-41a6-aa7f-4dd1308dad28/thumb/?format=json",
+    "by": "https://www.flickr.com/people/redjef25/",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/44798217"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgexn5JRamU7F7Jecny6tS54GspdzbtntXkCCtl_uZ9Lp89j9LWjh1K6FyI8w"
+  },
+  "휴머노이드": {
+   "why": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요.",
+   "topic": "휴머노이드 로봇 안전가이드",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "humanoid robot factory"
+   },
+   "img": "https://wimg.mk.co.kr/news/cms/202612/29/news-p.v1.20260922.15869971d58d420eabe995d0bde2bbb3_P1.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1225048",
+   "story": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요. 고용노동부와 산업통상부가 안전 가이드를 마련해 배포했다고 밝혔어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk8Y3zpszRbJAc2MBC30bAtO4PSGCt1xV3ZqinheY68EJPlXlD36GmfuKP3iY",
+   "ft": 1,
+   "fi": {
+    "u": "https://media.sketchfab.com/models/6ce7dc3b520043fba45a0cb20fa89b65/thumbnails/e5519af379024f2d9d6b951d404a4c70/e5e72ed07cf142a6bc93d9664338387c.jpeg",
+    "s": "https://api.openverse.org/v1/images/c12b5bee-05f1-4b02-950d-7aaecbe3ccd2/thumb/?format=json",
+    "by": "K3NMA",
+    "lic": "CC BY 4.0",
+    "src": "https://sketchfab.com/3d-models/6ce7dc3b520043fba45a0cb20fa89b65"
+   }
+  },
+  "금은방": {
+   "why": "종로 금은방에서 1억 원어치 귀금속을 훔치고 흉기로 위협한 50대 남성이 구속 송치되었대요.",
+   "topic": "종로 금은방 흉기 강도 구속",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "jewelry store display"
+   },
+   "img": "https://img0.yna.co.kr/photo/cms/2023/03/17/25/PCM20230317000025990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229088400004",
+   "st": 1,
+   "sd": "2026-12-29",
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvbG9jMjAxNzgxNjQ2My1pbWFnZS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/2cbce590-0afd-4c56-b6c2-14f75bb9886c/thumb/?format=json",
+    "by": "libraryofcongress",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/12152623/image-person-art-book"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVR3wHOsx5KhXPKWUQdq7lEiFtdb2iCEhlFMGXoWe11gYsmxAfiUjC6qxuzhI"
+  },
+  "주가조작": {
+   "why": "베스트셀러를 낸 유명 주식투자 강사가 8년간 주가조작으로 94억원을 챙겨 재판에 넘겨졌대요.",
+   "topic": "유명 주식 강사 주가조작 기소",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom trial judge"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/29/muyeon5556_20261229_102145_87334120.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003852_36918.html",
+   "story": "베스트셀러를 낸 유명 주식투자 강사가 8년간 주가조작으로 94억원을 챙겨 재판에 넘겨졌대요. 유사투자자문업체를 운영하던 A씨 등 3명이 자본시장법 위반 혐의로 기소되었어요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7b86u2rmicuEMLvUSY5KKrNIrQRVjOsqtzabFtrmhQcW7brV8F6ATZo0Hnp8",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/54/117048243_7cc6bb0b87_b.jpg",
+    "s": "https://api.openverse.org/v1/images/af35532e-1d85-407c-9b13-7d17fbfce967/thumb/?format=json",
+    "by": "Joe Gratz",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/63126465@N00/117048243"
+   }
+  },
+  "기술": {
+   "why": "한화시스템이 지상·공중·우주를 잇는 차세대 군 통신망 기술 개발에 착수했대요.",
+   "topic": "한화시스템 군 통신망 기술 개발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military communication network"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135276158.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261228/135276184/1",
+   "story": "주요 경제단체장들이 AI 전환과 규제 정비를 새해 화두로 제시했어요. 기업들이 새로운 산업에 도전할 수 있는 환경이 필요하대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7186/6919860641_943798fc5e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f77eaaeb-93fb-4dd5-aeae-379df39a27c1/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/6919860641"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAEjSCrGtBdvIHZmcNIn_F4Sv6LWXpJbzGN9eQ8dboDxKlqf7H3yuiXj10fO0"
+  },
+  "노화": {
+   "why": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템들이 소개되었대요.",
+   "topic": "저속 노화 스킨케어 아이템",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "anti aging skincare cosmetics"
+   },
+   "img": "https://www.vogue.co.kr/wp_data/vogue/2026/12/style_6b2a29f215c31-scaled-1920x1080.jpg?x=1920&y=1869&ver=1.1.94",
+   "imgs": "보그 코리아 (Vogue Korea)",
+   "imgu": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/",
+   "story": "비만약 마운자로와 위고비가 노화 속도를 늦춘다는 연구 결과가 나왔어요. 다만 실제 수명 연장 효과는 추가 검증이 필요하대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4181/34575591246_93e32ae913_b.jpg",
+    "s": "https://api.openverse.org/v1/images/94b53030-bd4f-49cb-90cb-192960e8fe91/thumb/?format=json",
+    "by": "AGRONAUTI",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/142579396@N03/34575591246"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw0QpbqURSW6_egVh9B8_YzQcQq-VjL-ZNFSHm6mNgTET6Al6fuaTZqnusS18"
+  },
+  "김병주": {
+   "why": "공소청이 홈플러스 사태와 관련된 MBK 부회장 등을 기소하면서 김병주 부회장은 불기소했대요.",
+   "topic": "김병주 MBK 부회장 불기소",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "prosecutor office building"
+   },
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/29/0a82615e-b904-4663-9313-fdfa8b2c5627.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335297",
+   "story": "홈플러스 사태와 관련해 MBK파트너스 부회장 등 7명이 재판에 넘겨졌어요. 하지만 김병주 회장은 혐의를 인정할 뚜렷한 증거가 없어 기소 대상에서 제외되었대요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/5/58/Taiwan_Taoyuan_District_Prosecutors_Office_Building.jpg",
+    "s": "https://api.openverse.org/v1/images/ff3d0f09-d2c4-494e-8b13-30e26e31ac27/thumb/?format=json",
+    "by": "人人生來平等",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=127178256"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNpTZgMA4GH5zNadLhUboSin5aR9WXv7JcYcbbkLQdk0ZYmM2exHn0dxmibdI"
+  },
   "농구": {
    "why": "열혈농구단2 나우즈 진혁이 현대모비스 홈경기 시투에 나선대요.",
    "topic": "나우즈 진혁 농구 시투",
@@ -20123,80 +20277,65 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBzZdnec-Yi2IQ914r6lfCe16yLphYvn-3RAaFfvI0RlaisHxNUjZy_7LE8c0"
   },
-  "사랑이 온다": {
-   "why": "박유나가 배정남에게 직진 고백을 했대요.",
-   "topic": "사랑이 온다 박유나 삼각 로맨스",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "romance drama scene"
-   },
-   "img": "https://cdn.newsinside.kr/news/photo/202612/5082082_944701_460.jpg",
-   "imgs": "뉴스인사이드",
-   "imgu": "https://www.newsinside.kr/news/articleView.html?idxno=5082082",
-   "story": "KBS 2TV 주말드라마 '사랑이 온다'에서 배정남을 둘러싼 삼각 로맨스가 본격화됐어요. 박유나는 배정남에게 직접 좋아한다고 고백했어요. 앞으로 이들의 러브라인이 어떻게 전개될지 기대를 모으고 있어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPtrW5gh8QRbUWTUOdXy11PtgwkVuLbJc_UNA69qIVd6t52rXW41JsObMu1YM",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3439/3262033850_ea9a9892cf_b.jpg",
-    "s": "https://api.openverse.org/v1/images/90b7ddb8-c25d-4918-957b-507269b6dfe6/thumb/?format=json",
-    "by": "rafeejewell",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/23004521@N02/3262033850"
-   }
-  },
-  "주가조작": {
-   "why": "베스트셀러를 낸 유명 주식투자 강사가 8년간 주가조작으로 94억원을 챙겨 재판에 넘겨졌대요.",
-   "topic": "유명 주식 강사 주가조작 기소",
+  "카카오클라우드": {
+   "why": "카카오클라우드도 해킹으로 인해 개인 및 접속인증 정보가 유출되었대요.",
+   "topic": "카카오클라우드 정보 유출",
    "tag": "",
    "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
+   "ev": "",
+   "sec": "IT",
    "sec2": [
     "사회"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "courtroom trial judge"
+    "q": "data breach cyber security"
    },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/29/muyeon5556_20261229_102145_87334120.jpg",
+   "img": "https://image.imnews.imbc.com/news/2026/econo/article/__icsFiles/afieldfile/2026/12/29/muyeon5556_20261229_132109_f0ec0f40.jpg",
    "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10003852_36918.html",
-   "story": "베스트셀러를 낸 유명 주식투자 강사가 8년간 주가조작으로 94억원을 챙겨 재판에 넘겨졌대요. 유사투자자문업체를 운영하던 A씨 등 3명이 자본시장법 위반 혐의로 기소되었어요.",
+   "imgu": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html",
+   "story": "카카오클라우드도 해킹으로 인해 개인 및 접속인증 정보가 유출되었대요. NHN클라우드와 네이버클라우드에 이어 국내 클라우드 3사가 줄줄이 해킹을 당했어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7b86u2rmicuEMLvUSY5KKrNIrQRVjOsqtzabFtrmhQcW7brV8F6ATZo0Hnp8"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7j3XlGYtA53-vvUAtCI-2hr4JVvVkrGNmyc1WRwrhAfYY2lJKQTXdL7LyRBQ",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8116/29723649810_8cb4a06489_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c82332e6-9ca2-479d-b975-8c703775291f/thumb/?format=json",
+    "by": "Visual Content",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/143601516@N03/29723649810"
+   }
   },
-  "휴머노이드": {
-   "why": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요.",
-   "topic": "휴머노이드 로봇 안전가이드",
+  "술": {
+   "why": "술 좀 그만 마시란 말에 격분해 아내를 흉기로 살해했대요.",
+   "topic": "술 마시고 아내 살해한 60대",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "사회",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "humanoid robot factory"
+    "q": "police station investigation"
    },
-   "img": "https://wimg.mk.co.kr/news/cms/202612/29/news-p.v1.20260922.15869971d58d420eabe995d0bde2bbb3_P1.jpg",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1225048",
-   "story": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요. 고용노동부와 산업통상부가 안전 가이드를 마련해 배포했다고 밝혔어요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135282546.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Society/article/all/20261229/135282526/1",
+   "story": "60대 남성이 생일 축하 자리에서 술을 그만 마시라는 아내를 흉기로 찔러 살해했어요. 가족들과 술을 마시던 중 아내의 말에 격분해 범행을 저질렀대요. 경찰은 도주 우려가 있다며 남성에 대한 구속영장을 발부했어요.",
    "sd": "2026-12-29",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk8Y3zpszRbJAc2MBC30bAtO4PSGCt1xV3ZqinheY68EJPlXlD36GmfuKP3iY"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3151/5829972182_80f0d7e794_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5ffca755-3a7a-432b-88b1-a9c4cea83853/thumb/?format=json",
+    "by": "Chris Yarzab",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/10957255@N08/5829972182"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmB11Z2pAB7iGNbyuK-5XQbrqskSxbi5ZyRB1ML9X_HCb37PfmybrcEkwVqpo"
   }
  },
  "recent": [
@@ -26564,25 +26703,25 @@
    "kw": "기술",
    "news": [
     {
-     "t": "도레이첨단소재, 한국고분자학회와 '산학협동기술교류회' 개최",
-     "u": "https://www.etnews.com/20261228000284",
+     "t": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229038400003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZf8DyWUf1Huxefn79s4m7Ga9Gr3d6UAeAV02vgN6LYvt0Xot78osfstvJMB4"
+    },
+    {
+     "t": "경제계 “수출 1조달러 안주 안 돼, AI·제도 혁신으로 재도약”...주요 단체 신년사",
+     "u": "https://www.etnews.com/20261229000305",
      "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2pKM5STGm4l1lwAnN1btq__sOVGTgXXiVhjwmb4xkpqpkB9f-yxwrG8Cg9A"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQABc67Qkpv9lSoOv7clGNjJVL7koIQBz1bQYTMelx2AXODczJChVSGZXAwWY"
     },
     {
-     "t": "도레이첨단소재, 대학 연구진과 친환경·반도체 소재 협력 강화",
-     "u": "https://www.g-enews.com/article/Economy/2026/12/202612281549134440b90aa72290_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNNcMbmlBWG8LCib39AriRBaexD1hSIOHjBY98bVD1sEucmiseJP9x3tvXZRc"
-    },
-    {
-     "t": "도레이첨단소재, 고분자학회와 '기술교류회' 개최",
-     "u": "https://zdnet.co.kr/view/?no=20261228145726",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTItBsK3bFtl84gUNbSysBgil96Xk7Tfwk4Co4mX2z3eOPKAf6PtCmvou-iBec"
+     "t": "재계 \"2027년은 AI 시대‥신산업 뛰어들 수 있게 규제 정비해야\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10003867_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOJLI0zevASx6JT3Ev3Zg0gPFNJNaBm-55pXNKYeodfsXxDCAjpIwqrmDWIQU"
     }
    ],
-   "at": "2026-12-28 16:16",
+   "at": "2026-12-29 17:01",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29750,7 +29889,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNsm1pPwRSEkpt6iAAVM4e5p47PCVWeunD2519tSredVs3GMLbPYVANFLfR6o"
     }
    ],
-   "at": "2026-12-29 16:47",
+   "at": "2026-12-29 17:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29830,7 +29969,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvcA5w40nFztQeL-fLwI_3jw35Sw6ZCxk5bDAy8xECUsg_8wThk_KRv0qvI28"
     }
    ],
-   "at": "2026-12-29 16:47",
+   "at": "2026-12-29 17:01",
    "sec": "사회",
    "sec2": []
   },
@@ -29856,7 +29995,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_LaJ726KFDssk8e7K7tesbo1zWtG-sGb-wYM8S4l9K5v9ZMFdK-Dvf4i2BMA"
     }
    ],
-   "at": "2026-12-29 16:47",
+   "at": "2026-12-29 17:01",
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -29884,7 +30023,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNXLt9Kw6THBs9Ut8PMHr5K2Fep-1zBQBT7JR-3nthMbuRH-gGKYolgFwlE_8"
     }
    ],
-   "at": "2026-12-29 16:47",
+   "at": "2026-12-29 17:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29912,7 +30051,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS477O6E4gOMVNnaKAQAWa1Vy5hzkhRzbT2FAtEhIbEvPE2vqSC_qKrQTPmD2o"
     }
    ],
-   "at": "2026-12-29 16:47",
+   "at": "2026-12-29 17:01",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -29940,23 +30079,219 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5NSpBqn0yC72bBmrxKQYNUtV7KDPcSknrM0V88jX1YRdiZ8-SBF8PdRuvMoI"
     }
    ],
-   "at": "2026-12-29 16:47",
+   "at": "2026-12-29 17:01",
    "sec": "IT",
    "sec2": [
     "생활"
    ]
+  },
+  {
+   "kw": "노화",
+   "news": [
+    {
+     "t": "살 빼는 약이 노화까지 늦춘다?…생쥐 수명 12% 늘어",
+     "u": "https://www.mk.co.kr/news/society/12245068",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV2drFBWZHwW8dafwNuYxpWAhMtQm6_EE7zU7oWjnU504KPlJKw6_NBye6co0"
+    },
+    {
+     "t": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
+     "u": "https://www.hankyung.com/article/202612297169H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx-S5jL58bj1KG2PEhQL2VUElDVp6Cv2qqOhzJJrVUWl206jQD0m78z9BYYlc"
+    },
+    {
+     "t": "같은 값이면 마운자로가 위고비보다 효과 커…합병증 예방도 앞서",
+     "u": "https://ichannela.com/news/detail/000000566567.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPjsqlEr9dFqIlaNJzYmikXe3FpeKvg8zRGTO_gkSOjIiqrTjpf_7vvx2IzGA"
+    }
+   ],
+   "at": "2026-12-29 17:01",
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "김병주",
+   "news": [
+    {
+     "t": "[속보] ‘홈플러스 사태’ MBK 부회장 등 기소…김병주는 불기소",
+     "u": "https://news.jtbc.co.kr/article/NB12335297",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNpTZgMA4GH5zNadLhUboSin5aR9WXv7JcYcbbkLQdk0ZYmM2exHn0dxmibdI"
+    },
+    {
+     "t": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003907_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTScLECC5CIWwH7ddT3zRoNlOEFANTffWyKjvjsJBUOveB0Mrn9jqcQPpZedMA"
+    },
+    {
+     "t": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229132300030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs1zWPs8ieHkUYIQK4RIuB3rNOXG-gS2oNUoMex6bokl_FVloKcbJoc4FMLrE"
+    }
+   ],
+   "at": "2026-12-29 17:01",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "금은방",
+   "news": [
+    {
+     "t": "종로 금은방서 1억원어치 훔치고 흉기위협 50대 구속 송치",
+     "u": "https://www.yna.co.kr/view/AKR20261229088400004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVR3wHOsx5KhXPKWUQdq7lEiFtdb2iCEhlFMGXoWe11gYsmxAfiUjC6qxuzhI"
+    },
+    {
+     "t": "종로 금은방서 1억 원어치 귀금속 훔친 50대 남성 구속 송치",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750704",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXH2uh0oxVAPdnBYUDPGivuwACjE5G__ZkMrzaus8pweq0CsHLi9CDu34I21c"
+    },
+    {
+     "t": "금은방서 귀금속 훔치고 제지하는 행인 위협…50대 송치",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927440",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3561DJd3qfNMUcrS6vDcH-TsBt-2UQjJszOnJDwZoYP6ciPgXwgbVxOyVgOg"
+    }
+   ],
+   "at": "2026-12-29 17:01",
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-29 16:47",
+ "updated": "2026-12-29 17:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "주가조작",
+   "kw": "노화",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "살 빼는 약이 노화까지 늦춘다?…생쥐 수명 12% 늘어",
+     "u": "https://www.mk.co.kr/news/society/12245068",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV2drFBWZHwW8dafwNuYxpWAhMtQm6_EE7zU7oWjnU504KPlJKw6_NBye6co0"
+    },
+    {
+     "t": "\"같은 비용이면 이 비만약 쓰세요\"…전문가 연구결과 봤더니",
+     "u": "https://www.hankyung.com/article/202612297169H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx-S5jL58bj1KG2PEhQL2VUElDVp6Cv2qqOhzJJrVUWl206jQD0m78z9BYYlc"
+    },
+    {
+     "t": "같은 값이면 마운자로가 위고비보다 효과 커…합병증 예방도 앞서",
+     "u": "https://ichannela.com/news/detail/000000566567.do",
+     "s": "채널A",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPjsqlEr9dFqIlaNJzYmikXe3FpeKvg8zRGTO_gkSOjIiqrTjpf_7vvx2IzGA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "김병주",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[속보] ‘홈플러스 사태’ MBK 부회장 등 기소…김병주는 불기소",
+     "u": "https://news.jtbc.co.kr/article/NB12335297",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNpTZgMA4GH5zNadLhUboSin5aR9WXv7JcYcbbkLQdk0ZYmM2exHn0dxmibdI"
+    },
+    {
+     "t": "공소청, '홈플러스 사태' MBK 김병주 불기소‥부회장 등 불구속 기소",
+     "u": "https://imnews.imbc.com/news/2026/society/article/10003907_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTScLECC5CIWwH7ddT3zRoNlOEFANTffWyKjvjsJBUOveB0Mrn9jqcQPpZedMA"
+    },
+    {
+     "t": "홈플러스, 공소청 기소에 \"사법절차서 사실관계 밝힐 것\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229132300030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRs1zWPs8ieHkUYIQK4RIuB3rNOXG-gS2oNUoMex6bokl_FVloKcbJoc4FMLrE"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "기술",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[신년사] 윤진식 무협회장 \"통상환경 변화…해외진출 전략 발전시켜야\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229038400003",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZf8DyWUf1Huxefn79s4m7Ga9Gr3d6UAeAV02vgN6LYvt0Xot78osfstvJMB4"
+    },
+    {
+     "t": "경제계 “수출 1조달러 안주 안 돼, AI·제도 혁신으로 재도약”...주요 단체 신년사",
+     "u": "https://www.etnews.com/20261229000305",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQABc67Qkpv9lSoOv7clGNjJVL7koIQBz1bQYTMelx2AXODczJChVSGZXAwWY"
+    },
+    {
+     "t": "재계 \"2027년은 AI 시대‥신산업 뛰어들 수 있게 규제 정비해야\"",
+     "u": "https://imnews.imbc.com/news/2026/econo/article/10003867_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOJLI0zevASx6JT3Ev3Zg0gPFNJNaBm-55pXNKYeodfsXxDCAjpIwqrmDWIQU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "금은방",
    "traffic": "100+",
+   "news": [
+    {
+     "t": "종로 금은방서 1억원어치 훔치고 흉기위협 50대 구속 송치",
+     "u": "https://www.yna.co.kr/view/AKR20261229088400004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVR3wHOsx5KhXPKWUQdq7lEiFtdb2iCEhlFMGXoWe11gYsmxAfiUjC6qxuzhI"
+    },
+    {
+     "t": "종로 금은방서 1억 원어치 귀금속 훔친 50대 남성 구속 송치",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750704",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXH2uh0oxVAPdnBYUDPGivuwACjE5G__ZkMrzaus8pweq0CsHLi9CDu34I21c"
+    },
+    {
+     "t": "금은방서 귀금속 훔치고 제지하는 행인 위협…50대 송치",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927440",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3561DJd3qfNMUcrS6vDcH-TsBt-2UQjJszOnJDwZoYP6ciPgXwgbVxOyVgOg"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "주가조작",
+   "traffic": "200+",
    "news": [
     {
      "t": "유명 주식투자 강사, 8년간 주가조작으로 94억 챙겨‥3명 기소",
@@ -29977,8 +30312,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNXLt9Kw6THBs9Ut8PMHr5K2Fep-1zBQBT7JR-3nthMbuRH-gGKYolgFwlE_8"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30007,8 +30342,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS477O6E4gOMVNnaKAQAWa1Vy5hzkhRzbT2FAtEhIbEvPE2vqSC_qKrQTPmD2o"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "IT",
    "sec2": [
     "사회"
@@ -30037,8 +30372,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5NSpBqn0yC72bBmrxKQYNUtV7KDPcSknrM0V88jX1YRdiZ8-SBF8PdRuvMoI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "IT",
    "sec2": [
     "생활"
@@ -30068,7 +30403,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "사회",
    "sec2": []
   },
@@ -30096,7 +30431,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -30126,122 +30461,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "가덕도신공항",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "정부, ‘가덕도신공항~태화강 광역철도’ 건설 공식화",
-     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.99099009429",
-     "s": "국제신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7FQdmRaP3GYK4pAZRG6XzZOWsVnvMBL4mHnKPBpINmOzRk0scu4t-ILiiSBw"
-    },
-    {
-     "t": "광주시, GTX-D·경기광주역 환승주차장 국가계획 반영",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298394",
-     "s": "OhmyNews",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQx8kpw00nlI2LRTMCqDDiJH7wqi2ovOzr9do82Vr7FqlDd2tm0TONDSEf_lK0"
-    },
-    {
-     "t": "'김포에 2호선, 남양주에 6호선'…230조 규모 철도망 대개편",
-     "u": "https://www.hankyung.com/article/202612298324i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3JS-AQW2HVWS-GaJwTdHZXr95rpBHo7_PU5Lkhj0wucWSr0_dT9fTeISDrJI"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "엔화",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "245조 쏟아붓고도 엔저 못 막았다…美 쿠바 공격에 日 '비상'",
-     "u": "https://www.hankyung.com/article/202612297741i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQu24aepTOkhvLrMvWXBe8H9m2MAB719hKbWNzf3uspxBNCDt3k-8Bsv_xM8hs"
-    },
-    {
-     "t": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-     "u": "https://www.yna.co.kr/view/AKR20261229087700073",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ02rx1uO4ikmVWDxEL5HcTPijUixXzADHg4Ri6IJ9IHswYUh-5RA6cx8KKd0c"
-    },
-    {
-     "t": "달러 21개월 만의 최고 수준…엔화 162엔대 추락에 일본 외환시장 긴장",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=856015",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjq4khj7borIRlu43VEUepb5roLSFSxzWlq_F3Kgvvkv1WF_Ol_QWkzzrLqHg"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "임창정",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "화천군, 전국 기관·단체와 교류 확대…생활인구 500만명 목표",
-     "u": "https://www.yna.co.kr/view/AKR20261229081400062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmJ3tbinJsrlD4_i53b2H5YrHFOyQtM19z6dBU6Quw14SxUx8T2Si8xP7y1ZA"
-    },
-    {
-     "t": "화천산천어축제 개막 앞두고 겨울밤 수놓은 화려한 선등거리",
-     "u": "https://www.chosun.com/national/regional/2026/12/29/XWBOOFOG6VB77EH6KGP7RPVCLQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAkLcIHtczTqj1F_GocrfYXIwb1taqzZ9P3HJ63AWzNk73JVuGlZbFl4jec5Q"
-    },
-    {
-     "t": "임창정, 음악부터 예능·공연까지 2026년 빛낸 원조 멀티테이너",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3461486",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxhNDwJXcTw1xQzEA2m1IuS236Zo7YUJ2wR3WbgnElfd4e2XSZtpQiKt49H9s"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "사랑이 온다",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "‘사랑이 온다’ 배정남, 박유나·미람 삼각 로맨스 본격화",
-     "u": "https://www.newsinside.kr/news/articleView.html?idxno=5082082",
-     "s": "뉴스인사이드",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPtrW5gh8QRbUWTUOdXy11PtgwkVuLbJc_UNA69qIVd6t52rXW41JsObMu1YM"
-    },
-    {
-     "t": "‘사랑이 온다’ 박유나, ♥배정남에 직진 고백…강애심 앞 무릎 꿇고 “흥식 아저씨 좋아해”",
-     "u": "https://sports.khan.co.kr/article/202612272237003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShMMyxyUk1k5YpGftfs4VpHZ0FcS2fiTfWuUkXS-okeMyMA0nWvf2AUU_aw-s"
-    },
-    {
-     "t": "[사랑이 온다] “제가 아저씨를 좋아합니다” 박유나 폭탄 고백에 폭발한 강애심 “썩 나가!”",
-     "u": "https://kstar.kbs.co.kr/list_view.html?idx=417718",
-     "s": "KBS연예",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMWUF5GKr4Ak9R37J2SIrqLONYkG8ZqLF0vCAR-ioXuUc19O_JvKzgewWw1aU"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "연예",
    "sec2": []
   }
  ]
