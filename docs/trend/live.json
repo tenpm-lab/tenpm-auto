@@ -1213,7 +1213,7 @@
   {
    "kw": "성빈",
    "first": "10:32",
-   "last": "11:05",
+   "last": "11:17",
    "best": 1,
    "news": [
     {
@@ -1241,7 +1241,7 @@
   {
    "kw": "돔 경기장",
    "first": "10:32",
-   "last": "11:05",
+   "last": "11:17",
    "best": 2,
    "news": [
     {
@@ -1269,7 +1269,7 @@
   {
    "kw": "서울시교육청",
    "first": "11:05",
-   "last": "11:05",
+   "last": "11:17",
    "best": 1,
    "news": [
     {
@@ -1327,8 +1327,8 @@
   {
    "kw": "재산세",
    "first": "11:05",
-   "last": "11:05",
-   "best": 3,
+   "last": "11:17",
+   "best": 2,
    "news": [
     {
      "t": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
@@ -1355,8 +1355,8 @@
   {
    "kw": "방학",
    "first": "11:05",
-   "last": "11:05",
-   "best": 4,
+   "last": "11:17",
+   "best": 3,
    "news": [
     {
      "t": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
@@ -1378,13 +1378,15 @@
     }
    ],
    "sec": "사회",
-   "sec2": []
+   "sec2": [
+    "생활"
+   ]
   },
   {
    "kw": "송가인",
    "first": "11:05",
-   "last": "11:05",
-   "best": 5,
+   "last": "11:17",
+   "best": 4,
    "news": [
     {
      "t": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
@@ -1411,8 +1413,8 @@
   {
    "kw": "cj제일제당",
    "first": "11:05",
-   "last": "11:05",
-   "best": 6,
+   "last": "11:17",
+   "best": 5,
    "news": [
     {
      "t": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
@@ -1427,20 +1429,22 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1YtmT3j8gkbsYWhzPL8G-XqSmzJ5r-z-_dpVe68RRaTkb9ErhhstL-_lOcVk"
     },
     {
-     "t": "CJ제일제당, '흑백요리사3'도 함께...식재료 140여종 지원",
-     "u": "https://zdnet.co.kr/view/?no=20261228104144",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsbHYqTEnctm4Fudqbm03i7wZK-Zq1UeobZ51h8Mkq-z7j6h1eHjiuGKE1EdY"
+     "t": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927215",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
     }
    ],
-   "sec": "사회",
-   "sec2": []
+   "sec": "연예",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "고향사랑기부",
    "first": "11:05",
-   "last": "11:05",
-   "best": 7,
+   "last": "11:17",
+   "best": 6,
    "news": [
     {
      "t": "올해가 가기 전에 꼭 챙겨야 할 세제 혜택",
@@ -1468,35 +1472,6 @@
   }
  ],
  "why": {
-  "포스코": {
-   "why": "포스코가 중소기업과 상생 강화를 위해 8년간 협력기금 140억원을 출연했대요.",
-   "topic": "포스코 중소기업 상생 기금 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "steel manufacturing plant"
-   },
-   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223159500053_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223159500053",
-   "story": "포스코가 중소기업과 상생 강화를 위해 8년간 협력기금 140억원을 출연했대요. 포스코는 2019년부터 올해까지 중소기업 상생협력기금을 지원해 왔어요. 앞으로 중소기업 스마트화와 AI 전환 등을 도울 예정이래요.",
-   "sd": "2026-12-24",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/6858583426_2e3d8e493a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/878b6887-a64f-442a-8756-e1e7b996f1d1/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/6858583426"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPacSHZ9_z-t2g18SvVh8NrELLIl1silIlsd3AyRSfb318Xs4Pr1YHYq5ERyg"
-  },
   "산타": {
    "why": "학부모 10명 중 7명이 산타클로스의 비밀을 알게 되는 시기가 초등학교 3학년이라고 답했대요.",
    "topic": "초등학생 산타 존재 여부",
@@ -18813,23 +18788,8 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwDngIr28HGw2I0d9Bgzv9FE14rBw0gN0bBfWaTWoCpLNuushK0F3CLFEOJCc"
   },
-  "방학": {
-   "why": "대구남부교육청, 겨울방학중 동네틈새안전망 운영",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "겨울방학중",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/28/RPR20261228004400353_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/RPR20261228004400353"
-  },
-  "cj제일제당": {
-   "why": "CJ제일제당, 흑백요리사3도 함께",
+  "추미애": {
+   "why": "추미애, 전국체전 5연패 일군 경기체육인 격려",
    "tag": "",
    "by": "기사",
    "g": 1,
@@ -18837,11 +18797,115 @@
    "topic": "",
    "n": 1,
    "iqt": 1,
-   "ai": 1,
+   "ai": 2,
    "imgt": 1,
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223145000061_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261223145000061"
+  },
+  "cj제일제당": {
+   "why": "한샘이 흑백요리사 시즌3 공식 파트너사로 2년 연속 참여한대요.",
+   "topic": "흑백요리사 시즌3 파트너사 참여",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cooking competition show"
+   },
    "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228039100030_01_i_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228039100030"
+   "imgu": "https://www.yna.co.kr/view/AKR20261228039100030",
+   "story": "CJ제일제당이 넷플릭스 예능 흑백요리사 시즌3의 파트너사로 참여해요. 지난 시즌 협업으로 520억의 매출을 기록한 바 있어요. 이번 시즌에는 협업 제품과 식재료를 더 확대할 예정이래요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4018/4456538609_4c823ca70f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/4008c899-f310-4ac1-8439-2363f9e7934b/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4456538609"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw"
+  },
+  "재산세": {
+   "why": "군 점유 사유지 재산세 2800만원 규모 감면",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "사유지 재산세",
+   "n": 2,
+   "ai": 2,
+   "iqt": 1,
+   "imgt": 1,
+   "img": "https://img9.yna.co.kr/photo/cms/2024/12/14/11/PCM20241214000111060_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261228058300060"
+  },
+  "송가인": {
+   "why": "진진경과 알고보니혼수상태가 명곡 서울의 달을 리메이크해 발매했대요.",
+   "topic": "송가인 서울의 달 리메이크",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "music recording studio"
+   },
+   "img": "https://img.newspim.com/news/2026/12/29/2612290823317110_399_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261229000057",
+   "story": "가수 진진경이 송가인의 대표곡 서울의 달을 리메이크해요. 작곡가 듀오 알고보니혼수상태와 함께 작업했어요. 음원은 내년 1월 1일 정오에 발매돼요.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Music_Record_Studio_in_the_City_of_Maiduguri_Nigeria_%282%29.jpg",
+    "s": "https://api.openverse.org/v1/images/06dfefc4-6094-4356-a2b7-9c6b0fbca6f5/thumb/?format=json",
+    "by": "Majalam",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=146687934"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA"
+  },
+  "성빈": {
+   "why": "성동일의 딸 성빈이 무용 전공으로 4개 대학에 합격했대요.",
+   "topic": "성동일 딸 성빈 대학 합격",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university acceptance letter"
+   },
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/28/rcv.NEWSIS.NEWSIS.20261228.NISI20261228_0002333674_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20131738",
+   "story": "배우 성동일의 딸 성빈이 2027학년도 대학입시에서 무용 전공으로 4개 대학에 합격했어요. 성빈이 다니는 무용학원이 공식 계정을 통해 성균관대, 용인대, 중앙대, 동덕여대 합격 소식을 전해 화제예요. 일반고에서 예고로 편입해 노력한 끝에 명문대 합격증을 싹쓸이했답니다.",
+   "sd": "2026-12-29",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3906/15037473547_2056780a26_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f3acae1d-350e-4b4a-8de2-b1da4c9af916/thumb/?format=json",
+    "by": "Shook Photos",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24724221@N07/15037473547"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300"
   },
   "서울시교육청": {
    "why": "학생들에게 유용한 3,747곳의 교육시설 정보를 담은 지도를 공개했대요.",
@@ -18901,49 +18965,36 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSh67Id-X838U1NK7QXNxm9JCntIXi_3uW-TJ294v-yQEeUW3e-0mSRgkCMRzY"
   },
-  "추미애": {
-   "why": "추미애, 전국체전 5연패 일군 경기체육인 격려",
+  "방학": {
+   "why": "평택시가 초등 돌봄 공백 해소를 위해 틈새돌봄 사업을 확대했대요.",
+   "topic": "평택시 초등 돌봄 공백 해소",
    "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223145000061_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223145000061"
-  },
-  "성빈": {
-   "why": "성동일의 딸 성빈이 무용 전공으로 4개 대학에 합격했대요.",
-   "topic": "성동일 딸 성빈 대학 합격",
-   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "university acceptance letter"
+    "q": "elementary school classroom"
    },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/28/rcv.NEWSIS.NEWSIS.20261228.NISI20261228_0002333674_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20131738",
-   "story": "배우 성동일의 딸 성빈이 2027학년도 대학입시에서 무용 전공으로 4개 대학에 합격했어요. 성빈이 다니는 무용학원이 공식 계정을 통해 성균관대, 용인대, 중앙대, 동덕여대 합격 소식을 전해 화제예요. 일반고에서 예고로 편입해 노력한 끝에 명문대 합격증을 싹쓸이했답니다.",
+   "img": "https://img6.yna.co.kr/etc/inner/PR/2026/12/28/RPR20261228004400353_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/RPR20261228004400353",
+   "story": "평택시가 초등 돌봄 공백 해소를 위해 틈새돌봄 사업을 확대했어요. 지역 중심의 돌봄서비스 활성화를 위해 관계기관 회의를 개최했대요. 앞으로 겨울방학 기간 돌봄서비스가 어떻게 확대될지 주목돼요.",
    "sd": "2026-12-29",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3906/15037473547_2056780a26_b.jpg",
-    "s": "https://api.openverse.org/v1/images/f3acae1d-350e-4b4a-8de2-b1da4c9af916/thumb/?format=json",
-    "by": "Shook Photos",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24724221@N07/15037473547"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Rittenhouse_Elementary_School_classroom.jpg",
+    "s": "https://api.openverse.org/v1/images/9940b5bf-eb00-49b1-a90e-a0e191da90c8/thumb/?format=json",
+    "by": "Gagegs",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=25771176"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS0Pwyv0NwViqVG-KG_46s0ZsmuIXjcA2SUFFix6htwzBrvNMIB9o1JIf9f300"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c"
   },
   "고향사랑기부": {
    "why": "고향사랑기부제 연말정산 마감이 12월 31일 밤 11시 30분까지 임박했대요.",
@@ -18975,50 +19026,6 @@
     "src": "https://www.flickr.com/photos/53941041@N00/4539301856"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDXLeL9SMgSuCV2funfaROd9MsDqR5uimoVHB0qdUy2j6bRKeNhbJntCvBWtw"
-  },
-  "송가인": {
-   "why": "진진경과 알고보니혼수상태가 명곡 서울의 달을 리메이크해 발매했대요.",
-   "topic": "송가인 서울의 달 리메이크",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "music recording studio"
-   },
-   "img": "https://img.newspim.com/news/2026/12/29/2612290823317110_399_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20261229000057",
-   "story": "가수 진진경이 송가인의 대표곡 서울의 달을 리메이크해요. 작곡가 듀오 알고보니혼수상태와 함께 작업했어요. 음원은 내년 1월 1일 정오에 발매돼요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Music_Record_Studio_in_the_City_of_Maiduguri_Nigeria_%282%29.jpg",
-    "s": "https://api.openverse.org/v1/images/06dfefc4-6094-4356-a2b7-9c6b0fbca6f5/thumb/?format=json",
-    "by": "Majalam",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=146687934"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtW8naUMoTYD8IYR-orh8O3D7Hrc2QwIC8O2yBW-QaNQ5CCriwZUKCrqkogOA"
-  },
-  "재산세": {
-   "why": "군 점유 사유지 재산세 2800만원 규모 감면",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "사유지 재산세",
-   "n": 1,
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img9.yna.co.kr/photo/cms/2024/12/14/11/PCM20241214000111060_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228058300060"
   }
  },
  "recent": [
@@ -28349,7 +28356,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTxdu17NvShto23UknryEI3si_bDGtcHF9IhUZ0dCHgCzJUXl9V33PcsCroXqM"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "연예",
    "sec2": []
   },
@@ -28375,7 +28382,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgUnC9YAs3Oe7TOLRJ4W9xeKK3haIY615WD0TcYIAdNZ0uUerT2h-b6ho8vQc"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "사회",
    "sec2": []
   },
@@ -28401,7 +28408,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "사회",
    "sec2": []
   },
@@ -28455,7 +28462,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBCEfQ5L-s96UQW29TlBTC29gr-jce84p8QvsxMxbsYus5Q8yZiZ83D1oDu3w"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "경제",
    "sec2": []
   },
@@ -28481,9 +28488,11 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS31-CkG3HcHBJSD_G87f6Dn1yq9x5cH3l0w9OeWUa1yfNYgDytiY3muTPK7g"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "사회",
-   "sec2": []
+   "sec2": [
+    "생활"
+   ]
   },
   {
    "kw": "송가인",
@@ -28507,7 +28516,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW3B3SbOet_vuE0WqxHUcAFGVLUUz7sYgfRiGp-2OO9mpvKnuTfilG5BVfjeo"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "연예",
    "sec2": []
   },
@@ -28527,15 +28536,17 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1YtmT3j8gkbsYWhzPL8G-XqSmzJ5r-z-_dpVe68RRaTkb9ErhhstL-_lOcVk"
     },
     {
-     "t": "CJ제일제당, '흑백요리사3'도 함께...식재료 140여종 지원",
-     "u": "https://zdnet.co.kr/view/?no=20261228104144",
-     "s": "지디넷코리아",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsbHYqTEnctm4Fudqbm03i7wZK-Zq1UeobZ51h8Mkq-z7j6h1eHjiuGKE1EdY"
+     "t": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927215",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
     }
    ],
-   "at": "2026-12-29 11:05",
-   "sec": "사회",
-   "sec2": []
+   "at": "2026-12-29 11:17",
+   "sec": "연예",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "고향사랑기부",
@@ -28559,7 +28570,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
     }
    ],
-   "at": "2026-12-29 11:05",
+   "at": "2026-12-29 11:17",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28567,7 +28578,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-29 11:05",
+ "updated": "2026-12-29 11:17",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28596,10 +28607,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "방학",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
+     "u": "https://www.yna.co.kr/view/RPR20261228004400353",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4p7_6-CldJKN-ejpqEjTfLLz6JRQXVWUr0r-SocByqbGN1i9_O8jf_jrq03c"
+    },
+    {
+     "t": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
+     "u": "https://www.newspim.com/news/view/20261228000678",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS97qeva0LWNrbFb46BY-Ef9aM-oIr9irwFtO0UBPh-WxnrR9ARKEsHdC9x9ww"
+    },
+    {
+     "t": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
+     "u": "https://www.newsis.com/view/NISX20261228_0003925660",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS31-CkG3HcHBJSD_G87f6Dn1yq9x5cH3l0w9OeWUa1yfNYgDytiY3muTPK7g"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "생활"
+   ]
   },
   {
    "kw": "송가인",
@@ -28624,10 +28665,40 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRW3B3SbOet_vuE0WqxHUcAFGVLUUz7sYgfRiGp-2OO9mpvKnuTfilG5BVfjeo"
     }
    ],
+   "mark": "down",
+   "d": -2,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "cj제일제당",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
+     "u": "https://www.yna.co.kr/view/AKR20261228039100030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw"
+    },
+    {
+     "t": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1YtmT3j8gkbsYWhzPL8G-XqSmzJ5r-z-_dpVe68RRaTkb9ErhhstL-_lOcVk"
+    },
+    {
+     "t": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
+     "u": "https://www.newsis.com/view/NISX20261229_0003927215",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
+    }
+   ],
    "mark": "new",
    "d": 0,
    "sec": "연예",
-   "sec2": []
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "고향사랑기부",
@@ -28652,8 +28723,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgwLBM8Pnn_b-YDi94GSIt_VWF-pgVFcXfMKw0WhAbEl8z2NcnBo-SnmGXJ2s"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -28661,7 +28732,7 @@
   },
   {
    "kw": "성빈",
-   "traffic": "2000+",
+   "traffic": "5000+",
    "news": [
     {
      "t": "성동일, 자식 농사 진짜 ‘대박’났다…딸 성빈, 명문대 합격증 ‘싹쓸이’",
@@ -28683,7 +28754,7 @@
     }
    ],
    "mark": "down",
-   "d": -7,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -28711,7 +28782,7 @@
     }
    ],
    "mark": "down",
-   "d": -7,
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
@@ -28739,7 +28810,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -4,
    "sec": "사회",
    "sec2": []
   },
@@ -28791,60 +28862,6 @@
      "u": "https://stock.mk.co.kr/news/view/1224489",
      "s": "매일경제 마켓",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRinLeIqexZuNgl33CYqi5suINtHOPwXdf164FTc8RqcbWrSgU15Fi9Gw93nxI"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "사회"
-  },
-  {
-   "kw": "투수",
-   "traffic": "",
-   "news": [
-    {
-     "t": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749662",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4NZLYx7tQS4ZY-I9FglDfwGfSdMZOOsUuEkYfWq1EhRKg2BPcsjGdyjDeFGo"
-    },
-    {
-     "t": "ML 57승이고, 직장 폐쇄고 뭐고, 무조건 제일 기대된다...'선남 매직' 또 터지나",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/28/MU2DOMTEGZRGKMBVGBQTGM3EMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlRJzqW098rYIgjsN99tTgDv9utvyftMFnWNs5PZjAC_jKLGeFDV69cFzBZaU"
-    },
-    {
-     "t": "‘ERA 7.81’ NC 새 외인의 기막힌 야구 인생…WS 우승 반지 예약, 하지만 빅리그 생존은 불투명",
-     "u": "https://www.koreadaily.com/article/20261228151055901",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNpqDpCNjUi8n9FNM7_4S9mndTH-ZjTcreTINRmUjztVC6TO0Gf3MhQffuu3w"
-    }
-   ],
-   "mark": "down",
-   "d": 0,
-   "sec": "스포츠"
-  },
-  {
-   "kw": "수원시",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[수원 특집] 철길부터 공원까지…수원시, 시민의 일상을 바꾸다",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340352",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQ4uWgv4iEvwrRVe_t9cbzv8cHMH2EMjBwo1shNcNlFNyAcIcbfYcMncgJm68"
-    },
-    {
-     "t": "수원시민 편의 체감도 극대화⋯교통망·녹지 확대",
-     "u": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045487",
-     "s": "기호일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuwniiV9kdvX10Cj7uNrS6Dzb14bc0zrZh-mnhQzPa5DZsfFscou6SY2xkQIE"
-    },
-    {
-     "t": "수원특례시, 재개발·재건축 정비사업 후보지 추진 주체와 정책간담회 열어",
-     "u": "https://www.dtoday.co.kr/news/articleView.html?idxno=813474",
-     "s": "일간투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNg6hq3IvCQ-qUbcQY6mt740a4KTI7xxOmjHamhobweQeQd55MjjHd4S0iFV4"
     }
    ],
    "mark": "down",
