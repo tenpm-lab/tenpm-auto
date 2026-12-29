@@ -239,40 +239,56 @@ def video_steps(vid, ing, mdl=None):
         except Exception:
             why = ""
         print("  영상 보기 실패", e.code, why)
-        return False if e.code == 429 else ("retry" if e.code in (500, 503) else None)
+        return False if e.code in (404, 429) else ("retry" if e.code in (500, 503) else None)   # False = 이 모델은 오늘 못 씀
     except Exception as e:
         print("  영상 보기 실패", type(e).__name__)
         return None
 
 
 def fill_steps():
-    """순서가 빈 레시피 중 점수 높은 것부터, 하루 VIDEO_MAX 개까지 영상으로 채움."""
+    """순서·분량이 빈 레시피를 영상으로 채움. 요리마다 조회수 상위 3개(화면에 먼저 보이는 것)부터, 그다음 조회수 순.
+    12/29 사장님 "조회수 높은 애들을 위로... 채워지지 않은 레시피를 영상을 읽어보고 채운다던지"."""
     rows = []
     for p in DATA.glob("*.json"):
         d = json.loads(p.read_text(encoding="utf-8"))
-        for r in d["recipes"]:
+        for i, r in enumerate(sorted(d["recipes"], key=lambda x: -(x.get("views") or 0))):
             if not r.get("vt") and (not r.get("steps") or any(not x.get("q") for x in r["ing"])):
-                rows.append((r["score"], p, r["id"]))
-    rows.sort(key=lambda x: -x[0])
+                rows.append((i >= 3, -(r.get("views") or 0), p, r["id"]))
+    rows.sort(key=lambda x: (x[0], x[1]))
+    print(f"영상으로 채울 것 {len(rows)}개 (그중 상위 3개에 드는 것 {sum(1 for x in rows if not x[0])}개)")
     done = tried = busy = 0
     t0 = time.time()
-    alt = [m for m in _alts() if m != model()][:1]   # 503(구글 쪽 붐빔)일 때 바꿔 쓸 다른 모델 1개
-    for _, p, vid in rows[:VIDEO_MAX]:
+    # 모델마다 무료 한도가 따로라, 하나가 다 차면 다음 flash-lite 로 (12/29 시험에서 3.5 한도가 차도 3.1 은 됨)
+    models = [model()] + [m for m in _alts() if m != model() and "flash-lite" in m]
+    for _, _, p, vid in rows[:VIDEO_MAX]:
+        if not models:
+            print("제미나이 영상 하루 한도 다 씀 → 내일 이어서")
+            break
         if time.time() - t0 > VIDEO_MIN * 60:
             print(f"영상 보기 {VIDEO_MIN}분 다 씀 → 내일 이어서")
             break
         d = json.loads(p.read_text(encoding="utf-8"))
         r = next(x for x in d["recipes"] if x["id"] == vid)
-        st = None
-        for k, mdl in enumerate([None, None, None] + alt):   # 붐비면 20·40초 쉬고 다시, 그래도 안 되면 다른 모델
+        st, waits, limit = None, 0, 0
+        while models:
+            mdl = models[1] if waits == 3 and len(models) > 1 else models[0]   # 계속 붐비면 다른 모델로 한 번
             st = video_steps(vid, r["ing"], mdl)
-            if st != "retry":
+            if st == "retry" and waits < 3:
+                busy += 1
+                waits += 1
+                time.sleep(20 * waits)
+            elif st is False:
+                limit += 1
+                if limit == 1:
+                    time.sleep(65)   # 1분당 한도일 수 있어 한 번 쉬고 다시
+                else:
+                    print(f"  {mdl} 오늘 한도 끝 → 다음 모델")
+                    models.remove(mdl)
+                    limit = 0
+            else:
                 break
-            busy += 1
-            time.sleep(20 * (k + 1))
         if st is False:
-            print("제미나이 영상 하루 한도 다 씀 → 내일 이어서")
-            break
+            continue
         tried += 1
         if st == "retry":   # 끝까지 붐빔 → 표시 안 하고 다음에 다시
             continue
