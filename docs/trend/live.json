@@ -979,7 +979,7 @@
   {
    "kw": "원혜영",
    "first": "08:17",
-   "last": "08:17",
+   "last": "08:31",
    "best": 1,
    "news": [
     {
@@ -1007,7 +1007,7 @@
   {
    "kw": "농협",
    "first": "08:17",
-   "last": "08:17",
+   "last": "08:31",
    "best": 2,
    "news": [
     {
@@ -1035,7 +1035,7 @@
   {
    "kw": "두산에너빌리티",
    "first": "08:17",
-   "last": "08:17",
+   "last": "08:31",
    "best": 3,
    "news": [
     {
@@ -1063,7 +1063,7 @@
   {
    "kw": "보안뉴스",
    "first": "08:17",
-   "last": "08:17",
+   "last": "08:31",
    "best": 4,
    "news": [
     {
@@ -1093,7 +1093,7 @@
   {
    "kw": "운세",
    "first": "08:17",
-   "last": "08:17",
+   "last": "08:31",
    "best": 5,
    "news": [
     {
@@ -1145,38 +1145,67 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "출연료",
+   "first": "08:31",
+   "last": "08:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만원 전액 기부",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvA6OmhV6FmYJckh0xg0mM3sXDhenM0EHX-hG6FFKvSamfGR6U4DTp826xAw"
+    },
+    {
+     "t": "배우 김민, 사랑의열매에 1천만원 기부",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750860",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoFXfvxN5bQtVoNx8BMP3aE2lmDfx860rBovCYbLyzHzPXAmfUbWnxYOcEOyk"
+    },
+    {
+     "t": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0lrk0UMONu-EtPDMTxZHMIM0m1LPetSMPRxSRvmpDtFx4BS3Cpb9YBlziqpQ"
+    }
+   ],
+   "sec": "연예",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "first": "08:31",
+   "last": "08:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwladK-kox4SHnTzP0JK_aBByIoKr7HnvVetSH65xd17BHadzkTbPN1Y3_k2g"
+    },
+    {
+     "t": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리",
+     "u": "https://www.yna.co.kr/view/AKR20261230014000009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN_zPpINOb6ALrWEpmI-Imf2ODTieEY1a4Bit18qovtvux-chJRhWqOUBdwW0"
+    },
+    {
+     "t": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+     "u": "https://stock.mk.co.kr/news/view/1225308",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUX3VCvUGK_AgtCaZMBCgZ23TD076qynSHmMKuEAIU7J-i_I_MgZM2nC08EBU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "소방": {
-   "why": "전남광주소방학교에서 신임 소방관 155명이 졸업식을 가졌대요.",
-   "topic": "전남광주 새내기 소방관 졸업식",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "firefighter graduation ceremony"
-   },
-   "img": "https://img.tf.co.kr/article/home/2026/12/24/20266824179809969300.jpg",
-   "imgs": "더팩트",
-   "imgu": "https://news.tf.co.kr/read/releasecopy/2405511.htm",
-   "story": "전남광주소방학교에서 신임 소방관 155명이 졸업식을 가졌대요. 24주간의 교육을 마친 새내기 소방관들이 재난 대응 현장에 배치돼요. 이들은 시민의 생명과 재산을 지키겠다고 선서했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/52234665925_b1cd639683_b.jpg",
-    "s": "https://api.openverse.org/v1/images/94a52358-9186-4e58-b23b-7972dedaa041/thumb/?format=json",
-    "by": "Greenville, NC",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/156869144@N02/52234665925"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEsVF1kKsXjNDAreISpobRpD_Y5NDvSldzLCPnKjMCc8MDInthJ0s2AhiiRpI"
-  },
   "이상민": {
    "why": "채권자들을 확인한 결과 묵묵히 채무를 대위변제한 사실이 없대요.",
    "topic": "이상민 채무 대위변제 논란",
@@ -18485,6 +18514,35 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRND8lV7zaGiANGI_0IR9gyptfqzFPDe4Qsww3IgP29OEWMaRJ__DTj4SJ4NSc"
   },
+  "엘링 홀란": {
+   "why": "레알 마드리드가 홀란 영입을 검토하고 있다는 보도가 나왔대요.",
+   "topic": "엘링 홀란 레알 영입",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer player running"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GM4DMYZRGEZWKYJXG44GGOJWGA.jpg?auth=c2173f2d1d7d2f693df6cba70062a66604b41f2689be462a294f747d884d493d&width=594&height=311&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/27/HBSGGMRWMM4TSNJRMYYWMMDCMQ/",
+   "story": "레알 마드리드가 비니시우스의 이탈 가능성에 대비해 엘링 홀란 영입을 검토하고 있다는 보도가 나왔어요. 일각에서는 홀란의 FC바르셀로나 이적 가능성도 함께 제기되었대요. 향후 이적 시장에서 홀란의 거취가 어떻게 결정될지 주목돼요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://pd.w.org/2025/01/644679a7b36bb3495.78506315-2048x1365.jpg",
+    "s": "https://api.openverse.org/v1/images/cf88ec50-f8fd-46b8-bbea-8fb7c804e5c5/thumb/?format=json",
+    "by": "Pablo Moratinos",
+    "lic": "CC0 1.0",
+    "src": "https://wordpress.org/photos/photo/644679a7b3/"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdfpEv2fYaC6_vQUq_ssBIqrRaCvBoxvTi3gjC2cqUgmg2a1DIhrXKu--O54g"
+  },
   "운세": {
    "why": "2026년 12월 25일 오늘의 띠별 운세와 별자리 운세가 공개되었대요.",
    "topic": "오늘의 띠별 별자리 운세",
@@ -18514,9 +18572,9 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTitYtN1eC2F2wOKc5lidft1jVvqKr8MqsVZOyuM4pphlUL7jrnhHOe60joqY"
   },
-  "두산에너빌리티": {
-   "why": "텍사스서 일감을 챙기고 터빈 부품 기업과 협력을 모색했대요.",
-   "topic": "두산에너빌리티 텍사스 일감",
+  "농협": {
+   "why": "양재영 신임 대표가 선임되어 실적 회복 과제를 맡았대요.",
+   "topic": "농협캐피탈 양재영 대표",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18525,23 +18583,81 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "industrial gas turbine"
+    "q": "corporate office building"
    },
-   "img": "https://www.theguru.co.kr/data/photos/20261253/art_17985204652356_f07edc.jpg",
-   "imgs": "더구루",
-   "imgu": "https://www.theguru.co.kr/news/article.html?no=111596",
-   "story": "두산에너빌리티가 중국 초합금 및 터빈 부품 기업인 웨지 에비에이션과 기술 및 공급망 협력을 모색했어요. 최근 인공지능 산업 성장에 따른 전력 설비 수요 급증에 대응하기 위한 행보래요. 향후 글로벌 가스터빈 시장에서 추가적인 일감 확보로 이어질지 주목돼요.",
+   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004404_505043_597.jpg",
+   "imgs": "IT조선",
+   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004404",
+   "story": "NH농협캐피탈이 신임 대표이사로 양재영 전 농협금융지주 부사장을 선임했어요. 양재영 신임 대표는 조달 비용 상승과 투자 수익 감소 속에서 실적 회복과 자산건전성 제고 과제를 맡았대요. 향후 리스크 관리를 바탕으로 한 경영 행보가 주목돼요.",
    "sd": "2026-12-30",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3226/3095052057_cc7c23a1c2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3b71eaf3-f7d0-4789-9a48-0655c2d15ae8/thumb/?format=json",
-    "by": "Hythe Eye",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/74346810@N00/3095052057"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
+    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
+    "by": "Harrison Keely",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJIFinf6aoIkg6TD7F_8SSC14lZwScePRiguPEMOhufwks0KCJfs6xMmW2NY"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMMEt6pTcJ6KAZhI6vOyo6eBf6tPxwD2Yr5ZoOg5FBgfdfhg4G0A_N7RabVFk"
+  },
+  "원혜영": {
+   "why": "빈소 대신 고인을 기억하는 장례 문화를 제안했대요.",
+   "topic": "원혜영 가족장 제안",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral service hall"
+   },
+   "img": "https://www.chosun.com/resizer/v2/LYVLGP42AFBH7OY2PYM3KIQAPI.jpg?auth=e73aa5ebb963abe13fcee8d6f17cec8af465f53393def5138988780329517583&width=1200&height=630&focal=2154,1481",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/30/K2KSTCISZNDHPHAWBAXQ3N27EE/",
+   "story": "원혜영 웰다잉문화운동 대표가 빈소 대신 고인을 기억하는 추모 중심의 장례 문화로의 변화를 촉구했어요. 절차를 간소화하고 생전에 사전 장례 의향서를 작성할 것을 제안했대요. 이번 제안이 한국 장례 관행에 어떤 변화를 가져올지 주목돼요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1264/1059920695_a9216c0f45_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6df5b3bd-80ed-401f-9edf-f31beb486c11/thumb/?format=json",
+    "by": "jajacks62",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/9167196@N07/1059920695"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZmhKEMyaj_EzCEvZbIMwfRTcnC8MLt0Z9RWLZ0RLPTEyjgg9u6FidX7SRvXc"
+  },
+  "필라델피아 반도체 지수": {
+   "why": "AI 우려와 국채금리 상승으로 뉴욕증시가 하락했대요.",
+   "topic": "미국 증시 하락",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wall street stock market"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003618700379481.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257",
+   "story": "인공지능 투자 우려와 국채금리 상승으로 뉴욕증시가 하락했어요. 필라델피아 반도체지수도 1.94% 떨어졌어요. 기술주 약세가 이어지며 나스닥 지수도 내렸어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3008/2932191922_1f919d6437_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e1c37c78-a37f-427f-85d3-67b5c908ff7c/thumb/?format=json",
+    "by": "mudpig",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/11746711@N08/2932191922"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwladK-kox4SHnTzP0JK_aBByIoKr7HnvVetSH65xd17BHadzkTbPN1Y3_k2g"
   },
   "보안뉴스": {
    "why": "카카오클라우드가 뚫려 개인 및 접속인증 정보가 유출됐대요.",
@@ -18574,9 +18690,40 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7j3XlGYtA53-vvUAtCI-2hr4JVvVkrGNmyc1WRwrhAfYY2lJKQTXdL7LyRBQ"
   },
-  "농협": {
-   "why": "양재영 신임 대표가 선임되어 실적 회복 과제를 맡았대요.",
-   "topic": "농협캐피탈 양재영 대표",
+  "출연료": {
+   "why": "배우 김민이 방송 출연료 1천만원 전액을 기부했대요.",
+   "topic": "김민 출연료 1천만원 기부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "donation check charity"
+   },
+   "img": "https://www.chosun.com/resizer/v2/JIF6Q2XATFJRHNZBMUMOOSNVZU.JPG?auth=21c01734ccfa50494129ad562c31b0b6298881400b57905a63a467846fce2fd0&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
+   "story": "배우 김민이 방송 출연료 1000만 원 전액을 사랑의열매에 기부했어요. '나 혼자 산다'와 '라디오스타' 등에 출연해 얻은 수익이에요. 독거노인 지원을 위해 쓰일 예정이래요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3643/3454384982_83b9577ebc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/90c293d6-f7ff-4809-b840-37c64213d20b/thumb/?format=json",
+    "by": "Alan Stanton",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/53921762@N00/3454384982"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvA6OmhV6FmYJckh0xg0mM3sXDhenM0EHX-hG6FFKvSamfGR6U4DTp826xAw"
+  },
+  "두산에너빌리티": {
+   "why": "텍사스서 일감을 챙기고 터빈 부품 기업과 협력을 모색했대요.",
+   "topic": "두산에너빌리티 텍사스 일감",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18585,81 +18732,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "corporate office building"
+    "q": "industrial gas turbine"
    },
-   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004404_505043_597.jpg",
-   "imgs": "IT조선",
-   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004404",
-   "story": "NH농협캐피탈이 신임 대표이사로 양재영 전 농협금융지주 부사장을 선임했어요. 양재영 신임 대표는 조달 비용 상승과 투자 수익 감소 속에서 실적 회복과 자산건전성 제고 과제를 맡았대요. 향후 리스크 관리를 바탕으로 한 경영 행보가 주목돼요.",
+   "img": "https://www.theguru.co.kr/data/photos/20261253/art_17985204652356_f07edc.jpg",
+   "imgs": "더구루",
+   "imgu": "https://www.theguru.co.kr/news/article.html?no=111596",
+   "story": "두산에너빌리티가 중국 초합금 및 터빈 부품 기업인 웨지 에비에이션과 기술 및 공급망 협력을 모색했어요. 최근 인공지능 산업 성장에 따른 전력 설비 수요 급증에 대응하기 위한 행보래요. 향후 글로벌 가스터빈 시장에서 추가적인 일감 확보로 이어질지 주목돼요.",
    "sd": "2026-12-30",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
-    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
-    "by": "Harrison Keely",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
+    "u": "https://live.staticflickr.com/3226/3095052057_cc7c23a1c2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3b71eaf3-f7d0-4789-9a48-0655c2d15ae8/thumb/?format=json",
+    "by": "Hythe Eye",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/74346810@N00/3095052057"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMMEt6pTcJ6KAZhI6vOyo6eBf6tPxwD2Yr5ZoOg5FBgfdfhg4G0A_N7RabVFk"
-  },
-  "엘링 홀란": {
-   "why": "레알 마드리드가 홀란 영입을 검토하고 있다는 보도가 나왔대요.",
-   "topic": "엘링 홀란 레알 영입",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer player running"
-   },
-   "img": "https://www.chosun.com/resizer/v2/GM4DMYZRGEZWKYJXG44GGOJWGA.jpg?auth=c2173f2d1d7d2f693df6cba70062a66604b41f2689be462a294f747d884d493d&width=594&height=311&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/27/HBSGGMRWMM4TSNJRMYYWMMDCMQ/",
-   "story": "레알 마드리드가 비니시우스의 이탈 가능성에 대비해 엘링 홀란 영입을 검토하고 있다는 보도가 나왔어요. 일각에서는 홀란의 FC바르셀로나 이적 가능성도 함께 제기되었대요. 향후 이적 시장에서 홀란의 거취가 어떻게 결정될지 주목돼요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://pd.w.org/2025/01/644679a7b36bb3495.78506315-2048x1365.jpg",
-    "s": "https://api.openverse.org/v1/images/cf88ec50-f8fd-46b8-bbea-8fb7c804e5c5/thumb/?format=json",
-    "by": "Pablo Moratinos",
-    "lic": "CC0 1.0",
-    "src": "https://wordpress.org/photos/photo/644679a7b3/"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdfpEv2fYaC6_vQUq_ssBIqrRaCvBoxvTi3gjC2cqUgmg2a1DIhrXKu--O54g"
-  },
-  "원혜영": {
-   "why": "빈소 대신 고인을 기억하는 장례 문화를 제안했대요.",
-   "topic": "원혜영 가족장 제안",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "funeral service hall"
-   },
-   "img": "https://www.chosun.com/resizer/v2/LYVLGP42AFBH7OY2PYM3KIQAPI.jpg?auth=e73aa5ebb963abe13fcee8d6f17cec8af465f53393def5138988780329517583&width=1200&height=630&focal=2154,1481",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/30/K2KSTCISZNDHPHAWBAXQ3N27EE/",
-   "story": "원혜영 웰다잉문화운동 대표가 빈소 대신 고인을 기억하는 추모 중심의 장례 문화로의 변화를 촉구했어요. 절차를 간소화하고 생전에 사전 장례 의향서를 작성할 것을 제안했대요. 이번 제안이 한국 장례 관행에 어떤 변화를 가져올지 주목돼요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1264/1059920695_a9216c0f45_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6df5b3bd-80ed-401f-9edf-f31beb486c11/thumb/?format=json",
-    "by": "jajacks62",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/9167196@N07/1059920695"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZmhKEMyaj_EzCEvZbIMwfRTcnC8MLt0Z9RWLZ0RLPTEyjgg9u6FidX7SRvXc"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJIFinf6aoIkg6TD7F_8SSC14lZwScePRiguPEMOhufwks0KCJfs6xMmW2NY"
   }
  },
  "recent": [
@@ -28700,7 +28789,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9q7EoeMzBKWq1KJ_M7dIYcOF4j70f7AHprAOd8aKA6QYa6tGMdWH536EgZwc"
     }
    ],
-   "at": "2026-12-30 08:17",
+   "at": "2026-12-30 08:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28726,7 +28815,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVYgHaPa5l6g0DAK8Mx7FTWFrlqwkAVEIOdNswuhJXbK72o8K8vmDy_mB3mCA"
     }
    ],
-   "at": "2026-12-30 08:17",
+   "at": "2026-12-30 08:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28752,7 +28841,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA-BRIGr4HGKzcwPoGYHDzE3qxMJoVX4kUoqHAJPvKuS2F0vzgmElQygruLOQ"
     }
    ],
-   "at": "2026-12-30 08:17",
+   "at": "2026-12-30 08:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28778,7 +28867,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS477O6E4gOMVNnaKAQAWa1Vy5hzkhRzbT2FAtEhIbEvPE2vqSC_qKrQTPmD2o"
     }
    ],
-   "at": "2026-12-30 08:17",
+   "at": "2026-12-30 08:31",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -28806,7 +28895,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA"
     }
    ],
-   "at": "2026-12-30 08:17",
+   "at": "2026-12-30 08:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28835,18 +28924,130 @@
    "at": "2026-12-30 08:17",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "출연료",
+   "news": [
+    {
+     "t": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만원 전액 기부",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvA6OmhV6FmYJckh0xg0mM3sXDhenM0EHX-hG6FFKvSamfGR6U4DTp826xAw"
+    },
+    {
+     "t": "배우 김민, 사랑의열매에 1천만원 기부",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750860",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoFXfvxN5bQtVoNx8BMP3aE2lmDfx860rBovCYbLyzHzPXAmfUbWnxYOcEOyk"
+    },
+    {
+     "t": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0lrk0UMONu-EtPDMTxZHMIM0m1LPetSMPRxSRvmpDtFx4BS3Cpb9YBlziqpQ"
+    }
+   ],
+   "at": "2026-12-30 08:31",
+   "sec": "연예",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
+   "news": [
+    {
+     "t": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwladK-kox4SHnTzP0JK_aBByIoKr7HnvVetSH65xd17BHadzkTbPN1Y3_k2g"
+    },
+    {
+     "t": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리",
+     "u": "https://www.yna.co.kr/view/AKR20261230014000009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN_zPpINOb6ALrWEpmI-Imf2ODTieEY1a4Bit18qovtvux-chJRhWqOUBdwW0"
+    },
+    {
+     "t": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+     "u": "https://stock.mk.co.kr/news/view/1225308",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUX3VCvUGK_AgtCaZMBCgZ23TD076qynSHmMKuEAIU7J-i_I_MgZM2nC08EBU"
+    }
+   ],
+   "at": "2026-12-30 08:31",
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-30 08:17",
+ "updated": "2026-12-30 08:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
-   "kw": "원혜영",
+   "kw": "출연료",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만원 전액 기부",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdvA6OmhV6FmYJckh0xg0mM3sXDhenM0EHX-hG6FFKvSamfGR6U4DTp826xAw"
+    },
+    {
+     "t": "배우 김민, 사랑의열매에 1천만원 기부",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750860",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoFXfvxN5bQtVoNx8BMP3aE2lmDfx860rBovCYbLyzHzPXAmfUbWnxYOcEOyk"
+    },
+    {
+     "t": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
+     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0lrk0UMONu-EtPDMTxZHMIM0m1LPetSMPRxSRvmpDtFx4BS3Cpb9YBlziqpQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "필라델피아 반도체 지수",
    "traffic": "500+",
+   "news": [
+    {
+     "t": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwladK-kox4SHnTzP0JK_aBByIoKr7HnvVetSH65xd17BHadzkTbPN1Y3_k2g"
+    },
+    {
+     "t": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리",
+     "u": "https://www.yna.co.kr/view/AKR20261230014000009",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN_zPpINOb6ALrWEpmI-Imf2ODTieEY1a4Bit18qovtvux-chJRhWqOUBdwW0"
+    },
+    {
+     "t": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
+     "u": "https://stock.mk.co.kr/news/view/1225308",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUX3VCvUGK_AgtCaZMBCgZ23TD076qynSHmMKuEAIU7J-i_I_MgZM2nC08EBU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
+   "kw": "원혜영",
+   "traffic": "1000+",
    "news": [
     {
      "t": "\"추모는 없고 육개장만 있는 장례식… 빈소 대신 고인 기억하는 1시간 갖자\"",
@@ -28867,14 +29068,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9q7EoeMzBKWq1KJ_M7dIYcOF4j70f7AHprAOd8aKA6QYa6tGMdWH536EgZwc"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": []
   },
   {
    "kw": "농협",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "NH농협캐피탈, 양재영 신임 대표 선임… 실적 회복 과제",
@@ -28895,14 +29096,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVYgHaPa5l6g0DAK8Mx7FTWFrlqwkAVEIOdNswuhJXbK72o8K8vmDy_mB3mCA"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "두산에너빌리티",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "두산에너빌리티, 中 초합금·터빈 부품 기업 '웨지 에비에이션'과 기술·공급망 협력 모색",
@@ -28923,8 +29124,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA-BRIGr4HGKzcwPoGYHDzE3qxMJoVX4kUoqHAJPvKuS2F0vzgmElQygruLOQ"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
@@ -28951,8 +29152,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS477O6E4gOMVNnaKAQAWa1Vy5hzkhRzbT2FAtEhIbEvPE2vqSC_qKrQTPmD2o"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "IT",
    "sec2": [
     "사회"
@@ -28981,14 +29182,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "생활",
    "sec2": []
   },
   {
    "kw": "엘링 홀란",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "'와 미쳤다!' 음바페+홀란 조합 가능하다고?' 레알 마드리드, '인종차별 논란' 비니시우스 대체선수로 홀란 영입 검토",
@@ -29009,8 +29210,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiiaQQ8dn3NGxf5AvZ6ePUrGW6Q77rdidd5tx33qLeNZj62oVUJphsR3UPM7E"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29038,7 +29239,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "IT"
@@ -29068,64 +29269,8 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -2,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "엄지성",
-   "traffic": "",
-   "news": [
-    {
-     "t": "엄지성, 시즌 7호골에 도움까지…4경기 연속 공격 포인트",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/30/7HLN6DEQJZE2PLZGUDXEIP4IRY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTKzS2U7p4tlaB9Ey2L5lihBHygCgpea1Z3t3i2XRM5rt3cfUBBnE7EG-EqNqU"
-    },
-    {
-     "t": "‘10점 만점 8.9점’ 엄지성 또 터졌다! 1골·1도움 작렬···하지만, 소속팀 스완지 시티 또또 승리 실패,...",
-     "u": "https://sports.khan.co.kr/article/202612300713003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgbwR9zt1THHaCn7qmMwSXl84nHzuRRRbLLtiH8KkPD9CklMvHTVu82G4-5gA"
-    },
-    {
-     "t": "엄지성, 시즌 5호 도움…3경기 연속 공격포인트",
-     "u": "https://www.yna.co.kr/view/MYH20261227009100038",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRym_hhQHeLXWScrDic8LWKI3wjbpfVi6lQpcqRnoGqvYGP17jIxKWC61FLgmU"
-    }
-   ],
-   "mark": "down",
-   "d": -8,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "경제",
-   "traffic": "",
-   "news": [
-    {
-     "t": "“월 1만 원씩 빚 갚으면 되네?”…내년 신설 정책대출 봤더니 [잇슈 머니]",
-     "u": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8749220",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5cYB9GHFs_h8-SJ9HjJw9QVlqSW_lBsncaGMEEb9QSZ39JArkQ-_I3X8E00U"
-    },
-    {
-     "t": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
-     "u": "https://www.yna.co.kr/view/AKR20261229130900002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgnZ5XtJ-_YtZsg7wXX9ueZniezv2AeE-_FyHJ1wSLCDhzrKBA9EfcQ-YO8KI"
-    },
-    {
-     "t": "[스트레이트뉴스 여론조사] 국민 과반, 내년 경제상황 “더 나빠질 것”…최우선 국정과제 ‘민생경제 활성화’",
-     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318827",
-     "s": "스트레이트뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRT6w16D8QdOpBVLslpha6geZz09HGLEnSknCYeT6s-5P_QySqfFwedO01Fqmw"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "경제",
    "sec2": []
   }
  ]
