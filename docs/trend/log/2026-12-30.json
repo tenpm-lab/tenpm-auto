@@ -1182,7 +1182,7 @@
 "kw": "후보",
 "best": 1,
 "first": "17:47",
-"last": "19:01",
+"last": "19:31",
 "sec": "사회",
 "why": "전남광주체육회장 후보 3명 전원 등록무효로 선거날 투표가 취소되었대요.",
 "ev": "",
@@ -1207,7 +1207,7 @@
 "kw": "이정현 검사",
 "best": 1,
 "first": "18:16",
-"last": "19:01",
+"last": "19:31",
 "sec": "정치",
 "why": "대통령이 초대 공소청 수장에 이정현 현 직무대행을 지명했대요.",
 "ev": "",
@@ -1215,22 +1215,10 @@
 "story": "이재명 대통령이 초대 공소청 검찰총장 후보자로 이정현 공소청 차장검사를 지명했어요. 김성완 청와대 대변인이 브리핑을 통해 이 소식을 전했어요.",
 "news": [
 {
-"t": "이 대통령, 초대 공소청 수장에 이정현 현 직무대행 지명",
-"u": "https://imnews.imbc.com/news/2026/politics/article/10004207_36911.html",
-"s": "MBC 뉴스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeV_ds4hW1dtb0gHgYKPPrlHaQtR8-nb6Q5AdFauVsMTOGwwbJXQItdWp1z7g"
-},
-{
-"t": "이정현 검찰총장 후보자, 공소 취소에 “법과 원칙·국민 눈높이 맞게 판단”",
-"u": "https://news.kbs.co.kr/news/view.do?ncd=8752057",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCAbDl975re5Jcba4p8-b-BxaolYxwmLprZwJfWPA4mlUGNdmW_Gkc2JCUt20"
-},
-{
-"t": "초대 공소청 이끌 ‘공안통’…이 대통령, 이정현 검찰총장 후보자 지명",
-"u": "https://news.jtbc.co.kr/article/NB12335496",
-"s": "JTBC",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFrF4hOnWcNrC1vPMwGRXGHJB5pghlE_b0DriPB0sAhbVsVTe17jYf4GsZJ4Y"
+"t": "이정현, 李공소취소에 “법-원칙 따라 국민 눈높이 맞게 판단”",
+"u": "https://www.donga.com/news/Politics/article/all/20261230/135293868/2",
+"s": "동아일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLOrm00rKvxCGZ94UIF1q3SZxIXsiKlilSRd0nqeYhPFXZi22802m8-l9LAoY"
 }
 ]
 },
@@ -1238,55 +1226,18 @@
 "kw": "삼전닉스",
 "best": 1,
 "first": "18:47",
-"last": "19:01",
-"sec": "IT",
-"why": "엔비디아의 시대가 막을 내릴지 관심이 쏠렸대요.",
+"last": "19:31",
+"sec": "경제",
+"why": "메모리 가격 상승세가 둔화되면서 D램 계약가격 전망이 어두워졌대요.",
 "ev": "",
-"topic": "삼전닉스 관련 AI 반도체 소식",
-"story": "올해 증시에서 삼전닉스가 최고치 대비 50~60%대 하락을 기록했어요. 폐장일에 시가총액 53조 원이 증발하며 롤러코스터를 탔대요. 내년 D램값 상승폭과 장기 호황 전략에 관심이 쏠려요.",
+"topic": "메모리 가격 상승 둔화 전망",
+"story": "시장조사업체 트렌드포스가 내년 1분기 D램 계약 가격 상승세가 올해 4분기보다 둔화될 것이라고 전망했어요. 범용 D램 계약 가격의 상승폭이 줄어들면서 메모리 가격 전망에 영향을 미치고 있어요.",
 "news": [
 {
-"t": "엔비디아에 지금 1000달러 투자하면 2030년엔 얼마?",
-"u": "https://www.edaily.co.kr/News/Read?newsId=02988086645683440&mediaCodeNo=257",
-"s": "이데일리",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi3aRR9ESXdEXjavD0GRez1h31Fp4liDIVJAdrUL6EWzlHqXRtleQKutJE3EE"
-},
-{
-"t": "GPU 턱밑 따라온 TPU…내년 생산량 맞먹을듯",
-"u": "https://www.sedaily.com/article/20132816?ref=naver",
-"s": "서울경제",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqDnVGfhBPJaggxzAOKQQtOmC4ssMt6ZRiog8SbybazXGhFwt9GjK8fmWwkN0"
-},
-{
-"t": "AI 칩 주문 취소까지… 엔비디아의 시대 막 내리나",
-"u": "https://it.chosun.com/news/articleView.html?idxno=3000000004461",
-"s": "IT조선",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQO6jyGiOnTnwFdQ11ri2XCKmSQxDIdVGp_KS6Jf963q5UA6Wq9tiU14rELJYk"
-}
-]
-},
-{
-"kw": "이태석",
-"best": 1,
-"first": "19:01",
-"last": "19:01",
-"sec": "스포츠",
-"why": "유럽행 1년 만에 K리그로 복귀했대요.",
-"ev": "",
-"topic": "이태석 수원 이적",
-"story": "오스트리아 프로축구에서 활약하던 이태석이 유럽행 1년 만에 수원 삼성으로 이적했어요. 이정효 감독의 러브콜을 받아 K리그 무대로 복귀하는 거래요. 이번 영입으로 내년 시즌 프로축구 1부 리그 활약이 기대돼요.",
-"news": [
-{
-"t": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
-"u": "https://www.yna.co.kr/view/AKR20261230162900007",
-"s": "연합뉴스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS58Pmy7QlCBbNjALV65huNXM-Ijtb6FvuO40AE7DX8PHBNMht2RDIEPM2wOnI"
-},
-{
-"t": "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀",
-"u": "https://news.kbs.co.kr/news/view.do?ncd=8752054",
-"s": "KBS 뉴스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLj2BVDNyVgEUxLyFJV_7nRwBwuQZr12ag1fY2GyAqWfujVY0oMhhvQ-4RJj0"
+"t": "삼전닉스 잘 나간다더니…\"D램 창고에 쌓일 판\" 섬뜩한 전망 [테크로그]",
+"u": "https://www.hankyung.com/article/202612300252g",
+"s": "한국경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBQE0NMdDhuNhdUeZB2LF_zNqMcJT2SVARVGnlPj56Cpl5NIpc_jJw0aUAC7I"
 }
 ]
 },
@@ -1912,7 +1863,7 @@
 "kw": "미스터트롯",
 "best": 2,
 "first": "18:16",
-"last": "19:01",
+"last": "19:31",
 "sec": "연예",
 "why": "김용빈이 눈물을 쏟으며 미스터트롯4 마스터 예심 대장정이 마무리됐대요.",
 "ev": "",
@@ -1930,6 +1881,25 @@
 "u": "https://sports.donga.com/ent/article/all/20261230/135288870/1",
 "s": "스포츠동아",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8xBkmgbrU0bGnYMnjc2Myhez9IU8JPa1-h13zjIojL6krMjrKBiliy0TTMTI"
+}
+]
+},
+{
+"kw": "보스턴 다이내믹스",
+"best": 2,
+"first": "19:31",
+"last": "19:31",
+"sec": "경제",
+"why": "보스턴다이내믹스가 내년 초 1조원대 규모의 유상증자를 추진한대요.",
+"ev": "큰돈",
+"topic": "보스턴다이내믹스 유상증자 추진",
+"story": "현대자동차그룹 계열사 보스턴다이내믹스가 내년 초 1조원대 규모의 유상증자를 추진해요. 북미 로봇용 영구자석 수주와 휴머노이드 로봇 아틀라스 양산 준비 등으로 주목을 받고 있어요.",
+"news": [
+{
+"t": "[단독] 보스턴다이내믹스, 내년 초 유상증자 추진… 1조원대 전망",
+"u": "https://www.hankyung.com/article/202612301460i",
+"s": "한국경제",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJiMzUVIOasjwXODucmgBJrw5LPe9KYWvb6TArgulz7vadcaQ3y-4Nje1SAQw"
 }
 ]
 },
@@ -2270,6 +2240,37 @@
 ]
 },
 {
+"kw": "김경화",
+"best": 3,
+"first": "19:31",
+"last": "19:31",
+"sec": "연예",
+"why": "김경화의 둘째 딸이 서울대를 포함해 명문대 4곳에서 합격증 6장을 받았대요.",
+"ev": "",
+"topic": "김경화 둘째 딸 대학 합격",
+"story": "방송인 겸 배우 김경화의 둘째 딸이 대입 수시모집에서 서울대를 포함해 명문대 4곳에서 합격증 6장을 받았어요. 둘째 자녀는 수시 지원 전형에 모두 합격하며 성공적으로 수험생활을 마무리했어요.",
+"news": [
+{
+"t": "자식 농사 대박…김경화 딸, 서울대→연·고대까지 줄줄이 합격",
+"u": "https://www.mk.co.kr/news/hot-issues/12245721",
+"s": "매일경제",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpk_jxK2uPywSHob5iriojrDQKk4pVmrnRN3hTAgp_UvvVPitmLfwAJdJD1bE"
+},
+{
+"t": "김경화, 둘째 딸 대입 경사…서울대 포함 명문대 4곳서 합격증 6장",
+"u": "https://www.jemin.com/news/articleView.html?idxno=856289",
+"s": "제민일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtvxhDPdYi-Vnvzd4gkIY3PDDqoNJnPwJZZ2nAB1aTXBYK8Cg-6SGzTCQbsZg"
+},
+{
+"t": "김경화 둘째딸 SKY 다 뚫었다..서울대까지 ‘수시 6관왕’ 경사",
+"u": "https://biz.chosun.com/entertainment/enter_general/2026/12/30/GZQTQMBZGQ2GMMTGHEYTAODBMI/",
+"s": "Chosunbiz",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSyZR2GxS7or8TG6Ysp5sR7JJ3Rgw5Lx2HYkrbPehygRdS8W1WJVRdZq8IRIk"
+}
+]
+},
+{
 "kw": "영덕군청",
 "best": 4,
 "first": "00:01",
@@ -2550,6 +2551,37 @@
 ]
 },
 {
+"kw": "아이유",
+"best": 4,
+"first": "19:31",
+"last": "19:31",
+"sec": "연예",
+"why": "아이유의 신곡이 욕설과 저속한 표현이 포함되어 KBS 방송 심의 부적격 판정을 받았대요.",
+"ev": "신상",
+"topic": "아이유 신곡 KBS 방송 부적격",
+"story": "가수 아이유의 정규 6집 타이틀곡이 KBS 가요심의에서 방송 부적격 판정을 받았어요. 가사에 욕설과 비속어, 저속한 표현이 포함된 것이 원인이에요.",
+"news": [
+{
+"t": "아이유, 컴백 전 ‘날벼락’... 타이틀곡 “욕설·저속한 표현” 방송 심의 ‘부적격’",
+"u": "https://www.chosun.com/entertainments/music/2026/12/30/GUZWKNTCMNRWGOJTMYYDOZLDGQ/",
+"s": "조선일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL3ra9jkslj-oNQcLlKx5MpuK1MulsBFTwiG44pbdYG4EAgngPiBnhJTTCOgc"
+},
+{
+"t": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격 판정…“욕설·비속어 가사 포함”",
+"u": "https://www.sedaily.com/article/20132589",
+"s": "서울경제",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWaGKaaymrd4eHBZEZ2ZmGOc_f4QUhPuWrM2n8AIOy-s9i4GbZjvUKq3QcBbk"
+},
+{
+"t": "12곡 중 단 1곡이 걸렸다…아이유 신곡, KBS 방송 부적격 판정",
+"u": "https://www.mk.co.kr/news/entertain/12246363",
+"s": "매일경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlMnHOkg23kHFD7YZcd5A-W_j0uxo56K3Aiocw1IhelvW7M1vn4d03hXIk9OQ"
+}
+]
+},
+{
 "kw": "장동민",
 "best": 5,
 "first": "00:01",
@@ -2745,6 +2777,31 @@
 "u": "https://www.donga.com/news/Culture/article/all/20261230/135288389/1",
 "s": "동아일보",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRQ4Si3S3YPsV9Jh7ot1QtSYwH5BFq_SSjtnm2jLH3bqpQCfaO1o4mH2sIRrU"
+}
+]
+},
+{
+"kw": "이태석",
+"best": 5,
+"first": "19:31",
+"last": "19:31",
+"sec": "스포츠",
+"why": "이을용의 아들 이태석이 유럽 진출 1년 만에 K리그 수원으로 이적했대요.",
+"ev": "이적",
+"topic": "이을용 아들 이태석 수원 이적",
+"story": "오스트리아 프로축구에서 활약하던 이을용의 아들 이태석이 1년여 만에 K리그 수원 삼성으로 이적했어요. 수원 구단은 30일 국가대표 풀백 이태석의 영입을 발표했어요.",
+"news": [
+{
+"t": "'이을용 아들' 이태석, 수원 이적…유럽행 1년 만에 K리그 복귀",
+"u": "https://www.yna.co.kr/view/AKR20261230162900007",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS58Pmy7QlCBbNjALV65huNXM-Ijtb6FvuO40AE7DX8PHBNMht2RDIEPM2wOnI"
+},
+{
+"t": "‘이을용 아들’ 이태석, 이정효 감독 러브콜로 수원행…유럽행 1년 만에 K리그 복귀",
+"u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752054",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLj2BVDNyVgEUxLyFJV_7nRwBwuQZr12ag1fY2GyAqWfujVY0oMhhvQ-4RJj0"
 }
 ]
 },
