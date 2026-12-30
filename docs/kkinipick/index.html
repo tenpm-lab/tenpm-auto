@@ -315,6 +315,19 @@ html:has(.veil){overflow:hidden}
 .uses{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.uses>span{background:#FFF3D6;color:#5B4A1E;border-radius:10px;padding:4px 10px;font-size:14px}.uses em{font-style:normal;font-weight:800}
 .cook .uses>span{background:#3A352A;color:#FFE7A8;font-size:17px;padding:7px 12px}
 .allin{font-size:15px;color:#D9D2C5}.allin summary{cursor:pointer;padding:8px 0;font-weight:700}.allin div{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #3A3834}
+/* 룰렛: 해먹기/시켜먹기 → 장보기 범위 → 음식 종류를 눈에 띄게 나눔 */
+.sheet .hows.small{gap:0;padding:5px;border-radius:30px;background:#EFE5CB;margin-bottom:12px}
+.sheet .hows.small button{background:transparent;color:var(--sub);min-height:48px;font-size:16px}
+.sheet .hows.small button.on{background:var(--navy);color:#fff}
+.filt{background:#fff;border:1px solid var(--line);border-radius:20px;padding:0 14px;margin-bottom:8px}
+.filt section{padding:12px 0}
+.filt section+section{border-top:1px solid var(--line)}
+.filt h3{margin:0 0 8px;font-size:12px;font-weight:700;color:var(--sub)}
+.filt .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;border-radius:14px;background:var(--soft)}
+.sheet .filt .seg .tab{min-height:38px;padding:0 4px;border:0;border-radius:11px;background:transparent;font-size:13px;white-space:nowrap}
+.sheet .filt .seg .tab.on{background:#fff;color:var(--ink);font-weight:800;box-shadow:0 1px 4px rgba(23,28,48,.18)}
+.sheet .filt .tabs{margin:0 -14px;padding:2px 14px}
+@media (min-width:700px){.veil .sheet .filt .tabs{margin:0;padding:0}}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -325,7 +338,7 @@ html:has(.veil){overflow:hidden}
 <input type="file" id="file" accept="image/*" multiple hidden>
 <script src="judge.js?v=20261226"></script>
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous" defer></script>
-<script src="app.js?v=1229o"></script>
+<script src="app.js?v=1230a"></script>
 <script src="home.js?v=20261226c"></script>
 </body>
 </html>
