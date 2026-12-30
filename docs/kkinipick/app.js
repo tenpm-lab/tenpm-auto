@@ -384,10 +384,18 @@ const baseServ = r => parseInt(r.serv || (META[r.id] || [])[1], 10) || 0;
 const num = t => t === '반' ? .5 : t.includes('/') ? t.split('/')[0] / t.split('/')[1] : +t;
 const amt = v => { if (v >= 10) return String(Math.round(v)); const x = String(Math.round(v * 4) / 4 || Math.round(v * 100) / 100); return { '0.25': '1/4', '0.5': '1/2', '0.75': '3/4' }[x] || x; };
 const serving = r => { const b = baseServ(r); return !b ? 0 : b >= 10 ? SERV[r.id] || b : S.home || b; };
+// 한글로 적힌 양('크게 한 큰술', '세 개', '두세 줌')도 숫자로 바꿔서 인분에 맞춘다 (12/30 지인 제보)
+const KNUM = { 반: '1/2', 한: '1', 두: '2', 세: '3', 네: '4', 다섯: '5', 여섯: '6', 일곱: '7', 여덟: '8', 아홉: '9', 열: '10', 한두: '1~2', 두세: '2~3', 서너: '3~4' };
+const UNIT = '(?:큰|작은(?!거)|밥\\s?숟|술|스푼|숟|개|컵|단|줌|꼬집|알|모|봉|대|쪽|장|공기|T|t|캔|팩|줄|마리|근|톨|포기|바퀴|국자|주먹|토막|덩이|그릇|통|병|수저|움큼|웅큼|조각|뿌리|송이|묶음|방울|티|잔)';
+const FRAC = { '½': '1/2', '⅓': '1/3', '⅔': '2/3', '¼': '1/4', '¾': '3/4' };
+const MORE = '((?:약|크게|작게|수북이|수북하게|듬뿍|넉넉히|넉넉하게|살짝)\\s*)?';
+const KQ = new RegExp(`^${MORE}(한두|두세|서너|다섯|여섯|일곱|여덟|아홉|열|반|한|두|세|네)\\s?(?=${UNIT})`);
+const KANY = new RegExp(`(반|한|두|세|네|다섯|여섯|일곱|여덟|아홉|열)\\s?${UNIT}`);
 function scaled(r, q) {
   const b = baseServ(r), n = serving(r);
-  if (!q || !b || !n || n === b || !/\d|^반/.test(q)) return q;
-  const m = /^(약\s*)?(\d+\s*\/\s*\d+|\d+(?:\.\d+)?|반)(\s*[~∼-]\s*(\d+\/\d+|\d+(?:\.\d+)?))?([^\d]*)$/.exec(q.trim());
+  if (!q || !b || !n || n === b || !(/[\d½⅓⅔¼¾]|^반/.test(q) || KANY.test(q))) return q;
+  const d = q.trim().replace(/(?<!\d\s?)[½⅓⅔¼¾]/g, c => FRAC[c]).replace(KQ, (all, p, w) => (p || '') + KNUM[w]);
+  const m = new RegExp(`^${MORE}(\\d+\\s*\\/\\s*\\d+|\\d+(?:\\.\\d+)?)(\\s*[~∼-]\\s*(\\d+\\/\\d+|\\d+(?:\\.\\d+)?))?([^\\d]*)$`).exec(d);
   if (!m || /반/.test(m[5])) return `${q} (${b}인분 기준)`;
   return (m[1] || '') + amt(num(m[2]) * n / b) + (m[4] ? '~' + amt(num(m[4]) * n / b) : '') + m[5];
 }
