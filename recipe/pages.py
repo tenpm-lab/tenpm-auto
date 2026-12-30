@@ -43,7 +43,7 @@ KX = """(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStora
 
 NODE = """
 let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{prepare(JSON.parse(d));
-process.stdout.write(JSON.stringify(DISH.map(x=>({name:x.name,kinds:x.kinds,rs:x.rs.map(r=>({id:r.id,dish:r.dish,ing:r.ing.map(i=>i.c)}))}))))})
+process.stdout.write(JSON.stringify(DISH.map(x=>({name:x.name,kinds:x.kinds,rs:x.rs.map(r=>({id:r.id,dish:r.dish,on:r.on,ing:r.ing.map(i=>i.c)}))}))))})
 """
 
 def grouped(rows):
@@ -65,7 +65,7 @@ def pages_of(rows):
         for g in groups:
             rs = g["rs"] if g["name"] == m else [r for r in g["rs"] if r["dish"] == m]
             if rs:
-                rs = [dict(raw[r["id"]], ing=[kimchi(c) for c in r["ing"]]) for r in rs]
+                rs = [dict(raw[r["id"]], ing=[kimchi(c) for c in r["ing"]], on=r.get("on", 1)) for r in rs]
                 u = max(upd[x] for x in ([m] + (g["kinds"] if g["name"] == m else [])) if x in upd)
                 out.append({"m": m, "u": u, "r": rs})
                 break
@@ -92,7 +92,7 @@ def build():
         mains[d["m"]] = [(name[k], c) for k, c in cnt.most_common()]
     for d in dishes:
         m, n = d["m"], len(d["r"])
-        rs = sorted(d["r"], key=lambda r: -r["v"])
+        rs = sorted(d["r"], key=lambda r: (-r.get("on", 1), -r["v"]))
         url = f"{SITE}/r/{quote(slug(m))}.html"
         ing = mains[m]
         base = [(a, c) for a, c in ing if c / n >= .6][:14]

@@ -43,6 +43,11 @@ CHECK = r'''async () => {
   if (top1('볶음밥') !== '볶음밥') add('고친 것이 다시 깨짐', '냉장고가 차면 볶음밥 검색이 작은 요리 이름으로 뜸');
   S.fridge = [];
   if (ingQuery('계란 양파').length !== 2 || ingQuery('두부, 김치').length !== 2) add('고친 것이 다시 깨짐', '재료 여러 개 검색');
+  const first = n => { const d = DISH.find(x => x.name === n); return d && [...d.rs].sort((a, b) => !a.steps.length - !b.steps.length || b.on - a.on || b.views - a.views)[0]; };
+  for (const [n, bad] of [['짜글이', /술밥/], ['짬뽕', /짬뽕(라면|급)/], ['갈비찜', /등갈비/]]) if (bad.test((first(n)?.title || '').normalize('NFC').replace(/ /g, ''))) add('고친 것이 다시 깨짐', `${n} 1위가 다른 요리`);
+  if (DISH.find(d => d.name === '치킨')?.rs.some(r => r.ing.some(x => x.r && x.c === '빙초산') && !r.ing.some(x => /닭|치킨/.test(x.c)))) add('고친 것이 다시 깨짐', '닭 없는 치킨');
+  const shared = {}; for (const n of ['간장계란밥', '계란덮밥', '스크램블에그', '비빔국수', '열무국수', '쟁반국수']) { const r = first(n); if (r) (shared[r.id] ||= []).push(n); }
+  for (const v of Object.values(shared)) if (v.length > 1) add('고친 것이 다시 깨짐', `한 영상이 1위 ${v.join('·')}`);
   S.fridge = []; addItem('두부');
   if (fits().filter(f => !f.m.length).some(f => view(f).name === '스테이크')) add('고친 것이 다시 깨짐', '두부만 있는데 스테이크');
   S.fridge = [];
