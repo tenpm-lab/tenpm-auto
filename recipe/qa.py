@@ -79,6 +79,10 @@ def main():
         if errs: out['자바스크립트 오류'] = errs[:20]
         b.close()
     srv.shutdown()
+    page = ROOT / 'r' / '간장계란밥.html'   # 검색용 쪽: 간장 표기가 나뉘지 않고, 방문을 셈
+    if page.exists():
+        h = page.read_text(encoding='utf-8')
+        if '<span>진간장</span>' in h or 'goatcounter' not in h: out.setdefault('고친 것이 다시 깨짐', []).append('검색용 쪽 간장 합치기·방문 통계')
     Path('/tmp/qa_result.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
     for k, v in sorted(out.items(), key=lambda kv: -len(kv[1])):
         print(f'{len(v):5d}  {k}  예) ' + ' | '.join(v[:3]))

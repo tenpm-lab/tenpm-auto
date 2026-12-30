@@ -20,6 +20,7 @@ def slug(n): return n.replace(" ", "-").replace("/", "-")
 HEAD = """<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/r/kx.js"></script>
+<script async src="/gc.js" data-goatcounter="https://bappansa.goatcounter.com/count"></script>
 <title>{title}</title><meta name="description" content="{desc}"><link rel="canonical" href="{url}">
 <meta name="robots" content="max-image-preview:large"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{url}"><meta property="og:image" content="{img}">
 <link rel="icon" href="/favicon.ico?v=2" sizes="48x48"><link rel="stylesheet" href="/r/r.css">
@@ -60,12 +61,14 @@ def pages_of(rows):
     upd = {d["m"]: d.get("u", "") for d in rows}
     groups = grouped(rows)
     kimchi = lambda c: "김치" if re.fullmatch(r"(배추|신|묵은|익은|잘익은|신배추)? ?(김치|지)", c) and c != "지" else c
+    # 검색 쪽의 재료 세기에서만: 진간장·양조간장은 간장으로 합쳐 셈(국간장은 다른 재료). 나뉘면 '대부분 넣는 재료'에서 빠짐
+    same = lambda c: "간장" if c in ("진간장", "양조간장") else kimchi(c)
     out = []
     for m in upd:
         for g in groups:
             rs = g["rs"] if g["name"] == m else [r for r in g["rs"] if r["dish"] == m]
             if rs:
-                rs = [dict(raw[r["id"]], ing=[kimchi(c) for c in r["ing"]], on=r.get("on", 1)) for r in rs]
+                rs = [dict(raw[r["id"]], ing=[same(c) for c in r["ing"]], on=r.get("on", 1)) for r in rs]
                 u = max(upd[x] for x in ([m] + (g["kinds"] if g["name"] == m else [])) if x in upd)
                 out.append({"m": m, "u": u, "r": rs})
                 break
