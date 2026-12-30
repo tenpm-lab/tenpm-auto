@@ -339,9 +339,10 @@
     },
     {
      "n": "식용유",
-     "q": "",
+     "q": "4스푼",
      "r": 1,
-     "b": 1
+     "b": 1,
+     "qv": 1
     },
     {
      "n": "들기름",
@@ -374,7 +375,8 @@
    "minutes": null,
    "level": 3,
    "score": 48,
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-23",
+   "vt": 1
   },
   {
    "id": "EH6rgyUNAc4",
@@ -438,7 +440,8 @@
    "minutes": null,
    "level": 1,
    "score": 42,
-   "fetched": "2026-12-23"
+   "fetched": "2026-12-23",
+   "vt": 1
   },
   {
    "id": "NRAawf8_yeY",

@@ -413,7 +413,8 @@
    "minutes": null,
    "level": 1,
    "score": 60,
-   "fetched": "2026-12-29"
+   "fetched": "2026-12-29",
+   "vt": 1
   },
   {
    "id": "bvo1SHsjt2o",
@@ -836,7 +837,8 @@
    "minutes": null,
    "level": 3,
    "score": 40,
-   "fetched": "2026-12-29"
+   "fetched": "2026-12-29",
+   "vt": 1
   },
   {
    "id": "h1P1zKwBpZ8",
@@ -877,9 +879,10 @@
     },
     {
      "n": "쯔유",
-     "q": "",
+     "q": "1큰술",
      "r": 1,
-     "b": 0
+     "b": 0,
+     "qv": 1
     }
    ],
    "steps": [
@@ -894,7 +897,8 @@
    "minutes": null,
    "level": 2,
    "score": 39,
-   "fetched": "2026-12-29"
+   "fetched": "2026-12-29",
+   "vt": 1
   },
   {
    "id": "Sa_u6wijV0U",
