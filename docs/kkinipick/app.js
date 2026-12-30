@@ -652,7 +652,7 @@ const V = {
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
     const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(nice(x.n))} ${(x.b ? x.c !== '물' : !h) ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(scaled(r, x.q) || '영상 확인')}</span></div>`; };
     const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
-    return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}</p>` : ''}
+    return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}</p>` : ''}${pairing(r.dish) ? `<p class="sub" style="margin:4px 0 0">🍶 곁들이면 좋은 술: ${pairing(r.dish)}</p>` : ''}
     </div>
     <nav class="jump" aria-label="바로가기">${[['ing', '재료'], ['vid', '영상'], ['step', '만드는 순서']].map(([k, t]) => `<button data-jump="${k}">${t}</button>`).join('')}</nav>
     <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must)}${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
@@ -727,6 +727,15 @@ function showOn(root, keepX = []) {
 // 재료 목록은 가나다순 (12/31 지인: 찾기 쉽게)
 const ko = (a, b) => a.localeCompare(b, 'ko');
 const myFridge = () => [...S.fridge].sort((a, b) => ko(a.n, b.n));
+// 어울리는 술 한 줄 (12/31 지인). 요리 이름으로만 고르고, 애매하면 안 보여 준다. 판매 링크는 달지 않는다
+const PAIR = [
+  [/죽$|덮밥|볶음밥|비빔밥|솥밥|커리|카레|너겟|이유식|맛탕|주스|라떼|빙수|쿠키|케이크|빵$|토스트|샌드위치|시리얼/, ''],
+  [/탕수육|치킨|튀김|강정|떡볶이|나초|소시지/, '맥주'],
+  [/파전|김치전|부추전|감자전|해물전|빈대떡|부침개|두부김치|도토리묵/, '막걸리'],
+  [/파스타|스파게티|스테이크|감바스|뇨끼|리조또|라자냐/, '와인'],
+  [/삼겹|목살|수육|보쌈|족발|제육|곱창|막창|대창|닭발|닭볶음탕|찌개|전골|짜글이|매운탕|감자탕|어묵탕|오뎅탕|조개탕|골뱅이|회무침|오징어볶음|낙지|주꾸미|쭈꾸미/, '소주'],
+];
+const pairing = n => (PAIR.find(([re]) => re.test(n)) || [0, ''])[1];
 function render() {
   document.body.classList.toggle('try', TRY);
   document.body.classList.toggle('dark', TRY && cur.v === 'home');
