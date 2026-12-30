@@ -460,7 +460,7 @@
 "kw": "김대호",
 "best": 1,
 "first": "09:47",
-"last": "11:16",
+"last": "11:31",
 "sec": "연예",
 "why": "MBC 방송연예대상 관련 기사에서 언급되었대요.",
 "ev": "",
@@ -491,7 +491,7 @@
 "kw": "동구",
 "best": 1,
 "first": "10:02",
-"last": "11:16",
+"last": "11:31",
 "sec": "생활",
 "why": "2027 정미년 새해맞이를 맞아 전국 해돋이 명소와 일출시간을 정리해 주었어요.",
 "ev": "신상",
@@ -522,7 +522,7 @@
 "kw": "이란",
 "best": 1,
 "first": "10:16",
-"last": "11:16",
+"last": "11:31",
 "sec": "정치",
 "why": "한국의 청해부대 작전구역 확대에 대해 근시안적 결정이라며 책임을 지게 될 것이라고 반발했대요.",
 "ev": "",
@@ -530,16 +530,16 @@
 "story": "한국 국회가 청해부대 작전구역을 확대하는 파견 연장안을 가결했어요. 이에 이란은 근시안적 결정이라며 결과에 책임을 지게 될 것이라고 반발했어요. 앞으로 미국의 호전적 행위에 일조하는 행위의 본질이 달라지는지 지켜봐야 해요.",
 "news": [
 {
-"t": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
-"u": "https://www.khan.co.kr/article/202612300821001",
-"s": "경향신문",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSExpXeyyR4zNj9jM6cHlBAw0pH5n96-dq7jZpcp5Ne2eNSFSse_EBYq4ipM48"
-},
-{
 "t": "이란, 韓파병연장안 가결 강력 비판…\"근시안적 결정 책임져야\"",
 "u": "https://www.yonhapnewstv.co.kr/news/AKR20261230080137yXT",
 "s": "연합뉴스TV",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4dk2Bf6-yDO_bsdTLeHJpCp6DkK1WhFqcLMLSyqUFKPix2bFkSQvi3nkcivM"
+},
+{
+"t": "청해부대 국회 동의안 통과에 이란 반발…임웅순, 이란 외교채널과 소통하나",
+"u": "https://www.fnnews.com/news/202612300951516105",
+"s": "파이낸셜뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnMYVf3aAAD1mTd_pO3LfFffD7ZnU-lTU9Rpm75MNXBz55O-vlXAqaQr65UWU"
 }
 ]
 },
@@ -547,7 +547,7 @@
 "kw": "경유",
 "best": 1,
 "first": "10:46",
-"last": "11:16",
+"last": "11:31",
 "sec": "경제",
 "why": "휘발유 최고가격제를 10개월 만에 해제하면서 경유는 상한 인상인 유력하대요.",
 "ev": "발표",
@@ -566,7 +566,7 @@
 "kw": "오윤아",
 "best": 1,
 "first": "11:16",
-"last": "11:16",
+"last": "11:31",
 "sec": "연예",
 "why": "오윤아와 안솔빈이 칼 겨누는 모녀로 나오는 금지된 여자 첫 티저가 공개됐대요.",
 "ev": "",
@@ -590,6 +590,37 @@
 "u": "https://www.chosun.com/entertainments/broadcast/2026/12/30/GY3WGZLGGY2TSZLGMFQTSOJWGM/",
 "s": "조선일보",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0efTxcLMjPbqc8Nk-RoAD_eQS_7F6jhFlDv4ICY1TnVEzAOIhTcDZeTnbnjc"
+}
+]
+},
+{
+"kw": "제주대 총학생회 장",
+"best": 1,
+"first": "11:31",
+"last": "11:31",
+"sec": "사회",
+"why": "조희대 대법원장 탄핵 규탄 결의 갈등으로 학생들이 탄핵해 퇴진했대요.",
+"ev": "",
+"topic": "제주대 총학생회장 사상 첫 탄핵",
+"story": "제주대 총학생회장이 임기를 하루 앞두고 사상 처음으로 탄핵당했어요. 조희대 대법원장 탄핵소추 결의안을 다루는 과정에서 공정성 논란이 불거졌기 때문이에요. 전체 학생총회에서 출석 학생들의 찬성으로 탄핵안이 가결됐어요.",
+"news": [
+{
+"t": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+"u": "https://www.yna.co.kr/view/AKR20261230004800056",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV57AOg0amPrNR04b94j5Pom21k3R3f75UMEnTtiEPk_CFiMLeDA8oKQW_BfQ"
+},
+{
+"t": "‘조희대 탄핵규탄 결의’ 갈등에···제주대 총학생회장 사상 첫 탄핵",
+"u": "https://www.khan.co.kr/article/202612301000001",
+"s": "경향신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlKk87kJZ_yY2kOXKnMH3gOmCEjjv7rc-DifICcfhfKP8WyVUKmop9r8x1kVE"
+},
+{
+"t": "曺탄핵 ‘규탄’ 뺀 제주대 총학회장, 학생들이 탄핵해 퇴진",
+"u": "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmIFQUIWuKIoF1Cde0BMKi9W-SNXUFX9F1AWGylb4UqWCCO8Xp2906oT7gIGY"
 }
 ]
 },
@@ -1109,7 +1140,7 @@
 "kw": "대장-홍대선",
 "best": 3,
 "first": "10:16",
-"last": "11:16",
+"last": "11:31",
 "sec": "사회",
 "why": "인천계양에서 서울 홍대까지 29분 만에 가는 대장홍대선 연장 방안을 추진하고 있대요.",
 "ev": "",
