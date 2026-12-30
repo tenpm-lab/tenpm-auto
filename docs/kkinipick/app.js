@@ -487,7 +487,7 @@ const usesAll = (d, ings) => d.rs.filter(r => ings.every(i => r.ing.some(x => co
 function browse(title) {
   const all = [...DISH].sort((a, b) => (b.rs.length >= 5) - (a.rs.length >= 5) || isMain(b.name) - isMain(a.name) || b.pop - a.pop), k = st.home || '전체';
   const list = all.filter(d => catOk(d.name, k));
-  return `<div class="sec"><div class="sh"><h2>${title}</h2><span class="sub">${list.length}개 요리</span></div><div class="cats">${[['전체', '🍽️'], ...CATS].map(([x, i]) => `<button class="${k === x ? 'on' : ''}" data-cat="home" data-v="${x}" aria-pressed="${k === x}"><i aria-hidden="true">${i}</i>${x}</button>`).join('')}</div>${list.slice(0, st.limit).map(d => dishRow(fit(d))).join('')}${list.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>`;
+  return `<div class="sec" id="h-kind"><div class="sh"><h2>${title}</h2><span class="sub">${list.length}개 요리</span></div><div class="cats">${[['전체', '🍽️'], ...CATS].map(([x, i]) => `<button class="${k === x ? 'on' : ''}" data-cat="home" data-v="${x}" aria-pressed="${k === x}"><i aria-hidden="true">${i}</i>${x}</button>`).join('')}</div>${list.slice(0, st.limit).map(d => dishRow(fit(d))).join('')}${list.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>`;
 }
 
 /* ---------- 화면 ---------- */
@@ -530,6 +530,10 @@ const ART_FOOD = `<svg viewBox="0 0 80 64" aria-hidden="true"><path d="M20 34C8 
 const CAN_PHOTO = !EMBED || !!SCAN_URL;
 // 이미 홈 화면에서 연 경우엔 '홈 화면에 추가' 버튼을 숨긴다 (동작은 home.js)
 const homeBtn = () => !EMBED || matchMedia('(display-mode: standalone)').matches || navigator.standalone === true ? '' : '<button class="appb" data-addhome><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="#D3321F"/><path d="M12 7v10M7 12h10" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>홈 화면에 추가</button>';
+// 레시피를 한 번 열어 본 사람에게만, 홈에 한 번 띄우는 한 줄 안내 (12/30)
+const a2Row = () => !S.a2hs && S.seen?.length && homeBtn() ? '<div class="a2"><span>홈 화면에 두면 내일 바로 열려요</span><button class="go" data-addhome data-a2="go">추가하기</button><button class="no" data-a2="no" aria-label="닫기">×</button></div>' : '';
+// 홈 위쪽 바로가기 줄 (12/30 지인 의견: 카테고리를 위에서 고르고 싶다)
+const JUMP = '<nav class="segs jump" aria-label="바로가기"><button data-to="now">지금 되는 요리</button><button data-to="near">1~2개만 사면</button><button data-to="kind">종류로 찾기</button></nav>';
 const importBox = () => `<div class="imp"><div class="imph"><div><h2>냉장고에<br>뭐 있어요?</h2><span class="sub">담으면 지금 만들 수 있는<br>요리를 알려 드려요</span></div>${ART_FRIDGE}</div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', ART_SHOT, '영수증·캡처 담기', true) : ''}${importTile('data-tab="fridge"', ART_FOOD, '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="r/">요리 전체 보기</a> · <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
@@ -544,15 +548,15 @@ const V = {
       const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(d => dishRow(fit(d))).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
     } else if (!S.fridge.length) {
-      body = `${spinBanner()}<div class="sec">${importBox()}</div>
+      body = `${spinBanner()}${a2Row()}<div class="sec">${importBox()}</div>
       ${browse('많이 찾는 요리')}`;
     } else {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
       const nowIn = byKind(now, 'now'), nearIn = byKind(near, 'soon');
       const mine = [...S.fridge].reverse(), shown = mine.slice(0, 14);
-      body = `${spinBanner()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div></div></div>
-      <div class="sec"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
-      <div class="sec"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
+      body = `${JUMP}${spinBanner()}${a2Row()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div></div></div>
+      <div class="sec" id="h-now"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
+      <div class="sec" id="h-near"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
     }
     return `<div class="brand">${logo}${homeBtn()}</div><div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
@@ -959,6 +963,8 @@ document.addEventListener('click', e => {
   else if (d.go) go(d.go);
   else if ('back' in d) back();
   else if ('morerec' in d) { st.rl += 30; redraw(scrollY); }
+  else if (d.to) document.getElementById('h-' + d.to)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  else if ('a2' in d) { S.a2hs = 1; keep(); t.closest('.a2').remove(); }
   else if ('more' in d) { st.limit += 20; render(); }
   else if (d.dish) { st.sort = ''; st.rl = 15; go('dish', d.dish); st.kind = d.k || ''; render(); }
   else if (d.wrong) report(d.wrong, d.why);
