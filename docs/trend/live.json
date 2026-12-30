@@ -346,7 +346,7 @@
   {
    "kw": "올리브영",
    "first": "01:01",
-   "last": "05:16",
+   "last": "05:23",
    "best": 1,
    "news": [
     {
@@ -374,7 +374,7 @@
   {
    "kw": "사찰",
    "first": "01:01",
-   "last": "05:16",
+   "last": "05:23",
    "best": 2,
    "news": [
     {
@@ -402,7 +402,7 @@
   {
    "kw": "공소청",
    "first": "01:01",
-   "last": "05:16",
+   "last": "05:23",
    "best": 3,
    "news": [
     {
@@ -432,7 +432,7 @@
   {
    "kw": "시그널",
    "first": "01:01",
-   "last": "05:16",
+   "last": "05:23",
    "best": 4,
    "news": [
     {
@@ -460,7 +460,7 @@
   {
    "kw": "새해 전야",
    "first": "01:17",
-   "last": "05:16",
+   "last": "05:23",
    "best": 1,
    "news": [
     {
@@ -488,7 +488,7 @@
   {
    "kw": "의료",
    "first": "02:46",
-   "last": "05:16",
+   "last": "05:23",
    "best": 1,
    "news": [
     {
@@ -574,7 +574,7 @@
   {
    "kw": "맨유 대 선덜랜드",
    "first": "04:47",
-   "last": "05:16",
+   "last": "05:23",
    "best": 1,
    "news": [
     {
@@ -602,7 +602,7 @@
   {
    "kw": "풀럼 대 아스널",
    "first": "05:01",
-   "last": "05:16",
+   "last": "05:23",
    "best": 1,
    "news": [
     {
@@ -626,40 +626,39 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "쿠팡플레이",
+   "first": "05:23",
+   "last": "05:23",
+   "best": 1,
+   "news": [
+    {
+     "t": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+     "u": "https://www.yna.co.kr/view/AKR20261230084600005",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVP5nHg8rhEr1l9SCd0l5MotE6AKtNk4jsTHuYlOGvJEeRMIYBI9XSn2jf3FQ"
+    },
+    {
+     "t": "쿠팡플레이, 6년째 저작권 사용료 외면…콘텐츠 흥행 뒤 창작자 홀대",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318962",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0_rDxpnMcpdI_UxazKPxn4xzpXIBVbQ1jUghERTFpGa7U3sxAARhREoCIkw"
+    },
+    {
+     "t": "쿠팡플레이 음악저작권료 6년째 미정산 논란…음저협, 금액조차 산정 못 해",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=359003",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtx-TFvuMD-gwikSU19voBQw5FvH0h9GdtVdeDrkK3yIHYWm7OUJvT2C3Isf8"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "유로": {
-   "why": "EU 방산 공동조달에 6,120만 유로가 투입되는 등 방산 구매에 시동을 걸었대요.",
-   "topic": "EU 방산 공동조달 유로 집행",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "european union flag"
-   },
-   "img": "https://nimage.g-enews.com/phpwas/restmb_allidxmake.php?idx=5&simg=2026122318085207594fbbec65dfb211211153121.jpg",
-   "imgs": "글로벌이코노믹",
-   "imgu": "https://www.g-enews.com/article/Politics/2026/12/202612231737419474fbbec65dfb_1",
-   "story": "미국 달러화 가치가 8% 넘게 상승하며 4년 만에 최대 연간 상승폭을 기록할 전망이에요. 반면 유로화는 8.8% 하락하며 주요 통화 약세를 보였어요. EU는 방산 공동조달에 6,120만 유로를 투입하며 구매에 시동을 걸었어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2928/13922878763_74ddc3ab83_b.jpg",
-    "s": "https://api.openverse.org/v1/images/16620121-a2b0-44fa-bc3a-51539c1b3467/thumb/?format=json",
-    "by": "theglobalpanorama",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/121483302@N02/13922878763"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi79mBvGwv88hBr6m-NLMI6IiExX5nvM6Q_uh5SF2XRj2HpKiEGuiSaNUR0Yw"
-  },
   "성심당": {
    "why": "크리스마스를 앞두고 새벽부터 케이크를 사려는 사람들로 북새통을 이뤘대요.",
    "topic": "성심당 크리스마스 딸기시루 대란",
@@ -17972,6 +17971,35 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYMkKiNckeqnt9C3pJhDfmiSZ84VHcP5moy4ewI2H_cuY7jmst7g-4uCr-OTw"
   },
+  "문상민": {
+   "why": "학생으로 위장한 형사 역할을 맡아 영화에 출연한대요.",
+   "topic": "문상민 영화 고딩형사 출연",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "movie clapperboard"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/856358_444463_4549_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=856358",
+   "story": "문상민이 장성규, 최수영과 함께 오늘 저녁 7시 15분에 생방송되는 2026 KBS 연기대상 3MC를 맡았대요. 김혜윤과 함께 차기작 출연도 확정되어 앞으로의 활동이 기대를 모으고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3794/13880957485_620e98526d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/be76c69d-275f-4c1a-84a6-fcbae5371a4d/thumb/?format=json",
+    "by": "pavlinajane",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/60291025@N05/13880957485"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPJRFy6HUBK-LvLxfI1w4508nhwmPwA9J2cGcmIkbm2il3beaHMQpnaUbzpfU"
+  },
   "올리브영": {
    "why": "산관학 포럼에서 K소비재의 중남미 공략 전략을 공유했대요.",
    "topic": "중남미 공략 K소비재",
@@ -18032,34 +18060,36 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk4-NmW8DU9qARyE-FztimGrGvJ31XAAr5EhQM3HsEh6BrNyplC4M26XzAZD0"
   },
-  "풀럼 대 아스널": {
-   "why": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있대요.",
-   "topic": "풀럼 대 아스널 경기",
+  "쿠팡플레이": {
+   "why": "음악 권리자 단체들이 쿠팡플레이에 사용료 정산을 촉구했대요.",
+   "topic": "쿠팡플레이 저작권료 미정산 논란",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "premier league football match"
+    "q": "streaming app smartphone"
    },
-   "img": "https://m.dongqiudi.com/_zb/img/vcg/VCG31461414301.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100111631",
-   "story": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있어요. 아스널은 이번 시즌 경기당 평균 5.5회의 드리블 돌파만 허용해 리그 최소 기록을 세웠어요. 12월 31일 오전 2시 30분 두 팀의 경기가 열릴 예정이에요.",
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230084600005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230084600005",
+   "story": "국내 음악 권리자 단체들이 쿠팡플레이에 음악 사용료 정산을 촉구했어요. 쿠팡플레이가 서비스 출범 이후 6년째 음악 저작권 사용료를 정산하지 않았다는 주장이에요. 음저협은 사용할 자료를 받지 못해 미정산 금액조차 산정하지 못했다고 밝혔어요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9d0b044d-6f14-4582-abed-d7e378b4c921/thumb/?format=json",
-    "by": "Paolo Camera",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/81265351@N00/3299190035"
+    "u": "https://live.staticflickr.com/1669/23663827353_d2ebab7571_b.jpg",
+    "s": "https://api.openverse.org/v1/images/714027a1-d9f9-40e6-b959-b40d47d1009f/thumb/?format=json",
+    "by": "makeitkenya",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/132740829@N02/23663827353"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWXK81BKzc86rkNQ9tyR1FLYqdDlxiY0j18EgDPYihz7vC1Bxa8xnd88nbF7k"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVP5nHg8rhEr1l9SCd0l5MotE6AKtNk4jsTHuYlOGvJEeRMIYBI9XSn2jf3FQ"
   },
   "맨유 대 선덜랜드": {
    "why": "쿠냐와 더 리흐트의 선덜랜드전 출전이 불투명하대요.",
@@ -18090,34 +18120,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRloz9jTva6RHVhlgp5IRuircMHFdPo_jRSb9MYJiK4UDhgZamGfrLD5ItC6Q"
   },
-  "사찰": {
-   "why": "산속 사찰에 3억원대 마이바흐 차량이 포착되어 논란이 되었대요.",
-   "topic": "산속 사찰 마이바흐 논란",
+  "풀럼 대 아스널": {
+   "why": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있대요.",
+   "topic": "풀럼 대 아스널 경기",
    "tag": "",
    "by": "AI",
-   "ev": "큰돈",
-   "sec": "사회",
+   "ev": "",
+   "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "luxury sedan car"
+    "q": "premier league football match"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294737.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
-   "story": "태국의 한 산속 사찰에 3억 원이 넘는 마이바흐 차량이 포착되어 논란이 일었어요. 사찰 측은 주지 스님의 장거리 병원 진료를 위해 신도들이 기증한 차량이라고 해명했어요. 한편 정치권에서는 교복 행진 학생 사찰 의혹을 두고 공방이 이어졌어요.",
+   "img": "https://m.dongqiudi.com/_zb/img/vcg/VCG31461414301.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100111631",
+   "story": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있어요. 아스널은 이번 시즌 경기당 평균 5.5회의 드리블 돌파만 허용해 리그 최소 기록을 세웠어요. 12월 31일 오전 2시 30분 두 팀의 경기가 열릴 예정이에요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
-    "by": "jl.cernadas",
+    "u": "https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9d0b044d-6f14-4582-abed-d7e378b4c921/thumb/?format=json",
+    "by": "Paolo Camera",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
+    "src": "https://www.flickr.com/photos/81265351@N00/3299190035"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOZAvf8iSjbRnTyMtfT8KqRE9i7jjf7jq9IBcP16TAGJlVC7Z-OgrWhDd7rA"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWXK81BKzc86rkNQ9tyR1FLYqdDlxiY0j18EgDPYihz7vC1Bxa8xnd88nbF7k"
   },
   "새해 전야": {
    "why": "파리에서 열리는 새해 전야 행사와 금지 물품을 소개했대요.",
@@ -18179,34 +18209,34 @@
     "src": "https://www.flickr.com/photos/7197250@N06/3063516728"
    }
   },
-  "문상민": {
-   "why": "학생으로 위장한 형사 역할을 맡아 영화에 출연한대요.",
-   "topic": "문상민 영화 고딩형사 출연",
+  "사찰": {
+   "why": "산속 사찰에 3억원대 마이바흐 차량이 포착되어 논란이 되었대요.",
+   "topic": "산속 사찰 마이바흐 논란",
    "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "연예",
+   "ev": "큰돈",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "movie clapperboard"
+    "q": "luxury sedan car"
    },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/856358_444463_4549_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=856358",
-   "story": "문상민이 장성규, 최수영과 함께 오늘 저녁 7시 15분에 생방송되는 2026 KBS 연기대상 3MC를 맡았대요. 김혜윤과 함께 차기작 출연도 확정되어 앞으로의 활동이 기대를 모으고 있어요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294737.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
+   "story": "태국의 한 산속 사찰에 3억 원이 넘는 마이바흐 차량이 포착되어 논란이 일었어요. 사찰 측은 주지 스님의 장거리 병원 진료를 위해 신도들이 기증한 차량이라고 해명했어요. 한편 정치권에서는 교복 행진 학생 사찰 의혹을 두고 공방이 이어졌어요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3794/13880957485_620e98526d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/be76c69d-275f-4c1a-84a6-fcbae5371a4d/thumb/?format=json",
-    "by": "pavlinajane",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/60291025@N05/13880957485"
+    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
+    "by": "jl.cernadas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPJRFy6HUBK-LvLxfI1w4508nhwmPwA9J2cGcmIkbm2il3beaHMQpnaUbzpfU"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOZAvf8iSjbRnTyMtfT8KqRE9i7jjf7jq9IBcP16TAGJlVC7Z-OgrWhDd7rA"
   },
   "시그널": {
    "why": "조진웅 은퇴작이 된 시그널2가 7.4%의 자체 최고 시청률로 종영했대요.",
@@ -28730,7 +28760,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp16y8XIT5tO6b722qvdNpvadxicSnTQgayepBP5qIEOqj3xJ89vr0liNDkVo"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "경제",
    "sec2": []
   },
@@ -28756,7 +28786,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy_kI_GEixPTq0hXoofWQRMMkD56ig0XpgNjaSbK_K5QDLXKIVcuBpm0qx0xs"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "사회",
    "sec2": []
   },
@@ -28782,7 +28812,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHdyz4AtnwpFeyuf4v0lDugIBpa_G0O_k73O-N37BsPQRJqkO7yu_vp08jWp0"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28810,7 +28840,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIekPXDlHM2HdeUJ2V5UZXTH5Cblb0fvGQ4rnPIZGk7W6406A7ZjO56AMq81Y"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "연예",
    "sec2": []
   },
@@ -28836,7 +28866,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi3aOoAGQ-cYD0QTDcG5xKeEcahp1d33d9O_pShWQJYwfMu_xibyySaaSeNqA"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "생활",
    "sec2": []
   },
@@ -28862,7 +28892,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -28942,7 +28972,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJXvfCA5yKMJcNjrTfKm012p16qMO0zSWA3TGcLjrlRlC74ipUiyEM5lewpFY"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28968,18 +28998,76 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXyT3trXX89GYjDzQ2krvjpHlKEIt69D0ChP-HNkwqACT0JdLgFNag6i8-WDE"
     }
    ],
-   "at": "2026-12-31 05:16",
+   "at": "2026-12-31 05:23",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "쿠팡플레이",
+   "news": [
+    {
+     "t": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+     "u": "https://www.yna.co.kr/view/AKR20261230084600005",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVP5nHg8rhEr1l9SCd0l5MotE6AKtNk4jsTHuYlOGvJEeRMIYBI9XSn2jf3FQ"
+    },
+    {
+     "t": "쿠팡플레이, 6년째 저작권 사용료 외면…콘텐츠 흥행 뒤 창작자 홀대",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318962",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0_rDxpnMcpdI_UxazKPxn4xzpXIBVbQ1jUghERTFpGa7U3sxAARhREoCIkw"
+    },
+    {
+     "t": "쿠팡플레이 음악저작권료 6년째 미정산 논란…음저협, 금액조차 산정 못 해",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=359003",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtx-TFvuMD-gwikSU19voBQw5FvH0h9GdtVdeDrkK3yIHYWm7OUJvT2C3Isf8"
+    }
+   ],
+   "at": "2026-12-31 05:23",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-31 05:16",
+ "updated": "2026-12-31 05:23",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "쿠팡플레이",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+     "u": "https://www.yna.co.kr/view/AKR20261230084600005",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVP5nHg8rhEr1l9SCd0l5MotE6AKtNk4jsTHuYlOGvJEeRMIYBI9XSn2jf3FQ"
+    },
+    {
+     "t": "쿠팡플레이, 6년째 저작권 사용료 외면…콘텐츠 흥행 뒤 창작자 홀대",
+     "u": "https://www.straightnews.co.kr/news/articleView.html?idxno=318962",
+     "s": "스트레이트뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT0_rDxpnMcpdI_UxazKPxn4xzpXIBVbQ1jUghERTFpGa7U3sxAARhREoCIkw"
+    },
+    {
+     "t": "쿠팡플레이 음악저작권료 6년째 미정산 논란…음저협, 금액조차 산정 못 해",
+     "u": "https://www.greened.kr/news/articleView.html?idxno=359003",
+     "s": "녹색경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtx-TFvuMD-gwikSU19voBQw5FvH0h9GdtVdeDrkK3yIHYWm7OUJvT2C3Isf8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "풀럼 대 아스널",
    "traffic": "1000+",
@@ -29003,8 +29091,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXyT3trXX89GYjDzQ2krvjpHlKEIt69D0ChP-HNkwqACT0JdLgFNag6i8-WDE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29031,8 +29119,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJXvfCA5yKMJcNjrTfKm012p16qMO0zSWA3TGcLjrlRlC74ipUiyEM5lewpFY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29059,8 +29147,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29089,8 +29177,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi3aOoAGQ-cYD0QTDcG5xKeEcahp1d33d9O_pShWQJYwfMu_xibyySaaSeNqA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -29117,8 +29205,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy_kI_GEixPTq0hXoofWQRMMkD56ig0XpgNjaSbK_K5QDLXKIVcuBpm0qx0xs"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -29145,8 +29233,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp16y8XIT5tO6b722qvdNpvadxicSnTQgayepBP5qIEOqj3xJ89vr0liNDkVo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -29173,8 +29261,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHdyz4AtnwpFeyuf4v0lDugIBpa_G0O_k73O-N37BsPQRJqkO7yu_vp08jWp0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -29203,14 +29291,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIekPXDlHM2HdeUJ2V5UZXTH5Cblb0fvGQ4rnPIZGk7W6406A7ZjO56AMq81Y"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "문상민",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "[영상] “학생으로 위장한 형사 VS 형사같이 보이는 학생”…누가 진짜 학생일까, 영화 ‘고딩형사’",
@@ -29231,37 +29319,9 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIHMRtZaVt6ATR9-dAUb_Iw5j8WLKrPCAM10eUlkLBkBNBP6sl2_zQ83DxZVE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "고독사",
-   "traffic": "",
-   "news": [
-    {
-     "t": "고독사 4000명 처음 넘어, 하루 11명꼴…5060男이 절반",
-     "u": "https://www.donga.com/news/Society/article/all/20261230/135292105/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYMkKiNckeqnt9C3pJhDfmiSZ84VHcP5moy4ewI2H_cuY7jmst7g-4uCr-OTw"
-    },
-    {
-     "t": "[한국은 지금] 고독사 사망자 매년 증가. 50~60대가 절반 넘어",
-     "u": "https://www.voakorea.com/a/korea-lonely-death/8241872.html",
-     "s": "VOA 한국어 홈페이지",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT07dxGwJcCCwdEoJnGNYi-azuQbTEwXBx4Lq1OzfyjuDn9MBGFHBt3386XIWE"
-    },
-    {
-     "t": "작년 고독사 4천명 넘어…70대 이상 노인 17% 이상 늘어",
-     "u": "https://www.yna.co.kr/view/AKR20261230052700530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4u5CulIlnRHw6hrqfDcV1fOj_TU7idoHzfX2gvy1WfxspwgcV31hzd2_Q2Dw"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
    "sec2": []
   }
  ]
