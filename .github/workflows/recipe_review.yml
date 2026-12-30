@@ -1,0 +1,19 @@
+name: 밥판사 평가 서버 올리기
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['recipe/review/**', '.github/workflows/recipe_review.yml']
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_DEPLOY_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: npx --yes wrangler@4 deploy
+        working-directory: recipe/review
