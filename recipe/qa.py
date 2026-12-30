@@ -35,6 +35,8 @@ CHECK = r'''async () => {
   // 지난 점검에서 고친 것이 되살아나지 않는지
   for (const [a, b, want] of [['두부','찌개두부',true],['두부','순두부',false],['계란','삶은계란',true],['밥','찬밥',true],['김치','김치국물',true],['김치','열무김치',false],['새우','새우젓',false],['감자','감자전분',false]])
     if (covers(a, b) !== want) add('고친 것이 다시 깨짐', `${a}/${b}`);
+  if (parseItems('두부 2모, 계란, 우유').length !== 3 || parseItems('다진 마늘').length !== 1 || parseItems('올리브 오일').length !== 1) add('고친 것이 다시 깨짐', '여러 재료 나눠 담기');
+  for (const w of ['김치 찌게', '떡뽁이', '돼지 김치']) if (!found(w).length) add('고친 것이 다시 깨짐', `검색 ${w}`);
   return out;
 }'''
 
