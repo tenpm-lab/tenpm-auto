@@ -1438,7 +1438,7 @@
 "kw": "불",
 "best": 1,
 "first": "21:47",
-"last": "22:31",
+"last": "23:01",
 "sec": "사회",
 "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
 "ev": "",
@@ -1463,7 +1463,7 @@
 "kw": "디플러스 기아",
 "best": 1,
 "first": "22:04",
-"last": "22:47",
+"last": "23:01",
 "sec": "스포츠",
 "why": "자체 매각에 실패하면서 LCK가 참가권 매각 권한을 확보했대요.",
 "ev": "",
@@ -1482,7 +1482,7 @@
 "kw": "김다예",
 "best": 1,
 "first": "22:16",
-"last": "22:47",
+"last": "23:01",
 "sec": "연예",
 "why": "박수홍과 김다예의 딸 재이 양의 뭉클한 연말 성장기 영상이 공개됐대요.",
 "ev": "",
@@ -2294,7 +2294,7 @@
 "kw": "베냐민 네타냐후",
 "best": 2,
 "first": "22:04",
-"last": "22:47",
+"last": "23:01",
 "sec": "사회",
 "why": "실각 후에도 총리 관저 퇴거를 거부해 신임 총리가 호텔 생활을 한대요.",
 "ev": "",
@@ -2325,7 +2325,7 @@
 "kw": "김재원",
 "best": 2,
 "first": "22:16",
-"last": "22:47",
+"last": "23:01",
 "sec": "사회",
 "why": "배우 김재원님이 삼성서울병원 소아 환자를 위해 5천만원을 기부했대요.",
 "ev": "",
@@ -2337,6 +2337,25 @@
 "u": "https://enter.etoday.co.kr/news/view/307381",
 "s": "비즈엔터",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa8u61LvuZXLlf-5SOZW3G6TzkZzygue436ubpxUnc7JvN-CS4ZKNIgMB2zTU"
+}
+]
+},
+{
+"kw": "미나미 동생",
+"best": 2,
+"first": "22:47",
+"last": "23:01",
+"sec": "연예",
+"why": "미나미 동생에 대한 기사가 없어 빈 문자열로 처리했어요.",
+"ev": "",
+"topic": "미나미 동생",
+"story": "",
+"news": [
+{
+"t": "'2026 MBC 연예대상' 최초 외국인 MC 미나미…리센느, 여자 신인상까지 거머쥐었다",
+"u": "https://www.jemin.com/news/articleView.html?idxno=856185",
+"s": "제민일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxbrLEaQwyn6tjjWFvpjTUQdeQrY-6szVirlQSRLE9yF8-bjdUb-vF2pwh8CA"
 }
 ]
 },
@@ -3184,7 +3203,7 @@
 "kw": "내일 날씨",
 "best": 4,
 "first": "22:16",
-"last": "22:47",
+"last": "23:01",
 "sec": "생활",
 "why": "새해 첫날 매서운 한파가 밀려오며 체감온도가 영하 20도까지 떨어진대요.",
 "ev": "",
@@ -3698,6 +3717,25 @@
 ]
 },
 {
+"kw": "사천시",
+"best": 6,
+"first": "22:47",
+"last": "23:01",
+"sec": "사회",
+"why": "문화와 관광 기능을 통합한 문화관광재단 출범을 추진하고 있대요.",
+"ev": "",
+"topic": "사천시 문화관광재단 출범",
+"story": "사천시가 문화와 관광 기능을 통합한 문화관광재단 출범을 추진해요. 기존의 사천문화재단을 전환하는 방식으로 진행돼요. 오는 2028년 1월 출범을 목표로 하고 있대요.",
+"news": [
+{
+"t": "사천시, 문화·관광 기능 통합한 문화관광재단 출범 추진",
+"u": "https://www.newscj.com/news/articleView.html?idxno=3461908",
+"s": "천지일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgpl3eu9SEXAu33LF6_OlYVz0wgf8LTw69WYaAbKS3rk1sQOv-B71cs6gUI5Q"
+}
+]
+},
+{
 "kw": "삼성전기",
 "best": 7,
 "first": "00:01",
@@ -3806,25 +3844,6 @@
 "u": "https://www.jemin.com/news/articleView.html?idxno=856146",
 "s": "제민일보",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQCECw3sdixflPjYHs8u9CwfLli4tGHloy6T2ow9F3uuQVCxOfq586VlUYli28"
-}
-]
-},
-{
-"kw": "사천시",
-"best": 7,
-"first": "22:47",
-"last": "22:47",
-"sec": "사회",
-"why": "문화와 관광 기능을 통합한 문화관광재단 출범을 추진하고 있대요.",
-"ev": "",
-"topic": "사천시 문화관광재단 출범",
-"story": "사천시가 문화와 관광 기능을 통합한 문화관광재단 출범을 추진해요. 기존의 사천문화재단을 전환하는 방식으로 진행돼요. 오는 2028년 1월 출범을 목표로 하고 있대요.",
-"news": [
-{
-"t": "사천시, 문화·관광 기능 통합한 문화관광재단 출범 추진",
-"u": "https://www.newscj.com/news/articleView.html?idxno=3461908",
-"s": "천지일보",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgpl3eu9SEXAu33LF6_OlYVz0wgf8LTw69WYaAbKS3rk1sQOv-B71cs6gUI5Q"
 }
 ]
 },
