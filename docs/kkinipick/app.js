@@ -3,7 +3,7 @@ const NAME = '밥판사'; // 12/26 확정. 바꿀 때 여기와 index.html 의 <
 const $ = s => document.querySelector(s);
 const EMBED = !window.claude;
 const REVIEW_URL = 'https://kkinipick-review.kkinipick.workers.dev';   // 평가 모으는 서버(recipe/review)
-const GC = '';   // 방문 통계 GoatCounter 코드. 사장님이 사이트를 만들면 여기에 적는다(비어 있으면 세지 않음)
+const GC = 'bappansa';   // 방문 통계 GoatCounter 코드. 사장님이 사이트를 만들면 여기에 적는다(비어 있으면 세지 않음)
 if (GC) { const t = document.createElement('script'); t.async = true; t.src = 'gc.js'; t.dataset.goatcounter = `https://${GC}.goatcounter.com/count`; document.head.append(t); }
 const SCAN_URL = 'https://kkinipick-scan.kkinipick.workers.dev';   // 사진 읽기 서버(recipe/scan) 주소. 비어 있으면 사진 올리기를 숨긴다
 const watch = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
@@ -103,9 +103,14 @@ function parseItems(text) {
   return out;
 }
 
+// 레시피에 쓰이는 재료(또는 그 큰 이름)인가
+const isFood = t => { const c = canon(t); return !TOOLS.test(t.trim()) && (!c || BASIC.has(c) || VOCAB.includes(c) || VOCAB.some(v => covers(c, v))); };
+
 /* ---------- 데이터 ---------- */
 let DISH = [], byId = {}, VOCAB = [], PICK = {}, DMAP = {};
 let AI = new Set(), META = {}, CP = {};
+// 재료 목록에 섞여 온 주방 도구(키친타월·랩·꼬치 등)는 재료로 치지 않는다
+const TOOLS = /^(키친\s?타[월올]|(종이|쿠킹|알루미늄)?\s?(호일|포일)|(매직)?랩|비닐(봉투|장갑|팩)?|위생(장갑|팩|비닐)|지퍼백|이쑤시개|(나무)?꼬치|꼬치용 꼬지|실|면[보포]|휴지|물티슈|(주방)?세제)$/;
 // 만드는 순서는 화면이 뜬 뒤에 받는다
 let STEPS;
 function loadSteps() {
@@ -125,7 +130,7 @@ function prepare(rows) {
   const count = {};
   DISH = rows.map(d => ({ name: d.m, upd: d.u, rs: d.r.map(r => {
     const o = { id: r.id, title: r.t, ch: r.ch, views: r.v, likes: r.l, steps: Array(r.ns || 0).fill(''), serv: r.p, sv: r.sv, vq: r.vq, chef: r.c, dish: d.m,
-      ing: r.g.map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
+      ing: r.g.filter(([n]) => !TOOLS.test(n)).map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
     for (const x of o.ing) if (!x.b) count[x.c] = (count[x.c] || 0) + 1;
     byId[o.id] = o; return o;
   }) }));
@@ -345,18 +350,22 @@ const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
 const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; return [m ? `약 ${m >= 60 ? Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + m % 60 + '분' : '') : m + '분'}` : '', n ? `${r.serv ? '' : '약 '}${String(n).replace(/인분$/, '')}인분` : ''].filter(Boolean).join(' · '); };
 // 양념까지 모든 재료에 분량이 있는 레시피 (12/29 사장님 "얼만큼 들어가야 하는지도 나와야 해")
 // 인분 조절: 숫자로 시작하는 분량만 바꾼다. 못 바꾸는 것('6컵 반', '2큰술+1작은술')은 원래 양에 표시
-const SERV = {};   // 레시피마다 고른 인분(화면을 벗어나도 유지)
+const SERV = {};   // 대용량 레시피(10인분 이상)에서 고른 인분. 보통 레시피는 S.home(우리 집 인분)을 기억한다
 const baseServ = r => parseInt(r.serv || (META[r.id] || [])[1], 10) || 0;
 const num = t => t === '반' ? .5 : t.includes('/') ? t.split('/')[0] / t.split('/')[1] : +t;
 const amt = v => { if (v >= 10) return String(Math.round(v)); const x = String(Math.round(v * 4) / 4 || Math.round(v * 100) / 100); return { '0.25': '1/4', '0.5': '1/2', '0.75': '3/4' }[x] || x; };
+const serving = r => { const b = baseServ(r); return !b ? 0 : b >= 10 ? SERV[r.id] || b : S.home || b; };
 function scaled(r, q) {
-  const b = baseServ(r), n = SERV[r.id];
+  const b = baseServ(r), n = serving(r);
   if (!q || !b || !n || n === b || !/\d|^반/.test(q)) return q;
   const m = /^(약\s*)?(\d+\s*\/\s*\d+|\d+(?:\.\d+)?|반)(\s*[~∼-]\s*(\d+\/\d+|\d+(?:\.\d+)?))?([^\d]*)$/.exec(q.trim());
   if (!m || /반/.test(m[5])) return `${q} (${b}인분 기준)`;
   return (m[1] || '') + amt(num(m[2]) * n / b) + (m[4] ? '~' + amt(num(m[4]) * n / b) : '') + m[5];
 }
-const servBox = r => { const b = baseServ(r), n = SERV[r.id] || b; return b ? `<div class="serv"><span>인분${r.serv ? '' : ' <small>(AI 어림)</small>'}</span><button data-serv="-1" aria-label="한 명 줄이기"${n <= 1 ? ' disabled' : ''}>−</button><b>${n}인분</b><button data-serv="1" aria-label="한 명 늘리기"${n >= 20 ? ' disabled' : ''}>＋</button></div>` : ''; };
+const servBox = r => { const b = baseServ(r), n = serving(r); return b ? `<div class="serv"><span>인분${r.serv ? '' : ' <small>(AI 어림)</small>'}</span><button data-serv="-1" aria-label="한 명 줄이기"${n <= 1 ? ' disabled' : ''}>−</button><b>${n}인분</b><button data-serv="1" aria-label="한 명 늘리기"${n >= 20 ? ' disabled' : ''}>＋</button></div>${n !== b ? `<p class="servnote">원래 ${b}인분 레시피예요 · <button data-serv="0">원래대로</button></p>` : ''}` : ''; };
+// 장보기에 담은 재료가 어느 요리에 얼마나 필요한지 (S.need: 재료 이름 → 레시피 id)
+const needText = n => { const r = byId[(S.need || {})[n]]; if (!r) return ''; const x = r.ing.find(x => x.c === n), q = x && x.q !== '영상 확인' ? scaled(r, x.q) : ''; return [q, r.dish].filter(Boolean).join(' · '); };
+const needFrom = (names, id) => { S.need ||= {}; for (const n of names) if (byId[id]) S.need[n] = id; };
 
 // 다른 사람들의 평가
 const CROWD = {};
@@ -496,7 +505,7 @@ const V = {
     </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   buy() {
-    return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p>${S.buy.some(n => CP[n]) ? '<p class="sub" style="margin:-6px 0 12px;font-size:12px">쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>' : ''}${S.buy.length ? `<div class="box" style="padding:0">${S.buy.map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}</span><a href="${esc(CP[n] || 'https://www.coupang.com/np/search?q=' + encodeURIComponent(n))}" target="_blank" rel="noopener sponsored nofollow" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">${SHARE}공유하기</button>` : '<div class="empty">레시피에서 부족한 재료를 담으면 여기 모여요.<br><button class="line" data-tab="home" style="margin-top:12px">요리 고르러 가기</button></div>'}</div>`;
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p>${S.buy.some(n => CP[n]) ? '<p class="sub" style="margin:-6px 0 12px;font-size:12px">쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>' : ''}${S.buy.length ? `<div class="box" style="padding:0">${S.buy.map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}${needText(n) ? `<small class="nq">${esc(needText(n))}</small>` : ''}</span><a href="${esc(CP[n] || 'https://www.coupang.com/np/search?q=' + encodeURIComponent(n))}" target="_blank" rel="noopener sponsored nofollow" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">${SHARE}공유하기</button>` : '<div class="empty">레시피에서 부족한 재료를 담으면 여기 모여요.<br><button class="line" data-tab="home" style="margin-top:12px">요리 고르러 가기</button></div>'}</div>`;
   },
   confirm() {
     const c = cur.arg;
@@ -523,7 +532,7 @@ const V = {
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
     const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(nice(x.n))} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(scaled(r, x.q) || '영상 확인')}</span></div>`; };
     const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
-    return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:22px">${esc(r.title)}</h1><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
+    return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
     </div>
     <nav class="jump" aria-label="바로가기">${[['ing', '재료'], ['vid', '영상'], ['step', '만드는 순서']].map(([k, t]) => `<button data-jump="${k}">${t}</button>`).join('')}</nav>
     <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
@@ -533,7 +542,7 @@ const V = {
     <p class="sub" style="margin:10px 0 0">유튜브 조회 ${man(r.views)} · 좋아요 ${man(r.likes)}${my ? ' · 내 평가 ★' + my.s : ''}</p>
     <div class="act3">${EMBED ? `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener"><img src="https://www.gstatic.com/youtube/img/branding/favicon/favicon_192x192.png" alt="">유튜브</a>` : ''}<button class="line" data-share="r">${SHARE}공유하기</button><button class="line" data-save="${esc(r.id)}" aria-pressed="${sv}" style="${sv ? 'background:var(--ink);color:#fff' : ''}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="${sv ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>${sv ? '저장됨' : '저장'}</button></div>
     </div>
-    <div class="sec" id="j-step"><div class="sh"><h2>만드는 순서</h2><span class="sub">${SERV[r.id] && SERV[r.id] !== baseServ(r) ? `재료 표시는 ${SERV[r.id]}인분 · 글 속 양은 ${baseServ(r)}인분` : '분량은 전체 양'}</span></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}${stepChips(r, s)}</span></div>`).join('') : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
+    <div class="sec" id="j-step"><div class="sh"><h2>만드는 순서</h2><span class="sub">${serving(r) !== baseServ(r) ? `재료 표시는 ${serving(r)}인분 · 글 속 양은 ${baseServ(r)}인분` : '분량은 전체 양'}</span></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}${stepChips(r, s)}</span></div>`).join('') : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
     <div class="pad" style="padding-top:4px"><p class="sub" style="margin:0 0 6px"><b>틀린 곳이 있나요?</b> ${BOSS ? '누르고 열린 화면에서 초록 버튼까지 (사장님 모드)' : '누르면 알려져요.'}</p><div class="tabs" style="flex-wrap:wrap">${WRONG.map(w => `<button class="tab" data-wrong="${esc(r.id)}" data-why="${w}">${w}</button>`).join('')}</div></div>
     <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div><div id="crowd" data-id="${esc(r.id)}">${crowdText(CROWD[r.id])}</div>${my ? `<div class="box" style="margin-top:10px">내 평가 ★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : ''}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">별점·만들기·또 할래요는 모두의 평가에 합쳐지고, 한 줄 팁은 내 폰에만 남아요.</p></div>${r.steps.length ? `<div class="stick"><button class="cta" data-cook="${esc(r.id)}">👩‍🍳 요리 시작하기</button></div>` : ''}`;
   },
@@ -581,9 +590,9 @@ function render() {
   document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === cur.v));
   $('#buyn').textContent = S.buy.length || '';
 }
-function toast(t, undo) {
+function toast(t, undo, label = '되돌리기') {
   const el = $('#toast'); el.textContent = t;
-  if (undo) { const b = document.createElement('button'); b.textContent = '되돌리기'; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); undo(); }; el.append(b); }
+  if (undo) { const b = document.createElement('button'); b.textContent = label; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); undo(); }; el.append(b); }
   el.classList.toggle('act', !!undo); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), undo ? 4000 : 2600);
 }
 
@@ -821,7 +830,7 @@ function kakao(kind, text, url, r) {
 async function share(kind) {
   const base = location.origin + location.pathname, r = byId[cur.arg];
   const [text, url] = kind === 'r' ? [`땅땅땅! 오늘은 ${r.dish} 🍚`, `${base}?r=${encodeURIComponent(r.id)}`]
-    : kind === 'd' ? [`땅땅땅! 오늘은 ${cur.arg} 🍚`, `${base}?d=${encodeURIComponent(cur.arg)}`] : [`장보기 목록\n- ${S.buy.join('\n- ')}`, ''];
+    : kind === 'd' ? [`땅땅땅! 오늘은 ${cur.arg} 🍚`, `${base}?d=${encodeURIComponent(cur.arg)}`] : [`장보기 목록\n- ${S.buy.map(n => needText(n) ? `${n} (${needText(n)})` : n).join('\n- ')}`, ''];
   if (kakao(kind, text, url, r)) return;   // 기본은 카톡, 안 될 때만 폰의 공유 목록
   try {
     if (navigator.share) await navigator.share(url ? { text, url } : { text });
@@ -864,8 +873,8 @@ document.addEventListener('click', e => {
   else if (d.wrong) report(d.wrong, d.why);
   else if (d.rec) go('rec', d.rec);
   else if (d.group) { st.group = d.group; render(); }
-  else if (d.buy) { S.buy = S.buy.includes(d.buy) ? S.buy.filter(n => n !== d.buy) : [...S.buy, d.buy]; keep(); const y = scrollY; redraw(y); }
-  else if (d.buyall) { const add = miss(byId[d.buyall]).filter(n => !S.buy.includes(n)); S.buy.push(...add); keep(); redraw(scrollY); toast(`장보기에 ${add.length}개 담았어요`); }
+  else if (d.buy) { S.buy = S.buy.includes(d.buy) ? S.buy.filter(n => n !== d.buy) : [...S.buy, d.buy]; if (cur.v === 'rec') needFrom([d.buy], cur.arg); keep(); const y = scrollY; redraw(y); }
+  else if (d.buyall) { const add = miss(byId[d.buyall]).filter(n => !S.buy.includes(n)); S.buy.push(...add); needFrom(add, d.buyall); keep(); redraw(scrollY); toast(`장보기에 ${add.length}개 담았어요`); }
   else if (d.bought) { const n = d.bought, i = S.buy.indexOf(n), had = S.fridge.some(f => f.n === canon(n)); S.buy.splice(i, 1); addItem(n); keep(); render(); toast(`${n} 냉장고에 넣었어요`, () => { S.buy.splice(i, 0, n); if (!had) S.fridge = S.fridge.filter(f => f.n !== canon(n)); keep(); render(); }); }
   else if (d.unbuy) { const i = S.buy.indexOf(d.unbuy); S.buy.splice(i, 1); keep(); render(); toast(`${d.unbuy} 뺐어요`, () => { S.buy.splice(i, 0, d.unbuy); keep(); render(); }); }
   else if (d.share) share(d.share);
@@ -898,7 +907,7 @@ document.addEventListener('click', e => {
   else if ('next' in d) { if (ck.i < ck.r.steps.length - 1) setStep(ck.i + 1); else { const id = ck.r.id; stopCook(); openReview(id); } }
   else if ('timer' in d) { if (ck.end) ck.end = 0; else { if (!ck.left) ck.left = secs(ck.r.steps[ck.i]); ck.end = Date.now() + ck.left * 1000; } drawCook(); }
   else if (d.review) openReview(d.review);
-  else if (d.serv) { const r = byId[cur.arg]; SERV[r.id] = Math.min(20, Math.max(1, (SERV[r.id] || baseServ(r)) + +d.serv)); redraw(scrollY); }
+  else if (d.serv) { const r = byId[cur.arg], n = +d.serv ? Math.min(20, Math.max(1, serving(r) + +d.serv)) : 0; if (baseServ(r) >= 10) { if (n) SERV[r.id] = n; else delete SERV[r.id]; } else { if (n) S.home = n; else delete S.home; keep(); } redraw(scrollY); }
   else if (d.star) { saveTip(); st.rv.s = +d.star; render(); }
   else if (d.opt) { saveTip(); st.rv[d.opt] = d.v; render(); }
   else if (d.gone) { saveTip(); const g = st.rv.gone; g.includes(d.gone) ? g.splice(g.indexOf(d.gone), 1) : g.push(d.gone); render(); }
@@ -916,8 +925,13 @@ function openReview(id) { st.rv = reviewForm(id); go('review', id); }
 document.addEventListener('submit', e => {
   e.preventDefault();
   const i = $('#addi'); if (!i || !i.value.trim()) return;
-  for (const x of parseItems(i.value)) addItem(x.n, x.q);
+  const odd = [];
+  for (const x of parseItems(i.value)) if (isFood(x.n)) addItem(x.n, x.q); else odd.push(x);
   keep(); render(); $('#addi').focus();
+  if (!odd.length) return;
+  const names = odd.map(x => x.n).join(', '), typo = odd.every(x => !/[가-힣a-z]/i.test(x.n));
+  if (typo) toast(`‘${names}’ — 다시 입력해 주세요`);
+  else toast(`‘${names}’은(는) 레시피에 없는 재료예요`, () => { odd.forEach(x => addItem(x.n, x.q)); keep(); render(); }, '그래도 담기');
 });
 document.addEventListener('input', e => {
   if (e.target.id !== 'q') return;

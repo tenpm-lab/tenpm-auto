@@ -41,6 +41,7 @@ CHECK = r'''async () => {
   if (fits().filter(f => !f.m.length).some(f => view(f).name === '스테이크')) add('고친 것이 다시 깨짐', '두부만 있는데 스테이크');
   S.fridge = [];
   if (DISH.find(d => d.name === '식혜')?.rs.some(r => !r.ing.some(x => x.c.includes('엿기름') || x.c.includes('엿질금')))) add('고친 것이 다시 깨짐', '식혜 엿기름 빠짐');
+  if (DISH.some(d => d.rs.some(r => r.ing.some(x => TOOLS.test(x.n)))) || isFood('키친타월') || isFood('ㅁㄴㅇㄹ') || !isFood('두부')) add('고친 것이 다시 깨짐', '도구·아무 말이 재료로 담김');
   return out;
 }'''
 
