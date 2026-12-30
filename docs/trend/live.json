@@ -996,7 +996,7 @@
   {
    "kw": "박병 은",
    "first": "07:30",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -1024,7 +1024,7 @@
   {
    "kw": "퇴직",
    "first": "07:30",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -1052,7 +1052,7 @@
   {
    "kw": "구축함",
    "first": "07:30",
-   "last": "07:31",
+   "last": "07:46",
    "best": 3,
    "news": [
     {
@@ -1082,7 +1082,7 @@
   {
    "kw": "한국지엠",
    "first": "07:30",
-   "last": "07:31",
+   "last": "07:46",
    "best": 4,
    "news": [
     {
@@ -1134,81 +1134,95 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "평촌신도시",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "안양시, 평촌신도시 6개 구역 모두 특별정비구역 지정",
+     "u": "https://www.yna.co.kr/view/AKR20261230160900061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxMqgSZP6samKc1Jhg_0S9pkXiAEkBo8TYJYgBFamZNrlz12CqD0EBe7Xsp8Q"
+    },
+    {
+     "t": "평촌신도시 2만가구 재건축 가시화…이주민 어디로 가나",
+     "u": "https://www.newsis.com/view/NISX20261230_0003930304",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4fOzbLu9tPeq9zP8cIdpG16MMo2fVDe7A8osFv1kJLCEpK2irI_q6Gg1wlE"
+    },
+    {
+     "t": "최대호 안양시장, 평촌신도시 정비사업 속도…\"신청 6개 구역 모두 지정\"",
+     "u": "https://www.ajunews.com/view/20261230214559547",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHrTrYUOPVdWrLsYKfWlZkwupt-C4chyhQzPYUCeWQikzcN47a7Y7AZDWTV8I"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "알렉스 바에나",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "[오피셜] 이강인 웃을 공식발표! \"강도 높은 훈련 소화\"...아틀레티코 핵심 바에나 조기 컴백",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701822",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZIa_HmH_kafhmSVyJpoZj3S-DYLW_dGXSp67pn6gc77C9bTRZBobE-gMsuXA"
+    },
+    {
+     "t": "‘이강인 부담 덜었다!’ 7골 5도움 아틀레티코 에이스 바에나, 부상 딛고 그라운드 복귀 시동...“무리하지 않고 준비”",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701746",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGG_m95asLCFL73NTrNIIOynvdbz_RHL_x0Avvx5zxIOJKpc70q8lmi97qbP4"
+    },
+    {
+     "t": "[오피셜] ‘깜짝’ 공식발표 나왔다, 韓 축구 에이스 이강인 도울 ‘든든한 지원군’ 복귀…예상보다 ‘빠른 회복’ 바에나 개인훈련 시작",
+     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%81%E1%85%A1%E1%86%B7%E1%84%8D%E1%85%A1%E1%86%A8-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%82%E1%85%A1%E1%84%8B%E1%85%AA%E1%86%BB%E1%84%83%E1%85%A1-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%83%E1%85%A9%E1%84%8B%E1%85%AE%E1%86%AF-%E1%84%83%E1%85%B3%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%80%E1%85%AE%E1%86%AB-%E1%84%87%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B1--%E1%84%8B%E1%85%A8%E1%84%89%E1%85%A1%E1%86%BC%E1%84%87%E1%85%A9%E1%84%83%E1%85%A1-%E1%84%88%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%92%E1%85%AC%E1%84%87%E1%85%A9%E1%86%A8-%E1%84%87%E1%85%A1%E1%84%8B%E1%85%A6%E1%84%82%E1%85%A1-%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%92%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%8C%E1%85%A1%E1%86%A8/blt9d03f66e4d7cdc4d",
+     "s": "Goal.com",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNm6IMwr5Hp9O-K1rvVKbTHJ_ERgDcClslZyNy1xVZHecAzXRxKi6Vf2INeM0"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "회사",
+   "first": "07:46",
+   "last": "07:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+     "u": "https://www.hankyung.com/article/2026123018451",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzb_56Hli1bJFklyYVd6Wq5Vq_u39XWeV67mQZ1iWacrNaJppT7zGd4sw3o6o"
+    },
+    {
+     "t": "올해 수익률 왕좌, 6배 뛴 대한광통신…안철수 '안랩'도 537%↑",
+     "u": "https://www.newsis.com/view/NISX20261230_0003929913",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeFNRtbWt-tVFyCdImvjwuIMNT5Lmsj7xjwTI7_NyttDuAZhCjj1YG9sN-nss"
+    },
+    {
+     "t": "[아주증시포커스] 올해 주가상승률 1위는 '안랩'…전선주도 '훨훨' 外",
+     "u": "https://www.ajunews.com/view/20261230074322619",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShisvOdHPHB7J8qv8KEwb_TaDksbBst4c-Y78oPL9Wjg_VNhZL5EXh_vWhRZI"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "노경필": {
-   "why": "국회 탄핵소추단이 계엄날 성명서와 관련된 법원행정처장 발언을 증거로 제출했대요.",
-   "topic": "노경필 자료 관련 의혹",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "supreme court building"
-   },
-   "img": "https://image.imnews.imbc.com/replay/2026/nwdesk/article/__icsFiles/afieldfile/2026/12/25/desk_20261225_195447_1_5_Large.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003208_37004.html",
-   "story": "국회 탄핵소추단이 계엄날 성명서와 관련된 법원행정처장 발언을 증거로 제출했대요. 조희대 대법원장 측의 강경한 성명서 준비 주장을 반박하기 위한 거래요. 오는 29일 헌재의 탄핵심판 첫 변론준비기일을 앞두고 있어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
-    "s": "https://api.openverse.org/v1/images/33baeb4b-a835-4c28-a1d5-0bae5aeed556/thumb/?format=json",
-    "by": "Joe Ravi",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=16959908"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZir2IpgAKeTtUoMgt7EFTRhv4tRPmzUY6hD7Jd2zgP6tIKI7wlyFKFDJxzUQ"
-  },
-  "김혜성": {
-   "why": "내년 개막 로스터 경쟁에 빨간불이 켜졌고 트레이드 전망도 나왔대요.",
-   "topic": "김혜성 로스터 경쟁",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
-   },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2026/12/19/77e76e40-4b2f-4c7e-a08f-37ea5e346579.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20261218152148824",
-   "story": "LA 다저스의 내야수 김혜성이 국내에서 고강도 타격 훈련을 소화하며 메이저리그 잔류와 주전 도약을 목표로 하고 있어요. 하지만 다저스가 베테랑 내야수 에이브러햄 토로 등과 마이너리그 계약을 맺으며 내야 경쟁자가 늘어났어요. 앞으로 치열한 로스터 경쟁 속에서 어떤 결과를 낼지 주목돼요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ-ocXDFm6iZA8M-ghuFZVWxjATPOZHuF9BWlWAKVxgsTzZ8RN_nzqpAXnDGs"
-  },
-  "한국경제tv": {
-   "why": "",
-   "tag": "",
-   "by": "기사",
-   "topic": "",
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://img.wowtv.co.kr/thumb/778x403_default_thumb.png",
-   "imgs": "한국경제TV",
-   "imgu": "https://www.wowtv.co.kr/Broad/ProgramMain/Index?menuSeq=644&programCode=P4048&broadWatchNumber=152294"
-  },
   "이규혁": {
    "why": "이규혁과 손담비가 20개월 딸에게 명품 패딩을 선물하며 럭셔리한 크리스마스를 보냈대요.",
    "topic": "이규혁 손담비 딸 명품 패딩 선물",
@@ -12096,35 +12110,6 @@
     "src": "https://www.flickr.com/photos/79874304@N00/76176231"
    }
   },
-  "회사": {
-   "why": "지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요.",
-   "topic": "지주회사 규제 사각지대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern corporate office"
-   },
-   "img": "https://img8.yna.co.kr/photo/cms/2026/05/30/15/PCM20260530000015990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229064200002",
-   "story": "공정거래위원회가 2026년 지주회사 소유 및 출자 현황을 공개했어요. 지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요. 경쟁당국은 편법적 지배력 확대와 사익편취 가능성을 계속 점검해야 한다고 지적했어요.",
-   "sd": "2026-12-29",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaDYlfu2HlfESDkbP7NgSIqEKLTlOFY8UaLUSaAmKhosd38ttouo5vKc0aURE",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1412/1264424156_24f4571b10_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9ceafcbe-ebf3-44b7-9b41-ac298701e29f/thumb/?format=json",
-    "by": "mark sebastian",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/71865026@N00/1264424156"
-   }
-  },
   "클로드": {
    "why": "앤트로픽의 클로드 데스크톱이 이용자 정보를 무단 수집했다는 논란이 일었대요.",
    "topic": "클로드 무단 정보 수집",
@@ -18498,63 +18483,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9hmd3DU4BEPEpgJfG9siji_DT1Kf2Z9Zs2flm-en5zHF5NvhL2LxStCnGXIE"
   },
-  "퇴직": {
-   "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
-   "topic": "퇴직연금 반도체 몰빵 손실",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "stock market crash"
-   },
-   "img": "https://img.hankyung.com/photo/202612/ZK.46816937.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612224900v",
-   "story": "정부가 퇴직연금사업자에 대한 평가 방식을 노동자의 노후소득 보장과 운용수익률 중심로 전면 개편해요. 정량평가 비중을 75%까지 높이고 2028년부터는 전체 사업자의 순위도 공개해요. 이를 통해 사업자 간의 수익률 경쟁을 유도할 예정이래요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stock_Market_Crash_In_The_Saatchi_Gallery%2C_Chelsea_-_London._-_Flickr_-_Jim_Linwood.jpg",
-    "s": "https://api.openverse.org/v1/images/27e1d4e6-b9f5-472f-b877-2a8ecce87eab/thumb/?format=json",
-    "by": "Jim Linwood from London",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
-  },
-  "박병 은": {
-   "why": "교제하던 비연예인 연인과 내년 3월에 결혼식을 올린대요.",
-   "topic": "배우 박병은 3월 결혼",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ring"
-   },
-   "img": "https://img0.yna.co.kr/photo/yna/YH/2024/01/12/PYH2024011209330001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261230032700005",
-   "st": 2,
-   "sd": "2026-12-31",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5189/5555275297_3af7df309b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/504405e1-1a6d-4ae9-bbe8-089e8be7e456/thumb/?format=json",
-    "by": "slgckgc",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/14771153@N04/5555275297"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3qKVm8gc82E7-1d6tVYZjHji7W1OXWuDC639e4xXM5qab4r_oHWkbYAXVqxQ"
-  },
   "권희동": {
    "why": "박건우 선수가 NC와 4년 60억 원에 비FA 다년계약을 체결했대요.",
    "topic": "NC 박건우 비FA 다년계약",
@@ -18583,66 +18511,6 @@
     "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmYTce6jojy11CnFCP3oBrnKUaea8eH8Ak0imbFQlERZDoSKsPufZiyprFw8"
-  },
-  "구축함": {
-   "why": "한국과 캐나다가 구축함을 만들려는 진짜 이유가 주목을 받고 있어요.",
-   "topic": "캐나다 한국 구축함 건조",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "warship at sea"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.6eedfeb7c5fd4699a54df72c9a1fa8e5_R.jpeg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12246005",
-   "story": "캐나다가 총 75조 원 규모의 차세대 구축함 도입 사업에 HD현대중공업의 참여를 요청했어요. 이미 10년 넘게 묵힌 사업의 인도를 앞당기기 위해 한국과 손을 잡고 신형 구축함에 기존 설계를 재활용하는 방안을 추진 중이래요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://iip.smk.dk/iiif/jp2/kw52jc384_KMSsp657.tif.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
-    "s": "https://api.openverse.org/v1/images/7d1011f3-660c-4883-a29e-8d8a7363d281/thumb/?format=json",
-    "by": "Beecq, Jan Karel Donatus van",
-    "lic": "PD 1.0",
-    "src": "https://open.smk.dk/en/artwork/image/KMSsp657"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2lD-muCfiqRmHuVLWxd1kN8NHXd3X1KWevubRKqax1hdAeRQbby4NZXeSDAs"
-  },
-  "한국지엠": {
-   "why": "뷰익 엘렉트라 E7 사전예약과 내수 판매가 목표에 미달했대요.",
-   "topic": "한국지엠 뷰익 내수 미달",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "electric suv car"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123101003798900398261.jpg",
-   "imgs": "마켓인",
-   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01459606645684096",
-   "story": "지엠 한국사업장이 내수 반등을 위해 선보인 뷰익 엘렉트라 E7이 출시 첫 달부터 판매 부진을 겪고 있어요. 사전예약 목표 등에 미달하며 해외 완제품 수입의 한계가 드러났다는 분석이 나와요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7105/6849378716_4ff00c4741_b.jpg",
-    "s": "https://api.openverse.org/v1/images/458e69e7-c0ec-4e41-8192-9ddbd9f0ff82/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/6849378716"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFNJkNcmJv1eBPYfgYcYE1bEYdUA_oIhHMbrR_4jh_o6SI76jkuu2MvSro3oA"
   },
   "문화일보": {
    "why": "국민 64.8%가 탄핵 규탄 대학생 공감 조사 결과에 응답했대요.",
@@ -18705,6 +18573,196 @@
     "src": "https://www.flickr.com/photos/23208360@N07/4700443885"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+  },
+  "평촌신도시": {
+   "why": "안양시가 평촌신도시 6개 구역을 모두 특별정비구역으로 지정했대요.",
+   "topic": "평촌신도시 특별정비구역 지정",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "apartment construction site"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230160900061_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230160900061",
+   "story": "경기 안양시가 올해 신청된 평촌신도시 6개 구역을 모두 특별정비구역으로 지정했어요. 이번 지정으로 2만가구에 가까운 재건축 사업이 가시화됐어요. 다만 이주 수요가 집중되면서 안양시는 사업 추진 일정 조정을 검토하고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxMqgSZP6samKc1Jhg_0S9pkXiAEkBo8TYJYgBFamZNrlz12CqD0EBe7Xsp8Q"
+  },
+  "알렉스 바에나": {
+   "why": "부상을 딛고 그라운드 복귀를 위해 개인훈련을 시작했대요.",
+   "topic": "알렉스 바에나 조기 컴백",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer training session"
+   },
+   "img": "https://cdn.interfootball.co.kr/news/thumbnail/202612/701822_839009_3117_v150.jpg",
+   "imgs": "인터풋볼",
+   "imgu": "https://www.interfootball.co.kr/news/articleView.html?idxno=701822",
+   "story": "아틀레티코 마드리드의 알렉스 바에나가 부상을 딛고 그라운드 복귀를 위해 개인훈련을 시작했어요. 구단 홈페이지를 통해 훈련 소집된 모습이 공개되며 예상보다 빠른 회복세를 보이고 있어요. 무리하지 않고 복귀를 준비 중이래요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZIa_HmH_kafhmSVyJpoZj3S-DYLW_dGXSp67pn6gc77C9bTRZBobE-gMsuXA"
+  },
+  "박병 은": {
+   "why": "교제하던 비연예인 연인과 내년 3월에 결혼식을 올린대요.",
+   "topic": "배우 박병은 3월 결혼",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "wedding ring"
+   },
+   "img": "https://img0.yna.co.kr/photo/yna/YH/2024/01/12/PYH2024011209330001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230032700005",
+   "st": 2,
+   "sd": "2026-12-31",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5189/5555275297_3af7df309b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/504405e1-1a6d-4ae9-bbe8-089e8be7e456/thumb/?format=json",
+    "by": "slgckgc",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/14771153@N04/5555275297"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3qKVm8gc82E7-1d6tVYZjHji7W1OXWuDC639e4xXM5qab4r_oHWkbYAXVqxQ"
+  },
+  "퇴직": {
+   "why": "퇴직연금을 반도체 주식에 몰빵했다가 손실을 봤대요.",
+   "topic": "퇴직연금 반도체 몰빵 손실",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "stock market crash"
+   },
+   "img": "https://img.hankyung.com/photo/202612/ZK.46816937.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612224900v",
+   "story": "정부가 퇴직연금사업자에 대한 평가 방식을 노동자의 노후소득 보장과 운용수익률 중심로 전면 개편해요. 정량평가 비중을 75%까지 높이고 2028년부터는 전체 사업자의 순위도 공개해요. 이를 통해 사업자 간의 수익률 경쟁을 유도할 예정이래요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/78/Stock_Market_Crash_In_The_Saatchi_Gallery%2C_Chelsea_-_London._-_Flickr_-_Jim_Linwood.jpg",
+    "s": "https://api.openverse.org/v1/images/27e1d4e6-b9f5-472f-b877-2a8ecce87eab/thumb/?format=json",
+    "by": "Jim Linwood from London",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=92918243"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqZqpM4UZQNi9JjqZ1DkvgOlB373lT3-cM29h5nAlPbbDAUS0oOEgcpDvVVQQ"
+  },
+  "구축함": {
+   "why": "한국과 캐나다가 구축함을 만들려는 진짜 이유가 주목을 받고 있어요.",
+   "topic": "캐나다 한국 구축함 건조",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "warship at sea"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/30/news-p.v1.20261230.6eedfeb7c5fd4699a54df72c9a1fa8e5_R.jpeg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12246005",
+   "story": "캐나다가 총 75조 원 규모의 차세대 구축함 도입 사업에 HD현대중공업의 참여를 요청했어요. 이미 10년 넘게 묵힌 사업의 인도를 앞당기기 위해 한국과 손을 잡고 신형 구축함에 기존 설계를 재활용하는 방안을 추진 중이래요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://iip.smk.dk/iiif/jp2/kw52jc384_KMSsp657.tif.reconstructed.tif.jp2/full/!2048,/0/default.jpg",
+    "s": "https://api.openverse.org/v1/images/7d1011f3-660c-4883-a29e-8d8a7363d281/thumb/?format=json",
+    "by": "Beecq, Jan Karel Donatus van",
+    "lic": "PD 1.0",
+    "src": "https://open.smk.dk/en/artwork/image/KMSsp657"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ2lD-muCfiqRmHuVLWxd1kN8NHXd3X1KWevubRKqax1hdAeRQbby4NZXeSDAs"
+  },
+  "한국지엠": {
+   "why": "뷰익 엘렉트라 E7 사전예약과 내수 판매가 목표에 미달했대요.",
+   "topic": "한국지엠 뷰익 내수 미달",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "electric suv car"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123101003798900398261.jpg",
+   "imgs": "마켓인",
+   "imgu": "https://marketin.edaily.co.kr/News/ReadE?newsId=01459606645684096",
+   "story": "지엠 한국사업장이 내수 반등을 위해 선보인 뷰익 엘렉트라 E7이 출시 첫 달부터 판매 부진을 겪고 있어요. 사전예약 목표 등에 미달하며 해외 완제품 수입의 한계가 드러났다는 분석이 나와요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7105/6849378716_4ff00c4741_b.jpg",
+    "s": "https://api.openverse.org/v1/images/458e69e7-c0ec-4e41-8192-9ddbd9f0ff82/thumb/?format=json",
+    "by": "jurvetson",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44124348109@N01/6849378716"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFNJkNcmJv1eBPYfgYcYE1bEYdUA_oIhHMbrR_4jh_o6SI76jkuu2MvSro3oA"
+  },
+  "회사": {
+   "why": "지주회사 체제 밖의 계열사가 늘고 국외계열사를 통한 우회출자가 포착됐대요.",
+   "topic": "지주회사 규제 사각지대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern corporate office"
+   },
+   "img": "https://img8.yna.co.kr/photo/cms/2026/05/30/15/PCM20260530000015990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229064200002",
+   "story": "올해 국내 증시에서 가장 높은 주가 상승률을 기록한 종목은 6배 넘게 뛴 대한광통신으로 나타났어요. 안철수 국민의힘 의원이 창업한 안랩도 537% 넘게 오르며 근소한 차이로 2위에 올랐어요. 코인베이스는 입금 처리 버그로 회사 자금을 탈취당해 원인 파악에 나섰어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaDYlfu2HlfESDkbP7NgSIqEKLTlOFY8UaLUSaAmKhosd38ttouo5vKc0aURE",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1412/1264424156_24f4571b10_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9ceafcbe-ebf3-44b7-9b41-ac298701e29f/thumb/?format=json",
+    "by": "mark sebastian",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/71865026@N00/1264424156"
+   }
   }
  },
  "recent": [
@@ -19206,7 +19264,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ47hjEgfDMns_FsYMevKjad46Za-fqNonFTkXlrFz-SBXot2_Nly6Mw_9MEBw"
     }
    ],
-   "at": "2026-12-31 07:31",
+   "at": "2026-12-31 07:46",
    "sec": "경제",
    "sec2": []
   },
@@ -19288,60 +19346,6 @@
    ],
    "at": "2026-12-31 06:46",
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "재판",
-   "news": [
-    {
-     "t": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
-     "u": "https://www.yna.co.kr/view/AKR20261226043300004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8VGZTNZXeyG7gj9prvYCUTOWfQJ2OJWa5Ev4dOcBIWNu2U-LTR_zMIaBNfsQ"
-    },
-    {
-     "t": "대법원, 기피신청 받은 법관 그대로 소송 진행 유죄 내린 원심 파기환송",
-     "u": "https://www.lawissue.co.kr/view.php?ud=2026122713104648029a8c8bf58f_12",
-     "s": "로이슈",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNfXiVTZVR8p2BC8bbnihcu-wxASvhC0DX-DqeNEXBNZmWX9loXnhjJ0paRfc"
-    },
-    {
-     "t": "법관 기피신청 불복 중 재판 진행은 위법… 대법 “절차 효력 없어”",
-     "u": "https://biz.chosun.com/topics/law_firm/2026/12/28/6MM2QNO2MFGNBLFBGTNNCMAZHM/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5BjdUFHg1c0wOVYjCEmW1pPIvz5GCFnWjCJVQCFyTFHQaYQCXZnhhWN-_Qd0"
-    }
-   ],
-   "at": "2026-12-28 07:31",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
-  },
-  {
-   "kw": "박서진",
-   "news": [
-    {
-     "t": "[잇슈#태그] ‘말자 할매’ 통했다…김영희, 첫 KBS 연예대상",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749055",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzfjkPX7zJmW0IEI-eLBy6jqUCt3nB3iFtEmz520bGbjlTEit-P4-2p7tPKUI"
-    },
-    {
-     "t": "[ET포토] 김종민, '올해의 예능인상 수상'",
-     "u": "https://www.etnews.com/20261227000162",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXA6mUxysBjpDHf-mQ3P3xANk7FRoGtcJfssMnRZ-SsSuCz6RcLkJvJF6WDk8"
-    },
-    {
-     "t": "박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거",
-     "u": "https://www.mk.co.kr/news/hot-issues/12243545",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2zzgh6k_CSRxBAl5lwBBH2spgObU_XnUDb94z5RBajLoPd07kRg01i-4Btw8"
-    }
-   ],
-   "at": "2026-12-28 07:31",
-   "sec": "연예",
    "sec2": []
   },
   {
@@ -19427,34 +19431,6 @@
    "sec": "스포츠",
    "sec2": [
     "연예"
-   ]
-  },
-  {
-   "kw": "이라크",
-   "news": [
-    {
-     "t": "유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공략",
-     "u": "https://www.g-enews.com/article/Politics/2026/12/20261225184853692fbbec65dfb_1",
-     "s": "글로벌이코노믹",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHR0cofLKS1JhRMSUeQiD1q7quSlkIcT_AnlE0aeqCSNuUVEg7gdOt1u6vt8c"
-    },
-    {
-     "t": "이란 매체 \"호르무즈 인근서 유조선 4척 기뢰와 충돌\"",
-     "u": "https://www.yna.co.kr/view/AKR20261226051100109",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuvo1Pg8eMmtbUINnoqSUSft10NCuJxo3WEoaOSFyatd3KwEjo9jU2PBYVZGU"
-    },
-    {
-     "t": "이란군 “호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생”",
-     "u": "https://www.donga.com/news/Inter/article/all/20261226/135269355/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5KO55yxj1KN_CICQgwSoyNmrlZNVgTgHyF18WAYWGP7io_Q4QA4-qQMQwM2w"
-    }
-   ],
-   "at": "2026-12-28 07:31",
-   "sec": "경제",
-   "sec2": [
-    "사회"
    ]
   },
   {
@@ -23881,25 +23857,25 @@
    "kw": "회사",
    "news": [
     {
-     "t": "지주회사 규제 사각지대 여전…국외계열사 통한 우회출자 33건",
-     "u": "https://www.yna.co.kr/view/AKR20261229064200002",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaDYlfu2HlfESDkbP7NgSIqEKLTlOFY8UaLUSaAmKhosd38ttouo5vKc0aURE"
+     "t": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+     "u": "https://www.hankyung.com/article/2026123018451",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzb_56Hli1bJFklyYVd6Wq5Vq_u39XWeV67mQZ1iWacrNaJppT7zGd4sw3o6o"
     },
     {
-     "t": "지주사 총수 지분율 1년새 4%p 상승…체제 밖 계열사도 늘었다",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451696",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_4kyrq1-ByMzwhCPgXwtSwcm6DLasD34zvWpk0NoEpW8YS-tap6ReYL-juQ"
+     "t": "올해 수익률 왕좌, 6배 뛴 대한광통신…안철수 '안랩'도 537%↑",
+     "u": "https://www.newsis.com/view/NISX20261230_0003929913",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeFNRtbWt-tVFyCdImvjwuIMNT5Lmsj7xjwTI7_NyttDuAZhCjj1YG9sN-nss"
     },
     {
-     "t": "대기업 지주사 ‘브랜드 사용료’ 1.5조…LG·SK가 절반 가까이",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=03539126645683440&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_RLahGPPiunacNdR15Hkw3oWFmlDf7udAnrCGxzyGiqY99iljIS8C5M9HCNM"
+     "t": "[아주증시포커스] 올해 주가상승률 1위는 '안랩'…전선주도 '훨훨' 外",
+     "u": "https://www.ajunews.com/view/20261230074322619",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShisvOdHPHB7J8qv8KEwb_TaDksbBst4c-Y78oPL9Wjg_VNhZL5EXh_vWhRZI"
     }
    ],
-   "at": "2026-12-29 16:01",
+   "at": "2026-12-31 07:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29580,7 +29556,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5cOAKdQN3bzdAnrNX2J_h_o2IWJxxyOsGSpY8kwYc5YlTFdobNShl1FgRWlg"
     }
    ],
-   "at": "2026-12-31 07:31",
+   "at": "2026-12-31 07:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29606,7 +29582,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZu_3NHoBTe0Yjyz1XemVKpuWrOYFnVphupDOMueYdgpZuHhFhrr2WJ5ESCR4"
     }
    ],
-   "at": "2026-12-31 07:31",
+   "at": "2026-12-31 07:46",
    "sec": "정치",
    "sec2": [
     "경제"
@@ -29634,7 +29610,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREP4W061T8bVA1gLXMyPNT959uvjf8leoAvBWeYwdeodqtN_sae825AYLySkI"
     }
    ],
-   "at": "2026-12-31 07:31",
+   "at": "2026-12-31 07:46",
    "sec": "경제",
    "sec2": []
   },
@@ -29663,17 +29639,157 @@
    "at": "2026-12-31 07:31",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "평촌신도시",
+   "news": [
+    {
+     "t": "안양시, 평촌신도시 6개 구역 모두 특별정비구역 지정",
+     "u": "https://www.yna.co.kr/view/AKR20261230160900061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxMqgSZP6samKc1Jhg_0S9pkXiAEkBo8TYJYgBFamZNrlz12CqD0EBe7Xsp8Q"
+    },
+    {
+     "t": "평촌신도시 2만가구 재건축 가시화…이주민 어디로 가나",
+     "u": "https://www.newsis.com/view/NISX20261230_0003930304",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4fOzbLu9tPeq9zP8cIdpG16MMo2fVDe7A8osFv1kJLCEpK2irI_q6Gg1wlE"
+    },
+    {
+     "t": "최대호 안양시장, 평촌신도시 정비사업 속도…\"신청 6개 구역 모두 지정\"",
+     "u": "https://www.ajunews.com/view/20261230214559547",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHrTrYUOPVdWrLsYKfWlZkwupt-C4chyhQzPYUCeWQikzcN47a7Y7AZDWTV8I"
+    }
+   ],
+   "at": "2026-12-31 07:46",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "알렉스 바에나",
+   "news": [
+    {
+     "t": "[오피셜] 이강인 웃을 공식발표! \"강도 높은 훈련 소화\"...아틀레티코 핵심 바에나 조기 컴백",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701822",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZIa_HmH_kafhmSVyJpoZj3S-DYLW_dGXSp67pn6gc77C9bTRZBobE-gMsuXA"
+    },
+    {
+     "t": "‘이강인 부담 덜었다!’ 7골 5도움 아틀레티코 에이스 바에나, 부상 딛고 그라운드 복귀 시동...“무리하지 않고 준비”",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701746",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGG_m95asLCFL73NTrNIIOynvdbz_RHL_x0Avvx5zxIOJKpc70q8lmi97qbP4"
+    },
+    {
+     "t": "[오피셜] ‘깜짝’ 공식발표 나왔다, 韓 축구 에이스 이강인 도울 ‘든든한 지원군’ 복귀…예상보다 ‘빠른 회복’ 바에나 개인훈련 시작",
+     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%81%E1%85%A1%E1%86%B7%E1%84%8D%E1%85%A1%E1%86%A8-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%82%E1%85%A1%E1%84%8B%E1%85%AA%E1%86%BB%E1%84%83%E1%85%A1-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%83%E1%85%A9%E1%84%8B%E1%85%AE%E1%86%AF-%E1%84%83%E1%85%B3%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%80%E1%85%AE%E1%86%AB-%E1%84%87%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B1--%E1%84%8B%E1%85%A8%E1%84%89%E1%85%A1%E1%86%BC%E1%84%87%E1%85%A9%E1%84%83%E1%85%A1-%E1%84%88%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%92%E1%85%AC%E1%84%87%E1%85%A9%E1%86%A8-%E1%84%87%E1%85%A1%E1%84%8B%E1%85%A6%E1%84%82%E1%85%A1-%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%92%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%8C%E1%85%A1%E1%86%A8/blt9d03f66e4d7cdc4d",
+     "s": "Goal.com",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNm6IMwr5Hp9O-K1rvVKbTHJ_ERgDcClslZyNy1xVZHecAzXRxKi6Vf2INeM0"
+    }
+   ],
+   "at": "2026-12-31 07:46",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {
   "a1f345f98": "삼전 닉스"
  },
- "updated": "2026-12-31 07:31",
+ "updated": "2026-12-31 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "평촌신도시",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "안양시, 평촌신도시 6개 구역 모두 특별정비구역 지정",
+     "u": "https://www.yna.co.kr/view/AKR20261230160900061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxMqgSZP6samKc1Jhg_0S9pkXiAEkBo8TYJYgBFamZNrlz12CqD0EBe7Xsp8Q"
+    },
+    {
+     "t": "평촌신도시 2만가구 재건축 가시화…이주민 어디로 가나",
+     "u": "https://www.newsis.com/view/NISX20261230_0003930304",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ4fOzbLu9tPeq9zP8cIdpG16MMo2fVDe7A8osFv1kJLCEpK2irI_q6Gg1wlE"
+    },
+    {
+     "t": "최대호 안양시장, 평촌신도시 정비사업 속도…\"신청 6개 구역 모두 지정\"",
+     "u": "https://www.ajunews.com/view/20261230214559547",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHrTrYUOPVdWrLsYKfWlZkwupt-C4chyhQzPYUCeWQikzcN47a7Y7AZDWTV8I"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "알렉스 바에나",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[오피셜] 이강인 웃을 공식발표! \"강도 높은 훈련 소화\"...아틀레티코 핵심 바에나 조기 컴백",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701822",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTZIa_HmH_kafhmSVyJpoZj3S-DYLW_dGXSp67pn6gc77C9bTRZBobE-gMsuXA"
+    },
+    {
+     "t": "‘이강인 부담 덜었다!’ 7골 5도움 아틀레티코 에이스 바에나, 부상 딛고 그라운드 복귀 시동...“무리하지 않고 준비”",
+     "u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701746",
+     "s": "인터풋볼",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGG_m95asLCFL73NTrNIIOynvdbz_RHL_x0Avvx5zxIOJKpc70q8lmi97qbP4"
+    },
+    {
+     "t": "[오피셜] ‘깜짝’ 공식발표 나왔다, 韓 축구 에이스 이강인 도울 ‘든든한 지원군’ 복귀…예상보다 ‘빠른 회복’ 바에나 개인훈련 시작",
+     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8B%E1%85%A9%E1%84%91%E1%85%B5%E1%84%89%E1%85%A7%E1%86%AF--%E1%84%81%E1%85%A1%E1%86%B7%E1%84%8D%E1%85%A1%E1%86%A8-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD-%E1%84%82%E1%85%A1%E1%84%8B%E1%85%AA%E1%86%BB%E1%84%83%E1%85%A1-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%AB-%E1%84%83%E1%85%A9%E1%84%8B%E1%85%AE%E1%86%AF-%E1%84%83%E1%85%B3%E1%86%AB%E1%84%83%E1%85%B3%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8C%E1%85%B5%E1%84%8B%E1%85%AF%E1%86%AB%E1%84%80%E1%85%AE%E1%86%AB-%E1%84%87%E1%85%A9%E1%86%A8%E1%84%80%E1%85%B1--%E1%84%8B%E1%85%A8%E1%84%89%E1%85%A1%E1%86%BC%E1%84%87%E1%85%A9%E1%84%83%E1%85%A1-%E1%84%88%E1%85%A1%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%92%E1%85%AC%E1%84%87%E1%85%A9%E1%86%A8-%E1%84%87%E1%85%A1%E1%84%8B%E1%85%A6%E1%84%82%E1%85%A1-%E1%84%80%E1%85%A2%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%92%E1%85%AE%E1%86%AB%E1%84%85%E1%85%A7%E1%86%AB-%E1%84%89%E1%85%B5%E1%84%8C%E1%85%A1%E1%86%A8/blt9d03f66e4d7cdc4d",
+     "s": "Goal.com",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNm6IMwr5Hp9O-K1rvVKbTHJ_ERgDcClslZyNy1xVZHecAzXRxKi6Vf2INeM0"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "회사",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+     "u": "https://www.hankyung.com/article/2026123018451",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzb_56Hli1bJFklyYVd6Wq5Vq_u39XWeV67mQZ1iWacrNaJppT7zGd4sw3o6o"
+    },
+    {
+     "t": "올해 수익률 왕좌, 6배 뛴 대한광통신…안철수 '안랩'도 537%↑",
+     "u": "https://www.newsis.com/view/NISX20261230_0003929913",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeFNRtbWt-tVFyCdImvjwuIMNT5Lmsj7xjwTI7_NyttDuAZhCjj1YG9sN-nss"
+    },
+    {
+     "t": "[아주증시포커스] 올해 주가상승률 1위는 '안랩'…전선주도 '훨훨' 外",
+     "u": "https://www.ajunews.com/view/20261230074322619",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShisvOdHPHB7J8qv8KEwb_TaDksbBst4c-Y78oPL9Wjg_VNhZL5EXh_vWhRZI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
   {
    "kw": "박병 은",
    "traffic": "1000+",
@@ -29697,8 +29813,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5cOAKdQN3bzdAnrNX2J_h_o2IWJxxyOsGSpY8kwYc5YlTFdobNShl1FgRWlg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -29725,8 +29841,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ47hjEgfDMns_FsYMevKjad46Za-fqNonFTkXlrFz-SBXot2_Nly6Mw_9MEBw"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": []
   },
@@ -29753,8 +29869,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZu_3NHoBTe0Yjyz1XemVKpuWrOYFnVphupDOMueYdgpZuHhFhrr2WJ5ESCR4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "정치",
    "sec2": [
     "경제"
@@ -29783,42 +29899,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREP4W061T8bVA1gLXMyPNT959uvjf8leoAvBWeYwdeodqtN_sae825AYLySkI"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "경제",
    "sec2": []
   },
   {
-   "kw": "유튜버",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "‘현대家 며느리’ 노현정, 방송 떠난 지 20년만에 ‘깜짝 행보’",
-     "u": "https://www.koreadaily.com/article/20261229042542809",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9hmd3DU4BEPEpgJfG9siji_DT1Kf2Z9Zs2flm-en5zHF5NvhL2LxStCnGXIE"
-    },
-    {
-     "t": "’현대家 며느리’ 노현정, 20년 만에 방송 복귀…유튜버 변신 예고",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR202612301419197L2",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReld6KUqPoTzmlm0EjDpUqedceHi5sFQ6lTU-UnijyQpnvau7v7ZrKDIFoJR8"
-    },
-    {
-     "t": "노현정, 20년 만에 유튜브로…'현대가 며느리' 내년 1월 일상 공개",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=856225",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOnYfMeSHmrH5cUgnUwJ-ZXGQmqjB8eBQQ_w1Dy0eh6ZLYkj7o4jEh6awD3wU"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "권희동",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "NC, 외부 FA ‘빈손’… 집토끼 단속 집중",
@@ -29833,14 +29921,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwA6gG3_W2o5aLIEYobPYuz-TsuQFBEAxyg8HCcYMYuw2Qti3C9r-pOa6yTXo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "삼전 닉스",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "올해 증시 뒤흔들었던 삼전닉스, 최고치 대비 50∼60%대 '뚝'(종합)",
@@ -29861,8 +29949,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt3eegx1FjE2IfOlfx6SU_R004INdlKv8e_v6cmpcb4q98-Cid8itb128XLk8"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29870,7 +29958,7 @@
   },
   {
    "kw": "문화일보",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "국민이 뽑은 차기 대통령감 1위는? -조원씨앤아이",
@@ -29891,68 +29979,12 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSumQxzIQqjonH3mjpUkJLLJY2FcRh-WrWSQ8daTXUMnk22E1vejhp2P4vi2Uk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "정치",
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "송일국",
-   "traffic": "",
-   "news": [
-    {
-     "t": "송일국, 故 최불암 '장례 운구' 이어 '대리 수상'까지…\"유족 계신데 왜 나왔는지\" [순간포착]",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/31/GRQTQYLDMFRTAYLBMJRGGY3DGI/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN3M9Nt_rJhBcisTu6PUX5kaekrWqzGxT5X_eGlJ9q_voizsfajpZaXXpA1zo"
-    },
-    {
-     "t": "故 최불암, 특별감사패…대리 수상 송일국 “많은 아이들의 아버지” [MBC 연기대상]",
-     "u": "https://www.mk.co.kr/news/broadcasting-service/12246562",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxssQ3lIGJCje8m1oLt14f5-xflW2rXUylxkxIPlJBU_j68e4ZaF7y9r0TRKY"
-    },
-    {
-     "t": "[MBC 연기대상] '영원한 국민 아버지' 故 최불암 추모…송일국 대리 수상",
-     "u": "https://news.tf.co.kr/read/entertain/2407406.htm",
-     "s": "더팩트",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTYrk3NyTukKZ9NmWdLbnntfhAsOXjwHZ587pj-8BtRO0BGvnwTWAG26JxbI7c"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "김민수",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=856083",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS3kR9ucb_qwGZt21WfW1fmk6aSSOxJ5Dd_JbfnEyflIuoPwOLJynWchnGjm5o"
-    },
-    {
-     "t": "'1000억 바르사행' 말까지 나왔다…김민수 \"난 아직 배고프다\" 5경기 4골 대폭발",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/30/HFRTANBXMU3DMYJZGNRDSNZTGM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpRMXXmaY7WMIE5mBL198vGAXwkyA5saSXyfJll7o-W1NV30efhXx-xLEARCQ"
-    },
-    {
-     "t": "군대 해결 안 됐는데…韓 축구 미래, 벌써 초대형 이적 가능성 등장! \"김민수, 레인저스에 오래 머물지 않을 것\"",
-     "u": "https://www.xportsnews.com/article/2233538",
-     "s": "엑스포츠뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZADOnuOUOD__LsXuQskU_6HjAHj2HcJto8rJdUZ8gDXmbcj0075DtdspoiTU"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
-   "sec2": []
   }
  ]
 }
