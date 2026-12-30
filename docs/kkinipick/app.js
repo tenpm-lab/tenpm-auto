@@ -418,7 +418,7 @@ function cardText(r, stat, dish) {
   const time = when(r).split(' · ').find(x => /분|시간/.test(x) && !x.includes('인분')), m = miss(r);
   const badge = !S.fridge.length ? `<span class="t2 one-line">${esc(mains(r).slice(0, 3).join(' · '))}</span>`
     : m.length ? `<span class="badge need">${m.length > 2 ? m.length + '개 ' : ''}부족: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : '<span class="badge ok">✓ 재료 다 있어요</span>';
-  return `<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="by one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${dish ? ' · ' + esc(dish) : ''}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="facts one-line">${time ? '⏱ ' + esc(time) + ' · ' : ''}${stat}${sure(r) ? ' <em>분량 ✓</em>' : ''}</span>${badge}</span>`;
+  return `<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="by one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${dish ? ' · ' + esc(dish) : ''}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="facts one-line">${time ? '⏱ ' + esc(time) + ' · ' : ''}${stat}</span>${badge}</span>`;
 }
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}${cardText(r, '조회 ' + man(r.views), showDish && r.dish)}</button>`;
 
@@ -621,7 +621,7 @@ function startHere(rs, sort) {
   if (!rs.length || ok(rs[0])) return '';
   // 냉장고 순일 때는 1위보다 더 사야 하는 것을 권하지 않는다
   const pick = rs.filter(r => ok(r) && (sort !== 'mine' || miss(r).length <= miss(rs[0]).length)).sort((a, b) => b.views - a.views)[0];
-  return pick ? `<button class="starter" data-rec="${esc(pick.id)}"><small>처음이라면 · 분량과 순서가 다 있어요</small><b class="two-line">${esc(tidy(pick.title))}</b><span class="one-line">${esc(pick.ch)} · 조회 ${man(pick.views)}</span></button>` : '';
+  return pick ? `<button class="starter" data-rec="${esc(pick.id)}"><small>처음이라면 이 레시피</small><b class="two-line">${esc(tidy(pick.title))}</b><span class="one-line">${esc(pick.ch)} · 조회 ${man(pick.views)}</span></button>` : '';
 }
 function seenBox() {
   const l = (S.seen || []).filter(id => !S.saved.includes(id)).map(id => byId[id]).filter(Boolean).slice(0, 10);
