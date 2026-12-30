@@ -105,7 +105,7 @@ def build():
         img = f"https://i.ytimg.com/vi/{rs[0]['id']}/hqdefault.jpg"
         h = [HEAD.format(title=e(f"{m} 레시피 {n}개 재료 비교 | 밥판사"), desc=e(desc), url=url, img=img)]
         h.append(f"<h1>{e(m)} 레시피,<br>{n}개를 비교했어요</h1>")
-        h.append(f'<p class="sub">{"보통 걸리는 시간 약 %d분(AI 어림) · " % statistics.median(mins) if mins else ""}레시피 수집 {d.get("u","").replace("-",".")}</p>')
+        h.append(f'<p class="sub">{"보통 걸리는 시간 약 %d분 · " % statistics.median(mins) if mins else ""}레시피 수집 {d.get("u","").replace("-",".")}</p>')
         h.append(f'<a class="go" href="/?d={quote(m)}">내 냉장고 재료로 골라 보기</a>')
         for title, lst in (("대부분 넣는 재료", base), ("집마다 다른 재료", some)):
             if lst:

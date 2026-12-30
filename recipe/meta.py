@@ -1,5 +1,5 @@
 """레시피마다 걸리는 시간(분)·인분을 어림해 docs/kkinipick/meta.json 에 채움 (12/25 사장님 "아쉬운 점 다 좋은데?").
-영상에 적힌 인분은 data.json 값이 먼저이고, 여기 값은 화면에 '약'·'AI 어림'으로 표시한다. 하루 한도(429)가 나면 멈추고 다음 날 이어서."""
+영상에 적힌 인분은 data.json 값이 먼저이고, 여기 값은 화면에 '약'만 붙인다(12/30 'AI 어림' 문구 뺌). 하루 한도(429)가 나면 멈추고 다음 날 이어서."""
 import json, re, sys, time, pathlib, urllib.request, urllib.error
 import collect as C
 

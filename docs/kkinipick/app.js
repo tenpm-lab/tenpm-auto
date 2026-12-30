@@ -375,7 +375,7 @@ const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="$
 // 영상 제목에서 해시태그·그림글자·뒤에 붙은 홍보 문구를 걷어 낸다
 const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{Extended_Pictographic}\uFE0F]/gu, ' ').replace(/\s+/g, ' ').trim(); const head = c.split(/\s*[|ㅣ│]\s*|\s+\/\s+/)[0].trim(); return head.length >= 6 ? head : c || String(t); };
 const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
-// 시간은 AI 어림값(meta.json), 인분은 영상에 적힌 값이 먼저
+// 시간은 어림값(meta.json), 인분은 영상에 적힌 값이 먼저
 const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; return [m ? `약 ${m >= 60 ? Math.floor(m / 60) + '시간' + (m % 60 ? ' ' + m % 60 + '분' : '') : m + '분'}` : '', n ? `${r.serv ? '' : '약 '}${String(n).replace(/인분$/, '')}인분` : ''].filter(Boolean).join(' · '); };
 // 양념까지 모든 재료에 분량이 있는 레시피 (12/29 사장님 "얼만큼 들어가야 하는지도 나와야 해")
 // 인분 조절: 숫자로 시작하는 분량만 바꾼다. 못 바꾸는 것('6컵 반', '2큰술+1작은술')은 원래 양에 표시
@@ -399,7 +399,7 @@ function scaled(r, q) {
   if (!m || /반/.test(m[5])) return `${q} (${b}인분 기준)`;
   return (m[1] || '') + amt(num(m[2]) * n / b) + (m[4] ? '~' + amt(num(m[4]) * n / b) : '') + m[5];
 }
-const servBox = r => { const b = baseServ(r), n = serving(r); return b ? `<div class="serv"><span>인분${r.serv ? '' : ' <small>(AI 어림)</small>'}</span><button data-serv="-1" aria-label="한 명 줄이기"${n <= 1 ? ' disabled' : ''}>−</button><b>${n}인분</b><button data-serv="1" aria-label="한 명 늘리기"${n >= 20 ? ' disabled' : ''}>＋</button></div>${n !== b ? `<p class="servnote">원래 ${b}인분 레시피예요 · <button data-serv="0">원래대로</button></p>` : ''}` : ''; };
+const servBox = r => { const b = baseServ(r), n = serving(r); return b ? `<div class="serv"><span>인분</span><button data-serv="-1" aria-label="한 명 줄이기"${n <= 1 ? ' disabled' : ''}>−</button><b>${n}인분</b><button data-serv="1" aria-label="한 명 늘리기"${n >= 20 ? ' disabled' : ''}>＋</button></div>${n !== b ? `<p class="servnote">원래 ${b}인분 레시피예요 · <button data-serv="0">원래대로</button></p>` : ''}` : ''; };
 // 장보기에 담은 재료가 어느 요리에 얼마나 필요한지 (S.need: 재료 이름 → 레시피 id)
 const needText = n => { if (S.memo?.[n]) return S.memo[n]; const r = byId[(S.need || {})[n]]; if (!r) return ''; const x = r.ing.find(x => x.c === n), q = x && x.q !== '영상 확인' ? scaled(r, x.q) : ''; return [q, r.dish].filter(Boolean).join(' · '); };
 const needFrom = (names, id) => { S.need ||= {}; for (const n of names) if (byId[id]) { S.need[n] = id; delete S.memo?.[n]; } };
@@ -601,7 +601,7 @@ const V = {
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
     const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(nice(x.n))} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(scaled(r, x.q) || '영상 확인')}</span></div>`; };
     const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
-    return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
+    return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}</p>` : ''}
     </div>
     <nav class="jump" aria-label="바로가기">${[['ing', '재료'], ['vid', '영상'], ['step', '만드는 순서']].map(([k, t]) => `<button data-jump="${k}">${t}</button>`).join('')}</nav>
     <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must)}${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
