@@ -1,0 +1,67 @@
+"""밥판사 자동 점검: 모든 요리·레시피를 훑어 손님이 걸릴 만한 곳을 센다. 실행: python3 recipe/qa.py (playwright 필요, AI 안 씀)"""
+import functools, http.server, json, threading
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent / 'docs' / 'kkinipick'
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a): pass
+
+CHECK = r'''async () => {
+  await loadSteps();
+  const out = {}, add = (k, v) => { (out[k] ||= []).push(v); };
+  for (const d of DISH) {
+    if (d.rs.length < 5) add('레시피 5개 미만 요리', `${d.name}(${d.rs.length})`);
+    d.rs.forEach((r, i) => {
+      const at = `${d.name} ${i + 1}위 ${r.id}`, top = i < 3;
+      const must = r.ing.filter(x => x.r && !x.b);
+      if (!must.length) add('꼭 필요한 재료가 0개', at);
+      if (r.ing.length < 3) add('재료가 3개도 안 됨', at);
+      if (!r.steps.length || r.steps[0] === '') add('만드는 순서 없음', at);
+      else if (r.steps.length < 3) add('순서가 3단계도 안 됨', at);
+      const names = r.ing.map(x => x.n.replace(/\s/g, ''));
+      const dup = names.find((n, k) => names.indexOf(n) !== k);
+      if (dup) add('같은 재료가 두 번', `${at} ${dup}`);
+      if (top && r.ing.filter(x => !x.q).length > r.ing.length / 2) add('상위 3개인데 분량이 절반 넘게 빔', at);
+      for (const x of r.ing) {
+        if (x.n.length > 14) add('재료 이름이 너무 김', `${at} ${x.n}`);
+        if (x.q && x.q.length > 16) add('분량 글이 너무 김', `${at} ${x.n}: ${x.q}`);
+      }
+      if (top && r.steps.some(s => s.length > 120)) add('한 단계 글이 너무 김(상위 3개)', at);
+      if (top && r.title.length > 45) add('제목이 너무 김(상위 3개)', at);
+    });
+  }
+  // 지난 점검에서 고친 것이 되살아나지 않는지
+  for (const [a, b, want] of [['두부','찌개두부',true],['두부','순두부',false],['계란','삶은계란',true],['밥','찬밥',true],['김치','김치국물',true],['김치','열무김치',false],['새우','새우젓',false],['감자','감자전분',false]])
+    if (covers(a, b) !== want) add('고친 것이 다시 깨짐', `${a}/${b}`);
+  return out;
+}'''
+
+def main():
+    srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Quiet, directory=str(ROOT)))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    with sync_playwright() as p:
+        b = p.chromium.launch(); pg = b.new_page(viewport={'width': 360, 'height': 740}); errs = []
+        pg.on('pageerror', lambda e: errs.append(str(e)))
+        pg.route('**/*', lambda r: r.continue_() if '127.0.0.1' in r.request.url else r.abort())
+        pg.goto(f'http://127.0.0.1:{srv.server_port}/'); pg.wait_for_function('typeof DISH!=="undefined" && DISH.length>0', timeout=30000)
+        out = pg.evaluate(CHECK)
+        # 요리 화면과 1위 레시피 화면을 실제로 그려서 깨짐 확인
+        out.update(pg.evaluate('''() => {
+          const out = {}, add = (k, v) => { (out[k] ||= []).push(v); };
+          for (const d of DISH) for (const [v, a] of [['dish', d.name], ['rec', d.rs[0].id]]) {
+            try { go(v, a, true); } catch (e) { add('화면 오류', `${d.name} ${v}: ${e.message}`); continue; }
+            const t = document.body.innerText;
+            if (/undefined|NaN|\\[object/.test(t)) add('화면에 깨진 글자', `${d.name} ${v}`);
+            if (document.documentElement.scrollWidth > innerWidth + 1) add('화면이 옆으로 밀림', `${d.name} ${v}`);
+          }
+          return out; }'''))
+        if errs: out['자바스크립트 오류'] = errs[:20]
+        b.close()
+    srv.shutdown()
+    Path('/tmp/qa_result.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
+    for k, v in sorted(out.items(), key=lambda kv: -len(kv[1])):
+        print(f'{len(v):5d}  {k}  예) ' + ' | '.join(v[:3]))
+
+main()
