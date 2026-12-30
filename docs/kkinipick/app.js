@@ -342,7 +342,7 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="grow"><span class="t1">${esc(view(f).name)}</span><span class="t2 one-line">레시피 ${f.k ? f.d.rs.filter(r => r.dish === f.k).length : f.d.rs.length}개${f.d.rs.some(r => r.chef && (!f.k || r.dish === f.k)) ? ' · 셰프 있음' : ''}</span>${f.d.kinds.length && !f.k ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="grow"><span class="t1">${esc(view(f).name)}</span><span class="t2 one-line">레시피 ${f.k ? f.d.rs.filter(r => r.dish === f.k).length : f.d.rs.length}개${f.d.rs.some(r => r.chef && (!f.k || r.dish === f.k)) ? ' · 셰프 있음' : ''}</span>${f.d.kinds.length && !f.k ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${f.note ?? missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
 // 영상 제목에서 해시태그·그림글자·뒤에 붙은 홍보 문구를 걷어 낸다
 const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{Extended_Pictographic}\uFE0F]/gu, ' ').replace(/\s+/g, ' ').trim(); const head = c.split(/\s*[|ㅣ│]\s*|\s+\/\s+/)[0].trim(); return head.length >= 6 ? head : c || String(t); };
 const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
@@ -420,6 +420,27 @@ const nameRank = (d, q) => { const n = sk(d.name), k = sk(q); return n === k ? 0
 // 이름에 통째로 없으면 띄어 쓴 낱말이 모두 들어간 것('돼지 김치')
 const found = text => { const k = sk(text), w = text.trim().split(/\s+/).map(sk); return DISH.filter(d => [d.name, ...d.kinds].some(n => { const t = sk(n); return t.includes(k) || w.every(x => t.includes(x)); })); };
 
+// '김치볶음밥'을 찾으면 볶음밥 128개가 아니라 김치볶음밥이 나오게(12/30). 큰 요리 이름이 맞으면 큰 요리, 아니면 맞는 작은 요리마다 한 줄
+const kindOf = (d, k) => { const rs = d.rs.filter(r => r.dish === k); return rs.length ? { ...fit({ ...d, rs, kinds: [] }), d, k } : null; };
+function searchRows(text) {
+  const key = sk(text), w = text.trim().split(/\s+/).map(sk);
+  const hit = n => { const t = sk(n); return t.includes(key) || w.every(x => t.includes(x)); };
+  const rows = [];
+  for (const d of found(text)) {
+    if (hit(d.name)) {
+      // 냉장고에 맞는 것이 작은 요리면 큰 이름은 그대로 두고, 어느 요리 얘기인지 앞에 적는다
+      const f = fit(d); rows.push({ name: d.name, pop: d.pop, f: f.k ? { ...f, k: '', note: missText(f.m).replace('>', `>${esc(f.k)} · `) } : f });
+    }
+    else for (const k of d.kinds.filter(hit)) { const f = kindOf(d, k); if (f) rows.push({ name: k, pop: Math.max(...d.rs.filter(r => r.dish === k).map(r => r.views)), f }); }
+  }
+  return rows.sort((a, b) => nameRank({ name: a.name }, text) - nameRank({ name: b.name }, text) || b.pop - a.pop).map(x => x.f);
+}
+// '계란 양파', '두부, 김치'처럼 재료를 여러 개 치면 다 들어가는 요리
+function ingQuery(text) {
+  const w = [...new Set(text.trim().split(/[\s,，+·]+/).filter(Boolean).map(canon))];
+  return w.length && w.every(x => VOCAB.includes(x) || BASIC.has(x)) ? w : [];
+}
+const usesAll = (d, ings) => d.rs.filter(r => ings.every(i => r.ing.some(x => covers(i, x.c)))).length >= d.rs.length / 2;
 // 홈의 '종류로 찾기'
 function browse(title) {
   const all = [...DISH].sort((a, b) => (b.rs.length >= 5) - (a.rs.length >= 5) || isMain(b.name) - isMain(a.name) || b.pop - a.pop), k = st.home || '전체';
@@ -476,10 +497,10 @@ const V = {
     const q = st.q.replace(/\s/g, '');
     let body;
     if (q) {
-      const ds = found(st.q).sort((a, b) => nameRank(a, q) - nameRank(b, q) || b.pop - a.pop);
-      const ing = canon(st.q), uses = VOCAB.includes(ing) ? DISH.filter(d => !ds.includes(d) && d.rs.filter(r => r.ing.some(x => covers(ing, x.c))).length >= d.rs.length / 2).sort((a, b) => b.pop - a.pop).slice(0, 30) : [];
-      const rs = ds.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
-      body = `<div class="sec">${ds.slice(0, 30).map(d => dishRow(fit(d))).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ing)}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(d => dishRow(fit(d))).join('')}` : ''}${ds.length || rs.length || uses.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
+      const hits = searchRows(st.q), ings = ingQuery(st.q), shown = new Set(hits.map(f => f.d));
+      const uses = ings.length ? DISH.filter(d => !shown.has(d) && usesAll(d, ings)).sort((a, b) => b.pop - a.pop).slice(0, 30) : [];
+      const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
+      body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(d => dishRow(fit(d))).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
     } else if (!S.fridge.length) {
       body = `${spinBanner()}<div class="sec">${importBox()}</div>
       ${browse('많이 찾는 요리')}`;
@@ -523,7 +544,7 @@ const V = {
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
     const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${sure(r) ? `<span class="tag">${sure(r) === 2 ? '분량 ✓' : '분량 ✓ 영상'}</span>` : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
@@ -583,10 +604,22 @@ function stepIngs(r, step) {
   return r.ing.filter(x => found.has(x));
 }
 const stepChips = (r, step) => { const l = stepIngs(r, step); return l.length ? `<span class="uses">${l.map(x => `<span><em>${esc(nice(x.n))}</em> ${esc(scaled(r, x.q) || '분량 영상 확인')}</span>`).join('')}</span>` : ''; };
+let lastView = '';
+function showOn(root, keepX = []) {
+  document.querySelectorAll(root + ' .tabs').forEach((el, i) => {
+    el.scrollLeft = keepX[i] || 0;
+    const on = el.querySelector('.tab.on'); if (!on) return;
+    const a = on.offsetLeft - el.offsetLeft, b = a + on.offsetWidth;
+    if (a < el.scrollLeft + 20 || b > el.scrollLeft + el.clientWidth - 20) el.scrollLeft = a - (el.clientWidth - on.offsetWidth) / 2;
+  });
+}
 function render() {
   document.body.classList.toggle('try', TRY);
   document.body.classList.toggle('dark', TRY && cur.v === 'home');
+  const keepX = lastView === cur.v + cur.arg ? [...document.querySelectorAll('#app .tabs')].map(e => e.scrollLeft) : [];
+  lastView = cur.v + cur.arg;
   $('#app').innerHTML = V[cur.v]();
+  showOn('#app', keepX);
   document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === cur.v));
   $('#buyn').textContent = S.buy.length || '';
 }
@@ -690,11 +723,13 @@ function drawSpin(strip) {
     : state === 'ready' ? `<button class="reel dicebtn" data-again>${JUDGE}<strong>눌러서 판결받기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
     : state === 'spinning' ? `<div class="slots" data-again aria-label="돌아가는 중. 누르면 멈춰요"><div id="strip">${strip.map(slot).join('')}</div><span class="toss" aria-hidden="true">${JUDGE}</span></div>`
     : `<div class="reel stop" aria-live="polite"><span class="doc">판결문</span>${JUDGE}${photo(view(f).name, picked(view(f)))}<p class="ruling">피고는 오늘<br><strong>${esc(view(f).name)}</strong>${eul(view(f).name)} 먹는다.</p><p class="reason">${order ? '이유: 오늘은 불을 켜지 않아도 된다고 인정된다.' : !S.fridge.length ? '이유: 요즘 많이 찾는 메뉴임이 인정된다.' : f.m.length ? '' : '이유: 냉장고에 필요한 재료가 모두 있다.'}</p>${!order && S.fridge.length && f.m.length ? missText(f.m) : ''}<span class="seal" aria-hidden="true">밥판사<br>확정</span><span class="confetti" aria-hidden="true">${Array.from({ length: 24 }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i % 6) * 60}ms;background:${['#D3321F', '#D9A447', '#1B2440', '#2E7D5B'][i % 4]}"></i>`).join('')}</span></div>`;
+  const catX = $('#spin .filt .tabs')?.scrollLeft || 0;
   $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결">${top}${hows}
   <div class="filt">${order || !S.fridge.length ? '' : `<section><h3>재료</h3><div class="seg">${chip(sp.pool === 'now', 'data-spool="now"', '지금 되는 것만')}${chip(sp.pool === 'near', 'data-spool="near"', '1~2개 사도 OK')}${chip(sp.pool === 'all', 'data-spool="all"', '인기 요리 전체')}</div></section>`}
   <section><h3>음식 종류</h3>${catChips(order ? TAKEOUT : DISH.filter(d => isMain(d.name) && catOf(d.name) !== '반찬').map(d => d.name), sp.cat, k => `data-scat="${k}"`)}</section></div>
   ${stage}
   ${state !== 'done' ? `<button class="cta${state === 'spinning' ? ' halt' : ''}" data-again ${!n ? 'disabled' : ''}>${state === 'spinning' ? '✋ 멈춰!' : '판결받기'}</button>` : order ? `<button class="cta" data-again>항소하기 (다시)</button>` : `<div class="two"><button class="line" data-again>항소하기 (다시)</button><button class="cta" data-go2="${esc(f.d.name)}" data-k="${esc(f.k)}">이 요리 보기</button></div>`}<button class="sw" role="switch" aria-checked="${FAST}" data-fast="${+!FAST}">빠른 뽑기<i aria-hidden="true"></i></button></div></div>`;
+  showOn('#spin', [catX]);
 }
 
 /* ---------- 요리 모드 ---------- */
@@ -925,10 +960,10 @@ function openReview(id) { st.rv = reviewForm(id); go('review', id); }
 document.addEventListener('submit', e => {
   e.preventDefault();
   const i = $('#addi'); if (!i || !i.value.trim()) return;
-  const odd = [];
-  for (const x of parseItems(i.value)) if (isFood(x.n)) addItem(x.n, x.q); else odd.push(x);
+  const odd = [], dup = [];
+  for (const x of parseItems(i.value)) if (isFood(x.n)) { if (!addItem(x.n, x.q) && !x.q) dup.push(canon(x.n)); } else odd.push(x);
   keep(); render(); $('#addi').focus();
-  if (!odd.length) return;
+  if (!odd.length) { if (dup.length) toast(`‘${dup.join(', ')}’은(는) 이미 담겨 있어요`); return; }
   const names = odd.map(x => x.n).join(', '), typo = odd.every(x => !/[가-힣a-z]/i.test(x.n));
   if (typo) toast(`‘${names}’ — 다시 입력해 주세요`);
   else toast(`‘${names}’은(는) 레시피에 없는 재료예요`, () => { odd.forEach(x => addItem(x.n, x.q)); keep(); render(); }, '그래도 담기');
@@ -952,7 +987,7 @@ load().then(() => {
     history.replaceState({ v: 'home', n: 0 }, '', location.pathname);   // 뒤로 가면 홈
     if (byId[r]) return go('rec', r);
     const dd = DISH.find(x => x.name === d) || DISH.find(x => x.kinds.includes(d));
-    if (dd) return go('dish', dd.name);
+    if (dd) { go('dish', dd.name); if (dd.name !== d && dd.kinds.includes(d)) { st.kind = d; history.replaceState(entry(depth(), 0), ''); render(); } return; }
   }
   history.state ? show(history.state) : render();
 }).catch(() => { $('#app').innerHTML = '<p class="pad" style="padding-top:40px">레시피를 불러오지 못했어요. 새로고침해 주세요.</p>'; });

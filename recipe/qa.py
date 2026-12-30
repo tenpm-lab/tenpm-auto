@@ -37,6 +37,12 @@ CHECK = r'''async () => {
     if (covers(a, b) !== want) add('고친 것이 다시 깨짐', `${a}/${b}`);
   if (parseItems('두부 2모, 계란, 우유').length !== 3 || parseItems('다진 마늘').length !== 1 || parseItems('올리브 오일').length !== 1) add('고친 것이 다시 깨짐', '여러 재료 나눠 담기');
   for (const w of ['김치 찌게', '떡뽁이', '돼지 김치']) if (!found(w).length) add('고친 것이 다시 깨짐', `검색 ${w}`);
+  const top1 = t => { const f = searchRows(t)[0]; return f ? view(f).name : ''; };
+  for (const w of ['김치볶음밥', '로제떡볶이', '소고기미역국']) if (top1(w) !== w) add('고친 것이 다시 깨짐', `검색 ${w} → ${top1(w)}`);
+  S.fridge = []; for (const n of ['밥', '김치', '계란', '두부']) addItem(n);
+  if (top1('볶음밥') !== '볶음밥') add('고친 것이 다시 깨짐', '냉장고가 차면 볶음밥 검색이 작은 요리 이름으로 뜸');
+  S.fridge = [];
+  if (ingQuery('계란 양파').length !== 2 || ingQuery('두부, 김치').length !== 2) add('고친 것이 다시 깨짐', '재료 여러 개 검색');
   S.fridge = []; addItem('두부');
   if (fits().filter(f => !f.m.length).some(f => view(f).name === '스테이크')) add('고친 것이 다시 깨짐', '두부만 있는데 스테이크');
   S.fridge = [];
