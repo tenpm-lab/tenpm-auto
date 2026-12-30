@@ -42,6 +42,7 @@ CHECK = r'''async () => {
   S.fridge = []; for (const n of ['밥', '김치', '계란', '두부']) addItem(n);
   if (top1('볶음밥') !== '볶음밥') add('고친 것이 다시 깨짐', '냉장고가 차면 볶음밥 검색이 작은 요리 이름으로 뜸');
   S.fridge = [];
+  if (canon('범일진간장') !== '진간장') add('고친 것이 다시 깨짐', '상표 붙은 간장');
   if (ingQuery('계란 양파').length !== 2 || ingQuery('두부, 김치').length !== 2) add('고친 것이 다시 깨짐', '재료 여러 개 검색');
   const first = n => { const d = DISH.find(x => x.name === n); return d && [...d.rs].sort((a, b) => !a.steps.length - !b.steps.length || b.on - a.on || b.views - a.views)[0]; };
   for (const [n, bad] of [['짜글이', /술밥/], ['짬뽕', /짬뽕(라면|급)/], ['갈비찜', /등갈비/]]) if (bad.test((first(n)?.title || '').normalize('NFC').replace(/ /g, ''))) add('고친 것이 다시 깨짐', `${n} 1위가 다른 요리`);

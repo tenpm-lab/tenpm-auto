@@ -24,6 +24,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 
 /* ---------- 재료 이름 맞추기 ---------- */
 const SYN = [
+  [/^[가-힣]{0,6}?(진간장|국간장|양조간장)$/, m => m.replace(/^.*?(진간장|국간장|양조간장)$/, '$1')],   // '범일진간장' 같은 상표 붙은 간장은 기본 양념
   [/^(계란|달걀|왕란|특란|대란|계란\d+개)$/, '계란'],
   [/^(대파|파|쪽파|실파)$/, '대파'],
   [/^(다진마늘|간마늘|마늘|통마늘|편마늘|깐마늘)$/, '마늘'],
@@ -412,7 +413,14 @@ const full = r => r.ing.every(x => x.q && x.q !== '영상 확인');
 // 2 = 제작자 설명란에 분량이 다 있음, 1 = 다 있지만 일부는 영상에서 AI 가 읽음, 0 = 빈 곳 있음
 const sure = r => !full(r) ? 0 : r.vq ? 1 : 2;
 const gist = r => { const m = mains(r); return `${when(r) ? when(r) + ' · ' : ''}재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
-const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${showDish ? ' · ' + esc(r.dish) : ''} · 조회 ${man(r.views)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span>${missText(miss(r))}</span></button>`;
+// 레시피 카드 글: 제목 → 만든 사람 → 시간·조회 → 살 것(색 띠). 글줄이 많아 눈에 안 들어온다는 말에 정리(12/30)
+function cardText(r, stat, dish) {
+  const time = when(r).split(' · ').find(x => /분|시간/.test(x) && !x.includes('인분')), m = miss(r);
+  const badge = !S.fridge.length ? `<span class="t2 one-line">${esc(mains(r).slice(0, 3).join(' · '))}</span>`
+    : m.length ? `<span class="badge need">${m.length > 2 ? m.length + '개 ' : ''}부족: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : '<span class="badge ok">✓ 재료 다 있어요</span>';
+  return `<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="by one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${dish ? ' · ' + esc(dish) : ''}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="facts one-line">${time ? '⏱ ' + esc(time) + ' · ' : ''}${stat}${sure(r) ? ' <em>분량 ✓</em>' : ''}</span>${badge}</span>`;
+}
+const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}${cardText(r, '조회 ' + man(r.views), showDish && r.dish)}</button>`;
 
 /* ---------- 시험용 홈: '사진 크게' (주소 뒤에 ?a 를 붙였을 때만. 12/25 사장님이 써보고 정하기로) ---------- */
 const TRY = new URLSearchParams(location.search).has('a');
@@ -568,7 +576,7 @@ const V = {
     const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
     const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort((a, b) => !a.steps.length - !b.steps.length || (sort === 'chef' ? 0 : b.on - a.on) || (sort === 'mine' ? byMine(a, b) : sort === 'likes' ? b.likes - a.likes : sort === 'sure' ? sure(b) - sure(a) || b.views - a.views : b.views - a.views));   // 만드는 순서가 없는 것은 뒤로
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
-    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span><span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="t2 one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${sure(r) ? `<span class="tag">${sure(r) === 2 ? '분량 ✓' : '분량 ✓ 영상'}</span>` : ''}${esc(r.ch)} · ${stat(r)}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="t2 one-line">${esc(gist(r))}</span>${missText(miss(r))}</span></button>`;
+    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span>${cardText(r, stat(r))}</button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
     return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${startHere(rs, sort)}${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
   },

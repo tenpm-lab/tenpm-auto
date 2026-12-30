@@ -192,11 +192,17 @@ body:has(.stick) .toast{bottom:146px}
 .shot{position:relative;width:112px;flex:none;align-self:flex-start;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--soft)}
 .shot img{width:100%;height:100%;object-fit:cover}
 .shot i{position:absolute;left:0;top:0;min-width:26px;padding:2px 8px;border-radius:0 0 10px 0;background:rgba(31,27,23,.82);color:#fff;font-style:normal;font-weight:800;font-size:13px;text-align:center}
+.rank .shot{width:112px;aspect-ratio:1}
+.rank .t1{font-size:16px;line-height:1.35}
+.by,.facts{display:block;font-size:12px;color:var(--sub);margin-top:3px}
+.facts{font-size:13px;color:var(--ink)}.facts em{font-style:normal;font-weight:700;font-size:12px;color:var(--grn);margin-left:4px}
+.badge{display:inline-block;max-width:100%;margin-top:6px;padding:4px 10px;border-radius:8px;font-size:13px;font-weight:800;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:top}
+.badge.ok{background:#E3F2E8;color:var(--grn)}.badge.need{background:#FCEBC4;color:#7A4B00}
 .rank.first{display:block;border:0;background:#fff;padding:0 0 12px;overflow:hidden}
 .rank.first .shot{display:block;width:100%;aspect-ratio:16/9;border-radius:0}
 .rank.first .shot i{background:var(--red);font-size:15px;padding:5px 14px}
 .rank.first .grow{padding:10px 14px 0}
-.rank.first .t1{font-size:18px}
+.rank.first .t1{font-size:19px}
 .starter{display:block;width:100%;text-align:left;background:#fff;border:2px solid #D9A447;border-radius:16px;padding:12px 14px;margin:0 0 14px;color:var(--ink)}
 .starter small{display:block;font-weight:800;color:#9A6B12;font-size:12px}.starter b{font-size:15px;line-height:1.4;margin:2px 0}.starter span{display:block;font-size:13px;color:var(--sub)}
 .segs{display:flex;gap:4px;background:#F7EBCB;border-radius:14px;padding:4px;margin-bottom:14px}
@@ -352,7 +358,7 @@ html:has(.veil){overflow:hidden}
 <input type="file" id="file" accept="image/*" multiple hidden>
 <script src="judge.js?v=20261226"></script>
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous" defer></script>
-<script src="app.js?v=1230h"></script>
+<script src="app.js?v=1230i"></script>
 <script src="home.js?v=20261226c"></script>
 </body>
 </html>
