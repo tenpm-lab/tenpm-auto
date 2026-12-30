@@ -46,7 +46,23 @@ function canon(n) {
 }
 const BASIC = new Set(['물','소금','후추','설탕','식용유','참기름','들기름','간장','진간장','국간장','양조간장','마늘','깨','식초','맛술','올리고당','물엿','청주','소주','고춧가루','흑설탕','황설탕','백설탕','원당','다진 생강','생강']);
 // 냉장고의 '돼지고기'는 레시피의 '돼지고기 앞다리살'도 채운다
-const covers = (mine, want) => mine === want || want.startsWith(mine + ' ') || want.endsWith(' ' + mine) ||
+// 모양만 다른 같은 재료(12/30 두부가 있는데 '찌개두부' 없음). 새우젓·참치액·감자전분·순두부처럼 다른 재료는 넣지 않는다
+const FORM = /^(다진|다짐|갈은|간|햇|냉동|손질된|손질|삶은|찐|데친|작은|통|깐|흰|씻은|볶은|생)\s*/;
+const PLAIN = new Set(['양파','대파','감자','새우','계란','오징어','돼지고기','소고기','김치','당근','애호박','부추','양배추','고구마','무','우유','참치','닭고기']);
+const ALSO = {
+  '두부': /^(찌개|부침|손|찌개용|부침용)\s*두부$/,
+  '밥': /^(찬|즉석|현미|흰|흰쌀|쌀|공기|따뜻한|뜨거운|식은)\s*밥$|^햇반$/,
+  '계란': /^계란\s*(후라이|프라이|노른자|흰자|물|지단)$|^(달걀|계란)\s*노른자$/,
+  '대파': /^(대파\s*(채|잎|흰대|흰\s*부분|줄기)|파채|흰\s*대파)$/,
+  '김치': /^((신|묵은|씻은|볶은)\s*)?김치(\s*(국물|줄기))?$|^(씻은|신)\s*김치\s*(국물|줄기)$/,
+  '새우': /^(칵테일|알)\s*새우$/,
+  '참치': /^(캔|통조림)\s*참치$/,
+  '어묵': /^(사각|둥근)\s*어묵$/
+};
+const same = (mine, want) => (PLAIN.has(mine) && want.replace(FORM, '') === mine) || !!ALSO[mine]?.test(want);
+// 처음 보는 사람이 모르는 말은 화면에서만 풀어 쓴다
+const nice = n => String(n).replace(/^(돼지(고기)?\s*)?목전지/, '돼지고기 앞다리 목살(목전지)').replace(/^(돼지(고기)?\s*)?(전지|전각)(?![가-힣])/, '돼지고기 앞다리살(전지)').replace(/^(돼지(고기)?\s*)?후지(?![가-힣])/, '돼지고기 뒷다리살(후지)');
+const covers = (mine, want) => mine === want || same(mine, want) || want.startsWith(mine + ' ') || want.endsWith(' ' + mine) ||
   (mine === '돼지고기' && want === '삼겹살') || (want === '돼지고기' && (mine.startsWith('돼지고기') || mine === '삼겹살')) ||
   (want === '소고기' && mine.startsWith('소고기'));
 
@@ -440,18 +456,19 @@ const V = {
     const r = byId[cur.arg]; if (!r) return V.home();
     const sv = S.saved.includes(r.id), my = S.rev[r.id];
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
-    const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(x.n)} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(x.q || '영상 확인')}</span></div>`; };
+    const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(nice(x.n))} ${!h && !x.b ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : ''}</span><span class="sub">${esc(x.q || '영상 확인')}</span></div>`; };
     const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
     return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:22px">${esc(r.title)}</h1><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
     </div>
-    ${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
+    <nav class="jump" aria-label="바로가기">${[['ing', '재료'], ['vid', '영상'], ['step', '만드는 순서']].map(([k, t]) => `<button data-jump="${k}">${t}</button>`).join('')}</nav>
+    <div id="j-ing"></div>${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
     ${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}
     <div class="pad" style="padding-top:18px">
-    <div style="margin-top:12px">${player(r, true)}</div>
+    <div id="j-vid" style="margin-top:12px">${player(r, true)}</div>
     <p class="sub" style="margin:10px 0 0">유튜브 조회 ${man(r.views)} · 좋아요 ${man(r.likes)}${my ? ' · 내 평가 ★' + my.s : ''}</p>
     <div class="act3">${EMBED ? `<a class="line" href="${watch(r.id)}" target="_blank" rel="noopener"><img src="https://www.gstatic.com/youtube/img/branding/favicon/favicon_192x192.png" alt="">유튜브</a>` : ''}<button class="line" data-share="r">${SHARE}공유하기</button><button class="line" data-save="${esc(r.id)}" aria-pressed="${sv}" style="${sv ? 'background:var(--ink);color:#fff' : ''}"><svg viewBox="0 0 24 24" aria-hidden="true" fill="${sv ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>${sv ? '저장됨' : '저장'}</button></div>
     </div>
-    <div class="sec"><div class="sh"><h2>만드는 순서</h2><span class="sub">분량은 전체 양</span></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}${stepChips(r, s)}</span></div>`).join('') : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
+    <div class="sec" id="j-step"><div class="sh"><h2>만드는 순서</h2><span class="sub">분량은 전체 양</span></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}${stepChips(r, s)}</span></div>`).join('') : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
     <div class="pad" style="padding-top:4px"><p class="sub" style="margin:0 0 6px"><b>틀린 곳이 있나요?</b> ${BOSS ? '누르고 열린 화면에서 초록 버튼까지 (사장님 모드)' : '누르면 알려져요.'}</p><div class="tabs" style="flex-wrap:wrap">${WRONG.map(w => `<button class="tab" data-wrong="${esc(r.id)}" data-why="${w}">${w}</button>`).join('')}</div></div>
     <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div>${my ? `<div class="box">★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : '<div class="empty">아직 평가가 없어요.</div>'}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">지금은 평가가 이 기기에만 저장돼요.</p></div>${r.steps.length ? `<div class="stick"><button class="cta" data-cook="${esc(r.id)}">👩‍🍳 요리 시작하기</button></div>` : ''}`;
   },
@@ -491,7 +508,7 @@ function stepIngs(r, step) {
   }
   return r.ing.filter(x => found.has(x));
 }
-const stepChips = (r, step) => { const l = stepIngs(r, step); return l.length ? `<span class="uses">${l.map(x => `<span><em>${esc(x.n)}</em> ${esc(x.q || '분량 영상 확인')}</span>`).join('')}</span>` : ''; };
+const stepChips = (r, step) => { const l = stepIngs(r, step); return l.length ? `<span class="uses">${l.map(x => `<span><em>${esc(nice(x.n))}</em> ${esc(x.q || '분량 영상 확인')}</span>`).join('')}</span>` : ''; };
 function render() {
   document.body.classList.toggle('try', TRY);
   document.body.classList.toggle('dark', TRY && cur.v === 'home');
@@ -623,7 +640,7 @@ function drawCook() {
   $('#cook').innerHTML = `<div class="cook" role="dialog" aria-label="요리 모드"><div><div style="display:flex;justify-content:space-between;align-items:center"><button class="ib" data-stop aria-label="요리 끝내기" style="color:#fff">×</button><b style="color:#D9D2C5">${esc(r.dish)}</b><span style="width:44px"></span></div>
   <div class="bars">${r.steps.map((_, k) => `<i class="${k < i ? 'd' : k === i ? 'c' : ''}"></i>`).join('')}</div>
   <b style="color:#FF9A85">${i + 1} / ${n} 단계</b><div style="font-size:26px;font-weight:800;line-height:1.45">${esc(clean(r.steps[i]))}</div>${stepChips(r, r.steps[i])}
-  <details class="allin"><summary>전체 재료 ${r.ing.length}개 보기</summary>${r.ing.map(x => `<div><span>${esc(x.n)}</span><span>${esc(x.q || '영상 확인')}</span></div>`).join('')}</details>
+  <details class="allin"><summary>전체 재료 ${r.ing.length}개 보기</summary>${r.ing.map(x => `<div><span>${esc(nice(x.n))}</span><span>${esc(x.q || '영상 확인')}</span></div>`).join('')}</details>
   ${total ? `<div class="timer"><div><div style="font-size:13px;color:#D9D2C5">타이머</div><b id="tm">${mmss(ck.left)}</b></div><button class="cta" style="width:auto" data-timer>${ck.end ? '멈춤' : '시작'}</button></div><a href="https://ttudung.com" target="_blank" rel="noopener" style="color:#D9D2C5;font-size:14px">기다리는 동안 뚜둥에서 요즘 뭐 뜨는지 보기</a>` : ''}
   <div style="flex:1"></div><div style="display:flex;gap:10px">${i ? '<button class="line" data-prev style="background:transparent;color:#fff;border-color:#8A8478;flex:1">이전</button>' : ''}<button class="line" data-next style="background:#fff;flex:2">${i === n - 1 ? '다 됐어요 · 평가하기' : '다음 단계'}</button></div></div></div>`;
 }
@@ -772,7 +789,8 @@ async function report(id, why) {
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   const d = t.dataset;
-  if (d.tab) { st.q = ''; go(d.tab); }
+  if (d.jump) $('#j-' + d.jump)?.scrollIntoView({ behavior: 'smooth' });
+  else if (d.tab) { st.q = ''; go(d.tab); }
   else if (d.go) go(d.go);
   else if ('back' in d) back();
   else if ('morerec' in d) { st.rl += 30; redraw(scrollY); }
