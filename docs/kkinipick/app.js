@@ -370,7 +370,7 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="grow"><span class="t1">${esc(view(f).name)}</span><span class="t2 one-line">레시피 ${f.k ? f.d.rs.filter(r => r.dish === f.k).length : f.d.rs.length}개${f.d.rs.some(r => r.chef && (!f.k || r.dish === f.k)) ? ' · 셰프 있음' : ''}</span>${f.d.kinds.length && !f.k ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${f.note ?? missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="grow"><span class="t1">${esc(view(f).name)}</span><span class="t2 one-line">레시피 ${f.k ? f.d.rs.filter(r => r.dish === f.k).length : f.d.rs.length}개${f.d.rs.some(r => r.chef && (!f.k || r.dish === f.k)) ? ' · 셰프 레시피 있음' : ''}</span>${f.d.kinds.length && !f.k ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${f.note ?? missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
 // 영상 제목에서 해시태그·그림글자·뒤에 붙은 홍보 문구를 걷어 낸다
 const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{Extended_Pictographic}\uFE0F]/gu, ' ').replace(/\s+/g, ' ').trim(); const head = c.split(/\s*[|ㅣ│]\s*|\s+\/\s+/)[0].trim(); return head.length >= 6 ? head : c || String(t); };
 const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
@@ -411,14 +411,13 @@ function sendReview(id, f) {
 }
 const full = r => r.ing.every(x => x.q && x.q !== '영상 확인');
 // 2 = 제작자 설명란에 분량이 다 있음, 1 = 다 있지만 일부는 영상에서 AI 가 읽음, 0 = 빈 곳 있음
-const sure = r => !full(r) ? 0 : r.vq ? 1 : 2;
 const gist = r => { const m = mains(r); return `${when(r) ? when(r) + ' · ' : ''}재료 ${r.ing.length}개${m.length ? ' · ' + m.slice(0, 3).join(', ') : ''}`; };
 // 레시피 카드 글: 제목 → 만든 사람 → 시간·조회 → 살 것(색 띠). 글줄이 많아 눈에 안 들어온다는 말에 정리(12/30)
-function cardText(r, stat, dish) {
+function cardText(r, stat, dish, first) {
   const time = when(r).split(' · ').find(x => /분|시간/.test(x) && !x.includes('인분')), m = miss(r);
   const badge = !S.fridge.length ? `<span class="t2 one-line">${esc(mains(r).slice(0, 3).join(' · '))}</span>`
     : m.length ? `<span class="badge need">${m.length > 2 ? m.length + '개 ' : ''}부족: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : '<span class="badge ok">✓ 재료 다 있어요</span>';
-  return `<span class="grow"><span class="t1 two-line">${esc(tidy(r.title))}</span><span class="by one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${dish ? ' · ' + esc(dish) : ''}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="facts one-line">${time ? '⏱ ' + esc(time) + ' · ' : ''}${stat}</span>${badge}</span>`;
+  return `<span class="grow">${first ? '<span class="newbie">처음이라면 이것</span>' : ''}<span class="t1 two-line">${esc(dish || tidy(r.title))}</span><span class="by one-line">${r.chef ? '<span class="tag">셰프</span>' : ''}${esc(r.ch)}${dish ? ' · ' + esc(tidy(r.title)) : ''}${myStar(r) ? ' · ★' + myStar(r) : ''}</span><span class="facts one-line">${time ? '⏱ ' + esc(time) + ' · ' : ''}${stat}</span>${badge}</span>`;
 }
 const recRow = (r, showDish) => `<button class="row" data-rec="${esc(r.id)}">${photo(r.dish, PICK[r.dish])}${cardText(r, '조회 ' + man(r.views), showDish && r.dish)}</button>`;
 
@@ -534,7 +533,7 @@ const V = {
       const hits = searchRows(st.q), ings = ingQuery(st.q), shown = new Set(hits.map(f => f.d));
       const uses = ings.length ? DISH.filter(d => !shown.has(d) && usesAll(d, ings)).sort((a, b) => b.pop - a.pop).slice(0, 30) : [];
       const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
-      body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(d => dishRow(fit(d))).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : '<div class="empty">아직 모은 레시피에 없어요.</div>'}</div>`;
+      body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(d => dishRow(fit(d))).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
     } else if (!S.fridge.length) {
       body = `${spinBanner()}<div class="sec">${importBox()}</div>
       ${browse('많이 찾는 요리')}`;
@@ -572,13 +571,14 @@ const V = {
     const pool = kind ? d.rs.filter(r => r.dish === kind) : d.rs;
     const mine = S.fridge.length > 0;
     const byMine = (a, b) => miss(a).length - miss(b).length || b.on - a.on || used(b).length - used(a).length || b.views - a.views;
-    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '조회순', likes: '좋아요순', sure: '분량 있는 순', chef: '셰프' };
+    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '조회순', likes: '좋아요순', chef: '셰프' };
     const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
-    const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort((a, b) => !a.steps.length - !b.steps.length || (sort === 'chef' ? 0 : b.on - a.on) || (sort === 'mine' ? byMine(a, b) : sort === 'likes' ? b.likes - a.likes : sort === 'sure' ? sure(b) - sure(a) || b.views - a.views : b.views - a.views));   // 만드는 순서가 없는 것은 뒤로
+    const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort((a, b) => !a.steps.length - !b.steps.length || (sort === 'chef' ? 0 : b.on - a.on) || (sort === 'mine' ? byMine(a, b) : sort === 'likes' ? b.likes - a.likes : b.views - a.views));   // 만드는 순서가 없는 것은 뒤로
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
-    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span>${cardText(r, stat(r))}</button>`;
+    const pick = startHere(rs, sort), far = rs.indexOf(pick) >= 3;
+    const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span>${cardText(r, stat(r), '', r === pick)}</button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${startHere(rs, sort)}${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${far ? `<button class="starter" data-rec="${esc(pick.id)}"><small>처음이라면 이 레시피</small><b class="two-line">${esc(tidy(pick.title))}</b><span class="one-line">${esc(pick.ch)} · 조회 ${man(pick.views)}</span></button>` : ''}${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
@@ -591,8 +591,7 @@ const V = {
     return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}${META[r.id] ? ' <small>(AI 어림)</small>' : ''}</p>` : ''}
     </div>
     <nav class="jump" aria-label="바로가기">${[['ing', '재료'], ['vid', '영상'], ['step', '만드는 순서']].map(([k, t]) => `<button data-jump="${k}">${t}</button>`).join('')}</nav>
-    <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must)}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
-    ${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}
+    <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must)}${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
     <div class="pad" style="padding-top:18px">
     <div id="j-vid" style="margin-top:12px">${player(r, true)}</div>
     <p class="sub" style="margin:10px 0 0">유튜브 조회 ${man(r.views)} · 좋아요 ${man(r.likes)}${my ? ' · 내 평가 ★' + my.s : ''}</p>
@@ -611,17 +610,17 @@ const V = {
   saved() {
     const rs = S.saved.map(id => byId[id]).filter(Boolean);
     const show = rs.filter(r => st.sf === 'all' || (st.sf === 'can' && !miss(r).length) || (st.sf === 'new' && !S.rev[r.id]));
-    return `${logo}<div class="pad" style="padding-top:12px"><h1>저장한 레시피</h1><div class="chips" style="margin:14px 0">${[['all','전체'],['can','지금 되는 것'],['new','안 만들어본 것']].map(([k, t]) => `<button class="chip${st.sf === k ? ' sel' : ''}" data-sf="${k}">${t}</button>`).join('')}</div>${show.map(r => recRow(r, true)).join('') || `<div class="empty">${rs.length ? '여기에 맞는 레시피가 없어요.' : "레시피에서 '저장'을 누르면 여기 모여요."}</div>`}${rs.length > 1 ? '<button class="cta" data-random>저장한 것 중에 하나 골라줘</button>' : ''}${seenBox()}</div>`;
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>저장한 레시피</h1><div class="chips" style="margin:14px 0"${rs.length ? '' : ' hidden'}>${[['all','전체'],['can','지금 되는 것'],['new','안 만들어본 것']].map(([k, t]) => `<button class="chip${st.sf === k ? ' sel' : ''}" data-sf="${k}">${t}</button>`).join('')}</div>${show.map(r => recRow(r, true)).join('') || `<div class="empty">${rs.length ? '여기에 맞는 레시피가 없어요.' : "레시피에서 '저장'을 누르면 여기 모여요."}</div>`}${rs.length > 1 ? '<button class="cta" data-random>저장한 것 중에 하나 골라줘</button>' : ''}${seenBox()}</div>`;
   }
 };
 // 처음 만드는 사람에게: 조회순은 그대로 두고, 분량·순서가 다 있는 것 중 가장 많이 본 것을 위에 한 칸 (12/30)
 function startHere(rs, sort) {
-  if (sort !== 'views' && sort !== 'mine') return '';
+  if (sort !== 'views' && sort !== 'mine') return null;
   const ok = r => r.on && full(r) && (r.ns || r.steps.length) >= 3;
-  if (!rs.length || ok(rs[0])) return '';
+  if (!rs.length || ok(rs[0])) return null;
   // 냉장고 순일 때는 1위보다 더 사야 하는 것을 권하지 않는다
   const pick = rs.filter(r => ok(r) && (sort !== 'mine' || miss(r).length <= miss(rs[0]).length)).sort((a, b) => b.views - a.views)[0];
-  return pick ? `<button class="starter" data-rec="${esc(pick.id)}"><small>처음이라면 이 레시피</small><b class="two-line">${esc(tidy(pick.title))}</b><span class="one-line">${esc(pick.ch)} · 조회 ${man(pick.views)}</span></button>` : '';
+  return pick || null;
 }
 function seenBox() {
   const l = (S.seen || []).filter(id => !S.saved.includes(id)).map(id => byId[id]).filter(Boolean).slice(0, 10);
