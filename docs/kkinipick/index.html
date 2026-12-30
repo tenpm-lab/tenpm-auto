@@ -19,6 +19,7 @@
 <meta name="theme-color" content="#FFFAEB">
 <meta name="description" content="오늘 뭐 먹지? 냉장고 재료로 만들 수 있는 요리와 유튜브 레시피 랭킹, 못 정하겠으면 메뉴도 골라 드려요.">
 <link rel="canonical" href="https://bappansa.com/">
+<link rel="preload" href="data.json" as="fetch" crossorigin>
 <meta name="claude:search" content="냉장고 재료로 만들 수 있는 요리를 골라 주는 밥판사. 장본 내역 캡처나 영수증 사진을 올리면 식재료를 읽어 냉장고에 담고, 유튜브 레시피를 비교해 저장·평가하고 단계별 타이머로 요리한다. 노란 바탕의 주먹밥 판사 캐릭터가 있는 폰 화면형 레시피 앱.">
 <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@800&display=swap" rel="stylesheet">
@@ -331,6 +332,8 @@ html:has(.veil){overflow:hidden}
 .jump{position:sticky;top:0;z-index:5;display:flex;gap:6px;padding:10px 20px;background:var(--bg)}
 .jump button{flex:1;min-height:38px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:700}
 #j-ing,#j-vid,#j-step{scroll-margin-top:62px}
+.serv{display:flex;align-items:center;gap:10px;margin:14px 20px 0;padding:8px 8px 8px 14px;background:#fff;border:1px solid var(--line);border-radius:14px;font-size:14px}
+.serv span{flex:1;color:var(--sub)}.serv b{min-width:56px;text-align:center}.serv button{width:40px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:18px;color:var(--ink)}.serv button:disabled{opacity:.3}
 </style>
 <body>
 <div id="app"><p class="pad" style="padding-top:40px">레시피를 불러오는 중…</p></div>
@@ -341,7 +344,7 @@ html:has(.veil){overflow:hidden}
 <input type="file" id="file" accept="image/*" multiple hidden>
 <script src="judge.js?v=20261226"></script>
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous" defer></script>
-<script src="app.js?v=1230d"></script>
+<script src="app.js?v=1230e"></script>
 <script src="home.js?v=20261226c"></script>
 </body>
 </html>
