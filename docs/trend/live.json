@@ -602,7 +602,7 @@
   {
    "kw": "풀럼 대 아스널",
    "first": "05:01",
-   "last": "05:46",
+   "last": "06:01",
    "best": 1,
    "news": [
     {
@@ -630,7 +630,7 @@
   {
    "kw": "쿠팡플레이",
    "first": "05:23",
-   "last": "05:46",
+   "last": "06:01",
    "best": 1,
    "news": [
     {
@@ -660,7 +660,7 @@
   {
    "kw": "주진우",
    "first": "05:31",
-   "last": "05:46",
+   "last": "06:01",
    "best": 2,
    "news": [
     {
@@ -688,7 +688,7 @@
   {
    "kw": "애스턴 빌라 대 리버풀",
    "first": "05:46",
-   "last": "05:46",
+   "last": "06:01",
    "best": 1,
    "news": [
     {
@@ -716,7 +716,7 @@
   {
    "kw": "입스위치 대 첼시",
    "first": "05:46",
-   "last": "05:46",
+   "last": "06:01",
    "best": 2,
    "news": [
     {
@@ -744,7 +744,7 @@
   {
    "kw": "뉴캐슬 대 노팅엄 포레스트",
    "first": "05:46",
-   "last": "05:46",
+   "last": "06:01",
    "best": 4,
    "news": [
     {
@@ -771,35 +771,6 @@
   }
  ],
  "why": {
-  "천천히 강렬 하게": {
-   "why": "공유가 송혜교를 다정하게 챙기는 모습이 화제가 되었대요.",
-   "topic": "공유 송혜교 천천히 강렬하게",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "drama filming set"
-   },
-   "img": "https://cdn.mediatoday.co.kr/news/photo/202612/339339_487270_3115.jpg",
-   "imgs": "미디어오늘",
-   "imgu": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339",
-   "st": 0,
-   "sd": "2026-12-26",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7413/13034504703_2fb4426bc3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/8ceec9a9-6f36-4138-bed9-fc5673f4d212/thumb/?format=json",
-    "by": "Bev Goodwin",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/37390607@N02/13034504703"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSDu5u5eJclcfAztIxCPBY9bRAjJ0JUIBbDE8zZ09EHbBFaqhitKcThdPJs5zU",
-   "story": "넷플릭스 시리즈 '천천히 강렬하게'가 화제성 조사 전 부문 1위를 차지하며 흥행하고 있어요. 공유가 송혜교를 다정하게 챙기는 모습이 화제가 되었대요. 파트3 공개를 앞두고 송혜교와 공유의 결말에 관심이 쏠리고 있어요."
-  },
   "임혜인": {
    "why": "개그맨 임혁필의 딸 임혜인이 재수 끝에 서울예대 연기전공에 수시 합격했대요.",
    "topic": "임혜인 서울예대 합격",
@@ -18107,6 +18078,153 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk4-NmW8DU9qARyE-FztimGrGvJ31XAAr5EhQM3HsEh6BrNyplC4M26XzAZD0"
   },
+  "맨유 대 선덜랜드": {
+   "why": "쿠냐와 더 리흐트의 선덜랜드전 출전이 불투명하대요.",
+   "topic": "맨유 선덜랜드전 부상자 발생",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer stadium"
+   },
+   "img": "https://www.chosun.com/resizer/v2/GJSDGZRRGFRGKNLGGIZGENTDMQ.jpg?auth=99f48e076b8b6195090f1216760fbc0555cd20638460e76ba5517a3577a33985&width=700&height=367&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/world-football/2026/12/30/GE3WEYTBHEYWGNJRMRSGKMZSMQ/",
+   "story": "맨체스터 유나이티드가 선덜랜드와의 경기를 앞두고 선수단 부상 상황을 발표했어요. 리산드로 마르티네스는 훈련에 복귀했으나 쿠냐와 더 리흐트 등의 출전은 불투명하대요. 포체티노 감독은 매일 선수들의 상태를 지켜보며 출전 여부를 결정할 계획이래요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Incheon_Soccer_Stadium_2.JPG",
+    "s": "https://api.openverse.org/v1/images/3f9a2cc9-61ba-473c-b2b8-91f8018df306/thumb/?format=json",
+    "by": "Waka77",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRloz9jTva6RHVhlgp5IRuircMHFdPo_jRSb9MYJiK4UDhgZamGfrLD5ItC6Q"
+  },
+  "풀럼 대 아스널": {
+   "why": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있대요.",
+   "topic": "풀럼 대 아스널 경기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "premier league football match"
+   },
+   "img": "https://m.dongqiudi.com/_zb/img/vcg/VCG31461414301.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100111631",
+   "story": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있어요. 아스널은 이번 시즌 경기당 평균 5.5회의 드리블 돌파만 허용해 리그 최소 기록을 세웠어요. 12월 31일 오전 2시 30분 두 팀의 경기가 열릴 예정이에요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9d0b044d-6f14-4582-abed-d7e378b4c921/thumb/?format=json",
+    "by": "Paolo Camera",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/81265351@N00/3299190035"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWXK81BKzc86rkNQ9tyR1FLYqdDlxiY0j18EgDPYihz7vC1Bxa8xnd88nbF7k"
+  },
+  "뉴캐슬 대 노팅엄 포레스트": {
+   "why": "뉴캐슬은 노팅엄 포레스트와 최근 6차례 맞대결 무패래요.",
+   "topic": "뉴캐슬 노팅엄 맞대결",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "premier league match"
+   },
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/30/1798607690850_01a2c4b2-8037-7187-aab4-3d26d0654d5e.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-crystal-palace-vs-bournemouth-2h30-ngay-31-12-diem-tua-selhurst-park",
+   "story": "뉴캐슬 유나이티드와 노팅엄 포레스트의 경기가 예정되어 있어요. 뉴캐슬은 노팅엄 포레스트와 최근 6차례 맞대결에서 무패를 기록 중이래요. 노팅엄 포레스트의 마지막 승리는 2023년 12월이었어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Azerbaijan_Premier_League_match_Sabail-Sabah_%282022-11-06%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/926d7d30-2026-4fbc-858c-feed87f80952/thumb/?format=json",
+    "by": "Ureinwohner",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=186812039"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFzbaLdKu3pDjbKO5_DFluFdYmGaDo7ftIcKDrIihdwLTcmmf9ufuaUMyLZdI"
+  },
+  "입스위치 대 첼시": {
+   "why": "입스위치 타운 대 첼시 경기 생중계 링크가 안내되었대요.",
+   "topic": "입스위치 첼시 중계",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "soccer match"
+   },
+   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/30/1798607689980_01a2c4b3-e99e-7245-86d4-2b6dc7e9992e.jpeg",
+   "imgs": "Vietnam.vn",
+   "imgu": "https://www.vietnam.vn/ko/link-xem-truc-tiep-ipswich-town-vs-chelsea-3h15-ngay-31-12-ngoai-hang-anh-2026-27",
+   "story": "입스위치 타운과 첼시의 경기가 12월 31일 오전 3시 15분에 열려요. 경기 생중계 링크가 안내되었대요. 연승 행진을 이어갈지 기대를 모으고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2794/4045714777_6922ffcfba_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b7b65fe7-7a2c-4098-ba0b-e303e905222d/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4045714777"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR32mwJvrBzOM0VvgLlHdTB759i5ryB51ffhJWyL-QLpw6P50MmbIdM4dcmlvs"
+  },
+  "쿠팡플레이": {
+   "why": "음악 권리자 단체들이 쿠팡플레이에 사용료 정산을 촉구했대요.",
+   "topic": "쿠팡플레이 저작권료 미정산 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "streaming app smartphone"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230084600005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230084600005",
+   "story": "국내 음악 권리자 단체들이 쿠팡플레이에 음악 사용료 정산을 촉구했어요. 쿠팡플레이가 서비스 출범 이후 6년째 음악 저작권 사용료를 정산하지 않았다는 주장이에요. 음저협은 사용할 자료를 받지 못해 미정산 금액조차 산정하지 못했다고 밝혔어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1669/23663827353_d2ebab7571_b.jpg",
+    "s": "https://api.openverse.org/v1/images/714027a1-d9f9-40e6-b959-b40d47d1009f/thumb/?format=json",
+    "by": "makeitkenya",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/132740829@N02/23663827353"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVP5nHg8rhEr1l9SCd0l5MotE6AKtNk4jsTHuYlOGvJEeRMIYBI9XSn2jf3FQ"
+  },
   "주진우": {
    "why": "김의겸 의원이 조희대 대법원장 탄핵소추단에서 자진 사임했대요.",
    "topic": "주진우 탄핵소추단 활동",
@@ -18164,153 +18282,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=20632874"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8mOGV-sqRMNEjtY-EBAIajCVXvBZe4J41GteSr_U8buZxMYWebnYm8s1P_r8"
-  },
-  "입스위치 대 첼시": {
-   "why": "입스위치 타운 대 첼시 경기 생중계 링크가 안내되었대요.",
-   "topic": "입스위치 첼시 중계",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer match"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/30/1798607689980_01a2c4b3-e99e-7245-86d4-2b6dc7e9992e.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/link-xem-truc-tiep-ipswich-town-vs-chelsea-3h15-ngay-31-12-ngoai-hang-anh-2026-27",
-   "story": "입스위치 타운과 첼시의 경기가 12월 31일 오전 3시 15분에 열려요. 경기 생중계 링크가 안내되었대요. 연승 행진을 이어갈지 기대를 모으고 있어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2794/4045714777_6922ffcfba_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b7b65fe7-7a2c-4098-ba0b-e303e905222d/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4045714777"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR32mwJvrBzOM0VvgLlHdTB759i5ryB51ffhJWyL-QLpw6P50MmbIdM4dcmlvs"
-  },
-  "뉴캐슬 대 노팅엄 포레스트": {
-   "why": "뉴캐슬은 노팅엄 포레스트와 최근 6차례 맞대결 무패래요.",
-   "topic": "뉴캐슬 노팅엄 맞대결",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "premier league match"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/30/1798607690850_01a2c4b2-8037-7187-aab4-3d26d0654d5e.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/nhan-dinh-tran-dau-crystal-palace-vs-bournemouth-2h30-ngay-31-12-diem-tua-selhurst-park",
-   "story": "뉴캐슬 유나이티드와 노팅엄 포레스트의 경기가 예정되어 있어요. 뉴캐슬은 노팅엄 포레스트와 최근 6차례 맞대결에서 무패를 기록 중이래요. 노팅엄 포레스트의 마지막 승리는 2023년 12월이었어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Azerbaijan_Premier_League_match_Sabail-Sabah_%282022-11-06%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/926d7d30-2026-4fbc-858c-feed87f80952/thumb/?format=json",
-    "by": "Ureinwohner",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=186812039"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFzbaLdKu3pDjbKO5_DFluFdYmGaDo7ftIcKDrIihdwLTcmmf9ufuaUMyLZdI"
-  },
-  "맨유 대 선덜랜드": {
-   "why": "쿠냐와 더 리흐트의 선덜랜드전 출전이 불투명하대요.",
-   "topic": "맨유 선덜랜드전 부상자 발생",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer stadium"
-   },
-   "img": "https://www.chosun.com/resizer/v2/GJSDGZRRGFRGKNLGGIZGENTDMQ.jpg?auth=99f48e076b8b6195090f1216760fbc0555cd20638460e76ba5517a3577a33985&width=700&height=367&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/world-football/2026/12/30/GE3WEYTBHEYWGNJRMRSGKMZSMQ/",
-   "story": "맨체스터 유나이티드가 선덜랜드와의 경기를 앞두고 선수단 부상 상황을 발표했어요. 리산드로 마르티네스는 훈련에 복귀했으나 쿠냐와 더 리흐트 등의 출전은 불투명하대요. 포체티노 감독은 매일 선수들의 상태를 지켜보며 출전 여부를 결정할 계획이래요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Incheon_Soccer_Stadium_2.JPG",
-    "s": "https://api.openverse.org/v1/images/3f9a2cc9-61ba-473c-b2b8-91f8018df306/thumb/?format=json",
-    "by": "Waka77",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=19524313"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRloz9jTva6RHVhlgp5IRuircMHFdPo_jRSb9MYJiK4UDhgZamGfrLD5ItC6Q"
-  },
-  "쿠팡플레이": {
-   "why": "음악 권리자 단체들이 쿠팡플레이에 사용료 정산을 촉구했대요.",
-   "topic": "쿠팡플레이 저작권료 미정산 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "streaming app smartphone"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/30/AKR20261230084600005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261230084600005",
-   "story": "국내 음악 권리자 단체들이 쿠팡플레이에 음악 사용료 정산을 촉구했어요. 쿠팡플레이가 서비스 출범 이후 6년째 음악 저작권 사용료를 정산하지 않았다는 주장이에요. 음저협은 사용할 자료를 받지 못해 미정산 금액조차 산정하지 못했다고 밝혔어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/1669/23663827353_d2ebab7571_b.jpg",
-    "s": "https://api.openverse.org/v1/images/714027a1-d9f9-40e6-b959-b40d47d1009f/thumb/?format=json",
-    "by": "makeitkenya",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/132740829@N02/23663827353"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVP5nHg8rhEr1l9SCd0l5MotE6AKtNk4jsTHuYlOGvJEeRMIYBI9XSn2jf3FQ"
-  },
-  "풀럼 대 아스널": {
-   "why": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있대요.",
-   "topic": "풀럼 대 아스널 경기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "premier league football match"
-   },
-   "img": "https://m.dongqiudi.com/_zb/img/vcg/VCG31461414301.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100111631",
-   "story": "프리미어리그에서 아스널과 맨체스터 유나이티드가 승점 3점을 목표로 하고 있어요. 아스널은 이번 시즌 경기당 평균 5.5회의 드리블 돌파만 허용해 리그 최소 기록을 세웠어요. 12월 31일 오전 2시 30분 두 팀의 경기가 열릴 예정이에요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3303/3299190035_36db6efe2f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9d0b044d-6f14-4582-abed-d7e378b4c921/thumb/?format=json",
-    "by": "Paolo Camera",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/81265351@N00/3299190035"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWXK81BKzc86rkNQ9tyR1FLYqdDlxiY0j18EgDPYihz7vC1Bxa8xnd88nbF7k"
   }
  },
  "recent": [
@@ -29024,7 +28995,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXyT3trXX89GYjDzQ2krvjpHlKEIt69D0ChP-HNkwqACT0JdLgFNag6i8-WDE"
     }
    ],
-   "at": "2026-12-31 05:46",
+   "at": "2026-12-31 06:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29050,7 +29021,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtx-TFvuMD-gwikSU19voBQw5FvH0h9GdtVdeDrkK3yIHYWm7OUJvT2C3Isf8"
     }
    ],
-   "at": "2026-12-31 05:46",
+   "at": "2026-12-31 06:01",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29078,7 +29049,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNLsIXb-i4ESsO-Qy9hfMo6pHNxdq2BpafzsVcpyArdr6x_LZ8NhiXuPa8oe4"
     }
    ],
-   "at": "2026-12-31 05:46",
+   "at": "2026-12-31 06:01",
    "sec": "정치",
    "sec2": []
   },
@@ -29104,7 +29075,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBhtXQhG5P4H5RDC7BY9BM6Nxo4ZxhFlrD5qVlXXH_3pJn_KjCdbHtB3Y9Ojw"
     }
    ],
-   "at": "2026-12-31 05:46",
+   "at": "2026-12-31 06:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29130,7 +29101,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHYVDGktbRrGv2OGZrCujYTEuiX5b-taV5jh6eKINc8Ya4OD2-sUmFXXD_z0s"
     }
    ],
-   "at": "2026-12-31 05:46",
+   "at": "2026-12-31 06:01",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29156,13 +29127,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL7YsqGrctQHtqzBORPtvraBc3sd0t-AUFQFitOyRrFjQ6GBXnmw9g8rxDcfY"
     }
    ],
-   "at": "2026-12-31 05:46",
+   "at": "2026-12-31 06:01",
    "sec": "스포츠",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-31 05:46",
+ "updated": "2026-12-31 06:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29170,7 +29141,7 @@
  "items": [
   {
    "kw": "애스턴 빌라 대 리버풀",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "아스톤 빌라 vs 리버풀 예측: 빌라 파크에서 리버풀 팬들은 힘든 도전에 직면할 것입니다.",
@@ -29191,7 +29162,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBhtXQhG5P4H5RDC7BY9BM6Nxo4ZxhFlrD5qVlXXH_3pJn_KjCdbHtB3Y9Ojw"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -29219,7 +29190,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHYVDGktbRrGv2OGZrCujYTEuiX5b-taV5jh6eKINc8Ya4OD2-sUmFXXD_z0s"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -29247,8 +29218,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtx-TFvuMD-gwikSU19voBQw5FvH0h9GdtVdeDrkK3yIHYWm7OUJvT2C3Isf8"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29277,7 +29248,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL7YsqGrctQHtqzBORPtvraBc3sd0t-AUFQFitOyRrFjQ6GBXnmw9g8rxDcfY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -29305,8 +29276,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNLsIXb-i4ESsO-Qy9hfMo6pHNxdq2BpafzsVcpyArdr6x_LZ8NhiXuPa8oe4"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -29333,14 +29304,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTXyT3trXX89GYjDzQ2krvjpHlKEIt69D0ChP-HNkwqACT0JdLgFNag6i8-WDE"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "맨유 대 선덜랜드",
-   "traffic": "5000+",
+   "traffic": "",
    "news": [
     {
      "t": "[오피셜]충격 '공식발표' 나왔다! '2부 추락 위기' 맨유, 메이슨 마운트→조슈아 지르크제이 훈련 포착 NO \"매일 상태를 지켜봐야 한다\"",
@@ -29361,8 +29332,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJXvfCA5yKMJcNjrTfKm012p16qMO0zSWA3TGcLjrlRlC74ipUiyEM5lewpFY"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29417,8 +29388,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi3aOoAGQ-cYD0QTDcG5xKeEcahp1d33d9O_pShWQJYwfMu_xibyySaaSeNqA"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -29445,8 +29416,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "사회"
