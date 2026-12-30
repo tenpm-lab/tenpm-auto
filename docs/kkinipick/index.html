@@ -179,6 +179,8 @@ body:has(.stick) .toast{bottom:146px}
 .sw[aria-checked="true"] i{background:#D3321F}
 .sw[aria-checked="true"] i::after{transform:translateX(16px)}
 .slots{cursor:pointer}
+.chip.on small.due{color:var(--red);opacity:1;font-weight:800}.duenote{margin:10px 0 0;font-size:13px;color:var(--sub)}.duenote b{color:var(--red)}
+.sh [data-exp]+[data-clear]{margin-left:14px}.exp{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;border-top:1px solid var(--line);font-weight:700}.exp input{font:inherit;font-weight:500;border:1px solid var(--line);border-radius:10px;padding:6px 8px;background:#fff;color:var(--ink);min-width:150px}
 .kept{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}.kept h3{font-size:13px;color:var(--sub);margin:0 0 8px}.kept .chips{display:flex;flex-wrap:wrap;gap:8px}.kept .chip{min-height:40px}.kept .chip.on{border:2px solid var(--red);font-weight:800}
 .toss{position:absolute;left:50%;top:50%;z-index:3;font-size:130px;line-height:1;pointer-events:none;animation:toss .75s cubic-bezier(.3,.7,.4,1) forwards}
 @keyframes toss{0%{transform:translate(-50%,-50%) rotate(0) scale(.6)}55%{transform:translate(-50%,-90%) rotate(540deg) scale(1.25);opacity:1}100%{transform:translate(-50%,-50%) rotate(900deg) scale(.2);opacity:0}}
@@ -365,7 +367,7 @@ html:has(.veil){overflow:hidden}
 <input type="file" id="file" accept="image/*" multiple hidden>
 <script src="judge.js?v=20261226"></script>
 <script src="https://t1.kakaocdn.net/kakao_js_sdk/2.8.5/kakao.min.js" crossorigin="anonymous" defer></script>
-<script src="app.js?v=1231b"></script>
+<script src="app.js?v=1231d"></script>
 <script src="home.js?v=20261226c"></script>
 </body>
 </html>

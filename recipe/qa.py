@@ -59,6 +59,8 @@ CHECK = r'''async () => {
   if (/기준/.test(scaled(sv, '약¾컵(100g)'))) add('고친 것이 다시 깨짐', '괄호 분량 인분 조절');
   S.home = home;
   if (!ingRows(['김치', '계란'], new Set()).some(f => view(f).name === '김치볶음밥')) add('고친 것이 다시 깨짐', '재료 검색 김치 계란에 김치볶음밥');
+  S.fridge = [{ n: '계란', d: today(), q: '' }, { n: '두부', d: today(), q: '', e: today() }];
+  if (!hurry(fits()[0])) add('고친 것이 다시 깨짐', '유통기한 임박 재료 요리가 먼저');
   return out;
 }'''
 

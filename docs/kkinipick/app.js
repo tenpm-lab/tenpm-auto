@@ -82,7 +82,7 @@ function addItem(name, qty, date) {
   const n = canon(name); if (!n) return false;
   const old = S.fridge.find(x => x.n === n);
   const d = /^\d{4}-\d{2}-\d{2}$/.test(date || '') && Date.parse(date) <= Date.parse(today()) ? date : today();
-  if (old) { old.q = qty || old.q; old.d = d > old.d ? d : old.d; return false; }
+  if (old) { old.q = qty || old.q; if (d > old.d) { old.d = d; delete old.e; } return false; }   // 새로 산 것이면 예전 유통기한은 지운다
   S.fridge.push({ n, q: qty || '', d }); return true;
 }
 
@@ -367,7 +367,12 @@ function fit(d) {
 const view = f => f.k ? { name: f.k, kinds: [] } : f.d;
 // 냉장고 재료를 실제로 쓰는 요리만, 덜 사는 순 → 많이 쓰는 순 → 인기 순
 const mainUse = f => f.u.filter(n => f.r.ing.some(x => x.r && !x.b && covers(n, x.c))).length;
-const fits = () => DISH.map(fit).filter(f => f.u.length).sort((a, b) => a.m.length - b.m.length || mainUse(b) - mainUse(a) || b.u.length - a.u.length || b.d.pop - a.d.pop);
+// 유통기한(x.e, 직접 넣은 것만)이 3일 안으로 남은 재료. 지난 것은 요리에 쓰라고 권하지 않는다
+const dleft = f => f.e ? Math.round((Date.parse(f.e) - Date.parse(today())) / 864e5) : null;
+const urgent = () => S.fridge.filter(f => f.e && dleft(f) >= 0 && dleft(f) <= 3).sort((a, b) => dleft(a) - dleft(b));
+const dday = n => n < 0 ? '기한 지남' : n ? `D-${n}` : '오늘까지';
+const hurry = f => { const u = urgent(); return f.u.filter(n => u.some(x => x.n === n)).length; };
+const fits = () => DISH.map(fit).filter(f => f.u.length).sort((a, b) => a.m.length - b.m.length || hurry(b) - hurry(a) || mainUse(b) - mainUse(a) || b.u.length - a.u.length || b.d.pop - a.d.pop);
 
 const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round(n / 1e4).toLocaleString() + '만' : n.toLocaleString();
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
@@ -551,7 +556,7 @@ addEventListener('popstate', e => {
 });
 const logo = `<button class="logo" data-tab="home" aria-label="밥판사 홈으로"><img src="icon.png?v=2" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
-const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
+const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${f.e ? (dleft(f) <= 3 ? ` <small class="due">${dday(dleft(f))}</small>` : '') : daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
 // 냉장고 카드 그림 (캐릭터와 같은 굵은 테두리 그림체)
 const O = 'stroke="#2A2030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"';
@@ -584,7 +589,7 @@ const V = {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
       const nowIn = byKind(now, 'now'), nearIn = byKind(near, 'soon');
       const mine = [...S.fridge].reverse(), shown = mine.slice(0, 14);
-      body = `${JUMP}${spinBanner()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div></div></div>
+      body = `${JUMP}${spinBanner()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div>${urgent().length ? `<p class="duenote">곧 기한: <b>${esc(urgent().slice(0, 3).map(f => `${f.n} ${dday(dleft(f))}`).join(', '))}</b>${urgent().length > 3 ? ' 외' : ''} · 이 재료를 쓰는 요리를 먼저 보여드려요</p>` : ''}</div></div>
       <div class="sec" id="h-now"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
       <div class="sec" id="h-near"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
     }
@@ -594,8 +599,8 @@ const V = {
     const common = VOCAB.filter((n, i) => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => flat(f.n) === flat(n)) && VOCAB.findIndex(v => flat(v) === flat(n)) === i && !VOCAB.some(v => v !== n && flat(v) !== flat(n) && same(v, n))).slice(0, 18);
     return `${logo}<div class="pad fh"><h1>내 냉장고</h1>${CAN_PHOTO ? '<button class="pill" data-photo>📸 사진으로 담기</button>' : ''}</div>
     <div class="sec" style="padding-top:12px"><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist></div>
-    <div class="sec" style="padding-top:18px"><div class="box"><div class="sh mid"><h2>담긴 재료 <em>${S.fridge.length}</em></h2>${S.fridge.length ? '<button class="txt" data-clear>모두 비우기</button>' : ''}</div>
-    ${S.fridge.length ? `<div class="chips">${[...S.fridge].reverse().map(chipItem).join('')}</div>` : '<p class="sub" style="margin:0">아래에서 눌러 담아 보세요.</p>'}</div></div>
+    <div class="sec" style="padding-top:18px"><div class="box"><div class="sh mid"><h2>담긴 재료 <em>${S.fridge.length}</em></h2>${S.fridge.length ? `<span><button class="txt" data-exp>${st.exp ? '완료' : '유통기한'}</button>${st.exp ? '' : '<button class="txt" data-clear>모두 비우기</button>'}</span>` : ''}</div>
+    ${S.fridge.length && st.exp ? '<p class="sub" style="margin:0 0 8px">아는 것만 넣으세요. 3일 전부터 표시해요.</p>' + [...S.fridge].reverse().map(f => `<label class="exp"><span>${esc(f.n)}</span><input type="date" data-e="${esc(f.n)}" value="${esc(f.e || '')}" aria-label="${esc(f.n)} 유통기한"></label>`).join('') : S.fridge.length ? `<div class="chips">${[...S.fridge].reverse().map(chipItem).join('')}</div>` : '<p class="sub" style="margin:0">아래에서 눌러 담아 보세요.</p>'}</div></div>
     <div class="sec" style="padding-top:22px"><div class="sh"><h2>자주 쓰는 재료</h2></div><div class="tabs">${ORDER.map(g => `<button class="tab${st.group === g ? ' on' : ''}" data-group="${g}">${g}</button>`).join('')}</div>
     <div class="chips">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('') || '<span class="sub">이 묶음은 다 담았어요.</span>'}</div>
     <label class="check"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''}>밥·기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
@@ -993,7 +998,8 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   const d = t.dataset;
   if (d.jump) $('#j-' + d.jump)?.scrollIntoView({ behavior: 'smooth' });
-  else if (d.tab) { st.q = ''; go(d.tab); }
+  else if (d.tab) { st.q = ''; st.exp = false; go(d.tab); }
+  else if ('exp' in d) { st.exp = !st.exp; redraw(scrollY); }
   else if (d.go) go(d.go);
   else if ('back' in d) back();
   else if ('morerec' in d) { st.rl += 30; redraw(scrollY); }
@@ -1087,6 +1093,8 @@ document.addEventListener('input', e => {
   const tmp = document.createElement('div'); tmp.innerHTML = V.home(); $('#body').replaceWith(tmp.querySelector('#body'));
 });
 document.addEventListener('change', e => {
+  // 날짜 고르는 중에 화면을 다시 그리면 아이폰 달력이 닫혀서 저장만 한다
+  if (e.target.dataset?.e) { const x = S.fridge.find(f => f.n === e.target.dataset.e); if (x) { if (e.target.value) x.e = e.target.value; else delete x.e; keep(); } return; }
   if (e.target.id === 'basic') { S.basic = e.target.checked; keep(); render(); }
   if (e.target.id === 'file') { const fs = [...e.target.files]; e.target.value = ''; if (fs.length) readItems(null, fs); }
 });
