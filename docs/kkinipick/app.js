@@ -371,6 +371,21 @@ const mainUse = f => f.u.filter(n => f.r.ing.some(x => x.r && !x.b && covers(n, 
 // 유통기한(x.e, 직접 넣은 것만)이 3일 안으로 남은 재료. 지난 것은 요리에 쓰라고 권하지 않는다
 const dleft = f => f.e ? Math.round((Date.parse(f.e) - Date.parse(today())) / 864e5) : null;
 const urgent = () => S.fridge.filter(f => f.e && dleft(f) >= 0 && dleft(f) <= 3).sort((a, b) => dleft(a) - dleft(b));
+// 냉장고 재료 색 (12/31 지인): 0 초록, 1 주황, 2 빨강. 유통기한을 넣었으면 그걸로, 아니면 산 날로 '대략' 본다.
+// [이름, 주황이 되는 날, 빨강이 되는 날] 위에서부터 먼저 걸리는 것. 안 걸리면(양념·마른 재료·김치) 초록 그대로
+const KEEPS = [
+  [/김치|캔|통조림|냉동|스팸|참치|멸치|황태|북어|건/, 0, 0],
+  [/계란|달걀/, 21, 35], [/치즈|버터/, 30, 60], [/두부|우유|생크림|요거트|유부/, 5, 10],
+  [/햄|소시지|베이컨|어묵|맛살|명란/, 7, 14],
+  [/상추|시금치|깻잎|콩나물|숙주|부추|미나리|쑥갓|청경채|나물|버섯/, 4, 7],
+  [/감자|고구마|^무$|당근|양파|호박/, 20, 30],
+];
+function level(f) {
+  if (f.e) { const n = dleft(f); return n < 0 ? 2 : n <= 3 ? 1 : 0; }
+  const g = groupOf(f.n); if (g === '양념' || g === '밥·면·기타') return 0;
+  const [, y, r] = KEEPS.find(([re]) => re.test(f.n)) || (g === '고기·해산물' ? [0, 2, 4] : [0, 7, 14]), a = daysAgo(f.d);
+  return !r ? 0 : a >= r ? 2 : a >= y ? 1 : 0;
+}
 const dday = n => n < 0 ? '기한 지남' : n ? `D-${n}` : '오늘까지';
 const hurry = f => { const u = urgent(); return f.u.filter(n => u.some(x => x.n === n)).length; };
 const fits = () => DISH.map(fit).filter(f => f.u.length).sort((a, b) => a.m.length - b.m.length || hurry(b) - hurry(a) || mainUse(b) - mainUse(a) || b.u.length - a.u.length || b.d.pop - a.d.pop);
@@ -557,7 +572,7 @@ addEventListener('popstate', e => {
 });
 const logo = `<button class="logo" data-tab="home" aria-label="밥판사 홈으로"><img src="icon.png?v=2" alt="">${NAME}</button>`;
 const head = t => `<div class="top"><button class="ib" data-back aria-label="뒤로">←</button><div class="sub grow" style="font-weight:700">${esc(t)}</div>${logo}</div>`;
-const chipItem = f => `<button class="chip on" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${f.e ? (dleft(f) <= 3 ? ` <small class="due">${dday(dleft(f))}</small>` : '') : daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
+const chipItem = f => `<button class="chip on${['', ' soon', ' old'][level(f)]}" data-del="${esc(f.n)}" aria-label="${esc(f.n)} 빼기">${esc(f.n)}${f.e ? (dleft(f) <= 3 ? ` <small class="due">${dday(dleft(f))}</small>` : '') : level(f) || daysAgo(f.d) >= 5 ? ` <small>${daysAgo(f.d)}일 전</small>` : ''}<b aria-hidden="true">×</b></button>`;
 const importTile = (attr, ico, label, main) => `<button class="itile${main ? ' main' : ''}" ${attr}><span aria-hidden="true">${ico}</span>${label}</button>`;
 // 냉장고 카드 그림 (캐릭터와 같은 굵은 테두리 그림체)
 const O = 'stroke="#2A2030" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"';
@@ -600,8 +615,8 @@ const V = {
     const common = VOCAB.filter((n, i) => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => flat(f.n) === flat(n)) && VOCAB.findIndex(v => flat(v) === flat(n)) === i && !VOCAB.some(v => v !== n && flat(v) !== flat(n) && same(v, n))).slice(0, 18).sort(ko);
     return `${logo}<div class="pad fh"><h1>내 냉장고</h1>${CAN_PHOTO ? '<button class="pill" data-photo>📸 사진으로 담기</button>' : ''}</div>
     <div class="sec" style="padding-top:12px"><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).sort(ko).map(n => `<option value="${esc(n)}">`).join('')}</datalist></div>
-    <div class="sec" style="padding-top:18px"><div class="box"><div class="sh mid"><h2>담긴 재료 <em>${S.fridge.length}</em></h2>${S.fridge.length ? `<span><button class="txt" data-exp>${st.exp ? '완료' : '유통기한'}</button>${st.exp ? '' : '<button class="txt" data-clear>모두 비우기</button>'}</span>` : ''}</div>
-    ${S.fridge.length && st.exp ? '<p class="sub" style="margin:0 0 8px">아는 것만 넣으세요. 3일 전부터 표시해요.</p>' + myFridge().map(f => `<label class="exp"><span>${esc(f.n)}</span><input type="date" data-e="${esc(f.n)}" value="${esc(f.e || '')}" aria-label="${esc(f.n)} 유통기한"></label>`).join('') : S.fridge.length ? `<div class="chips">${myFridge().map(chipItem).join('')}</div>` : '<p class="sub" style="margin:0">아래에서 눌러 담아 보세요.</p>'}</div></div>
+    <div class="sec" style="padding-top:18px"><div class="box"><div class="sh mid"><h2>담긴 재료 <em>${S.fridge.length}</em></h2>${S.fridge.length ? `<span><button class="txt" data-exp>${st.exp ? '완료' : '날짜'}</button>${st.exp ? '' : '<button class="txt" data-clear>모두 비우기</button>'}</span>` : ''}</div>
+    ${S.fridge.length && st.exp ? '<p class="sub" style="margin:0 0 8px">산 날만 맞춰도 색이 바뀌어요. 유통기한은 아는 것만.</p><div class="exp head"><span></span><small>산 날</small><small>유통기한</small></div>' + myFridge().map(f => `<div class="exp"><span>${esc(f.n)}</span><input type="date" data-d="${esc(f.n)}" value="${esc(f.d)}" max="${today()}" aria-label="${esc(f.n)} 산 날"><input type="date" data-e="${esc(f.n)}" value="${esc(f.e || '')}" aria-label="${esc(f.n)} 유통기한"></div>`).join('') : S.fridge.length ? `<div class="chips">${myFridge().map(chipItem).join('')}</div>${S.fridge.some(level) ? '<p class="legend"><i></i>괜찮음 <i class="soon"></i>곧 쓰기 <i class="old"></i>지났거나 오래됨</p>' : ''}` : '<p class="sub" style="margin:0">아래에서 눌러 담아 보세요.</p>'}</div></div>
     <div class="sec" style="padding-top:22px"><div class="sh"><h2>자주 쓰는 재료</h2></div><div class="tabs">${ORDER.map(g => `<button class="tab${st.group === g ? ' on' : ''}" data-group="${g}">${g}</button>`).join('')}</div>
     <div class="chips">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('') || '<span class="sub">이 묶음은 다 담았어요.</span>'}</div>
     <label class="check"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''}>밥·기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
@@ -1099,6 +1114,7 @@ document.addEventListener('input', e => {
 });
 document.addEventListener('change', e => {
   // 날짜 고르는 중에 화면을 다시 그리면 아이폰 달력이 닫혀서 저장만 한다
+  if (e.target.dataset?.d) { const x = S.fridge.find(f => f.n === e.target.dataset.d), v = e.target.value; if (x && v && v <= today()) { x.d = v; keep(); } return; }
   if (e.target.dataset?.e) { const x = S.fridge.find(f => f.n === e.target.dataset.e); if (x) { if (e.target.value) x.e = e.target.value; else delete x.e; keep(); } return; }
   if (e.target.id === 'basic') { S.basic = e.target.checked; keep(); render(); }
   if (e.target.id === 'file') { const fs = [...e.target.files]; e.target.value = ''; if (fs.length) readItems(null, fs); }
