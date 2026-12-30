@@ -348,7 +348,8 @@ const groupOf = n => (GROUPS.find(([, r]) => r.test(n)) || ['밥·면·기타'])
 /* ---------- 맞춰보기 ---------- */
 // 주재료 규칙(x.m)이 넓어도 순두부·연두부는 두부와 서로 대신하지 않는다(12/29 두부만 있는데 순두부찌개가 '다 있어요')
 const soft = n => (/순두부|연두부/.exec(n) || [''])[0];
-const have = x => (S.basic && x.b) || S.fridge.some(f => covers(f.n, x.c) || (x.m && x.m(f.n) && soft(f.n) === soft(x.c)));
+const RICE = /^((찬|즉석|현미|흰|흰쌀|쌀|공기|따뜻한|뜨거운|식은)\s*)?밥$|^(햇반|공깃밥|쌀)$/;   // 밥·쌀은 집에 늘 있다고 본다(12/30 사장님)
+const have = x => (S.basic && (x.b || RICE.test(x.c))) || S.fridge.some(f => covers(f.n, x.c) || (x.m && x.m(f.n) && soft(f.n) === soft(x.c)));
 const lack = r => (DMAP[r.dish] || []).filter(k => !S.fridge.some(f => k.ok(f.n)) && !r.ing.some(x => k.ok(x.c) && have(x))).map(k => k.label);
 const miss = r => [...new Set([...lack(r), ...r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c)])];
 const used = r => [...new Set(S.fridge.filter(f => r.ing.some(x => covers(f.n, x.c))).map(f => f.n))];
@@ -555,7 +556,7 @@ const V = {
     ${S.fridge.length ? `<div class="chips">${[...S.fridge].reverse().map(chipItem).join('')}</div>` : '<p class="sub" style="margin:0">아래에서 눌러 담아 보세요.</p>'}</div></div>
     <div class="sec" style="padding-top:22px"><div class="sh"><h2>자주 쓰는 재료</h2></div><div class="tabs">${ORDER.map(g => `<button class="tab${st.group === g ? ' on' : ''}" data-group="${g}">${g}</button>`).join('')}</div>
     <div class="chips">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('') || '<span class="sub">이 묶음은 다 담았어요.</span>'}</div>
-    <label class="check"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''}>기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
+    <label class="check"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''}>밥·기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
     </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   buy() {
