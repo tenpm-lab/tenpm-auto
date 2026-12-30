@@ -4,7 +4,7 @@
   {
    "kw": "고독사",
    "first": "00:01",
-   "last": "02:46",
+   "last": "03:01",
    "best": 1,
    "news": [
     {
@@ -346,7 +346,7 @@
   {
    "kw": "올리브영",
    "first": "01:01",
-   "last": "02:46",
+   "last": "03:01",
    "best": 1,
    "news": [
     {
@@ -374,7 +374,7 @@
   {
    "kw": "사찰",
    "first": "01:01",
-   "last": "02:46",
+   "last": "03:01",
    "best": 2,
    "news": [
     {
@@ -402,7 +402,7 @@
   {
    "kw": "공소청",
    "first": "01:01",
-   "last": "02:46",
+   "last": "03:01",
    "best": 3,
    "news": [
     {
@@ -432,7 +432,7 @@
   {
    "kw": "시그널",
    "first": "01:01",
-   "last": "02:46",
+   "last": "03:01",
    "best": 4,
    "news": [
     {
@@ -460,7 +460,7 @@
   {
    "kw": "새해 전야",
    "first": "01:17",
-   "last": "02:46",
+   "last": "03:01",
    "best": 1,
    "news": [
     {
@@ -488,7 +488,7 @@
   {
    "kw": "의료",
    "first": "02:46",
-   "last": "02:46",
+   "last": "03:01",
    "best": 1,
    "news": [
     {
@@ -17860,114 +17860,28 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg"
   },
-  "고독사": {
-   "why": "지난해 고독사가 4000명을 넘었대요.",
-   "topic": "작년 고독사 4천명 돌파",
+  "의료": {
+   "why": "내년 2월부터 동네의원 10분 진료에 심층진료수가가 도입된대요.",
+   "topic": "동네의원 10분 진료",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [],
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "empty room apartment"
+    "q": "medical clinic examination"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294815.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
-   "story": "지난해 고독사망자 수가 처음으로 4000명을 넘었어요. 보건복지부 통계에 따르면 4011명으로 하루 약 11명이 홀로 세상을 떠났어요. 5060 남성이 절반을 넘었고 70대 이상도 급증했어요.",
+   "img": "https://www.medigatenews.com/file/news/555716",
+   "imgs": "MEDI:GATE NEWS",
+   "imgu": "https://www.medigatenews.com/news/3668738599",
+   "story": "내년 2월부터 동네의원 10분 진료에 심층진료수가가 도입된대요. 보건복지부는 30일 제23차 건강보험정책심의위원회를 개최하고 이 같은 안건을 심의·의결했어요. 내과·가정의학과·산부인과 의원에서 전문의가 환자를 10분 이상 진료하면 연 4회까지 심층진료료를 산정할 수 있어요.",
    "sd": "2026-12-31",
    "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2151/2107624809_18f59fe877_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3754b6b1-0311-4bcb-81c8-581e542c297b/thumb/?format=json",
-    "by": "aforero",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88824995@N00/2107624809"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYMkKiNckeqnt9C3pJhDfmiSZ84VHcP5moy4ewI2H_cuY7jmst7g-4uCr-OTw"
-  },
-  "사찰": {
-   "why": "산속 사찰에 3억원대 마이바흐 차량이 포착되어 논란이 되었대요.",
-   "topic": "산속 사찰 마이바흐 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury sedan car"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294737.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
-   "story": "태국의 한 산속 사찰에 3억 원이 넘는 마이바흐 차량이 포착되어 논란이 일었어요. 사찰 측은 주지 스님의 장거리 병원 진료를 위해 신도들이 기증한 차량이라고 해명했어요. 한편 정치권에서는 교복 행진 학생 사찰 의혹을 두고 공방이 이어졌어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
-    "by": "jl.cernadas",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOZAvf8iSjbRnTyMtfT8KqRE9i7jjf7jq9IBcP16TAGJlVC7Z-OgrWhDd7rA"
-  },
-  "올리브영": {
-   "why": "산관학 포럼에서 K소비재의 중남미 공략 전략을 공유했대요.",
-   "topic": "중남미 공략 K소비재",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cosmetics retail store"
-   },
-   "img": "https://img0.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112513830001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261230033800003",
-   "story": "산업통상부와 한-중남미 협회가 K-소비재 중남미 산·관·학 포럼을 개최했어요. CJ올리브영은 올해 3분기 누적 매출 5조 원을 돌파했어요. 또한 일리윤 등 다양한 브랜드와 해리포터 협업 에디션을 선보이고 있어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5607/15308555058_861cc6f5c8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/109f840f-61ab-4ea2-96a7-d1e71f60b48b/thumb/?format=json",
-    "by": "Random Retail",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/67408512@N03/15308555058"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkRTy_bBRze55dK03A6WM_LXNz3ZQZ_m_SrlpDAjGiSqnXNruF4t0MBU_zqo"
-  },
-  "시그널": {
-   "why": "조진웅 은퇴작이 된 시그널2가 7.4%의 자체 최고 시청률로 종영했대요.",
-   "topic": "시그널2 자체 최고 종영",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "vintage radio walkie talkie"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229036800005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229036800005",
-   "story": "드라마 '두번째 시그널'이 7.4%의 자체 최고 시청률로 종영했어요. 주연 배우의 논란 등 어려움이 있었으나 화제성 1위를 기록했어요. 김혜수는 종영 소회를 전하며 시청자들에게 감사를 표했어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhoaBp1PjnwS9iovotY5ktn031un9HwxQkrmMXh2Ib3z0tHB2SKqmstHVfh58"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiBgISzWnRcJjiRjT0kMOTvbwP9hN4A1LPwKdd8GZZ7_golydW41S-JVFCvUo"
   },
   "공소청": {
    "why": "공소청 수사 유예기간이 만료되면서 검찰의 직접수사가 역사 속으로 사라졌대요.",
@@ -18000,29 +17914,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk4-NmW8DU9qARyE-FztimGrGvJ31XAAr5EhQM3HsEh6BrNyplC4M26XzAZD0"
   },
-  "의료": {
-   "why": "내년 2월부터 동네의원 10분 진료에 심층진료수가가 도입된대요.",
-   "topic": "동네의원 10분 진료",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "medical clinic examination"
-   },
-   "img": "https://www.medigatenews.com/file/news/555716",
-   "imgs": "MEDI:GATE NEWS",
-   "imgu": "https://www.medigatenews.com/news/3668738599",
-   "story": "내년 2월부터 동네의원 10분 진료에 심층진료수가가 도입된대요. 보건복지부는 30일 제23차 건강보험정책심의위원회를 개최하고 이 같은 안건을 심의·의결했어요. 내과·가정의학과·산부인과 의원에서 전문의가 환자를 10분 이상 진료하면 연 4회까지 심층진료료를 산정할 수 있어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiBgISzWnRcJjiRjT0kMOTvbwP9hN4A1LPwKdd8GZZ7_golydW41S-JVFCvUo"
-  },
   "새해 전야": {
    "why": "파리에서 열리는 새해 전야 행사와 금지 물품을 소개했대요.",
    "topic": "새해 전야 파리 행사 안내",
@@ -18051,6 +17942,115 @@
     "src": "https://www.flickr.com/photos/99646599@N00/3184541683"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwaHkU6h9kQzDMpnnyg2aVFOTPK_rcHaQkTCvmyWoQY56vAtQhPet36odF_64"
+  },
+  "사찰": {
+   "why": "산속 사찰에 3억원대 마이바흐 차량이 포착되어 논란이 되었대요.",
+   "topic": "산속 사찰 마이바흐 논란",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "luxury sedan car"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294737.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
+   "story": "태국의 한 산속 사찰에 3억 원이 넘는 마이바흐 차량이 포착되어 논란이 일었어요. 사찰 측은 주지 스님의 장거리 병원 진료를 위해 신도들이 기증한 차량이라고 해명했어요. 한편 정치권에서는 교복 행진 학생 사찰 의혹을 두고 공방이 이어졌어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
+    "by": "jl.cernadas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOZAvf8iSjbRnTyMtfT8KqRE9i7jjf7jq9IBcP16TAGJlVC7Z-OgrWhDd7rA"
+  },
+  "시그널": {
+   "why": "조진웅 은퇴작이 된 시그널2가 7.4%의 자체 최고 시청률로 종영했대요.",
+   "topic": "시그널2 자체 최고 종영",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "vintage radio walkie talkie"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229036800005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229036800005",
+   "story": "드라마 '두번째 시그널'이 7.4%의 자체 최고 시청률로 종영했어요. 주연 배우의 논란 등 어려움이 있었으나 화제성 1위를 기록했어요. 김혜수는 종영 소회를 전하며 시청자들에게 감사를 표했어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhoaBp1PjnwS9iovotY5ktn031un9HwxQkrmMXh2Ib3z0tHB2SKqmstHVfh58"
+  },
+  "올리브영": {
+   "why": "산관학 포럼에서 K소비재의 중남미 공략 전략을 공유했대요.",
+   "topic": "중남미 공략 K소비재",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cosmetics retail store"
+   },
+   "img": "https://img0.yna.co.kr/photo/yna/YH/2026/11/25/PYH2026112513830001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230033800003",
+   "story": "산업통상부와 한-중남미 협회가 K-소비재 중남미 산·관·학 포럼을 개최했어요. CJ올리브영은 올해 3분기 누적 매출 5조 원을 돌파했어요. 또한 일리윤 등 다양한 브랜드와 해리포터 협업 에디션을 선보이고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5607/15308555058_861cc6f5c8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/109f840f-61ab-4ea2-96a7-d1e71f60b48b/thumb/?format=json",
+    "by": "Random Retail",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/67408512@N03/15308555058"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkRTy_bBRze55dK03A6WM_LXNz3ZQZ_m_SrlpDAjGiSqnXNruF4t0MBU_zqo"
+  },
+  "고독사": {
+   "why": "지난해 고독사가 4000명을 넘었대요.",
+   "topic": "작년 고독사 4천명 돌파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "empty room apartment"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294815.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Opinion/article/all/20261230/135294468/2",
+   "story": "지난해 고독사망자 수가 처음으로 4000명을 넘었어요. 보건복지부 통계에 따르면 4011명으로 하루 약 11명이 홀로 세상을 떠났어요. 5060 남성이 절반을 넘었고 70대 이상도 급증했어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2151/2107624809_18f59fe877_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3754b6b1-0311-4bcb-81c8-581e542c297b/thumb/?format=json",
+    "by": "aforero",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88824995@N00/2107624809"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYMkKiNckeqnt9C3pJhDfmiSZ84VHcP5moy4ewI2H_cuY7jmst7g-4uCr-OTw"
   }
  },
  "recent": [
@@ -18608,32 +18608,6 @@
    ],
    "at": "2026-12-30 15:47",
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "원더독스",
-   "news": [
-    {
-     "t": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855601",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQjwGe4fBFi6THQRhWt_jLFA0wudERD34v7Umu8SxaiA2FU0bTuuH1WqM1q4o"
-    },
-    {
-     "t": "황연주, 이대로 은퇴하나…'신인감독 김연경', 대망의 마지막 경기",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01518646645682128&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSn_2Gp0xuQdUQ8yWE48HYKrEQSedFyrVViXPrCRmYP0FVILLHA7LyOkMMBpY"
-    },
-    {
-     "t": "김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰까(‘신인감독2’)",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/HEZDENJRG5RDAMZWGQ4TKNZVG4/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
-    }
-   ],
-   "at": "2026-12-28 02:46",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -28572,7 +28546,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrq2YQhVKHJzAksyaQWbkBwGtGcj1MPYYkZaardtBuwNqazI_hu6v3InrK1kc"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28678,7 +28652,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp16y8XIT5tO6b722qvdNpvadxicSnTQgayepBP5qIEOqj3xJ89vr0liNDkVo"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "경제",
    "sec2": []
   },
@@ -28704,7 +28678,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy_kI_GEixPTq0hXoofWQRMMkD56ig0XpgNjaSbK_K5QDLXKIVcuBpm0qx0xs"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28730,7 +28704,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHdyz4AtnwpFeyuf4v0lDugIBpa_G0O_k73O-N37BsPQRJqkO7yu_vp08jWp0"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28758,7 +28732,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIekPXDlHM2HdeUJ2V5UZXTH5Cblb0fvGQ4rnPIZGk7W6406A7ZjO56AMq81Y"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "연예",
    "sec2": []
   },
@@ -28784,7 +28758,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7C_5bSBA7A2dHh6SGOMyvbKIXA3AgMRmhQavih0p6JSrCxym3pB1kDF2W7qY"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "생활",
    "sec2": []
   },
@@ -28810,7 +28784,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "at": "2026-12-31 02:46",
+   "at": "2026-12-31 03:01",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -28818,7 +28792,7 @@
   }
  ],
  "hits": {},
- "updated": "2026-12-31 02:46",
+ "updated": "2026-12-31 03:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28847,7 +28821,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": [
@@ -28877,8 +28851,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7C_5bSBA7A2dHh6SGOMyvbKIXA3AgMRmhQavih0p6JSrCxym3pB1kDF2W7qY"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -28905,8 +28879,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy_kI_GEixPTq0hXoofWQRMMkD56ig0XpgNjaSbK_K5QDLXKIVcuBpm0qx0xs"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -28933,8 +28907,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp16y8XIT5tO6b722qvdNpvadxicSnTQgayepBP5qIEOqj3xJ89vr0liNDkVo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   },
@@ -28991,8 +28965,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIekPXDlHM2HdeUJ2V5UZXTH5Cblb0fvGQ4rnPIZGk7W6406A7ZjO56AMq81Y"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -29019,8 +28993,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrq2YQhVKHJzAksyaQWbkBwGtGcj1MPYYkZaardtBuwNqazI_hu6v3InrK1kc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29047,8 +29021,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29075,8 +29049,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSFh4SeLjq8S3f80jJ0L_iYTAvD7ivL0HizIqittad_HvuNQrf0Yjdkj2tYfcQ"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -29105,8 +29079,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
