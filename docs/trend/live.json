@@ -4,7 +4,7 @@
   {
    "kw": "고독사",
    "first": "00:01",
-   "last": "01:46",
+   "last": "02:01",
    "best": 1,
    "news": [
     {
@@ -260,7 +260,7 @@
   {
    "kw": "비상식량",
    "first": "00:16",
-   "last": "01:46",
+   "last": "02:01",
    "best": 3,
    "news": [
     {
@@ -270,16 +270,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg"
     },
     {
-     "t": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-     "u": "https://www.hankyung.com/article/202612302293i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
-    },
-    {
      "t": "'AI 둠스데이 온다'…생존가방 싸는 세계",
      "u": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
      "s": "이데일리",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReXuH7zjUMt0dhpBKUX79VHS2FvXn_0gtuBaU7QjiOuFcuFuKGxKZwwWGCAyY"
+    },
+    {
+     "t": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+     "u": "https://www.hankyung.com/article/202612302293i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
     }
    ],
    "sec": "사회",
@@ -346,7 +346,7 @@
   {
    "kw": "올리브영",
    "first": "01:01",
-   "last": "01:46",
+   "last": "02:01",
    "best": 1,
    "news": [
     {
@@ -374,7 +374,7 @@
   {
    "kw": "사찰",
    "first": "01:01",
-   "last": "01:46",
+   "last": "02:01",
    "best": 2,
    "news": [
     {
@@ -402,7 +402,7 @@
   {
    "kw": "공소청",
    "first": "01:01",
-   "last": "01:46",
+   "last": "02:01",
    "best": 3,
    "news": [
     {
@@ -432,7 +432,7 @@
   {
    "kw": "시그널",
    "first": "01:01",
-   "last": "01:46",
+   "last": "02:01",
    "best": 4,
    "news": [
     {
@@ -460,7 +460,7 @@
   {
    "kw": "새해 전야",
    "first": "01:17",
-   "last": "01:46",
+   "last": "02:01",
    "best": 1,
    "news": [
     {
@@ -17830,6 +17830,37 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8zxQvuegS3eieV20-uxfoMI_hICe-7zhIj5IVH3RTCTHQmp-flVNoYpyCVa8"
   },
+  "공소청": {
+   "why": "공소청 수사 유예기간이 만료되면서 검찰의 직접수사가 역사 속으로 사라졌대요.",
+   "topic": "공소청 수사 유예 만료",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean government building"
+   },
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123011210001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230167300004",
+   "story": "검찰청 폐지 후 공소청 검사에게 한시적으로 허용됐던 직접수사 유예기간이 만료되었어요. 이에 따라 검사의 수사권이 완전히 종결되었어요. 노태우 전 대통령 일가 비자금 은닉 의혹 등 추가 수사 필요한 사건은 중대범죄수사청 등으로 이송돼요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/147/397239452_86cd186e65_b.jpg",
+    "s": "https://api.openverse.org/v1/images/80f682df-9b6c-4320-9abf-dcf037aad964/thumb/?format=json",
+    "by": "drs2biz",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/53477785@N00/397239452"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk4-NmW8DU9qARyE-FztimGrGvJ31XAAr5EhQM3HsEh6BrNyplC4M26XzAZD0"
+  },
   "새해 전야": {
    "why": "파리에서 열리는 새해 전야 행사와 금지 물품을 소개했대요.",
    "topic": "새해 전야 파리 행사 안내",
@@ -17858,57 +17889,6 @@
     "src": "https://www.flickr.com/photos/99646599@N00/3184541683"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwaHkU6h9kQzDMpnnyg2aVFOTPK_rcHaQkTCvmyWoQY56vAtQhPet36odF_64"
-  },
-  "시그널": {
-   "why": "조진웅 은퇴작이 된 시그널2가 7.4%의 자체 최고 시청률로 종영했대요.",
-   "topic": "시그널2 자체 최고 종영",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "vintage radio walkie talkie"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229036800005_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229036800005",
-   "story": "드라마 '두번째 시그널'이 7.4%의 자체 최고 시청률로 종영했어요. 주연 배우의 논란 등 어려움이 있었으나 화제성 1위를 기록했어요. 김혜수는 종영 소회를 전하며 시청자들에게 감사를 표했어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhoaBp1PjnwS9iovotY5ktn031un9HwxQkrmMXh2Ib3z0tHB2SKqmstHVfh58"
-  },
-  "사찰": {
-   "why": "산속 사찰에 3억원대 마이바흐 차량이 포착되어 논란이 되었대요.",
-   "topic": "산속 사찰 마이바흐 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury sedan car"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294737.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
-   "story": "태국의 한 산속 사찰에 3억 원이 넘는 마이바흐 차량이 포착되어 논란이 일었어요. 사찰 측은 주지 스님의 장거리 병원 진료를 위해 신도들이 기증한 차량이라고 해명했어요. 한편 정치권에서는 교복 행진 학생 사찰 의혹을 두고 공방이 이어졌어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
-    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
-    "by": "jl.cernadas",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOZAvf8iSjbRnTyMtfT8KqRE9i7jjf7jq9IBcP16TAGJlVC7Z-OgrWhDd7rA"
   },
   "고독사": {
    "why": "지난해 고독사가 4000명을 넘었대요.",
@@ -17968,36 +17948,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg"
   },
-  "공소청": {
-   "why": "공소청 수사 유예기간이 만료되면서 검찰의 직접수사가 역사 속으로 사라졌대요.",
-   "topic": "공소청 수사 유예 만료",
+  "사찰": {
+   "why": "산속 사찰에 3억원대 마이바흐 차량이 포착되어 논란이 되었대요.",
+   "topic": "산속 사찰 마이바흐 논란",
    "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
+   "ev": "큰돈",
+   "sec": "사회",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "korean government building"
+    "q": "luxury sedan car"
    },
-   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123011210001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261230167300004",
-   "story": "검찰청 폐지 후 공소청 검사에게 한시적으로 허용됐던 직접수사 유예기간이 만료되었어요. 이에 따라 검사의 수사권이 완전히 종결되었어요. 노태우 전 대통령 일가 비자금 은닉 의혹 등 추가 수사 필요한 사건은 중대범죄수사청 등으로 이송돼요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135294737.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261230/135294695/2",
+   "story": "태국의 한 산속 사찰에 3억 원이 넘는 마이바흐 차량이 포착되어 논란이 일었어요. 사찰 측은 주지 스님의 장거리 병원 진료를 위해 신도들이 기증한 차량이라고 해명했어요. 한편 정치권에서는 교복 행진 학생 사찰 의혹을 두고 공방이 이어졌어요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/147/397239452_86cd186e65_b.jpg",
-    "s": "https://api.openverse.org/v1/images/80f682df-9b6c-4320-9abf-dcf037aad964/thumb/?format=json",
-    "by": "drs2biz",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/53477785@N00/397239452"
+    "u": "https://live.staticflickr.com/5214/5387060329_865a4be7a5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/dced0be8-f8c7-46fd-93ff-27886f605926/thumb/?format=json",
+    "by": "jl.cernadas",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/38035878@N07/5387060329"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk4-NmW8DU9qARyE-FztimGrGvJ31XAAr5EhQM3HsEh6BrNyplC4M26XzAZD0"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStOZAvf8iSjbRnTyMtfT8KqRE9i7jjf7jq9IBcP16TAGJlVC7Z-OgrWhDd7rA"
   },
   "올리브영": {
    "why": "산관학 포럼에서 K소비재의 중남미 공략 전략을 공유했대요.",
@@ -18027,6 +18005,28 @@
     "src": "https://www.flickr.com/photos/67408512@N03/15308555058"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWkRTy_bBRze55dK03A6WM_LXNz3ZQZ_m_SrlpDAjGiSqnXNruF4t0MBU_zqo"
+  },
+  "시그널": {
+   "why": "조진웅 은퇴작이 된 시그널2가 7.4%의 자체 최고 시청률로 종영했대요.",
+   "topic": "시그널2 자체 최고 종영",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "vintage radio walkie talkie"
+   },
+   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229036800005_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229036800005",
+   "story": "드라마 '두번째 시그널'이 7.4%의 자체 최고 시청률로 종영했어요. 주연 배우의 논란 등 어려움이 있었으나 화제성 1위를 기록했어요. 김혜수는 종영 소회를 전하며 시청자들에게 감사를 표했어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhoaBp1PjnwS9iovotY5ktn031un9HwxQkrmMXh2Ib3z0tHB2SKqmstHVfh58"
   }
  },
  "recent": [
@@ -18663,32 +18663,6 @@
     }
    ],
    "at": "2026-12-28 02:46",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "첼시",
-   "news": [
-    {
-     "t": "양민혁 철저히 외면하고 25년 만에 PL 승격하더니...'18개월 만 경질' 첼시 시절에 \"전혀 후회 없어\" 자신감",
-     "u": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102829",
-     "s": "포포투",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReqd8vK7rOfZkLvQ1AOttT31_z8vu0i6OacosgJ9-g6GC9OZGUVv3F4xgwwZY"
-    },
-    {
-     "t": "첼시, 코번트리 시티에 3-1 승리…주앙 페드루 해트트릭",
-     "u": "https://news.jkn.co.kr/post/1201317",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiJM7UxBfMbTr2m-RFF5Nl2EfL7vYtV2yv6N4R4r0EtserKfELysFhCbz_trE"
-    },
-    {
-     "t": "Chelsea, 10위 추락 뒤 Coventry 원정…João Pedro 선발 복귀 가능성",
-     "u": "https://m.dongqiudi.com/ko/news/530521",
-     "s": "懂球帝",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsL6DakZH1-OieC79oda6b-vjGquPaud6T549D2_2jyIwScPERP9rPyiyNGLc"
-    }
-   ],
-   "at": "2026-12-28 01:49",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28628,7 +28602,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrq2YQhVKHJzAksyaQWbkBwGtGcj1MPYYkZaardtBuwNqazI_hu6v3InrK1kc"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28642,19 +28616,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg"
     },
     {
-     "t": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-     "u": "https://www.hankyung.com/article/202612302293i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
-    },
-    {
      "t": "'AI 둠스데이 온다'…생존가방 싸는 세계",
      "u": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
      "s": "이데일리",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReXuH7zjUMt0dhpBKUX79VHS2FvXn_0gtuBaU7QjiOuFcuFuKGxKZwwWGCAyY"
+    },
+    {
+     "t": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+     "u": "https://www.hankyung.com/article/202612302293i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28734,7 +28708,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWT7HuRRmCVDO26tWTuNCMTX3Kgp-7DwRoJGhgyRT0aEfi5GckHDfbMOnEbmk"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "경제",
    "sec2": []
   },
@@ -28760,7 +28734,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSy_kI_GEixPTq0hXoofWQRMMkD56ig0XpgNjaSbK_K5QDLXKIVcuBpm0qx0xs"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "사회",
    "sec2": []
   },
@@ -28786,7 +28760,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHdyz4AtnwpFeyuf4v0lDugIBpa_G0O_k73O-N37BsPQRJqkO7yu_vp08jWp0"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -28814,7 +28788,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIekPXDlHM2HdeUJ2V5UZXTH5Cblb0fvGQ4rnPIZGk7W6406A7ZjO56AMq81Y"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "연예",
    "sec2": []
   },
@@ -28840,13 +28814,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7C_5bSBA7A2dHh6SGOMyvbKIXA3AgMRmhQavih0p6JSrCxym3pB1kDF2W7qY"
     }
    ],
-   "at": "2026-12-31 01:46",
+   "at": "2026-12-31 02:01",
    "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2026-12-31 01:46",
+ "updated": "2026-12-31 02:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28854,7 +28828,7 @@
  "items": [
   {
    "kw": "새해 전야",
-   "traffic": "10000+",
+   "traffic": "20000+",
    "news": [
     {
      "t": "샹젤리제 거리의 2027년 새해 전야 행사, 반입 금지 물품은?",
@@ -29033,16 +29007,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZnf2wH6qSxVdJhPULAbEwJnd4fYvJUmvyvTu0kodrFCv_S_pC-95TsumWYpg"
     },
     {
-     "t": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
-     "u": "https://www.hankyung.com/article/202612302293i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
-    },
-    {
      "t": "'AI 둠스데이 온다'…생존가방 싸는 세계",
      "u": "https://www.edaily.co.kr/News/Read?newsId=01846646645683768&mediaCodeNo=257",
      "s": "이데일리",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReXuH7zjUMt0dhpBKUX79VHS2FvXn_0gtuBaU7QjiOuFcuFuKGxKZwwWGCAyY"
+    },
+    {
+     "t": "카드도 인터넷도 먹통 된다면…월가가 주목한 주식들",
+     "u": "https://www.hankyung.com/article/202612302293i",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3gI9VlXoPOrbWmGUOFg8ZgqwNKr_3Hn0VgjlD-prtutsOejYc_WAnt5BzeHE"
     }
    ],
    "mark": "same",
