@@ -1,5 +1,5 @@
 """검색으로 들어오는 요리별 페이지: docs/kkinipick/r/*.html + sitemap.xml. site_build.py 가 끝에서 부름(매일 갱신).
-영상 제목·채널·조회수는 유튜브 그대로, 자체 점수 없음. 조리 순서는 옮기지 않고 재료 비교만 보여 줌."""
+영상 제목·채널·조회수는 유튜브 그대로, 자체 점수 없음. 조리 순서는 옮기지 않고 재료 비교만 보여 주며, 영상을 누르면 앱의 레시피 화면으로 간다."""
 import json, pathlib, re, shutil, statistics, collections, subprocess
 from html import escape as e
 from urllib.parse import quote
@@ -41,31 +41,52 @@ h1{font-size:26px;line-height:1.35;letter-spacing:-.5px;margin:20px 0 6px}h2{fon
 KX = """(function(){try{if(/KAKAOTALK/i.test(navigator.userAgent)&&!sessionStorage.getItem("kx")){sessionStorage.setItem("kx","1");location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);setTimeout(function(){location.href=/iPhone|iPad|iPod/.test(navigator.userAgent)?"kakaoweb://closeBrowser":"kakaotalk://inappbrowser/close"},800);}}catch(e){}})();
 """
 
-def canon_map(names):
-    """재료 이름 통일은 화면(app.js)의 canon 을 그대로 씀."""
+NODE = """
+let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{prepare(JSON.parse(d));
+process.stdout.write(JSON.stringify(DISH.map(x=>({name:x.name,kinds:x.kinds,rs:x.rs.map(r=>({id:r.id,dish:r.dish,ing:r.ing.map(i=>i.c)}))}))))})
+"""
+
+def grouped(rows):
+    """재료 이름 통일·섞인 영상 거르기·비슷한 요리 묶기를 화면(app.js)의 코드 그대로 돌림 → 앱과 같은 개수."""
     js = (ROOT / "app.js").read_text(encoding="utf-8")
-    code = js[js.index("const SYN"):js.index("const BASIC")]
-    code += "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>process.stdout.write(JSON.stringify(Object.fromEntries(JSON.parse(s).map(n=>[n,canon(n)])))))"
-    m = json.loads(subprocess.run(["node", "-e", code], input=json.dumps(names), capture_output=True, text=True, check=True).stdout)
-    return {n: "김치" if re.fullmatch(r"(배추|신|묵은|익은|잘익은|신배추)? ?(김치|지)", c) and c != "지" else c for n, c in m.items()}
+    code = js[js.index("const SYN"):js.index("/* ---------- 저장")] + js[js.index("/* ---------- 데이터"):]
+    end = code.index("\n}\n", code.index("function groupDishes")) + 3
+    r = subprocess.run(["node", "-e", code[:end] + NODE], input=json.dumps(rows), capture_output=True, text=True, check=True)
+    return json.loads(r.stdout)
+
+def pages_of(rows):
+    """data.json 의 요리 이름마다 한 쪽(주소 유지). 묶음 대표는 묶음 전체, 나머지는 자기 것만."""
+    raw = {r["id"]: r for d in rows for r in d["r"]}
+    upd = {d["m"]: d.get("u", "") for d in rows}
+    groups = grouped(rows)
+    kimchi = lambda c: "김치" if re.fullmatch(r"(배추|신|묵은|익은|잘익은|신배추)? ?(김치|지)", c) and c != "지" else c
+    out = []
+    for m in upd:
+        for g in groups:
+            rs = g["rs"] if g["name"] == m else [r for r in g["rs"] if r["dish"] == m]
+            if rs:
+                rs = [dict(raw[r["id"]], ing=[kimchi(c) for c in r["ing"]]) for r in rs]
+                u = max(upd[x] for x in ([m] + (g["kinds"] if g["name"] == m else [])) if x in upd)
+                out.append({"m": m, "u": u, "r": rs})
+                break
+    return out
 
 def build():
     rows = json.load(open(ROOT / "data.json", encoding="utf-8"))
     meta = load("meta.json", {})
-    dishes = [d for d in rows if len(d["r"]) >= MIN]
+    dishes = [d for d in pages_of(rows) if len(d["r"]) >= MIN]
     if len(dishes) < 50: raise SystemExit("요리가 너무 적어 페이지를 만들지 않음")
     out = ROOT / "r"
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir()
     (out / "r.css").write_text(CSS, encoding="utf-8")
     (out / "kx.js").write_text(KX, encoding="utf-8")
-    canon = canon_map(sorted({g[0] for d in dishes for r in d["r"] for g in r["g"]}))
     mains = {}  # 요리 → 자주 쓰는 재료
     for d in dishes:
         cnt = collections.Counter()
         name = {}
         for r in d["r"]:
-            for k in {canon[g[0]].replace(" ", ""): canon[g[0]] for g in r["g"] if canon[g[0]] != "물"}.items():
+            for k in {c.replace(" ", ""): c for c in r["ing"] if c != "물"}.items():
                 cnt[k[0]] += 1
                 name[k[0]] = k[1]
         mains[d["m"]] = [(name[k], c) for k, c in cnt.most_common()]
@@ -86,15 +107,23 @@ def build():
         for title, lst in (("대부분 넣는 재료", base), ("집마다 다른 재료", some)):
             if lst:
                 h.append(f'<h2>{title}</h2><div class="box">' + "".join(f'<div class="row"><span>{e(a)}</span><span>{n}개 중 {c}개</span></div>' for a, c in lst) + "</div>")
-        h.append("<h2>많이 본 영상</h2>")
+        h.append("<h2>많이 본 레시피 — 누르면 분량·순서</h2>")
         for r in rs[:5]:
-            h.append(f'<a class="v" href="https://www.youtube.com/watch?v={quote(r["id"])}" rel="noopener"><img src="https://i.ytimg.com/vi/{quote(r["id"])}/mqdefault.jpg" alt="" loading="lazy"><span><b>{e(r["t"])}</b><small>{e(r["ch"])} · 조회수 {man(r["v"])}회</small></span></a>')
+            h.append(f'<a class="v" href="/?r={quote(r["id"])}"><img src="https://i.ytimg.com/vi/{quote(r["id"])}/mqdefault.jpg" alt="" loading="lazy"><span><b>{e(r["t"])}</b><small>{e(r["ch"])} · 조회수 {man(r["v"])}회</small></span></a>')
         mine = {a for a, _ in base}
         near = sorted((x["m"] for x in dishes if x["m"] != m), key=lambda x: -len(mine & {a for a, c in mains[x][:8]}))[:8]
         h.append('<h2>비슷한 재료로 되는 요리</h2><div class="all">' + "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in near) + "</div>")
         h.append(FOOT)
         (out / f"{slug(m)}.html").write_text("".join(h), encoding="utf-8")
     names = sorted(d["m"] for d in dishes)
+    # 묶이거나 얇아져 없어진 옛 주소는 묶음 쪽으로 넘김(검색에 이미 올라간 주소가 '없는 페이지'가 되지 않게)
+    have, groups = set(names), grouped(rows)
+    for d in rows:
+        if len(d["r"]) < MIN or d["m"] in have: continue
+        ids = {r["id"] for r in d["r"]}
+        best = max(groups, key=lambda g: len(ids & {r["id"] for r in g["rs"]}))["name"]
+        to = f"/r/{quote(slug(best))}.html" if best in have else "/r/"
+        (out / f"{slug(d['m'])}.html").write_text(f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>{e(d["m"])} | 밥판사</title><link rel="canonical" href="{SITE}{to}"><meta http-equiv="refresh" content="0; url={to}"><a href="{to}">{e(best)} 레시피 보기</a>', encoding="utf-8")
     h = [HEAD.format(title=f"요리 {len(names)}개 레시피 비교 | 밥판사", desc="요리별 유튜브 레시피의 재료를 비교해 보세요.", url=SITE + "/r/", img=SITE + "/og.jpg"),
          f'<h1>요리 {len(names)}개</h1><p class="sub">이름을 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p><div class="all">',
          "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in names), "</div>", FOOT]

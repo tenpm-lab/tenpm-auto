@@ -37,6 +37,10 @@ CHECK = r'''async () => {
     if (covers(a, b) !== want) add('고친 것이 다시 깨짐', `${a}/${b}`);
   if (parseItems('두부 2모, 계란, 우유').length !== 3 || parseItems('다진 마늘').length !== 1 || parseItems('올리브 오일').length !== 1) add('고친 것이 다시 깨짐', '여러 재료 나눠 담기');
   for (const w of ['김치 찌게', '떡뽁이', '돼지 김치']) if (!found(w).length) add('고친 것이 다시 깨짐', `검색 ${w}`);
+  S.fridge = []; addItem('두부');
+  if (fits().filter(f => !f.m.length).some(f => view(f).name === '스테이크')) add('고친 것이 다시 깨짐', '두부만 있는데 스테이크');
+  S.fridge = [];
+  if (DISH.find(d => d.name === '식혜')?.rs.some(r => !r.ing.some(x => x.c.includes('엿기름') || x.c.includes('엿질금')))) add('고친 것이 다시 깨짐', '식혜 엿기름 빠짐');
   return out;
 }'''
 
