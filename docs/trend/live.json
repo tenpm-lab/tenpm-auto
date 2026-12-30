@@ -1519,7 +1519,7 @@
   {
    "kw": "김대호",
    "first": "09:47",
-   "last": "10:02",
+   "last": "10:16",
    "best": 1,
    "news": [
     {
@@ -1547,9 +1547,15 @@
   {
    "kw": "김정은",
    "first": "09:47",
-   "last": "10:02",
+   "last": "10:16",
    "best": 2,
    "news": [
+    {
+     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+     "u": "https://news.jtbc.co.kr/article/NB12335415",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBxxMICq161t3vx-UPPdXi7yIBei0HJ5MpzECsygZfDwMG6jocPijMrE7_ZNI"
+    },
     {
      "t": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
      "u": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
@@ -1557,16 +1563,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSREwSvkdXEXTr0LJen5ihWY7g1ZRWoWxvRxc-xSjxplS6hy3PPqvTmvdLjuI"
     },
     {
-     "t": "김정은 \"트럼프엔 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230094529Pxp",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTabG6bfsWkpk-13naFkJG5dzQMYSbRTdb1Tv5HcId5aFPyw0MTojPXagjq4Yw"
-    },
-    {
-     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://news.jtbc.co.kr/article/NB12335415",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBxxMICq161t3vx-UPPdXi7yIBei0HJ5MpzECsygZfDwMG6jocPijMrE7_ZNI"
+     "t": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
+     "u": "https://www.khan.co.kr/article/202612300737011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKWWh3_bj6i2-IWtT2y7UljTEWctmhiN9tdh9Y9YhCV-K73P-W3lta8NA1PYA"
     }
    ],
    "sec": "정치",
@@ -1575,7 +1575,7 @@
   {
    "kw": "나영석",
    "first": "09:47",
-   "last": "10:02",
+   "last": "10:16",
    "best": 3,
    "news": [
     {
@@ -1603,7 +1603,7 @@
   {
    "kw": "박승수",
    "first": "09:47",
-   "last": "10:02",
+   "last": "10:16",
    "best": 4,
    "news": [
     {
@@ -1631,7 +1631,7 @@
   {
    "kw": "나이스",
    "first": "09:47",
-   "last": "10:02",
+   "last": "10:16",
    "best": 5,
    "news": [
     {
@@ -1661,7 +1661,7 @@
   {
    "kw": "동구",
    "first": "10:02",
-   "last": "10:02",
+   "last": "10:16",
    "best": 1,
    "news": [
     {
@@ -1685,69 +1685,97 @@
    ],
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "이란",
+   "first": "10:16",
+   "last": "10:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
+     "u": "https://www.khan.co.kr/article/202612300821001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSExpXeyyR4zNj9jM6cHlBAw0pH5n96-dq7jZpcp5Ne2eNSFSse_EBYq4ipM48"
+    },
+    {
+     "t": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
+     "u": "https://www.yna.co.kr/view/AKR20261229178100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkq4cGPD3PKd6mhtcSL0HqpFolgcAShU29Rmv0ouD5ChUTxuyXlaxXQBdj6SY"
+    },
+    {
+     "t": "이란, 파병연장안 가결에 “한국, 근시안적 결정 책임져야”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751451",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLDMPkQ22e0nYuiYE4KDI5m1yALLbcFwMlw7SDroXCB_zgrOK82dpbN16ZzNo"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "총학생회",
+   "first": "10:16",
+   "last": "10:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+     "u": "https://www.yna.co.kr/view/AKR20261230004800056",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV57AOg0amPrNR04b94j5Pom21k3R3f75UMEnTtiEPk_CFiMLeDA8oKQW_BfQ"
+    },
+    {
+     "t": "‘조희대 탄핵’ 규탄하러 모였다가 총학생회장 탄핵…제주대서 무슨 일이",
+     "u": "https://www.mk.co.kr/news/society/12245720",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWrfJmI7g48hSz46tvW9uYWDpq6sqMv48kP-D3xk55qm00hz_X9NYHRFd-Y-U"
+    },
+    {
+     "t": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXrXSHNUyXEsBfervqiPYG2MRj1I0rhgG8LoCvnd6FoM1ZD-ZS7wu0fQhZDrQ"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "대장-홍대선",
+   "first": "10:16",
+   "last": "10:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750700",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-ROnSHg_IYf0C7TzAdpIu7uJFifsxuEaNBTShkuxwGAf__7Bq3NMy_JG2oaY"
+    },
+    {
+     "t": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
+     "u": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2M_58ZCSYeCGqMeF0Ticmf9vtGq0A38KIartyW4mBhpqYCHe-KY-wmcQDcY4"
+    },
+    {
+     "t": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBpFX_sRrxGFDsfwPlEU__JlDH5omQ0OmgATBed_h47us4abcWBZwJvDhTOZk"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "표승주": {
-   "why": "흥국생명이 SOOP을 꺾고 2연패에서 탈출했대요.",
-   "topic": "표승주 흥국생명 2연패 탈출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volleyball match"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265183.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20261224/135265182/1",
-   "story": "여자 프로배구 흥국생명이 SOOP을 3-1로 꺾고 2연패에서 탈출했어요. 1세트를 내줬으나 역전승을 거두며 리그 5위로 올라섰대요. 표승주는 경기에 출전해 팀의 승리에 함께했어요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Linping_Sports_Centre_Gymnasium_-_Iran_vs_Thailand_volleyball_match_3.jpg",
-    "s": "https://api.openverse.org/v1/images/86a6bb5b-6470-4cab-a16b-21a4920c2746/thumb/?format=json",
-    "by": "farsnews.ir",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=138530343"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ9C5aigknbnIQCdJmRTg9aTyfjclaxNPYYvomUIbeDausNEJ1b2k6nDQUVEYA"
-  },
-  "이마트": {
-   "why": "크리스마스와 연말을 맞아 홈파티 먹거리전을 열고 최대 50% 할인한대요.",
-   "topic": "이마트 연말 홈파티 할인",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas party food"
-   },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/23/AKR20261223144400030_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261223144400030",
-   "story": "크리스마스와 연말을 맞아 이마트를 비롯한 유통 업계가 홈파티 먹거리 할인 행사를 열어요. 과일과 소고기, 간편식 등을 최대 50%까지 저렴하게 살 수 있대요. 다가오는 연말 식탁을 준비하는 소비자들에게 좋은 기회가 될 거예요.",
-   "sd": "2026-12-25",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Christmas_Party_food_17-12-2015%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/5d2e4a52-23cc-4fa6-baf1-606d38af9aa3/thumb/?format=json",
-    "by": "LN9267",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=192815085"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQo2f-zOlisnxGCMkEq9rAzWHKv1wnB5nZCTJJgmqaqIpq4tMPTRwb4dPC7Oaw"
-  },
   "스페이스x 주가": {
    "why": "일론 머스크가 성탄 선물로 미국 아동들에게 스페이스X 주식을 쐈대요.",
    "topic": "일론 머스크 스페이스X 주식 선물",
@@ -5878,35 +5906,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=69638505"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYvHZDtLOkfIPmTg0c1z-ZXeN1e6vxDFxDkHsXT9WFJOGGALf6fOvSiYEDE1U"
-  },
-  "총학생회": {
-   "why": "연단에 과잠을 걸고 연설한 부산대 총학생회장이 온라인에서 화제가 되었대요.",
-   "topic": "부산대 총학생회장 연설 화제",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university student council speech"
-   },
-   "img": "https://www.chosun.com/resizer/v2/ZXHUWE3KJVFQXNIWV4FV7HTLLY.jpg?auth=1899b344fdc09037fbf009edcc66696e70bbd664de0a30e30cd656570ec19afd&width=644&height=338&focal=287,141",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/regional/2026/12/25/XGDDOYTUK5FPJOLGYCJH4MM7NU/",
-   "story": "최연우 부산대 총학생회장이 전국 대학생 총궐기 대회 연단에서 과잠을 벗어 걸고 연설하는 영상이 온라인에서 화제예요. 조희대 대법원장 탄핵소추안 가결에 반대하는 입장을 밝혔으며, 카리스마 있는 모습으로 주목받아 '남부대공'이라는 별명을 얻었대요. 전국 대학가에서는 대법원장 탄핵소추를 규탄하는 학생총회가 계속 이어지고 있어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/99/Diego_Alonso_Baz%C3%A1n_Calder%C3%B3n.jpg",
-    "s": "https://api.openverse.org/v1/images/973816d3-f6aa-42f4-b67d-2cf60b1ee3b9/thumb/?format=json",
-    "by": "Diego Alonso Bazán Calderón",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=139597516"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgc96UncZGsqazm0TMm_1B9rETs0xT4MTYuayFqw1Mqbf-SCi5PCHjMhYGju4"
   },
   "하정우": {
    "why": "강아지 부부로 호흡을 맞추며 철통보안 속 촬영을 했대요.",
@@ -19003,87 +19002,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_NmPfct51zGXrqTfQROPzNtwsbtyO3mjxnwBWgYmBRrAtaZBiZmvbD98YEX8"
   },
-  "나이스": {
-   "why": "겨울철 특수를 겨냥해 온기와 위생에 초점을 맞춘 마케팅을 강화하고 있대요.",
-   "topic": "청호나이스 겨울 마케팅",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "water purifier in modern kitchen"
-   },
-   "img": "https://cdn.greened.kr/news/photo/202612/358963_411686_5625.png",
-   "imgs": "녹색경제신문",
-   "imgu": "https://www.greened.kr/news/articleView.html?idxno=358963",
-   "story": "청호나이스가 겨울철 특수를 겨냥해 온기와 위생에 초점을 맞춘 마케팅을 강화하고 있어요. 냉온정수기와 쾌변 비데, 알러지케어 매트리스 등을 선보이며 생활가전 수요를 공략하고 있어요. 내년 1월 5일까지 새해 프로모션도 진행해요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3p1GSPgkT1F0n2tJ244uWnBjtyVpJDZAKViqQfm3Lh57sNSW-ZG574wPn4_A"
-  },
-  "김대호": {
-   "why": "MBC 방송연예대상 관련 기사에서 언급되었대요.",
-   "topic": "김대호 방송연예대상 언급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "broadcasting station award ceremony"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GA3DQOJWGE3DCMJVGEZWCNRSGI.jpg?auth=a55a4dc5d6b8c8d3f3253516b51217da74f77236645ecc0fb2995a8ac7c5878d&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/GUYTSYZZMU3DAODFMRSTIZTGGY/",
-   "story": "2026 MBC 방송연예대상이 2026년 12월 29일 서울 상암 MBC에서 열렸어요. 김신영은 우수상 여자 부문을 받고 고 전유성을 떠올리며 눈물을 보였어요. 유재석과 김연경 등이 대상 유력 후보로 거론됐어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Premios_Mart%C3%ADn_Fierro_Federal_2026_-_Integrantes_de_%C2%ABHumor_compartido%C2%BB_celebran_el_premio_a_Mejor_Programa_Humor%C3%ADstico_de_Radio_por_LT23_Radio_San_Genaro_de_Santa_Fe%2C_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/5d3ce460-1857-441d-badb-ef4777b77759/thumb/?format=json",
-    "by": "Horacio Cambeiro",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203263369"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRik51MD7q8ROllglpN8RD13WILjcHYz05E8gO1Z3STQ718SbwRJ1tR0IUoAv8"
-  },
-  "동구": {
-   "why": "2027 정미년 새해맞이를 맞아 전국 해돋이 명소와 일출시간을 정리해 주었어요.",
-   "topic": "전국 해돋이 명소와 일출시간",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sunrise over ocean"
-   },
-   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229148000061_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229148000061",
-   "story": "대구 동구를 비롯한 전국 여러 지역에서 2027년 정미년 새해맞이 행사가 열려요. 대구 동구와 울산 동구 등이 새해 첫 일출과 함께 행사를 개최한다고 밝혔어요. 하남유니온타워 전망대 등 전국 해돋이 명소들도 신년 해맞이 행사를 진행할 예정이에요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8385/8488388585_b08974c457_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7039431a-16f6-42eb-83d1-30c753efb010/thumb/?format=json",
-    "by": "Boston Public Library",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24029425@N06/8488388585"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4TUjJLafKzZhfGX3AOs9YVoOw6vMq5ng6u10jEQvY9oLbi6Lka0RZnpFxiGQ"
-  },
   "앤서니 데이비스": {
    "why": "워싱턴과의 트레이드를 통해 골든스테이트로 이적했대요.",
    "topic": "앤서니 데이비스 골든스테이트행",
@@ -19142,6 +19060,186 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4NZLYx7tQS4ZY-I9FglDfwGfSdMZOOsUuEkYfWq1EhRKg2BPcsjGdyjDeFGo"
   },
+  "한반도": {
+   "why": "미 국방부 UFO 사이트에 한반도 서해상에서 포착된 의문의 이상현상이 공개됐대요.",
+   "topic": "한반도 서해상 UFO 포착",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "ufo flying saucer"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.a5ee835c5086469496d0bff42f167878_P1.jpg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612261007001",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3108/2648349246_6c8e45e760_b.jpg",
+    "s": "https://api.openverse.org/v1/images/0e6ce291-8fb8-499a-8a13-67947782e7c5/thumb/?format=json",
+    "by": "Jorfer",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/85964337@N00/2648349246"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnRZKONYhijJjYJNpubwOShvayhXzEQD5ynRgGWZm_Jl2iEDo2jl-_hLkcQE4",
+   "story": "미국의 쿠바 공습 이후 한반도 안보를 우려하는 목소리가 이어졌어요. 범여권은 쿠바 공습을 규탄하며 한반도 안보에 빈틈이 없어야 한다고 강조했어요. 야권과 시민단체들도 한반도 평화와 안보 변화에 대비해야 한다고 지적했어요."
+  },
+  "동구": {
+   "why": "2027 정미년 새해맞이를 맞아 전국 해돋이 명소와 일출시간을 정리해 주었어요.",
+   "topic": "전국 해돋이 명소와 일출시간",
+   "tag": "",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sunrise over ocean"
+   },
+   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229148000061_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229148000061",
+   "story": "대구 동구를 비롯한 전국 여러 지역에서 2027년 정미년 새해맞이 행사가 열려요. 대구 동구와 울산 동구 등이 새해 첫 일출과 함께 행사를 개최한다고 밝혔어요. 하남유니온타워 전망대 등 전국 해돋이 명소들도 신년 해맞이 행사를 진행할 예정이에요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8385/8488388585_b08974c457_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7039431a-16f6-42eb-83d1-30c753efb010/thumb/?format=json",
+    "by": "Boston Public Library",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24029425@N06/8488388585"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4TUjJLafKzZhfGX3AOs9YVoOw6vMq5ng6u10jEQvY9oLbi6Lka0RZnpFxiGQ"
+  },
+  "총학생회": {
+   "why": "연단에 과잠을 걸고 연설한 부산대 총학생회장이 온라인에서 화제가 되었대요.",
+   "topic": "부산대 총학생회장 연설 화제",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university student council speech"
+   },
+   "img": "https://www.chosun.com/resizer/v2/ZXHUWE3KJVFQXNIWV4FV7HTLLY.jpg?auth=1899b344fdc09037fbf009edcc66696e70bbd664de0a30e30cd656570ec19afd&width=644&height=338&focal=287,141",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/regional/2026/12/25/XGDDOYTUK5FPJOLGYCJH4MM7NU/",
+   "story": "제주대학교 총학생회장이 사상 처음으로 탄핵당했어요. 대법원장 탄핵 규탄 결의 갈등과 총회 공정성 논란이 이어졌기 때문이에요. 출석 579명 중 441명이 찬성해 가결되었어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/99/Diego_Alonso_Baz%C3%A1n_Calder%C3%B3n.jpg",
+    "s": "https://api.openverse.org/v1/images/973816d3-f6aa-42f4-b67d-2cf60b1ee3b9/thumb/?format=json",
+    "by": "Diego Alonso Bazán Calderón",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=139597516"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgc96UncZGsqazm0TMm_1B9rETs0xT4MTYuayFqw1Mqbf-SCi5PCHjMhYGju4"
+  },
+  "나이스": {
+   "why": "겨울철 특수를 겨냥해 온기와 위생에 초점을 맞춘 마케팅을 강화하고 있대요.",
+   "topic": "청호나이스 겨울 마케팅",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "water purifier in modern kitchen"
+   },
+   "img": "https://cdn.greened.kr/news/photo/202612/358963_411686_5625.png",
+   "imgs": "녹색경제신문",
+   "imgu": "https://www.greened.kr/news/articleView.html?idxno=358963",
+   "story": "청호나이스가 겨울철 특수를 겨냥해 온기와 위생에 초점을 맞춘 마케팅을 강화하고 있어요. 냉온정수기와 쾌변 비데, 알러지케어 매트리스 등을 선보이며 생활가전 수요를 공략하고 있어요. 내년 1월 5일까지 새해 프로모션도 진행해요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3p1GSPgkT1F0n2tJ244uWnBjtyVpJDZAKViqQfm3Lh57sNSW-ZG574wPn4_A",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3838/14871736851_565d8c4f46_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6606f6ff-db11-4b51-96f3-5ab7213225f9/thumb/?format=json",
+    "by": "Irlam,Cadishead,Rixton with Glazebrook o",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/77779370@N02/14871736851"
+   }
+  },
+  "김대호": {
+   "why": "MBC 방송연예대상 관련 기사에서 언급되었대요.",
+   "topic": "김대호 방송연예대상 언급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "broadcasting station award ceremony"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GA3DQOJWGE3DCMJVGEZWCNRSGI.jpg?auth=a55a4dc5d6b8c8d3f3253516b51217da74f77236645ecc0fb2995a8ac7c5878d&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/GUYTSYZZMU3DAODFMRSTIZTGGY/",
+   "story": "2026 MBC 방송연예대상이 2026년 12월 29일 서울 상암 MBC에서 열렸어요. 김신영은 우수상 여자 부문을 받고 고 전유성을 떠올리며 눈물을 보였어요. 유재석과 김연경 등이 대상 유력 후보로 거론됐어요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Premios_Mart%C3%ADn_Fierro_Federal_2026_-_Integrantes_de_%C2%ABHumor_compartido%C2%BB_celebran_el_premio_a_Mejor_Programa_Humor%C3%ADstico_de_Radio_por_LT23_Radio_San_Genaro_de_Santa_Fe%2C_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/5d3ce460-1857-441d-badb-ef4777b77759/thumb/?format=json",
+    "by": "Horacio Cambeiro",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203263369"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRik51MD7q8ROllglpN8RD13WILjcHYz05E8gO1Z3STQ718SbwRJ1tR0IUoAv8"
+  },
+  "이란": {
+   "why": "한국의 청해부대 작전구역 확대에 대해 근시안적 결정이라며 책임을 지게 될 것이라고 반발했대요.",
+   "topic": "이란 청해부대 작전구역 확대 반발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military warship at sea"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/30/news-p.v1.20261230.ca97b42e68a74091b8ce62f5738a231e_P1.png",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612300821001",
+   "story": "한국 국회가 청해부대 작전구역을 확대하는 파견 연장안을 가결했어요. 이에 이란은 근시안적 결정이라며 결과에 책임을 지게 될 것이라고 반발했어요. 앞으로 미국의 호전적 행위에 일조하는 행위의 본질이 달라지는지 지켜봐야 해요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5160/7045210375_8a0ecb1534_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9da08e97-2ee2-4c85-b89c-bc7454cb94ce/thumb/?format=json",
+    "by": "DVIDSHUB",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28650594@N03/7045210375"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSExpXeyyR4zNj9jM6cHlBAw0pH5n96-dq7jZpcp5Ne2eNSFSse_EBYq4ipM48"
+  },
   "나영석": {
    "why": "우울증과 번아웃을 호소하며 병원에 가볼 생각을 하고 있대요.",
    "topic": "나영석 우울증 번아웃 고백",
@@ -19183,7 +19281,46 @@
    "story": "아시안게임 금메달 이후 전역모 세리머니로 논란을 빚은 박승수의 EPL 데뷔가 무산될 위기에 놓였어요. 부진이 겹치면서 겨울 이적시장을 통해 잉글랜드 하부리그로 임대를 떠날 가능성이 제기됐어요. 구체적인 협상 상황은 아직 공개되지 않았어요.",
    "sd": "2026-12-30",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZO8hpZiMopRzbUMmqRLvZCfvjffs_qgMCTMsssMuHmKAwYlrbLqpDc-jufkE"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZO8hpZiMopRzbUMmqRLvZCfvjffs_qgMCTMsssMuHmKAwYlrbLqpDc-jufkE",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8800/17151867517_6d049af905_b.jpg",
+    "s": "https://api.openverse.org/v1/images/abeb919d-f4aa-4954-b7d1-46ed110237db/thumb/?format=json",
+    "by": "Johnny Silvercloud",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/116193477@N08/17151867517"
+   }
+  },
+  "대장-홍대선": {
+   "why": "인천계양에서 서울 홍대까지 29분 만에 가는 대장홍대선 연장 방안을 추진하고 있대요.",
+   "topic": "대장홍대선 연장 방안 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "subway train railroad"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135280397.1.png",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
+   "story": "인천계양에서 서울 홍대까지 29분 만에 가는 대장홍대선 연장 방안이 추진되고 있어요. 3기 신도시 인천계양지구가 철도 등 교통 기반시설이 갖춰지지 않은 채 첫 입주를 맞이하기 때문이에요. 정부는 입주민의 출퇴근 불편을 줄이기 위해 버스 노선도 확충할 계획이에요.",
+   "sd": "2026-12-30",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7034/6570985349_9a397d5f33_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ffa32ab4-d661-48b3-9ec5-1da2ea52d975/thumb/?format=json",
+    "by": "roger4336",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/24736216@N07/6570985349"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-ROnSHg_IYf0C7TzAdpIu7uJFifsxuEaNBTShkuxwGAf__7Bq3NMy_JG2oaY"
   },
   "김정은": {
    "why": "트럼프에게 여전히 좋은 감정이 있다고 밝혔대요.",
@@ -19213,37 +19350,6 @@
     "src": "https://www.flickr.com/photos/35352823@N06/5983965191"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSREwSvkdXEXTr0LJen5ihWY7g1ZRWoWxvRxc-xSjxplS6hy3PPqvTmvdLjuI"
-  },
-  "한반도": {
-   "why": "미 국방부 UFO 사이트에 한반도 서해상에서 포착된 의문의 이상현상이 공개됐대요.",
-   "topic": "한반도 서해상 UFO 포착",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "ufo flying saucer"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.a5ee835c5086469496d0bff42f167878_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612261007001",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3108/2648349246_6c8e45e760_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0e6ce291-8fb8-499a-8a13-67947782e7c5/thumb/?format=json",
-    "by": "Jorfer",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/85964337@N00/2648349246"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnRZKONYhijJjYJNpubwOShvayhXzEQD5ynRgGWZm_Jl2iEDo2jl-_hLkcQE4",
-   "story": "미국의 쿠바 공습 이후 한반도 안보를 우려하는 목소리가 이어졌어요. 범여권은 쿠바 공습을 규탄하며 한반도 안보에 빈틈이 없어야 한다고 강조했어요. 야권과 시민단체들도 한반도 평화와 안보 변화에 대비해야 한다고 지적했어요."
   }
  },
  "recent": [
@@ -29680,7 +29786,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQZmZZDOnpKO8h9jDtu3UBuio41QWccejVGNbheylvrQakLYdPLH9oF7lKXkQQ"
     }
    ],
-   "at": "2026-12-30 10:02",
+   "at": "2026-12-30 10:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29688,25 +29794,25 @@
    "kw": "김정은",
    "news": [
     {
+     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+     "u": "https://news.jtbc.co.kr/article/NB12335415",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBxxMICq161t3vx-UPPdXi7yIBei0HJ5MpzECsygZfDwMG6jocPijMrE7_ZNI"
+    },
+    {
      "t": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
      "u": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSREwSvkdXEXTr0LJen5ihWY7g1ZRWoWxvRxc-xSjxplS6hy3PPqvTmvdLjuI"
     },
     {
-     "t": "김정은 \"트럼프엔 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230094529Pxp",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTabG6bfsWkpk-13naFkJG5dzQMYSbRTdb1Tv5HcId5aFPyw0MTojPXagjq4Yw"
-    },
-    {
-     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://news.jtbc.co.kr/article/NB12335415",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBxxMICq161t3vx-UPPdXi7yIBei0HJ5MpzECsygZfDwMG6jocPijMrE7_ZNI"
+     "t": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
+     "u": "https://www.khan.co.kr/article/202612300737011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKWWh3_bj6i2-IWtT2y7UljTEWctmhiN9tdh9Y9YhCV-K73P-W3lta8NA1PYA"
     }
    ],
-   "at": "2026-12-30 10:02",
+   "at": "2026-12-30 10:16",
    "sec": "정치",
    "sec2": []
   },
@@ -29732,7 +29838,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-VdzwzQCyUoP15S8rqfppg9fWP9MgLD8L0uROSWoKcnXWAyRD-_-YSi_F8EI"
     }
    ],
-   "at": "2026-12-30 10:02",
+   "at": "2026-12-30 10:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29758,7 +29864,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9bgyKNSO8XQMuS2MRWbKSu4A7cJZI8hrYMqy23OesMHCOjHGb47HOAF2OFJ8"
     }
    ],
-   "at": "2026-12-30 10:02",
+   "at": "2026-12-30 10:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -29784,7 +29890,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ37wT08zMllDjwXW4_b8t0JJSvqQ_2cMSvrtBkCqJJQ0Xd5HUZFt8Ofk_GTI"
     }
    ],
-   "at": "2026-12-30 10:02",
+   "at": "2026-12-30 10:16",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -29812,21 +29918,191 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeaf1fE4ejInzE281gUZ3eKMv48dNRSTotxabVGqv-CfKhjJRsnw0TkMR4cnk"
     }
    ],
-   "at": "2026-12-30 10:02",
+   "at": "2026-12-30 10:16",
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "이란",
+   "news": [
+    {
+     "t": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
+     "u": "https://www.khan.co.kr/article/202612300821001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSExpXeyyR4zNj9jM6cHlBAw0pH5n96-dq7jZpcp5Ne2eNSFSse_EBYq4ipM48"
+    },
+    {
+     "t": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
+     "u": "https://www.yna.co.kr/view/AKR20261229178100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkq4cGPD3PKd6mhtcSL0HqpFolgcAShU29Rmv0ouD5ChUTxuyXlaxXQBdj6SY"
+    },
+    {
+     "t": "이란, 파병연장안 가결에 “한국, 근시안적 결정 책임져야”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751451",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLDMPkQ22e0nYuiYE4KDI5m1yALLbcFwMlw7SDroXCB_zgrOK82dpbN16ZzNo"
+    }
+   ],
+   "at": "2026-12-30 10:16",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "총학생회",
+   "news": [
+    {
+     "t": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+     "u": "https://www.yna.co.kr/view/AKR20261230004800056",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV57AOg0amPrNR04b94j5Pom21k3R3f75UMEnTtiEPk_CFiMLeDA8oKQW_BfQ"
+    },
+    {
+     "t": "‘조희대 탄핵’ 규탄하러 모였다가 총학생회장 탄핵…제주대서 무슨 일이",
+     "u": "https://www.mk.co.kr/news/society/12245720",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWrfJmI7g48hSz46tvW9uYWDpq6sqMv48kP-D3xk55qm00hz_X9NYHRFd-Y-U"
+    },
+    {
+     "t": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXrXSHNUyXEsBfervqiPYG2MRj1I0rhgG8LoCvnd6FoM1ZD-ZS7wu0fQhZDrQ"
+    }
+   ],
+   "at": "2026-12-30 10:16",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "대장-홍대선",
+   "news": [
+    {
+     "t": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750700",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-ROnSHg_IYf0C7TzAdpIu7uJFifsxuEaNBTShkuxwGAf__7Bq3NMy_JG2oaY"
+    },
+    {
+     "t": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
+     "u": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2M_58ZCSYeCGqMeF0Ticmf9vtGq0A38KIartyW4mBhpqYCHe-KY-wmcQDcY4"
+    },
+    {
+     "t": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBpFX_sRrxGFDsfwPlEU__JlDH5omQ0OmgATBed_h47us4abcWBZwJvDhTOZk"
+    }
+   ],
+   "at": "2026-12-30 10:16",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2026-12-30 10:02",
+ "updated": "2026-12-30 10:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "이란",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "이란, 한국 콕 집어 “근시안적 결정, 책임지게 될 것”···청해부대 작전구역 확대에 반발",
+     "u": "https://www.khan.co.kr/article/202612300821001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSExpXeyyR4zNj9jM6cHlBAw0pH5n96-dq7jZpcp5Ne2eNSFSse_EBYq4ipM48"
+    },
+    {
+     "t": "국회 문턱넘은 청해부대 확대안…軍, 현지협조단 파견 등 준비",
+     "u": "https://www.yna.co.kr/view/AKR20261229178100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkq4cGPD3PKd6mhtcSL0HqpFolgcAShU29Rmv0ouD5ChUTxuyXlaxXQBdj6SY"
+    },
+    {
+     "t": "이란, 파병연장안 가결에 “한국, 근시안적 결정 책임져야”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751451",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLDMPkQ22e0nYuiYE4KDI5m1yALLbcFwMlw7SDroXCB_zgrOK82dpbN16ZzNo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "총학생회",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "제주대 총학생회장 사상 첫 탄핵…출석 579명 중 441명 찬성",
+     "u": "https://www.yna.co.kr/view/AKR20261230004800056",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV57AOg0amPrNR04b94j5Pom21k3R3f75UMEnTtiEPk_CFiMLeDA8oKQW_BfQ"
+    },
+    {
+     "t": "‘조희대 탄핵’ 규탄하러 모였다가 총학생회장 탄핵…제주대서 무슨 일이",
+     "u": "https://www.mk.co.kr/news/society/12245720",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWrfJmI7g48hSz46tvW9uYWDpq6sqMv48kP-D3xk55qm00hz_X9NYHRFd-Y-U"
+    },
+    {
+     "t": "전국서 심야 학생총회…제주대 총학생회장 탄핵 가결",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230095310Z9P",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXrXSHNUyXEsBfervqiPYG2MRj1I0rhgG8LoCvnd6FoM1ZD-ZS7wu0fQhZDrQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "대장-홍대선",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "인천계양에서 서울 홍대까지 29분…대장홍대선 연장 방안 추진",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750700",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT-ROnSHg_IYf0C7TzAdpIu7uJFifsxuEaNBTShkuxwGAf__7Bq3NMy_JG2oaY"
+    },
+    {
+     "t": "3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐",
+     "u": "https://www.donga.com/news/Economy/article/all/20261228/135279150/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2M_58ZCSYeCGqMeF0Ticmf9vtGq0A38KIartyW4mBhpqYCHe-KY-wmcQDcY4"
+    },
+    {
+     "t": "철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다”",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=02712566645683440",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBpFX_sRrxGFDsfwPlEU__JlDH5omQ0OmgATBed_h47us4abcWBZwJvDhTOZk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
    "kw": "동구",
-   "traffic": "2000+",
+   "traffic": "200+",
    "news": [
     {
      "t": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
@@ -29847,8 +30123,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeaf1fE4ejInzE281gUZ3eKMv48dNRSTotxabVGqv-CfKhjJRsnw0TkMR4cnk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "생활",
    "sec2": []
   },
@@ -29876,7 +30152,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -29885,26 +30161,26 @@
    "traffic": "500+",
    "news": [
     {
+     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
+     "u": "https://news.jtbc.co.kr/article/NB12335415",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBxxMICq161t3vx-UPPdXi7yIBei0HJ5MpzECsygZfDwMG6jocPijMrE7_ZNI"
+    },
+    {
      "t": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
      "u": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
      "s": "MBC 뉴스",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSREwSvkdXEXTr0LJen5ihWY7g1ZRWoWxvRxc-xSjxplS6hy3PPqvTmvdLjuI"
     },
     {
-     "t": "김정은 \"트럼프엔 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://www.yonhapnewstv.co.kr/news/MYH20261230094529Pxp",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTabG6bfsWkpk-13naFkJG5dzQMYSbRTdb1Tv5HcId5aFPyw0MTojPXagjq4Yw"
-    },
-    {
-     "t": "북한 김정은 \"트럼프에 여전히 좋은 감정…한국은 무조건 배척\"",
-     "u": "https://news.jtbc.co.kr/article/NB12335415",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBxxMICq161t3vx-UPPdXi7yIBei0HJ5MpzECsygZfDwMG6jocPijMrE7_ZNI"
+     "t": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
+     "u": "https://www.khan.co.kr/article/202612300737011",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKWWh3_bj6i2-IWtT2y7UljTEWctmhiN9tdh9Y9YhCV-K73P-W3lta8NA1PYA"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "정치",
    "sec2": []
   },
@@ -29932,7 +30208,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -29960,7 +30236,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29988,73 +30264,15 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
   },
   {
-   "kw": "한반도",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "'先평화론'에 \"평화 제도화해야\" vs \"핵위협부터 해소\"",
-     "u": "https://stock.mk.co.kr/news/view/1157710",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmyCN8qJ7Q_UApIBvK2i9wIYHugJ2mTiVXFq4KEwu7v7TDfJ4U9-7Rz7Fouqk"
-    },
-    {
-     "t": "한반도 평화공존을 위한 평화체제 추진 시 고려사항",
-     "u": "https://www.sandtimes.co.kr/news/articleView.html?idxno=5524",
-     "s": "샌드타임즈",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-jXtkllv18XyaB1hIXPslo0HWGH3vjHpyAVxub9FrIvdM8IcTb_wpFNSGiec"
-    },
-    {
-     "t": "통일부 1990년대 초 남북회담 사료집 공개",
-     "u": "https://www.yna.co.kr/view/PYH20261229040300013",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRT1EZOLBjsRZrX8AdbStbzwMxvu4wpWtlNP0LnwvM1Q8GVTWDwnP5O6FsdbNQ"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
-   "kw": "투수",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749662",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4NZLYx7tQS4ZY-I9FglDfwGfSdMZOOsUuEkYfWq1EhRKg2BPcsjGdyjDeFGo"
-    },
-    {
-     "t": "제2의 페디·폰세는 누구?…로렌젠·우드포드·벡·마타, 눈길 사로잡는 외국인 투수",
-     "u": "https://sports.donga.com/sports/article/all/20261230/135284062/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnaCv1GX3JcXYLYsNPjNh-6341bpbBLTLoIL1kLTKS_kMzdtpIRdgIC_qZRiQ"
-    },
-    {
-     "t": "‘ERA 7.81’ NC 새 외인의 기막힌 야구 인생…WS 우승 반지 예약, 하지만 빅리그 생존은 불투명",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/29/G5QTKMTBMU2DQNTDG44WINBSME/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrmcq9T7mxxGRLbFw4XUIL5XPVocMLwiwkqQiei9k0ZFIgBUuF7paj8F6A3OU"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "앤서니 데이비스",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
@@ -30078,34 +30296,6 @@
    "mark": "down",
    "d": -1,
    "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "화재",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[단독]현대차·기아, 美 엔진 결함 분쟁 1064억 원에 합의",
-     "u": "https://kpinews.kr/newsView/1065556175607578",
-     "s": "KPI뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSppUpuLupn8iia_srslsGePsGsZtaBnIpVPP_XIg0JD-FWHYoV5VG5f817Io4"
-    },
-    {
-     "t": "현대차·기아, 美 50개 주와 엔진 화재 분쟁 8000만달러 합의",
-     "u": "https://www.etnews.com/20261230000054",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT98RQdUbQs52Jeq7zJdctMohVq_VsExOnngXY02j21znG9-bA2DlzLfihm9Sc"
-    },
-    {
-     "t": "현대차·기아, 미 50개주·워싱턴DC와 '엔진결함' 1천억원 합의",
-     "u": "https://stock.mk.co.kr/news/view/1225352",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1UYeasVJHYB0GjwTpSiz7JzBeXBFmbbUYaBm0OSitosqZ5nb8PG_oIU1nvXY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
    "sec2": []
   }
  ]
