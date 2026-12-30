@@ -54,6 +54,11 @@ CHECK = r'''async () => {
   S.fridge = [];
   if (DISH.find(d => d.name === '식혜')?.rs.some(r => !r.ing.some(x => x.c.includes('엿기름') || x.c.includes('엿질금')))) add('고친 것이 다시 깨짐', '식혜 엿기름 빠짐');
   if (DISH.some(d => d.rs.some(r => r.ing.some(x => TOOLS.test(x.n)))) || isFood('키친타월') || isFood('ㅁㄴㅇㄹ') || !isFood('두부')) add('고친 것이 다시 깨짐', '도구·아무 말이 재료로 담김');
+  const sv = { id: 'qa', serv: 2 }, home = S.home; S.home = 3;
+  for (const [q, want] of [['1/2팩(125g)', '3/4팩(188g)'], ['1개', '1과 1/2개']]) if (scaled(sv, q) !== want) add('고친 것이 다시 깨짐', `인분 ${q} → ${scaled(sv, q)}`);
+  if (/기준/.test(scaled(sv, '약¾컵(100g)'))) add('고친 것이 다시 깨짐', '괄호 분량 인분 조절');
+  S.home = home;
+  if (!ingRows(['김치', '계란'], new Set()).some(f => view(f).name === '김치볶음밥')) add('고친 것이 다시 깨짐', '재료 검색 김치 계란에 김치볶음밥');
   return out;
 }'''
 

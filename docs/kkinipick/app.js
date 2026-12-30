@@ -66,7 +66,8 @@ const ALSO = {
 const same = (mine, want) => (PLAIN.has(mine) && want.replace(FORM, '') === mine) || !!ALSO[mine]?.test(want);
 // 처음 보는 사람이 모르는 말은 화면에서만 풀어 쓴다
 const nice = n => String(n).replace(/^(돼지(고기)?\s*)?목전지/, '돼지고기 앞다리 목살(목전지)').replace(/^(돼지(고기)?\s*)?(전지|전각)(?![가-힣])/, '돼지고기 앞다리살(전지)').replace(/^(돼지(고기)?\s*)?후지(?![가-힣])/, '돼지고기 뒷다리살(후지)');
-const covers = (mine, want) => mine === want || same(mine, want) || want.startsWith(mine + ' ') || want.endsWith(' ' + mine) ||
+const flat = n => n.replace(/ /g, '');
+const covers = (mine, want) => flat(mine) === flat(want) || same(mine, want) || want.startsWith(mine + ' ') || want.endsWith(' ' + mine) ||
   (mine === '돼지고기' && want === '삼겹살') || (want === '돼지고기' && (mine.startsWith('돼지고기') || mine === '삼겹살')) ||
   (want === '소고기' && mine.startsWith('소고기'));
 
@@ -365,7 +366,8 @@ function fit(d) {
 }
 const view = f => f.k ? { name: f.k, kinds: [] } : f.d;
 // 냉장고 재료를 실제로 쓰는 요리만, 덜 사는 순 → 많이 쓰는 순 → 인기 순
-const fits = () => DISH.map(fit).filter(f => f.u.length).sort((a, b) => a.m.length - b.m.length || b.u.length - a.u.length || b.d.pop - a.d.pop);
+const mainUse = f => f.u.filter(n => f.r.ing.some(x => x.r && !x.b && covers(n, x.c))).length;
+const fits = () => DISH.map(fit).filter(f => f.u.length).sort((a, b) => a.m.length - b.m.length || mainUse(b) - mainUse(a) || b.u.length - a.u.length || b.d.pop - a.d.pop);
 
 const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round(n / 1e4).toLocaleString() + '만' : n.toLocaleString();
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
@@ -382,7 +384,13 @@ const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; retu
 const SERV = {};   // 대용량 레시피(10인분 이상)에서 고른 인분. 보통 레시피는 S.home(우리 집 인분)을 기억한다
 const baseServ = r => parseInt(r.serv || (META[r.id] || [])[1], 10) || 0;
 const num = t => t === '반' ? .5 : t.includes('/') ? t.split('/')[0] / t.split('/')[1] : +t;
-const amt = v => { if (v >= 10) return String(Math.round(v)); const x = String(Math.round(v * 4) / 4 || Math.round(v * 100) / 100); return { '0.25': '1/4', '0.5': '1/2', '0.75': '3/4' }[x] || x; };
+const amt = v => {
+  if (v >= 10) return String(Math.round(v));
+  const i = Math.floor(v), f = v - i;
+  const [x, t] = [[0, ''], [.25, '1/4'], [1 / 3, '1/3'], [.5, '1/2'], [2 / 3, '2/3'], [.75, '3/4'], [1, '']].reduce((a, c) => Math.abs(c[0] - f) < Math.abs(a[0] - f) ? c : a);
+  if (!i && !x) return String(Math.round(v * 100) / 100);
+  return !t ? String(i + x) : i ? `${i}과 ${t}` : t;
+};
 const serving = r => { const b = baseServ(r); return !b ? 0 : b >= 10 ? SERV[r.id] || b : S.home || b; };
 // 한글로 적힌 양('크게 한 큰술', '세 개', '두세 줌')도 숫자로 바꿔서 인분에 맞춘다 (12/30 지인 제보)
 const KNUM = { 반: '1/2', 한: '1', 두: '2', 세: '3', 네: '4', 다섯: '5', 여섯: '6', 일곱: '7', 여덟: '8', 아홉: '9', 열: '10', 한두: '1~2', 두세: '2~3', 서너: '3~4' };
@@ -391,15 +399,28 @@ const FRAC = { '½': '1/2', '⅓': '1/3', '⅔': '2/3', '¼': '1/4', '¾': '3/4'
 const MORE = '((?:약|크게|작게|수북이|수북하게|듬뿍|넉넉히|넉넉하게|살짝)\\s*)?';
 const KQ = new RegExp(`^${MORE}(한두|두세|서너|다섯|여섯|일곱|여덟|아홉|열|반|한|두|세|네)\\s?(?=${UNIT})`);
 const KANY = new RegExp(`(반|한|두|세|네|다섯|여섯|일곱|여덟|아홉|열)\\s?${UNIT}`);
+// '1/2팩(125g)'처럼 괄호에 무게가 붙은 것은 앞의 양과 괄호 안을 같이 바꾼다(12/31)
+const QTYK = new RegExp(`^${MORE}(\\d+\\s*\\/\\s*\\d+|\\d+(?:\\.\\d+)?)(\\s*[~∼-]\\s*(\\d+\\/\\d+|\\d+(?:\\.\\d+)?))?([^\\d]*)$`);
+function times(t, k) {
+  const d = t.trim().replace(/(\d),(?=\d{3})/g, '$1')
+    .replace(/(\d)\s?([½⅓⅔¼¾])/g, (all, i, c) => { const [u, v] = FRAC[c].split('/'); return String(+i + u / v); })
+    .replace(/[½⅓⅔¼¾]/g, c => FRAC[c]).replace(KQ, (all, p, w) => (p || '') + KNUM[w]);
+  const m = QTYK.exec(d);
+  if (!m || /반/.test(m[5])) return null;
+  const f = /^\s*(g|ml|mL|cc)(?![a-zA-Z])/.test(m[5]) ? v => String(Math.round(v * (v < 10 ? 10 : 1)) / (v < 10 ? 10 : 1)) : amt;   // 무게·부피는 분수 대신 숫자
+  return (m[1] || '') + f(num(m[2]) * k) + (m[4] ? '~' + f(num(m[4]) * k) : '') + m[5];
+}
+const hasQty = t => /[\d½⅓⅔¼¾]|^반/.test(t) || KANY.test(t);
 function scaled(r, q) {
   const b = baseServ(r), n = serving(r);
-  if (!q || !b || !n || n === b || !(/[\d½⅓⅔¼¾]|^반/.test(q) || KANY.test(q))) return q;
-  const d = q.trim().replace(/(?<!\d\s?)[½⅓⅔¼¾]/g, c => FRAC[c]).replace(KQ, (all, p, w) => (p || '') + KNUM[w]);
-  const m = new RegExp(`^${MORE}(\\d+\\s*\\/\\s*\\d+|\\d+(?:\\.\\d+)?)(\\s*[~∼-]\\s*(\\d+\\/\\d+|\\d+(?:\\.\\d+)?))?([^\\d]*)$`).exec(d);
-  if (!m || /반/.test(m[5])) return `${q} (${b}인분 기준)`;
-  return (m[1] || '') + amt(num(m[2]) * n / b) + (m[4] ? '~' + amt(num(m[4]) * n / b) : '') + m[5];
+  if (!q || !b || !n || n === b || !hasQty(q)) return q;
+  const p = /^([^()]*?)\s*(?:\(([^()]*)\))?$/.exec(q.trim());
+  const main = p && times(p[1], n / b);
+  const sub = p && p[2] !== undefined ? (hasQty(p[2]) ? times(p[2], n / b) : p[2]) : '';
+  if (main === null || main === undefined || sub === null) return `${q} (${b}인분 기준)`;
+  return main + (sub ? `(${sub})` : '');
 }
-const servBox = r => { const b = baseServ(r), n = serving(r); return b ? `<div class="serv"><span>인분</span><button data-serv="-1" aria-label="한 명 줄이기"${n <= 1 ? ' disabled' : ''}>−</button><b>${n}인분</b><button data-serv="1" aria-label="한 명 늘리기"${n >= 20 ? ' disabled' : ''}>＋</button></div>${n !== b ? `<p class="servnote">원래 ${b}인분 레시피예요 · <button data-serv="0">원래대로</button></p>` : ''}` : ''; };
+const servBox = r => { const b = baseServ(r), n = serving(r); return b ? `<div class="serv"><span>인분</span><button data-serv="-1" aria-label="한 명 줄이기"${n <= 1 ? ' disabled' : ''}>−</button><b>${n}인분</b><button data-serv="1" aria-label="한 명 늘리기"${n >= 20 ? ' disabled' : ''}>＋</button></div>${n !== b ? `<p class="servnote">우리 집 ${n}인분에 맞췄어요 (원래 ${b}인분) · <button data-serv="0">원래대로</button></p>` : ''}` : ''; };
 // 장보기에 담은 재료가 어느 요리에 얼마나 필요한지 (S.need: 재료 이름 → 레시피 id)
 const needText = n => { if (S.memo?.[n]) return S.memo[n]; const r = byId[(S.need || {})[n]]; if (!r) return ''; const x = r.ing.find(x => x.c === n), q = x && x.q !== '영상 확인' ? scaled(r, x.q) : ''; return [q, r.dish].filter(Boolean).join(' · '); };
 const needFrom = (names, id) => { S.need ||= {}; for (const n of names) if (byId[id]) { S.need[n] = id; delete S.memo?.[n]; } };
@@ -482,7 +503,18 @@ function ingQuery(text) {
   const w = [...new Set(text.trim().split(/[\s,，+·]+/).filter(Boolean).map(canon))];
   return w.length && w.every(x => VOCAB.includes(x) || BASIC.has(x)) ? w : [];
 }
-const usesAll = (d, ings) => d.rs.filter(r => ings.every(i => r.ing.some(x => covers(i, x.c)))).length >= d.rs.length / 2;
+const usesIn = (rs, ings) => rs.length && rs.filter(r => ings.every(i => r.ing.some(x => covers(i, x.c)))).length >= rs.length * .4;
+function ingRows(ings, shown) {
+  const rows = [];
+  for (const d of DISH) {
+    if (shown.has(d.name)) continue;
+    if (usesIn(d.rs, ings)) { rows.push({ name: d.name, pop: d.pop, f: fit(d) }); continue; }
+    for (const k of d.kinds) if (!shown.has(k) && usesIn(d.rs.filter(r => r.dish === k), ings)) {
+      const f = kindOf(d, k); if (f) rows.push({ name: k, pop: Math.max(...f.d.rs.filter(r => r.dish === k).map(r => r.views)), f });
+    }
+  }
+  return rows.sort((a, b) => b.pop - a.pop).slice(0, 30).map(x => x.f);
+}
 // 홈의 '종류로 찾기'
 function browse(title) {
   const all = [...DISH].sort((a, b) => (b.rs.length >= 5) - (a.rs.length >= 5) || isMain(b.name) - isMain(a.name) || b.pop - a.pop), k = st.home || '전체';
@@ -541,10 +573,10 @@ const V = {
     const q = st.q.replace(/\s/g, '');
     let body;
     if (q) {
-      const hits = searchRows(st.q), ings = ingQuery(st.q), shown = new Set(hits.map(f => f.d));
-      const uses = ings.length ? DISH.filter(d => !shown.has(d) && usesAll(d, ings)).sort((a, b) => b.pop - a.pop).slice(0, 30) : [];
+      const hits = searchRows(st.q), ings = ingQuery(st.q), shown = new Set(hits.map(f => view(f).name));
+      const uses = ings.length ? ingRows(ings, shown) : [];
       const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
-      body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(d => dishRow(fit(d))).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
+      body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(dishRow).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
     } else if (!S.fridge.length) {
       body = `${spinBanner()}<div class="sec">${importBox()}</div>
       ${browse('많이 찾는 요리')}`;
@@ -559,7 +591,7 @@ const V = {
     return `<div class="brand">${logo}${homeBtn()}</div><div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
   fridge() {
-    const common = VOCAB.filter(n => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => f.n === n)).slice(0, 18);
+    const common = VOCAB.filter((n, i) => groupOf(n) === st.group && !(S.basic && BASIC.has(n)) && !S.fridge.some(f => flat(f.n) === flat(n)) && VOCAB.findIndex(v => flat(v) === flat(n)) === i && !VOCAB.some(v => v !== n && flat(v) !== flat(n) && same(v, n))).slice(0, 18);
     return `${logo}<div class="pad fh"><h1>내 냉장고</h1>${CAN_PHOTO ? '<button class="pill" data-photo>📸 사진으로 담기</button>' : ''}</div>
     <div class="sec" style="padding-top:12px"><form class="srch" style="margin:0" data-add><input id="addi" list="vocab" placeholder="재료 이름 (예: 두부)" autocomplete="off" aria-label="재료 이름"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).map(n => `<option value="${esc(n)}">`).join('')}</datalist></div>
     <div class="sec" style="padding-top:18px"><div class="box"><div class="sh mid"><h2>담긴 재료 <em>${S.fridge.length}</em></h2>${S.fridge.length ? '<button class="txt" data-clear>모두 비우기</button>' : ''}</div>
@@ -610,7 +642,7 @@ const V = {
     </div>
     <div class="sec" id="j-step"><div class="sh"><h2>만드는 순서</h2><span class="sub">${serving(r) !== baseServ(r) ? `재료 표시는 ${serving(r)}인분 · 글 속 양은 ${baseServ(r)}인분` : '분량은 전체 양'}</span></div>${r.steps[0] === '' ? '<div class="empty">순서를 불러오는 중이에요…</div>' : r.steps.length ? r.steps.map((s, i) => `<div class="step"><span class="num">${i + 1}</span><span class="grow">${esc(clean(s))}${stepChips(r, s)}</span></div>`).join('') : '<div class="empty">순서는 아직 정리 중이에요. 원본 영상을 봐 주세요.</div>'}</div>
     <div class="pad" style="padding-top:4px"><p class="sub" style="margin:0 0 6px"><b>틀린 곳이 있나요?</b> ${BOSS ? '누르고 열린 화면에서 초록 버튼까지 (사장님 모드)' : '누르면 알려져요.'}</p><div class="tabs" style="flex-wrap:wrap">${WRONG.map(w => `<button class="tab" data-wrong="${esc(r.id)}" data-why="${w}">${w}</button>`).join('')}</div></div>
-    <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div><div id="crowd" data-id="${esc(r.id)}">${crowdText(CROWD[r.id])}</div>${my ? `<div class="box" style="margin-top:10px">내 평가 ★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : ''}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">별점·만들기·또 할래요는 모두의 평가에 합쳐지고, 한 줄 팁은 내 폰에만 남아요.</p></div>${r.steps.length ? `<div class="stick"><button class="cta" data-cook="${esc(r.id)}">👩‍🍳 요리 시작하기</button></div>` : ''}`;
+    <div class="sec"><div class="sh"><h2>만들어본 평가</h2></div><div id="crowd" data-id="${esc(r.id)}">${crowdText(CROWD[r.id])}</div>${my ? `<div class="box" style="margin-top:10px">내 평가 ★${my.s} · ${esc(my.lv)} · ${esc(my.ag)}${my.tip ? `<div>${esc(my.tip)}</div>` : ''}</div>` : ''}<button class="line" data-review="${esc(r.id)}" style="margin-top:10px">${my ? '평가 고치기' : '만들어봤어요 · 평가하기'}</button><p class="sub">별점·만들기·또 할래요는 모두의 평가에 합쳐지고, 한 줄 팁은 내 폰에만 남아요.</p></div>${r.steps.length ? `<div class="stick gocook"><button class="cta" data-cook="${esc(r.id)}">👩‍🍳 요리 시작하기</button></div>` : ''}`;
   },
   review() {
     const r = byId[cur.arg], f = st.rv, u = used(r);
