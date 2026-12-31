@@ -4,7 +4,7 @@
   "posts_total": 145,
   "clicks": 7,
   "earn": 0,
-  "today": 2,
+  "today": 0,
   "next": "20:30",
   "deal_queue": 3
  },
@@ -17,12 +17,12 @@
    "when": "15분마다",
    "did": "12/31 20:31 경험 글 올림",
    "note": "다음: 01/01 20:30 경험 글",
-   "count": "오늘 1개 · 대기 3개",
+   "count": "오늘 0개 · 대기 3개",
    "xp": 86,
    "lv": 6,
    "next_xp": 108,
-   "month_xp": 26,
-   "prev_xp": 60
+   "month_xp": 0,
+   "prev_xp": 26
   },
   {
    "id": "deal",
@@ -32,12 +32,12 @@
    "when": "15분마다",
    "did": "12/31 12:31 대화 글 올림",
    "note": "다음: 01/01 12:15 대화 글",
-   "count": "오늘 1개 · 대기 3개",
+   "count": "오늘 0개 · 대기 3개",
    "xp": 59,
    "lv": 5,
    "next_xp": 75,
-   "month_xp": 39,
-   "prev_xp": 20
+   "month_xp": 0,
+   "prev_xp": 39
   },
   {
    "id": "reply",
@@ -67,7 +67,7 @@
    "lv": 2,
    "next_xp": 12,
    "month_xp": 0,
-   "prev_xp": 3
+   "prev_xp": 0
   },
   {
    "id": "stats",
@@ -81,8 +81,8 @@
    "xp": 33,
    "lv": 4,
    "next_xp": 48,
-   "month_xp": 20,
-   "prev_xp": 13
+   "month_xp": 0,
+   "prev_xp": 20
   },
   {
    "id": "check",
@@ -96,8 +96,8 @@
    "xp": 37,
    "lv": 4,
    "next_xp": 48,
-   "month_xp": 28,
-   "prev_xp": 9
+   "month_xp": 0,
+   "prev_xp": 28
   },
   {
    "id": "weekly",
@@ -111,8 +111,8 @@
    "xp": 5,
    "lv": 2,
    "next_xp": 12,
-   "month_xp": 3,
-   "prev_xp": 2
+   "month_xp": 0,
+   "prev_xp": 3
   },
   {
    "id": "key",
@@ -123,11 +123,11 @@
    "did": "두 계정 열쇠 관리",
    "note": "",
    "count": "",
-   "xp": 3,
+   "xp": 4,
    "lv": 2,
    "next_xp": 12,
-   "month_xp": 2,
-   "prev_xp": 1
+   "month_xp": 1,
+   "prev_xp": 2
   },
   {
    "id": "planner",
@@ -142,8 +142,8 @@
    "xp": 31,
    "lv": 4,
    "next_xp": 48,
-   "month_xp": 10,
-   "prev_xp": 21
+   "month_xp": 0,
+   "prev_xp": 10
   },
   {
    "id": "editor",
@@ -158,8 +158,8 @@
    "xp": 5,
    "lv": 2,
    "next_xp": 12,
-   "month_xp": 3,
-   "prev_xp": 2
+   "month_xp": 0,
+   "prev_xp": 3
   }
  ],
  "waiting": [
@@ -215,10 +215,10 @@
   }
  ],
  "star": {
-  "id": "deal",
-  "name": "쿠팡 점장",
-  "count": 39,
-  "month": 12
+  "id": "key",
+  "name": "열쇠 담당",
+  "count": 1,
+  "month": 1
  },
  "mission": {
   "start": "2026-12-01",
@@ -361,5 +361,5 @@
    ]
   ]
  },
- "updated": "2026-12-31 20:31"
+ "updated": "2027-01-01 00:01"
 }
