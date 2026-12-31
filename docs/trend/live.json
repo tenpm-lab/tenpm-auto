@@ -2852,7 +2852,7 @@
   {
    "kw": "비발디 파크",
    "first": "14:16",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2910,7 +2910,7 @@
   {
    "kw": "신창재",
    "first": "14:31",
-   "last": "14:31",
+   "last": "14:46",
    "best": 1,
    "news": [
     {
@@ -2928,96 +2928,185 @@
    ],
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+     "u": "https://www.etnews.com/20261230000087",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4eUPjy33ysHrCIHwFz3eSApvk7a-nJDnLYB7yyl8727okXNU3qdfScjha5zc"
+    },
+    {
+     "t": "갤럭시 Z 시리즈, 폴드 펼치자 '텍스트힙' 플립 접으니 '인생셀피'…완성형 폴더블에 MZ 열광",
+     "u": "https://www.hankyung.com/article/2026123004161",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1gNWUN9BjItadbVgcUVrPoQ17XhmQmRLUsF3laLkeBCPPqoRk2kwvyWMRdOc"
+    },
+    {
+     "t": "같은 폴더블, 다른 매력…내게 딱 맞는 갤럭시 Z는",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01666246645683768&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_hoSo1JQ369JR2w68T7-_Zm67MEHgRhD3qjC9lR1PQhkApssoJc5K4HMFW48"
+    }
+   ],
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "한국투자공사",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "공제회·KIC 전주행에 이직 고민 깊어진 여의도 주니어들",
+     "u": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080158.html",
+     "s": "인베스트조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4K0Nk-L2Bi3RWQaBJhfBdjJ8KQUwfC1v1iE788fcPY38uuAf8sFn0aFTG26o"
+    },
+    {
+     "t": "[단독] '신의 직장' 붙고도 안 간다…교직원공제회 합격자 20% 입사 포기",
+     "u": "https://news.mtn.co.kr/article/2026122916591820268",
+     "s": "MTN 머니투데이방송",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGfvJ0dk0hyG5QAm8-rwicdEvUQV8NTz4_N9HYF3rByxp-JmF_hS65Ku18w4Y"
+    },
+    {
+     "t": "[이효지의 숫자 너머] 직주근접을 거부하는 사람들",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451149",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO8d3igTPxbNfIi5O672WtDW3eRBDgpxDnxB_ZflHPBv0zYXwMORJKUSRsvq8"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "최가온",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "[2026 연말 결산④] 쿨링 브레이크·폭염중단·시스템 먹통…기후변화, 스포츠도 멈췄다",
+     "u": "https://www.newspim.com/news/view/20261230000989",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5bgLL-MbO2dj4dHuJKGMbJYrArx2vmgUx4lGA_gl6W3sTZtIRWJjiTt7bcPw"
+    },
+    {
+     "t": "최가온부터 안세영까지, 2026년 한국 스포츠를 빛낸 주역들 [2026 결산②]",
+     "u": "https://www.kukinews.com/article/view/kuk202612300188",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfzT8tfqRgiOztoY68-U5XhxzyHlIemGliZBeA8nPp68l04DWI7iUCH46xJ4E"
+    },
+    {
+     "t": "올해 '팀 코리아' 메달 160개…최민정, 韓 올림픽사 최다 메달 '7개'",
+     "u": "https://www.news1.kr/sports/general-sport/6402511",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi7c31y7TgdEG6bNZzjxPq7xzlzHtslNZTkpohyxXbpOJSg_dDv1BdD_0jA_Y"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "미사일",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 4,
+   "news": [
+    {
+     "t": "[영상] 러·우크라 새해 휴전 돌입…직전까지 난타전 \"北미사일 사용\"",
+     "u": "https://www.yna.co.kr/view/AKR20261231086800704",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT8pMy29HF1bpTUxhjbvlcRbes5xqQ3iNrRDx-JJx0rsbl-hikuqSWuXeSVlM"
+    },
+    {
+     "t": "푸틴 “국제법 위반”…‘침묵’ 젤렌스키, 뒷전 밀릴까 우려",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8751418",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9nHMLCObDDnjz459iSgrrwE_b7YeazIX1lYybKZ4SMLcujbiz44GLssQu22w"
+    },
+    {
+     "t": "우크라 “美의 쿠바 공습으로 푸틴 공세 대담해질 것”",
+     "u": "https://www.donga.com/news/Inter/article/all/20261230/135287708/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAdVNqKejoCrSHRUHa5siQVzcM9J3u5d1kyiCQDl8c4zzdz_Wxi_1WuEgkhQ"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "기상청",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 5,
+   "news": [
+    {
+     "t": "[인사] 기상청",
+     "u": "https://www.dongascience.com/ko/news/81691",
+     "s": "DongA Science",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRry3dL_ME9LXj6JwwOXvO6tIQqTMMzeDTmXn_exjy4WAfNLKgBGm40ElXlMbU"
+    },
+    {
+     "t": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "u": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKLH3rF6hI-axog4UY7nkk7v2puWqriwvoXpGSC3nb8D4WuDKfM6DS2SInMo"
+    },
+    {
+     "t": "오늘 밤 서울 전역 한파주의보…서울시·자치구, 24시간 비상근무 돌입",
+     "u": "https://www.newspim.com/news/view/20261231000511",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Vnn1ybcM-ZCU-u7HTQ6ybrpSdc8MBxARb0IIo8Xvdu51FzUGSYM1sv6zKvA"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "암",
+   "first": "14:46",
+   "last": "14:46",
+   "best": 8,
+   "news": [
+    {
+     "t": "전이성 대장암 등 중증·희귀질환 치료제 3종 건보 적용 확대",
+     "u": "https://www.yna.co.kr/view/AKR20261231031400530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaz-JvJBqS3ZheaoHXyuTaArUWBQ7icR04cuYqMv52pV3qJQA9iwILTtNsQM"
+    },
+    {
+     "t": "대장암·다발골수종 신약에 건강보험 적용…환자 부담 줄인다",
+     "u": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/MUF2NTWJRZBZLC6OWM76N5S3YU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHzWwYqsmUgzvKAwn5_mLaKkPYaAuOnRAB3eGOI4fXSgLCibf19upR4BOvoC4"
+    },
+    {
+     "t": "중증·희귀질환 치료 문턱 낮춘다…항암제 등 건보 적용 확대",
+     "u": "https://www.namdonews.com/news/articleView.html?idxno=933597",
+     "s": "남도일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGB4E-EoaaxOmknAImcXbmse9GOPPutl5D6ISsVSbIspto0yARPNCxXYCjqc"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "영공": {
-   "why": "핀란드 영공에서 격추한 비행체가 폭발물을 탑재한 러시아 미사일인 것으로 전해졌대요.",
-   "topic": "핀란드 영공 미사일 격추",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "missile defense system"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/world/article/__icsFiles/afieldfile/2026/12/26/yenae02_20261226_095408_dcb56ec5.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html",
-   "story": "지난 23일 핀란드 영공에서 격추된 무인 비행체가 폭발물을 탑재한 러시아 순항미사일일 가능성이 매우 높다고 핀란드 대통령이 밝혔대요. 알렉산데르 스투브 대통령은 핀란드를 고의로 겨냥했다고 볼 근거는 없다고 전했어요. 이번 사건으로 북유럽 안보 긴장이 고조되고 있대요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAUymHKYmhk_BTlT1Vt4iPodxir2ipc8lkHXX4bN8N31a1OYu3miy8pscxgvY",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Countries_with_missile_defense_system.png",
-    "s": "https://api.openverse.org/v1/images/77a5eb2c-aca2-4084-9039-1ff1a8616fbb/thumb/?format=json",
-    "by": "Taha Danesh",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=144122965"
-   }
-  },
-  "미확인비행체": {
-   "why": "미 국방부 UFO 사이트에 한반도 서해상 미확인 이상현상이 공개됐대요.",
-   "topic": "서해상 미확인비행체 포착",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "ufo flying saucer"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.a5ee835c5086469496d0bff42f167878_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612261007001",
-   "story": "미 국방부 UFO 사이트에 지난해 1월 1일 한반도 서해상에서 포착된 미확인 이상현상이 공개됐어요. 이 현상은 미군 적외선 센서에 15초 동안 기록된 6개 꼭짓점의 별 모양이에요. 미 폭스뉴스가 올해 기밀이 해제된 자료 중 주목할 만한 발견으로 소개했어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSnRZKONYhijJjYJNpubwOShvayhXzEQD5ynRgGWZm_Jl2iEDo2jl-_hLkcQE4",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3108/2648349246_6c8e45e760_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0e6ce291-8fb8-499a-8a13-67947782e7c5/thumb/?format=json",
-    "by": "Jorfer",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/85964337@N00/2648349246"
-   }
-  },
-  "필리버스터": {
-   "why": "대통령의 필리버스터 철회 요청을 두고 여야가 대립했대요.",
-   "topic": "필리버스터 철회 공방",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly building"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261226.b41f533dcb9444cea16e78130265530d_P1.png",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612261409001",
-   "story": "이재명 대통령이 26일 일몰 법안의 필리버스터를 철회해 달라고 요청했어요. 이에 정점식 국민의힘 원내대표는 대법원장 탄핵에 대한 입장부터 표명하라고 반박했어요. 여야가 이 요청과 탄핵 입장을 두고 대립하고 있어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nigeria%27s_National_Assembly_Building_with_the_Mace.jpg",
-    "s": "https://api.openverse.org/v1/images/c65a0d12-1c7a-4ba7-b1a2-08841bcc94fa/thumb/?format=json",
-    "by": "Kabusa16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQONzUxOdIIxLRzeQmOmSFa7NzS9H4CvtvNMl9_olt0nfA6Yn4yCNvVjifunvQ"
-  },
   "캠퍼밴": {
    "why": "2천만 원대부터 다양한 편의시설을 갖춘 초소형 캠핑카가 등장했대요.",
    "topic": "초소형 캠핑카 등장",
@@ -5401,35 +5490,6 @@
     "by": "InSapphoWeTrust",
     "lic": "CC BY-SA 2.0",
     "src": "https://www.flickr.com/photos/56619626@N05/6196398785"
-   }
-  },
-  "기상청": {
-   "why": "울산 동구 동쪽 83km 해역에서 규모 2.1 지진이 발생했대요.",
-   "topic": "울산 해역 지진 발생",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "seismograph earthquake monitoring"
-   },
-   "img": "https://cdn.gukjenews.com/news/photo/202612/3793753_3982806_346.png",
-   "imgs": "국제뉴스",
-   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3793753",
-   "story": "울산 동구 동쪽 83km 해역에서 규모 2.1 지진이 발생했대요. 기상청에 따르면 지진 발생 깊이는 28km예요. 최대 계기진도 Ⅰ 수준으로 지진 피해는 없을 것으로 예상된대요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRWmcvks9pch4rkKyDcnNt94B_Z0yNUmLy7AHcbVJZXLrMF1LXRLFY1tm2ytY",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
-    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
-    "by": "ESO/A. Klotz (TAROT)",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
    }
   },
   "눈": {
@@ -20348,35 +20408,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqpu2iHVtE5Cgf6PVw7sraEu1Hxy0ZelmHIxjXQOF4xtFHNg17JJkK8LYlm_0"
   },
-  "신창재": {
-   "why": "교보생명 신창재 회장이 주담대를 조기상환 통지했대요.",
-   "topic": "신창재 회장 주담대 조기상환",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "business office building"
-   },
-   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/30/2026123080064_0.png",
-   "imgs": "인베스트조선",
-   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080064.html",
-   "story": "교보생명 신창재 회장이 주담대 조기상환을 통지했어요. 두 아들을 상무로 승진시키며 지분 99.99%가 담보로 제공된 상태예요. 향후 금융지주회사 전환과 지배구조 재편이 전망되고 있어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2880/9569863543_25b4aed497_b.jpg",
-    "s": "https://api.openverse.org/v1/images/65b69b8e-9725-423a-9aba-36dbb0e79731/thumb/?format=json",
-    "by": "oatsy40",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/68089229@N06/9569863543"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI-PcV1Qgej3Q_jcEij3l_ZL31ROEgTCPg5t7D22bYauJfM91FNYuTwIzoD84"
-  },
   "세액공제": {
    "why": "연금계좌를 언제 얼마나 넣어야 유리한지 관심이 쏠렸대요.",
    "topic": "연금계좌 세액공제",
@@ -20408,6 +20439,246 @@
     "src": "https://www.flickr.com/photos/86530412@N02/8194658323"
    }
   },
+  "여군": {
+   "why": "대한민국 육군 사상 처음으로 이지영 대령이 여군 특공연대장에 취임했대요.",
+   "topic": "육군 사상 첫 여군 특공연대장",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military officer uniform"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2026/12/27/news-p.v1.20261227.4e235d07fd1d41268dffe56f2e1d2f5d_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11641412",
+   "story": "우리 군 창군 이래 처음으로 여군 사단장이 탄생했어요. 합동참모본부 작전본부장에도 사상 처음으로 해군 장성이 발탁됐대요. 육군 중심의 기존 관행을 깬 파격적인 후반기 장성 인사가 단행되었어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4071/4567195293_1be8181893_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ff48edf7-cbad-4e0e-b257-17ca27b00278/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4567195293"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRnfpPOB7YsJIJapKryRiItVhT5kADNf8uCquGNPtzdLpR2zsc3NDE6KfI_Mg"
+  },
+  "최가온": {
+   "why": "최가온이 2026년 한국 스포츠를 빛낸 주역으로 꼽혔대요.",
+   "topic": "최가온 스포츠 주역",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "snowboard halfpipe"
+   },
+   "img": "https://img.newspim.com/news/2026/08/15/2608150859453050_519_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20261230000989",
+   "story": "최가온이 2026년 한국 스포츠를 빛낸 주역으로 꼽혔대요. 설상 종목에서 첫 금메달을 따며 동계올림픽 최연소 기록을 경신했어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4140/4939108143_48df3308a5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d9481016-763e-4c12-8f87-b3a5fb6655f2/thumb/?format=json",
+    "by": "bobaliciouslondon",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/44217191@N05/4939108143"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5bgLL-MbO2dj4dHuJKGMbJYrArx2vmgUx4lGA_gl6W3sTZtIRWJjiTt7bcPw"
+  },
+  "한국투자공사": {
+   "why": "한국투자공사와 공제회의 전주행으로 여의도 주니어들의 이직 고민이 깊어졌대요.",
+   "topic": "한국투자공사 전주행",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern office building"
+   },
+   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/30/2026123080156_0.png",
+   "imgs": "인베스트조선",
+   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080158.html",
+   "story": "한국투자공사와 공제회의 지방 이전 추진으로 여의도 주니어들의 이직 고민이 깊어졌대요. 한은과 예보 등 6개 기관 노조도 광화문에 모여 지방 이전 철회를 촉구하는 집회를 열었어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5502/11368395403_c449432f15_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aecd84e9-3e3f-4674-8be0-76c11541f643/thumb/?format=json",
+    "by": "tec_estromberg",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/92334668@N07/11368395403"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4K0Nk-L2Bi3RWQaBJhfBdjJ8KQUwfC1v1iE788fcPY38uuAf8sFn0aFTG26o"
+  },
+  "신창재": {
+   "why": "교보생명 신창재 회장이 주담대를 조기상환 통지했대요.",
+   "topic": "신창재 회장 주담대 조기상환",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "business office building"
+   },
+   "img": "https://img.investchosun.com/site/data/img_dir/2026/12/30/2026123080064_0.png",
+   "imgs": "인베스트조선",
+   "imgu": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080064.html",
+   "story": "교보생명 신창재 회장이 주담대 조기상환을 통지했어요. 두 아들을 상무로 승진시키며 지분 99.99%가 담보로 제공된 상태예요. 향후 금융지주회사 전환과 지배구조 재편이 전망되고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2880/9569863543_25b4aed497_b.jpg",
+    "s": "https://api.openverse.org/v1/images/65b69b8e-9725-423a-9aba-36dbb0e79731/thumb/?format=json",
+    "by": "oatsy40",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/68089229@N06/9569863543"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSI-PcV1Qgej3Q_jcEij3l_ZL31ROEgTCPg5t7D22bYauJfM91FNYuTwIzoD84"
+  },
+  "암": {
+   "why": "전이성 대장암 등 중증·희귀질환 치료제 3종의 건강보험 적용이 확대되었대요.",
+   "topic": "대장암 신약 건강보험",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "medical pill prescription"
+   },
+   "img": "https://img0.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231031400530_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231031400530",
+   "story": "전이성 대장암 등 중증·희귀질환 치료제 3종의 건강보험 적용이 확대되었대요. 환자들의 높은 약값 부담이 줄어들 것으로 보여요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4075/4742089272_917060d23a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/298acfea-e8b3-4e51-a0a9-528b600e3781/thumb/?format=json",
+    "by": "e-MagineArt.com",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/50382026@N06/4742089272"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaz-JvJBqS3ZheaoHXyuTaArUWBQ7icR04cuYqMv52pV3qJQA9iwILTtNsQM"
+  },
+  "미사일": {
+   "why": "러시아와 우크라이나가 새해 휴전에 돌입하기 직전까지 북한 미사일이 사용되었대요.",
+   "topic": "우크라 휴전 북한 미사일",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military missile launch"
+   },
+   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231086800704_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231086800704",
+   "story": "러시아와 우크라이나가 새해 휴전에 돌입하기 직전까지 난타전 속에서 북한 미사일이 사용되었대요. 우크라이나는 미국의 무기 지원 감소와 푸틴의 공세를 우려하고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7297/9450182075_d04e96699c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/96707574-803c-44cd-b752-774c4928f891/thumb/?format=json",
+    "by": "DVIDSHUB",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28650594@N03/9450182075"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT8pMy29HF1bpTUxhjbvlcRbes5xqQ3iNrRDx-JJx0rsbl-hikuqSWuXeSVlM"
+  },
+  "기상청": {
+   "why": "울산 동구 동쪽 83km 해역에서 규모 2.1 지진이 발생했대요.",
+   "topic": "울산 해역 지진 발생",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "seismograph earthquake monitoring"
+   },
+   "img": "https://cdn.gukjenews.com/news/photo/202612/3793753_3982806_346.png",
+   "imgs": "국제뉴스",
+   "imgu": "https://www.gukjenews.com/news/articleView.html?idxno=3793753",
+   "story": "새해 첫날 서울의 기온이 영하 14도까지 떨어지는 등 극한 추위가 예고되었대요. 서울시 등은 한파주의보 발효에 따라 24시간 비상근무에 돌입했어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRWmcvks9pch4rkKyDcnNt94B_Z0yNUmLy7AHcbVJZXLrMF1LXRLFY1tm2ytY",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Shaking_stars_%28potw1910a%29.tiff",
+    "s": "https://api.openverse.org/v1/images/40e48b97-82f5-4137-b57d-83aa323ba131/thumb/?format=json",
+    "by": "ESO/A. Klotz (TAROT)",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=170292283"
+   }
+  },
+  "삼성 갤럭시 z 시리즈": {
+   "why": "완성형 폴더블폰인 갤럭시 Z 시리즈에 MZ세대가 열광하고 있대요.",
+   "topic": "삼성 갤럭시Z 시리즈",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "foldable smartphone"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/30/news-p.v1.20261230.28f18f3a462047e2a8bdd184af44ba57_P1.png",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261230000087",
+   "story": "완성형 폴더블폰인 갤럭시 Z 시리즈에 MZ세대가 열광하고 있대요. 폴드와 플립 등 다양한 라인업이 관심을 모으고 있어요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Foldable_Smartphones.jpg",
+    "s": "https://api.openverse.org/v1/images/082f3520-0a3d-4871-989e-be315ca3b631/thumb/?format=json",
+    "by": "Ka Kit Pang",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112715299"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4eUPjy33ysHrCIHwFz3eSApvk7a-nJDnLYB7yyl8727okXNU3qdfScjha5zc"
+  },
   "비발디 파크": {
    "why": "소노인터내셔널에서 개그맨 이수지가 동장군으로 출연한 비발디파크 겨울 브랜드 영상을 공개했대요.",
    "topic": "비발디파크 이수지 영상",
@@ -20438,35 +20709,6 @@
     "src": "https://www.rawpixel.com/image/5924985/photo-image-lights-public-domain-blue"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_6fvlJNagCHacjPehrIEp_bsRDM7mrZPj_mshnW7VBoEUbotjkqAZyIJu6TM"
-  },
-  "여군": {
-   "why": "대한민국 육군 사상 처음으로 이지영 대령이 여군 특공연대장에 취임했대요.",
-   "topic": "육군 사상 첫 여군 특공연대장",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military officer uniform"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2026/12/27/news-p.v1.20261227.4e235d07fd1d41268dffe56f2e1d2f5d_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11641412",
-   "story": "우리 군 창군 이래 처음으로 여군 사단장이 탄생했어요. 합동참모본부 작전본부장에도 사상 처음으로 해군 장성이 발탁됐대요. 육군 중심의 기존 관행을 깬 파격적인 후반기 장성 인사가 단행되었어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4071/4567195293_1be8181893_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ff48edf7-cbad-4e0e-b257-17ca27b00278/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4567195293"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRnfpPOB7YsJIJapKryRiItVhT5kADNf8uCquGNPtzdLpR2zsc3NDE6KfI_Mg"
   }
  },
  "recent": [
@@ -20945,34 +21187,6 @@
    "at": "2026-12-31 06:46",
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "과천선",
-   "news": [
-    {
-     "t": "이소영 의원 “위례과천선 양재IC역 신설 추진 근거 마련”",
-     "u": "https://www.dtoday.co.kr/news/articleView.html?idxno=813329",
-     "s": "일간투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeZucLk36qhZNa8rVRkx9F6GDfEwuqMLiGqE1Xvg4VAzO3LDzhvZigZhKR7NQ"
-    },
-    {
-     "t": "\"위례과천선 양재IC역 신설 추진\"…국토부, 제3자 제안공고",
-     "u": "https://www.newsis.com/view/NISX20261228_0003925392",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRA1Qb1TRDoOL_9AsAXf832pp3fRYOsrHuGlrDijEOZpYLiE2PhBW4-yMMEE6U"
-    },
-    {
-     "t": "위례과천선·CTX, 사업자 선정 절차 착수… 3자 공고 실시",
-     "u": "https://news.mtn.co.kr/article/2026122723291092534",
-     "s": "MTN 머니투데이방송",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQlDXNwzQGWVqcSymiystY24OC6ySHA88l1qF_5pEJqVk2iDyDVcLj5pMumYg"
-    }
-   ],
-   "at": "2026-12-28 14:31",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "한국경제신문",
@@ -31414,7 +31628,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjOu4v0tbOXzdbSUnITel3B1JY_DMVTUtz11t8YoiTVpRpYCxgGsKd9bbFoGQ"
     }
    ],
-   "at": "2026-12-31 14:31",
+   "at": "2026-12-31 14:46",
    "sec": "생활",
    "sec2": [
     "연예"
@@ -31462,21 +31676,331 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqru-BNyFvo6HOoAGXUfg60oi9xyDoXA-3-05o981e2OGhHIvCE2NGBv4rLA0"
     }
    ],
-   "at": "2026-12-31 14:31",
+   "at": "2026-12-31 14:46",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "news": [
+    {
+     "t": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+     "u": "https://www.etnews.com/20261230000087",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4eUPjy33ysHrCIHwFz3eSApvk7a-nJDnLYB7yyl8727okXNU3qdfScjha5zc"
+    },
+    {
+     "t": "갤럭시 Z 시리즈, 폴드 펼치자 '텍스트힙' 플립 접으니 '인생셀피'…완성형 폴더블에 MZ 열광",
+     "u": "https://www.hankyung.com/article/2026123004161",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1gNWUN9BjItadbVgcUVrPoQ17XhmQmRLUsF3laLkeBCPPqoRk2kwvyWMRdOc"
+    },
+    {
+     "t": "같은 폴더블, 다른 매력…내게 딱 맞는 갤럭시 Z는",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01666246645683768&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_hoSo1JQ369JR2w68T7-_Zm67MEHgRhD3qjC9lR1PQhkApssoJc5K4HMFW48"
+    }
+   ],
+   "at": "2026-12-31 14:46",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "한국투자공사",
+   "news": [
+    {
+     "t": "공제회·KIC 전주행에 이직 고민 깊어진 여의도 주니어들",
+     "u": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080158.html",
+     "s": "인베스트조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4K0Nk-L2Bi3RWQaBJhfBdjJ8KQUwfC1v1iE788fcPY38uuAf8sFn0aFTG26o"
+    },
+    {
+     "t": "[단독] '신의 직장' 붙고도 안 간다…교직원공제회 합격자 20% 입사 포기",
+     "u": "https://news.mtn.co.kr/article/2026122916591820268",
+     "s": "MTN 머니투데이방송",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGfvJ0dk0hyG5QAm8-rwicdEvUQV8NTz4_N9HYF3rByxp-JmF_hS65Ku18w4Y"
+    },
+    {
+     "t": "[이효지의 숫자 너머] 직주근접을 거부하는 사람들",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451149",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO8d3igTPxbNfIi5O672WtDW3eRBDgpxDnxB_ZflHPBv0zYXwMORJKUSRsvq8"
+    }
+   ],
+   "at": "2026-12-31 14:46",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "최가온",
+   "news": [
+    {
+     "t": "[2026 연말 결산④] 쿨링 브레이크·폭염중단·시스템 먹통…기후변화, 스포츠도 멈췄다",
+     "u": "https://www.newspim.com/news/view/20261230000989",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5bgLL-MbO2dj4dHuJKGMbJYrArx2vmgUx4lGA_gl6W3sTZtIRWJjiTt7bcPw"
+    },
+    {
+     "t": "최가온부터 안세영까지, 2026년 한국 스포츠를 빛낸 주역들 [2026 결산②]",
+     "u": "https://www.kukinews.com/article/view/kuk202612300188",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfzT8tfqRgiOztoY68-U5XhxzyHlIemGliZBeA8nPp68l04DWI7iUCH46xJ4E"
+    },
+    {
+     "t": "올해 '팀 코리아' 메달 160개…최민정, 韓 올림픽사 최다 메달 '7개'",
+     "u": "https://www.news1.kr/sports/general-sport/6402511",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi7c31y7TgdEG6bNZzjxPq7xzlzHtslNZTkpohyxXbpOJSg_dDv1BdD_0jA_Y"
+    }
+   ],
+   "at": "2026-12-31 14:46",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "미사일",
+   "news": [
+    {
+     "t": "[영상] 러·우크라 새해 휴전 돌입…직전까지 난타전 \"北미사일 사용\"",
+     "u": "https://www.yna.co.kr/view/AKR20261231086800704",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT8pMy29HF1bpTUxhjbvlcRbes5xqQ3iNrRDx-JJx0rsbl-hikuqSWuXeSVlM"
+    },
+    {
+     "t": "푸틴 “국제법 위반”…‘침묵’ 젤렌스키, 뒷전 밀릴까 우려",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8751418",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9nHMLCObDDnjz459iSgrrwE_b7YeazIX1lYybKZ4SMLcujbiz44GLssQu22w"
+    },
+    {
+     "t": "우크라 “美의 쿠바 공습으로 푸틴 공세 대담해질 것”",
+     "u": "https://www.donga.com/news/Inter/article/all/20261230/135287708/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAdVNqKejoCrSHRUHa5siQVzcM9J3u5d1kyiCQDl8c4zzdz_Wxi_1WuEgkhQ"
+    }
+   ],
+   "at": "2026-12-31 14:46",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "기상청",
+   "news": [
+    {
+     "t": "[인사] 기상청",
+     "u": "https://www.dongascience.com/ko/news/81691",
+     "s": "DongA Science",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRry3dL_ME9LXj6JwwOXvO6tIQqTMMzeDTmXn_exjy4WAfNLKgBGm40ElXlMbU"
+    },
+    {
+     "t": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "u": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKLH3rF6hI-axog4UY7nkk7v2puWqriwvoXpGSC3nb8D4WuDKfM6DS2SInMo"
+    },
+    {
+     "t": "오늘 밤 서울 전역 한파주의보…서울시·자치구, 24시간 비상근무 돌입",
+     "u": "https://www.newspim.com/news/view/20261231000511",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Vnn1ybcM-ZCU-u7HTQ6ybrpSdc8MBxARb0IIo8Xvdu51FzUGSYM1sv6zKvA"
+    }
+   ],
+   "at": "2026-12-31 14:46",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "암",
+   "news": [
+    {
+     "t": "전이성 대장암 등 중증·희귀질환 치료제 3종 건보 적용 확대",
+     "u": "https://www.yna.co.kr/view/AKR20261231031400530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaz-JvJBqS3ZheaoHXyuTaArUWBQ7icR04cuYqMv52pV3qJQA9iwILTtNsQM"
+    },
+    {
+     "t": "대장암·다발골수종 신약에 건강보험 적용…환자 부담 줄인다",
+     "u": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/MUF2NTWJRZBZLC6OWM76N5S3YU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHzWwYqsmUgzvKAwn5_mLaKkPYaAuOnRAB3eGOI4fXSgLCibf19upR4BOvoC4"
+    },
+    {
+     "t": "중증·희귀질환 치료 문턱 낮춘다…항암제 등 건보 적용 확대",
+     "u": "https://www.namdonews.com/news/articleView.html?idxno=933597",
+     "s": "남도일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGB4E-EoaaxOmknAImcXbmse9GOPPutl5D6ISsVSbIspto0yARPNCxXYCjqc"
+    }
+   ],
+   "at": "2026-12-31 14:46",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {
   "a1f345f98": "삼전 닉스",
   "c92ac215e": "2026 mbc 연기대상"
  },
- "updated": "2026-12-31 14:31",
+ "updated": "2026-12-31 14:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "삼성 갤럭시 z 시리즈",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "삼성전자, 첫 슬라이더블폰 '갤럭시Z플렉스' 출격",
+     "u": "https://www.etnews.com/20261230000087",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4eUPjy33ysHrCIHwFz3eSApvk7a-nJDnLYB7yyl8727okXNU3qdfScjha5zc"
+    },
+    {
+     "t": "갤럭시 Z 시리즈, 폴드 펼치자 '텍스트힙' 플립 접으니 '인생셀피'…완성형 폴더블에 MZ 열광",
+     "u": "https://www.hankyung.com/article/2026123004161",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1gNWUN9BjItadbVgcUVrPoQ17XhmQmRLUsF3laLkeBCPPqoRk2kwvyWMRdOc"
+    },
+    {
+     "t": "같은 폴더블, 다른 매력…내게 딱 맞는 갤럭시 Z는",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01666246645683768&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_hoSo1JQ369JR2w68T7-_Zm67MEHgRhD3qjC9lR1PQhkApssoJc5K4HMFW48"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ]
+  },
+  {
+   "kw": "한국투자공사",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "공제회·KIC 전주행에 이직 고민 깊어진 여의도 주니어들",
+     "u": "https://www.investchosun.com/site/data/html_dir/2026/12/30/2026123080158.html",
+     "s": "인베스트조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4K0Nk-L2Bi3RWQaBJhfBdjJ8KQUwfC1v1iE788fcPY38uuAf8sFn0aFTG26o"
+    },
+    {
+     "t": "[단독] '신의 직장' 붙고도 안 간다…교직원공제회 합격자 20% 입사 포기",
+     "u": "https://news.mtn.co.kr/article/2026122916591820268",
+     "s": "MTN 머니투데이방송",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGfvJ0dk0hyG5QAm8-rwicdEvUQV8NTz4_N9HYF3rByxp-JmF_hS65Ku18w4Y"
+    },
+    {
+     "t": "[이효지의 숫자 너머] 직주근접을 거부하는 사람들",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451149",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO8d3igTPxbNfIi5O672WtDW3eRBDgpxDnxB_ZflHPBv0zYXwMORJKUSRsvq8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "최가온",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[2026 연말 결산④] 쿨링 브레이크·폭염중단·시스템 먹통…기후변화, 스포츠도 멈췄다",
+     "u": "https://www.newspim.com/news/view/20261230000989",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5bgLL-MbO2dj4dHuJKGMbJYrArx2vmgUx4lGA_gl6W3sTZtIRWJjiTt7bcPw"
+    },
+    {
+     "t": "최가온부터 안세영까지, 2026년 한국 스포츠를 빛낸 주역들 [2026 결산②]",
+     "u": "https://www.kukinews.com/article/view/kuk202612300188",
+     "s": "쿠키뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRfzT8tfqRgiOztoY68-U5XhxzyHlIemGliZBeA8nPp68l04DWI7iUCH46xJ4E"
+    },
+    {
+     "t": "올해 '팀 코리아' 메달 160개…최민정, 韓 올림픽사 최다 메달 '7개'",
+     "u": "https://www.news1.kr/sports/general-sport/6402511",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRi7c31y7TgdEG6bNZzjxPq7xzlzHtslNZTkpohyxXbpOJSg_dDv1BdD_0jA_Y"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "미사일",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[영상] 러·우크라 새해 휴전 돌입…직전까지 난타전 \"北미사일 사용\"",
+     "u": "https://www.yna.co.kr/view/AKR20261231086800704",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT8pMy29HF1bpTUxhjbvlcRbes5xqQ3iNrRDx-JJx0rsbl-hikuqSWuXeSVlM"
+    },
+    {
+     "t": "푸틴 “국제법 위반”…‘침묵’ 젤렌스키, 뒷전 밀릴까 우려",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8751418",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9nHMLCObDDnjz459iSgrrwE_b7YeazIX1lYybKZ4SMLcujbiz44GLssQu22w"
+    },
+    {
+     "t": "우크라 “美의 쿠바 공습으로 푸틴 공세 대담해질 것”",
+     "u": "https://www.donga.com/news/Inter/article/all/20261230/135287708/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAdVNqKejoCrSHRUHa5siQVzcM9J3u5d1kyiCQDl8c4zzdz_Wxi_1WuEgkhQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "기상청",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[인사] 기상청",
+     "u": "https://www.dongascience.com/ko/news/81691",
+     "s": "DongA Science",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRry3dL_ME9LXj6JwwOXvO6tIQqTMMzeDTmXn_exjy4WAfNLKgBGm40ElXlMbU"
+    },
+    {
+     "t": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "u": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKLH3rF6hI-axog4UY7nkk7v2puWqriwvoXpGSC3nb8D4WuDKfM6DS2SInMo"
+    },
+    {
+     "t": "오늘 밤 서울 전역 한파주의보…서울시·자치구, 24시간 비상근무 돌입",
+     "u": "https://www.newspim.com/news/view/20261231000511",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Vnn1ybcM-ZCU-u7HTQ6ybrpSdc8MBxARb0IIo8Xvdu51FzUGSYM1sv6zKvA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
   {
    "kw": "신창재",
    "traffic": "100+",
@@ -31494,8 +32018,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqru-BNyFvo6HOoAGXUfg60oi9xyDoXA-3-05o981e2OGhHIvCE2NGBv4rLA0"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "경제",
    "sec2": []
   },
@@ -31523,43 +32047,45 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "생활",
    "sec2": [
     "연예"
    ]
   },
   {
-   "kw": "과천시",
-   "traffic": "100+",
+   "kw": "암",
+   "traffic": "1000+",
    "news": [
     {
-     "t": "관악산 새해 첫 해돋이 주차 걱정 끝…과천시, 공영주차장 46곳 무료 개방",
-     "u": "https://www.kyeonggi.com/article/20261231580092",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSftGetuV3I8KXWAsEIj_GchZCMi2PGa22GACgHoI9_v6X-WhupXabRB-NbfRU"
+     "t": "전이성 대장암 등 중증·희귀질환 치료제 3종 건보 적용 확대",
+     "u": "https://www.yna.co.kr/view/AKR20261231031400530",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKaz-JvJBqS3ZheaoHXyuTaArUWBQ7icR04cuYqMv52pV3qJQA9iwILTtNsQM"
     },
     {
-     "t": "과천 공영주차장 운영 주체 도시공사로 일원화",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340130",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWII01zzF_ipcsqQR_rG7HCuYmNVTlauVaN0o0x4cfQrZ8DskvNHzDzpVTgYM"
+     "t": "대장암·다발골수종 신약에 건강보험 적용…환자 부담 줄인다",
+     "u": "https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/MUF2NTWJRZBZLC6OWM76N5S3YU/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHzWwYqsmUgzvKAwn5_mLaKkPYaAuOnRAB3eGOI4fXSgLCibf19upR4BOvoC4"
     },
     {
-     "t": "과천시 공영주차장, 운영은 하나로 편의는 더 높게",
-     "u": "https://www.gninews.co.kr/news/article.html?no=907337",
-     "s": "중부시사신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA_wMI7OC7jWujeA6o2Y6p3ySBTWuETLv3NTJmXwu8U3u_oD-hLTZpjVP75uc"
+     "t": "중증·희귀질환 치료 문턱 낮춘다…항암제 등 건보 적용 확대",
+     "u": "https://www.namdonews.com/news/articleView.html?idxno=933597",
+     "s": "남도일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjGB4E-EoaaxOmknAImcXbmse9GOPPutl5D6ISsVSbIspto0yARPNCxXYCjqc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "new",
+   "d": 0,
    "sec": "사회",
-   "sec2": []
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "인천신항",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "주한인도대사, 인천항 방문…신규 항로 개설 등 협력 논의",
@@ -31581,13 +32107,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "세액공제",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "[새해 달라지는 것] 근로장려금 대상·지급액 확대…월세공제 한도 늘려",
@@ -31609,151 +32135,11 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -5,
    "sec": "경제",
    "sec2": [
     "생활"
    ]
-  },
-  {
-   "kw": "여군",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "[속보] ‘최초 여성 사단장’에 김진희 소장···합참 작전본부장엔 첫 해군 곽광섭 ‘육군 출신’ 관행 깨",
-     "u": "https://www.khan.co.kr/article/202612311023011",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGfGa6XI-ZR7OMPZ5eaSzWs91cRKpN-jH2DwjwwGKM_15E1vSlU9u-SVI9bPM"
-    },
-    {
-     "t": "합참 작전본부장에 첫 해군 곽광섭…최초 여성 사단장 탄생(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261231049351504",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3kYGNpWrRlARacd8F5p7hUV4wJJyPyOJ67-ro_jBfBU5U1f0rUvjOW5kA_oQ"
-    },
-    {
-     "t": "해군 첫 합참 작전본부장 배출·여성 사단장 발탁…군 장성 127명 진급",
-     "u": "https://news.jtbc.co.kr/article/NB12335679",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQZ-U0yZ9A1VAPYVkIhRj_joZnDGsjF5D-9Ok_mSXss0UvwSKAlTpJsraaF0E"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "연방공개시장위원회",
-   "traffic": "",
-   "news": [
-    {
-     "t": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8752569",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS13_9k-cTQcRGgmq8Nni_Tr_166IH_LCFxsJPLPtWtuJZSD9lkRJCAzmAiikM"
-    },
-    {
-     "t": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰 [Fed 워치]",
-     "u": "https://www.hankyung.com/article/202612312374i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7XojekDN7Ae0xdCBhbURnFue2N7I9TLf3CjDFux2GcXc6IFgeVLGVeWg8RYA"
-    },
-    {
-     "t": "뉴욕증시, FOMC 의사록 대기하며 상승 출발",
-     "u": "https://www.yna.co.kr/view/AKR20261230183100009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAQffAb0Jwl4fGqlx1bO4gnz0TSc4RxRH-dusT7LHoCGTQSlnSQ0UAQ_-g8yM"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "엘앤에프",
-   "traffic": "",
-   "news": [
-    {
-     "t": "엘앤에프, 800억 투자로 인도네시아 전구체업체 지분 40% 인수",
-     "u": "https://www.yna.co.kr/view/AKR20261230158400003",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR8ERUD7RR5ePU9i_JmxSV_9Amt2OaUOYnNcR_FGIbScCU0ZEp-HTwX-AuqcM"
-    },
-    {
-     "t": "엘앤에프, 인도네시아 전구체 법인 지분 인수…공급망 강화",
-     "u": "https://www.sedaily.com/article/20132853",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-OUoJG_o472Ucs8T4ZrHLiehgkPMk11z1_IIGB09Wa8xgUM-PEsu59Asqrjo"
-    },
-    {
-     "t": "엘앤에프, 인니 전구체사 797억 투자…美 규제 리스크 대비",
-     "u": "https://v.daum.net/v/FgYPmVztSN",
-     "s": "Daum",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQLFP4dE9JfCiHblWZ1fqUJDA4jKbynrnM68upPvdvht9TYcoRt-0cQ3621VY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "디에고 시메오네",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'4250억 어떻게 거절해' 이강인 배신해도 할 말 없다...'명장' 시메오네, 축구 역사상 최고 대우 제안 받아",
-     "u": "https://www.sportschosun.com/football/2026-12-31/202612310100177630013187",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6WMrZQsidylsAazSyEAWu0cREivdoKlNRydomCslVK837pb9AjWKaa2quTxY"
-    },
-    {
-     "t": "스페인 매체가 전망한 이강인의 1월…“아시안컵 연기로 대표팀 차출 없어, 공격진 줄부상에 시달리는 AT 마드리드에 큰 힘 될 것” 부상 선수들 복귀 앞두고 더욱 중요해진 역할",
-     "u": "https://sports.donga.com/sports/article/all/20261228/135278774/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvc-ps2CAAHxWhJ5Gs2libx27pwCkJl-8ajvaUXRmicQ32pn4Opfdiz6bjhzs"
-    },
-    {
-     "t": "마르카: 아틀레티코 2026년 최다 득점자 쇠를로트, 1월 이적 가능성…유벤투스 관심",
-     "u": "https://m.dongqiudi.com/ko/article/100105595",
-     "s": "懂球帝",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKgeodOcGtShAqPPIQKjbP825cGriMeGyXZTu-D1unISgaZZBTKO7bPPRt5I0"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "한국대학신문",
-   "traffic": "",
-   "news": [
-    {
-     "t": "연성대 치위생과 첫 졸업예정자 24명 치과위생사 국가시험 전원 합격",
-     "u": "https://www.veritas-a.com/news/articleView.html?idxno=645737",
-     "s": "베리타스알파",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjENRQ42X8Ilr8g2oLTEKWQWEy1cacDxA7rP6HGJOfZvl78WC4IewGym2QDzs"
-    },
-    {
-     "t": "경북전문대 치위생학과, 치과위생사 국가시험 100% 합격 `쾌거`",
-     "u": "https://www.imaeil.com/page/view/2026123011014823074",
-     "s": "매일신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6IfSiL7ldvBSc8i5kim3viYt_wXpKJ3IEkJs2ZiI-mdFzSx5KMNP-vWwfe0k"
-    },
-    {
-     "t": "경운대, 치과위생사 국가시험 100% 합격",
-     "u": "https://www.newsis.com/view/NISX20261230_0003930235",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaQHpi7ouE0mpvUats4f2vaPwf13IVtQcnIeAd4q4TxubWs_vQpJLNpNRRJOA"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
   }
  ]
 }
