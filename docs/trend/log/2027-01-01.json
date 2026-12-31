@@ -117,7 +117,7 @@
 "kw": "디스패치",
 "best": 1,
 "first": "01:17",
-"last": "03:16",
+"last": "03:32",
 "sec": "연예",
 "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
 "ev": "",
@@ -142,7 +142,7 @@
 "kw": "이찬원",
 "best": 1,
 "first": "01:31",
-"last": "03:16",
+"last": "03:32",
 "sec": "연예",
 "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
 "ev": "",
@@ -150,22 +150,22 @@
 "story": "가수 이찬원이 TV조선 미스터트롯4에 특별 마스터로 합류했어요. 이번 방송에서는 시리즈 최초로 세 명씩 팀을 이뤄 맞붙는 삼인전이 도입됐어요. 예측할 수 없는 경연 흐름 속에서 앞으로의 결과가 어떻게 나올지 주목돼요.",
 "news": [
 {
-"t": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+"t": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
 "u": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
 "s": "조선일보",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
-},
-{
-"t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-"u": "https://www.mk.co.kr/news/entertain/12247555",
-"s": "매일경제",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
 },
 {
 "t": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
 "u": "https://www.etoday.co.kr/news/view/2667350",
 "s": "이투데이",
 "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
+},
+{
+"t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+"u": "https://www.mk.co.kr/news/entertain/12247555",
+"s": "매일경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
 }
 ]
 },
@@ -173,19 +173,13 @@
 "kw": "주가",
 "best": 1,
 "first": "01:39",
-"last": "03:16",
+"last": "03:32",
 "sec": "IT",
 "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
 "ev": "",
 "topic": "스페이스X AI 무단 도용",
 "story": "일론 머스크의 스페이스X가 앤트로픽의 AI 모델 데이터를 무단으로 학습시킨 사실이 보도됐대요. 이 과정에서 직원들이 개인 계정으로 데이터를 수집했다가 적발됐어요. 논란 이후 스페이스X는 관련 프로젝트를 중단하고 접근을 차단했어요.",
 "news": [
-{
-"t": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-"u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
-"s": "YTN 사이언스",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
-},
 {
 "t": "中만 그런 줄 알았더니… 머스크도 ‘AI 무단 증류’ 논란",
 "u": "https://www.chosun.com/economy/tech_it/2026/12/31/IZZMGVXQS5AEHKOPJXCLFYVPCE/",
@@ -197,6 +191,12 @@
 "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01823686645684096",
 "s": "마켓인",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
+},
+{
+"t": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+"u": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958",
+"s": "YTN 사이언스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
 }
 ]
 },
@@ -204,7 +204,7 @@
 "kw": "새해 첫날",
 "best": 1,
 "first": "02:01",
-"last": "03:16",
+"last": "03:32",
 "sec": "생활",
 "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
 "ev": "",
@@ -298,7 +298,7 @@
 "kw": "이도현",
 "best": 2,
 "first": "01:17",
-"last": "03:16",
+"last": "03:32",
 "sec": "연예",
 "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
 "ev": "",
@@ -317,7 +317,7 @@
 "kw": "멜론",
 "best": 2,
 "first": "01:39",
-"last": "03:16",
+"last": "03:32",
 "sec": "연예",
 "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
 "ev": "",
@@ -441,7 +441,7 @@
 "kw": "황정음",
 "best": 3,
 "first": "01:17",
-"last": "03:16",
+"last": "03:32",
 "sec": "연예",
 "why": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요.",
 "ev": "",
@@ -684,7 +684,7 @@
 "kw": "오늘",
 "best": 6,
 "first": "02:16",
-"last": "03:02",
+"last": "03:32",
 "sec": "생활",
 "why": "1월 1일 금요일을 맞아 오늘의 띠별 및 별자리 운세가 공개되었대요.",
 "ev": "",
