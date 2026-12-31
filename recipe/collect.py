@@ -18,6 +18,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from unit import unknown
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "tools"))
@@ -209,8 +210,9 @@ def extract(menu, vids):
 
 STEP_PROMPT = """이 요리 영상을 보고 정리해.
 1) steps: 만드는 순서 3~8단계, 한 단계 35자 이내. 너의 말로 짧게(영상 속 말을 그대로 옮기지 마). 영상에 실제로 나온 것만. 불 세기·시간이 나오면 넣어. 단계 앞에 번호는 붙이지 마. 말투는 명료체 '~한다.'(예: '물 500ml를 붓고 10분 끓인다.'), '~해요·~하세요' 금지.
-2) qty: 아래 재료 중 양이 빈 것만, 영상에서 말하거나 화면에 나온 양(예: 1큰술, 200g, 반 개). 안 나오면 넣지 마.
+2) qty: 아래 재료 중 양이 빈 것과 '단위 모름'인 것만, 영상에서 말하거나 화면에 나온 양(예: 1큰술, 200g, 반 개). 안 나오면 넣지 마.
 재료: {ing}
+단위 모름: {nou}
 JSON으로만 답해: {{"steps":["..."],"qty":{{"재료이름":"양"}}}}"""
 VIDEO_MAX = int(os.environ.get("VIDEO_MAX", "400"))   # 12/18 사장님 "제미나이 한도도 다 맞춰 자료 모으도록" → 고정 40개 대신 한도(429)가 날 때까지
 VIDEO_MIN = int(os.environ.get("VIDEO_MIN", "100"))   # 영상 보기에 쓰는 최대 시간(분) — 작업 시간 제한(200분) 안 넘게
@@ -219,7 +221,7 @@ VIDEO_MIN = int(os.environ.get("VIDEO_MIN", "100"))   # 영상 보기에 쓰는 
 def video_steps(vid, ing, mdl=None):
     """12/15 사장님 "만드는 순서가 중요할것 같긴한데" → 설명란에 순서가 없으면 제미나이가 영상을 직접 보고 순서 정리(구글 공식 기능)."""
     body = {"contents": [{"parts": [{"file_data": {"file_uri": f"https://www.youtube.com/watch?v={vid}"}},
-                                    {"text": STEP_PROMPT.format(ing=", ".join(x["n"] for x in ing))}]}],
+                                    {"text": STEP_PROMPT.format(ing=", ".join(x["n"] for x in ing), nou=", ".join(f'{x["n"]} {x["q"]}' for x in ing if unknown(x)) or "없음")}]}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json", "mediaResolution": "MEDIA_RESOLUTION_LOW"}}
     req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{mdl or model()}:generateContent?key={GEM}",
                                  data=json.dumps(body).encode(), headers={"Content-Type": "application/json"}, method="POST")
@@ -232,6 +234,10 @@ def video_steps(vid, ing, mdl=None):
         for x in ing:
             if not x.get("q") and qty.get(x["n"]):
                 x["q"], x["qv"] = qty[x["n"]], 1   # qv = 영상에서 본 양
+            elif unknown(x):   # 숫자가 같고 뒤에 단위가 붙은 답만 받음
+                a, n = qty.get(x["n"], ""), str(x["q"]).strip()
+                if a.startswith(n) and re.match(r"\s?[^\d\s./~-]", a[len(n):]):
+                    x["q"], x["qv"] = a, 1
         return steps if len(steps) >= 3 else None
     except urllib.error.HTTPError as e:
         try:
@@ -252,7 +258,7 @@ def fill_steps():
     for p in DATA.glob("*.json"):
         d = json.loads(p.read_text(encoding="utf-8"))
         for i, r in enumerate(sorted(d["recipes"], key=lambda x: -(x.get("views") or 0))):
-            if not r.get("vt") and (not r.get("steps") or any(not x.get("q") for x in r["ing"])):
+            if (not r.get("vt") and (not r.get("steps") or any(not x.get("q") for x in r["ing"]))) or (not r.get("vu") and any(unknown(x) for x in r["ing"])):
                 rows.append((i >= 3, -(r.get("views") or 0), p, r["id"]))
     rows.sort(key=lambda x: (x[0], x[1]))
     print(f"영상으로 채울 것 {len(rows)}개 (그중 상위 3개에 드는 것 {sum(1 for x in rows if not x[0])}개)")
@@ -292,7 +298,7 @@ def fill_steps():
         tried += 1
         if st == "retry":   # 끝까지 붐빔 → 표시 안 하고 다음에 다시
             continue
-        r["vt"] = 1   # 한 번 시도함
+        r["vt"] = r["vu"] = 1   # 한 번 시도함 (vu = 단위까지 물어봄)
         if st and not r.get("steps"):
             r["steps"], r["sv"] = st, 1   # sv = 영상 보고 정리
             done += 1

@@ -185,7 +185,11 @@ function mergeIng(list) {
     a.qs.push(x.q); a.r = a.r || x.r;
   }
   return [...by.values()].map(({ qs, ...x }) => {
-    const l = qs.filter(Boolean); if (qs.length < 2) return x;
+    if (qs.length < 2) return x;
+    // '1 (단위 확인) + 2 (단위 확인)' 은 표시를 끝에 한 번만
+    const ask = ' (단위 확인)', unsure = qs.some(q => q && q.endsWith(ask));
+    const l = qs.filter(Boolean).map(q => q.replace(ask, ''));
+    if (unsure) return { ...x, q: l.join(' + ') + ask };
     const m = l.map(q => /^(\d+(?:\.\d+)?)\s*([^\d\s()~+\/]+)$/.exec(q.trim()));
     const same = m.length > 1 && m.every(v => v && v[2] === m[0][2]);
     return { ...x, q: same ? Math.round(m.reduce((t, v) => t + +v[1], 0) * 100) / 100 + m[0][2] : l.every(q => q === l[0]) && !/\d/.test(l[0] || '') ? l[0] || '' : l.join(' + ') };
@@ -477,6 +481,7 @@ const hasQty = t => /[\d½⅓⅔¼¾]|^반/.test(t) || KANY.test(t);
 function scaled(r, q) {
   const b = baseServ(r), n = serving(r);
   if (!q || !b || !n || n === b || !hasQty(q)) return q;
+  if (q.includes(' + ') && q.endsWith(' (단위 확인)')) return scaled(r, q.slice(0, -8)) + ' (단위 확인)';
   if (q.includes(' + ')) return q.split(' + ').map(x => scaled(r, x)).join(' + ');
   const p = /^([^()]*?)\s*(?:\(([^()]*)\))?$/.exec(q.trim());
   const main = p && times(p[1], n / b);

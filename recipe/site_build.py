@@ -1,6 +1,8 @@
 """recipe/data/*.json → docs/kkinipick/data.json (끼니픽 화면용). 자체 점수는 싣지 않고 유튜브 수치는 그대로만."""
 import json, glob, pathlib
 import mixed
+import unit
+import unit
 here = pathlib.Path(__file__).parent
 src = here / "data"
 out = here.parent / "docs" / "kkinipick" / "data.json"
@@ -15,6 +17,9 @@ def qty(rid, x):
     q = str(x.get("q") or "").strip()
     if q in JUNK: return ""
     if not x.get("qv") and x.get("n") in V.get(rid, {}).get("w", []) and any(c.isdigit() for c in q): return ""
+    if unit.bare(q):   # 단위 없는 '1'·'1/2': 셀 수 있으면 개·대·모, 양념은 짐작하지 않고 표시만
+        u = unit.counter(x.get("n"), q)
+        return q + u if u else q + " (단위 확인)"
     return q
 # 첫 화면이 빨리 뜨게 만드는 순서는 steps.json 으로 나눔(data.json 에는 개수 ns 만)
 docs = [json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(str(src / "*.json")))]
