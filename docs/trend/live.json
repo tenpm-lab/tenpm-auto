@@ -719,7 +719,7 @@
   {
    "kw": "주가",
    "first": "01:39",
-   "last": "07:28",
+   "last": "07:29",
    "best": 1,
    "news": [
     {
@@ -749,7 +749,7 @@
   {
    "kw": "멜론",
    "first": "01:39",
-   "last": "07:28",
+   "last": "07:29",
    "best": 2,
    "news": [
     {
@@ -777,7 +777,7 @@
   {
    "kw": "새해 첫날",
    "first": "02:01",
-   "last": "07:28",
+   "last": "07:29",
    "best": 1,
    "news": [
     {
@@ -835,7 +835,7 @@
   {
    "kw": "넥슨",
    "first": "05:16",
-   "last": "07:28",
+   "last": "07:29",
    "best": 1,
    "news": [
     {
@@ -865,7 +865,7 @@
   {
    "kw": "원자력 잠수함",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:29",
    "best": 1,
    "news": [
     {
@@ -895,7 +895,7 @@
   {
    "kw": "이데일리",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:29",
    "best": 2,
    "news": [
     {
@@ -925,7 +925,7 @@
   {
    "kw": "국가유공자",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:29",
    "best": 3,
    "news": [
     {
@@ -955,26 +955,26 @@
   {
    "kw": "장은실",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:29",
    "best": 4,
    "news": [
     {
-     "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
-     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+     "t": "[사진]이현이-홍성기 부부, '시상식 멋지게'",
+     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/GBRTAMTDMI2GEOBSGBSTKZRTME/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzsz5-3tzKJM-cmoo0Xzrxf6QAkWoTDm_lvgufE2RYz7HcbN4kTmYjfRe2m6g"
     },
     {
-     "t": "'골때녀' 소희, 상큼한 미소",
-     "u": "https://www.news1.kr/photos/8288867",
+     "t": "\"일상 공개 달갑지 않았는데..\" 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상]",
+     "u": "https://www.koreadaily.com/article/20261230103023932",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtFHzEUESIb1ThfeWugHyG3NKanrdBrPV1Fn8RIUsncJIDAY0FNZD_hFNlDjQ"
+    },
+    {
+     "t": "'골때녀' 장은실의 근육 퍼포먼스",
+     "u": "https://www.news1.kr/photos/8288876",
      "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUqkCqfRwPUOkPtA_AfgXi2A-I3HKUDJkeFgAGcEQSG20VdqC_LmKq3i3jYY"
-    },
-    {
-     "t": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
-     "u": "https://www.ajunews.com/view/20261230230451568",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP7_u-kaVocC4Nx8UejstAK3dk2YH3hme3gnUF_Cy6Dgsiz0F0I-20BHkROhA"
     }
    ],
    "sec": "연예",
@@ -18364,6 +18364,37 @@
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
    "ft": 1
   },
+  "원자력 잠수함": {
+   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
+   "topic": "한국형 핵잠수함 건조 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nuclear submarine"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
+   "story": "정부가 원자력 추진 잠수함 건조를 위해 미국과 핵연료 도입 협의에 착수했어요. 미국에서 저농축우라늄을 들여와 국내 기술로 연료봉을 제작하는 방안을 추진하고 있대요. 내년 중 선체 건조 계약을 체결할 계획이에요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
+    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
+    "by": "Allocer",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
+  },
   "주가": {
    "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
    "topic": "스페이스X AI 무단 도용",
@@ -18395,128 +18426,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
   },
-  "이데일리": {
-   "why": "제천시에서 80세 이상 어르신을 부양하는 중장년층에게 효도수당 60만 원을 준대요.",
-   "topic": "80세 이상 효도수당 지급",
+  "멜론": {
+   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
+   "topic": "천강 김설현 종영 소감",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
+   "sec": "연예",
+   "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "happy elderly parents"
+    "t": "person",
+    "q": "김설현"
    },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003711700388841.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
-   "sd": "2027-01-01",
-   "st": 1,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Angular_cheilitis1.jpg",
-    "s": "https://api.openverse.org/v1/images/0a23bfa2-3aa4-4950-bc01-d7c79eecc2bf/thumb/?format=json",
-    "by": "Matthew Ferguson 57",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=45719116"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds"
-  },
-  "국가유공자": {
-   "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
-   "topic": "국가유공자 연말 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "donation volunteer work"
-   },
-   "img": "https://img.tf.co.kr/article/home/2026/12/27/202643911798336820.jpg",
-   "imgs": "더팩트",
-   "imgu": "https://news.tf.co.kr/read/national/2405763.htm",
-   "story": "속초시가 내년 1월 1일부터 국가유공자와 유가족에게 지급하는 보훈수당 3종을 월 5만 원씩 인상해요. 기업과 단체들도 격려품 전달과 봉사활동으로 국가유공자를 지원했어요.",
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
+   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3421/3303154926_e82972b8bc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/91207f43-108a-4c54-8e89-ecbbcfa4a306/thumb/?format=json",
-    "by": "Brian Glanz",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88978189@N00/3303154926"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "HDPICS",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzfz2z-ss3auvDVmhpnGniqTI1B99hylpnqJTEIi07kN-03VnDkIVQEIv5ig"
-  },
-  "넥슨": {
-   "why": "대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었대요.",
-   "topic": "넥슨 투톱 체제 시험대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "game company office building"
-   },
-   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004270_504891_199.png",
-   "imgs": "IT조선",
-   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
-   "story": "넥슨이 대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었어요. 개발은 강대현, 투자는 이승면이 맡는 투톱 체제로 개편되었어요. 앞으로 던파 반등과 AI 활용한 개발 효율화가 과제로 꼽혀요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3351/3481319452_e843b4e2df_b.jpg",
-    "s": "https://api.openverse.org/v1/images/46735a6d-7e8b-4d13-87ee-e6a7e030c26b/thumb/?format=json",
-    "by": "Tony Fischer Photography",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/22714323@N06/3481319452"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
-  },
-  "원자력 잠수함": {
-   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
-   "topic": "한국형 핵잠수함 건조 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nuclear submarine"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
-   "story": "정부가 원자력 추진 잠수함 건조를 위해 미국과 핵연료 도입 협의에 착수했어요. 미국에서 저농축우라늄을 들여와 국내 기술로 연료봉을 제작하는 방안을 추진하고 있대요. 내년 중 선체 건조 계약을 체결할 계획이에요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
-    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
-    "by": "Allocer",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
   },
   "새해 첫날": {
    "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
@@ -18578,34 +18515,98 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
   },
-  "멜론": {
-   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
-   "topic": "천강 김설현 종영 소감",
+  "국가유공자": {
+   "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
+   "topic": "국가유공자 연말 지원",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "김설현"
+    "t": "thing",
+    "q": "donation volunteer work"
    },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
-   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
+   "img": "https://img.tf.co.kr/article/home/2026/12/27/202643911798336820.jpg",
+   "imgs": "더팩트",
+   "imgu": "https://news.tf.co.kr/read/national/2405763.htm",
+   "story": "속초시가 내년 1월 1일부터 국가유공자와 유가족에게 지급하는 보훈수당 3종을 월 5만 원씩 인상해요. 기업과 단체들도 격려품 전달과 봉사활동으로 국가유공자를 지원했어요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "HDPICS",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
+    "u": "https://live.staticflickr.com/3421/3303154926_e82972b8bc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/91207f43-108a-4c54-8e89-ecbbcfa4a306/thumb/?format=json",
+    "by": "Brian Glanz",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88978189@N00/3303154926"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzfz2z-ss3auvDVmhpnGniqTI1B99hylpnqJTEIi07kN-03VnDkIVQEIv5ig"
+  },
+  "이데일리": {
+   "why": "제천시에서 80세 이상 어르신을 부양하는 중장년층에게 효도수당 60만 원을 준대요.",
+   "topic": "80세 이상 효도수당 지급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "happy elderly parents"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003711700388841.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Angular_cheilitis1.jpg",
+    "s": "https://api.openverse.org/v1/images/0a23bfa2-3aa4-4950-bc01-d7c79eecc2bf/thumb/?format=json",
+    "by": "Matthew Ferguson 57",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=45719116"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds",
+   "story": "2027년 1월 1일 오늘의 띠별 운세와 경제 및 정책 전망 기사들이 공개됐어요. 전문가들은 2027년 기준금리가 최소 3.5%까지 오를 것으로 예상했어요. 美 국채 금리와 AI 열풍 등에 대한 다양한 분석이 함께 전해졌어요."
+  },
+  "넥슨": {
+   "why": "대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었대요.",
+   "topic": "넥슨 투톱 체제 시험대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "game company office building"
+   },
+   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004270_504891_199.png",
+   "imgs": "IT조선",
+   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+   "story": "넥슨이 대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었어요. 개발은 강대현, 투자는 이승면이 맡는 투톱 체제로 개편되었어요. 앞으로 던파 반등과 AI 활용한 개발 효율화가 과제로 꼽혀요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3351/3481319452_e843b4e2df_b.jpg",
+    "s": "https://api.openverse.org/v1/images/46735a6d-7e8b-4d13-87ee-e6a7e030c26b/thumb/?format=json",
+    "by": "Tony Fischer Photography",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22714323@N06/3481319452"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
   }
  },
  "recent": [
@@ -22289,7 +22290,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MRZjbaM_cH2Q2jNTF1puKBFNHuAnAgTRiIx5ZTe__jEWshT8nHyGfTWgVDg"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -25091,7 +25092,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -26595,7 +26596,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29727,7 +29728,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29755,7 +29756,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "연예",
    "sec2": []
   },
@@ -29781,7 +29782,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3jRd4C3zpr3F3tVkuSFZ_sLD76aCuRjWLhuIsqjHNk3BIKuwFw0HmrJYCDDc"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29835,7 +29836,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29845,31 +29846,31 @@
    "kw": "장은실",
    "news": [
     {
-     "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
-     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+     "t": "[사진]이현이-홍성기 부부, '시상식 멋지게'",
+     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/GBRTAMTDMI2GEOBSGBSTKZRTME/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzsz5-3tzKJM-cmoo0Xzrxf6QAkWoTDm_lvgufE2RYz7HcbN4kTmYjfRe2m6g"
     },
     {
-     "t": "'골때녀' 소희, 상큼한 미소",
-     "u": "https://www.news1.kr/photos/8288867",
+     "t": "\"일상 공개 달갑지 않았는데..\" 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상]",
+     "u": "https://www.koreadaily.com/article/20261230103023932",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtFHzEUESIb1ThfeWugHyG3NKanrdBrPV1Fn8RIUsncJIDAY0FNZD_hFNlDjQ"
+    },
+    {
+     "t": "'골때녀' 장은실의 근육 퍼포먼스",
+     "u": "https://www.news1.kr/photos/8288876",
      "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUqkCqfRwPUOkPtA_AfgXi2A-I3HKUDJkeFgAGcEQSG20VdqC_LmKq3i3jYY"
-    },
-    {
-     "t": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
-     "u": "https://www.ajunews.com/view/20261230230451568",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP7_u-kaVocC4Nx8UejstAK3dk2YH3hme3gnUF_Cy6Dgsiz0F0I-20BHkROhA"
     }
    ],
-   "at": "2027-01-01 07:28",
+   "at": "2027-01-01 07:29",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-01 07:28",
+ "updated": "2027-01-01 07:29",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29898,7 +29899,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MRZjbaM_cH2Q2jNTF1puKBFNHuAnAgTRiIx5ZTe__jEWshT8nHyGfTWgVDg"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": [
@@ -29928,7 +29929,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": [
@@ -29958,7 +29959,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -29970,25 +29971,25 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
-     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+     "t": "[사진]이현이-홍성기 부부, '시상식 멋지게'",
+     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/GBRTAMTDMI2GEOBSGBSTKZRTME/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzsz5-3tzKJM-cmoo0Xzrxf6QAkWoTDm_lvgufE2RYz7HcbN4kTmYjfRe2m6g"
     },
     {
-     "t": "'골때녀' 소희, 상큼한 미소",
-     "u": "https://www.news1.kr/photos/8288867",
+     "t": "\"일상 공개 달갑지 않았는데..\" 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상]",
+     "u": "https://www.koreadaily.com/article/20261230103023932",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtFHzEUESIb1ThfeWugHyG3NKanrdBrPV1Fn8RIUsncJIDAY0FNZD_hFNlDjQ"
+    },
+    {
+     "t": "'골때녀' 장은실의 근육 퍼포먼스",
+     "u": "https://www.news1.kr/photos/8288876",
      "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUqkCqfRwPUOkPtA_AfgXi2A-I3HKUDJkeFgAGcEQSG20VdqC_LmKq3i3jYY"
-    },
-    {
-     "t": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
-     "u": "https://www.ajunews.com/view/20261230230451568",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP7_u-kaVocC4Nx8UejstAK3dk2YH3hme3gnUF_Cy6Dgsiz0F0I-20BHkROhA"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -30016,8 +30017,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30046,8 +30047,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3jRd4C3zpr3F3tVkuSFZ_sLD76aCuRjWLhuIsqjHNk3BIKuwFw0HmrJYCDDc"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -30076,8 +30077,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -30106,8 +30107,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "mark": "down",
-   "d": -4,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -30134,8 +30135,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -30162,8 +30163,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "mark": "down",
-   "d": -5,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   }
