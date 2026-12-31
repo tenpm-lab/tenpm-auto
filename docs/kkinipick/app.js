@@ -455,7 +455,10 @@ const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
 const tint = s => TINT[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % TINT.length];
 const missText = m => !S.fridge.length ? '' : m.length ? `<span class="need">${m.length}개 필요: ${esc(m.slice(0, 2).join(', '))}${m.length > 2 ? ' 외' : ''}</span>` : `<span class="ok">필수 재료 다 있어요</span>`;
-const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="grow"><span class="t1">${esc(view(f).name)}</span><span class="t2 one-line">레시피 ${f.k ? f.d.rs.filter(r => r.dish === f.k).length : f.d.rs.length}개${f.d.rs.some(r => r.chef && (!f.k || r.dish === f.k)) ? ' · 셰프 레시피 있음' : ''}</span>${f.d.kinds.length && !f.k ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${f.note ?? missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
+// SNS에서 유행하는 요리엔 이름 옆에 표시 (12/31). 유행이 바뀌면 이 목록과 recipe/menus.txt 맨 위를 같이 바꾼다
+const TREND = ['머랭롤','버터떡','과일찹쌀떡','피자설기','봄동비빔밥','두바이쫀득쿠키','요거트치즈케이크','마라탕','로제떡볶이','마라샹궈','그릭요거트볼'];
+const hot = n => TREND.includes(n) ? ' <em class="hot">🔥 SNS 인기</em>' : '';
+const dishRow = f => `<button class="row" data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="grow"><span class="t1">${esc(view(f).name)}${hot(view(f).name)}</span><span class="t2 one-line">레시피 ${f.k ? f.d.rs.filter(r => r.dish === f.k).length : f.d.rs.length}개${f.d.rs.some(r => r.chef && (!f.k || r.dish === f.k)) ? ' · 셰프 레시피 있음' : ''}</span>${f.d.kinds.length && !f.k ? `<span class="t2 one-line">${esc(f.d.kinds.join(' · '))}</span>` : ''}${f.note ?? missText(f.m)}</span><span class="chev" aria-hidden="true">›</span></button>`;
 // 영상 제목에서 해시태그·그림글자·뒤에 붙은 홍보 문구를 걷어 낸다
 const tidy = t => { const c = String(t).replace(/#[^\s#]+/g, ' ').replace(/[\p{Extended_Pictographic}\uFE0F]/gu, ' ').replace(/\s+/g, ' ').trim(); const head = c.split(/\s*[|ㅣ│]\s*|\s+\/\s+/)[0].trim(); return head.length >= 6 ? head : c || String(t); };
 const mains = r => [...new Set(r.ing.filter(x => x.r && !x.b).map(x => x.c))];
@@ -652,12 +655,6 @@ const JUMP = '<nav class="segs jump" aria-label="바로가기"><button data-to="
 const importBox = () => `<div class="imp"><div class="imph"><div><h2>냉장고에<br>뭐 있어요?</h2><span class="sub">담으면 지금 만들 수 있는<br>요리를 알려 드려요</span></div>${ART_FRIDGE}</div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', ART_SHOT, '영수증·캡처 담기', true) : ''}${importTile('data-tab="fridge"', ART_FOOD, '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="r/">요리 전체 보기</a> · <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
-// 'SNS 인기' 한 줄 (12/31 지인 요청). 유행이 바뀌면 이 목록과 recipe/menus.txt 맨 위를 같이 바꾼다. 사진이 있는 요리가 3개 안 되면 칸을 숨긴다
-const TREND = ['머랭롤','버터떡','과일찹쌀떡','피자설기','봄동비빔밥','두바이쫀득쿠키','요거트치즈케이크','마라탕','로제떡볶이','마라샹궈','그릭요거트볼'];
-function trendBox() {
-  const list = TREND.map(n => { const d = DISH.find(x => x.name === n || x.kinds.includes(n)), k = d && d.name !== n ? n : ''; return d && picked(k ? { name: k, kinds: [] } : d) ? { d, k } : null; }).filter(Boolean);
-  return list.length < 3 ? '' : `<div class="sec"><div class="sh"><h2>🔥 SNS 인기</h2></div><div class="trend">${list.map(f => `<button data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="one-line">${esc(view(f).name)}</span></button>`).join('')}</div></div>`;
-}
 const V = {
   home() {
     if (TRY) return tryHome();
@@ -670,7 +667,7 @@ const V = {
       const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(dishRow).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
     } else if (!S.fridge.length) {
-      body = `${spinBanner()}${trendBox()}<div class="sec">${importBox()}</div>
+      body = `${spinBanner()}<div class="sec">${importBox()}</div>
       ${browse('많이 찾는 요리')}`;
     } else {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
@@ -678,7 +675,7 @@ const V = {
       const mine = myFridge(), shown = mine.slice(0, 14);
       body = `${JUMP}${spinBanner()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div>${urgent().length ? `<p class="duenote">곧 기한: <b>${esc(urgent().slice(0, 3).map(f => `${f.n} ${dday(dleft(f))}`).join(', '))}</b>${urgent().length > 3 ? ' 외' : ''} · 이 재료를 쓰는 요리를 먼저 보여드려요</p>` : ''}</div></div>
       <div class="sec" id="h-now"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
-      <div class="sec" id="h-near"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${trendBox()}${browse('종류로 찾기')}`;
+      <div class="sec" id="h-near"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
     }
     return `<div class="brand">${logo}${homeBtn()}</div><div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
@@ -716,7 +713,7 @@ const V = {
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
     // 요리 이름·만드는 순서가 있는 영상을 앞에 두므로, 조회수순이 아닐 때는 그렇게 말한다 (12/31 떡국 143만이 7위)
     const byViews = sort !== 'views' || rs.every((r, k) => !k || rs[k - 1].views >= r.views);
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${pick ? '1번은 처음 만들기 좋은 것, 그다음은 ' : ''}${byViews ? how : '요리 이름·만드는 순서가 분명한 영상부터, 조회수순이에요.'}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${list.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}${hot(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${pick ? '1번은 처음 만들기 좋은 것, 그다음은 ' : ''}${byViews ? how : '요리 이름·만드는 순서가 분명한 영상부터, 조회수순이에요.'}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${list.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
