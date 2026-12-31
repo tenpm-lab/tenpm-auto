@@ -182,6 +182,7 @@ function prepare(rows) {
   DISH = rows.map(d => ({ name: d.m, upd: d.u, rs: d.r.map(r => {
     const o = { id: r.id, title: String(r.t).normalize('NFC'), ch: r.ch, views: r.v, likes: r.l, steps: Array(r.ns || 0).fill(''), serv: r.p, sv: r.sv, vq: r.vq, chef: r.c, dish: d.m,
       ing: r.g.filter(([n, q]) => !TOOLS.test(n) && !(!q && r.g.some(([m]) => m === n + '팩'))).map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
+    o.ing = mergeIng(o.ing);
     for (const x of o.ing) if (!x.b) count[x.c] = (count[x.c] || 0) + 1;
     byId[o.id] = o; return o;
   }) }));
@@ -376,6 +377,9 @@ const soft = n => (/순두부|연두부/.exec(n) || [''])[0];
 const RICE = /^((찬|즉석|현미|흰|흰쌀|쌀|공기|따뜻한|뜨거운|식은)\s*)?밥$|^(햇반|공깃밥|쌀)$/;   // 밥·쌀은 집에 늘 있다고 본다(12/30 사장님)
 const have = x => (S.basic && (x.b || RICE.test(x.c))) || S.fridge.some(f => covers(f.n, x.c) || (x.m && x.m(f.n) && soft(f.n) === soft(x.c)));
 const lack = r => (DMAP[r.dish] || []).filter(k => !S.fridge.some(f => k.ok(f.n)) && !r.ing.some(x => k.ok(x.c) && have(x))).map(k => k.label);
+// 장보기에 담을 수 있는 것 (물·이미 있는 것 빼고)
+const lacking = a => [...new Set(a.filter(x => x.c !== '물' && !have(x)).map(x => x.c))];
+const GROUP = { must: x => x.r && !x.b, opt: x => !x.r && !x.b, bas: x => x.b };
 const miss = r => [...new Set([...lack(r), ...r.ing.filter(x => x.r && !x.b && !have(x)).map(x => x.c)])];
 const used = r => [...new Set(S.fridge.filter(f => r.ing.some(x => covers(f.n, x.c))).map(f => f.n))];
 const myStar = r => S.rev[r.id]?.s || 0;
@@ -427,6 +431,21 @@ const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; retu
 // 인분 조절: 숫자로 시작하는 분량만 바꾼다. 못 바꾸는 것('6컵 반', '2큰술+1작은술')은 원래 양에 표시
 const SERV = {};   // 대용량 레시피(10인분 이상)에서 고른 인분. 보통 레시피는 S.home(우리 집 인분)을 기억한다
 const baseServ = r => parseInt(r.serv || (META[r.id] || [])[1], 10) || 0;
+// 영상이 양념을 두 번에 나눠 넣으면 '물'·'진간장'이 두 줄로 왔다 → 한 줄로. 단위가 같으면 더하고, 다르거나 없으면 '1 + 2' (12/31)
+function mergeIng(list) {
+  const by = new Map();
+  for (const x of list) {
+    const k = x.c.replace(/ /g, ''), a = by.get(k);
+    if (!a) { by.set(k, { ...x, qs: [x.q] }); continue; }
+    a.qs.push(x.q); a.r = a.r || x.r;
+  }
+  return [...by.values()].map(({ qs, ...x }) => {
+    const l = qs.filter(Boolean); if (qs.length < 2) return x;
+    const m = l.map(q => /^(\d+(?:\.\d+)?)\s*([^\d\s()~+\/]+)$/.exec(q.trim()));
+    const same = m.length > 1 && m.every(v => v && v[2] === m[0][2]);
+    return { ...x, q: same ? Math.round(m.reduce((t, v) => t + +v[1], 0) * 100) / 100 + m[0][2] : l.every(q => q === l[0]) && !/\d/.test(l[0] || '') ? l[0] || '' : l.join(' + ') };
+  });
+}
 const num = t => t === '반' ? .5 : t.includes('/') ? t.split('/')[0] / t.split('/')[1] : +t;
 const amt = v => {
   if (v >= 10) return String(Math.round(v));
@@ -458,6 +477,7 @@ const hasQty = t => /[\d½⅓⅔¼¾]|^반/.test(t) || KANY.test(t);
 function scaled(r, q) {
   const b = baseServ(r), n = serving(r);
   if (!q || !b || !n || n === b || !hasQty(q)) return q;
+  if (q.includes(' + ')) return q.split(' + ').map(x => scaled(r, x)).join(' + ');
   const p = /^([^()]*?)\s*(?:\(([^()]*)\))?$/.exec(q.trim());
   const main = p && times(p[1], n / b);
   const sub = p && p[2] !== undefined ? (hasQty(p[2]) ? times(p[2], n / b) : p[2]) : '';
@@ -679,11 +699,12 @@ const V = {
     if ((S.seen ||= [])[0] !== r.id) { S.seen = [r.id, ...S.seen.filter(x => x !== r.id)].slice(0, 20); keep(); }
     const must = r.ing.filter(x => x.r && !x.b), opt = r.ing.filter(x => !x.r && !x.b), bas = r.ing.filter(x => x.b);
     const row = x => { const h = have(x), none = !S.fridge.length; return `<div class="ing">${none ? '' : `<span class="mk${h ? '' : x.r ? ' no' : ' op'}" aria-label="${h ? '있음' : '없음'}">${h ? '✓' : '!'}</span>`}<span class="grow">${esc(nice(x.n))}</span><span class="sub amt">${esc(scaled(r, x.q) || '영상 확인')}</span>${x.c !== '물' && !h ? `<button class="add${S.buy.includes(x.c) ? ' on' : ''}" data-buy="${esc(x.c)}">${S.buy.includes(x.c) ? '✓ 담음' : '+ 장보기'}</button>` : '<span class="addsp"></span>'}</div>`; };
-    const group = (t, a) => a.length ? `<div class="sec"><div class="sh"><h2>${t}</h2></div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>` : '';
+    // 제목 줄 끝의 '전부 담기': 그 묶음에서 없는 것만
+    const group = (t, a, g) => { if (!a.length) return ''; const need = lacking(a), all = need.every(n => S.buy.includes(n)); return `<div class="sec"><div class="sh mid"><h2>${t}</h2>${need.length ? `<button class="all" data-buyall="${esc(r.id)}" data-g="${g}"${all ? ' disabled' : ''}>${all ? '✓ 다 담음' : '+ 전부 담기'}</button>` : ''}</div><div class="box" style="padding:0">${a.map(row).join('')}</div></div>`; };
     return head(r.dish) + `<div class="pad">${r.chef ? '<span class="tag">셰프 채널</span>' : ''}<h1 style="font-size:24px">${esc(r.dish)}</h1><p class="vt">${esc(tidy(r.title))}</p><p class="sub" style="margin:4px 0 0">${esc(r.ch)} · 출처: 유튜브</p>${when(r) ? `<p class="when">⏱ ${esc(when(r))}</p>` : ''}${pairing(r.dish) ? `<p class="sub" style="margin:4px 0 0">🍶 곁들이면 좋은 술: ${pairing(r.dish)}</p>` : ''}
     </div>
     <nav class="jump" aria-label="바로가기">${[['ing', '재료'], ['vid', '영상'], ['step', '만드는 순서']].map(([k, t]) => `<button data-jump="${k}">${t}</button>`).join('')}</nav>
-    <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must)}${miss(r).length ? `<div class="pad" style="padding-top:14px"><button class="line" data-buyall="${esc(r.id)}"${miss(r).every(n => S.buy.includes(n)) ? ' disabled' : ''}>${miss(r).every(n => S.buy.includes(n)) ? '✓ 부족한 재료를 장보기에 담았어요' : `🛒 부족한 재료 ${miss(r).filter(n => !S.buy.includes(n)).length}개 장보기에 담기`}</button></div>` : ''}${group('있으면 더 맛있어요', opt)}${group('기본 양념', bas)}
+    <div id="j-ing"></div>${servBox(r)}${group('꼭 필요해요', must, 'must')}${group('있으면 더 맛있어요', opt, 'opt')}${group('기본 양념', bas, 'bas')}
     <div class="pad" style="padding-top:18px">
     <div id="j-vid" style="margin-top:12px">${player(r)}</div>
     <p class="sub" style="margin:10px 0 0">유튜브 조회 ${man(r.views)} · 좋아요 ${man(r.likes)}${my ? ' · 내 평가 ★' + my.s : ''}</p>
@@ -1099,7 +1120,7 @@ document.addEventListener('click', e => {
   else if (d.rec) go('rec', d.rec);
   else if (d.group) { st.group = d.group; render(); }
   else if (d.buy) { S.buy = S.buy.includes(d.buy) ? S.buy.filter(n => n !== d.buy) : [...S.buy, d.buy]; if (cur.v === 'rec') needFrom([d.buy], cur.arg); keep(); const y = scrollY; redraw(y); }
-  else if (d.buyall) { const add = miss(byId[d.buyall]).filter(n => !S.buy.includes(n)); S.buy.push(...add); needFrom(add, d.buyall); keep(); redraw(scrollY); toast(`장보기에 ${add.length}개 담았어요`); }
+  else if (d.buyall) { const add = lacking(byId[d.buyall].ing.filter(GROUP[d.g])).filter(n => !S.buy.includes(n)); S.buy.push(...add); needFrom(add, d.buyall); keep(); redraw(scrollY); toast(`장보기에 ${add.length}개 담았어요`); }
   else if (d.bought) { const n = d.bought, i = S.buy.indexOf(n), had = S.fridge.some(f => f.n === canon(n)), food = isFood(n); S.buy.splice(i, 1); if (food) addItem(n, S.memo?.[n]); keep(); render(); toast(food ? `${n} 냉장고에 넣었어요` : `${n} 샀어요`, () => { S.buy.splice(i, 0, n); if (!had) S.fridge = S.fridge.filter(f => f.n !== canon(n)); keep(); render(); }); }
   else if (d.unbuy) { const i = S.buy.indexOf(d.unbuy); S.buy.splice(i, 1); keep(); render(); toast(`${d.unbuy} 뺐어요`, () => { S.buy.splice(i, 0, d.unbuy); keep(); render(); }); }
   else if (d.share) share(d.share);
