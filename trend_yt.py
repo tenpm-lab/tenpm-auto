@@ -19,8 +19,10 @@ RELN = int(os.environ.get("RELN", "10"))         # 한 번에 찾는 말 수(15�
 LIVE_DAY = 40                                   # 실검 영상 검색 하루 최대 40번 = 4,000점 (12/26 다시 켬)
 # 12/15 사장님: 쇼츠에 '장례식 유행어'·'정향물 간'·'턱 짧은 얼굴' 같은 게 섞임 → 제목에 이런 말 있으면 뺌
 SH_BAN = re.compile(r"장례|사망|숨진|부고|빈소|간이|간 건강|질환|질병|암 |증상|병원|의사|한의사|약사|영양제|다이어트|살 빠|뱃살|"
-                    r"턱|얼굴형|성형|피부|탈모|주식|코인|재테크|부동산|대출|정치|대통령|국회|민주당|국민의힘|국힘|개혁신당|김어준|이재명|윤석열|한동훈|이준석|정청래|장동혁|탄핵|여야|사고|사건|범죄|폭행|살해|속보|19금|노출|섹시|몸매")
+                    r"턱|얼굴형|성형|피부|탈모|주식|코인|재테크|부동산|대출|정치|대통령|국회|민주당|국민의힘|국힘|개혁신당|김어준|이재명|윤석열|한동훈|이준석|정청래|장동혁|탄핵|대법원|조희대|여야|사고|사건|범죄|폭행|살해|속보|19금|노출|섹시|몸매")
 HAN = re.compile(r"[가-힣]")
+# 12/31 사건·사고 실검에는 영상을 안 붙임 (index.html SADRE 와 같게)
+SAD = re.compile(r"사망|숨져|숨진|숨졌|시신|실종|참사|희생|추모|별세|부고|장례|빈소|화재|추락|붕괴|대홍수|지진|산불|사고|사건|범죄|살해|살인|폭행|학대|마약|성범죄|성폭|체포|구속|재판|징역|혐의|불륜|유흥업소|폭로|투병")
 KST = timezone(timedelta(hours=9))
 NOW = datetime.now(KST)
 
@@ -423,6 +425,10 @@ def live_rel():
         if w.get("sec") not in ("연예", "스포츠", "IT", "생활") and (not top3 or w.get("sec") == "정치"):
             lr[kw] = {"at": today, "v": [], "skip": 1}
             continue
+        news0 = ((x.get("news") or [{}])[0]).get("t", "")
+        if SAD.search(" ".join([kw, w.get("topic") or "", w.get("why") or "", news0])):
+            lr[kw] = {"at": today, "v": [], "skip": 1}
+            continue
         q = kw
         try:
             r = get("search", part="snippet", q=q, type="video", regionCode="KR", relevanceLanguage="ko",
@@ -438,6 +444,10 @@ def live_rel():
         keys = [norm(k) for k in kw.split() if len(norm(k)) >= 2] or [norm(kw)]   # 'sll 결승'처럼 띄어 쓴 검색어는 낱말이 다 있으면 맞음
         good = [v for v in st.values() if v["ok"] and HAN.search(v["t"]) and not SH_BAN.search(v["t"])
                 and all(k in norm(v["t"]) for k in keys)]   # 제목에 검색어가 정말 있는 영상만
+        if w.get("sec") not in ("연예", "스포츠"):   # 12/31 검색어 한 낱말만 같으면 엉뚱한 영상이 붙음 → 이름의 다른 낱말도 있어야
+            more = [norm(t) for t in (w.get("topic") or "").split() if len(norm(t)) >= 2 and norm(t) not in norm(kw)]
+            if more:
+                good = [v for v in good if any(t in norm(v["t"]) for t in more)]
         good.sort(key=lambda v: (not is_tall(v), -v["n"]))   # 12/26 세로 먼저, 그 안에서 조회수 순
         lr[kw] = {"at": today, "v": [{k: v[k] for k in ("v", "t", "ch", "n", "s", "o") if k in v} for v in good[:3]]}
     LREL.write_text(json.dumps(lr, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

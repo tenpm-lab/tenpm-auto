@@ -72,6 +72,7 @@ button{font-family:inherit}
 /* 12/26 QA: 실검 제목이 잘려 안 읽히던 것 → 줄바꿈. 내리면 제보 버튼은 작은 동그라미(목록 안 가리게) */
 .ranks .kw{white-space:normal;word-break:keep-all;line-height:1.35}
 .fab.mini{font-size:0!important;gap:0;padding:11px;opacity:.9}
+@media(max-width:560px){.fab{font-size:0!important;gap:0!important;padding:11px!important;right:10px!important}}
 .daily{background:var(--ink);color:#fff;border-radius:22px;padding:20px 20px 18px;margin:0 0 16px;position:relative;overflow:hidden}
 .daily .dh{display:flex;align-items:baseline;gap:8px;margin:0 0 10px}
 .daily h2{font-family:var(--display);font-weight:400;font-size:22px;margin:0}
@@ -724,9 +725,12 @@ function openLive(i,dx){
   <div class="rv" id="lrv" hidden></div>
   <div class="rxw" id="rxw"><p class="rxq">이 실검 어때?</p><div class="rx" id="rx"></div></div>
   <div class="acts">${SURL(x.kw)?`<button class="b1 kk" onclick="shareLive()">친구한테 보내기</button><a class="b2" href="${SURL(x.kw)}">페이지로 보기</a>`:""}<button class="b2" onclick="closeS()">닫기</button></div>`);
-  loadRx(x.kw);loadLRel(x.kw);
+  if(SAD(x.kw))$("#rxw").hidden=true;else{loadRx(x.kw);loadLRel(x.kw)}
 }
 /* 12/10 커뮤니티 글은 긁지 않고(약관·명예훼손 위험), 바로가기도 뺌(사장님 "유입을 뺏기잖아") → 뚜둥 안 반응 투표 */
+/* 12/31 사건·사고·사망 실검에는 영상·반응 투표를 안 붙임 (실종 시신 기사에 홍수 발명 영상·"웃김"이 붙었음) */
+const SADRE=/사망|숨져|숨진|숨졌|시신|실종|참사|희생|추모|별세|부고|장례|빈소|화재|추락|붕괴|대홍수|지진|산불|사고|사건|범죄|살해|살인|폭행|학대|마약|성범죄|성폭|체포|구속|재판|징역|혐의|불륜|유흥업소|폭로|투병/;
+const SAD=kw=>{const w=W(kw),x=(LIVE&&LIVE.items||[]).find(i=>i.kw===kw)||((LIVE&&LIVE.day)||[]).find(i=>i.kw===kw)||{};return SADRE.test([kw,w.topic,w.why,((x.news||[])[0]||{}).t].join(" "))};
 const RX=[["😮","놀람"],["🤣","웃김"],["😡","화남"],["🤔","글쎄"]];
 function rxKey(kw){return "ddeum_rx_"+(LIVE.date||"")+"_"+kw}
 function drawRx(kw,c){const box=$("#rx");if(!box)return;/* 12/11 사장님 "반응 누르고 다른 기사 가면 내가 방금 누른 반응이 그대로 눌려있어" → 늦게 온 이전 실검의 답이 지금 창을 덮지 않게 */if(box.dataset.kw!==kw)return;let mine=null;try{mine=localStorage.getItem(rxKey(kw))}catch(e){}
@@ -862,14 +866,14 @@ async function loadLRel(kw){const box=$("#lrv");if(!box)return;box.dataset.kw=kw
 const VC=(v,title,sub,rk,on)=>`<button class="vc" ${on}><div class="th"><img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i>${rk?`<span class="rk">${rk}위</span>`:""}</div><b>${esc(title)}</b><small>${esc(sub)}</small></button>`;
 async function drawNow(){try{if(!LIVE||!LIVE.items)return;const lr=await getLRel();const BAD=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1;
   const cur=LIVE.items.filter(x=>!BAD(x.kw)&&W(x.kw).why).slice(0,10);if(cur.length<3)return;
-  $("#nwsc").innerHTML=cur.map(x=>{const k=LIVE.items.indexOf(x),pic=PIC(x,1),v=((lr[x.kw]||{}).v||[])[0];
+  $("#nwsc").innerHTML=cur.map(x=>{const k=LIVE.items.indexOf(x),pic=PIC(x,1),v=SAD(x.kw)?null:((lr[x.kw]||{}).v||[])[0];
     const img=pic?`<img src="${esc(pic)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:v?`<img src="${YIMG(v.v)}" alt="" loading="lazy" onerror="this.remove()"><i></i>`:"";
     const mv=x.mark==="new"?"NEW":x.mark==="up"&&x.d>0?`▲${x.d}`:"";
     return `<button class="vc" data-i="${k}"><div class="th"><span class="em">${(typeof SECI!=="undefined"&&SECI[x.sec])||"🔥"}</span>${img}<span class="rk">${k+1}위</span>${mv?`<span class="mv">${mv}</span>`:""}</div><b>${esc(W(x.kw).topic||x.kw)}</b><small>${esc(W(x.kw).why)}</small></button>`}).join("");
   $("#nww").textContent=SLOT(LIVE.updated)+" 기준 · 15분마다 바뀜";$("#nowc").hidden=false;
   $("#nwsc").querySelectorAll(".vc").forEach(b=>b.onclick=()=>openLive(+b.dataset.i))}catch(e){}}
 async function drawLVid(){try{if(!LIVE||!LIVE.items)return;const lr=await getLRel();const BAD=k=>W(k).by!=="AI"&&(W(k).ai||0)>=1;
-  const cs=[];LIVE.items.filter(x=>!BAD(x.kw)).slice(0,10).forEach((x,k)=>{const v=((lr[x.kw]||{}).v||[])[0];if(v)cs.push(VC(v,W(x.kw).topic||x.kw,v.t,k+1,`data-kw="${esc(x.kw)}"`))});
+  const cs=[];LIVE.items.filter(x=>!BAD(x.kw)).slice(0,10).forEach((x,k)=>{const v=SAD(x.kw)?null:((lr[x.kw]||{}).v||[])[0];if(v)cs.push(VC(v,W(x.kw).topic||x.kw,v.t,k+1,`data-kw="${esc(x.kw)}"`))});
   if(cs.length<2)return;$("#lvsc").innerHTML=cs.join("");$("#lvid").hidden=false;
   $("#lvsc").querySelectorAll(".vc").forEach(b=>b.onclick=()=>{const i=LIVE.items.findIndex(x=>x.kw===b.dataset.kw);if(i>=0)openLive(i)})}catch(e){}}
 async function drawDVid(){const box=$("#dvid");if(!box)return;box.hidden=true;return;/* 12/16 순위 쇼츠로 바꿈 → 위 영상 띠 안 씀 */const rel=await getRel();

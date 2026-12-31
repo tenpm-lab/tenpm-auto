@@ -263,7 +263,7 @@ PROMPT = """너는 한국 트렌드 사전 '뚜둥' 편집자야. 아래는 최�
 본문이 붙은 글은 밈·트렌드 해설 매체 글이라 뜻을 본문에서 확인할 수 있어.
 언론사 자리에 '유튜브·채널명'이 붙은 줄은 유튜브 인기 영상·쇼츠 제목이야(SNS 유행이 기사보다 먼저 보임). 여러 채널에서 같이 쓰는 낯선 말·챌린지 이름을 눈여겨봐. 뜻을 확실히 모르면 sure 를 false 로.
 여기서 '요즘 새로 뜬 말·밈·유행 먹거리·핫플·물건·볼거리'를 골라. 이미 있는 말 목록에 있는 건 빼.
-고르면 안 되는 것: 사람 이름, 회사·브랜드 이름만 있는 것, 일반 뉴스 사건·사고·정치, 오래된 일반 단어.
+고르면 안 되는 것: 기업·기관이 내놓은 트렌드 전망·보도자료 문구(예: 즐기는 영양), 평범한 낱말을 붙인 설명어(예: 아이스 디저트, 응원 소비), 브랜드 행사·캠페인 이름, 유명인이 한 번 한 말. 친구끼리 실제로 그 말 그대로 쓸 만한 것만. 사람 이름, 회사·브랜드 이름만 있는 것, 일반 뉴스 사건·사고·정치, 오래된 일반 단어.
 단, '사용자 제보' 줄에 있는 말은 꼭 살펴봐. 기사·영상에서 화제(밈·유행 영상)로 확인되면 사람 이름이어도 골라도 돼 — 이때 name 은 '이름 (무슨 영상·밈인지)' 꼴로, 사생활·개인정보는 쓰지 마. 제보 설명은 참고일 뿐이고 근거는 기사·영상 제목에서만.
 항목마다:
 - name: 기사 제목에 나온 그대로의 표기 (2~15자)
@@ -399,6 +399,11 @@ def yt_items():
     return out
 
 
+# 12/31 유행어가 아니라서 뺀 말 (다시 넣지 않음)
+BLOCK = {norm(x) for x in ["즐기는 영양", "BURN IT OFF, 2026", "아이스 디저트", "SNS 폭파"]}
+PRLINE = re.compile(r"(트렌드|키워드)[^가-힣A-Za-z]{0,3}(제시|전망|선정|공개)|2027년?.{0,8}트렌드")
+
+
 def main():
     d = json.loads(DATA.read_text(encoding="utf-8"))
     items = d["items"]
@@ -410,6 +415,9 @@ def main():
             base = re.sub(r"\s*\(.*?\)", "", nm).strip()   # 12/15 '우영우 (우 to the 영…)' 있는데 '우영우 인사법'이 또 들어옴 → 괄호 앞 이름도 기억
             if len(norm(base)) >= 3:
                 known[norm(base)] = it
+
+    for b in BLOCK:
+        known.setdefault(b, {"status": "blocked"})
 
     old0 = json.loads(CAND.read_text(encoding="utf-8")) if CAND.exists() else {}
     tdone = set(old0.get("tips_done") or []) | set(known)
@@ -488,9 +496,11 @@ def main():
         one, why, body = (str(c.get(k, "")).strip() for k in ("one", "why", "body"))
         titles = [a["t"] + " " + a.get("b", "") for a in refs]
         shape = c.get("sure") is True and one and why and body and len(one) <= 40 and nums_ok(one + why + body, titles)
-        good = (len(srcs) >= 2 or srcs & TRUST) and shape and len(added) < MAX_ADD
+        need = 3 if cat == "키워드" else 2   # 12/31 '키워드'는 보도자료 문구가 섞여 3곳 이상
+        pr = bool(refs) and all(PRLINE.search(a["t"]) for a in refs)
+        good = (len(srcs) >= need or (srcs & TRUST and cat != "키워드")) and shape and not pr and len(added) < MAX_ADD
         fresh = False
-        if not good and shape and refs and len(added) < MAX_ADD:
+        if not good and shape and refs and not pr and cat != "키워드" and len(added) < MAX_ADD:
             # 출처 1곳뿐이면 그 말로 직접 검색 → 다른 기사에도 나오거나, 출처 본문에 그 말이 들어 있으면(뜻 확인 가능) '막 뜬 말'로 넣음
             more = [a for a in verify(re.sub(r"\s*\(.*?\)", "", name).strip() or name) if a["u"] not in {r["u"] for r in refs} and norm(a["t"]) not in {norm(r["t"]) for r in refs}]
             in_body = any(nb in norm(a.get("b", "")) for a in refs if not a["s"].startswith("유튜브·"))  # 영상 설명은 확인으로 안 침
@@ -540,7 +550,7 @@ def main():
     checked = 0
     for c in list(old["items"]):
         nk = norm(c["name"])
-        if nk in known or len(added) >= MAX_ADD or checked >= 6 or not (c.get("sure") and c.get("one") and c.get("body")):
+        if nk in known or c.get("cat") in (None, "", "키워드") or len(added) >= MAX_ADD or checked >= 6 or not (c.get("sure") and c.get("one") and c.get("body")):
             continue
         checked += 1
         prev = {r["u"] for r in c.get("refs") or []}
