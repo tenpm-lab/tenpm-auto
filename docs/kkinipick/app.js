@@ -588,6 +588,7 @@ function show(p) {
 }
 const back = () => depth() ? history.back() : go('home', null, true);
 addEventListener('popstate', e => {
+  closeAsk();
   if (sp) { hideSpin(); if (e.state && DISH.length) show(e.state); return; }
   // 요리 모드에서 뒤로 가기를 누르면 요리 모드만 닫는다
   if (ck) { stopCook(); history.pushState(entry(depth() + 1, scrollY), ''); return; }
@@ -772,10 +773,20 @@ function render() {
   document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === cur.v));
   $('#buyn').textContent = S.buy.length || '';
 }
-function toast(t, undo, label = '되돌리기', more) {   // more = [버튼 이름, 할 일] 하나 더
+function toast(t, undo, label = '되돌리기') {
   const el = $('#toast'); el.textContent = t;
-  for (const [name, fn] of [undo && [label, undo], more].filter(Boolean).reverse()) { const b = document.createElement('button'); b.textContent = name; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); fn(); }; el.append(b); }
-  el.classList.toggle('act', !!undo); el.classList.toggle('ask', !!more); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), more ? 8000 : undo ? 4000 : 2600);
+  if (undo) { const b = document.createElement('button'); b.textContent = label; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); undo(); }; el.append(b); }
+  el.classList.toggle('act', !!undo); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), undo ? 4000 : 2600);
+}
+// 처음 보는 재료: 아래에서 올라오는 카드. 바깥·× 를 누르면 담지 않고 닫는다
+const closeAsk = () => document.getElementById('ask')?.remove();
+function askNew(names, put) {
+  closeAsk(); document.activeElement?.blur();   // 폰 키보드를 내려야 카드가 보인다
+  const d = document.createElement('dialog'); d.id = 'ask'; d.className = 'ask'; d.setAttribute('aria-labelledby', 'askt');
+  d.innerHTML = `<div class="askbox" tabindex="-1" autofocus><button class="askx" aria-label="닫기">×</button>${JUDGE}<h2 id="askt">처음 보는 재료예요!</h2><p class="askn">${esc(names)}</p><p class="askp">제보해 주시면 확인해서<br>새 재료로 올릴게요.</p><button class="cta" data-a="tell">제보하고 담기</button><button class="line">그냥 담기</button></div>`;
+  d.onclick = e => { const b = e.target.closest('button'); if (e.target !== d && !b) return; d.remove(); if (b && b.className !== 'askx') { put(); if (b.dataset.a) tellNew(names); } };
+  d.addEventListener('cancel', () => d.remove());
+  document.body.append(d); d.showModal();
 }
 
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
@@ -1155,7 +1166,7 @@ document.addEventListener('submit', e => {
   if (typo) toast(`‘${names}’ — 다시 입력해 주세요`);
   else {
     const put = () => { odd.forEach(x => addItem(x.n, x.q)); keep(); render(); };
-    toast(`‘${names}’은(는) 처음 보는 재료예요. 새 재료로 제보하시겠어요?`, put, '그냥 담기', ['제보하고 담기', () => { put(); tellNew(names); }]);
+    askNew(names, put);
   }
 });
 document.addEventListener('input', e => {
