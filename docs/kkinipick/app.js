@@ -97,6 +97,7 @@ function parseItems(text) {
     for (const t of part.trim().split(/\s+/).filter(Boolean)) {
       const m = /^(.*[가-힣])(\d+([./]\d+)?(모|개|알|팩|봉지|봉|kg|g|ml|mL|L|근|줄|단|포기|병|캔|장|마리|판|통))$/.exec(t);
       if (QTY.test(t) && list.length) list[list.length - 1].q += t;
+      else if (list.length && /^(\d+([./]\d+)?|반|한|두|세)$/.test(list[list.length - 1].q) && /^(모|개|알|팩|봉지|봉|kg|g|ml|mL|L|근|줄|단|포기|병|캔|장|마리|판|통)$/.test(t)) list[list.length - 1].q += t;   // '계란 한 판'처럼 띄어 쓴 단위(12/31 '계란 판'이 됨)
       else list.push(m ? { n: m[1], q: m[2] } : { n: t, q: '' });
     }
     if (!list.length) continue;
@@ -1000,7 +1001,10 @@ async function share(kind) {
   try {
     if (navigator.share) await navigator.share(url ? { text, url } : { text });
     else { await navigator.clipboard.writeText(url ? text + '\n' + url : text); toast('복사했어요. 붙여넣어 보내세요'); }
-  } catch (e) { if (e.name !== 'AbortError') toast('보내기를 할 수 없어요'); }
+  } catch (e) {
+    if (e.name === 'AbortError') return;   // 공유 목록이 안 열리면 글을 복사해 준다
+    try { await navigator.clipboard.writeText(url ? text + '\n' + url : text); toast('복사했어요. 붙여넣어 보내세요'); } catch (er) { toast('보내기를 할 수 없어요'); }
+  }
 }
 // 화면은 그대로 두고 다시 그리기
 const redraw = y => { render(); scrollTo(0, y); };
