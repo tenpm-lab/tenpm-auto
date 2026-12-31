@@ -375,7 +375,7 @@ const natMemo = {};
 const nation = n => natMemo[n] ??= (NATION.find(([, r]) => r.test(n.replace(/ /g, ''))) || ['한식'])[0];
 // 배달앱처럼 분류 하나 (12/29 사장님 "분류군이 지저분해보여… 배민 요기요 같은 느낌으로"). 요리마다 딱 한 칸
 const CATS = [['밥·죽', '🍚'], ['국·찌개', '🍲'], ['면', '🍜'], ['반찬', '🥢'], ['고기·치킨', '🍗'], ['해산물', '🐟'], ['분식', '🍢'], ['간식', '🍰'], ['중식', '🥟'], ['일식', '🍣'], ['양식', '🍝'], ['아시안', '🍛'], ['샐러드', '🥗']];
-const SNACK = /케이크|쿠키|머핀|마들렌|브라우니|스콘|푸딩|티라미수|빙수|화채|수정과|식혜|인절미|경단|호떡|붕어빵|계란빵|꽃빵|바나나빵|와플|맛탕|카스테라|약과|약밥|약식|양갱|화전|송편|꿀떡|도넛|꽈배기|마카롱|아이스크림|스무디|그래놀라|요거트볼|오트밀|치즈볼|치즈스틱|나초|연근칩|고구마(스틱|튀김|빵)|군고구마|찐감자|옥수수찜|^누룽지$|마늘빵|감자빵/;
+const SNACK = /머랭롤|버터떡|찹쌀떡|피자설기|케이크|쿠키|머핀|마들렌|브라우니|스콘|푸딩|티라미수|빙수|화채|수정과|식혜|인절미|경단|호떡|붕어빵|계란빵|꽃빵|바나나빵|와플|맛탕|카스테라|약과|약밥|약식|양갱|화전|송편|꿀떡|도넛|꽈배기|마카롱|아이스크림|스무디|그래놀라|요거트볼|오트밀|치즈볼|치즈스틱|나초|연근칩|고구마(스틱|튀김|빵)|군고구마|찐감자|옥수수찜|^누룽지$|마늘빵|감자빵/;
 const BUNSIK = /떡볶이|라볶이|떡꼬치|순대볶음|김밥|김말이|튀김$|어묵꼬치|^(군|물|왕|김치|튀김|새우)?만두$|핫도그|길거리토스트|주먹밥|쫄면|라면$|소떡/;
 const catMemo = {};
 const catOf = name => catMemo[name] ??= (n => {
@@ -652,6 +652,12 @@ const JUMP = '<nav class="segs jump" aria-label="바로가기"><button data-to="
 const importBox = () => `<div class="imp"><div class="imph"><div><h2>냉장고에<br>뭐 있어요?</h2><span class="sub">담으면 지금 만들 수 있는<br>요리를 알려 드려요</span></div>${ART_FRIDGE}</div><div class="itiles">${CAN_PHOTO ? importTile('data-photo', ART_SHOT, '영수증·캡처 담기', true) : ''}${importTile('data-tab="fridge"', ART_FOOD, '직접 고르기')}</div></div>`;
 
 const FOOT = `<p class="foot">영상·조회수는 유튜브 제공 · <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">유튜브 약관</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a><br>냉장고·저장·평가는 이 기기에만 저장돼요. <a href="r/">요리 전체 보기</a> · <a href="privacy/">개인정보 처리방침·문의</a>${SCAN_URL ? '<br>올린 사진은 Google AI가 읽어요. 이름·주소는 가려 주세요.' : ''}</p>`;
+// 'SNS 인기' 한 줄 (12/31 지인 요청). 유행이 바뀌면 이 목록과 recipe/menus.txt 맨 위를 같이 바꾼다. 사진이 있는 요리가 3개 안 되면 칸을 숨긴다
+const TREND = ['머랭롤','버터떡','과일찹쌀떡','피자설기','봄동비빔밥','두바이쫀득쿠키','요거트치즈케이크','마라탕','로제떡볶이','마라샹궈','그릭요거트볼'];
+function trendBox() {
+  const list = TREND.map(n => { const d = DISH.find(x => x.name === n || x.kinds.includes(n)), k = d && d.name !== n ? n : ''; return d && picked(k ? { name: k, kinds: [] } : d) ? { d, k } : null; }).filter(Boolean);
+  return list.length < 3 ? '' : `<div class="sec"><div class="sh"><h2>🔥 SNS 인기</h2></div><div class="trend">${list.map(f => `<button data-dish="${esc(f.d.name)}" data-k="${esc(f.k)}">${photo(view(f).name, picked(view(f)))}<span class="one-line">${esc(view(f).name)}</span></button>`).join('')}</div></div>`;
+}
 const V = {
   home() {
     if (TRY) return tryHome();
@@ -664,7 +670,7 @@ const V = {
       const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(dishRow).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
     } else if (!S.fridge.length) {
-      body = `${spinBanner()}<div class="sec">${importBox()}</div>
+      body = `${spinBanner()}${trendBox()}<div class="sec">${importBox()}</div>
       ${browse('많이 찾는 요리')}`;
     } else {
       const list = fits(), now = list.filter(f => !f.m.length), near = list.filter(f => f.m.length >= 1 && f.m.length <= 2);
@@ -672,7 +678,7 @@ const V = {
       const mine = myFridge(), shown = mine.slice(0, 14);
       body = `${JUMP}${spinBanner()}<div class="sec"><div class="box"><div class="sh mid"><h2>내 냉장고 <em>${S.fridge.length}</em></h2><button class="edit" data-tab="fridge">✎ 추가·수정</button></div><div class="chips">${shown.map(chipItem).join('')}${mine.length > shown.length ? `<button class="chip more" data-tab="fridge">+${mine.length - shown.length}개 더</button>` : ''}</div>${urgent().length ? `<p class="duenote">곧 기한: <b>${esc(urgent().slice(0, 3).map(f => `${f.n} ${dday(dleft(f))}`).join(', '))}</b>${urgent().length > 3 ? ' 외' : ''} · 이 재료를 쓰는 요리를 먼저 보여드려요</p>` : ''}</div></div>
       <div class="sec" id="h-now"><div class="sh"><h2>지금 바로 되는 요리</h2><span class="sub">${now.length}개</span></div>${kindChips(now, 'now')}${nowIn.slice(0, st.limit).map(dishRow).join('') || '<div class="empty">필수 재료가 다 맞는 요리는 아직 없어요. 아래 1~2개만 사면 되는 요리를 보세요.</div>'}${nowIn.length > st.limit ? '<button class="line" data-more>더 보기</button>' : ''}</div>
-      <div class="sec" id="h-near"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${browse('종류로 찾기')}`;
+      <div class="sec" id="h-near"><div class="sh"><h2>1~2개만 사면 되는 요리</h2><span class="sub">${near.length}개</span></div>${kindChips(near, 'soon')}${nearIn.slice(0, st.near).map(dishRow).join('') || '<div class="empty">없어요.</div>'}${nearIn.length > st.near ? '<button class="line" data-morenear>더 보기</button>' : ''}</div>${trendBox()}${browse('종류로 찾기')}`;
     }
     return `<div class="brand">${logo}${homeBtn()}</div><div class="pad hero"><div class="srch"><input id="q" value="${esc(st.q)}" placeholder="요리나 재료 검색 (예: 두부)" autocomplete="off" aria-label="요리 검색"></div></div><div id="body">${body}</div>${FOOT}`;
   },
