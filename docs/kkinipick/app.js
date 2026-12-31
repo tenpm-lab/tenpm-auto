@@ -841,7 +841,7 @@ function drawSpin(strip) {
   const f = sp.hit, state = sp.state, n = spinList().length;
   const order = sp.how === 'order';
   const top = `<div class="sh mid"><h2 class="serif">오늘의 판결</h2><button class="ib" data-shut aria-label="닫기">✕</button></div>`;
-  const hows = `<div class="hows${sp.how ? ' small' : ''}">${[['cook', '🍳', '해먹을래'], ['order', '🛵', '시켜먹을래']].map(([k, i, t]) => `<button class="${sp.how === k ? 'on' : ''}" data-how="${k}" aria-pressed="${sp.how === k}"><i aria-hidden="true">${i}</i>${t}</button>`).join('')}</div>`;
+  const hows = `<div class="hows${sp.how ? ' small' : ''}">${[['cook', '🍳', '요리할래'], ['order', '🛵', '시켜먹을래']].map(([k, i, t]) => `<button class="${sp.how === k ? 'on' : ''}" data-how="${k}" aria-pressed="${sp.how === k}"><i aria-hidden="true">${i}</i>${t}</button>`).join('')}</div>`;
   if (!sp.how) { $('#spin').innerHTML = `<div class="veil"><div class="sheet" role="dialog" aria-label="오늘의 판결">${top}<p class="sub" style="text-align:center;margin:4px 0 14px">먼저 정해 주세요</p>${hows}</div></div>`; return; }
   const stage = !n ? '<div class="reel"><span class="sub">조건에 맞는 요리가 없어요.<br>위에서 범위를 넓혀 보세요.</span></div>'
     : state === 'ready' ? `<button class="reel dicebtn" data-again>${JUDGE}<strong>눌러서 판결받기</strong><span class="sub">후보 ${n}개 중에 하나</span></button>`
