@@ -778,13 +778,13 @@ function toast(t, undo, label = '되돌리기') {
   if (undo) { const b = document.createElement('button'); b.textContent = label; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); undo(); }; el.append(b); }
   el.classList.toggle('act', !!undo); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), undo ? 4000 : 2600);
 }
-// 처음 보는 재료: 아래에서 올라오는 카드. 바깥·× 를 누르면 담지 않고 닫는다
+// 처음 보는 재료: 아래에서 올라오는 카드. 담기/안 담기를 고르고 제보는 따로 체크. 바깥을 누르면 안 담김
 const closeAsk = () => document.getElementById('ask')?.remove();
 function askNew(names, put) {
   closeAsk(); document.activeElement?.blur();   // 폰 키보드를 내려야 카드가 보인다
   const d = document.createElement('dialog'); d.id = 'ask'; d.className = 'ask'; d.setAttribute('aria-labelledby', 'askt');
-  d.innerHTML = `<div class="askbox" tabindex="-1" autofocus><button class="askx" aria-label="닫기">×</button>${JUDGE}<h2 id="askt">처음 보는 재료예요!</h2><p class="askn">${esc(names)}</p><p class="askp">제보해 주시면 확인해서<br>새 재료로 올릴게요.</p><button class="cta" data-a="tell">제보하고 담기</button><button class="line">그냥 담기</button></div>`;
-  d.onclick = e => { const b = e.target.closest('button'); if (e.target !== d && !b) return; d.remove(); if (b && b.className !== 'askx') { put(); if (b.dataset.a) tellNew(names); } };
+  d.innerHTML = `<div class="askbox" tabindex="-1" autofocus>${JUDGE}<h2 id="askt">처음 보는 재료예요!</h2><p class="askn">${esc(names)}</p><p class="askp">냉장고에 담을까요?</p><label class="askc"><input type="checkbox"><span><b>새 재료로 제보도 할게요</b><small>확인해서 재료 목록에 올릴게요</small></span></label><div class="askr"><button class="line" data-no>안 담기</button><button class="cta">담기</button></div></div>`;
+  d.onclick = e => { const b = e.target.closest('button'); if (e.target !== d && !b) return; const tell = d.querySelector('input').checked; d.remove(); if (b && !('no' in b.dataset)) { put(); if (tell) tellNew(names); } };
   d.addEventListener('cancel', () => d.remove());
   document.body.append(d); d.showModal();
 }
