@@ -765,7 +765,7 @@
 "kw": "2026 mbc 연기대상",
 "best": 1,
 "first": "12:47",
-"last": "13:31",
+"last": "13:46",
 "sec": "연예",
 "why": "지성 배우가 11년 만에 MBC 연기대상을 수상했대요.",
 "ev": "",
@@ -784,7 +784,7 @@
 "kw": "디에고 시메오네",
 "best": 1,
 "first": "13:02",
-"last": "13:31",
+"last": "13:46",
 "sec": "스포츠",
 "why": "아틀레티코 마드리드의 시메오네 감독이 축구 역사상 최고 대우 제안을 받았대요.",
 "ev": "",
@@ -803,7 +803,7 @@
 "kw": "한국대학신문",
 "best": 1,
 "first": "13:16",
-"last": "13:31",
+"last": "13:46",
 "sec": "사회",
 "why": "경북전문대와 구미대 등이 치과위생사 국가시험에서 100% 합격했대요.",
 "ev": "",
@@ -811,22 +811,53 @@
 "story": "경북전문대와 구미대, 경운대, 김천대 등의 치과위생학과가 제54회 치과위생사 국가시험에서 100% 합격했어요. 이번 시험의 전국 평균 합격률은 81.1%였어요. 전국에서 4,505명이 응시해 3,652명이 합격했어요.",
 "news": [
 {
-"t": "경복대 공연예술과, 경기 대학생 뮤지컬 페스티벌 ‘우수상’…남자 연기상도",
-"u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340486",
-"s": "인천일보",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9mPrDl3oBYgDgwWursCmPNCnUKheeG2MthJBDjbc3zRDiLlIAW1mNmiOWMyQ"
-},
-{
-"t": "동양대 연기예술학과, 경기 대학생 뮤지컬 페스티벌 `2관왕`",
-"u": "https://www.imaeil.com/page/view/2026122911190538476",
+"t": "경북전문대 치위생학과, 치과위생사 국가시험 100% 합격 `쾌거`",
+"u": "https://www.imaeil.com/page/view/2026123011014823074",
 "s": "매일신문",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjs6I4LAErPrHvjAmERxv_1-TlH3hiu1z1vbz1-fQjfKUl_sp-tr1Pf10WjDc"
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6IfSiL7ldvBSc8i5kim3viYt_wXpKJ3IEkJs2ZiI-mdFzSx5KMNP-vWwfe0k"
 },
 {
-"t": "경복대 공연예술과, 경기 대학생 뮤지컬 페스티벌 우수상…김서담 연기상",
-"u": "https://www.gukjenews.com/news/articleView.html?idxno=3797098",
-"s": "국제뉴스",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRO-C6OU633qANHCKlDZVHm7AlV_WmxzlvuZxndafyc2BsT2ZvKQVjzUq8OOKw"
+"t": "구미대 제54회 치과위생사 국가시험 100% 합격",
+"u": "https://www.veritas-a.com/news/articleView.html?idxno=645607",
+"s": "베리타스알파",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7ida9sAN96heTZVFu9rw-AlJs_W8iJwwu9FLt5kJvZsNETUDmH0ePMgR5WLg"
+},
+{
+"t": "경운대, 치과위생사 국가시험 100% 합격",
+"u": "https://www.newsis.com/view/NISX20261230_0003930235",
+"s": "뉴시스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRaQHpi7ouE0mpvUats4f2vaPwf13IVtQcnIeAd4q4TxubWs_vQpJLNpNRRJOA"
+}
+]
+},
+{
+"kw": "인천신항",
+"best": 1,
+"first": "13:46",
+"last": "13:46",
+"sec": "경제",
+"why": "주한인도대사가 인천항을 방문해 신규 항로 개설 등을 논의했대요.",
+"ev": "",
+"topic": "주한인도대사 인천신항 방문",
+"story": "주한인도대사가 인천항만공사를 방문해 신규 항로 개설 등 해운·물류 협력 방안을 논의했어요. 글로벌 공급망 다변화 속에서 인도와의 정기 컨테이너 항로 재개설을 모색하고 있대요. 앞으로 양국 간의 해상 물류망 확충이 본격화될지 주목돼요.",
+"news": [
+{
+"t": "주한인도대사, 인천항 방문…신규 항로 개설 등 협력 논의",
+"u": "https://www.yna.co.kr/view/AKR20261230063100065",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqpu2iHVtE5Cgf6PVw7sraEu1Hxy0ZelmHIxjXQOF4xtFHNg17JJkK8LYlm_0"
+},
+{
+"t": "주한인도대사 인천항 방문…한-인도 항로 개설 힘 모아",
+"u": "https://www.kyeonggi.com/article/20261230580364",
+"s": "경기일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH8dRks_1dGv3LZHfl34Z3u97iguqrs8rlUNfmZEybiF66U5BnIn-Y3oNLEAw"
+},
+{
+"t": "인도 물동량 늘어난 인천항… 정기 항로 재개설 모색",
+"u": "https://www.kyeongin.com/article/1778025",
+"s": "경인일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMF2bBpwHouqpBmnUgyGoS6wxy4YxnMdd7IXwKRZPWsTuhNDl9IDOlkN1aWXw"
 }
 ]
 },
@@ -1464,7 +1495,7 @@
 "kw": "최혜진",
 "best": 2,
 "first": "13:02",
-"last": "13:31",
+"last": "13:46",
 "sec": "스포츠",
 "why": "프로골퍼 최혜진이 팬클럽과 함께 보바스어린이재활센터에 1억원을 기부했대요.",
 "ev": "큰돈",
@@ -1488,6 +1519,31 @@
 "u": "https://www.sedaily.com/article/20132494",
 "s": "서울경제",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1Y4eXZBSb2sTi_0u8REPn43Db1wJ064sCYUvPw5Dl_cICJ3l3pUPrF5T0k6o"
+}
+]
+},
+{
+"kw": "대한민국 행정안전부 장관",
+"best": 2,
+"first": "13:46",
+"last": "13:46",
+"sec": "사회",
+"why": "공무원연금공단이 2026 대한민국 자원봉사대상 행정안전부 장관 표창을 수상했대요.",
+"ev": "",
+"topic": "공무원연금공단 행안부장관 표창",
+"story": "공무원연금공단이 2026 대한민국 자원봉사대상에서 행정안전부 장관 표창을 수상했어요. 자원봉사와 기부문화 확산에 기여한 기관을 발굴해 포상하는 제도예요. 임직원 봉사단의 꾸준한 활동이 이번 수상으로 이어졌대요.",
+"news": [
+{
+"t": "공무원연금공단, ‘2026 대한민국 자원봉사대상’ 행정안전부 장관 표창 수상",
+"u": "https://www.seoultopnews.kr/news/articleView.html?idxno=101146",
+"s": "톱뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqsfcoo9-DVALGXcSLx6sMLxpmgNE_x9vhMJP7tYjeTOttSxwFk5vK1JBJ9eQ"
+},
+{
+"t": "공무원연금공단, ‘대한민국 자원봉사대상’ 행안부장관 표창 수상",
+"u": "https://weekly.hankooki.com/news/articleView.html?idxno=7200969",
+"s": "주간한국",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8CQ3cMIiGQIeIuB7ALplLrrwc3b5vbN16Xab4HWVB2Z0etzdnA9EYxF6DTNA"
 }
 ]
 },
@@ -1832,7 +1888,7 @@
 "kw": "대한민국 해군",
 "best": 3,
 "first": "13:02",
-"last": "13:31",
+"last": "13:46",
 "sec": "사회",
 "why": "해병대가 첫 자체 함정을 확보하고 해군이 3600t급 호위함을 인도받았대요.",
 "ev": "",
@@ -1840,10 +1896,35 @@
 "story": "해병대가 창군 이래 처음으로 자체 운용 함정인 고속전투주정 청새치를 인도받았어요. 동시에 SK오션플랜트는 3600t급 최신예 호위함 전남함을 해군에 적기 인도했어요. 이번 인도로 군의 해상작전 전력이 한층 강화되었답니다.",
 "news": [
 {
-"t": "해군엔 3600t급 호위함·해병대엔 첫 전투주정…軍, 해상작전 전력 강화",
-"u": "https://www.asiatoday.co.kr/kn/view.php?key=20261230010011828",
-"s": "아시아투데이",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBb_upe0sqEwDG9_6okmqEMw8qT3SRaSQtOS84OLjzJTGmrk1twq9CKhSMO34"
+"t": "방사청, 최신예 3600t급 호위함 ‘전남함’ 해군 인도…장거리대잠어뢰 등 최신무기 탑재",
+"u": "https://www.munhwa.com/article/11642243",
+"s": "문화일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbMLvwSPTXOJV8OYD-LkjyIWjwsY1z-JRQ4I9lD5uB9IAP6MIRKCfWmwrfp5A"
+}
+]
+},
+{
+"kw": "여군",
+"best": 3,
+"first": "13:46",
+"last": "13:46",
+"sec": "사회",
+"why": "대한민국 육군 사상 처음으로 이지영 대령이 여군 특공연대장에 취임했대요.",
+"ev": "",
+"topic": "육군 사상 첫 여군 특공연대장",
+"story": "우리 군 창군 이래 처음으로 여군 사단장이 탄생했어요. 합동참모본부 작전본부장에도 사상 처음으로 해군 장성이 발탁됐대요. 육군 중심의 기존 관행을 깬 파격적인 후반기 장성 인사가 단행되었어요.",
+"news": [
+{
+"t": "국방부, 후반기 장성 인사 단행…합참 작전본부장에 첫 해군, 육군 첫 여군 사단장",
+"u": "https://www.donga.com/news/Politics/article/all/20261231/135297538/1",
+"s": "동아일보",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNdXJWlFIUdnxfj5-C2wmI2VsrrHYRdSYGtHN2YVc5idJYcNZYWZBpGt5PWcA"
+},
+{
+"t": "軍 첫 여군 사단장 탄생…합참 작전본부장도 해군 출신 최초",
+"u": "https://www.edaily.co.kr/News/Read?newsId=02125446645684096&mediaCodeNo=257",
+"s": "이데일리",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvtYt0tSdUpaMuzdo0ebZql_mSF0bd3-XgSZKM8WAbXAXQHx8OgyaX7yjpixs"
 }
 ]
 },
@@ -2017,6 +2098,37 @@
 ]
 },
 {
+"kw": "연방공개시장위원회",
+"best": 4,
+"first": "13:46",
+"last": "13:46",
+"sec": "경제",
+"why": "연준이 내년에도 금리를 인상하고 물가가 안 잡히면 빅스텝 가능성이 있대요.",
+"ev": "발표",
+"topic": "연준 내년 금리 인상 검토",
+"story": "미국 연준이 공개한 12월 회의록에서 내년에도 추가 금리 인상 필요성에 공감했어요. 물가가 잡히지 않을 경우 빅스텝 가능성까지 열어두었다고 해요. 이로 인해 뉴욕증시가 하락하는 등 시장의 경계감이 커지고 있어요.",
+"news": [
+{
+"t": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8752569",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS13_9k-cTQcRGgmq8Nni_Tr_166IH_LCFxsJPLPtWtuJZSD9lkRJCAzmAiikM"
+},
+{
+"t": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰 [Fed 워치]",
+"u": "https://www.hankyung.com/article/202612312374i",
+"s": "한국경제",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7XojekDN7Ae0xdCBhbURnFue2N7I9TLf3CjDFux2GcXc6IFgeVLGVeWg8RYA"
+},
+{
+"t": "뉴욕증시, FOMC 의사록 대기하며 상승 출발",
+"u": "https://www.yna.co.kr/view/AKR20261230183100009",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAQffAb0Jwl4fGqlx1bO4gnz0TSc4RxRH-dusT7LHoCGTQSlnSQ0UAQ_-g8yM"
+}
+]
+},
+{
 "kw": "노바크 조코비치",
 "best": 5,
 "first": "00:01",
@@ -2157,6 +2269,37 @@
 "u": "https://www.khan.co.kr/article/202612310839001",
 "s": "경향신문",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqrbPWfBQ1v0mdpCGpvad-hg5rbalKm_AHkqkgMhpL2Iu436mHMzT9wyNIUIE"
+}
+]
+},
+{
+"kw": "엘앤에프",
+"best": 5,
+"first": "13:46",
+"last": "13:46",
+"sec": "경제",
+"why": "엘앤에프가 800억 원을 투자해 인도네시아 전구체업체 지분 40%를 인수했대요.",
+"ev": "큰돈",
+"topic": "엘앤에프 인니 전구체사 인수",
+"story": "이차전지 소재기업 엘앤에프가 약 800억원을 투자해 인도네시아 전구체 업체 지분 40%를 인수했어요. 미국의 공급망 규제에 대비하고 원재료 공급망을 다변화하기 위해서예요. 새만금에 이어 인도네시아에서도 안정적인 조달 기반을 확보했대요.",
+"news": [
+{
+"t": "엘앤에프, 800억 투자로 인도네시아 전구체업체 지분 40% 인수",
+"u": "https://www.yna.co.kr/view/AKR20261230158400003",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQR8ERUD7RR5ePU9i_JmxSV_9Amt2OaUOYnNcR_FGIbScCU0ZEp-HTwX-AuqcM"
+},
+{
+"t": "엘앤에프, 인도네시아 전구체 법인 지분 인수…공급망 강화",
+"u": "https://www.sedaily.com/article/20132853",
+"s": "서울경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS-OUoJG_o472Ucs8T4ZrHLiehgkPMk11z1_IIGB09Wa8xgUM-PEsu59Asqrjo"
+},
+{
+"t": "엘앤에프, 인니 전구체사 797억 투자…美 규제 리스크 대비",
+"u": "https://v.daum.net/v/FgYPmVztSN",
+"s": "Daum",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQLFP4dE9JfCiHblWZ1fqUJDA4jKbynrnM68upPvdvht9TYcoRt-0cQ3621VY"
 }
 ]
 },
