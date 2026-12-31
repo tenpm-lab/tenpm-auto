@@ -691,7 +691,7 @@
   {
    "kw": "이찬원",
    "first": "01:31",
-   "last": "07:01",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -719,7 +719,7 @@
   {
    "kw": "주가",
    "first": "01:39",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -749,7 +749,7 @@
   {
    "kw": "멜론",
    "first": "01:39",
-   "last": "07:31",
+   "last": "07:46",
    "best": 2,
    "news": [
     {
@@ -777,7 +777,7 @@
   {
    "kw": "새해 첫날",
    "first": "02:01",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -835,7 +835,7 @@
   {
    "kw": "넥슨",
    "first": "05:16",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -865,7 +865,7 @@
   {
    "kw": "원자력 잠수함",
    "first": "07:28",
-   "last": "07:31",
+   "last": "07:46",
    "best": 1,
    "news": [
     {
@@ -925,8 +925,8 @@
   {
    "kw": "국가유공자",
    "first": "07:28",
-   "last": "07:31",
-   "best": 3,
+   "last": "07:46",
+   "best": 2,
    "news": [
     {
      "t": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
@@ -955,8 +955,8 @@
   {
    "kw": "장은실",
    "first": "07:28",
-   "last": "07:31",
-   "best": 4,
+   "last": "07:46",
+   "best": 3,
    "news": [
     {
      "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
@@ -18269,28 +18269,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
   },
-  "이찬원": {
-   "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
-   "topic": "미스터트롯4 마스터",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trot singer microphone"
-   },
-   "img": "https://www.chosun.com/resizer/v2/H2NKME7JLBH7TJRXVYB56PIYH4.jpg?auth=1d7f1a9485d93c929617049cb723287c1172f1de594a8cee6cb51a301360bbbf&width=1200&height=630&focal=1152,439",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-   "story": "가수 이찬원이 TV조선 미스터트롯4에 특별 마스터로 합류했어요. 이번 방송에서는 시리즈 최초로 세 명씩 팀을 이뤄 맞붙는 삼인전이 도입됐어요. 예측할 수 없는 경연 흐름 속에서 앞으로의 결과가 어떻게 나올지 주목돼요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
-  },
   "황정음": {
    "why": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요.",
    "topic": "황정음 리프팅 시술 부작용",
@@ -18364,36 +18342,118 @@
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
    "ft": 1
   },
-  "국가유공자": {
-   "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
-   "topic": "국가유공자 연말 지원",
+  "이데일리": {
+   "why": "제천시에서 80세 이상 어르신을 부양하는 중장년층에게 효도수당 60만 원을 준대요.",
+   "topic": "80세 이상 효도수당 지급",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "생활",
    "sec2": [
     "경제"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "donation volunteer work"
+    "q": "happy elderly parents"
    },
-   "img": "https://img.tf.co.kr/article/home/2026/12/27/202643911798336820.jpg",
-   "imgs": "더팩트",
-   "imgu": "https://news.tf.co.kr/read/national/2405763.htm",
-   "story": "속초시가 내년 1월 1일부터 국가유공자와 유가족에게 지급하는 보훈수당 3종을 월 5만 원씩 인상해요. 기업과 단체들도 격려품 전달과 봉사활동으로 국가유공자를 지원했어요.",
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003711700388841.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3421/3303154926_e82972b8bc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/91207f43-108a-4c54-8e89-ecbbcfa4a306/thumb/?format=json",
-    "by": "Brian Glanz",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88978189@N00/3303154926"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Angular_cheilitis1.jpg",
+    "s": "https://api.openverse.org/v1/images/0a23bfa2-3aa4-4950-bc01-d7c79eecc2bf/thumb/?format=json",
+    "by": "Matthew Ferguson 57",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=45719116"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzfz2z-ss3auvDVmhpnGniqTI1B99hylpnqJTEIi07kN-03VnDkIVQEIv5ig"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds",
+   "story": "2027년 1월 1일 오늘의 띠별 운세와 경제 및 정책 전망 기사들이 공개됐어요. 전문가들은 2027년 기준금리가 최소 3.5%까지 오를 것으로 예상했어요. 美 국채 금리와 AI 열풍 등에 대한 다양한 분석이 함께 전해졌어요."
+  },
+  "이찬원": {
+   "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
+   "topic": "미스터트롯4 마스터",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trot singer microphone"
+   },
+   "img": "https://www.chosun.com/resizer/v2/H2NKME7JLBH7TJRXVYB56PIYH4.jpg?auth=1d7f1a9485d93c929617049cb723287c1172f1de594a8cee6cb51a301360bbbf&width=1200&height=630&focal=1152,439",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+   "story": "가수 이찬원이 TV조선 미스터트롯4에 특별 마스터로 합류했어요. 이번 방송에서는 시리즈 최초로 세 명씩 팀을 이뤄 맞붙는 삼인전이 도입됐어요. 예측할 수 없는 경연 흐름 속에서 앞으로의 결과가 어떻게 나올지 주목돼요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
+  },
+  "멜론": {
+   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
+   "topic": "천강 김설현 종영 소감",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "김설현"
+   },
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
+   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "HDPICS",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
+  },
+  "새해 첫날": {
+   "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
+   "topic": "새해 첫날 최강 한파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "heavy snow winter cold"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107700001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231096700061",
+   "story": "새해 첫날 전국에 눈비가 내리고 최강 한파가 찾아왔어요. 서울 아침 최저기온이 영하 14도에서 영하 16도까지 떨어지는 등 매서운 추위가 기승을 부렸어요. 경기도는 연말연시 강설과 강추위에 대비해 재난안전대책본부 비상 1단계를 가동했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
+    "by": "Dominic's pics",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
   },
   "주가": {
    "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
@@ -18426,35 +18486,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
   },
-  "멜론": {
-   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
-   "topic": "천강 김설현 종영 소감",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김설현"
-   },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
-   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "HDPICS",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
-  },
   "넥슨": {
    "why": "대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었대요.",
    "topic": "넥슨 투톱 체제 시험대",
@@ -18485,6 +18516,37 @@
     "src": "https://www.flickr.com/photos/22714323@N06/3481319452"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
+  },
+  "국가유공자": {
+   "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
+   "topic": "국가유공자 연말 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "donation volunteer work"
+   },
+   "img": "https://img.tf.co.kr/article/home/2026/12/27/202643911798336820.jpg",
+   "imgs": "더팩트",
+   "imgu": "https://news.tf.co.kr/read/national/2405763.htm",
+   "story": "속초시가 내년 1월 1일부터 국가유공자와 유가족에게 지급하는 보훈수당 3종을 월 5만 원씩 인상해요. 기업과 단체들도 격려품 전달과 봉사활동으로 국가유공자를 지원했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3421/3303154926_e82972b8bc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/91207f43-108a-4c54-8e89-ecbbcfa4a306/thumb/?format=json",
+    "by": "Brian Glanz",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88978189@N00/3303154926"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzfz2z-ss3auvDVmhpnGniqTI1B99hylpnqJTEIi07kN-03VnDkIVQEIv5ig"
   },
   "장은실": {
    "why": "드레스 속에 숨겨진 반전 근육을 드러냈대요.",
@@ -18545,68 +18607,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
-  },
-  "이데일리": {
-   "why": "제천시에서 80세 이상 어르신을 부양하는 중장년층에게 효도수당 60만 원을 준대요.",
-   "topic": "80세 이상 효도수당 지급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "happy elderly parents"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003711700388841.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Angular_cheilitis1.jpg",
-    "s": "https://api.openverse.org/v1/images/0a23bfa2-3aa4-4950-bc01-d7c79eecc2bf/thumb/?format=json",
-    "by": "Matthew Ferguson 57",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=45719116"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds",
-   "story": "2027년 1월 1일 오늘의 띠별 운세와 경제 및 정책 전망 기사들이 공개됐어요. 전문가들은 2027년 기준금리가 최소 3.5%까지 오를 것으로 예상했어요. 美 국채 금리와 AI 열풍 등에 대한 다양한 분석이 함께 전해졌어요."
-  },
-  "새해 첫날": {
-   "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
-   "topic": "새해 첫날 최강 한파",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "heavy snow winter cold"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107700001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231096700061",
-   "story": "새해 첫날 전국에 눈비가 내리고 최강 한파가 찾아왔어요. 서울 아침 최저기온이 영하 14도에서 영하 16도까지 떨어지는 등 매서운 추위가 기승을 부렸어요. 경기도는 연말연시 강설과 강추위에 대비해 재난안전대책본부 비상 1단계를 가동했어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
-    "by": "Dominic's pics",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
   }
  },
  "recent": [
@@ -19030,32 +19030,6 @@
    ],
    "at": "2026-12-29 20:32",
    "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "전라남도",
-   "news": [
-    {
-     "t": "함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정",
-     "u": "https://sports.donga.com/region/article/all/20261228/135276659/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzB5CkbcNbLRW43z1cuVW57sctslHxRC1HZW_TU4PyoGfg9QLx42l0QBsdt38"
-    },
-    {
-     "t": "화순군보건소, 보건사업 평가 6관왕…특별교부세 5천만 원 확보",
-     "u": "https://www.asiae.co.kr/realtime/sokbo_viewNew.htm?idxno=2026122816574470163",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTviM_0UAaASekhM2pDAE-EkkDbM52boLCgjHw0m-d7QQb-S4IwP74pwxzY1wI"
-    },
-    {
-     "t": "영광군보건소, 보건의료 우수…기관 표창 5개 수상",
-     "u": "https://www.newsis.com/view/NISX20261222_0003918856",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcST9cIgr7biL7U8ONCO8Re0PO8JXPfeImZ9MdZWvdCyVpF6Tbmblo4u8Q0AtOY"
-    }
-   ],
-   "at": "2026-12-29 07:31",
-   "sec": "사회",
    "sec2": []
   },
   {
@@ -22290,7 +22264,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MRZjbaM_cH2Q2jNTF1puKBFNHuAnAgTRiIx5ZTe__jEWshT8nHyGfTWgVDg"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -26596,7 +26570,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29702,7 +29676,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "at": "2027-01-01 07:01",
+   "at": "2027-01-01 07:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29728,7 +29702,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29756,7 +29730,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "연예",
    "sec2": []
   },
@@ -29782,7 +29756,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3jRd4C3zpr3F3tVkuSFZ_sLD76aCuRjWLhuIsqjHNk3BIKuwFw0HmrJYCDDc"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29836,7 +29810,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29864,13 +29838,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
     }
    ],
-   "at": "2027-01-01 07:31",
+   "at": "2027-01-01 07:46",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-01 07:31",
+ "updated": "2027-01-01 07:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29878,7 +29852,7 @@
  "items": [
   {
    "kw": "원자력 잠수함",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
@@ -29907,36 +29881,6 @@
    ]
   },
   {
-   "kw": "이데일리",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "[오늘의 운세/1월 1일]",
-     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
-    },
-    {
-     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
-    },
-    {
-     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "국가유공자",
    "traffic": "500+",
    "news": [
@@ -29959,8 +29903,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29989,8 +29933,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
    "sec2": []
   },
@@ -30017,8 +29961,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30047,8 +29991,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3jRd4C3zpr3F3tVkuSFZ_sLD76aCuRjWLhuIsqjHNk3BIKuwFw0HmrJYCDDc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -30077,8 +30021,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -30107,10 +30051,68 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "이찬원",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
+    },
+    {
+     "t": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+     "u": "https://www.etoday.co.kr/news/view/2667350",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
+    },
+    {
+     "t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+     "u": "https://www.mk.co.kr/news/entertain/12247555",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
+    }
+   ],
+   "mark": "up",
+   "d": 2,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "이데일리",
+   "traffic": "",
+   "news": [
+    {
+     "t": "[오늘의 운세/1월 1일]",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
+    },
+    {
+     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
+    }
+   ],
+   "mark": "down",
+   "d": -7,
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "디스패치",
@@ -30135,36 +30137,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "이찬원",
-   "traffic": "",
-   "news": [
-    {
-     "t": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
-    },
-    {
-     "t": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-     "u": "https://www.etoday.co.kr/news/view/2667350",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
-    },
-    {
-     "t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-     "u": "https://www.mk.co.kr/news/entertain/12247555",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   }
