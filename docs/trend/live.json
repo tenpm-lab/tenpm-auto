@@ -467,7 +467,7 @@
   {
    "kw": "디스패치",
    "first": "01:17",
-   "last": "04:16",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -495,7 +495,7 @@
   {
    "kw": "이도현",
    "first": "01:17",
-   "last": "04:16",
+   "last": "04:31",
    "best": 2,
    "news": [
     {
@@ -523,7 +523,7 @@
   {
    "kw": "황정음",
    "first": "01:17",
-   "last": "04:16",
+   "last": "04:31",
    "best": 3,
    "news": [
     {
@@ -691,7 +691,7 @@
   {
    "kw": "이찬원",
    "first": "01:31",
-   "last": "04:16",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -719,7 +719,7 @@
   {
    "kw": "주가",
    "first": "01:39",
-   "last": "04:16",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -749,7 +749,7 @@
   {
    "kw": "멜론",
    "first": "01:39",
-   "last": "04:16",
+   "last": "04:31",
    "best": 2,
    "news": [
     {
@@ -777,7 +777,7 @@
   {
    "kw": "새해 첫날",
    "first": "02:01",
-   "last": "04:16",
+   "last": "04:31",
    "best": 1,
    "news": [
     {
@@ -787,16 +787,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
     },
     {
-     "t": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
-     "u": "https://www.kyeonggi.com/article/20261231580245",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNr9awQmh1RMlo3K_4tPaUsSMymWQ7MmWD7eHzK7jnisMtUmz07n7_bmdnU"
+     "t": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "u": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKLH3rF6hI-axog4UY7nkk7v2puWqriwvoXpGSC3nb8D4WuDKfM6DS2SInMo"
     },
     {
-     "t": "[날씨] 내일 서울 체감 '영하 23도'‥서해안·제주 많은 눈",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004568_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvAT0jt9rYBKfsdHAElx1wkJ8E2JALIz-9TaTaodW9C0uk2Lei_B9EjbyHuJU"
+     "t": "“제야의 종 보러 가려는데 눈까지?”…최대 5㎝ 눈 예보에 서울시 비상근무 돌입",
+     "u": "https://www.sedaily.com/article/20132962",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Cm5ile4AAZQqRflh2-ZIa5nvVxC87JAtNR3_Gje2rg86YsjCWNvEccL9wPg"
     }
    ],
    "sec": "생활",
@@ -807,7 +807,7 @@
   {
    "kw": "오늘",
    "first": "02:16",
-   "last": "04:16",
+   "last": "04:31",
    "best": 6,
    "news": [
     {
@@ -18243,6 +18243,35 @@
     "src": "https://www.flickr.com/photos/35034347371@N01/393464812"
    }
   },
+  "오늘": {
+   "why": "1월 1일 금요일을 맞아 오늘의 띠별 및 별자리 운세가 공개되었대요.",
+   "topic": "오늘 띠별 별자리 운세",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "horoscope zodiac signs"
+   },
+   "img": "https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&width=1200&height=630&focal=620,320",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+   "story": "1월 1일 금요일을 맞아 띠별 및 별자리 운세가 공개되었대요. CDMO 규제지원법도 오늘부터 시행돼요. 부산은 큰 추위가 없고 아침 최저 5도를 기록했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4008/4647978359_2215c6597b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/390d1ac6-cdc1-4bc1-a367-85fc7d2c5ea8/thumb/?format=json",
+    "by": "Vegan Feast Catering",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/25128194@N02/4647978359"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
+  },
   "디스패치": {
    "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
    "topic": "디스패치 신년 열애설",
@@ -18264,35 +18293,6 @@
    "st": 0,
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
    "ft": 1
-  },
-  "멜론": {
-   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
-   "topic": "천강 김설현 종영 소감",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김설현"
-   },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
-   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "HDPICS",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
   },
   "주가": {
    "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
@@ -18325,6 +18325,57 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
   },
+  "이도현": {
+   "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
+   "topic": "이도현 영화 남벌 출연",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Lee Do-hyun"
+   },
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1229/202612291048505961_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+   "story": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요. 조선 초기를 배경으로 9인의 활약을 그린 무협 액션물이에요. 정현준과 고우진 등도 함께 출연해요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
+   "ft": 1
+  },
+  "황정음": {
+   "why": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요.",
+   "topic": "황정음 리프팅 시술 부작용",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cosmetic surgery"
+   },
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/31/rcv.NEWSIS.NEWSIS.20261231.NISI20240327_0020281745_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20133108",
+   "story": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요. 두 아들을 키우며 체중이 50.8kg까지 빠졌다고 전했어요. 내년 안방 복귀를 선언하며 연기로 승부하겠다고 다짐했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4081/4831614624_ce306886be_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9255cfd0-b1bf-4651-88a9-e2d6c21bc401/thumb/?format=json",
+    "by": "semihundido",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/20961302@N00/4831614624"
+   }
+  },
   "새해 첫날": {
    "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
    "topic": "새해 첫날 최강 한파",
@@ -18356,9 +18407,9 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
   },
-  "황정음": {
-   "why": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요.",
-   "topic": "황정음 리프팅 시술 부작용",
+  "멜론": {
+   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
+   "topic": "천강 김설현 종영 소감",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18366,24 +18417,24 @@
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "cosmetic surgery"
+    "t": "person",
+    "q": "김설현"
    },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/31/rcv.NEWSIS.NEWSIS.20261231.NISI20240327_0020281745_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20133108",
-   "story": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요. 두 아들을 키우며 체중이 50.8kg까지 빠졌다고 전했어요. 내년 안방 복귀를 선언하며 연기로 승부하겠다고 다짐했어요.",
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
+   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/4081/4831614624_ce306886be_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9255cfd0-b1bf-4651-88a9-e2d6c21bc401/thumb/?format=json",
-    "by": "semihundido",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/20961302@N00/4831614624"
-   }
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "HDPICS",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
   },
   "이찬원": {
    "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
@@ -18406,57 +18457,6 @@
    "st": 0,
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
-  },
-  "이도현": {
-   "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
-   "topic": "이도현 영화 남벌 출연",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "Lee Do-hyun"
-   },
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1229/202612291048505961_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-   "story": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요. 조선 초기를 배경으로 9인의 활약을 그린 무협 액션물이에요. 정현준과 고우진 등도 함께 출연해요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
-   "ft": 1
-  },
-  "오늘": {
-   "why": "1월 1일 금요일을 맞아 오늘의 띠별 및 별자리 운세가 공개되었대요.",
-   "topic": "오늘 띠별 별자리 운세",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "horoscope zodiac signs"
-   },
-   "img": "https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&width=1200&height=630&focal=620,320",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-   "story": "1월 1일 금요일을 맞아 띠별 및 별자리 운세가 공개되었대요. CDMO 규제지원법도 오늘부터 시행돼요. 부산은 큰 추위가 없고 아침 최저 5도를 기록했어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4008/4647978359_2215c6597b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/390d1ac6-cdc1-4bc1-a367-85fc7d2c5ea8/thumb/?format=json",
-    "by": "Vegan Feast Catering",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/25128194@N02/4647978359"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
   }
  },
  "recent": [
@@ -29642,7 +29642,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29668,7 +29668,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29694,7 +29694,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29850,7 +29850,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29876,7 +29876,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29904,7 +29904,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29918,19 +29918,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
     },
     {
-     "t": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
-     "u": "https://www.kyeonggi.com/article/20261231580245",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNr9awQmh1RMlo3K_4tPaUsSMymWQ7MmWD7eHzK7jnisMtUmz07n7_bmdnU"
+     "t": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "u": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKLH3rF6hI-axog4UY7nkk7v2puWqriwvoXpGSC3nb8D4WuDKfM6DS2SInMo"
     },
     {
-     "t": "[날씨] 내일 서울 체감 '영하 23도'‥서해안·제주 많은 눈",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004568_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvAT0jt9rYBKfsdHAElx1wkJ8E2JALIz-9TaTaodW9C0uk2Lei_B9EjbyHuJU"
+     "t": "“제야의 종 보러 가려는데 눈까지?”…최대 5㎝ 눈 예보에 서울시 비상근무 돌입",
+     "u": "https://www.sedaily.com/article/20132962",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Cm5ile4AAZQqRflh2-ZIa5nvVxC87JAtNR3_Gje2rg86YsjCWNvEccL9wPg"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29958,13 +29958,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
     }
    ],
-   "at": "2027-01-01 04:16",
+   "at": "2027-01-01 04:31",
    "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-01 04:16",
+ "updated": "2027-01-01 04:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -29981,16 +29981,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
     },
     {
-     "t": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
-     "u": "https://www.kyeonggi.com/article/20261231580245",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNr9awQmh1RMlo3K_4tPaUsSMymWQ7MmWD7eHzK7jnisMtUmz07n7_bmdnU"
+     "t": "새해 첫날 서울 '영하 14도' 예보…취약계층 보호 등 한파 대응",
+     "u": "https://www.yna.co.kr/view/AKR20261231088700004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtKLH3rF6hI-axog4UY7nkk7v2puWqriwvoXpGSC3nb8D4WuDKfM6DS2SInMo"
     },
     {
-     "t": "[날씨] 내일 서울 체감 '영하 23도'‥서해안·제주 많은 눈",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004568_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvAT0jt9rYBKfsdHAElx1wkJ8E2JALIz-9TaTaodW9C0uk2Lei_B9EjbyHuJU"
+     "t": "“제야의 종 보러 가려는데 눈까지?”…최대 5㎝ 눈 예보에 서울시 비상근무 돌입",
+     "u": "https://www.sedaily.com/article/20132962",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Cm5ile4AAZQqRflh2-ZIa5nvVxC87JAtNR3_Gje2rg86YsjCWNvEccL9wPg"
     }
    ],
    "mark": "same",
