@@ -8,6 +8,16 @@ ROOT = pathlib.Path(__file__).parent.parent / "docs" / "kkinipick"
 SITE = "https://bappansa.com"
 MIN = 3  # 비교할 레시피가 3개 이상인 요리만 (내용이 얇은 페이지는 안 만듦)
 
+# 재료로 찾는 페이지("두부로 뭐 해먹지"): 레시피 10개 중 6개 이상이 그 재료를 넣는 요리를 모음
+ING = {a: re.escape(a) for a in "계란 두부 순두부 감자 고구마 김치 무 당근 오이 양배추 애호박 가지 토마토 콩나물 숙주 부추 깻잎 표고버섯 오징어 새우 참치 스팸 베이컨 식빵 우유 밥".split()}
+ING.update({"돼지고기": r"(돼지고기|삼겹살|대패삼겹살?|목살|앞다리살|뒷다리살)( ?.*)?", "소고기": r"(소고기|쇠고기|차돌박이|우삼겹|양지|소불고기)( (?!다시다).*)?",
+            "닭고기": r"닭|닭고기|닭다리살?|닭가슴살|닭안심|닭봉|닭날개"})
+ING_MIN = 4  # 요리가 4개 이상인 재료만
+
+def ro(w): # 두부로 / 계란으로 / 쌀로
+    j = (ord(w[-1]) - 0xAC00) % 28
+    return "로" if j in (0, 8) else "으로"
+
 def load(n, d):
     try: return json.load(open(ROOT / n, encoding="utf-8"))
     except Exception: return d
@@ -93,6 +103,15 @@ def build():
                 cnt[k[0]] += 1
                 name[k[0]] = k[1]
         mains[d["m"]] = [(name[k], c) for k, c in cnt.most_common()]
+    views = {d["m"]: sum(sorted((r["v"] for r in d["r"]), reverse=True)[:3]) for d in dishes}
+    by_ing, of_dish = {}, collections.defaultdict(list)
+    for a, pat in ING.items():
+        hit = [d for d in dishes if sum(any(re.fullmatch(pat, c) for c in r["ing"]) for r in d["r"]) / len(d["r"]) >= .6]
+        if len(hit) < ING_MIN: continue
+        by_ing[a] = sorted(hit, key=lambda d: -views[d["m"]])
+        for d in hit: of_dish[d["m"]].append(a)
+    ing_url = lambda a: f"/r/{quote(a)}-%EC%9A%94%EB%A6%AC.html"
+    ing_links = lambda names: '<div class="all">' + "".join(f'<a href="{ing_url(a)}">{e(a)} 요리</a>' for a in names) + "</div>"
     for d in dishes:
         m, n = d["m"], len(d["r"])
         rs = sorted(d["r"], key=lambda r: (-r.get("on", 1), -r["v"]))
@@ -116,9 +135,27 @@ def build():
         mine = {a for a, _ in base}
         near = sorted((x["m"] for x in dishes if x["m"] != m), key=lambda x: -len(mine & {a for a, c in mains[x][:8]}))[:8]
         h.append('<h2>비슷한 재료로 되는 요리</h2><div class="all">' + "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in near) + "</div>")
+        if of_dish[m]:
+            h.append("<h2>재료로 찾기</h2>" + ing_links(of_dish[m]))
         h.append(FOOT)
         (out / f"{slug(m)}.html").write_text("".join(h), encoding="utf-8")
     names = sorted(d["m"] for d in dishes)
+    for a, lst in by_ing.items():
+        if f"{a}-요리" in {slug(x) for x in names}: raise SystemExit(f"재료 페이지와 요리 페이지 주소가 겹침: {a}")
+        url = f"{SITE}/r/{quote(a)}-{quote('요리')}.html"
+        top = max(lst[0]["r"], key=lambda r: r["v"])
+        h = [HEAD.format(title=e(f"{a}{ro(a)} 뭐 해먹지? {a} 요리 {len(lst)}가지 | 밥판사"),
+                         desc=e(f"{a}{ro(a)} 만드는 요리: {', '.join(d['m'] for d in lst[:6])}. 요리마다 유튜브 레시피의 재료를 비교해요."),
+                         url=url, img=f"https://i.ytimg.com/vi/{top['id']}/hqdefault.jpg"),
+             f'<h1>{e(a)}{ro(a)} 뭐 해먹지?<br>{e(a)} 요리 {len(lst)}가지</h1><p class="sub">많이 본 순서예요. 요리를 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p>',
+             '<a class="go" href="/">냉장고에 있는 재료 다 넣고 골라 보기</a><h2>요리</h2>']
+        for d in lst:
+            m, n = d["m"], len(d["r"])
+            best = max(d["r"], key=lambda r: (r.get("on", 1), r["v"]))
+            with_ = [x for x, c in mains[m] if c / n >= .6 and not re.fullmatch(ING[a], x) and x not in ("물", "소금", "후추", "설탕", "깨", "식용유")][:4]
+            h.append(f'<a class="v" href="/r/{quote(slug(m))}.html"><img src="https://i.ytimg.com/vi/{quote(best["id"])}/mqdefault.jpg" alt="" loading="lazy"><span><b>{e(m)}</b><small>레시피 {n}개{" · 같이 넣는 것: " + e(", ".join(with_)) if with_ else ""}</small></span></a>')
+        h.append("<h2>다른 재료</h2>" + ing_links([x for x in by_ing if x != a]) + FOOT)
+        (out / f"{a}-요리.html").write_text("".join(h), encoding="utf-8")
     # 묶이거나 얇아져 없어진 옛 주소는 묶음 쪽으로 넘김(검색에 이미 올라간 주소가 '없는 페이지'가 되지 않게)
     have, groups = set(names), grouped(rows)
     for d in rows:
@@ -128,12 +165,12 @@ def build():
         to = f"/r/{quote(slug(best))}.html" if best in have else "/r/"
         (out / f"{slug(d['m'])}.html").write_text(f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>{e(d["m"])} | 밥판사</title><link rel="canonical" href="{SITE}{to}"><meta http-equiv="refresh" content="0; url={to}"><a href="{to}">{e(best)} 레시피 보기</a>', encoding="utf-8")
     h = [HEAD.format(title=f"요리 {len(names)}개 레시피 비교 | 밥판사", desc="요리별 유튜브 레시피의 재료를 비교해 보세요.", url=SITE + "/r/", img=SITE + "/og.jpg"),
-         f'<h1>요리 {len(names)}개</h1><p class="sub">이름을 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p><div class="all">',
+         f'<h1>요리 {len(names)}개</h1><h2>재료로 찾기</h2>{ing_links(by_ing)}<h2>전체 요리</h2><p class="sub">이름을 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p><div class="all">',
          "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in names), "</div>", FOOT]
     (out / "index.html").write_text("".join(h), encoding="utf-8")
-    locs = [SITE + "/", SITE + "/privacy/", SITE + "/r/"] + [f"{SITE}/r/{quote(slug(x))}.html" for x in names]
+    locs = [SITE + "/", SITE + "/privacy/", SITE + "/r/"] + [f"{SITE}/r/{quote(slug(x))}.html" for x in names] + [f"{SITE}/r/{quote(a)}-{quote('요리')}.html" for a in by_ing]
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in locs) + "</urlset>\n", encoding="utf-8")
-    print("요리별 페이지", len(names))
+    print("요리별 페이지", len(names), "· 재료 페이지", len(by_ing), {a: len(v) for a, v in by_ing.items()})
 
 if __name__ == "__main__":
     build()
