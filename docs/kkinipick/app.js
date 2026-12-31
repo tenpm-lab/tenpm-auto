@@ -41,6 +41,7 @@ const SYN = [
   [/^(올리브유|올리브오일|엑스트라버진올리브유)$/, '올리브유'],
   [/^(돼지고기)?(앞다리살|앞다리|전지)$/, '돼지고기 앞다리살'],
   [/^(돼지고기)?삼겹살$/, '삼겹살'],
+  [/^(생)?대패삼겹(살)?$/, '대패삼겹살'],   // '대패삼겹'과 따로 잡혀 '2개 필요'로 보이던 것(12/31)
   [/^(청양고추|청고추|풋고추|홍고추|고추)$/, m => m]
 ];
 function canon(n) {
@@ -594,7 +595,8 @@ const V = {
     const q = st.q.replace(/\s/g, '');
     let body;
     if (q) {
-      const hits = searchRows(st.q), ings = ingQuery(st.q), shown = new Set(hits.map(f => view(f).name));
+      // '삼겹살 요리', '김치찌개 레시피'처럼 붙이는 말은 빼고 찾는다
+      const word = st.q.trim().replace(/\s+(요리|레시피|만드는\s?법|만들기)$/, ''), hits = searchRows(word), ings = ingQuery(word), shown = new Set(hits.map(f => view(f).name));
       const uses = ings.length ? ingRows(ings, shown) : [];
       const rs = hits.length || uses.length ? [] : Object.values(byId).filter(r => (r.title + r.ch).replace(/\s/g, '').includes(q)).slice(0, 20);
       body = `<div class="sec">${hits.slice(0, 30).map(dishRow).join('')}${rs.map(r => recRow(r, true)).join('')}${uses.length ? `<div class="sh" style="margin-top:14px"><h2>'${esc(ings.join(' + '))}' 들어가는 요리</h2><span class="sub">${uses.length}개</span></div>${uses.map(dishRow).join('')}` : ''}${hits.length || rs.length || uses.length ? '' : `<div class="empty">'${esc(st.q.trim())}' 레시피는 아직 못 모았어요.</div><a class="line" style="margin-top:10px" href="https://www.youtube.com/results?search_query=${encodeURIComponent(st.q.trim() + ' 레시피')}" target="_blank" rel="noopener">유튜브에서 찾아보기</a><button class="line" style="margin-top:8px" data-spin>다른 메뉴 골라 줘</button>`}</div>`;
@@ -620,7 +622,7 @@ const V = {
     <div class="sec" style="padding-top:22px"><div class="sh"><h2>자주 쓰는 재료</h2></div><div class="tabs">${ORDER.map(g => `<button class="tab${st.group === g ? ' on' : ''}" data-group="${g}">${g}</button>`).join('')}</div>
     <div class="chips">${common.map(n => `<button class="chip" data-pick="${esc(n)}">+ ${esc(n)}</button>`).join('') || '<span class="sub">이 묶음은 다 담았어요.</span>'}</div>
     <label class="check"><input type="checkbox" id="basic" ${S.basic ? 'checked' : ''}>밥·기본 양념(소금·간장·마늘 등)은 있다고 치기</label>
-    </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home">${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
+    </div>${S.fridge.length ? `<div class="stick"><button class="cta" data-tab="home" data-res>${S.fridge.length}개로 되는 요리 보기</button></div>` : ''}`;
   },
   buy() {
     return `${logo}<div class="pad" style="padding-top:12px"><h1>장보기 목록</h1><p class="sub" style="margin:4px 0 14px">산 것은 동그라미를 누르면 냉장고로 옮겨져요.</p><form class="srch" style="margin:0 0 14px" data-addbuy><input id="buyi" list="vocab" placeholder="살 것 적기 (예: 우유)" autocomplete="off" aria-label="살 것 적기" enterkeyhint="done"><button class="btn">담기</button></form><datalist id="vocab">${VOCAB.slice(0, 400).sort(ko).map(n => `<option value="${esc(n)}">`).join('')}</datalist>${S.buy.some(n => CP[n]) ? '<p class="sub" style="margin:-6px 0 12px;font-size:12px">쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>' : ''}${S.buy.length ? `<div class="box" style="padding:0">${[...S.buy].sort(ko).map(n => `<div class="ing"><button class="ck" data-bought="${esc(n)}" aria-label="${esc(n)} 샀어요"></button><span class="grow">${esc(n)}${needText(n) ? `<small class="nq">${esc(needText(n))}</small>` : ''}</span><a href="${esc(CP[n] || 'https://www.coupang.com/np/search?q=' + encodeURIComponent(n))}" target="_blank" rel="noopener sponsored nofollow" style="font-size:13px">쿠팡에서 찾기</a><button class="ib" data-unbuy="${esc(n)}" aria-label="${esc(n)} 빼기">×</button></div>`).join('')}</div><button class="line" data-share="b" style="margin-top:12px">${SHARE}공유하기</button>` : '<div class="empty">위에 직접 적거나, 레시피에서 부족한 재료를 담으면 여기 모여요.<br><button class="line" data-tab="home" style="margin-top:12px">요리 고르러 가기</button></div>'}</div>`;
@@ -866,7 +868,7 @@ const mmss = s => `${String(Math.floor(s / 60)).padStart(2,'0')}:${String(s % 60
 async function startCook(id) {
   if (byId[id].steps[0] === '') { await loadSteps(); if (byId[id].steps[0] === '') return toast('순서를 불러오지 못했어요. 다시 눌러 주세요'); }
   ck = { r: byId[id], i: 0, left: 0, end: 0, lock: null };
-  const v = $('#app .player iframe'); if (v) v.src = v.src;   // 보던 영상은 멈춘다(소리가 요리 모드 뒤에서 나지 않게)
+  const v = $('#app .player iframe'); if (v) v.replaceWith(v.cloneNode());   // 보던 영상은 멈춘다. src 를 다시 넣으면 방문 기록이 쌓여 뒤로 가기가 한 번 헛돈다
   setStep(0);
   try { ck.lock = await navigator.wakeLock.request('screen'); } catch (e) {}
 }
@@ -1027,7 +1029,7 @@ document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   const d = t.dataset;
   if (d.jump) $('#j-' + d.jump)?.scrollIntoView({ behavior: 'smooth' });
-  else if (d.tab) { st.q = ''; st.exp = false; go(d.tab); }
+  else if (d.tab) { st.q = ''; st.exp = false; go(d.tab); if ('res' in d) $('#h-now')?.scrollIntoView(); }   // '요리 보기'는 결과 있는 곳까지 내려 준다
   else if ('exp' in d) { st.exp = !st.exp; redraw(scrollY); }
   else if (d.go) go(d.go);
   else if ('back' in d) back();
