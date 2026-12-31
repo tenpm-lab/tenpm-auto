@@ -1,11 +1,10 @@
-# 뚜둥 방문자 (12/31 23:01 기준)
+# 뚜둥 방문자 (01/01 00:03 기준)
 
-- 오늘 14명 · 어제 29명
-- 최근 7일 119명 (그 전 7일 129명)
+- 오늘 0명 · 어제 14명
+- 최근 7일 114명 (그 전 7일 94명)
 
 ## 날짜별
 
-- 2026-12-18 40
 - 2026-12-19 5
 - 2026-12-20 26
 - 2026-12-21 33
@@ -19,10 +18,11 @@
 - 2026-12-29 11
 - 2026-12-30 29
 - 2026-12-31 14
+- 2027-01-01 0
 
 ## 많이 본 페이지 (7일)
 
-- 57 · / 뚜둥 — 실검이 돌아왔다
+- 54 · / 뚜둥 — 실검이 돌아왔다
 - 6 · shorts-cat/유행어·밈 쇼츠 분류 유행어·밈
 - 5 · shorts-cat/키워드 쇼츠 분류 키워드
 - 5 · shorts-5 쇼츠 5장
@@ -44,11 +44,9 @@
 
 ## 들어온 곳 (7일)
 
-- 104 · (바로 들어옴)
+- 101 · (바로 들어옴)
 - 3 · bappansa.com
 - 1 · Google
-- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/siseongbi.html
-- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/dupe.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/fauxzempic.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/jecheolcore.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/text-hip.html
