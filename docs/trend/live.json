@@ -3450,7 +3450,7 @@
   {
    "kw": "차승원",
    "first": "16:31",
-   "last": "17:31",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3508,7 +3508,7 @@
   {
    "kw": "캐디",
    "first": "16:46",
-   "last": "17:31",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3538,7 +3538,7 @@
   {
    "kw": "일몰법",
    "first": "16:46",
-   "last": "17:31",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -3596,7 +3596,7 @@
   {
    "kw": "장례",
    "first": "17:01",
-   "last": "17:31",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3626,7 +3626,7 @@
   {
    "kw": "서동주",
    "first": "17:01",
-   "last": "17:31",
+   "last": "17:46",
    "best": 2,
    "news": [
     {
@@ -3656,7 +3656,7 @@
   {
    "kw": "홍백가합전",
    "first": "17:16",
-   "last": "17:31",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3684,7 +3684,7 @@
   {
    "kw": "김민혁",
    "first": "17:16",
-   "last": "17:22",
+   "last": "17:46",
    "best": 8,
    "news": [
     {
@@ -3712,7 +3712,7 @@
   {
    "kw": "항공기",
    "first": "17:31",
-   "last": "17:31",
+   "last": "17:46",
    "best": 1,
    "news": [
     {
@@ -3738,38 +3738,33 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "초과근무",
+   "first": "17:46",
+   "last": "17:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+     "u": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc"
+    },
+    {
+     "t": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
+     "u": "https://news.jkn.co.kr/post/1199853",
+     "s": "재경일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdhXdhFN72ZG394MlZ9Yur7csIfAYKS8GAKGJuK3Qe2Ec8wQjUReC2xQOrnI"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "why": {
-  "스피드": {
-   "why": "여자농구 KB가 BNK를 잡고 다시 공동 선두가 되었대요.",
-   "topic": "여자농구 KB BNK 승리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game match"
-   },
-   "img": "https://basketkorea.com/news/data/20261223/p1065614207751591_523_thum.jpg",
-   "imgs": "바스켓코리아",
-   "imgu": "https://m.basketkorea.com/news/newsview.php?ncode=1065614207751591",
-   "story": "청주 KB가 부산 BNK를 꺾고 여자프로농구 공동 선두로 올라섰어요. 박지수는 32점을 넣으며 활약했어요. 유튜버 아이쇼스피드는 BTS를 만나 지민을 향해 영감이라고 말했어요.",
-   "sd": "2026-12-26",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
-    "by": "Marianne O'Leary",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSttRZox6WgsmI4V6BzPD6N1NFCd5-aaz5WkPLUXLIE99Hf5bthozLRdosBPQk"
-  },
   "미미미누": {
    "why": "미미미누가 티처스3 재수전쟁 11회에 출연했대요.",
    "topic": "미미미누 티처스3 출연",
@@ -21077,34 +21072,65 @@
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgrrr2IKtGeNivpmRdepJaUPBZQTWBOWxrkN7M3OJydNxd_bKls8OIT9lGIO8"
   },
-  "김민혁": {
-   "why": "프로야구 kt 위즈가 창단 멤버인 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했대요.",
-   "topic": "kt 김민혁 20억 FA 잔류",
+  "공공기관": {
+   "why": "대통령의 공공기관 이전 관련 발언을 두고 야권의 비판이 이어졌대요.",
+   "topic": "공공기관 이전 발언 논란",
    "tag": "",
    "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
+   "ev": "",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "baseball player batting"
+    "q": "government building"
    },
-   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231102851007_02_i_P4.jpg",
+   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/04/13/PYH2026041317750005300_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231102851007",
-   "story": "프로야구 kt 위즈가 창단 멤버인 외야수 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했어요. 이번 계약으로 KBO 리그 FA 계약 총액이 사상 최초로 1,000억 원을 돌파했대요.",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229110100001",
+   "story": "국토교통부가 공공기관 140곳의 지방 이전 지역을 고시했어요. 한국은행 등 6개 기관 노조는 광화문에서 집회를 열고 지방 이전을 반대했어요. 대통령의 관련 발언을 두고 야권의 비판도 이어졌대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuwe2PpNDvAI1A3SmkJmySpZXgLZvTVmjeTcZ-dnvvmA4PGmlzas71q83EoCE",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8459/8014301850_ac68b72452_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b48213c3-b991-464a-8466-72ff6ecd2adf/thumb/?format=json",
+    "by": "Takashi(aes256)",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/46151146@N04/8014301850"
+   }
+  },
+  "장군 인사": {
+   "why": "합참 작전본부장에 첫 해군이 배출되고 첫 여성 사단장이 탄생했대요.",
+   "topic": "군 장성 127명 진급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military general uniform"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/yenae02_20261231_110519_66bf9407.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
+   "story": "국방부가 2026년 후반기 장성급 장교 인사를 단행했어요. 창군 이래 처음으로 합동참모본부 작전본부장에 해군 장성이 임명되었고 첫 여성 사단장도 탄생했어요. 또한 해병대 1사단 작전통제가 53년 만에 육군에서 해병대로 이관돼요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
+    "u": "https://live.staticflickr.com/4032/4499375043_071867dec4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b6659152-bc68-4dab-8bed-6438258a4ab2/thumb/?format=json",
+    "by": "US Army Africa",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+    "src": "https://www.flickr.com/photos/36281822@N08/4499375043"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTslpVjz64v8yKWYdB_NMUrb_y1iwPRVILsTPkq5U0UMgy9ezzXiprF5yGV0Po"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-iajp-Uz6aDWqvbsbsCF-8g4H-5NAAYR4-K2_sDtYusY0Qd5Lj03LjVU62XU"
   },
   "캐디": {
    "why": "골프장 캐디피를 현금뿐만 아니라 카드로도 낼 수 있게 손본대요.",
@@ -21166,35 +21192,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT68uc_ACm3-bR1v0JWJZJoKh7G_1b6AQWvNd59x5vrMymcYvUOqvaHzgE_eHY"
   },
-  "공공기관": {
-   "why": "대통령의 공공기관 이전 관련 발언을 두고 야권의 비판이 이어졌대요.",
-   "topic": "공공기관 이전 발언 논란",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "government building"
-   },
-   "img": "https://img3.yna.co.kr/photo/yna/YH/2026/04/13/PYH2026041317750005300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229110100001",
-   "story": "국토교통부가 공공기관 140곳의 지방 이전 지역을 고시했어요. 한국은행 등 6개 기관 노조는 광화문에서 집회를 열고 지방 이전을 반대했어요. 대통령의 관련 발언을 두고 야권의 비판도 이어졌대요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuwe2PpNDvAI1A3SmkJmySpZXgLZvTVmjeTcZ-dnvvmA4PGmlzas71q83EoCE",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8459/8014301850_ac68b72452_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b48213c3-b991-464a-8466-72ff6ecd2adf/thumb/?format=json",
-    "by": "Takashi(aes256)",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/46151146@N04/8014301850"
-   }
-  },
   "차승원": {
    "why": "새해에도 연기와 예능 광고까지 꽉 잡고 열일을 예고했대요.",
    "topic": "차승원 석길여로 인생캐 경신",
@@ -21223,66 +21220,6 @@
     "src": "https://commons.wikimedia.org/wiki/File:Cha_Seung-won_on_September_24,_2012.jpg"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYIDUqrcCYVApa0ovlZz-peexymfq4kBzU4UWJAGlSMh0bkDkEXM8qMAQgquI"
-  },
-  "장군 인사": {
-   "why": "합참 작전본부장에 첫 해군이 배출되고 첫 여성 사단장이 탄생했대요.",
-   "topic": "군 장성 127명 진급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military general uniform"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/yenae02_20261231_110519_66bf9407.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
-   "story": "국방부가 2026년 후반기 장성급 장교 인사를 단행했어요. 창군 이래 처음으로 합동참모본부 작전본부장에 해군 장성이 임명되었고 첫 여성 사단장도 탄생했어요. 또한 해병대 1사단 작전통제가 53년 만에 육군에서 해병대로 이관돼요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4032/4499375043_071867dec4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b6659152-bc68-4dab-8bed-6438258a4ab2/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4499375043"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-iajp-Uz6aDWqvbsbsCF-8g4H-5NAAYR4-K2_sDtYusY0Qd5Lj03LjVU62XU"
-  },
-  "홍백가합전": {
-   "why": "일본 홍백가합전 남성팀에 정통 엔카 가수가 한 명도 없어서 장르 쇠락의 방증이 되고 있어요.",
-   "topic": "일본 홍백가합전 엔카 실종",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "music festival stage"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229128400073_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229128400073",
-   "story": "일본 홍백가합전 남성팀에 정통 엔카 가수가 단 한 명도 없어서 장르가 쇠락하고 있다는 방증으로 화제예요. 서민들의 애환을 달랬던 엔카가 대중의 관심에서 멀어졌대요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/Boston_Calling_Music_Festival_stage_in_2014.jpg",
-    "s": "https://api.openverse.org/v1/images/f00a279e-4aef-4630-b663-3031c976c359/thumb/?format=json",
-    "by": "Kenneth C. Zirkel",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=120296123"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtptalY-4o_R-L4d3p4IgSKGtHCfEEYy-y4bmhFbHUOhIBPMpWBO6opkDDg2E"
   },
   "항공기": {
    "why": "제주항공이 국내 LCC 최초로 김포공항에 격납고를 임차해 정비 역량을 강화했대요.",
@@ -21315,37 +21252,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReCRUHmSgyi3UcLQairuWftAMS_bYPQRfDvJyKCDrmUWokyxtcA5FL1vtIDGg"
   },
-  "장례": {
-   "why": "사망자가 늘어도 장례식장 경영환경은 제각각이고 유족들은 영수증에 한숨을 쉰대요.",
-   "topic": "상조 장례업계 경고음",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "funeral service industry"
-   },
-   "img": "https://www.chosun.com/resizer/v2/2ZWI35XKWFE65JC4YZ6X62J6CA.jpg?auth=f9a34979f9f0f050711c552abcb1dc4157677eb7276396a8772715d3a7e129c6&width=1200&height=630&focal=1623,761",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
-   "story": "빈소를 차리지 않는 무빈소 장례와 별도의 추모식 서비스가 증가하고 있어요. 속초의료원 장례식장은 금강새마을금고와 협약을 맺고 장례를 지원하기로 했어요. 고이장례연구소는 올해 매출 100억을 돌파했다고 해요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/4518427421_5d2f868342_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5df6e6cf-15fb-4510-be54-4e149c72c74c/thumb/?format=json",
-    "by": "Steve Devol",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/21393146@N07/4518427421"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY"
-  },
   "서동주": {
    "why": "비트코인으로 3배 수익을 냈으나 미국 부동산에 투자했다가 대폭락을 맞았대요.",
    "topic": "서동주 비트코인 투자 실패",
@@ -21376,6 +21282,126 @@
     "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3jihRlEWV7twa4NbCMliedz_2wYJFp24a4IvvfkP3Gvk7QZq91A5D0bVN70g"
+  },
+  "김민혁": {
+   "why": "프로야구 kt 위즈가 창단 멤버인 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했대요.",
+   "topic": "kt 김민혁 20억 FA 잔류",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231102851007_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231102851007",
+   "story": "프로야구 kt 위즈가 창단 멤버인 외야수 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했어요. 이번 계약으로 KBO 리그 FA 계약 총액이 사상 최초로 1,000억 원을 돌파했대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTslpVjz64v8yKWYdB_NMUrb_y1iwPRVILsTPkq5U0UMgy9ezzXiprF5yGV0Po"
+  },
+  "초과근무": {
+   "why": "초과근무 1일 4시간 상한이 폐지되고 인증 시간이 완화됐대요.",
+   "topic": "공무원 초과근무 상한 개편",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "government office desk"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123015402031950_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+   "story": "공무원 초과근무 1일 4시간 상한이 폐지되고 월 57시간은 유지되기로 했대요. 정부가 초과근무 인증 시간을 1시간에서 2시간으로 완화하는 방안을 추진해요. 현장의 불편이 이어지자 운영 방식을 개선하기로 한 것이에요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7022/6837944243_3f416f0d05_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ef3103d6-d490-47ac-a811-8db656a85e02/thumb/?format=json",
+    "by": "Orange County Archives",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/30346812@N07/6837944243"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc"
+  },
+  "홍백가합전": {
+   "why": "일본 홍백가합전 남성팀에 정통 엔카 가수가 한 명도 없어서 장르 쇠락의 방증이 되고 있어요.",
+   "topic": "일본 홍백가합전 엔카 실종",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "music festival stage"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229128400073_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229128400073",
+   "story": "일본 홍백가합전 남성팀에 정통 엔카 가수가 단 한 명도 없어서 장르가 쇠락하고 있다는 방증으로 화제예요. 서민들의 애환을 달랬던 엔카가 대중의 관심에서 멀어졌대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/Boston_Calling_Music_Festival_stage_in_2014.jpg",
+    "s": "https://api.openverse.org/v1/images/f00a279e-4aef-4630-b663-3031c976c359/thumb/?format=json",
+    "by": "Kenneth C. Zirkel",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=120296123"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtptalY-4o_R-L4d3p4IgSKGtHCfEEYy-y4bmhFbHUOhIBPMpWBO6opkDDg2E"
+  },
+  "장례": {
+   "why": "사망자가 늘어도 장례식장 경영환경은 제각각이고 유족들은 영수증에 한숨을 쉰대요.",
+   "topic": "상조 장례업계 경고음",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral service industry"
+   },
+   "img": "https://www.chosun.com/resizer/v2/2ZWI35XKWFE65JC4YZ6X62J6CA.jpg?auth=f9a34979f9f0f050711c552abcb1dc4157677eb7276396a8772715d3a7e129c6&width=1200&height=630&focal=1623,761",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
+   "story": "빈소를 차리지 않는 무빈소 장례와 별도의 추모식 서비스가 증가하고 있어요. 속초의료원 장례식장은 금강새마을금고와 협약을 맺고 장례를 지원하기로 했어요. 고이장례연구소는 올해 매출 100억을 돌파했다고 해요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/4518427421_5d2f868342_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5df6e6cf-15fb-4510-be54-4e149c72c74c/thumb/?format=json",
+    "by": "Steve Devol",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/21393146@N07/4518427421"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY"
   }
  },
  "recent": [
@@ -21804,60 +21830,6 @@
    ]
   },
   {
-   "kw": "걸스데이",
-   "news": [
-    {
-     "t": "걸스데이·'미스트롯' 출신…여성 밴드 한강시스터즈 데뷔",
-     "u": "https://www.yna.co.kr/view/AKR20261228083700005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYbh5ptWAeZt8aLwfdNBj4I915GA5nNEEgFVEemm3m1jKp1u5HQkgh2EVprcg"
-    },
-    {
-     "t": "걸스데이 출신 혜리·미스트롯 두리 뭉쳤다…한강시스터즈, 내달 21일 출격",
-     "u": "https://www.chosun.com/entertainments/music/2026/12/28/MQZWIZTDMMZWENJZGVQWKYLDGE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrE3nLfH3c0wXGBmkFm96mVcj9-9NlY8AUsTd8m3K-LkZ9mhP1TTWV6cZWdZE"
-    },
-    {
-     "t": "걸그룹→트로트→밴드…‘한강시스터즈’로 다시 데뷔한다",
-     "u": "https://sports.donga.com/ent/article/all/20261228/135274559/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtClTh5RW6-T0if96sWdbTtoZdx8AZZmlA4X-Hs1SGg0DP__Pi0jfWlLHFIgo"
-    }
-   ],
-   "at": "2026-12-28 17:31",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "유재환",
-   "news": [
-    {
-     "t": "'작곡비 사기·강제추행 벌금' 유재환, 또 박명수·유재석·윤도현 이름 팔았다…또 작곡 의뢰인 모집 논란 [Oh!쎈 이슈]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGvcudRkwDn_7uHh7D2-0urK_vdvE9XTzbGPLPDiGK_TFfjJNi2CeGaUQ0o1o"
-    },
-    {
-     "t": "“모두 환불하겠다”던 유재환, 또 ‘작곡비 0원’ 내걸고 의뢰인 모집",
-     "u": "https://www.creditnews.kr/news/articleView.html?idxno=34278",
-     "s": "한국신용신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoxUZ_Fs_4UYaqyZzM87TCHZJumVMJDflCh7Y09cO9MH7kTe-0e-9KRK_ENXI"
-    },
-    {
-     "t": "유재환 무료 작곡 의뢰인 모집…피해 보상 명목 비용 청구",
-     "u": "https://news.jkn.co.kr/post/1203590",
-     "s": "재경일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJtJgtFRoUPFcvKXB2g5ToYDKltfzaOI7t5gGy2FKfOiEC6k0YwrYj4mNPElw"
-    }
-   ],
-   "at": "2026-12-28 17:31",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ]
-  },
-  {
    "kw": "미국 쿠바",
    "news": [
     {
@@ -21914,32 +21886,6 @@
    ]
   },
   {
-   "kw": "31기 옥순",
-   "news": [
-    {
-     "t": "31기 옥순, 영호와 거짓 결별 폭로 \"아파트 해달라고\"",
-     "u": "https://www.newsis.com/view/NISX20261228_0003926109",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnS6Va6ymziObzQlMG0nAWIIgofD2ek30SswVkqyYqMCHsBmKDjV5b9XACe8"
-    },
-    {
-     "t": "“날 이용한 거구나” 31기 옥순, 영호 새 열애 소식에 직격",
-     "u": "https://www.sportsseoul.com/news/read/1659167",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJn_Yc7pJuKSGJIkn8m7_pwaPkYnVdgIHQK7ssxX_8kigldVV-a_iHbO-4mEk"
-    },
-    {
-     "t": "‘취집’ 비난받던 31기 옥순, 영호 저격…“데이트 비용도 내가, 울산 아파트 해오라고 해”",
-     "u": "https://sports.khan.co.kr/article/202612281522003",
-     "s": "스포츠경향",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXjVUriNg3bqXcg9xbTPuC5yVwhAXvDGqCllSJcd4riAnMFACbmAKfxvsYWfU"
-    }
-   ],
-   "at": "2026-12-28 17:31",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "sk그룹",
    "news": [
     {
@@ -21992,34 +21938,6 @@
    "at": "2026-12-28 19:01",
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "트럼프 쿠바",
-   "news": [
-    {
-     "t": "[속보]트럼프 “쿠바 공습, 완전히 성공적”",
-     "u": "https://www.khan.co.kr/article/202612281615001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqsjvgajheyJBriBK1mQQgJ3hdup0WPIDJbdUsIbQDmF36TFXX3hjMRUCQPW0"
-    },
-    {
-     "t": "美국방장관 \"쿠바 공습에 F-35 투입‥보복 시 압도적 무력 대응\"",
-     "u": "https://imnews.imbc.com/news/2026/world/article/10003658_36925.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrbYr8Zg4cmRGHXWHblC1ZnG05g5F1uRMA_A-nroG20wClb-bijFk_ZpdJluI"
-    },
-    {
-     "t": "[속보] 美언론 \"미군, 오전 2시 공습 시작… 창고 4동 타격\"",
-     "u": "https://www.chosun.com/international/us/2026/12/28/VMRD62X2HZGZ5KT5KWOAPD34XY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPYzda9Kfcd2c7zVojk4LMqSPvjt_u35BY0csHJHMu5y3-anEahRf8x_-7mPI"
-    }
-   ],
-   "at": "2026-12-28 17:31",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
   },
   {
    "kw": "권력 분립",
@@ -31943,7 +31861,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAzWdCC2tTudI_wBnjtRPF_5AS126prucD4XN42rfygAm_Lj9f_6hqLAFoyAE"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "연예",
    "sec2": []
   },
@@ -31997,7 +31915,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -32025,7 +31943,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiGivSLKc1LECVi4qrknqXnIxTq175uEtX9cXtkwXgojhwYRUhMAAggYUO_U4"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "정치",
    "sec2": []
   },
@@ -32079,7 +31997,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Yd2lrDUFIDt3HZMh09B2CisyHyJsrVcgW2V6LeWQgzw_sNflNuxrKiII_6k"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -32107,7 +32025,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ50jqZAM1nI1ZRF7-xBGwgr_znp_iwLENMw-68hsWDmQ7qg05DGXcl7h8OeRI"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "경제",
    "sec2": [
     "연예"
@@ -32135,7 +32053,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gYBMQgM6dpdTEj-J9_-nFM0typBUbV9nlMtVNeNwcsNGjXyKIFuNjLcd_NI"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "연예",
    "sec2": []
   },
@@ -32161,7 +32079,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQazBTB3lBeop1UfWSuXDGltHMQo6uYQWzHjoBlXdMVDfja8rkz_MjfKwXA_qo"
     }
    ],
-   "at": "2026-12-31 17:22",
+   "at": "2026-12-31 17:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -32187,10 +32105,32 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCyj0zATBzD98-os1-FeCMfO7hv-dwGgrgumpMDR1vntFTap7msb00lD8hyGw"
     }
    ],
-   "at": "2026-12-31 17:31",
+   "at": "2026-12-31 17:46",
    "sec": "경제",
    "sec2": [
     "사회"
+   ]
+  },
+  {
+   "kw": "초과근무",
+   "news": [
+    {
+     "t": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+     "u": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc"
+    },
+    {
+     "t": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
+     "u": "https://news.jkn.co.kr/post/1199853",
+     "s": "재경일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdhXdhFN72ZG394MlZ9Yur7csIfAYKS8GAKGJuK3Qe2Ec8wQjUReC2xQOrnI"
+    }
+   ],
+   "at": "2026-12-31 17:46",
+   "sec": "사회",
+   "sec2": [
+    "정치"
    ]
   }
  ],
@@ -32198,12 +32138,36 @@
   "a1f345f98": "삼전 닉스",
   "c92ac215e": "2026 mbc 연기대상"
  },
- "updated": "2026-12-31 17:31",
+ "updated": "2026-12-31 17:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "초과근무",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+     "u": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc"
+    },
+    {
+     "t": "초과근무 1일 4시간 상한 폐지…월 57시간은 유지",
+     "u": "https://news.jkn.co.kr/post/1199853",
+     "s": "재경일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdhXdhFN72ZG394MlZ9Yur7csIfAYKS8GAKGJuK3Qe2Ec8wQjUReC2xQOrnI"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "항공기",
    "traffic": "200+",
@@ -32227,8 +32191,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCyj0zATBzD98-os1-FeCMfO7hv-dwGgrgumpMDR1vntFTap7msb00lD8hyGw"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -32264,7 +32228,7 @@
   },
   {
    "kw": "장례",
-   "traffic": "5000+",
+   "traffic": "10000+",
    "news": [
     {
      "t": "빈소 없이 90분간 고인 추모... 새롭게 등장한 ‘작은 장례식’",
@@ -32382,7 +32346,7 @@
   },
   {
    "kw": "차승원",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "'차티시에'부터 '석길여'까지…연기·예능·광고 꽉 잡은 차승원, 2027년도 쉼 없다",
@@ -32409,38 +32373,36 @@
    "sec2": []
   },
   {
-   "kw": "장군 인사",
-   "traffic": "1000+",
+   "kw": "김민혁",
+   "traffic": "200+",
    "news": [
     {
-     "t": "합참 작전본부장에 첫 해군 곽광섭‥첫 여성 사단장 탄생",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
+     "t": "프로야구 FA 총액 1천억원 돌파…kt 김민혁 20억원에 잔류(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261231102851007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTslpVjz64v8yKWYdB_NMUrb_y1iwPRVILsTPkq5U0UMgy9ezzXiprF5yGV0Po"
+    },
+    {
+     "t": "프로야구 kt, 창단 멤버 김민혁과 4년 최대 20억 원 FA 계약",
+     "u": "https://imnews.imbc.com/news/2026/sports/article/10004482_36946.html",
      "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-iajp-Uz6aDWqvbsbsCF-8g4H-5NAAYR4-K2_sDtYusY0Qd5Lj03LjVU62XU"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTyB0R_ct8IoQVAbw7o2ryK2FZRQQwktGRQGB6XDD39i2n1O3Nt5tGvn5PaqjQ"
     },
     {
-     "t": "해군 첫 합참 작전본부장 배출·여성 사단장 발탁…군 장성 127명 진급",
-     "u": "https://news.jtbc.co.kr/article/NB12335679",
-     "s": "JTBC",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQZ-U0yZ9A1VAPYVkIhRj_joZnDGsjF5D-9Ok_mSXss0UvwSKAlTpJsraaF0E"
-    },
-    {
-     "t": "해병1사단 작전통제, 53년만에 육군서 해병대로",
-     "u": "https://www.khan.co.kr/article/202612311602001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5jOFdcpO1GYrEoRa8xK64gZydnFomhL_UuzWjiB0DeD3RI-6BupAGZ-yu6PY"
+     "t": "[AI그래픽] KBO FA 역대 최초 1000억원 돌파…31일 계약 완료 16명(잔류 11, 이적 5)",
+     "u": "https://www.newspim.com/news/view/20261231000726",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQazBTB3lBeop1UfWSuXDGltHMQo6uYQWzHjoBlXdMVDfja8rkz_MjfKwXA_qo"
     }
    ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ]
+   "mark": "new",
+   "d": 0,
+   "sec": "스포츠",
+   "sec2": []
   },
   {
    "kw": "공공기관",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "공공기관 지방 이전…의외의 나비효과",
@@ -32461,40 +32423,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUQ-7jjb51SlfQA5UcT2bK_5vfNp_NtqbvIjNBphYl7uMc6Ws68N9lgdY2rgs"
     }
    ],
-   "mark": "up",
-   "d": 1,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "스타일난다",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'6000억 신화' 스타일난다 김소희, 현금으로만 1500억대 부동산 사 모았다",
-     "u": "https://www.newsis.com/view/NISX20261229_0003927956",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFc6yOsb8luG2s8EFaSfg5ovOql06h3fX8orlvO-JjyoY4HRMuW3zBjOjR8Zg"
-    },
-    {
-     "t": "대출 없이 부동산 재산만 1500억…'쇼핑몰 신화' 주인공 근황 [집코노미-핫!부동산]",
-     "u": "https://www.hankyung.com/article/202612313377H",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgrrr2IKtGeNivpmRdepJaUPBZQTWBOWxrkN7M3OJydNxd_bKls8OIT9lGIO8"
-    },
-    {
-     "t": "대출 없이 '올 현금'으로 싹쓸이…'스타일 난다' 김소희, 성수동 빌딩도 470억에 샀다",
-     "u": "https://www.fnnews.com/news/202612310845378514",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzgr-1XJ3SMbknhxvX67tH610BzQxPAl8nq8k5_8L4Vfj9C4_5BPgYd69ZwBg"
-    }
-   ],
    "mark": "down",
    "d": -1,
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
+   "sec": "정치",
+   "sec2": []
   }
  ]
 }
