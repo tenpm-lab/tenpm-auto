@@ -3364,7 +3364,7 @@
   {
    "kw": "스타일난다",
    "first": "16:16",
-   "last": "17:16",
+   "last": "17:22",
    "best": 2,
    "news": [
     {
@@ -3450,7 +3450,7 @@
   {
    "kw": "차승원",
    "first": "16:31",
-   "last": "17:16",
+   "last": "17:22",
    "best": 1,
    "news": [
     {
@@ -3478,7 +3478,7 @@
   {
    "kw": "장군 인사",
    "first": "16:31",
-   "last": "17:16",
+   "last": "17:22",
    "best": 2,
    "news": [
     {
@@ -3508,7 +3508,7 @@
   {
    "kw": "캐디",
    "first": "16:46",
-   "last": "17:16",
+   "last": "17:22",
    "best": 1,
    "news": [
     {
@@ -3518,16 +3518,16 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyukb8AYv6ewf8cjic_Rs983kfos4gCiozYpNuoRZm48tpeswEjLF4YXhWWY"
     },
     {
-     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
-     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
-    },
-    {
      "t": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8752908",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9c_GwGjzpjw6NE5rBXmwLOkFDWm0_57iTkia9eT9k2uMxi3RfHC-gzDIYOTk"
+    },
+    {
+     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
+     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
     }
    ],
    "sec": "생활",
@@ -3538,7 +3538,7 @@
   {
    "kw": "일몰법",
    "first": "16:46",
-   "last": "17:16",
+   "last": "17:22",
    "best": 2,
    "news": [
     {
@@ -3596,7 +3596,7 @@
   {
    "kw": "장례",
    "first": "17:01",
-   "last": "17:16",
+   "last": "17:22",
    "best": 1,
    "news": [
     {
@@ -3626,7 +3626,7 @@
   {
    "kw": "서동주",
    "first": "17:01",
-   "last": "17:16",
+   "last": "17:22",
    "best": 2,
    "news": [
     {
@@ -3656,7 +3656,7 @@
   {
    "kw": "홍백가합전",
    "first": "17:16",
-   "last": "17:16",
+   "last": "17:22",
    "best": 1,
    "news": [
     {
@@ -3684,7 +3684,7 @@
   {
    "kw": "김민혁",
    "first": "17:16",
-   "last": "17:16",
+   "last": "17:22",
    "best": 8,
    "news": [
     {
@@ -21081,34 +21081,65 @@
     "src": "https://www.flickr.com/photos/46151146@N04/8014301850"
    }
   },
-  "김민혁": {
-   "why": "프로야구 kt 위즈가 창단 멤버인 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했대요.",
-   "topic": "kt 김민혁 20억 FA 잔류",
-   "tag": "",
+  "차승원": {
+   "why": "새해에도 연기와 예능 광고까지 꽉 잡고 열일을 예고했대요.",
+   "topic": "차승원 석길여로 인생캐 경신",
+   "tag": "스포츠",
    "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
+   "ev": "",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
+    "t": "person",
+    "q": "차승원"
    },
-   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231102851007_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231102851007",
-   "story": "프로야구 kt 위즈가 창단 멤버인 외야수 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했어요. 이번 계약으로 KBO 리그 FA 계약 총액이 사상 최초로 1,000억 원을 돌파했대요.",
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110499_16v9.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868",
+   "story": "배우 차승원이 연기와 예능, 광고를 넘나들며 2026년을 꽉 채웠대요. 넷플릭스 시리즈 '천천히 강렬하게'에서 작곡가 석길여 역을 맡아 인생 캐릭터를 경신했어요. 새해인 2027년에도 안방극장과 스크린에서 쉼 없는 활동을 이어간대요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cha_Seung-won_on_September_24%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cha_Seung-won_on_September_24%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "rokiei (also called 토끼이, see far right b",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Cha_Seung-won_on_September_24,_2012.jpg"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTslpVjz64v8yKWYdB_NMUrb_y1iwPRVILsTPkq5U0UMgy9ezzXiprF5yGV0Po"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYIDUqrcCYVApa0ovlZz-peexymfq4kBzU4UWJAGlSMh0bkDkEXM8qMAQgquI"
+  },
+  "장군 인사": {
+   "why": "합참 작전본부장에 첫 해군이 배출되고 첫 여성 사단장이 탄생했대요.",
+   "topic": "군 장성 127명 진급",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military general uniform"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/yenae02_20261231_110519_66bf9407.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
+   "story": "국방부가 2026년 후반기 장성급 장교 인사를 단행했어요. 창군 이래 처음으로 합동참모본부 작전본부장에 해군 장성이 임명되었고 첫 여성 사단장도 탄생했어요. 또한 해병대 1사단 작전통제가 53년 만에 육군에서 해병대로 이관돼요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4032/4499375043_071867dec4_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b6659152-bc68-4dab-8bed-6438258a4ab2/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/4499375043"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-iajp-Uz6aDWqvbsbsCF-8g4H-5NAAYR4-K2_sDtYusY0Qd5Lj03LjVU62XU"
   },
   "일몰법": {
    "why": "여야의 마지막 대치로 민생법안 8건 등이 일몰 위기를 맞았대요.",
@@ -21138,6 +21169,121 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=106889486"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT68uc_ACm3-bR1v0JWJZJoKh7G_1b6AQWvNd59x5vrMymcYvUOqvaHzgE_eHY"
+  },
+  "장례": {
+   "why": "사망자가 늘어도 장례식장 경영환경은 제각각이고 유족들은 영수증에 한숨을 쉰대요.",
+   "topic": "상조 장례업계 경고음",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "funeral service industry"
+   },
+   "img": "https://www.chosun.com/resizer/v2/2ZWI35XKWFE65JC4YZ6X62J6CA.jpg?auth=f9a34979f9f0f050711c552abcb1dc4157677eb7276396a8772715d3a7e129c6&width=1200&height=630&focal=1623,761",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
+   "story": "빈소를 차리지 않는 무빈소 장례와 별도의 추모식 서비스가 증가하고 있어요. 속초의료원 장례식장은 금강새마을금고와 협약을 맺고 장례를 지원하기로 했어요. 고이장례연구소는 올해 매출 100억을 돌파했다고 해요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/4518427421_5d2f868342_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5df6e6cf-15fb-4510-be54-4e149c72c74c/thumb/?format=json",
+    "by": "Steve Devol",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/21393146@N07/4518427421"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY"
+  },
+  "스타일난다": {
+   "why": "대출 없이 현금으로만 1500억대 부동산을 사 모았대요.",
+   "topic": "스타일난다 김소희 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "commercial building Seongsu dong"
+   },
+   "img": "https://img1.newsis.com/2026/12/29/NISI20261229_0002335234_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261229_0003927956",
+   "story": "스타일난다를 이끌었던 김소희 전 대표가 대출 없이 전액 현금으로 성수동 빌딩을 470억 원에 매입했어요. 김 전 대표는 명동에도 상가 건물 4채를 보유하고 있어요. 신규 화장품 브랜드도 선보이며 화장품 사업에 복귀했대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgrrr2IKtGeNivpmRdepJaUPBZQTWBOWxrkN7M3OJydNxd_bKls8OIT9lGIO8"
+  },
+  "김민혁": {
+   "why": "프로야구 kt 위즈가 창단 멤버인 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했대요.",
+   "topic": "kt 김민혁 20억 FA 잔류",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player batting"
+   },
+   "img": "https://img9.yna.co.kr/etc/inner/KR/2026/12/31/AKR20261231102851007_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231102851007",
+   "story": "프로야구 kt 위즈가 창단 멤버인 외야수 김민혁과 4년 최대 20억 원에 FA 계약을 맺고 잔류했어요. 이번 계약으로 KBO 리그 FA 계약 총액이 사상 최초로 1,000억 원을 돌파했대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
+    "by": "Pierre-Olivier",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTslpVjz64v8yKWYdB_NMUrb_y1iwPRVILsTPkq5U0UMgy9ezzXiprF5yGV0Po"
+  },
+  "서동주": {
+   "why": "비트코인으로 3배 수익을 냈으나 미국 부동산에 투자했다가 대폭락을 맞았대요.",
+   "topic": "서동주 비트코인 투자 실패",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bitcoin cryptocurrency chart"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46893819.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612313230v",
+   "story": "방송인 겸 변호사 서동주가 비트코인 투자로 3배 수익을 거뒀던 사연을 공개했어요. 하지만 미국 부동산에 투자했다가 대폭락을 맞아 큰 손해를 보고 집을 처분했다고 해요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
+    "by": "Jim Makos",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3jihRlEWV7twa4NbCMliedz_2wYJFp24a4IvvfkP3Gvk7QZq91A5D0bVN70g"
   },
   "캐디": {
    "why": "골프장 캐디피를 현금뿐만 아니라 카드로도 낼 수 있게 손본대요.",
@@ -21198,152 +21344,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=120296123"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtptalY-4o_R-L4d3p4IgSKGtHCfEEYy-y4bmhFbHUOhIBPMpWBO6opkDDg2E"
-  },
-  "장례": {
-   "why": "사망자가 늘어도 장례식장 경영환경은 제각각이고 유족들은 영수증에 한숨을 쉰대요.",
-   "topic": "상조 장례업계 경고음",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "funeral service industry"
-   },
-   "img": "https://www.chosun.com/resizer/v2/2ZWI35XKWFE65JC4YZ6X62J6CA.jpg?auth=f9a34979f9f0f050711c552abcb1dc4157677eb7276396a8772715d3a7e129c6&width=1200&height=630&focal=1623,761",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
-   "story": "빈소를 차리지 않는 무빈소 장례와 별도의 추모식 서비스가 증가하고 있어요. 속초의료원 장례식장은 금강새마을금고와 협약을 맺고 장례를 지원하기로 했어요. 고이장례연구소는 올해 매출 100억을 돌파했다고 해요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/4518427421_5d2f868342_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5df6e6cf-15fb-4510-be54-4e149c72c74c/thumb/?format=json",
-    "by": "Steve Devol",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/21393146@N07/4518427421"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY"
-  },
-  "스타일난다": {
-   "why": "대출 없이 현금으로만 1500억대 부동산을 사 모았대요.",
-   "topic": "스타일난다 김소희 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "commercial building Seongsu dong"
-   },
-   "img": "https://img1.newsis.com/2026/12/29/NISI20261229_0002335234_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261229_0003927956",
-   "story": "스타일난다를 이끌었던 김소희 전 대표가 대출 없이 전액 현금으로 성수동 빌딩을 470억 원에 매입했어요. 김 전 대표는 명동에도 상가 건물 4채를 보유하고 있어요. 신규 화장품 브랜드도 선보이며 화장품 사업에 복귀했대요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgrrr2IKtGeNivpmRdepJaUPBZQTWBOWxrkN7M3OJydNxd_bKls8OIT9lGIO8"
-  },
-  "서동주": {
-   "why": "비트코인으로 3배 수익을 냈으나 미국 부동산에 투자했다가 대폭락을 맞았대요.",
-   "topic": "서동주 비트코인 투자 실패",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bitcoin cryptocurrency chart"
-   },
-   "img": "https://img.hankyung.com/photo/202612/01.46893819.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612313230v",
-   "story": "방송인 겸 변호사 서동주가 비트코인 투자로 3배 수익을 거뒀던 사연을 공개했어요. 하지만 미국 부동산에 투자했다가 대폭락을 맞아 큰 손해를 보고 집을 처분했다고 해요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
-    "by": "Jim Makos",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3jihRlEWV7twa4NbCMliedz_2wYJFp24a4IvvfkP3Gvk7QZq91A5D0bVN70g"
-  },
-  "장군 인사": {
-   "why": "합참 작전본부장에 첫 해군이 배출되고 첫 여성 사단장이 탄생했대요.",
-   "topic": "군 장성 127명 진급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military general uniform"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/yenae02_20261231_110519_66bf9407.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004425_36911.html",
-   "story": "국방부가 2026년 후반기 장성급 장교 인사를 단행했어요. 창군 이래 처음으로 합동참모본부 작전본부장에 해군 장성이 임명되었고 첫 여성 사단장도 탄생했어요. 또한 해병대 1사단 작전통제가 53년 만에 육군에서 해병대로 이관돼요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4032/4499375043_071867dec4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b6659152-bc68-4dab-8bed-6438258a4ab2/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4499375043"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR-iajp-Uz6aDWqvbsbsCF-8g4H-5NAAYR4-K2_sDtYusY0Qd5Lj03LjVU62XU"
-  },
-  "차승원": {
-   "why": "새해에도 연기와 예능 광고까지 꽉 잡고 열일을 예고했대요.",
-   "topic": "차승원 석길여로 인생캐 경신",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "차승원"
-   },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110499_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917868",
-   "story": "배우 차승원이 연기와 예능, 광고를 넘나들며 2026년을 꽉 채웠대요. 넷플릭스 시리즈 '천천히 강렬하게'에서 작곡가 석길여 역을 맡아 인생 캐릭터를 경신했어요. 새해인 2027년에도 안방극장과 스크린에서 쉼 없는 활동을 이어간대요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cha_Seung-won_on_September_24%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Cha_Seung-won_on_September_24%2C_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "rokiei (also called 토끼이, see far right b",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Cha_Seung-won_on_September_24,_2012.jpg"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYIDUqrcCYVApa0ovlZz-peexymfq4kBzU4UWJAGlSMh0bkDkEXM8qMAQgquI"
   }
  },
  "recent": [
@@ -21770,84 +21770,6 @@
    "sec2": [
     "IT"
    ]
-  },
-  {
-   "kw": "이소정",
-   "news": [
-    {
-     "t": "‘지상파 최초 女메인뉴스 앵커’ 이소정, KBS ‘뉴스9’ 복귀",
-     "u": "https://www.munhwa.com/article/11641632",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrF6P2oSdvcNxP1zo2DzEB1M3c6DF0jZTRsJwaJbQz4qb1AF1mGR29N-19jaY"
-    },
-    {
-     "t": "이소정, KBS '뉴스9' 앵커 복귀…\"설명 저널리즘 적임자\"",
-     "u": "https://www.mediaus.co.kr/news/articleView.html?idxno=319819",
-     "s": "미디어스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQhOT8rXKLlHBMxX0yTBG6fxX--ScI7Qe9n9AxzIqhrxXu9m_tPe5W1ufrWKn8"
-    },
-    {
-     "t": "KBS, 새해 뉴스 전면 개편…'뉴스9' 평일 이소정·김승휘 진행",
-     "u": "https://www.yna.co.kr/view/AKR20261228082100005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbQbjK5epI9IadF7RPy4-xRAY0eMyPNmgiU4Hsl2LOddxv5YM1qjK9yrPWF6k"
-    }
-   ],
-   "at": "2026-12-28 17:16",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "경기도교육감",
-   "news": [
-    {
-     "t": "교사는 가르치고, 학생은 성장, 행정은 변화… 경기교육 새판 짜기",
-     "u": "https://gg.newdaily.co.kr/site/data/html/2026/12/27/2026122750082.html",
-     "s": "뉴데일리 경기",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUQJbMnxv9DER87cuaesBfrFjAyTfyYVOLGVXFgumCCmYvx8DTwtiBehGRvNE"
-    },
-    {
-     "t": "[경기도교육청] 2027년 경기도교육감 신년사",
-     "u": "https://www.dtoday.co.kr/news/articleView.html?idxno=813276",
-     "s": "일간투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvyV7tSO1Exv8O7r5aCDLvycm6VEwwWiYoHQMTefW4Y0obRLw705WVOB8k9No"
-    },
-    {
-     "t": "안민석 교육감, 2027년 경기교육 대항해 선언...대한민국 교육의 새판 연다",
-     "u": "https://www.ajunews.com/view/20261228104010255",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOvsnv7SlfDaEGmKpcuNQMYQASof-3X63gtBfDRX1BQ9oVVmKkVGRohomukgk"
-    }
-   ],
-   "at": "2026-12-28 17:16",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "안랩 주가",
-   "news": [
-    {
-     "t": "안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목”",
-     "u": "https://www.joongang.co.kr/article/25491078",
-     "s": "중앙일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT4EbWkDAcSc6GbRKRXrRrRpwTovZaRmldRPN4W-iB7fAsfoXZR0KJ1HTtdvew"
-    },
-    {
-     "t": "특징주, 휴네시온-정보보안 테마 상승세에 12.99% ↑",
-     "u": "https://stock.mk.co.kr/news/view/1224215",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmcUCPEbZ__Cy1zPFUo64mkM0L1Uc-NMCZDEKJfM4MGyKwHtOucIunlyG808U"
-    },
-    {
-     "t": "\"정치 테마주가 보안 대장주로\"…안랩, 사상 첫 시총 100위 진입",
-     "u": "https://www.hankyung.com/article/202612286164i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvFoI9R2P5ZFNgb_wmCQyVT1FGPCJx9YhhU93uWsqHCHB5SspVqDwpeC1PJlM"
-    }
-   ],
-   "at": "2026-12-28 17:16",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "걸스데이",
@@ -31909,7 +31831,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzgr-1XJ3SMbknhxvX67tH610BzQxPAl8nq8k5_8L4Vfj9C4_5BPgYd69ZwBg"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -31989,7 +31911,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAzWdCC2tTudI_wBnjtRPF_5AS126prucD4XN42rfygAm_Lj9f_6hqLAFoyAE"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "연예",
    "sec2": []
   },
@@ -32015,7 +31937,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQZ-U0yZ9A1VAPYVkIhRj_joZnDGsjF5D-9Ok_mSXss0UvwSKAlTpJsraaF0E"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -32031,19 +31953,19 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyukb8AYv6ewf8cjic_Rs983kfos4gCiozYpNuoRZm48tpeswEjLF4YXhWWY"
     },
     {
-     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
-     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
-    },
-    {
      "t": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8752908",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9c_GwGjzpjw6NE5rBXmwLOkFDWm0_57iTkia9eT9k2uMxi3RfHC-gzDIYOTk"
+    },
+    {
+     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
+     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -32071,7 +31993,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiGivSLKc1LECVi4qrknqXnIxTq175uEtX9cXtkwXgojhwYRUhMAAggYUO_U4"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "정치",
    "sec2": []
   },
@@ -32125,7 +32047,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Yd2lrDUFIDt3HZMh09B2CisyHyJsrVcgW2V6LeWQgzw_sNflNuxrKiII_6k"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -32153,7 +32075,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ50jqZAM1nI1ZRF7-xBGwgr_znp_iwLENMw-68hsWDmQ7qg05DGXcl7h8OeRI"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "경제",
    "sec2": [
     "연예"
@@ -32181,7 +32103,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gYBMQgM6dpdTEj-J9_-nFM0typBUbV9nlMtVNeNwcsNGjXyKIFuNjLcd_NI"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "연예",
    "sec2": []
   },
@@ -32207,7 +32129,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQazBTB3lBeop1UfWSuXDGltHMQo6uYQWzHjoBlXdMVDfja8rkz_MjfKwXA_qo"
     }
    ],
-   "at": "2026-12-31 17:16",
+   "at": "2026-12-31 17:22",
    "sec": "스포츠",
    "sec2": []
   }
@@ -32216,7 +32138,7 @@
   "a1f345f98": "삼전 닉스",
   "c92ac215e": "2026 mbc 연기대상"
  },
- "updated": "2026-12-31 17:16",
+ "updated": "2026-12-31 17:22",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -32245,7 +32167,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gYBMQgM6dpdTEj-J9_-nFM0typBUbV9nlMtVNeNwcsNGjXyKIFuNjLcd_NI"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -32273,8 +32195,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Yd2lrDUFIDt3HZMh09B2CisyHyJsrVcgW2V6LeWQgzw_sNflNuxrKiII_6k"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -32303,8 +32225,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ50jqZAM1nI1ZRF7-xBGwgr_znp_iwLENMw-68hsWDmQ7qg05DGXcl7h8OeRI"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "연예"
@@ -32321,20 +32243,20 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyukb8AYv6ewf8cjic_Rs983kfos4gCiozYpNuoRZm48tpeswEjLF4YXhWWY"
     },
     {
-     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
-     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
-    },
-    {
      "t": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8752908",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9c_GwGjzpjw6NE5rBXmwLOkFDWm0_57iTkia9eT9k2uMxi3RfHC-gzDIYOTk"
+    },
+    {
+     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
+     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -32363,8 +32285,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiGivSLKc1LECVi4qrknqXnIxTq175uEtX9cXtkwXgojhwYRUhMAAggYUO_U4"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -32391,8 +32313,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAzWdCC2tTudI_wBnjtRPF_5AS126prucD4XN42rfygAm_Lj9f_6hqLAFoyAE"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -32419,8 +32341,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQZ-U0yZ9A1VAPYVkIhRj_joZnDGsjF5D-9Ok_mSXss0UvwSKAlTpJsraaF0E"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "정치"
@@ -32449,7 +32371,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQazBTB3lBeop1UfWSuXDGltHMQo6uYQWzHjoBlXdMVDfja8rkz_MjfKwXA_qo"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "스포츠",
    "sec2": []
@@ -32477,8 +32399,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzgr-1XJ3SMbknhxvX67tH610BzQxPAl8nq8k5_8L4Vfj9C4_5BPgYd69ZwBg"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -32507,8 +32429,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHQekNIeuzpKH51w_mwPbw_bHr7GTrk9E1EnToZ6lRs8dMnFogZV3ZnvRLUgA"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   }
