@@ -467,7 +467,7 @@
   {
    "kw": "디스패치",
    "first": "01:17",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -495,7 +495,7 @@
   {
    "kw": "이도현",
    "first": "01:17",
-   "last": "05:01",
+   "last": "05:16",
    "best": 2,
    "news": [
     {
@@ -691,7 +691,7 @@
   {
    "kw": "이찬원",
    "first": "01:31",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -719,7 +719,7 @@
   {
    "kw": "주가",
    "first": "01:39",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -749,7 +749,7 @@
   {
    "kw": "멜론",
    "first": "01:39",
-   "last": "05:01",
+   "last": "05:16",
    "best": 2,
    "news": [
     {
@@ -777,7 +777,7 @@
   {
    "kw": "새해 첫날",
    "first": "02:01",
-   "last": "05:01",
+   "last": "05:16",
    "best": 1,
    "news": [
     {
@@ -787,16 +787,16 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
     },
     {
-     "t": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
-     "u": "https://www.yna.co.kr/view/AKR20261231096700061",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
+     "t": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
+     "u": "https://www.etoday.co.kr/news/view/2667431",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY-jC_JZsbG_V9UHq2-HOvXaBNC0jnsl2YtM2oEinAzVgMb7tNQTbH-uez2oA"
     },
     {
-     "t": "서울 체감 '영하 23도'로 곤두박질…서해안에는 또 폭설",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918703",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXYuUFUKgQAWIPKFEeLpdmj7U7U6IDt7d660DR7aGlFtIRKbZ7u9u0SahVHVM"
+     "t": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
+     "u": "https://www.kyeonggi.com/article/20261231580245",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNr9awQmh1RMlo3K_4tPaUsSMymWQ7MmWD7eHzK7jnisMtUmz07n7_bmdnU"
     }
    ],
    "sec": "생활",
@@ -807,7 +807,7 @@
   {
    "kw": "오늘",
    "first": "02:16",
-   "last": "05:01",
+   "last": "05:16",
    "best": 6,
    "news": [
     {
@@ -831,38 +831,39 @@
    ],
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "넥슨",
+   "first": "05:16",
+   "last": "05:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+     "s": "IT조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
+    },
+    {
+     "t": "[기자25시] 게임업체 대표 교체의 영향력은?",
+     "u": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
+     "s": "더게임스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
+    },
+    {
+     "t": "[알짜뉴스·창립 32주년] 넥슨, 세 분기 만에 작년 영업이익 넘어",
+     "u": "https://www.kfenews.co.kr/news/articleView.html?idxno=670555",
+     "s": "한국금융경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_tEI7sOpDZgjd9bfmI-0i-D90spQhISef2mIwBbUUQR5N4_Gn8RUFYWC6M4"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "크리스 페덱": {
-   "why": "삼성 라이온즈에 우승을 안긴 크리스 페덱이 일본 지바 롯데에 합류해 우승을 꿈꾼대요.",
-   "topic": "크리스 페덱 일본 진출",
-   "tag": "",
-   "by": "AI",
-   "ev": "우승",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball pitcher celebration"
-   },
-   "img": "https://www.chosun.com/resizer/v2/HE2TIMJVGIZGGMTGHA2TMNRQGI.jpg?auth=8cf82953f093585588c4a91547cfe63231635f95863ec94335f990e24173510c&width=650&height=341&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/baseball/2026/12/27/GUYTSYRUMMZDEMRWMRRWKN3DGM/",
-   "story": "삼성 라이온즈를 12년 만의 우승으로 이끈 크리스 페덱이 일본 지바 롯데 마린스로 이적했어요. 지바 롯데의 감독은 오래전부터 원했던 페덱의 영입에 큰 기대감을 드러냈어요. 페덱은 새 팀에서도 우승을 이끌며 2년 연속 리그 우승에 도전해요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3096/2855153315_2754f44302_b.jpg",
-    "s": "https://api.openverse.org/v1/images/794a865b-1ec8-43e2-aabe-644d4d1f618e/thumb/?format=json",
-    "by": "trialsanderrors",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/76204898@N00/2855153315"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3SYxTCOzf4s2sxUrZYWP8WIZ5YQtPTMgKUvkB1PPCApUmVG7exzwsImr-cFE"
-  },
   "박지훈": {
    "why": "프로야구 LG가 FA 박동원의 보상선수로 두산 내야수 박지훈을 지명했대요.",
    "topic": "박동원 보상선수 박지훈",
@@ -18243,66 +18244,6 @@
     "src": "https://www.flickr.com/photos/35034347371@N01/393464812"
    }
   },
-  "새해 첫날": {
-   "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
-   "topic": "새해 첫날 최강 한파",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "heavy snow winter cold"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107700001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231096700061",
-   "story": "새해 첫날 전국에 눈비가 내리고 최강 한파가 찾아왔어요. 서울 아침 최저기온이 영하 14도에서 영하 16도까지 떨어지는 등 매서운 추위가 기승을 부렸어요. 경기도는 연말연시 강설과 강추위에 대비해 재난안전대책본부 비상 1단계를 가동했어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
-    "by": "Dominic's pics",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
-  },
-  "멜론": {
-   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
-   "topic": "천강 김설현 종영 소감",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김설현"
-   },
-   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
-   "imgs": "SBS 뉴스",
-   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
-   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "HDPICS",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
-  },
   "황정음": {
    "why": "황정음이 리프팅 시술 부작용이 여전하며 웃을 때 아직 어색하다고 밝혔대요.",
    "topic": "황정음 리프팅 시술 부작용",
@@ -18331,6 +18272,59 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/20961302@N00/4831614624"
    }
+  },
+  "디스패치": {
+   "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
+   "topic": "디스패치 신년 열애설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "breaking news paparazzo"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3c1711c1274f4dc48db5eb20d62635c2_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/entertain/12246832",
+   "story": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요. 뷔와 장원영의 열애설이 온라인상에서 확산됐어요. 하지만 보도 여부는 아직 확인되지 않았어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
+   "ft": 1
+  },
+  "넥슨": {
+   "why": "대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었대요.",
+   "topic": "넥슨 투톱 체제 시험대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "game company office building"
+   },
+   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004270_504891_199.png",
+   "imgs": "IT조선",
+   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+   "story": "넥슨이 대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었어요. 개발은 강대현, 투자는 이승면이 맡는 투톱 체제로 개편되었어요. 앞으로 던파 반등과 AI 활용한 개발 효율화가 과제로 꼽혀요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3351/3481319452_e843b4e2df_b.jpg",
+    "s": "https://api.openverse.org/v1/images/46735a6d-7e8b-4d13-87ee-e6a7e030c26b/thumb/?format=json",
+    "by": "Tony Fischer Photography",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22714323@N06/3481319452"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
   },
   "주가": {
    "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
@@ -18414,9 +18408,9 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
   },
-  "디스패치": {
-   "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
-   "topic": "디스패치 신년 열애설",
+  "멜론": {
+   "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
+   "topic": "천강 김설현 종영 소감",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18424,17 +18418,55 @@
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "breaking news paparazzo"
+    "t": "person",
+    "q": "김설현"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3c1711c1274f4dc48db5eb20d62635c2_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/entertain/12246832",
-   "story": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요. 뷔와 장원영의 열애설이 온라인상에서 확산됐어요. 하지만 보도 여부는 아직 확인되지 않았어요.",
+   "img": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/31/30001110527_16v9.jpg",
+   "imgs": "SBS 뉴스",
+   "imgu": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918020",
+   "story": "넷플릭스 시리즈 천천히 강렬하게에 출연한 배우 김설현이 종영 소감을 전했어요. 극 중 신인가수가 부른 곡 별이 떨어지네가 멜론 톱10에 진입하며 화제가 됐어요. 연기와 노래를 모두 섭렵하며 최대 수혜자로 꼽히고 있어요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
-   "ft": 1
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/f/fa/170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "HDPICS",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
+  },
+  "새해 첫날": {
+   "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
+   "topic": "새해 첫날 최강 한파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "heavy snow winter cold"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107700001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231096700061",
+   "story": "새해 첫날 전국에 눈비가 내리고 최강 한파가 찾아왔어요. 서울 아침 최저기온이 영하 14도에서 영하 16도까지 떨어지는 등 매서운 추위가 기승을 부렸어요. 경기도는 연말연시 강설과 강추위에 대비해 재난안전대책본부 비상 1단계를 가동했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
+    "by": "Dominic's pics",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
   },
   "이도현": {
    "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
@@ -18537,34 +18569,6 @@
    "at": "2026-12-29 08:17",
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "소비",
-   "news": [
-    {
-     "t": "대구시, 소비진작 대책 강화…내년 예산 두배로 늘린다",
-     "u": "https://www.yna.co.kr/view/AKR20261228115700053",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToU9-RL9qM_s_9jZFuNNPl48fHrM86lmaWfUcODT-avsjJae3JFux32XuvT8U"
-    },
-    {
-     "t": "추경호 \"2027년 대구경북신공항 건설·행정통합에 역량 집중\"",
-     "u": "https://stock.mk.co.kr/news/view/1224267",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnaKwudDMVx5zxM0Kim9zCVPObrXsrvHZSUH-5tOS9MS21FbsX__B7M2Eh5CE"
-    },
-    {
-     "t": "대구시, 실용시정 혁신으로 경제 대개조 초석 다졌다…미래 성장 기반 확충",
-     "u": "https://www.imaeil.com/page/view/2026122812001546342",
-     "s": "매일신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRswU3451IDmkp5NwDh5UU32qO6Cz0ucoUpBCXL7xmDUSJaAW9A4_JEnX5it2k"
-    }
-   ],
-   "at": "2026-12-29 05:01",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ]
   },
   {
    "kw": "천궁",
@@ -29642,7 +29646,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29668,7 +29672,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29850,7 +29854,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29876,7 +29880,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29904,7 +29908,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "연예",
    "sec2": []
   },
@@ -29918,19 +29922,19 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
     },
     {
-     "t": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
-     "u": "https://www.yna.co.kr/view/AKR20261231096700061",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
+     "t": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
+     "u": "https://www.etoday.co.kr/news/view/2667431",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY-jC_JZsbG_V9UHq2-HOvXaBNC0jnsl2YtM2oEinAzVgMb7tNQTbH-uez2oA"
     },
     {
-     "t": "서울 체감 '영하 23도'로 곤두박질…서해안에는 또 폭설",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918703",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXYuUFUKgQAWIPKFEeLpdmj7U7U6IDt7d660DR7aGlFtIRKbZ7u9u0SahVHVM"
+     "t": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
+     "u": "https://www.kyeonggi.com/article/20261231580245",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNr9awQmh1RMlo3K_4tPaUsSMymWQ7MmWD7eHzK7jnisMtUmz07n7_bmdnU"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29958,18 +29962,76 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
     }
    ],
-   "at": "2027-01-01 05:01",
+   "at": "2027-01-01 05:16",
    "sec": "생활",
    "sec2": []
+  },
+  {
+   "kw": "넥슨",
+   "news": [
+    {
+     "t": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+     "s": "IT조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
+    },
+    {
+     "t": "[기자25시] 게임업체 대표 교체의 영향력은?",
+     "u": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
+     "s": "더게임스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
+    },
+    {
+     "t": "[알짜뉴스·창립 32주년] 넥슨, 세 분기 만에 작년 영업이익 넘어",
+     "u": "https://www.kfenews.co.kr/news/articleView.html?idxno=670555",
+     "s": "한국금융경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_tEI7sOpDZgjd9bfmI-0i-D90spQhISef2mIwBbUUQR5N4_Gn8RUFYWC6M4"
+    }
+   ],
+   "at": "2027-01-01 05:16",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "hits": {},
- "updated": "2027-01-01 05:01",
+ "updated": "2027-01-01 05:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "넥슨",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+     "s": "IT조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
+    },
+    {
+     "t": "[기자25시] 게임업체 대표 교체의 영향력은?",
+     "u": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
+     "s": "더게임스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
+    },
+    {
+     "t": "[알짜뉴스·창립 32주년] 넥슨, 세 분기 만에 작년 영업이익 넘어",
+     "u": "https://www.kfenews.co.kr/news/articleView.html?idxno=670555",
+     "s": "한국금융경제신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTM_tEI7sOpDZgjd9bfmI-0i-D90spQhISef2mIwBbUUQR5N4_Gn8RUFYWC6M4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
   {
    "kw": "새해 첫날",
    "traffic": "200000+",
@@ -29981,20 +30043,20 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtzmada2fW1I8nfmWpKzvWUQTyBsXpf--1Y5WLmRuWQ4XUkhMeLLHrZiT0UKE"
     },
     {
-     "t": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
-     "u": "https://www.yna.co.kr/view/AKR20261231096700061",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
+     "t": "새해 첫날 영하 16도 강추위⋯충남ㆍ호남ㆍ제주 눈 [날씨]",
+     "u": "https://www.etoday.co.kr/news/view/2667431",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY-jC_JZsbG_V9UHq2-HOvXaBNC0jnsl2YtM2oEinAzVgMb7tNQTbH-uez2oA"
     },
     {
-     "t": "서울 체감 '영하 23도'로 곤두박질…서해안에는 또 폭설",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918703",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXYuUFUKgQAWIPKFEeLpdmj7U7U6IDt7d660DR7aGlFtIRKbZ7u9u0SahVHVM"
+     "t": "추미애 “한파·대설 피해 없도록”…연말연시 안전관리 특별지시",
+     "u": "https://www.kyeonggi.com/article/20261231580245",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROJNr9awQmh1RMlo3K_4tPaUsSMymWQ7MmWD7eHzK7jnisMtUmz07n7_bmdnU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -30023,8 +30085,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -30053,8 +30115,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30081,8 +30143,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30109,8 +30171,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30137,8 +30199,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -30165,14 +30227,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "황정음",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
@@ -30193,8 +30255,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30221,36 +30283,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7bF2rios6pW0b3kdEv8Tls2zxzdKV2ChjMHmm1GUdt4RWXsR1PzcObRRr2lQ"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "1월 1일",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
-    },
-    {
-     "t": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-     "u": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-     "s": "남도일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg"
-    },
-    {
-     "t": "[부산일보 오늘의 운세]2027년 1월 2일(음 11월 25일)",
-     "u": "https://www.busan.com/view/busan/view.php?code=2026123113313135957",
-     "s": "부산일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrIGKNxklQpaN37jpzMiRi6HXtrJkmiO-hcPP3E8Cf2CrNXL9M1-8fZ96D-XE"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   }
