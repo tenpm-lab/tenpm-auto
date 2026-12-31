@@ -62,8 +62,10 @@ const SYN = [
   [/^(갈랑가|갈랑갈)$/, '갈랑갈'],
   [/^(파마산|파마산치즈|파르메산치즈|파르메산|파마산가루|파마산치즈가루|파마산치즈분말)$/, '파마산치즈']
 ];
+// 어색한 재료 이름은 짧게
+const plainName = s => s.replace(/^돼지(고기)?\s*(?=통\s?삼겹)/, '').replace(/^고기\s?육수와 동치미\s?육수 섞인\s?육수/, '냉면육수');
 function canon(n) {
-  let s = String(n || '').replace(/\(.*?\)|\[.*?\]/g, '').replace(/\s+/g, ' ').trim();
+  let s = plainName(String(n || '').replace(/\(.*?\)|\[.*?\]/g, '').replace(/\s+/g, ' ').trim());
   const t = s.replace(/ /g, '');
   for (const [r, c] of SYN) if (r.test(t)) return typeof c === 'function' ? c(t) : c;
   return s;
@@ -85,10 +87,10 @@ const ALSO = {
 };
 const same = (mine, want) => (PLAIN.has(mine) && want.replace(FORM, '') === mine) || !!ALSO[mine]?.test(want);
 // 처음 보는 사람이 모르는 말은 화면에서만 풀어 쓴다
-const nice = n => String(n).replace(/^(돼지(고기)?\s*)?목전지/, '돼지고기 앞다리 목살(목전지)').replace(/^(돼지(고기)?\s*)?(전지|전각)(?![가-힣])/, '돼지고기 앞다리살(전지)').replace(/^(돼지(고기)?\s*)?후지(?![가-힣])/, '돼지고기 뒷다리살(후지)');
+const nice = n => plainName(String(n)).replace(/^(돼지(고기)?\s*)?목전지/, '돼지고기 앞다리 목살(목전지)').replace(/^(돼지(고기)?\s*)?(전지|전각)(?![가-힣])/, '돼지고기 앞다리살(전지)').replace(/^(돼지(고기)?\s*)?후지(?![가-힣])/, '돼지고기 뒷다리살(후지)');
 const flat = n => n.replace(/ /g, '');
 const covers = (mine, want) => flat(mine) === flat(want) || same(mine, want) || want.startsWith(mine + ' ') || want.endsWith(' ' + mine) ||
-  (mine === '돼지고기' && want === '삼겹살') || (want === '돼지고기' && (mine.startsWith('돼지고기') || mine === '삼겹살')) ||
+  (mine === '돼지고기' && /^(통|대패|냉동)?\s?삼겹살$/.test(want)) || (want === '돼지고기' && (mine.startsWith('돼지고기') || mine === '삼겹살')) ||
   (want === '소고기' && mine.startsWith('소고기'));
 
 /* ---------- 저장 (이 브라우저에만) ---------- */
@@ -181,10 +183,12 @@ function mergeIng(list) {
   const by = new Map();
   for (const x of list) {
     const k = x.c.replace(/ /g, ''), a = by.get(k);
-    if (!a) { by.set(k, { ...x, qs: [x.q] }); continue; }
+    if (!a) { by.set(k, { ...x, qs: [x.q], ns: [x.n] }); continue; }
+    if (!a.ns.includes(x.n)) a.ns.push(x.n);
     a.qs.push(x.q); a.r = a.r || x.r;
   }
-  return [...by.values()].map(({ qs, ...x }) => {
+  return [...by.values()].map(({ qs, ns, ...x }) => {
+    if (ns.length > 1 && x.c === '마늘') x.n = '마늘';
     if (qs.length < 2) return x;
     // '1 (단위 확인) + 2 (단위 확인)' 은 표시를 끝에 한 번만
     const ask = ' (단위 확인)', unsure = qs.some(q => q && q.endsWith(ask));
@@ -195,6 +199,14 @@ function mergeIng(list) {
     return { ...x, q: same ? Math.round(m.reduce((t, v) => t + +v[1], 0) * 100) / 100 + m[0][2] : l.every(q => q === l[0]) && !/\d/.test(l[0] || '') ? l[0] || '' : l.join(' + ') };
   });
 }
+// 없어도 만들 수 있는 것은 '있으면 더 맛있어요'로 (12/31 김치만 담으면 김치볶음밥에 '소시지, 대파 필요'). pages.py 도 같이 쓴다
+function soften(r) {
+  const garnish = /^(대파|쪽파|실파|청양\s?고추|홍\s?고추|풋\s?고추)$/, extra = /햄|스팸|소시지|소세지|비엔나|삼겹|돼지|참치|액젓|치킨\s?스톡|올리브/;
+  for (const x of r.ing) {
+    if (garnish.test(x.c) && !/파|고추|개장/.test(r.dish)) x.r = 0;
+    if (r.dish === '김치볶음밥' && extra.test(x.c)) x.r = 0;
+  }
+}
 // 받은 자료를 화면용으로 정리. recipe/pages.py 도 이 함수를 그대로 써서 앱과 개수·묶음이 같다
 function prepare(rows) {
   const count = {};
@@ -202,6 +214,7 @@ function prepare(rows) {
     const o = { id: r.id, title: String(r.t).normalize('NFC'), ch: r.ch, views: r.v, likes: r.l, steps: Array(r.ns || 0).fill(''), serv: r.p, sv: r.sv, vq: r.vq, chef: r.c, dish: d.m,
       ing: r.g.filter(([n, q]) => !TOOLS.test(n) && !(!q && r.g.some(([m]) => m === n + '팩'))).map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
     o.ing = mergeIng(o.ing);
+    soften(o);
     for (const x of o.ing) if (!x.b) count[x.c] = (count[x.c] || 0) + 1;
     byId[o.id] = o; return o;
   }) }));
@@ -269,6 +282,7 @@ const MAINS = [
   [/돼지/, '돼지고기', /^(?!.*육수).*(돼지|삼겹|목살|앞다리|뒷다리|갈비|껍데기|안심|등심)/],
   [/떡갈비/, '다진 고기', /고기|갈비|민찌|패티/], [/^(?!.*(닭|떡)).*갈비/, '갈비', /갈비|LA/], [/곱창|막창/, '곱창', /곱창|막창|대창/], [/족발/, '족발', /족/],
   [/^식혜/, '엿기름', /엿기름|엿질금/], [/추어탕/, '미꾸라지', /미꾸라지|추어/], [/도라지/, '도라지', /도라지/], [/가자미/, '가자미', /가자미/], [/진미채/, '진미채', /진미채|오징어(실)?채/], [/애호박(볶음|전|찌개)/, '애호박', /호박/],
+  [/마늘(볶음밥|빵|바게트|장아찌|구이)/, '마늘', /마늘(?!종|쫑)/],
   [/도토리묵/, '도토리묵', /도토리묵|^묵$/], [/두부/, '두부', /두부/], [/계란|달걀/, '계란', /계란|달걀|노른자/], [/콩나물/, '콩나물', /콩나물/], [/버섯/, '버섯', /버섯/],
   [/어묵/, '어묵', /어묵|오뎅/], [/스팸/, '스팸', /스팸|^햄/], [/햄(?!버거)/, '햄', /햄|스팸|소시지|소세지|비엔나/], [/만두/, '만두', /만두/],
   [/치즈/, '치즈', /치즈/], [/참치/, '참치', /참치(?!액|진국|소스)/], [/멸치(주먹밥|볶음|김밥)/, '멸치', /멸치(?!액|육수|다시|가루)/],
@@ -406,8 +420,9 @@ function fit(d) {
   let best = null;
   for (const r of d.rs) {
     const m = miss(r), u = used(r);
-    const c = { r, m, u };
-    if (!best || m.length < best.m.length || (m.length === best.m.length && (myStar(r) - myStar(best.r) || r.on - best.r.on || !!r.steps.length - !!best.r.steps.length || u.length - best.u.length || r.views - best.r.views) > 0)) best = c;
+    const c = { r, m, u, w: r.ing.some(x => x.r && !x.b && u.some(n => covers(n, x.c))) ? 1 : 0 };
+    // 냉장고 재료를 주재료로 쓰는 레시피를 먼저 (12/31 김치를 담았는데 볶음밥 대표가 계란볶음밥이라 김치볶음밥이 안 보임)
+    if (!best || c.w > best.w || (c.w === best.w && m.length < best.m.length) || (c.w === best.w && m.length === best.m.length && (myStar(r) - myStar(best.r) || r.on - best.r.on || !!r.steps.length - !!best.r.steps.length || u.length - best.u.length || r.views - best.r.views) > 0)) best = c;
   }
   return { d, ...best, k: best.u.length && d.kinds.includes(best.r.dish) ? best.r.dish : '' };
 }
@@ -434,7 +449,7 @@ function level(f) {
 }
 const dday = n => n < 0 ? '기한 지남' : n ? `D-${n}` : '오늘까지';
 const hurry = f => { const u = urgent(); return f.u.filter(n => u.some(x => x.n === n)).length; };
-const fits = () => DISH.map(fit).filter(f => f.u.length).sort((a, b) => a.m.length - b.m.length || hurry(b) - hurry(a) || mainUse(b) - mainUse(a) || b.u.length - a.u.length || b.d.pop - a.d.pop);
+const fits = () => DISH.map(fit).filter(f => mainUse(f)).sort((a, b) => a.m.length - b.m.length || hurry(b) - hurry(a) || mainUse(b) - mainUse(a) || b.u.length - a.u.length || b.d.pop - a.d.pop);
 
 const man = n => n >= 1e8 ? (n / 1e8).toFixed(1) + '억' : n >= 1e4 ? Math.round(n / 1e4).toLocaleString() + '만' : n.toLocaleString();
 const TINT = ['#F3E3B8','#F9E3A8','#EADFCC','#F6DCD3','#DCE9DD','#E3E6F0'];
@@ -685,7 +700,7 @@ const V = {
     const pool = kind ? d.rs.filter(r => r.dish === kind) : d.rs;
     const mine = S.fridge.length > 0;
     const byMine = (a, b) => miss(a).length - miss(b).length || b.on - a.on || used(b).length - used(a).length || b.views - a.views;
-    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '조회순', likes: '좋아요순', chef: '셰프' };
+    const sorts = { ...(mine ? { mine: '내 재료 순' } : {}), views: '추천순', likes: '좋아요순', chef: '셰프' };
     const sort = sorts[st.sort] ? st.sort : mine ? 'mine' : 'views';
     const rs = [...pool].filter(r => sort !== 'chef' || r.chef).sort((a, b) => !a.steps.length - !b.steps.length || (sort === 'chef' ? 0 : b.on - a.on) || (sort === 'mine' ? byMine(a, b) : sort === 'likes' ? b.likes - a.likes : b.views - a.views));   // 만드는 순서가 없는 것은 뒤로
     const stat = r => sort === 'likes' ? '좋아요 ' + man(r.likes) : '조회 ' + man(r.views);
@@ -728,14 +743,15 @@ const V = {
   saved() {
     const rs = S.saved.map(id => byId[id]).filter(Boolean);
     const show = rs.filter(r => st.sf === 'all' || (st.sf === 'can' && !miss(r).length) || (st.sf === 'new' && !S.rev[r.id]));
-    return `${logo}<div class="pad" style="padding-top:12px"><h1>저장한 레시피</h1><div class="chips" style="margin:14px 0"${rs.length ? '' : ' hidden'}>${[['all','전체'],['can','지금 되는 것'],['new','안 만들어본 것']].map(([k, t]) => `<button class="chip${st.sf === k ? ' sel' : ''}" data-sf="${k}">${t}</button>`).join('')}</div>${show.map(r => recRow(r, true)).join('') || `<div class="empty">${rs.length ? '여기에 맞는 레시피가 없어요.' : "레시피에서 '저장'을 누르면 여기 모여요."}</div>`}${rs.length > 1 ? '<button class="cta" data-random>저장한 것 중에 하나 골라줘</button>' : ''}${seenBox()}</div>`;
+    return `${logo}<div class="pad" style="padding-top:12px"><h1>저장한 레시피</h1><div class="chips" style="margin:14px 0"${rs.length ? '' : ' hidden'}>${[['all','전체'],['can','지금 되는 것'],['new','안 만들어본 것']].map(([k, t]) => `<button class="chip${st.sf === k ? ' sel' : ''}" data-sf="${k}">${t}</button>`).join('')}</div>${show.map(r => recRow(r, true)).join('') || `<div class="empty">${rs.length ? '여기에 맞는 레시피가 없어요.' : "레시피에서 '저장'을 누르면 여기 모여요."}${rs.length ? '' : '<button class="line" data-tab="home" style="margin-top:12px">요리 고르러 가기</button>'}</div>`}${rs.length > 1 ? '<button class="cta" data-random>저장한 것 중에 하나 골라줘</button>' : ''}${seenBox()}</div>`;
   }
 };
 // 처음 만드는 사람에게: 조회순은 그대로 두고, 분량·순서가 다 있는 것 중 가장 많이 본 것을 위에 한 칸 (12/30)
 const saveLabel = on => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="${on ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M6 4h12a1 1 0 0 1 1 1v16l-7-4-7 4V5a1 1 0 0 1 1-1z"/></svg>${on ? '저장됨' : '저장'}`;
+const NOTFIRST = new Set(['kR77WlHRZrs']);   // 썸네일에 '1/2편'처럼 반쪽으로 보이는 영상
 function startHere(rs, sort) {
   if (sort !== 'views' && sort !== 'mine') return null;
-  const ok = r => r.on && full(r) && (r.ns || r.steps.length) >= 3;
+  const ok = r => !NOTFIRST.has(r.id) && r.on && full(r) && (r.ns || r.steps.length) >= 3;
   if (!rs.length || ok(rs[0])) return null;
   // 냉장고 순일 때는 1위보다 더 사야 하는 것을 권하지 않는다
   const pick = rs.filter(r => ok(r) && (sort !== 'mine' || miss(r).length <= miss(rs[0]).length)).sort((a, b) => b.views - a.views)[0];

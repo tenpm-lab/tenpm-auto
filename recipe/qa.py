@@ -41,6 +41,9 @@ CHECK = r'''async () => {
   for (const w of ['김치볶음밥', '로제떡볶이', '소고기미역국']) if (top1(w) !== w) add('고친 것이 다시 깨짐', `검색 ${w} → ${top1(w)}`);
   S.fridge = []; for (const n of ['밥', '김치', '계란', '두부']) addItem(n);
   if (top1('볶음밥') !== '볶음밥') add('고친 것이 다시 깨짐', '냉장고가 차면 볶음밥 검색이 작은 요리 이름으로 뜸');
+  S.fridge = []; addItem('김치');
+  if (!fits().some(f => view(f).name === '김치볶음밥' && !f.m.length)) add('고친 것이 다시 깨짐', '김치만 담으면 김치볶음밥이 바로 됨');
+  if (fits().some(f => view(f).name === '곰탕')) add('고친 것이 다시 깨짐', '곁들임만 겹치는 요리 추천');
   S.fridge = [];
   if (DISH.some(d => d.rs.some(r => r.ing.some(x => !x.q && r.ing.some(y => y.n === x.n + '팩'))))) add('고친 것이 다시 깨짐', '팩과 낱말이 겹치는 재료');
   if (canon('범일진간장') !== '진간장') add('고친 것이 다시 깨짐', '상표 붙은 간장');
