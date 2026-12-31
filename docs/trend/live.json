@@ -3712,7 +3712,7 @@
   {
    "kw": "항공기",
    "first": "17:31",
-   "last": "19:30",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -3742,7 +3742,7 @@
   {
    "kw": "초과근무",
    "first": "17:46",
-   "last": "19:30",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -3766,7 +3766,7 @@
   {
    "kw": "가요대제전 2026",
    "first": "18:16",
-   "last": "19:30",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -3794,7 +3794,7 @@
   {
    "kw": "배스킨라빈스",
    "first": "18:32",
-   "last": "19:30",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -3822,7 +3822,7 @@
   {
    "kw": "경기일보",
    "first": "18:32",
-   "last": "19:30",
+   "last": "19:32",
    "best": 2,
    "news": [
     {
@@ -3850,7 +3850,7 @@
   {
    "kw": "승리",
    "first": "18:46",
-   "last": "19:30",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -3907,8 +3907,8 @@
   },
   {
    "kw": "김흥국",
-   "first": "19:30",
-   "last": "19:30",
+   "first": "19:32",
+   "last": "19:32",
    "best": 1,
    "news": [
     {
@@ -3935,8 +3935,8 @@
   },
   {
    "kw": "홍수",
-   "first": "19:30",
-   "last": "19:30",
+   "first": "19:32",
+   "last": "19:32",
    "best": 2,
    "news": [
     {
@@ -3963,8 +3963,8 @@
   },
   {
    "kw": "보신각",
-   "first": "19:30",
-   "last": "19:30",
+   "first": "19:32",
+   "last": "19:32",
    "best": 6,
    "news": [
     {
@@ -3987,41 +3987,10 @@
     }
    ],
    "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
+   "sec2": []
   }
  ],
  "why": {
-  "로또1256": {
-   "why": "로또 1256회 1등 당첨번호가 공개됐대요.",
-   "topic": "로또 1256회 1등 당첨번호",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "lotto tickets"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003167300331631.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01476006645682456&mediaCodeNo=257",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3235/3110876248_e8df4b1322_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6512d0d4-3920-4566-a7a6-17f3190e22fe/thumb/?format=json",
-    "by": "dpstyles™",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/77725780@N00/3110876248"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTwe_Znwygs2DgX9oVTci5NSTAr5CJc0wZXeioU7HvtlPO9Tz61zZeBsigx1c",
-   "story": "제1256회 로또복권 1등 당첨번호가 공개됐어요. 당첨번호는 9, 10, 15, 21, 23, 40이며 2등 보너스 번호는 28이에요. 1등 당첨자는 15명이며 각각 20억1천만 원의 당첨금을 받게 돼요."
-  },
   "입스위치 대 브렌트퍼드": {
    "why": "두 팀의 경기를 앞두고 감독 교체가 팀 운명을 바꿀 것 같지 않대요.",
    "topic": "입스위치 브렌트퍼드 경기",
@@ -21289,6 +21258,66 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyukb8AYv6ewf8cjic_Rs983kfos4gCiozYpNuoRZm48tpeswEjLF4YXhWWY"
   },
+  "서동주": {
+   "why": "비트코인으로 3배 수익을 냈으나 미국 부동산에 투자했다가 대폭락을 맞았대요.",
+   "topic": "서동주 비트코인 투자 실패",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bitcoin cryptocurrency chart"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46893819.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612313230v",
+   "story": "방송인 겸 변호사 서동주가 비트코인 투자로 3배 수익을 거뒀던 사연을 공개했어요. 하지만 미국 부동산에 투자했다가 대폭락을 맞아 큰 손해를 보고 집을 처분했다고 해요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
+    "by": "Jim Makos",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3jihRlEWV7twa4NbCMliedz_2wYJFp24a4IvvfkP3Gvk7QZq91A5D0bVN70g"
+  },
+  "네팔": {
+   "why": "네팔 대홍수로 실종되었던 한국인 9명 중 2명의 시신이 넉 달 만에 확인되었대요.",
+   "topic": "네팔 홍수 실종 한국인 시신",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "flood disaster recovery"
+   },
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/31/8588a17d-f435-4b34-9d26-d2622654efc9.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335690",
+   "story": "지난 8월 네팔 대홍수로 실종되었던 한국인 9명 중 2명의 시신이 넉 달 만에 확인되었대요. 외교부는 네팔 정부를 통해 신원을 확인하고 유족의 뜻에 따라 후속 절차를 지원하고 있대요. 아직 돌아오지 못한 7명은 여전히 실종 상태예요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6001/5951439576_b20c0b2a6b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/35b3171c-a4eb-404b-9dc4-a82eec26a33a/thumb/?format=json",
+    "by": "DFID - UK Department for International D",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/14214150@N02/5951439576"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q"
+  },
   "홍백가합전": {
    "why": "일본 홍백가합전 남성팀에 정통 엔카 가수가 한 명도 없어서 장르 쇠락의 방증이 되고 있어요.",
    "topic": "일본 홍백가합전 엔카 실종",
@@ -21349,58 +21378,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIddSRwQLyGqTk_UUYl1i8thSR2idYGigHH2_q5HXfBk6tthhOIKdPnPwavzY"
   },
-  "서동주": {
-   "why": "비트코인으로 3배 수익을 냈으나 미국 부동산에 투자했다가 대폭락을 맞았대요.",
-   "topic": "서동주 비트코인 투자 실패",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bitcoin cryptocurrency chart"
-   },
-   "img": "https://img.hankyung.com/photo/202612/01.46893819.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/202612313230v",
-   "story": "방송인 겸 변호사 서동주가 비트코인 투자로 3배 수익을 거뒀던 사연을 공개했어요. 하지만 미국 부동산에 투자했다가 대폭락을 맞아 큰 손해를 보고 집을 처분했다고 해요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
-    "by": "Jim Makos",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3jihRlEWV7twa4NbCMliedz_2wYJFp24a4IvvfkP3Gvk7QZq91A5D0bVN70g"
-  },
-  "배스킨라빈스": {
-   "why": "새해 첫 이달의 맛으로 초코 빠삭 츄러스를 출시했대요.",
-   "topic": "배스킨라빈스 신제품 출시",
-   "tag": "",
-   "by": "AI",
-   "ev": "신상",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "ice cream scoop"
-   },
-   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261231095657059290204ead079118023320059.jpg&nmt=12",
-   "imgs": "로이슈",
-   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12",
-   "story": "배스킨라빈스가 2027년 1월 새해 첫 이달의 맛으로 초코 빠삭 츄러스를 출시한대요. 초콜릿과 솔티 바닐라 아이스크림에 츄러스 재료를 더해 달콤 짭짤한 맛과 바삭한 식감을 구현했어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR75p2XrGXds3t2S2l8XPHLqaaSOFdnqjHpJAUFQUzFx1E-hU72Q5P7U_P3Aco"
-  },
   "가요대제전 2026": {
    "why": "31일 밤 8시 50분에 생방송으로 개최된다고 해요.",
    "topic": "2026 MBC 가요대제전 개최",
@@ -21430,9 +21407,9 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3yusDCGl2zqtrs7NNT3pwuNKuTcqHkkghIHOjwYoAJy_K9J9ZV_RMFBlZSfw"
   },
-  "초과근무": {
-   "why": "초과근무 1일 4시간 상한이 폐지되고 인증 시간이 완화됐대요.",
-   "topic": "공무원 초과근무 상한 개편",
+  "보신각": {
+   "why": "제야의 종 행사를 맞아 오늘 오후 6시부터 보신각 일대 차량이 통제된대요.",
+   "topic": "보신각 일대 13시간 차량 통제",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -21441,23 +21418,124 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "flood disaster recovery"
+    "q": "street traffic control"
    },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/31/8588a17d-f435-4b34-9d26-d2622654efc9.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12335690",
-   "story": "지난 8월 네팔 대홍수로 실종되었던 한국인 9명 중 2명의 시신이 넉 달 만에 확인되었대요. 외교부는 네팔 정부를 통해 신원을 확인하고 유족의 뜻에 따라 후속 절차를 지원하고 있대요. 아직 돌아오지 못한 7명은 여전히 실종 상태예요.",
+   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404570001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231105300001",
+   "story": "오늘 제야의 종 타종 행사가 열리는 보신각 일대의 차량 통제가 시작된대요. 오후 6시부터 13시간 동안 교통이 통제된다고 해요. 경찰과 정부는 현장 안전 관리 점검에 나섰대요.",
    "sd": "2026-12-31",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/6001/5951439576_b20c0b2a6b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/35b3171c-a4eb-404b-9dc4-a82eec26a33a/thumb/?format=json",
-    "by": "DFID - UK Department for International D",
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/06/Summer_Streets_-_Traffic_Control_%283823998708%29.jpg",
+    "s": "https://api.openverse.org/v1/images/9d90b2d2-8230-4142-9553-76888c680b23/thumb/?format=json",
+    "by": "Marianne O'Leary",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/14214150@N02/5951439576"
+    "src": "https://commons.wikimedia.org/w/index.php?curid=142441361"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmxwBRB3WQsznA0hJ2XyJu_-Grc9pjzyoArLDr-EHw81KGajX2mC1G2GSeFyU"
+  },
+  "경기일보": {
+   "why": "",
+   "tag": "",
+   "by": "기사",
+   "topic": "",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135295074.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Culture/article/all/20261231/135294600/2"
+  },
+  "배스킨라빈스": {
+   "why": "새해 첫 이달의 맛으로 초콜릿과 츄러스를 조합한 초코 빠삭 츄러스를 출시했대요.",
+   "topic": "배스킨라빈스 신제품 출시",
+   "tag": "",
+   "by": "AI",
+   "ev": "신상",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "ice cream scoop cone"
+   },
+   "img": "https://cliimage.commutil.kr/phpwas/restmb_allidxmake.php?pp=002&idx=999&simg=20261231095657059290204ead079118023320059.jpg&nmt=12",
+   "imgs": "로이슈",
+   "imgu": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12",
+   "story": "배스킨라빈스가 새해 첫 이달의 맛으로 '초코 빠삭 츄러스'를 출시했대요. 진한 초콜릿 아이스크림과 솔티 바닐라 아이스크림에 츄러스 재료를 더해 달콤 짭짤한 맛과 바삭한 식감을 살렸대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/1339/855848513_515a9f66ba_b.jpg",
+    "s": "https://api.openverse.org/v1/images/9aa6a74e-6fd7-4476-8bd0-8bfdd2082c67/thumb/?format=json",
+    "by": "jessicafm",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/94953676@N00/855848513"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR75p2XrGXds3t2S2l8XPHLqaaSOFdnqjHpJAUFQUzFx1E-hU72Q5P7U_P3Aco"
+  },
+  "김흥국": {
+   "why": "정치 활동을 중단한 김흥국의 몰라보게 달라진 근황이 전해졌대요.",
+   "topic": "김흥국 탈모와 부은 얼굴 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "hair loss worry"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3acff86a904f43eb8eb7a476050e4056_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/culture/12247017",
+   "story": "정치 활동을 중단한 가수 김흥국의 근황이 공개됐대요. 동료 남궁옥분의 SNS를 통해 털모자를 쓰고 부은 얼굴과 흰 수염을 한 모습이 전해졌어요. 사진 속 모습에 대중의 반응은 엇갈렸대요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/52969320935_aac1f3ded5_b.jpg",
+    "s": "https://api.openverse.org/v1/images/f70972c5-c825-4b0f-85ee-ec71f546c368/thumb/?format=json",
+    "by": "userpilot1",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/198537127@N06/52969320935"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4XYnofINvnvuWR_SVY6kcn8uDaLW0Mb3fdFt8WjqvfIokS7LN54H2k83FPvw"
+  },
+  "승리": {
+   "why": "만삭 아내를 두고 매주 유흥업소를 다녔으며 6억 원 생일파티를 했다는 추가 폭로가 나왔대요.",
+   "topic": "승리 유흥업소 방문 추가 폭로",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bitcoin cryptocurrency chart"
+   },
+   "img": "https://img.hankyung.com/photo/202612/01.46893819.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/202612313230v",
+   "story": "방송인 겸 변호사 서동주가 비트코인 투자로 3배 수익을 거뒀던 사연을 공개했어요. 하지만 미국 부동산에 투자했다가 대폭락을 맞아 큰 손해를 보고 집을 처분했다고 해요.",
+   "sd": "2026-12-31",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4255/35415689361_8609419da3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ad36c6cc-6e47-4e04-bd6a-e97946cf68c6/thumb/?format=json",
+    "by": "Jim Makos",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/70764453@N02/35415689361"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3jihRlEWV7twa4NbCMliedz_2wYJFp24a4IvvfkP3Gvk7QZq91A5D0bVN70g"
   },
   "항공기": {
    "why": "제주항공이 국내 LCC 최초로 김포공항에 격납고를 임차해 정비 역량을 강화했대요.",
@@ -21490,103 +21568,65 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReCRUHmSgyi3UcLQairuWftAMS_bYPQRfDvJyKCDrmUWokyxtcA5FL1vtIDGg"
   },
-  "승리": {
-   "why": "만삭 아내 출산을 앞두고 유흥업소를 주 3회 다녔다는 추가 폭로가 나왔대요.",
-   "topic": "승리 유흥업소 방문 추가 폭로",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nightclub neon sign"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123110593753150_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
-   "story": "그룹 빅뱅 출신 승리가 만삭 아내의 출산을 앞두고 유흥업소를 주 3회 방문했다는 추가 폭로가 나왔대요. 최근 공개된 넷플릭스 다큐멘터리에서 버닝썬 게이트와 관련된 새로운 증언들이 등장해 눈길을 끌고 있어요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
-  },
-  "홍수": {
-   "why": "네팔 대홍수로 실종되었던 한국인 9명 중 2명의 시신이 확인되었대요.",
-   "topic": "네팔 홍수 실종 한국인 시신",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "flooded river disaster"
-   },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/31/8588a17d-f435-4b34-9d26-d2622654efc9.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12335690",
-   "story": "지난 8월 네팔 대홍수로 실종되었던 한국인 9명 중 2명의 시신이 확인되었대요. 넉 달 만에 시신을 수습해 신원을 확인한 것으로 31일 전해졌어요. 정부는 유족의 뜻에 따라 후속 절차를 지원할 예정이에요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q"
-  },
-  "보신각": {
-   "why": "제야의 종 행사로 오늘 오후 6시부터 보신각 일대 차량이 13시간 동안 통제된대요.",
-   "topic": "보신각 일대 차량 통제",
+  "초과근무": {
+   "why": "초과근무 1일 4시간 상한이 폐지되고 인증 시간이 완화됐대요.",
+   "topic": "공무원 초과근무 상한 개편",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
    "sec2": [
-    "생활"
+    "정치"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "traditional korean pavilion"
+    "q": "government office desk"
    },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122404570001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231105300001",
-   "story": "제야의 종 타종 행사가 열리면서 오늘 오후 6시부터 보신각 일대 차량이 13시간 동안 통제된대요. 경찰은 연말연시 행사에 많은 인파가 몰릴 것에 대비해 안전 관리에 나섰어요.",
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123015402031950_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950",
+   "story": "공무원 초과근무 1일 4시간 상한이 폐지되고 월 57시간은 유지되기로 했대요. 정부가 초과근무 인증 시간을 1시간에서 2시간으로 완화하는 방안을 추진해요. 현장의 불편이 이어지자 운영 방식을 개선하기로 한 것이에요.",
    "sd": "2026-12-31",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmxwBRB3WQsznA0hJ2XyJu_-Grc9pjzyoArLDr-EHw81KGajX2mC1G2GSeFyU"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7022/6837944243_3f416f0d05_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ef3103d6-d490-47ac-a811-8db656a85e02/thumb/?format=json",
+    "by": "Orange County Archives",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/30346812@N07/6837944243"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgBa4HQP1nWtuHmdoXxOqbP-mT4pU7gmzzrywTjcJu4AukdT5myVis1YeSGRc"
   },
-  "경기일보": {
-   "why": "",
-   "tag": "",
-   "by": "기사",
-   "topic": "",
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135295074.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20261231/135294600/2"
-  },
-  "김흥국": {
-   "why": "정치 활동을 중단한다고 선언해 눈길을 끌었대요.",
-   "topic": "김흥국 정치 활동 중단 선언",
+  "홍수": {
+   "why": "네팔 대홍수 실종 한국인 9명 중 2명의 시신이 넉 달 만에 확인됐대요.",
+   "topic": "네팔 대홍수 실종 한국인 시신",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "microphone on stage"
+    "q": "flood disaster damage"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3acff86a904f43eb8eb7a476050e4056_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/culture/12247017",
-   "story": "가수 김흥국이 정치 활동을 중단하고 가수 본연의 자리로 돌아오겠다고 선언했어요. 최근 남궁옥분과의 만남에서 덥수룩한 수염과 부은 얼굴 등 달라진 근황이 공개되어 화제가 되었어요. 앞으로 음악과 예능 활동에 매진하겠다고 밝혔어요.",
+   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/31/8588a17d-f435-4b34-9d26-d2622654efc9.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335690",
+   "story": "지난 8월 네팔 대홍수로 실종됐던 한국인 9명 중 2명의 시신이 넉 달 만에 확인됐대요. 외교부는 네팔 정부를 통해 신원을 확인했다고 밝혔어요. 남은 7명은 여전히 실종 상태래요.",
    "sd": "2026-12-31",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4XYnofINvnvuWR_SVY6kcn8uDaLW0Mb3fdFt8WjqvfIokS7LN54H2k83FPvw"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3237/5801541007_422f35ae33_b.jpg",
+    "s": "https://api.openverse.org/v1/images/aff01a71-cc0f-4c78-bb4a-c2f73c2b9588/thumb/?format=json",
+    "by": "waterarchives",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/23487245@N08/5801541007"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q"
   }
  },
  "recent": [
@@ -32108,7 +32148,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVF4BF_eJEI4SxustRUlQ7TSdro2GiZ4JHHc-Smy0x5spIarTWsc4mbZwfuYg"
     }
    ],
-   "at": "2026-12-31 19:30",
+   "at": "2026-12-31 19:32",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -32130,7 +32170,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTbdhXdhFN72ZG394MlZ9Yur7csIfAYKS8GAKGJuK3Qe2Ec8wQjUReC2xQOrnI"
     }
    ],
-   "at": "2026-12-31 19:30",
+   "at": "2026-12-31 19:32",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -32158,7 +32198,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8lwreykmV2Fmn6OwUQv1ftm5VT5yKEZoSI3daUfWs4ph0EpDvCCDRM44AdBc"
     }
    ],
-   "at": "2026-12-31 19:30",
+   "at": "2026-12-31 19:32",
    "sec": "연예",
    "sec2": []
   },
@@ -32184,7 +32224,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1jTqXCU4EG-Ra48cfIJzmaGXa2yh12DOSqovME3CAAjcsj-popQCwQpl8lQA"
     }
    ],
-   "at": "2026-12-31 19:30",
+   "at": "2026-12-31 19:32",
    "sec": "생활",
    "sec2": []
   },
@@ -32210,7 +32250,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTF8fVZ52FRFPFRB-04zOc0QnhEYA9SlXykVi9VR2mYrF6XuXDzG79fI52vLAI"
     }
    ],
-   "at": "2026-12-31 19:30",
+   "at": "2026-12-31 19:32",
    "sec": "스포츠",
    "sec2": []
   },
@@ -32236,9 +32276,11 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi54n8b7vrrSX6DqCG_VpNKT6OBNWjgDNKU2Up1hB2f4hAvxnjS76a_kUFGNA"
     }
    ],
-   "at": "2026-12-31 19:30",
-   "sec": "연예",
-   "sec2": []
+   "at": "2026-12-31 19:32",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ]
   },
   {
    "kw": "김흥국",
@@ -32293,6 +32335,58 @@
    "sec2": []
   },
   {
+   "kw": "김흥국",
+   "news": [
+    {
+     "t": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
+     "u": "https://www.mk.co.kr/news/culture/12247017",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4XYnofINvnvuWR_SVY6kcn8uDaLW0Mb3fdFt8WjqvfIokS7LN54H2k83FPvw"
+    },
+    {
+     "t": "'내란나비 오명' 김흥국, 극심한 탈모에 부은 얼굴 안타까운 근황..\"일자리 잃어\" [핫피플]",
+     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/31/GBQTIYJYGYZGINRUMZSTOMJQMI/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR27aOZaueSJ7FCcGMlHr-28hyWj2in9Y7q498K9gzCYom_9IUvM7I_Ep9RcI0"
+    },
+    {
+     "t": "'정치 활동 중단 선언' 김흥국, 얼굴 부쩍 달라져…\"안타까워\"",
+     "u": "https://www.newsis.com/view/NISX20261231_0003931465",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyKbs0hPNVQaexoDpIxSiSxMBtqXDjaMxP3O3mubvxPjDWF-vipJv8pUouLAM"
+    }
+   ],
+   "at": "2026-12-31 19:32",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "홍수",
+   "news": [
+    {
+     "t": "[단독] 네팔 대홍수 실종 한국인 9명 중 2명 시신 확인…넉 달 만 수습",
+     "u": "https://news.jtbc.co.kr/article/NB12335690",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUyiX_hxDa0xeWsvCCMYN_UGJZ7XGUYyn874UiKG1quNPrTYfBWRPJ5vYqj0Q"
+    },
+    {
+     "t": "외교부 \"네팔 홍수 실종 한국인 9명 중 2명 시신 신원 확인\"",
+     "u": "https://imnews.imbc.com/news/2026/politics/article/10004495_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRBAy84b4_4qgZaRiCpArtSOu2D4PQsMTnTcy5krH4iSLBDiFUEy8gMNHCDWwo"
+    },
+    {
+     "t": "‘네팔홍수 실종자’ 한국인 2명 시신 찾았다…넉달만에 가족 품으로",
+     "u": "https://www.mk.co.kr/news/world/12246964",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRiDDRu-HmespbmlXx81cqZbBPlks2MhsIHJPmXmw8ZNG_Pu9eHpBnJDguGmjU"
+    }
+   ],
+   "at": "2026-12-31 19:32",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
    "kw": "보신각",
    "news": [
     {
@@ -32314,18 +32408,16 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRK1iyThmdylT3ki6qvsl4LsQWEsNtIL1m27ToAVia3MzlZHtB_YTUk2bAZ2w"
     }
    ],
-   "at": "2026-12-31 19:30",
+   "at": "2026-12-31 19:32",
    "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
+   "sec2": []
   }
  ],
  "hits": {
   "a1f345f98": "삼전 닉스",
   "c92ac215e": "2026 mbc 연기대상"
  },
- "updated": "2026-12-31 19:30",
+ "updated": "2026-12-31 19:32",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -32410,10 +32502,12 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi54n8b7vrrSX6DqCG_VpNKT6OBNWjgDNKU2Up1hB2f4hAvxnjS76a_kUFGNA"
     }
    ],
-   "mark": "new",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
+   "mark": "down",
+   "d": -1,
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ]
   },
   {
    "kw": "배스킨라빈스",
@@ -32438,9 +32532,65 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT1jTqXCU4EG-Ra48cfIJzmaGXa2yh12DOSqovME3CAAjcsj-popQCwQpl8lQA"
     }
    ],
+   "mark": "down",
+   "d": -1,
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "보신각",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "韓총리, 전국 한파·대설 예보에 \"취약계층 보호에 만전\"",
+     "u": "https://www.yna.co.kr/view/AKR20261231105300001",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmxwBRB3WQsznA0hJ2XyJu_-Grc9pjzyoArLDr-EHw81KGajX2mC1G2GSeFyU"
+    },
+    {
+     "t": "경찰, 연말연시 행사 안전 관리에 1만 2천 명 배치",
+     "u": "https://imnews.imbc.com/replay/2026/nw1700/article/10004502_36981.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0jhDWx2Ov8mIPKAb8W2v0roKwrdBHo5Q6Qy98ityPk8FIuxo_w9WWydRj6xs"
+    },
+    {
+     "t": "‘제야의 종’ 보러 간다면…오늘 오후 6시부터 보신각 일대 13시간 차량 통제",
+     "u": "https://www.donga.com/news/Society/article/all/20261231/135297157/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRK1iyThmdylT3ki6qvsl4LsQWEsNtIL1m27ToAVia3MzlZHtB_YTUk2bAZ2w"
+    }
+   ],
    "mark": "new",
    "d": 0,
-   "sec": "생활",
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "가요대제전 2026",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "카리나부터 아이쇼스피드까지…'2026 MBC 가요대제전' 오늘(31일) 개최",
+     "u": "https://enews.imbc.com/News/RetrieveNewsInfo/530090",
+     "s": "iMBC 연예",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRuwmJBuwwl52ZGHsjUmS5QQf1DRNRi0y2XCvypd-myrheyohPuXgpMRZbMMs"
+    },
+    {
+     "t": "[공지] 261230 (수) aespa 2026 MBC 가요대제전 사전녹",
+     "u": "https://weverse.io/aespa/notice/42178?hl=ko",
+     "s": "Weverse",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkCO3qzb7qGj146ZuhpV9gSr6DOW0reT01UJy4O_GowXr8HO5UidMSN_YInUA"
+    },
+    {
+     "t": "‘MBC 가요대제전' 화려한 라인업, 아이쇼스피드 스페셜 무대",
+     "u": "https://enter.etoday.co.kr/news/view/307429",
+     "s": "비즈엔터",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8lwreykmV2Fmn6OwUQv1ftm5VT5yKEZoSI3daUfWs4ph0EpDvCCDRM44AdBc"
+    }
+   ],
+   "mark": "up",
+   "d": 3,
+   "sec": "연예",
    "sec2": []
   },
   {
@@ -32556,36 +32706,6 @@
    ]
   },
   {
-   "kw": "캐디",
-   "traffic": "",
-   "news": [
-    {
-     "t": "골프장 갈때마다 ‘5만원권 3장’… 캐디피 손본다",
-     "u": "https://www.munhwa.com/article/11642533",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjyukb8AYv6ewf8cjic_Rs983kfos4gCiozYpNuoRZm48tpeswEjLF4YXhWWY"
-    },
-    {
-     "t": "“아차, 캐디피!” 첫 티샷 앞두고 ATM으로 뛰는 골퍼들…이젠 카드 가능?",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8752908",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9c_GwGjzpjw6NE5rBXmwLOkFDWm0_57iTkia9eT9k2uMxi3RfHC-gzDIYOTk"
-    },
-    {
-     "t": "현금으로 주던 골프장 캐디피, 카드·간편결제로",
-     "u": "https://www.chosun.com/economy/economy_general/2026/12/31/RFGOKRVQCNCNLIFPPJPYFWJQCA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSq2EaCitdUcRdcqraBGl_yTXLUz-v0lgXoaOsXQn6WVChm9uGF6zugxEnArwo"
-    }
-   ],
-   "mark": "down",
-   "d": -4,
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
    "kw": "장례",
    "traffic": "",
    "news": [
@@ -32606,6 +32726,36 @@
      "u": "https://www.jangsunews.co.kr/news/articleView.html?idxno=4727",
      "s": "장수신문",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0Yd2lrDUFIDt3HZMh09B2CisyHyJsrVcgW2V6LeWQgzw_sNflNuxrKiII_6k"
+    }
+   ],
+   "mark": "down",
+   "d": -3,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "홍백가합전",
+   "traffic": "",
+   "news": [
+    {
+     "t": "日홍백가합전 남성팀에 정통 엔카가수 '0명'…\"장르 쇠락 방증\"",
+     "u": "https://www.yna.co.kr/view/AKR20261229128400073",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtptalY-4o_R-L4d3p4IgSKGtHCfEEYy-y4bmhFbHUOhIBPMpWBO6opkDDg2E"
+    },
+    {
+     "t": "“솔직히 질린다”…’4연패 논란’ 유명 밴드, 연말 가요제 세 번 나온다 [MHN:글로벌]",
+     "u": "https://mhnse.com/news/articleView.html?idxno=1760067",
+     "s": "MHN스포츠",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIaUjW7qPY0AKz6SkGnoYPW9lWZi0BLqv6iXHkF8Qf-ZVK8CWfAg2fg5b0n8I"
+    },
+    {
+     "t": "원로 가수와 아이돌, 애니송 가수가 한 무대에서 대결한다…일본 대중음악의 역사 '홍백가합전'",
+     "u": "https://www.jaturi.kr/news/articleView.html?idxno=27990",
+     "s": "자투리경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS1gYBMQgM6dpdTEj-J9_-nFM0typBUbV9nlMtVNeNwcsNGjXyKIFuNjLcd_NI"
     }
    ],
    "mark": "down",
