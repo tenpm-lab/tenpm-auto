@@ -467,7 +467,7 @@
   {
    "kw": "디스패치",
    "first": "01:17",
-   "last": "03:46",
+   "last": "04:02",
    "best": 1,
    "news": [
     {
@@ -495,7 +495,7 @@
   {
    "kw": "이도현",
    "first": "01:17",
-   "last": "03:46",
+   "last": "04:02",
    "best": 2,
    "news": [
     {
@@ -523,7 +523,7 @@
   {
    "kw": "황정음",
    "first": "01:17",
-   "last": "03:46",
+   "last": "04:02",
    "best": 3,
    "news": [
     {
@@ -691,7 +691,7 @@
   {
    "kw": "이찬원",
    "first": "01:31",
-   "last": "03:46",
+   "last": "04:02",
    "best": 1,
    "news": [
     {
@@ -719,7 +719,7 @@
   {
    "kw": "주가",
    "first": "01:39",
-   "last": "03:46",
+   "last": "04:02",
    "best": 1,
    "news": [
     {
@@ -749,7 +749,7 @@
   {
    "kw": "멜론",
    "first": "01:39",
-   "last": "03:46",
+   "last": "04:02",
    "best": 2,
    "news": [
     {
@@ -777,7 +777,7 @@
   {
    "kw": "새해 첫날",
    "first": "02:01",
-   "last": "03:46",
+   "last": "04:02",
    "best": 1,
    "news": [
     {
@@ -807,7 +807,7 @@
   {
    "kw": "오늘",
    "first": "02:16",
-   "last": "03:46",
+   "last": "04:02",
    "best": 6,
    "news": [
     {
@@ -18243,6 +18243,28 @@
     "src": "https://www.flickr.com/photos/35034347371@N01/393464812"
    }
   },
+  "이찬원": {
+   "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
+   "topic": "미스터트롯4 마스터",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "trot singer microphone"
+   },
+   "img": "https://www.chosun.com/resizer/v2/H2NKME7JLBH7TJRXVYB56PIYH4.jpg?auth=1d7f1a9485d93c929617049cb723287c1172f1de594a8cee6cb51a301360bbbf&width=1200&height=630&focal=1152,439",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
+   "story": "가수 이찬원이 TV조선 미스터트롯4에 특별 마스터로 합류했어요. 이번 방송에서는 시리즈 최초로 세 명씩 팀을 이뤄 맞붙는 삼인전이 도입됐어요. 예측할 수 없는 경연 흐름 속에서 앞으로의 결과가 어떻게 나올지 주목돼요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
+  },
   "멜론": {
    "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
    "topic": "천강 김설현 종영 소감",
@@ -18272,78 +18294,27 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
   },
-  "디스패치": {
-   "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
-   "topic": "디스패치 신년 열애설",
-   "tag": "",
+  "이도현": {
+   "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
+   "topic": "이도현 영화 남벌 출연",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
    "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "breaking news paparazzo"
+    "t": "person",
+    "q": "Lee Do-hyun"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3c1711c1274f4dc48db5eb20d62635c2_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/entertain/12246832",
-   "story": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요. 뷔와 장원영의 열애설이 온라인상에서 확산됐어요. 하지만 보도 여부는 아직 확인되지 않았어요.",
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1229/202612291048505961_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+   "story": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요. 조선 초기를 배경으로 9인의 활약을 그린 무협 액션물이에요. 정현준과 고우진 등도 함께 출연해요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
    "ft": 1
-  },
-  "오늘": {
-   "why": "1월 1일 금요일을 맞아 오늘의 띠별 및 별자리 운세가 공개되었대요.",
-   "topic": "오늘 띠별 별자리 운세",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "horoscope zodiac signs"
-   },
-   "img": "https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&width=1200&height=630&focal=620,320",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-   "story": "1월 1일 금요일을 맞아 띠별 및 별자리 운세가 공개되었대요. CDMO 규제지원법도 오늘부터 시행돼요. 부산은 큰 추위가 없고 아침 최저 5도를 기록했어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4008/4647978359_2215c6597b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/390d1ac6-cdc1-4bc1-a367-85fc7d2c5ea8/thumb/?format=json",
-    "by": "Vegan Feast Catering",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/25128194@N02/4647978359"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
-  },
-  "이찬원": {
-   "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
-   "topic": "미스터트롯4 마스터",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trot singer microphone"
-   },
-   "img": "https://www.chosun.com/resizer/v2/H2NKME7JLBH7TJRXVYB56PIYH4.jpg?auth=1d7f1a9485d93c929617049cb723287c1172f1de594a8cee6cb51a301360bbbf&width=1200&height=630&focal=1152,439",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-   "story": "가수 이찬원이 TV조선 미스터트롯4에 특별 마스터로 합류했어요. 이번 방송에서는 시리즈 최초로 세 명씩 팀을 이뤄 맞붙는 삼인전이 도입됐어요. 예측할 수 없는 경연 흐름 속에서 앞으로의 결과가 어떻게 나올지 주목돼요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
   },
   "주가": {
    "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
@@ -18376,26 +18347,57 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
   },
-  "이도현": {
-   "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
-   "topic": "이도현 영화 남벌 출연",
-   "tag": "스포츠",
+  "새해 첫날": {
+   "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
+   "topic": "새해 첫날 최강 한파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "heavy snow winter cold"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107700001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231096700061",
+   "story": "새해 첫날 전국에 눈비가 내리고 최강 한파가 찾아왔어요. 서울 아침 최저기온이 영하 14도에서 영하 16도까지 떨어지는 등 매서운 추위가 기승을 부렸어요. 경기도는 연말연시 강설과 강추위에 대비해 재난안전대책본부 비상 1단계를 가동했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
+    "by": "Dominic's pics",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
+  },
+  "디스패치": {
+   "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
+   "topic": "디스패치 신년 열애설",
+   "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "Lee Do-hyun"
+    "t": "thing",
+    "q": "breaking news paparazzo"
    },
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1229/202612291048505961_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-   "story": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요. 조선 초기를 배경으로 9인의 활약을 그린 무협 액션물이에요. 정현준과 고우진 등도 함께 출연해요.",
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3c1711c1274f4dc48db5eb20d62635c2_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/entertain/12246832",
+   "story": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요. 뷔와 장원영의 열애설이 온라인상에서 확산됐어요. 하지만 보도 여부는 아직 확인되지 않았어요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
    "ft": 1
   },
   "황정음": {
@@ -18427,36 +18429,34 @@
     "src": "https://www.flickr.com/photos/20961302@N00/4831614624"
    }
   },
-  "새해 첫날": {
-   "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
-   "topic": "새해 첫날 최강 한파",
+  "오늘": {
+   "why": "1월 1일 금요일을 맞아 오늘의 띠별 및 별자리 운세가 공개되었대요.",
+   "topic": "오늘 띠별 별자리 운세",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "생활",
-   "sec2": [
-    "사회"
-   ],
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "heavy snow winter cold"
+    "q": "horoscope zodiac signs"
    },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/31/PYH2026123107700001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231096700061",
-   "story": "새해 첫날 전국에 눈비가 내리고 최강 한파가 찾아왔어요. 서울 아침 최저기온이 영하 14도에서 영하 16도까지 떨어지는 등 매서운 추위가 기승을 부렸어요. 경기도는 연말연시 강설과 강추위에 대비해 재난안전대책본부 비상 1단계를 가동했어요.",
+   "img": "https://www.chosun.com/resizer/v2/5IGLZDMABVE3FH4TEHBX53HF5E.jpg?auth=67b64aeaf47c28fa02dc263af79116256eae079c70a8b66c21dc10712506b4af&width=1200&height=630&focal=620,320",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+   "story": "1월 1일 금요일을 맞아 띠별 및 별자리 운세가 공개되었대요. CDMO 규제지원법도 오늘부터 시행돼요. 부산은 큰 추위가 없고 아침 최저 5도를 기록했어요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/5170/5225466525_56b0df064f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/e7ad8c07-40d6-469b-9a9c-9f8c0f44fddc/thumb/?format=json",
-    "by": "Dominic's pics",
+    "u": "https://live.staticflickr.com/4008/4647978359_2215c6597b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/390d1ac6-cdc1-4bc1-a367-85fc7d2c5ea8/thumb/?format=json",
+    "by": "Vegan Feast Catering",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/64097751@N00/5225466525"
+    "src": "https://www.flickr.com/photos/25128194@N02/4647978359"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
   }
  },
  "recent": [
@@ -29642,7 +29642,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "연예",
    "sec2": []
   },
@@ -29668,7 +29668,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "연예",
    "sec2": []
   },
@@ -29694,7 +29694,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "연예",
    "sec2": []
   },
@@ -29850,7 +29850,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "연예",
    "sec2": []
   },
@@ -29876,7 +29876,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29904,7 +29904,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "연예",
    "sec2": []
   },
@@ -29930,7 +29930,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7Cm5ile4AAZQqRflh2-ZIa5nvVxC87JAtNR3_Gje2rg86YsjCWNvEccL9wPg"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29958,13 +29958,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrIGKNxklQpaN37jpzMiRi6HXtrJkmiO-hcPP3E8Cf2CrNXL9M1-8fZ96D-XE"
     }
    ],
-   "at": "2027-01-01 03:46",
+   "at": "2027-01-01 04:02",
    "sec": "생활",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-01 03:46",
+ "updated": "2027-01-01 04:02",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
