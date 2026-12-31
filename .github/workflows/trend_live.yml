@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main   # 12/31 대기하던 작업이 옛 파일로 시작해 합칠 때 실검이 두 번 들어갔음
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"

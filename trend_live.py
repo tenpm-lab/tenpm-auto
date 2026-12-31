@@ -865,6 +865,10 @@ def main():
                 break
     print("지난 검색어 사진 찾기:", tried, "개 기사 확인")
     print("한 줄 설명 예:", " / ".join(f'{d["kw"]}={why.get(d["kw"], {}).get("why", "")}' for d in day[:15]))
+    uniq = {}
+    for x in items:   # 12/31 같은 검색어는 저장 전에 하나로
+        uniq.setdefault(norm(x["kw"]), x)
+    items = list(uniq.values())
     data = {
         "date": today,
         "day": day,

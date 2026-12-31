@@ -1566,6 +1566,7 @@ Promise.all([
   fetch("live.json?v="+Math.floor(Date.now()/3e5)).then(r=>r.ok?r.json():null).catch(()=>null)
 ]).then(([d,w,l])=>{WD=(w.items||[]).map(x=>({...x,status:"steady"}));
   d.items.forEach(i=>i.s0=i.status);D=d.items;LIVE=l;
+  if(l&&l.items){const s=new Set();l.items=l.items.filter(x=>{const k=x.kw.replace(/\s/g,"").toLowerCase();return !s.has(k)&&!!s.add(k)})}
   const H=(l&&l.date===TODAY&&l.hits)||{};
   /* 12/15 사장님 "우 to the 영 to the 우 가 갑자기 왜떳지? 엄청 옜날건데? … 다시 떠오른 이유도 명시가 되야할듯?" → 옛 항목이 실검에 오르면 '다시 뜸' + 그 실검의 '왜 떴냐면' */
   /* 12/15 사장님 "우 투더영 투더 우도 사실 별 이슈가 없었던데" (멜라니아가 오찬에서 언급해 실검) → 옛 말은 '다시 뜸' 표시·창 안 상자만, 순위·상태는 안 올림 */
