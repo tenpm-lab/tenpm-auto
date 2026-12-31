@@ -160,7 +160,7 @@ function prepare(rows) {
   const count = {};
   DISH = rows.map(d => ({ name: d.m, upd: d.u, rs: d.r.map(r => {
     const o = { id: r.id, title: String(r.t).normalize('NFC'), ch: r.ch, views: r.v, likes: r.l, steps: Array(r.ns || 0).fill(''), serv: r.p, sv: r.sv, vq: r.vq, chef: r.c, dish: d.m,
-      ing: r.g.filter(([n]) => !TOOLS.test(n)).map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
+      ing: r.g.filter(([n, q]) => !TOOLS.test(n) && !(!q && r.g.some(([m]) => m === n + '팩'))).map(([n, q, req]) => { const c = canon(n); return { n, q, c, r: req, b: BASIC.has(c) ? 1 : 0 }; }) };
     for (const x of o.ing) if (!x.b) count[x.c] = (count[x.c] || 0) + 1;
     byId[o.id] = o; return o;
   }) }));
@@ -645,7 +645,9 @@ const V = {
     const pick = startHere(rs, sort), far = rs.indexOf(pick) >= 3;
     const rank = (r, k) => `<button class="rank${k === 0 ? ' first' : ''}" data-rec="${esc(r.id)}"><span class="shot">${EMBED ? `<img src="https://i.ytimg.com/vi/${encodeURIComponent(r.id)}/${k ? 'mqdefault' : 'hqdefault'}.jpg" alt="" loading="lazy">` : ''}<i>${k + 1}</i></span>${cardText(r, stat(r), '', r === pick)}</button>`;
     const how = { mine: '냉장고 재료로 덜 사도 되는 것부터예요.', views: '유튜브 조회수가 많은 것부터예요.', likes: '유튜브 좋아요가 많은 것부터예요.', chef: '셰프 채널만 조회수순으로 모았어요.' }[sort];
-    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${how}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${far ? `<button class="starter" data-rec="${esc(pick.id)}"><small>처음이라면 이 레시피</small><b class="two-line">${esc(tidy(pick.title))}</b><span class="one-line">${esc(pick.ch)} · 조회 ${man(pick.views)}</span></button>` : ''}${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
+    // 요리 이름·만드는 순서가 있는 영상을 앞에 두므로, 조회수순이 아닐 때는 그렇게 말한다 (12/31 떡국 143만이 7위)
+    const byViews = sort !== 'views' || rs.every((r, k) => !k || rs[k - 1].views >= r.views);
+    return head('요리') + `<div class="pad"><h1 style="font-size:26px">${esc(kind || d.name)}</h1><p class="sub" style="margin:2px 0 8px">레시피 ${pool.length}개 · ${byViews ? how : '요리 이름·만드는 순서가 분명한 영상부터, 조회수순이에요.'}</p><button class="chip" data-share="d" style="margin-bottom:12px">${SHARE}공유하기</button>${d.kinds.length ? `<div class="tabs">${['', ...d.kinds].map(k => `<button class="tab${kind === k ? ' on' : ''}" data-kind="${esc(k)}">${k ? esc(k) : '전체'}</button>`).join('')}</div>` : ''}<div class="segs">${Object.entries(sorts).map(([k, t]) => `<button class="${sort === k ? 'on' : ''}" data-sort="${k}">${t}</button>`).join('')}</div>${far ? `<button class="starter" data-rec="${esc(pick.id)}"><small>처음이라면 이 레시피</small><b class="two-line">${esc(tidy(pick.title))}</b><span class="one-line">${esc(pick.ch)} · 조회 ${man(pick.views)}</span></button>` : ''}${rs.slice(0, st.rl).map(rank).join('') || '<div class="empty">이 요리에는 아직 셰프 채널 레시피가 없어요.</div>'}${rs.length > st.rl ? `<button class="line" data-morerec>레시피 더 보기 (${rs.length - st.rl}개 남음)</button>` : ''}</div>`;
   },
   rec() {
     const r = byId[cur.arg]; if (!r) return V.home();
