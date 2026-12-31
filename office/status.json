@@ -2,7 +2,7 @@
  "top": {
   "followers": "79",
   "posts_total": 145,
-  "clicks": 7,
+  "clicks": 11,
   "earn": 0,
   "today": 0,
   "next": "20:30",
@@ -90,14 +90,14 @@
    "role": "클릭 0이면 원인 찾고 고치기",
    "wf": "insights.yml",
    "when": "매일 23:40",
-   "did": "12/30 점검: 글 1개 · 조회 8 · 클릭 0 → 표본 적음",
+   "did": "12/31 점검: 글 1개 · 조회 40 · 클릭 0 → 표본 적음",
    "note": "",
    "count": "",
-   "xp": 37,
+   "xp": 38,
    "lv": 4,
    "next_xp": 48,
    "month_xp": 0,
-   "prev_xp": 28
+   "prev_xp": 29
   },
   {
    "id": "weekly",
@@ -361,5 +361,5 @@
    ]
   ]
  },
- "updated": "2027-01-01 00:01"
+ "updated": "2027-01-01 06:16"
 }
