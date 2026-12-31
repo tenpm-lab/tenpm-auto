@@ -719,7 +719,7 @@
   {
    "kw": "주가",
    "first": "01:39",
-   "last": "07:01",
+   "last": "07:28",
    "best": 1,
    "news": [
     {
@@ -749,7 +749,7 @@
   {
    "kw": "멜론",
    "first": "01:39",
-   "last": "07:01",
+   "last": "07:28",
    "best": 2,
    "news": [
     {
@@ -777,20 +777,20 @@
   {
    "kw": "새해 첫날",
    "first": "02:01",
-   "last": "07:01",
+   "last": "07:28",
    "best": 1,
    "news": [
+    {
+     "t": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+     "u": "https://www.yna.co.kr/view/AKR20270101008000034",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBnasprkB__0KcOSJADwGFwPmpcfGhR_WDvE9ek9o3UdJcGpj7Ssgwti5jax4"
+    },
     {
      "t": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
      "u": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
      "s": "머니투데이",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPEupnYFFcGYjTBSjxoJdQVAgebnmPacUvGx6ORZY_ZNguGGx3ltDHeNLURGw"
-    },
-    {
-     "t": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
-     "u": "https://www.yna.co.kr/view/AKR20270101008700054",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbbPcPyM6gGet7C9tInYHX9rym30hwmvJZ5LXKJv3ly-1jDky6Lihtu7ZKIcI"
     },
     {
      "t": "[뉴스7 헤드라인]",
@@ -835,7 +835,7 @@
   {
    "kw": "넥슨",
    "first": "05:16",
-   "last": "07:01",
+   "last": "07:28",
    "best": 1,
    "news": [
     {
@@ -861,38 +861,127 @@
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "원자력 잠수함",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 1,
+   "news": [
+    {
+     "t": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+     "u": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
+     "s": "나우뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZvD8EdGVG0JG_mBqeZrjxe_rR91xQ274riHvh0ODUh4hOr6CK42O9OyQKGVA"
+    },
+    {
+     "t": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
+     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBi91CByFuAscvW3ag46ZYYW6ymEDHUVIbRBuvWe-Bbe9m6cPW9KGWOgEQuxU"
+    },
+    {
+     "t": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261229098451504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MRZjbaM_cH2Q2jNTF1puKBFNHuAnAgTRiIx5ZTe__jEWshT8nHyGfTWgVDg"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이데일리",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 2,
+   "news": [
+    {
+     "t": "[오늘의 운세/1월 1일]",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
+    },
+    {
+     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
+    }
+   ],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 3,
+   "news": [
+    {
+     "t": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+     "u": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
+     "s": "글로벌이코노믹",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3TL-2r3nEro8dPWRh5QC6OYMeMxKMeXv9EZCA3x1Ny3WD-2VjrH3hFCx-L00"
+    },
+    {
+     "t": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+     "u": "https://www.yna.co.kr/view/AKR20261230073700062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqemnQ-yBkNCIQi8EhF6YjkchCL-LclQbmT4Io4-k4z9DaHgn8w2WkokvmzmE"
+    },
+    {
+     "t": "속초시 보훈수당 3종 월 5만원 인상… 내년 1월부터",
+     "u": "https://www.ajunews.com/view/20261230214551546",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "장은실",
+   "first": "07:28",
+   "last": "07:28",
+   "best": 4,
+   "news": [
+    {
+     "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
+     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+    },
+    {
+     "t": "'골때녀' 소희, 상큼한 미소",
+     "u": "https://www.news1.kr/photos/8288867",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUqkCqfRwPUOkPtA_AfgXi2A-I3HKUDJkeFgAGcEQSG20VdqC_LmKq3i3jYY"
+    },
+    {
+     "t": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
+     "u": "https://www.ajunews.com/view/20261230230451568",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "박지훈": {
-   "why": "프로야구 LG가 FA 박동원의 보상선수로 두산 내야수 박지훈을 지명했대요.",
-   "topic": "박동원 보상선수 박지훈",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball player batting"
-   },
-   "img": "https://img7.yna.co.kr/etc/inner/KR/2026/12/27/AKR20261227033800007_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261227033800007",
-   "story": "프로야구 LG 트윈스가 FA 자격으로 두산 베어스로 이적한 박동원의 보상선수로 내야수 박지훈을 지명했어요. LG는 현금 대신 두산의 25인 보호선수 외 특별 지명으로 박지훈을 선택해 내야진을 보강했어요. 박지훈은 통산 217경기에 출전한 내외야 유틸리티 자원이에요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3311/3510895527_8d5705bc6e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3d0034c6-afa2-4dc3-ae24-7f941c8e3a0b/thumb/?format=json",
-    "by": "Pierre-Olivier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8215047@N02/3510895527"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6CHUERTqgiD3nkfFFUemXlO-QMTG4zxuNOABzAbkzwQlbzwAqpk9GANHp3fE"
-  },
   "사발렌카": {
    "why": "세계 2위 안드레예바와 3위 사발렌카가 더 식스 결승에서 격돌한대요.",
    "topic": "안드레예바 사발렌카 더 식스 결승",
@@ -9603,37 +9692,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDD03-UZeXrnpYI0HnWCW3bXqvx6rNp1GFC0yIXpsYQf_MfPaUrt5I7KpJbeA"
   },
-  "원자력 잠수함": {
-   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
-   "topic": "한국형 핵잠수함 건조 추진",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nuclear submarine"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
-   "story": "정부가 내년에 한국형 핵추진잠수함 상세설계와 건조로 직행해 연료 구상을 추진하고 있어요. 우라늄 덩어리를 들여와 직접 만들고, 원자로는 국내 자체 개발하며 연료만 미국에서 이전받는 방안이에요. 통상적인 개발 과정의 기술 수준을 이미 확보했다는 판단에서 추진 중이래요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
-    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
-    "by": "Allocer",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
-  },
   "스완지 시티 대 qpr": {
    "why": "엄지성 선수가 시즌 5호 도움을 기록하며 3경기 연속 공격포인트를 올렸대요.",
    "topic": "엄지성 시즌 5호 도움 기록",
@@ -12729,37 +12787,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS_FG1vTS38mG8HHPgoxtLI_nRQrfEhoyXk3Uw1B7gbWkr_Qfd74mibVJAEA"
   },
-  "이데일리": {
-   "why": "제천시에서 80세 이상 어르신을 부양하는 중장년층에게 효도수당 60만 원을 준대요.",
-   "topic": "80세 이상 효도수당 지급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "happy elderly parents"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003711700388841.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
-   "story": "충북 제천시가 내년부터 80세 이상 어르신을 부양하는 중장년층에게 연간 60만 원의 효도수당을 지급해요. 제천시 중장년 효도수당 지원 조례 시행에 따라 지원 대상이 확대되었어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Angular_cheilitis1.jpg",
-    "s": "https://api.openverse.org/v1/images/0a23bfa2-3aa4-4950-bc01-d7c79eecc2bf/thumb/?format=json",
-    "by": "Matthew Ferguson 57",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=45719116"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds"
-  },
   "베냐민 네타냐후": {
    "why": "실각 후에도 총리 관저 퇴거를 거부해 신임 총리가 호텔 생활을 한대요.",
    "topic": "네타냐후 총리 관저 거부",
@@ -14678,37 +14705,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=147149088"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3HplWSkwdLSsUxxoF6YkXWEQ5rfinLR0bjhxiuD-ZCAw2n2sb9XTDGbRzukM"
-  },
-  "국가유공자": {
-   "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
-   "topic": "국가유공자 연말 지원",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "donation volunteer work"
-   },
-   "img": "https://img.tf.co.kr/article/home/2026/12/27/202643911798336820.jpg",
-   "imgs": "더팩트",
-   "imgu": "https://news.tf.co.kr/read/national/2405763.htm",
-   "story": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요. 신천지자원봉사단 등 여러 단체가 보훈 봉사와 생활 지원에 나섰어요. 속초시는 새해부터 보훈수당을 연간 60만 원으로 인상한다고 해요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3421/3303154926_e82972b8bc_b.jpg",
-    "s": "https://api.openverse.org/v1/images/91207f43-108a-4c54-8e89-ecbbcfa4a306/thumb/?format=json",
-    "by": "Brian Glanz",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88978189@N00/3303154926"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzfz2z-ss3auvDVmhpnGniqTI1B99hylpnqJTEIi07kN-03VnDkIVQEIv5ig"
   },
   "광명시": {
    "why": "수원과 함께 광명시의 돔구장 유치 운명이 31일에 판가름 난대요.",
@@ -18273,37 +18269,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
   },
-  "넥슨": {
-   "why": "대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었대요.",
-   "topic": "넥슨 투톱 체제 시험대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "game company office building"
-   },
-   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004270_504891_199.png",
-   "imgs": "IT조선",
-   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
-   "story": "넥슨이 대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었어요. 개발은 강대현, 투자는 이승면이 맡는 투톱 체제로 개편되었어요. 앞으로 던파 반등과 AI 활용한 개발 효율화가 과제로 꼽혀요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3351/3481319452_e843b4e2df_b.jpg",
-    "s": "https://api.openverse.org/v1/images/46735a6d-7e8b-4d13-87ee-e6a7e030c26b/thumb/?format=json",
-    "by": "Tony Fischer Photography",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/22714323@N06/3481319452"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
-  },
   "이찬원": {
    "why": "미스터트롯4 마스터 예심 결과와 새로운 규칙들이 공개됐대요.",
    "topic": "미스터트롯4 마스터",
@@ -18355,6 +18320,50 @@
     "src": "https://www.flickr.com/photos/20961302@N00/4831614624"
    }
   },
+  "디스패치": {
+   "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
+   "topic": "디스패치 신년 열애설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "breaking news paparazzo"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3c1711c1274f4dc48db5eb20d62635c2_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/entertain/12246832",
+   "story": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요. 뷔와 장원영의 열애설이 온라인상에서 확산됐어요. 하지만 보도 여부는 아직 확인되지 않았어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
+   "ft": 1
+  },
+  "이도현": {
+   "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
+   "topic": "이도현 영화 남벌 출연",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "Lee Do-hyun"
+   },
+   "img": "https://image.ytn.co.kr/general/jpg/2026/1229/202612291048505961_t.jpg",
+   "imgs": "YTN",
+   "imgu": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
+   "story": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요. 조선 초기를 배경으로 9인의 활약을 그린 무협 액션물이에요. 정현준과 고우진 등도 함께 출연해요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
+   "ft": 1
+  },
   "주가": {
    "why": "스페이스X가 앤트로픽 AI를 도용했다가 적발됐대요.",
    "topic": "스페이스X AI 무단 도용",
@@ -18386,27 +18395,128 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCZylXo96IgrVH4O83bkU0hQ9IySVNi8dlIB4BFN3l4qRaZzD8tIDefhJYDe4"
   },
-  "디스패치": {
-   "why": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요.",
-   "topic": "디스패치 신년 열애설",
+  "이데일리": {
+   "why": "제천시에서 80세 이상 어르신을 부양하는 중장년층에게 효도수당 60만 원을 준대요.",
+   "topic": "80세 이상 효도수당 지급",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
-   "sec2": [],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "breaking news paparazzo"
+    "q": "happy elderly parents"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.3c1711c1274f4dc48db5eb20d62635c2_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/entertain/12246832",
-   "story": "2027년 1월 1일 디스패치 신년 열애 보도와 관련해 공식 예고가 없대요. 뷔와 장원영의 열애설이 온라인상에서 확산됐어요. 하지만 보도 여부는 아직 확인되지 않았어요.",
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26123001003711700388841.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
+   "sd": "2027-01-01",
+   "st": 1,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Angular_cheilitis1.jpg",
+    "s": "https://api.openverse.org/v1/images/0a23bfa2-3aa4-4950-bc01-d7c79eecc2bf/thumb/?format=json",
+    "by": "Matthew Ferguson 57",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=45719116"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds"
+  },
+  "국가유공자": {
+   "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
+   "topic": "국가유공자 연말 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "donation volunteer work"
+   },
+   "img": "https://img.tf.co.kr/article/home/2026/12/27/202643911798336820.jpg",
+   "imgs": "더팩트",
+   "imgu": "https://news.tf.co.kr/read/national/2405763.htm",
+   "story": "속초시가 내년 1월 1일부터 국가유공자와 유가족에게 지급하는 보훈수당 3종을 월 5만 원씩 인상해요. 기업과 단체들도 격려품 전달과 봉사활동으로 국가유공자를 지원했어요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSDtLnMdNpUBTX1xZVgATDlowFI086EaQvk5rSNpxHpIBYAgCbwBbLvCSrxkk",
-   "ft": 1
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3421/3303154926_e82972b8bc_b.jpg",
+    "s": "https://api.openverse.org/v1/images/91207f43-108a-4c54-8e89-ecbbcfa4a306/thumb/?format=json",
+    "by": "Brian Glanz",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88978189@N00/3303154926"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfzfz2z-ss3auvDVmhpnGniqTI1B99hylpnqJTEIi07kN-03VnDkIVQEIv5ig"
+  },
+  "넥슨": {
+   "why": "대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었대요.",
+   "topic": "넥슨 투톱 체제 시험대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "game company office building"
+   },
+   "img": "https://cdn.it.chosun.com/news/photo/202612/3000000004270_504891_199.png",
+   "imgs": "IT조선",
+   "imgu": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+   "story": "넥슨이 대표 교체와 함께 세 분기 만에 작년 영업이익을 넘었어요. 개발은 강대현, 투자는 이승면이 맡는 투톱 체제로 개편되었어요. 앞으로 던파 반등과 AI 활용한 개발 효율화가 과제로 꼽혀요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3351/3481319452_e843b4e2df_b.jpg",
+    "s": "https://api.openverse.org/v1/images/46735a6d-7e8b-4d13-87ee-e6a7e030c26b/thumb/?format=json",
+    "by": "Tony Fischer Photography",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/22714323@N06/3481319452"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxjTGmvJD5Mhzcs4RuI7PR2n6e39V_TnS0iIS49UoegSg_XNLf3o0rhF6QG1U"
+  },
+  "원자력 잠수함": {
+   "why": "정부가 내년에 상세설계와 건조로 직행해 핵잠수함 연료 구상을 추진하고 있대요.",
+   "topic": "한국형 핵잠수함 건조 추진",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nuclear submarine"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/29/tmddk307_20261229_150308_dedbd4c6.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
+   "story": "정부가 원자력 추진 잠수함 건조를 위해 미국과 핵연료 도입 협의에 착수했어요. 미국에서 저농축우라늄을 들여와 국내 기술로 연료봉을 제작하는 방안을 추진하고 있대요. 내년 중 선체 건조 계약을 체결할 계획이에요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/c/c5/BrahMos_missie_on_Lada_class_non-nuclear_submarine_maqette.jpg",
+    "s": "https://api.openverse.org/v1/images/b33be2df-02cf-4e0a-a5e0-672b4aa1ee53/thumb/?format=json",
+    "by": "Allocer",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=8328645"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
   },
   "새해 첫날": {
    "why": "전국에 눈비가 내리고 새해 첫날에 최강 한파가 온대요.",
@@ -18439,6 +18549,35 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO614U75uBOe2eghIeMYqdZN6EJU1RBJfbVJrxpxeh3HZ1o2fiU97DsJ3duzI"
   },
+  "장은실": {
+   "why": "드레스 속에 숨겨진 반전 근육을 드러냈대요.",
+   "topic": "장은실 드레스 근육",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "red carpet dress"
+   },
+   "img": "https://www.chosun.com/resizer/v2/MVQTSN3FMEZDSMJXGMYGEYRQMY.jpg?auth=0dda3a89bad47cc84006e8a60851cb54204ad3fbfba12a8f2fea2472684a3563&width=530&height=278&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
+   "story": "레슬링 선수 장은실이 SBS 연예대상 포토월 행사에 참석했어요. 드레스 속에 숨겨진 반전 근육을 드러내며 눈길을 끌었대요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3863/15152182431_8167e86b1d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/d8a4707e-425a-47ba-95d7-c50983cc7639/thumb/?format=json",
+    "by": "Pascal Maramis",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/69101012@N04/15152182431"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+  },
   "멜론": {
    "why": "김설현이 천천히 강렬하게 종영 소감과 라이브를 공개했대요.",
    "topic": "천강 김설현 종영 소감",
@@ -18467,28 +18606,6 @@
     "src": "https://commons.wikimedia.org/wiki/File:170917_AOA_%EC%84%A4%ED%98%84_%EC%82%B4%EC%9D%B8%EC%9E%90%EC%9D%98_%EA%B8%B0%EC%96%B5%EB%B2%95_%EB%AC%B4%EB%8C%80%EC%9D%B8%EC%82%AC_04.jpg"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiOm3gHXuoPICLLpz6fKP9ZoLyc2hFgOVIfTu9MjEaL0I4YRuIyiUvdodkYfc"
-  },
-  "이도현": {
-   "why": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요.",
-   "topic": "이도현 영화 남벌 출연",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "Lee Do-hyun"
-   },
-   "img": "https://image.ytn.co.kr/general/jpg/2026/1229/202612291048505961_t.jpg",
-   "imgs": "YTN",
-   "imgu": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-   "story": "이병헌, 이동욱, 고윤정, 이도현 등이 영화 남벌의 초호화 라인업으로 크랭크인했대요. 조선 초기를 배경으로 9인의 활약을 그린 무협 액션물이에요. 정현준과 고우진 등도 함께 출연해요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU",
-   "ft": 1
   }
  },
  "recent": [
@@ -18913,88 +19030,6 @@
    "at": "2026-12-29 20:32",
    "sec": "정치",
    "sec2": []
-  },
-  {
-   "kw": "옥주현",
-   "news": [
-    {
-     "t": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749736",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ44wxMo4E9UE90RhXpQitK70v09v_GcQoJX8A7xXTmUMxobJ688XVmm_2kDH8"
-    },
-    {
-     "t": "이효리→성유리, 22년 만 '핑클' 컴백에 진심..멤버들 나란히 '열혈' 홍보",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/MM4GIMBSG5TGCYZZMEZTGMDBG4/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdh413_ZOHTNuVnULDhLFF4ph1dZZk5DTVO_X6oyXdCqjcE0DcHB8SqfjhA9w"
-    },
-    {
-     "t": "핑클, 2월 설특집쇼 ‘나우핑클’ 선보인다",
-     "u": "https://www.munhwa.com/article/11641729",
-     "s": "문화일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPU1OaXA1_igXD8DoK38tG5tHmXqDwv6wAcYQnhwvQf5NnEkIKNByyXFyNmwY"
-    }
-   ],
-   "at": "2026-12-29 07:01",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "삼성",
-   "news": [
-    {
-     "t": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
-     "u": "https://www.hankyung.com/article/202612285925i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWmA7euxhmPS_u3hCx3Z8bDgU2HJMP-rYnQ6aP-wwoCWhDevIqgNYaX1ccrc4"
-    },
-    {
-     "t": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
-     "u": "https://dbr.donga.com/kfocus/view/article_no/4244",
-     "s": "동아비즈니스리뷰",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH3b4D0xtlRSIqMyO44L29sqpS-Vm4VDAIzkOHvtPziGBPJL_tzyRJugM6TAU"
-    },
-    {
-     "t": "SK하이닉스, 차세대 HBM4E 8단 제품 양산 개시",
-     "u": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612281605281457",
-     "s": "YTN 사이언스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR3fMeV58ckv6FI_pI7N4ZrCqYt7oXhW6Is3-l7S3gScpU3eSQYleKplDeziM"
-    }
-   ],
-   "at": "2026-12-29 07:01",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "롯데그룹",
-   "news": [
-    {
-     "t": "전략은 지주로, 경영은 현장으로…신동빈의 인사 포석",
-     "u": "https://www.mediapen.com/news/view/1147280",
-     "s": "미디어펜",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5xGA-5sUz32-98V7t33OckOjK1I9eGpeHQhOjjI1e7d10VcK_TWeacqfvYfk"
-    },
-    {
-     "t": "[리더십] 롯데 3세 신유열 사장 지주 지분 0.07%",
-     "u": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088591",
-     "s": "뉴스클레임",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTvbLTBRK4vxAWWqqS-eVb2dQYtFbozh1NX-linHRdiNd6JRIa0h3zXPUBdtk"
-    },
-    {
-     "t": "지휘봉은 받았지만…롯데 신유열의 높아진 승계 허들 [재계 후계자들]",
-     "u": "https://www.sisajournal.com/news/articleView.html?idxno=398633",
-     "s": "시사저널",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ773yhX8EKNodibNgf6c_Dmsc0noi5QjFVTvM54FgzRmt3NofaAwYZOQUfDB8"
-    }
-   ],
-   "at": "2026-12-29 07:01",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
   },
   {
    "kw": "전라남도",
@@ -22236,25 +22271,25 @@
    "kw": "원자력 잠수함",
    "news": [
     {
+     "t": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+     "u": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
+     "s": "나우뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZvD8EdGVG0JG_mBqeZrjxe_rR91xQ274riHvh0ODUh4hOr6CK42O9OyQKGVA"
+    },
+    {
      "t": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
      "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
      "s": "조선일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBi91CByFuAscvW3ag46ZYYW6ymEDHUVIbRBuvWe-Bbe9m6cPW9KGWOgEQuxU"
     },
     {
-     "t": "‘우라늄 덩어리’ 들여와 직접 만든다?…한국형 핵잠의 연료 구상",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8750853",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG1ns33oEHF8LmyPWSIEEOxGZLrIlZ84ZyYsF-gKtyUGtjF_wZBaWsJFWOE0U"
-    },
-    {
-     "t": "핵잠 연료 '잉곳' 형태 도입 추진‥정부 \"미국과 별도 협정 필요, 신속 협의\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10003919_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRATwEODLmDZROxPpC4aVHFzLgmoiNEc_B4lSqzThFqKMoz2GJ3tZo7BBeAMxY"
+     "t": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261229098451504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MRZjbaM_cH2Q2jNTF1puKBFNHuAnAgTRiIx5ZTe__jEWshT8nHyGfTWgVDg"
     }
    ],
-   "at": "2026-12-30 07:31",
+   "at": "2027-01-01 07:28",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -25038,25 +25073,25 @@
    "kw": "이데일리",
    "news": [
     {
-     "t": "80세 이상 부모 모시고 살면 60만원 준다…‘효도수당’ 지급하는 이곳",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=04303366645683768&mediaCodeNo=257",
+     "t": "[오늘의 운세/1월 1일]",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
      "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-_ygp8z2CkB96zw9Mn-vaFNrukYmYfN8el5WU1msrw0iSHIadXs7Ns7jGGds"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
     },
     {
-     "t": "제천시, 80세 이상 어르신 부양 중장년층에 효도수당 60만원",
-     "u": "https://www.yna.co.kr/view/AKR20261230044100064",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8fpcHsFJpxkxc2KWqP_sHNGCs8NKTKdL2vSvtpQBcmFhjAAEe7tMoEESixXc"
-    },
-    {
-     "t": "“1인당 60만원 드립니다” 46~64세만 해당…새해부터 ‘효도수당’ 준다는 ‘이곳’",
-     "u": "https://www.sedaily.com/article/20132750",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdgKogybt55gjcb68oyqwbG5pbSxNKgtGJFDq8k_xlv_bUnHX09bKgrruUuvQ"
+     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
     }
    ],
-   "at": "2026-12-30 22:31",
+   "at": "2027-01-01 07:28",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -26542,25 +26577,25 @@
    "kw": "국가유공자",
    "news": [
     {
-     "t": "국가유공자 곁 지킨 따뜻한 동행… 세대를 잇는 보훈 봉사",
-     "u": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120764",
-     "s": "충청매일",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRG9jsXNjn2dIqXY23xSxYOVx3C94SZYZ7t4w7nkkCQlEwoFIEa7yUueZQRnk"
+     "t": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+     "u": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
+     "s": "글로벌이코노믹",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3TL-2r3nEro8dPWRh5QC6OYMeMxKMeXv9EZCA3x1Ny3WD-2VjrH3hFCx-L00"
     },
     {
-     "t": "[행복한 동행⑲] “내년에도 자주 봐요”… 영웅들과 정으로 물들인 연말",
-     "u": "https://www.newscj.com/news/articleView.html?idxno=3461112",
-     "s": "천지일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRdkb1dJjI6Q2LCkgswvpgXzrDDZzyf_8GYNUfPAJMCEMU0PsZVqJbff2dEs9c"
+     "t": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+     "u": "https://www.yna.co.kr/view/AKR20261230073700062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqemnQ-yBkNCIQi8EhF6YjkchCL-LclQbmT4Io4-k4z9DaHgn8w2WkokvmzmE"
     },
     {
-     "t": "신천지자원봉사단, 국가유공자 보훈봉사 ‘영웅담’진행…총 100여 차례 봉사",
-     "u": "https://www.metroseoul.co.kr/article/20261230500278",
-     "s": "메트로신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQulNxijJABJr5M85G9y3nTQmmPLs3Z6zxAQlJnqBMOylUau2acUYRPy3bwCb0"
+     "t": "속초시 보훈수당 3종 월 5만원 인상… 내년 1월부터",
+     "u": "https://www.ajunews.com/view/20261230214551546",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
     }
    ],
-   "at": "2026-12-31 10:32",
+   "at": "2027-01-01 07:28",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29692,7 +29727,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "at": "2027-01-01 07:01",
+   "at": "2027-01-01 07:28",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29720,7 +29755,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "at": "2027-01-01 07:01",
+   "at": "2027-01-01 07:28",
    "sec": "연예",
    "sec2": []
   },
@@ -29728,16 +29763,16 @@
    "kw": "새해 첫날",
    "news": [
     {
+     "t": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+     "u": "https://www.yna.co.kr/view/AKR20270101008000034",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBnasprkB__0KcOSJADwGFwPmpcfGhR_WDvE9ek9o3UdJcGpj7Ssgwti5jax4"
+    },
+    {
      "t": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
      "u": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
      "s": "머니투데이",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPEupnYFFcGYjTBSjxoJdQVAgebnmPacUvGx6ORZY_ZNguGGx3ltDHeNLURGw"
-    },
-    {
-     "t": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
-     "u": "https://www.yna.co.kr/view/AKR20270101008700054",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbbPcPyM6gGet7C9tInYHX9rym30hwmvJZ5LXKJv3ly-1jDky6Lihtu7ZKIcI"
     },
     {
      "t": "[뉴스7 헤드라인]",
@@ -29746,7 +29781,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3jRd4C3zpr3F3tVkuSFZ_sLD76aCuRjWLhuIsqjHNk3BIKuwFw0HmrJYCDDc"
     }
    ],
-   "at": "2027-01-01 07:01",
+   "at": "2027-01-01 07:28",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29800,20 +29835,164 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
     }
    ],
-   "at": "2027-01-01 07:01",
+   "at": "2027-01-01 07:28",
    "sec": "경제",
    "sec2": [
     "IT"
    ]
+  },
+  {
+   "kw": "장은실",
+   "news": [
+    {
+     "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
+     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+    },
+    {
+     "t": "'골때녀' 소희, 상큼한 미소",
+     "u": "https://www.news1.kr/photos/8288867",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUqkCqfRwPUOkPtA_AfgXi2A-I3HKUDJkeFgAGcEQSG20VdqC_LmKq3i3jYY"
+    },
+    {
+     "t": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
+     "u": "https://www.ajunews.com/view/20261230230451568",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
+    }
+   ],
+   "at": "2027-01-01 07:28",
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-01 07:01",
+ "updated": "2027-01-01 07:28",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "원자력 잠수함",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+     "u": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
+     "s": "나우뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZvD8EdGVG0JG_mBqeZrjxe_rR91xQ274riHvh0ODUh4hOr6CK42O9OyQKGVA"
+    },
+    {
+     "t": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
+     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBi91CByFuAscvW3ag46ZYYW6ymEDHUVIbRBuvWe-Bbe9m6cPW9KGWOgEQuxU"
+    },
+    {
+     "t": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20261229098451504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-MRZjbaM_cH2Q2jNTF1puKBFNHuAnAgTRiIx5ZTe__jEWshT8nHyGfTWgVDg"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "이데일리",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[오늘의 운세/1월 1일]",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
+    },
+    {
+     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "국가유공자",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+     "u": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
+     "s": "글로벌이코노믹",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3TL-2r3nEro8dPWRh5QC6OYMeMxKMeXv9EZCA3x1Ny3WD-2VjrH3hFCx-L00"
+    },
+    {
+     "t": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+     "u": "https://www.yna.co.kr/view/AKR20261230073700062",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqemnQ-yBkNCIQi8EhF6YjkchCL-LclQbmT4Io4-k4z9DaHgn8w2WkokvmzmE"
+    },
+    {
+     "t": "속초시 보훈수당 3종 월 5만원 인상… 내년 1월부터",
+     "u": "https://www.ajunews.com/view/20261230214551546",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc7hWFeeJFj6cMTnWRzwX9qpKzjh0Pwrivw5Lxfk73hqvFhAz5QbGHCzKBfMc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "장은실",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[사진]장은실, '드레스에 숨긴 반전 근육'",
+     "u": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeCqBIT0enQpbMHNgbWkCr_CkQAyrLwxsw-bkuRuIneI-UGg2-uku94M98yjo"
+    },
+    {
+     "t": "'골때녀' 소희, 상큼한 미소",
+     "u": "https://www.news1.kr/photos/8288867",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzUqkCqfRwPUOkPtA_AfgXi2A-I3HKUDJkeFgAGcEQSG20VdqC_LmKq3i3jYY"
+    },
+    {
+     "t": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
+     "u": "https://www.ajunews.com/view/20261230230451568",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2DvrvPjliViMlVr-TFEGy7DQfH3BqiSXaZfQ22MPMsQcMuatFAKzxkFfN768"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
   {
    "kw": "넥슨",
    "traffic": "100+",
@@ -29837,8 +30016,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSP3gFJ2s2iXxCZcGo757djO5WK8AM5zbkBu8TbH_6fxd78xcjKl4wUXl6M1Gg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29846,19 +30025,19 @@
   },
   {
    "kw": "새해 첫날",
-   "traffic": "200000+",
+   "traffic": "20000+",
    "news": [
+    {
+     "t": "새해 첫날 매서운 한파…충청·전라·제주에는 많은 눈",
+     "u": "https://www.yna.co.kr/view/AKR20270101008000034",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBnasprkB__0KcOSJADwGFwPmpcfGhR_WDvE9ek9o3UdJcGpj7Ssgwti5jax4"
+    },
     {
      "t": "[오늘 날씨] 낮에도 전국 영하권 추위…충남·전라 많은 눈",
      "u": "https://www.mt.co.kr/society/2027/01/01/2026123117330612547",
      "s": "머니투데이",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPEupnYFFcGYjTBSjxoJdQVAgebnmPacUvGx6ORZY_ZNguGGx3ltDHeNLURGw"
-    },
-    {
-     "t": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
-     "u": "https://www.yna.co.kr/view/AKR20270101008700054",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbbPcPyM6gGet7C9tInYHX9rym30hwmvJZ5LXKJv3ly-1jDky6Lihtu7ZKIcI"
     },
     {
      "t": "[뉴스7 헤드라인]",
@@ -29867,8 +30046,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3jRd4C3zpr3F3tVkuSFZ_sLD76aCuRjWLhuIsqjHNk3BIKuwFw0HmrJYCDDc"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -29897,8 +30076,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -29927,42 +30106,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRK7MRx39BAo36xVPhGEvJayUIfBATunscFfS3x4YxTlfvjA1f5Py7h0Gl9Wd4"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "이찬원",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
-     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
-    },
-    {
-     "t": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
-     "u": "https://www.etoday.co.kr/news/view/2667350",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
-    },
-    {
-     "t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-     "u": "https://www.mk.co.kr/news/entertain/12247555",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -4,
    "sec": "연예",
    "sec2": []
   },
   {
    "kw": "디스패치",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
@@ -29983,121 +30134,37 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHTNWQvBJIm4KFLwdvyzFkmDJmNVuJv4xsIWKSbDQ8itvsCPX0mZPzy2nyPis"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
   {
-   "kw": "이도현",
-   "traffic": "100+",
+   "kw": "이찬원",
+   "traffic": "",
    "news": [
     {
-     "t": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-     "u": "https://www.ytn.co.kr/_sn/0117_202612291048505961",
-     "s": "YTN",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1ceSPE327UsQ123FZL9fMrJSvmLm28jLMeESd7jwQDzCOqOwZZmNwyv17OnU"
-    },
-    {
-     "t": "'기생충' 조여정 아들 이렇게 컸어?..정현준, '남벌' 고윤정 남동생 된다 [공식]",
-     "u": "https://www.chosun.com/entertainments/movie/2026/12/31/MY4WMMDCMNRGIMZRMVSTAZJQMQ/",
+     "t": "마스터 예심 眞에 권태하... 장르 파괴 \"국보급 목소리\"",
+     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQudsjvs-DirILQfc3396Ty25uT_-EBTPYPIUsAN6gB3jHjbC4CmOtZevNKSsM"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQePn2YbzhuQQaJaoTrf4kKCMVjVsBEiI9umFsE-AIIAZNFE2R6ZwhceNhF628"
     },
     {
-     "t": "고우진, 영화 ‘남벌’ 합류… 조승연과 형제 호흡",
-     "u": "https://sports.donga.com/ent/article/all/20261229/135287503/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQb4IbycTwVLcyPIKOkHtK7_-GkZ7_yRwy3joQjAWvtKK8urpnG_irOJPhQorc"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "황정음",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-     "u": "https://www.sedaily.com/article/20133108",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDa7C-GewEMxqeFN9-rnU_TTbpUU-d0haRoi4dSZwptWrxfwYiqr792JMzR0M"
+     "t": "‘미스터트롯4’ 최초 삼인전 도입…장윤정 “큰일 났다”",
+     "u": "https://www.etoday.co.kr/news/view/2667350",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRv6t6YGJ_KHwLAvJpIR9J7FQXbRPRs6ScPPHWWmA5Lr-aLyUo-OY0f9j0Rcg"
     },
     {
-     "t": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
-     "u": "https://www.mk.co.kr/news/entertain/12246625",
+     "t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+     "u": "https://www.mk.co.kr/news/entertain/12247555",
      "s": "매일경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9GVYBmc3TKgShqdOnl8HOtjknlpHFMboJLQixPwPZnGJBGpSGTpjaCvXc8vY"
-    },
-    {
-     "t": "황정음, '예쁜 후배들' 속출에 위기감 \"내가 제일 예쁜줄..연기로 승부해야\"",
-     "u": "https://www.koreadaily.com/article/20261230015354191",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSGXxKHmiAVo3d4ab1Lx7f8tvkBThnbn4MA87-3mrbCLFOaI2PGG-Ylyo-6mgY"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "오늘",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-     "u": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8iyvHCcVYVfeFrJqmNRykUU27jAvGTMs9RU-XnmGsWC4ZlOwygEb34t98qvc"
-    },
-    {
-     "t": "[오늘의 운세] 1월 1일 띠별-별자리 운세",
-     "u": "https://www.namdonews.com/news/articleView.html?idxno=933500",
-     "s": "남도일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkWMAtwakspQG8PythbBa35ea0OFzGMUkyTwpp971nmNt8-Y3nAuxw3Yd2Ipg"
-    },
-    {
-     "t": "[오늘의 운세/1월 1일]",
-     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "설날",
-   "traffic": "",
-   "news": [
-    {
-     "t": "2027년 뗏 명절: 베트남 설날의 전통과 축하 장소",
-     "u": "https://www.sortiraparis.com/ko/sosig/gujeong/articles/287894-2027nyeon-ttes-chugje-beteunam-seolnal-ui-jeontong-gwa-jeulgil-gos",
-     "s": "Sortir à Paris",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRr7CnZUnpJvVnPwY-HIG5tEF2MDH30R3vPab-NVP_-ECQ-V5tLrK0sXR5C6nE"
-    },
-    {
-     "t": "한적한 해안 지역에서 옛 테트(베트남 음력 설)의 맛을 다시 느껴보세요.",
-     "u": "https://www.vietnam.vn/ko/tim-lai-huong-vi-tet-xua-giua-mien-bien-biet-lap",
-     "s": "Vietnam.vn",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSA1BdrdF5xIYT8nsOlRo_idIiC82X6KVqQ2eV3ZUG6ewYfcZDhUEGPcHS48bA"
-    },
-    {
-     "t": "한국 설보다 하루 빠른 베트남 설…1월 30~31일 시애틀센터서 무료 잔치",
-     "u": "https://www.seattlekdaily.com/news/articleView.html?idxno=24334",
-     "s": "시애틀코리안데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7bF2rios6pW0b3kdEv8Tls2zxzdKV2ChjMHmm1GUdt4RWXsR1PzcObRRr2lQ"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "생활",
    "sec2": []
   }
  ]
