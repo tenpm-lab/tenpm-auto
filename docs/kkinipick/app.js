@@ -176,6 +176,21 @@ function dedupe() {
   // 영상이 빠져 비게 된 작은 요리 이름은 탭에서도 뺀다
   for (const d of DISH) d.kinds = d.kinds.filter(k => d.rs.some(r => r.dish === k));
 }
+// 영상이 양념을 두 번에 나눠 넣으면 '물'·'진간장'이 두 줄로 왔다 → 한 줄로. 단위가 같으면 더하고, 다르거나 없으면 '1 + 2' (12/31)
+function mergeIng(list) {
+  const by = new Map();
+  for (const x of list) {
+    const k = x.c.replace(/ /g, ''), a = by.get(k);
+    if (!a) { by.set(k, { ...x, qs: [x.q] }); continue; }
+    a.qs.push(x.q); a.r = a.r || x.r;
+  }
+  return [...by.values()].map(({ qs, ...x }) => {
+    const l = qs.filter(Boolean); if (qs.length < 2) return x;
+    const m = l.map(q => /^(\d+(?:\.\d+)?)\s*([^\d\s()~+\/]+)$/.exec(q.trim()));
+    const same = m.length > 1 && m.every(v => v && v[2] === m[0][2]);
+    return { ...x, q: same ? Math.round(m.reduce((t, v) => t + +v[1], 0) * 100) / 100 + m[0][2] : l.every(q => q === l[0]) && !/\d/.test(l[0] || '') ? l[0] || '' : l.join(' + ') };
+  });
+}
 // 받은 자료를 화면용으로 정리. recipe/pages.py 도 이 함수를 그대로 써서 앱과 개수·묶음이 같다
 function prepare(rows) {
   const count = {};
@@ -431,21 +446,6 @@ const when = r => { const [m, p] = META[r.id] || []; const n = r.serv || p; retu
 // 인분 조절: 숫자로 시작하는 분량만 바꾼다. 못 바꾸는 것('6컵 반', '2큰술+1작은술')은 원래 양에 표시
 const SERV = {};   // 대용량 레시피(10인분 이상)에서 고른 인분. 보통 레시피는 S.home(우리 집 인분)을 기억한다
 const baseServ = r => parseInt(r.serv || (META[r.id] || [])[1], 10) || 0;
-// 영상이 양념을 두 번에 나눠 넣으면 '물'·'진간장'이 두 줄로 왔다 → 한 줄로. 단위가 같으면 더하고, 다르거나 없으면 '1 + 2' (12/31)
-function mergeIng(list) {
-  const by = new Map();
-  for (const x of list) {
-    const k = x.c.replace(/ /g, ''), a = by.get(k);
-    if (!a) { by.set(k, { ...x, qs: [x.q] }); continue; }
-    a.qs.push(x.q); a.r = a.r || x.r;
-  }
-  return [...by.values()].map(({ qs, ...x }) => {
-    const l = qs.filter(Boolean); if (qs.length < 2) return x;
-    const m = l.map(q => /^(\d+(?:\.\d+)?)\s*([^\d\s()~+\/]+)$/.exec(q.trim()));
-    const same = m.length > 1 && m.every(v => v && v[2] === m[0][2]);
-    return { ...x, q: same ? Math.round(m.reduce((t, v) => t + +v[1], 0) * 100) / 100 + m[0][2] : l.every(q => q === l[0]) && !/\d/.test(l[0] || '') ? l[0] || '' : l.join(' + ') };
-  });
-}
 const num = t => t === '반' ? .5 : t.includes('/') ? t.split('/')[0] / t.split('/')[1] : +t;
 const amt = v => {
   if (v >= 10) return String(Math.round(v));
