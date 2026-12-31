@@ -772,10 +772,10 @@ function render() {
   document.querySelectorAll('.nav button').forEach(b => b.classList.toggle('on', b.dataset.tab === cur.v));
   $('#buyn').textContent = S.buy.length || '';
 }
-function toast(t, undo, label = '되돌리기') {
+function toast(t, undo, label = '되돌리기', more) {   // more = [버튼 이름, 할 일] 하나 더
   const el = $('#toast'); el.textContent = t;
-  if (undo) { const b = document.createElement('button'); b.textContent = label; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); undo(); }; el.append(b); }
-  el.classList.toggle('act', !!undo); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), undo ? 4000 : 2600);
+  for (const [name, fn] of [undo && [label, undo], more].filter(Boolean).reverse()) { const b = document.createElement('button'); b.textContent = name; b.onclick = e => { e.stopPropagation(); el.classList.remove('show', 'act'); fn(); }; el.append(b); }
+  el.classList.toggle('act', !!undo); el.classList.toggle('ask', !!more); el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show', 'act'), more ? 8000 : undo ? 4000 : 2600);
 }
 
 /* ---------- 오늘 뭐 먹지 룰렛 ---------- */
@@ -1039,6 +1039,13 @@ const REPORT_URL = 'https://script.google.com/macros/s/AKfycbwydSrbO4yQS74IJBeZz
 const WRONG = ['재료가 빠졌어요', '필요 없는 재료', '분량이 달라요', '순서가 이상해요', '다른 요리예요', '사진이 이상해요'];
 // 사장님 모드(?boss=1): 깃허브에 오류 글을 열어 Claude 가 읽고 고침 (12/29). 끄기 ?boss=0
 const BOSS = (() => { try { const v = new URLSearchParams(location.search).get('boss'); if (v !== null) localStorage.setItem('kk_boss', v === '0' ? '' : '1'); return !!localStorage.getItem('kk_boss'); } catch (e) { return false; } })();
+// 처음 보는 재료 제보 → 뚜둥 시트 '의견' ([밥판사 새 재료]) — 버튼을 눌렀을 때만 보낸다
+async function tellNew(names) {
+  try {
+    await fetch(REPORT_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ kind: 'idea', type: '고쳐', text: `[밥판사 새 재료] ${names.slice(0, 100)}`, contact: '', ua: '밥판사 신고' }) });
+    toast('담고 제보했어요. 고마워요!');
+  } catch (e) { toast('담았어요. 제보는 보내지 못했어요'); }
+}
 async function report(id, why) {
   const r = byId[id]; if (!r) return;
   if (BOSS) {
@@ -1146,7 +1153,10 @@ document.addEventListener('submit', e => {
   }
   const names = odd.map(x => x.n).join(', '), typo = odd.every(x => !/[가-힣a-z]/i.test(x.n));
   if (typo) toast(`‘${names}’ — 다시 입력해 주세요`);
-  else toast(`‘${names}’은(는) 레시피에 없는 재료예요`, () => { odd.forEach(x => addItem(x.n, x.q)); keep(); render(); }, '그래도 담기');
+  else {
+    const put = () => { odd.forEach(x => addItem(x.n, x.q)); keep(); render(); };
+    toast(`‘${names}’은(는) 처음 보는 재료예요. 새 재료로 제보하시겠어요?`, put, '그냥 담기', ['제보하고 담기', () => { put(); tellNew(names); }]);
+  }
 });
 document.addEventListener('input', e => {
   // 추천 목록은 글자를 친 뒤에만 — 빈칸에 연결해 두면 담은 직후 전체 목록이 다시 떠서 다음 재료를 못 친다 (12/31)
