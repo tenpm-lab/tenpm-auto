@@ -472,7 +472,7 @@
 "kw": "kbo 리그",
 "best": 1,
 "first": "09:16",
-"last": "10:01",
+"last": "10:14",
 "sec": "스포츠",
 "why": "CJ ENM이 KBO리그 유무선 중계권을 2031년까지 5년 연장했대요.",
 "ev": "",
@@ -497,7 +497,7 @@
 "kw": "이현이",
 "best": 1,
 "first": "09:31",
-"last": "10:01",
+"last": "10:14",
 "sec": "연예",
 "why": "이지혜와 문재완 부부 등과 함께 연예대상에 참석했대요.",
 "ev": "",
@@ -528,7 +528,7 @@
 "kw": "국가유공자",
 "best": 1,
 "first": "09:46",
-"last": "10:01",
+"last": "10:14",
 "sec": "사회",
 "why": "기업과 단체들이 국가유공자를 위한 나눔과 지원 활동을 펼쳤대요.",
 "ev": "",
@@ -553,7 +553,7 @@
 "kw": "오정태",
 "best": 1,
 "first": "10:01",
-"last": "10:01",
+"last": "10:14",
 "sec": "연예",
 "why": "오정태님이 17세 딸의 카이스트 합격 비결을 공개했대요.",
 "ev": "",
@@ -571,6 +571,25 @@
 "u": "https://www.sportsseoul.com/news/read/1659711",
 "s": "스포츠서울",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQfo9eJqdRCLaCLydrDJu06Yrz_yUmlgHwGyVrb3Igsapdyofy10fraQlfBJow"
+}
+]
+},
+{
+"kw": "학생",
+"best": 1,
+"first": "10:14",
+"last": "10:14",
+"sec": "정치",
+"why": "한파 속 학생들의 대법원장 탄핵 규탄 시위가 열렸대요.",
+"ev": "",
+"topic": "대학생 조희대 대법원장 탄핵 규탄",
+"story": "전국 대학가에서 조희대 대법원장 탄핵소추를 둘러싼 학생총회가 잇따라 열렸대요. 경상국립대와 수원대 등에서는 탄핵 규탄 결의안이 가결됐고, 전주대에서는 탄핵 반대 결의가 통과됐어요. 일부 대학에서는 정족수 미달로 총회가 무산되기도 했어요.",
+"news": [
+{
+"t": "36년 만에 열린 수원대 학생총회, 반대는 단 1명…조희대 탄핵소추 규탄 가결",
+"u": "https://www.kyeonggi.com/article/20261231580004",
+"s": "경기일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxIniUsEAAV61fTHUHLUlGOsYwDFknIebmBA6Pm_C67hzoFHKx3HffbT-1IXo"
 }
 ]
 },
@@ -958,7 +977,7 @@
 "kw": "광명시",
 "best": 2,
 "first": "09:31",
-"last": "10:01",
+"last": "10:14",
 "sec": "사회",
 "why": "수원과 함께 광명시의 돔구장 유치 운명이 31일에 판가름 난대요.",
 "ev": "",
@@ -966,10 +985,22 @@
 "story": "광명시가 통합재정수지 1,082억 원 흑자를 기록해 전국 243개 지자체 중 1위를 차지했어요. 새해에도 광명사랑화폐 10% 혜택을 유지하고 발행 규모를 2,500억 원으로 운영한다고 해요. 또한 수원과 함께 정부의 돔구장 건립 후보지 최종 평가대에 올랐어요.",
 "news": [
 {
-"t": "지방재정난 속 홀로 빛난 광명시, 1천억 '재정 흑자' 비결은",
-"u": "https://www.edaily.co.kr/News/Read?newsId=02043446645684096&mediaCodeNo=257",
-"s": "이데일리",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4UhArSCCTEtBjuJY7rjqPky4_0UxQw_R7cGSOzHIZpNHpenRrwlbMxBkvfUc"
+"t": "경남도, 2026년도 지방재정 분야 4개 부문 수상…역대 최대 재정 인센티브 80억원 확보",
+"u": "https://www.viva100.com/article/20261231500127",
+"s": "브릿지경제",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgNVG-Oh2QZbLsG4A3IwFCHGjWL2KF7NRo-F3I-jILzrA85Z5vaYqLsuyOcpk"
+},
+{
+"t": "부산시 해운대구, 체납자 은닉재산 10억 압류… 행안부 장관상 수상",
+"u": "https://www.metroseoul.co.kr/article/20261229501166",
+"s": "메트로신문",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUoXiwroIfOXP9LW_uL-ZB-RS403LrdZrAzaN167hG5s787A4jpM4_suNBSm0"
+},
+{
+"t": "이천시, ‘제19회 대한민국 지방재정대상’ 행안부장관상",
+"u": "https://www.kyeonggi.com/article/20261229580472",
+"s": "경기일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSj4chvIwLlhyUntEIHipgoKLCpwxg8-SgbiaKCt8k7yQ_IR4l0em6joMBQPAI"
 }
 ]
 },
@@ -1008,7 +1039,7 @@
 "kw": "총학생회",
 "best": 2,
 "first": "10:01",
-"last": "10:01",
+"last": "10:14",
 "sec": "사회",
 "why": "연단에 과잠을 걸고 연설한 부산대 총학생회장이 온라인에서 화제가 되었대요.",
 "ev": "",
@@ -1283,7 +1314,7 @@
 "kw": "12월 31일 휴장",
 "best": 3,
 "first": "10:01",
-"last": "10:01",
+"last": "10:14",
 "sec": "경제",
 "why": "국내 증시가 31일에 휴장하고 내년 1월 4일에 첫 개장한대요.",
 "ev": "",
@@ -1291,10 +1322,10 @@
 "story": "한국거래소가 31일을 연말 휴장일로 지정했어요. 이에 따라 국내 증시는 30일에 폐장하고 12월 31일에는 휴장해요. 내년 첫 거래일인 1월 4일에는 정규시장 개장 시간이 오전 10시로 한 시간 늦춰져요.",
 "news": [
 {
-"t": "국내 증시 31일 휴장…내년 1월 4일 오전 10시 첫 개장",
-"u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451929",
-"s": "연합인포맥스",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1Kt4MudlOSWt9ENkbbwnQfBi37qzXhejEJ-wbPuORGcob37eKJdFf-orGO-c"
+"t": "두산로보틱스 12월 31일 휴장…주가 흐름 없어",
+"u": "https://news.jkn.co.kr/post/1214152",
+"s": "재경일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeKI9IGrT2dekIlTKH3IBaTeksnREhOtU7MMod6ppr8pF4yZ2pe2q4HkphkmU"
 }
 ]
 },
