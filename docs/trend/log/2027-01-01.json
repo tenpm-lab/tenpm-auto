@@ -522,7 +522,7 @@
 "kw": "인천국제공항",
 "best": 1,
 "first": "10:46",
-"last": "11:31",
+"last": "11:46",
 "sec": "사회",
 "why": "터미널에서 전자담배를 피우는 목격담이 잇따르고 있대요.",
 "ev": "",
@@ -553,7 +553,7 @@
 "kw": "어벤져 스 둠스 데이",
 "best": 1,
 "first": "10:46",
-"last": "11:31",
+"last": "11:46",
 "sec": "연예",
 "why": "관객 500만 명을 돌파하며 흥행을 이어가고 있대요.",
 "ev": "",
@@ -584,7 +584,7 @@
 "kw": "신춘문예",
 "best": 1,
 "first": "11:16",
-"last": "11:31",
+"last": "11:46",
 "sec": "생활",
 "why": "응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요.",
 "ev": "",
@@ -592,16 +592,16 @@
 "story": "2027년 신춘문예 당선자 8명이 선정됐어요. 응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요. 소설 부문 심사에서는 진정성이 느껴지는 문장과 특유의 매력으로 과반의 지지를 받았어요.",
 "news": [
 {
+"t": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+"u": "https://www.khan.co.kr/article/202701010600035",
+"s": "경향신문",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu2y55f__y--HM5sf5ZoWo-8VLKNAoWZViSY91qXhLmyxqo7A02zbpyNpWtVQ"
+},
+{
 "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
 "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
 "s": "동아일보",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
-},
-{
-"t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
-"u": "https://www.khan.co.kr/article/202701010600065",
-"s": "경향신문",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
 },
 {
 "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
@@ -614,7 +614,7 @@
 "kw": "여자 월드컵",
 "best": 1,
 "first": "11:31",
-"last": "11:31",
+"last": "11:46",
 "sec": "스포츠",
 "why": "2027년도 여자 월드컵에 나간대요.",
 "ev": "",
@@ -638,6 +638,31 @@
 "u": "https://www.youthassembly.kr/news/1092796",
 "s": "유스연합",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1KDCt945acKp3CeBDPFNo8zAd9vtPtn6z3pvluQOKg5RLaw9SpG0M6gnP4Y0"
+}
+]
+},
+{
+"kw": "김상환",
+"best": 1,
+"first": "11:46",
+"last": "11:46",
+"sec": "정치",
+"why": "헌법재판의 독립성과 공정성을 지키겠다고 밝혔대요.",
+"ev": "",
+"topic": "김상환 헌재소장 취임",
+"story": "김상환 헌법재판소장이 신년사를 통해 헌법재판의 독립성과 공정성을 확고히 지키겠다고 밝혔어요. 조희대 대법원장 탄핵심판이 진행되는 가운데 나온 입장이에요. 김 소장은 첨예하게 대립하는 사건일수록 깊이 숙고하겠다고 전했어요.",
+"news": [
+{
+"t": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+"u": "https://www.khan.co.kr/article/202612311200111",
+"s": "경향신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+},
+{
+"t": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+"u": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRJ0txYqQ5D-CImDIyGJSOttRn-W-A1QX4Q3ycVotjU1BtETRfiiqV5-CgNFs"
 }
 ]
 },
@@ -1194,7 +1219,7 @@
 "kw": "김준수",
 "best": 3,
 "first": "10:46",
-"last": "11:31",
+"last": "11:46",
 "sec": "연예",
 "why": "16년 만에 KBS 연기대상에서 축하무대를 선보였대요.",
 "ev": "",
@@ -1217,7 +1242,7 @@
 "t": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
 "u": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/",
 "s": "조선일보",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNJ2lDXUyBzvlf6-rD_WymcGBBY6g8Z47RW2SzaSaXSSEXm9sCW4GWG7tYl2c"
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWTM7lgjFCzVWAEvHg7UP1ivOXQ-cY0SGxAZRvRCYudVZ771GeHaDgytMcLfw"
 }
 ]
 },

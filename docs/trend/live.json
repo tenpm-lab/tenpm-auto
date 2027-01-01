@@ -1605,7 +1605,7 @@
   {
    "kw": "인천국제공항",
    "first": "10:46",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
     {
@@ -1633,7 +1633,7 @@
   {
    "kw": "어벤져 스 둠스 데이",
    "first": "10:46",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
     {
@@ -1661,7 +1661,7 @@
   {
    "kw": "김준수",
    "first": "10:46",
-   "last": "11:31",
+   "last": "11:46",
    "best": 3,
    "news": [
     {
@@ -1680,7 +1680,7 @@
      "t": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
      "u": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNJ2lDXUyBzvlf6-rD_WymcGBBY6g8Z47RW2SzaSaXSSEXm9sCW4GWG7tYl2c"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWTM7lgjFCzVWAEvHg7UP1ivOXQ-cY0SGxAZRvRCYudVZ771GeHaDgytMcLfw"
     }
    ],
    "sec": "연예",
@@ -1719,20 +1719,20 @@
   {
    "kw": "신춘문예",
    "first": "11:16",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
+    {
+     "t": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+     "u": "https://www.khan.co.kr/article/202701010600035",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu2y55f__y--HM5sf5ZoWo-8VLKNAoWZViSY91qXhLmyxqo7A02zbpyNpWtVQ"
+    },
     {
      "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
      "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
-    },
-    {
-     "t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
-     "u": "https://www.khan.co.kr/article/202701010600065",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
     },
     {
      "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
@@ -1746,7 +1746,7 @@
   {
    "kw": "여자 월드컵",
    "first": "11:31",
-   "last": "11:31",
+   "last": "11:46",
    "best": 1,
    "news": [
     {
@@ -1788,98 +1788,39 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "김상환",
+   "first": "11:46",
+   "last": "11:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+     "u": "https://www.khan.co.kr/article/202612311200111",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+    },
+    {
+     "t": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRJ0txYqQ5D-CImDIyGJSOttRn-W-A1QX4Q3ycVotjU1BtETRfiiqV5-CgNFs"
+    },
+    {
+     "t": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
+     "u": "https://www.yna.co.kr/view/MYH20261231008000038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx_-FehmqU-J0geE7d2rSxUTxJEjRhQ8QC8yzJbRi_GL8P3kVx5-h_0vxTal4"
+    }
+   ],
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "영탁": {
-   "why": "영탁 팬모임 산탁클로스가 5년째 소양무지개동산에 크리스마스 나눔을 이어갔대요.",
-   "topic": "영탁 팬모임 5년째 후원",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "christmas donation charity"
-   },
-   "img": "https://file.sportsseoul.com/news/cms/2026/12/24/news-p.v1.20261224.53a78b42f9244067850aadab20617f84_T1.jpg",
-   "imgs": "스포츠서울",
-   "imgu": "https://www.sportsseoul.com/news/read/1658681",
-   "story": "가수 영탁의 팬모임 산탁클로스가 크리스마스를 맞아 부산의 아동복지시설 소양무지개동산에 후원금을 전달했대요. 5년째 이어져 온 이번 나눔에서는 맞춤형 의류와 손편지뿐만 아니라 아이들의 성장 공간 조성 사업도 지원했대요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5514/31040474420_15608800ec_b.jpg",
-    "s": "https://api.openverse.org/v1/images/82d89bfa-9c72-46db-a842-c7cdad032daf/thumb/?format=json",
-    "by": "sjpowermac",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/41890311@N06/31040474420"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHpHLGvSlrJ9WuZP6FoveaCf2nldfZZdMWs1pZicKfckS6wRQLsawz9aAQU30"
-  },
-  "1박2일": {
-   "why": "바둑계 전설 이세돌이 KBS 연예대상에서 신인상을 받았다고 해요.",
-   "topic": "이세돌 KBS 연예대상",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "trophy award ceremony"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122601003168100331711.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01489126645682456&mediaCodeNo=257",
-   "story": "1박 2일의 막내 이기택이 2026 KBS 연예대상에서 신인상을 품에 안았어요. 허당 매력을 보여주며 연기와 예능을 모두 잡았답니다. 딘딘도 최우수상을 받으며 기쁨을 더했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2717/4147500074_5bfd55bf56_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1009a96a-14c5-4d4c-9e44-aed796efcb3e/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4147500074"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSoZmUgHyuGZ2Li1k28pG4gxBbGdLkb4e8OaBtrHT1AeSX2-SqDSUiSelTc3uo"
-  },
-  "김재중": {
-   "why": "김재중이 어머니의 암 투병 사실을 고백하며 오래 살았으면 좋겠다고 전했어요.",
-   "topic": "김재중 어머니 암 투병",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김재중"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/26/news-p.v1.20261226.cb19630468fc4cca8542f19181c0c7b2_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12243410",
-   "story": "김재중이 2026 KBS 연예대상에서 인기상을 수상했어요. 데뷔 23주년 기념일에 받은 상이라 더욱 뜻깊었답니다. 수상 소감에서 어머니의 암 투병 사실을 고백하며 오래오래 건강하셨으면 좋겠다고 전했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg/960px-20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg/960px-20230829_Kim_Jae-joong_%28%EA%B9%80%EC%9E%AC%EC%A4%91%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "by": "K-POPIT 케이팝잇",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/wiki/File:20230829_Kim_Jae-joong_(%EA%B9%80%EC%9E%AC%EC%A4%91).jpg"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeEoS3tffiKIR50mYJVBvhDhbzmGFvo4LELIYipGc70MO6wWFE-yySsum8uMk"
-  },
   "소방관": {
    "why": "혈관육종 공상을 인정받은 김영국 소방관이 8년 투병 끝에 별세했대요.",
    "topic": "김영국 소방관 별세",
@@ -19246,122 +19187,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Uj8oEdyctZpbs--hyRTJLcU_LpVcr7y961toCvCztRMRv4QEfKCVNlSVuxo"
   },
-  "여자 월드컵": {
-   "why": "2027년도 여자 월드컵에 나간대요.",
-   "topic": "한국 여자 월드컵 출전",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "womens soccer match"
-   },
-   "img": "https://www.chosun.com/resizer/v2/EKGAUBDWTFE77IXDBVD5LW6J5Q.png?auth=08e3ec19f425ecb07f4b077f5afa2c2a103ae997da9c8bc2639af99fca8f9365&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
-   "story": "2027년도 여자 월드컵 출전을 목표로 한국 여자 축구 대표팀이 도전을 준비하고 있어요. U-20 월드컵 8강 주역인 조혜영, 한민서, 남승은 등이 유럽 무대 진출과 함께 성인 대표팀 도약을 다지고 있어요. 앞으로 2027년 브라질 월드컵 무대에서 어떤 활약을 펼칠지 기대돼요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CNU_captains_v_kean_cougars_women_soccer_match.jpg",
-    "s": "https://api.openverse.org/v1/images/78019da8-ba82-49a5-8945-27b2531a1393/thumb/?format=json",
-    "by": "c w",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=125134787"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa7JIFNcCyHXfJRWUm1hTIK9hKbaKU86dz4CUhCTBFIqOemh5pQd8C1Z7XcZ8"
-  },
-  "어벤져 스 둠스 데이": {
-   "why": "관객 500만 명을 돌파하며 흥행을 이어가고 있대요.",
-   "topic": "어벤져스 둠스데이 500만 돌파",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cinema movie poster"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005490001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101026000005",
-   "story": "영화 '어벤져스: 둠스데이'가 개봉 17일 만에 관객 500만 명을 돌파했대요. 새해 첫날인 2027년 1월 1일에 기록을 넘어서며 흥행을 이어가고 있어요. 다만 최근 예매율에서는 다른 영화에 밀리는 모습을 보이고 있대요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f1/HK_%E7%B2%89%E5%B6%BA_Fanling_%E9%80%B8%E5%B3%AF%E5%BB%A3%E5%A0%B4_Green_Code_Plaza_MCL_%E7%B2%89%E5%B6%BA%E6%88%B2%E9%99%A2_Cinema_movie_posters_night_%E9%A6%AC%E9%81%A9%E8%B7%AF_Ma_Sik_Road_March_2017_IX1.jpg",
-    "s": "https://api.openverse.org/v1/images/c7f29454-83af-4b80-94a7-d765ab269ae3/thumb/?format=json",
-    "by": "Tuarojovarr",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=57080807"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6N-lPLL2DBdAnWRy097UAeKiD-Gb9sgsDtYlUqYYYPr1Tj8L6MWNqOx3-Gpo"
-  },
-  "김준수": {
-   "why": "16년 만에 KBS 연기대상에서 축하무대를 선보였대요.",
-   "topic": "김준수 KBS 연기대상 축하무대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "award ceremony stage"
-   },
-   "img": "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/31/6b364362c9ad71eb55e0f031/thumbnail/6b364362c9ad71eb55e0f031_upload_1798720615006.jpg",
-   "imgs": "대한민국 대표 공영미디어 KBS",
-   "imgu": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
-   "story": "가수 김준수가 2026 KBS 연기대상에서 16년 만에 축하무대를 선보였대요. 송중기 주연작 OST 메들리를 부르며 멋진 공연을 펼쳤어요. 이날 객석에는 과거 연인이었던 하니가 참석해 눈길을 끌었대요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7306/8977920571_5b4c6ba196_b.jpg",
-    "s": "https://api.openverse.org/v1/images/463260e8-3f87-47bf-b7dc-af43b179250a/thumb/?format=json",
-    "by": "I Should Be Folding Laundry",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/54547540@N00/8977920571"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr40emQIL8-sM9VHSOzGks4Gyhs5zSqik4L4eWSpng1WGzSkrsIL5Vy0enbKQ"
-  },
-  "신춘문예": {
-   "why": "응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요.",
-   "topic": "신춘문예 소설 부문 심사평",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "writing desk books"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301135.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
-   "story": "2027년 신춘문예 당선자 8명이 선정됐어요. 응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요. 소설 부문 심사에서는 진정성이 느껴지는 문장과 특유의 매력으로 과반의 지지를 받았어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3540/3288235207_959eebbf7d_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a9210dd6-2b83-4d28-ad01-74fe0903f77d/thumb/?format=json",
-    "by": "David Davies",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/44124390461@N01/3288235207"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
-  },
   "용인반도체클러스터": {
    "why": "용인 반도체클러스터 시험운전이 시작됐대요.",
    "topic": "용인 반도체클러스터 시험운전",
@@ -19393,35 +19218,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFH9WNUSEiUGVMxXaQZGcW-UQWaWEGB4KpS4pW39k5MVSWUcvCpX0B1m1feVA"
   },
-  "인천국제공항": {
-   "why": "터미널에서 전자담배를 피우는 목격담이 잇따르고 있대요.",
-   "topic": "인천공항 터미널 흡연",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "Incheon International Airport terminal"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.30a98563a2fe4f378f179df2af0cb408_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/society/12247481",
-   "story": "금연 구역인 인천국제공항 터미널 내부에서 전자담배를 피우는 목격담이 잇따르고 있대요. 여행용 가방에 앉아 흡연하는 여성의 영상이 사회관계망서비스에 올라와 논란이 됐어요. 공항 당국은 순찰을 강화하며 대응책을 고심하고 있대요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Incheon_International_Airport_Terminal_1_Arrival.jpg",
-    "s": "https://api.openverse.org/v1/images/f2adbc4d-6854-4df1-b516-3ee7237528e8/thumb/?format=json",
-    "by": "Arne Müseler",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=89013111"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgl7k0O0X9un7Hwm2ZBOcsdjN46DkhWg2yN1WDigof3gsW_FQHcJ_DpjMrQ-w"
-  },
   "올림픽선수기자촌아파트": {
    "why": "상가를 제외하고 단독으로 재건축하는 길이 열렸대요.",
    "topic": "올림픽선수촌아파트 단독 재건축",
@@ -19452,6 +19248,182 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=121586717"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCi5t0sWLvLw-2QEzeyWpzPBPMuxyl4evVc0K0U0VPa-710y_3B0vzp2Jjfxs"
+  },
+  "김상환": {
+   "why": "헌법재판의 독립성과 공정성을 지키겠다고 밝혔대요.",
+   "topic": "김상환 헌재소장 취임",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "constitutional court building"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/31/news-p.v1.20261231.d6d32eccb65d47f6b2daeedb4ac0cf48_P1.jpeg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612311200111",
+   "story": "김상환 헌법재판소장이 신년사를 통해 헌법재판의 독립성과 공정성을 확고히 지키겠다고 밝혔어요. 조희대 대법원장 탄핵심판이 진행되는 가운데 나온 입장이에요. 김 소장은 첨예하게 대립하는 사건일수록 깊이 숙고하겠다고 전했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
+    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
+    "by": "Bobbyshabangu",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+  },
+  "김준수": {
+   "why": "16년 만에 KBS 연기대상에서 축하무대를 선보였대요.",
+   "topic": "김준수 KBS 연기대상 축하무대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "award ceremony stage"
+   },
+   "img": "https://img.kbs.co.kr/kbs/960x540/https://mediafactory.play.kbs.co.kr/clip/2026/12/31/6b364362c9ad71eb55e0f031/thumbnail/6b364362c9ad71eb55e0f031_upload_1798720615006.jpg",
+   "imgs": "대한민국 대표 공영미디어 KBS",
+   "imgu": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026207531-01-000_MFSC15&program_code=T2026-0659&program_id=PS-2026207531-01-000&section_code=03&broadcast_complete_yn=N&section_id=28911",
+   "story": "가수 김준수가 2026 KBS 연기대상에서 16년 만에 축하무대를 선보였대요. 송중기 주연작 OST 메들리를 부르며 멋진 공연을 펼쳤어요. 이날 객석에는 과거 연인이었던 하니가 참석해 눈길을 끌었대요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7306/8977920571_5b4c6ba196_b.jpg",
+    "s": "https://api.openverse.org/v1/images/463260e8-3f87-47bf-b7dc-af43b179250a/thumb/?format=json",
+    "by": "I Should Be Folding Laundry",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/54547540@N00/8977920571"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr40emQIL8-sM9VHSOzGks4Gyhs5zSqik4L4eWSpng1WGzSkrsIL5Vy0enbKQ"
+  },
+  "여자 월드컵": {
+   "why": "2027년도 여자 월드컵에 나간대요.",
+   "topic": "한국 여자 월드컵 출전",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "womens soccer match"
+   },
+   "img": "https://www.chosun.com/resizer/v2/EKGAUBDWTFE77IXDBVD5LW6J5Q.png?auth=08e3ec19f425ecb07f4b077f5afa2c2a103ae997da9c8bc2639af99fca8f9365&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
+   "story": "2027년도 여자 월드컵 출전을 목표로 한국 여자 축구 대표팀이 도전을 준비하고 있어요. U-20 월드컵 8강 주역인 조혜영, 한민서, 남승은 등이 유럽 무대 진출과 함께 성인 대표팀 도약을 다지고 있어요. 앞으로 2027년 브라질 월드컵 무대에서 어떤 활약을 펼칠지 기대돼요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CNU_captains_v_kean_cougars_women_soccer_match.jpg",
+    "s": "https://api.openverse.org/v1/images/78019da8-ba82-49a5-8945-27b2531a1393/thumb/?format=json",
+    "by": "c w",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=125134787"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa7JIFNcCyHXfJRWUm1hTIK9hKbaKU86dz4CUhCTBFIqOemh5pQd8C1Z7XcZ8"
+  },
+  "인천국제공항": {
+   "why": "터미널에서 전자담배를 피우는 목격담이 잇따르고 있대요.",
+   "topic": "인천공항 터미널 흡연",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "Incheon International Airport terminal"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.30a98563a2fe4f378f179df2af0cb408_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/society/12247481",
+   "story": "금연 구역인 인천국제공항 터미널 내부에서 전자담배를 피우는 목격담이 잇따르고 있대요. 여행용 가방에 앉아 흡연하는 여성의 영상이 사회관계망서비스에 올라와 논란이 됐어요. 공항 당국은 순찰을 강화하며 대응책을 고심하고 있대요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Incheon_International_Airport_Terminal_1_Arrival.jpg",
+    "s": "https://api.openverse.org/v1/images/f2adbc4d-6854-4df1-b516-3ee7237528e8/thumb/?format=json",
+    "by": "Arne Müseler",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=89013111"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgl7k0O0X9un7Hwm2ZBOcsdjN46DkhWg2yN1WDigof3gsW_FQHcJ_DpjMrQ-w"
+  },
+  "어벤져 스 둠스 데이": {
+   "why": "관객 500만 명을 돌파하며 흥행을 이어가고 있대요.",
+   "topic": "어벤져스 둠스데이 500만 돌파",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cinema movie poster"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/20/PYH2026122005490001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101026000005",
+   "story": "영화 '어벤져스: 둠스데이'가 개봉 17일 만에 관객 500만 명을 돌파했대요. 새해 첫날인 2027년 1월 1일에 기록을 넘어서며 흥행을 이어가고 있어요. 다만 최근 예매율에서는 다른 영화에 밀리는 모습을 보이고 있대요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/f/f1/HK_%E7%B2%89%E5%B6%BA_Fanling_%E9%80%B8%E5%B3%AF%E5%BB%A3%E5%A0%B4_Green_Code_Plaza_MCL_%E7%B2%89%E5%B6%BA%E6%88%B2%E9%99%A2_Cinema_movie_posters_night_%E9%A6%AC%E9%81%A9%E8%B7%AF_Ma_Sik_Road_March_2017_IX1.jpg",
+    "s": "https://api.openverse.org/v1/images/c7f29454-83af-4b80-94a7-d765ab269ae3/thumb/?format=json",
+    "by": "Tuarojovarr",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=57080807"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6N-lPLL2DBdAnWRy097UAeKiD-Gb9sgsDtYlUqYYYPr1Tj8L6MWNqOx3-Gpo"
+  },
+  "신춘문예": {
+   "why": "응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요.",
+   "topic": "신춘문예 소설 부문 심사평",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "writing desk books"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301135.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+   "story": "2027년 신춘문예 당선자 8명이 선정됐어요. 응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요. 소설 부문 심사에서는 진정성이 느껴지는 문장과 특유의 매력으로 과반의 지지를 받았어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3540/3288235207_959eebbf7d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a9210dd6-2b83-4d28-ad01-74fe0903f77d/thumb/?format=json",
+    "by": "David Davies",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/44124390461@N01/3288235207"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
   }
  },
  "recent": [
@@ -19958,62 +19930,6 @@
    "at": "2026-12-29 11:47",
    "sec": "연예",
    "sec2": []
-  },
-  {
-   "kw": "cj제일제당",
-   "news": [
-    {
-     "t": "한샘, '흑백요리사' 시즌3 공식 파트너사 참여…2년 연속",
-     "u": "https://www.yna.co.kr/view/AKR20261228039100030",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT269Cvx3pqI-iRmZElYeJ6FaY4SrpctYTFV5zdSNLE86EjBjQYbMaEZqfXnqw"
-    },
-    {
-     "t": "'흑백요리사' 시즌3, 이번엔 '식당 계급 전쟁'이다…미리 보는 관전 포인트 '셋'",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913918",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1YtmT3j8gkbsYWhzPL8G-XqSmzJ5r-z-_dpVe68RRaTkb9ErhhstL-_lOcVk"
-    },
-    {
-     "t": "백종원·안성재, 나란히 논란 겪고 다시 심사위원석에",
-     "u": "https://www.newsis.com/view/NISX20261229_0003927215",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8iL_xUhKgeeL3fe-EYuk6QxGdVDEdZ_N0sKCeluBjtplljioPIEbCnzUBI"
-    }
-   ],
-   "at": "2026-12-29 11:31",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ]
-  },
-  {
-   "kw": "고향사랑기부",
-   "news": [
-    {
-     "t": "광주 남구, 고향사랑 기부금 '217억 시대' 활짝",
-     "u": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298258",
-     "s": "OhmyNews",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZCsxy7nOTBvU3hrCm9kom6YNz5ICBR4vqU6zhLgfOYdx7lJnxQv1yazAB7zU"
-    },
-    {
-     "t": "포천 고향사랑기부제 모금액 전년比 2.5배↑…홍보·답례품 효과",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02030326645683112&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtIp2T3dxZfOQuTp7i4c_nJPaTp02vBV0_MkF4ZkM2g3SLsnBPmqqBE4WcUsU"
-    },
-    {
-     "t": "남원에 모인 21억 원의 마음…교육·복지·지역경제로",
-     "u": "https://m.inews24.com/v/9992501",
-     "s": "아이뉴스24",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTETwWVvAsVRaQdMuMNlfHLsBCmxfkP6k0KhnXZAOtCFgWeuknsMoXZvhqfHQk"
-    }
-   ],
-   "at": "2026-12-29 11:31",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ]
   },
   {
    "kw": "투자 전략",
@@ -30542,7 +30458,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJU7a-bSkj913fTwRC9pI78OGd4K64STBO_IokRnS5D3uTlepGruFwAxZKfj4"
     }
    ],
-   "at": "2027-01-01 11:31",
+   "at": "2027-01-01 11:46",
    "sec": "사회",
    "sec2": []
   },
@@ -30568,7 +30484,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8sk_yujr5GNe6VNxzfcugLBiJxzm14KCzYTq6LWFNpX7ye2a4h1xLGWXTCc"
     }
    ],
-   "at": "2027-01-01 11:31",
+   "at": "2027-01-01 11:46",
    "sec": "연예",
    "sec2": []
   },
@@ -30591,10 +30507,10 @@
      "t": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
      "u": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNJ2lDXUyBzvlf6-rD_WymcGBBY6g8Z47RW2SzaSaXSSEXm9sCW4GWG7tYl2c"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWTM7lgjFCzVWAEvHg7UP1ivOXQ-cY0SGxAZRvRCYudVZ771GeHaDgytMcLfw"
     }
    ],
-   "at": "2027-01-01 11:31",
+   "at": "2027-01-01 11:46",
    "sec": "연예",
    "sec2": []
   },
@@ -30630,16 +30546,16 @@
    "kw": "신춘문예",
    "news": [
     {
+     "t": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+     "u": "https://www.khan.co.kr/article/202701010600035",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu2y55f__y--HM5sf5ZoWo-8VLKNAoWZViSY91qXhLmyxqo7A02zbpyNpWtVQ"
+    },
+    {
      "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
      "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
-    },
-    {
-     "t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
-     "u": "https://www.khan.co.kr/article/202701010600065",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
     },
     {
      "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
@@ -30647,7 +30563,7 @@
      "s": "조선일보"
     }
    ],
-   "at": "2027-01-01 11:31",
+   "at": "2027-01-01 11:46",
    "sec": "생활",
    "sec2": []
   },
@@ -30673,7 +30589,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1KDCt945acKp3CeBDPFNo8zAd9vtPtn6z3pvluQOKg5RLaw9SpG0M6gnP4Y0"
     }
    ],
-   "at": "2027-01-01 11:31",
+   "at": "2027-01-01 11:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30692,17 +30608,75 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "김상환",
+   "news": [
+    {
+     "t": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+     "u": "https://www.khan.co.kr/article/202612311200111",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+    },
+    {
+     "t": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRJ0txYqQ5D-CImDIyGJSOttRn-W-A1QX4Q3ycVotjU1BtETRfiiqV5-CgNFs"
+    },
+    {
+     "t": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
+     "u": "https://www.yna.co.kr/view/MYH20261231008000038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx_-FehmqU-J0geE7d2rSxUTxJEjRhQ8QC8yzJbRi_GL8P3kVx5-h_0vxTal4"
+    }
+   ],
+   "at": "2027-01-01 11:46",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {
   "doomsday": "어벤져 스 둠스 데이"
  },
- "updated": "2027-01-01 11:31",
+ "updated": "2027-01-01 11:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "김상환",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+     "u": "https://www.khan.co.kr/article/202612311200111",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+    },
+    {
+     "t": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRJ0txYqQ5D-CImDIyGJSOttRn-W-A1QX4Q3ycVotjU1BtETRfiiqV5-CgNFs"
+    },
+    {
+     "t": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
+     "u": "https://www.yna.co.kr/view/MYH20261231008000038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTx_-FehmqU-J0geE7d2rSxUTxJEjRhQ8QC8yzJbRi_GL8P3kVx5-h_0vxTal4"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "여자 월드컵",
    "traffic": "200+",
@@ -30726,33 +30700,21 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1KDCt945acKp3CeBDPFNo8zAd9vtPtn6z3pvluQOKg5RLaw9SpG0M6gnP4Y0"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "용인반도체클러스터",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "용인 반도체클러스터 시험운전 시작…경기도 합동점검·상시 환경관리체계 가동",
-     "u": "https://www.koreaiin.com/news/1014939",
-     "s": "한국IT산업뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFH9WNUSEiUGVMxXaQZGcW-UQWaWEGB4KpS4pW39k5MVSWUcvCpX0B1m1feVA"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
   },
   {
    "kw": "신춘문예",
    "traffic": "100+",
    "news": [
+    {
+     "t": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+     "u": "https://www.khan.co.kr/article/202701010600035",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu2y55f__y--HM5sf5ZoWo-8VLKNAoWZViSY91qXhLmyxqo7A02zbpyNpWtVQ"
+    },
     {
      "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
      "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
@@ -30760,25 +30722,19 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
     },
     {
-     "t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
-     "u": "https://www.khan.co.kr/article/202701010600065",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
-    },
-    {
      "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
      "u": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/",
      "s": "조선일보"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
   {
    "kw": "어벤져 스 둠스 데이",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
@@ -30799,8 +30755,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8sk_yujr5GNe6VNxzfcugLBiJxzm14KCzYTq6LWFNpX7ye2a4h1xLGWXTCc"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -30827,8 +30783,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJU7a-bSkj913fTwRC9pI78OGd4K64STBO_IokRnS5D3uTlepGruFwAxZKfj4"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30852,17 +30808,65 @@
      "t": "10년 전 결별까지 끌올? 김준수x하니 재회에 '前연인' 꼬리표라니 [핫피플]",
      "u": "https://www.chosun.com/entertainments/broadcast/2027/01/01/MJRDKNRTHBSDCNZRMQ3GKZBWHA/",
      "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQNJ2lDXUyBzvlf6-rD_WymcGBBY6g8Z47RW2SzaSaXSSEXm9sCW4GWG7tYl2c"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQWTM7lgjFCzVWAEvHg7UP1ivOXQ-cY0SGxAZRvRCYudVZ771GeHaDgytMcLfw"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
   {
+   "kw": "lg ai 연구원",
+   "traffic": "",
+   "news": [
+    {
+     "t": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
+     "u": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Uj8oEdyctZpbs--hyRTJLcU_LpVcr7y961toCvCztRMRv4QEfKCVNlSVuxo"
+    },
+    {
+     "t": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
+     "u": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
+     "s": "데일리시큐",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX7tXGh0k-GPUk0zrUdQXZom1_5InoHALdkP74TJnpalJAT4inj1p8tE3xOjI"
+    },
+    {
+     "t": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
+     "u": "https://www.boannews.com/news/articleView.html?idxno=148284",
+     "s": "보안뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPiY8XyBJz223f4c0WridGclvRBHXSJah6NWt7dnXk3TOAmev8JdrAQ3AxCqE"
+    }
+   ],
+   "mark": "up",
+   "d": 1,
+   "sec": "IT",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "용인반도체클러스터",
+   "traffic": "",
+   "news": [
+    {
+     "t": "용인 반도체클러스터 시험운전 시작…경기도 합동점검·상시 환경관리체계 가동",
+     "u": "https://www.koreaiin.com/news/1014939",
+     "s": "한국IT산업뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFH9WNUSEiUGVMxXaQZGcW-UQWaWEGB4KpS4pW39k5MVSWUcvCpX0B1m1feVA"
+    }
+   ],
+   "mark": "down",
+   "d": -6,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
    "kw": "올림픽선수기자촌아파트",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "올림픽선수촌 가격 다시 오를까…‘상가 떼고’ 단독 재건축 청신호",
@@ -30886,36 +30890,6 @@
    "mark": "down",
    "d": -2,
    "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "lg ai 연구원",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
-     "u": "https://www.donga.com/news/Economy/article/all/20261231/135300421/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Uj8oEdyctZpbs--hyRTJLcU_LpVcr7y961toCvCztRMRv4QEfKCVNlSVuxo"
-    },
-    {
-     "t": "[단독] LG AI연구원도 LG CNS 해킹 피해…임직원 주민등록번호·연봉·건강정보 유출",
-     "u": "https://www.dailysecu.com/news/articleView.html?idxno=210634",
-     "s": "데일리시큐",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX7tXGh0k-GPUk0zrUdQXZom1_5InoHALdkP74TJnpalJAT4inj1p8tE3xOjI"
-    },
-    {
-     "t": "LG CNS 해킹, 고객사로 번졌다... 투썸플레이스 임직원 개인정보 유출",
-     "u": "https://www.boannews.com/news/articleView.html?idxno=148284",
-     "s": "보안뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPiY8XyBJz223f4c0WridGclvRBHXSJah6NWt7dnXk3TOAmev8JdrAQ3AxCqE"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "IT",
    "sec2": [
     "사회"
    ]
@@ -30944,36 +30918,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "한화 이글스",
-   "traffic": "",
-   "news": [
-    {
-     "t": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
-     "u": "https://www.mt.co.kr/sports/2026/12/31/2026123023180649308",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3HplWSkwdLSsUxxoF6YkXWEQ5rfinLR0bjhxiuD-ZCAw2n2sb9XTDGbRzukM"
-    },
-    {
-     "t": "이럴수가! KBO 러브콜에도 대만 잔류…'日 독립리그 MVP' 출신 투수, 심지어 아시아쿼터 아닌 외인 대우였다니!",
-     "u": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820485",
-     "s": "스포탈코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr4AeajSNPvrW6hs2wrIdJRWovCxlmbmtHUoilS2zOD353OTBos3xy8GjOUOQ"
-    },
-    {
-     "t": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대만 술렁→두산 잭 로그라는 설도",
-     "u": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU-TSTPLXyC0UO9-xjlPPPvTDRw-B5Zk1B-_HdZ43Pk2rBcntdxPMA561xQGE"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
    "sec2": []
   }
  ]
