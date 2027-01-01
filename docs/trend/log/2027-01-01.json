@@ -1163,7 +1163,7 @@
 "kw": "광주광역시",
 "best": 1,
 "first": "18:17",
-"last": "21:01",
+"last": "21:16",
 "sec": "사회",
 "why": "울산시가 고유가 피해지원금 집행 우수기관에 선정됐대요.",
 "ev": "발표",
@@ -1194,7 +1194,7 @@
 "kw": "최주환",
 "best": 1,
 "first": "18:46",
-"last": "21:01",
+"last": "21:16",
 "sec": "스포츠",
 "why": "타팀 이적 의사가 있던 것은 사실이라며 재계약에 집중할 거래요.",
 "ev": "이적",
@@ -1219,7 +1219,7 @@
 "kw": "음악회",
 "best": 1,
 "first": "19:01",
-"last": "21:01",
+"last": "21:16",
 "sec": "생활",
 "why": "대전시립교향악단이 희망과 설렘의 새해 첫 무대인 신년음악회를 7일에 개최한대요.",
 "ev": "",
@@ -1244,7 +1244,7 @@
 "kw": "송가인",
 "best": 1,
 "first": "20:16",
-"last": "21:01",
+"last": "21:16",
 "sec": "연예",
 "why": "진진경과 알고보니혼수상태가 송가인의 명곡 서울의 달을 리메이크한 음원을 발매한대요.",
 "ev": "신상",
@@ -1263,7 +1263,7 @@
 "kw": "김정은",
 "best": 1,
 "first": "21:01",
-"last": "21:01",
+"last": "21:16",
 "sec": "정치",
 "why": "트럼프에게 여전히 좋은 감정이 있다고 밝혔대요.",
 "ev": "",
@@ -1287,6 +1287,37 @@
 "u": "https://www.news1.kr/photos/8291579",
 "s": "뉴스1",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7RuJQQ0QD7i5U7d71re5PQKFeDYKJd0h3OzOgBs4ACbiUwAfRCD9z6W7915s"
+}
+]
+},
+{
+"kw": "폐수",
+"best": 1,
+"first": "21:16",
+"last": "21:16",
+"sec": "경제",
+"why": "용인반도체클러스터 공업용수 공급이 개시되어 하루 최대 26만5000톤이 공급된대요.",
+"ev": "",
+"topic": "용인반도체클러스터 공업용수 공급",
+"story": "용인반도체클러스터에 하루 최대 26만5000톤의 공업용수를 공급하는 시설이 본격 가동됐어요. SK하이닉스 팹에 용수 공급이 시작되었으며, 1단계 공급 계획에 따라 시설이 가동되었대요. 안성 농민들은 하이닉스 반도체 폐수의 저수지 직방류에 대해 반발하고 있어요.",
+"news": [
+{
+"t": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+"u": "https://www.etnews.com/20270101000055",
+"s": "전자신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQhj5tOnqu9CiR4Gt3SScXC58imjo2ysyyqfwqvKE6RK-DuMybTuOrP4dXfqpk"
+},
+{
+"t": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+"u": "https://www.hankyung.com/article/2027010150437",
+"s": "한국경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2hk2Eq0ALz2tf1plTNomKRy58ItpwTFWJYptdPnPcqJF8maiFSb8WRMnK92A"
+},
+{
+"t": "왜 '용인' 인근서만 무리수와 편법이 끊이지 않을까",
+"u": "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003295766",
+"s": "OhmyNews",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLIfouvQkJQ0snutZel88vjtQOdJEtI8mTYm-mP76R5-ZP0MFNFply6UGbFIg"
 }
 ]
 },
@@ -1831,7 +1862,7 @@
 "kw": "레알 마드리드 cf",
 "best": 2,
 "first": "18:17",
-"last": "21:01",
+"last": "21:16",
 "sec": "스포츠",
 "why": "레알 마드리드가 맨유에서 16세 유망주 JJ 가브리엘을 영입했대요.",
 "ev": "이적",
@@ -1862,7 +1893,7 @@
 "kw": "전력",
 "best": 2,
 "first": "21:01",
-"last": "21:01",
+"last": "21:16",
 "sec": "경제",
 "why": "2027년 K-에너지 리부트로 수출 1조 달러를 넘기며 전력이 경쟁력이라고 했대요.",
 "ev": "",
@@ -1870,10 +1901,16 @@
 "story": "첨단산업 확대와 함께 전력 확보가 국가 경쟁력의 핵심으로 떠올랐어요. 반도체와 데이터센터 가동을 위해 전력망 확충이 시급한 과제로 꼽혀요. 재생에너지와 원전의 조화를 이루는 전력수급기본계획 등이 추진되고 있대요.",
 "news": [
 {
-"t": "‘2027 K-에너지 리부트’…수출 1조 달러 너머, 전력이 경쟁력이다",
-"u": "https://www.electimes.com/news/articleView.html?idxno=376615",
-"s": "전기신문",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR78E7OUB2bKsn1QyFt6Q8_xzGjSEyvKJt05GGz_YOMch7tzK7J26L65jrpYBk"
+"t": "전력 부족에 ‘자가 발전’ 나선 빅테크…달라지는 전력주 지형도",
+"u": "https://www.hankyung.com/article/202612313653i",
+"s": "한국경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR87kaLsgBmwoJTNaPGmOXdp1-cljRrbCXZK6o0YPlCgX-uf8EEwZJk2_2-ZDg"
+},
+{
+"t": "[AI 고속도로] 데이터센터 전력 신청 12GW…실제 공급까지 얼마나 걸릴까",
+"u": "https://zdnet.co.kr/view/?no=20261231080744",
+"s": "지디넷코리아",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKasP9OySZHgKqf-axm5k7gbgyRM7fCroUbwEN6w0Nsrx6T7OA6hjp11G9fY8"
 }
 ]
 },
@@ -2733,7 +2770,7 @@
 "kw": "아버지",
 "best": 5,
 "first": "19:01",
-"last": "21:01",
+"last": "21:16",
 "sec": "경제",
 "why": "아버지처럼 되긴 싫고 좋은 아빠가 되려다가 6600만 원의 빚더미에 앉게 되었대요.",
 "ev": "",
