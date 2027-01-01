@@ -1,0 +1,33 @@
+{
+ "rCode": "0",
+ "rMessage": "",
+ "data": [
+  {
+   "date": "20261229",
+   "subId": "",
+   "commission": 0.0,
+   "gmv": 0.0,
+   "order": 0,
+   "cancel": 0,
+   "click": 1
+  },
+  {
+   "date": "20261230",
+   "subId": "",
+   "commission": 0.0,
+   "gmv": 0.0,
+   "order": 0,
+   "cancel": 0,
+   "click": 4
+  },
+  {
+   "date": "20261231",
+   "subId": "",
+   "commission": 2006.0,
+   "gmv": 66800.0,
+   "order": 3,
+   "cancel": 0,
+   "click": 7
+  }
+ ]
+}
