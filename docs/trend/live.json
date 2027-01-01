@@ -2649,7 +2649,7 @@
   {
    "kw": "에스컬레이터",
    "first": "16:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2679,7 +2679,7 @@
   {
    "kw": "유시은",
    "first": "16:31",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2735,7 +2735,7 @@
   {
    "kw": "사고",
    "first": "16:46",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2751,10 +2751,10 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdn9ya-K-riOKNUzZxnE066WtQ6uzNjYLwLm2iccsYrLzuVs5l8ZQdiwhv23A"
     },
     {
-     "t": "새해 첫날 영동고속도로서 다중 추돌사고 잇따라…11명 경상",
-     "u": "https://www.ajunews.com/view/20270101164318267",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIvErPLw2_UmYsLgOVhGWwctJnqM9e07lGXcOsmTzEZp_Wu0mtbRfeT74AQDw"
+     "t": "'5중 추돌에 버스·SUV 사고도'…평창 영동고속도로서 6명 부상",
+     "u": "https://www.news1.kr/local/kangwon/6405377",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fBAr6ONRh-fTvTs5Lrvu0j-Hwas_MVokiMKXzpGRSDbZbAghDzv5PMRqRmY"
     }
    ],
    "sec": "사회",
@@ -2763,7 +2763,7 @@
   {
    "kw": "이승엽",
    "first": "16:46",
-   "last": "17:16",
+   "last": "17:31",
    "best": 2,
    "news": [
     {
@@ -2793,7 +2793,7 @@
   {
    "kw": "청년문화패스",
    "first": "16:46",
-   "last": "17:16",
+   "last": "17:31",
    "best": 3,
    "news": [
     {
@@ -2823,7 +2823,7 @@
   {
    "kw": "엘니뇨",
    "first": "17:01",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2881,7 +2881,7 @@
   {
    "kw": "울산 현대모비스 대 서울 sk",
    "first": "17:16",
-   "last": "17:16",
+   "last": "17:31",
    "best": 1,
    "news": [
     {
@@ -2905,67 +2905,69 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "김밥",
+   "first": "17:31",
+   "last": "17:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+     "u": "https://www.yna.co.kr/view/AKR20261230022800030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz6xXWRaJFZwTXkNi0saT8nwnUwEWH2j1q_dbf7bEdu_oOR67gd7mHN6fEac8"
+    },
+    {
+     "t": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
+     "u": "https://www.khan.co.kr/article/202701010724001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7MmfeT-zsGgr5VMqnZrBJ3mdTu-hfssNF5Nh_rObXYanLQw-aR2XIhL_mBZw"
+    },
+    {
+     "t": "서울선 1만원으로 칼국수도 못 먹는다… 김밥 가격 전년比 5.4%↑",
+     "u": "https://biz.chosun.com/topics/topics_social/2027/01/01/MXYAVDI3BRBBBNF4XIETZJK6G4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8y5c0ZWjDA4CFZBj3C_wPsU4kv-WwIO1YhWNcuf0gsdjyqR07YDwO34Y4vng"
+    }
+   ],
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "대동모빌리티",
+   "first": "17:31",
+   "last": "17:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+     "u": "https://stock.mk.co.kr/news/view/1226272",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQGTs4tbgLSK7NmNCu2CsZLk0QLlb2W1AnHzE8-5sHz0_4Ai-lLirlypa9aic"
+    },
+    {
+     "t": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjlz47bd6E7zpX4KZYbS7cejBFM2W6Rr7xuc0lmaOpFQD3akpu-eKKN8YWr-Q"
+    },
+    {
+     "t": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+     "u": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+     "s": "영남일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrH6DM2A410nc5sKO8LZ7VeTpf9Hh0sBPlrhfOJADwgzC7zZabebr508RjGc8"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "코번트리 시티 fc 대 첼시": {
-   "why": "주앙 페드루가 해트트릭을 기록하며 첼시가 코번트리 원정에서 3대1로 승리했대요.",
-   "topic": "코번트리 대 첼시 경기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football match stadium"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855610_443600_1610_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855610",
-   "story": "첼시가 코번트리 원정 경기에서 3대1로 승리했어요. 주앙 페드루가 복귀전 선발로 나와 해트트릭을 기록했대요. 첼시는 이번 승리로 승점 3을 챙겼어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5215/5432614970_5ac0da5091_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a012fe63-83d2-48dd-8ac4-b0c034e35ba4/thumb/?format=json",
-    "by": "Ludovic_P",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/8434843@N04/5432614970"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaaJWmlxYrli2HbcXAR653JeRxNT0MD_DAZgnGv3jvpiTBISdlMbcmcm8anDQ"
-  },
-  "무료중계": {
-   "why": "선덜랜드가 핵심 선수의 부상 이탈을 인정하고 경기에 출전할 수 없다고 밝혔대요.",
-   "topic": "선덜랜드 핵심 선수 부상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer match"
-   },
-   "img": "https://www.sportschosun.com/article/html/2026/12/27/2026122701001538100115871_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587",
-   "story": "선덜랜드가 핵심 선수의 부상 이탈을 인정하고 경기에 출전할 수 없다고 밝혔대요. 강등권 맞대결을 앞둔 맨체스터 유나이티드에게 호재로 작용하고 있어요. 구체적인 복귀 시점은 아직 알 수 없는 상태예요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2794/4045714777_6922ffcfba_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b7b65fe7-7a2c-4098-ba0b-e303e905222d/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/4045714777"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfbB8jcjaS8QlKPBFh7xdsdIrXXi8u0tZ1lqa6iI3SedU2-wf9-vCChMc2HlE"
-  },
   "크리스털 팰리스 대 아스널": {
    "why": "홈팀이 큰 도전에 직면할 것이라고 예측했어요.",
    "topic": "팰리스 아스널 축구 예측",
@@ -20300,6 +20302,64 @@
    "ft": 1,
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4dOFgADmFZCH4EHrzt5S1tiUHckwfZeXuwE7hMwmcuvT77rKQnLpYTtjYhLY"
   },
+  "구리": {
+   "why": "트럼프 관세 여파로 미국 구리선물이 한때 18% 급등했대요.",
+   "topic": "미국 구리선물 급등",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "copper metal wire"
+   },
+   "img": "https://scs-phinf.pstatic.net/MjAyNzAxMDFfMTY1/MDAxNzk4NzgyMzUyOTcx.JcECrkJqm-TcMb0WWau0R_954Fpf96tA1PuVEdmwQFcg.bTeWpYQO28lSIfn2HQKjYtulgdI8qGXntXAvvr8wscUg.JPEG/c0101_1400_card_1.jpg?type=w800",
+   "imgs": "네이버 프리미엄콘텐츠",
+   "imgu": "https://contents.premium.naver.com/moneyflow3/moneyflow3333/contents/270101145502889rm",
+   "story": "트럼프 관세 여파로 미국 구리선물이 한때 18% 급등했대요. 미국이 수입 정제 구리에 15%의 관세를 부과하기로 결정했기 때문이에요. 앞으로 구리 가격과 관련 시장의 변화를 지켜봐야 해요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7175/6588336327_0600cbdaeb_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6f5507ea-ff97-4c84-8ff6-e19dc6322be8/thumb/?format=json",
+    "by": "kevin dooley",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/12836528@N00/6588336327"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9hJ2V3ASGfc0qgZ2kXjArtUs730hrFRlQz17xNl1FvZA9j2S3VkHi4dwhYYQ"
+  },
+  "김연경": {
+   "why": "김연경이 여성 운동선수 최초로 2026 MBC 연예대상 대상을 받았대요.",
+   "topic": "김연경 MBC 연예대상 대상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "김연경"
+   },
+   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261231004929_2441443_1176_664.jpg",
+   "imgs": "이투데이",
+   "imgu": "https://www.etoday.co.kr/news/view/2667142",
+   "story": "김연경이 2026 MBC 연예대상에서 대상을 받았대요. 여성 운동선수 최초로 대상 트로피를 차지한 거래요. 신인상을 받은 지 1년 만에 이룬 성과예요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "TV10",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8sOzcNmgoKaVzWW_Hb1ox3-BilEedUdB4C4dYJnMn26w6OyYO24XtxJXvMvM"
+  },
   "사고": {
    "why": "진도 해상에서 화물선끼리 충돌해 벙커C유가 유출되고 선장 등이 입건됐대요.",
    "topic": "진도 해상 화물선 충돌 사고",
@@ -20328,6 +20388,111 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=73728868"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRND8lV7zaGiANGI_0IR9gyptfqzFPDe4Qsww3IgP29OEWMaRJ__DTj4SJ4NSc"
+  },
+  "대동모빌리티": {
+   "why": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했대요.",
+   "topic": "대동 협력사 도산 위기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "industrial machinery factory"
+   },
+   "img": "https://wimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.79809f14e9894bbc9ab0c825d2f6ed13_P1.png",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1226272",
+   "story": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했어요. 대구시는 대동 협력업체들을 위해 500억 특별 보증 등 유동성 지원에 나섰어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/11/Industrial_machinery%2C_factory%2C_flywheels_-_50014872236.jpg",
+    "s": "https://api.openverse.org/v1/images/e91b2a7f-30e2-4099-82f1-656e817b5d02/thumb/?format=json",
+    "by": "Queensland State Archives",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=107587686"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQGTs4tbgLSK7NmNCu2CsZLk0QLlb2W1AnHzE8-5sHz0_4Ai-lLirlypa9aic"
+  },
+  "울산 현대모비스 대 서울 sk": {
+   "why": "",
+   "tag": "",
+   "by": "기사",
+   "topic": "",
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://biz.chosun.com/resizer/v2/GM2DMZJSGQYWCOBVG4YTMYJYMI.jpg?auth=f2d092a7e272ec08c38d846c3079aec3c581a8a8eeef967add3c254488ade5df&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/sports/sports_photo/2027/01/01/MEZTOODBGZSTCMBWGY4TEMRRHE/"
+  },
+  "엘니뇨": {
+   "why": "슈퍼 엘니뇨가 떠나고 라니냐가 오면서 올해 날씨도 심상찮대요.",
+   "topic": "슈퍼 엘니뇨와 라니냐",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "climate change weather disaster"
+   },
+   "img": "https://news.kbs.co.kr/data/news/title_image/newsmp4/news930/2026/12/31/90_8752785.jpg",
+   "imgs": "KBS 재난포털",
+   "imgu": "https://d.kbs.co.kr/news/view?newsCode=8752785",
+   "story": "슈퍼 엘니뇨가 떠나고 라니냐가 오면서 올해 날씨도 심상찮대요. 지구촌 곳곳이 대홍수와 폭염 등 기후 재난을 겪고 있어요. 앞으로 엘니뇨의 영향과 기후 변화를 계속 지켜봐야 해요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/74/Natural_disasters_caused_by_climate_change.png",
+    "s": "https://api.openverse.org/v1/images/b62779f9-303a-4c8f-9ae9-c770001fb94b/thumb/?format=json",
+    "by": "KVDP",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=15840672"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLKhqL953J8Ix-64-byZsuMhNJarag7-3hZqFr8-zyUFSOw6G7L3mk79O36Mo"
+  },
+  "김밥": {
+   "why": "서울에서 1만원으로 먹을 수 있는 외식 메뉴 중 김밥 가격이 5.4% 올랐대요.",
+   "topic": "서울 김밥 가격 상승",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "korean gimbap food"
+   },
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/08/17/PYH2026081705950001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230022800030",
+   "story": "서울에서 1만 원으로 먹을 수 있는 외식 메뉴가 세 개뿐인 것으로 나타났어요. 그중 김밥 가격이 5.4% 올라 상승률 1위를 기록했어요. 무섭게 오른 외식 물가로 인해 김밥 4천원 돌파를 앞두고 있어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L2pvYjY4NC0yNTItcF8xLnBuZw.png",
+    "s": "https://api.openverse.org/v1/images/b5ffd7d3-eecf-44b4-9053-599e4203f304/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/6482148/png-sticker-public-domain"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz6xXWRaJFZwTXkNi0saT8nwnUwEWH2j1q_dbf7bEdu_oOR67gd7mHN6fEac8"
   },
   "청년문화패스": {
    "why": "새해부터 19~34세 청년에게 최대 15만원의 문화 관람료를 지원한대요.",
@@ -20360,36 +20525,34 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDAn8WKFoXtkbouFF4TlsKTmCbO1Y_TLetHdhp3kp8BmyOlKEnDlx-ECTRs7M"
   },
-  "엘니뇨": {
-   "why": "슈퍼 엘니뇨가 떠나고 라니냐가 오면서 올해 날씨도 심상찮대요.",
-   "topic": "슈퍼 엘니뇨와 라니냐",
+  "유시은": {
+   "why": "솔로지옥 출신 이관희와 유시은이 올해 결혼한다고 발표했대요.",
+   "topic": "이관희 유시은 올해 결혼",
    "tag": "",
    "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "사회"
-   ],
+   "ev": "발표",
+   "sec": "연예",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "climate change weather disaster"
+    "q": "wedding ring couple"
    },
-   "img": "https://news.kbs.co.kr/data/news/title_image/newsmp4/news930/2026/12/31/90_8752785.jpg",
-   "imgs": "KBS 재난포털",
-   "imgu": "https://d.kbs.co.kr/news/view?newsCode=8752785",
-   "story": "슈퍼 엘니뇨가 떠나고 라니냐가 오면서 올해 날씨도 심상찮대요. 지구촌 곳곳이 대홍수와 폭염 등 기후 재난을 겪고 있어요. 앞으로 엘니뇨의 영향과 기후 변화를 계속 지켜봐야 해요.",
+   "img": "https://cdn.jemin.com/news/thumbnail/202701/856752_444971_4543_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=856752",
+   "story": "솔로지옥 출신 이관희와 유시은이 올해 결혼한다고 발표했어요. 넷플릭스 연애 리얼리티 솔로지옥 전 시즌을 통틀어 출연자끼리 결혼하는 첫 부부가 탄생하는 거래요. 새해 첫날 유튜브를 통해 직접 결혼 소식을 전하며 화제를 모으고 있어요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/74/Natural_disasters_caused_by_climate_change.png",
-    "s": "https://api.openverse.org/v1/images/b62779f9-303a-4c8f-9ae9-c770001fb94b/thumb/?format=json",
-    "by": "KVDP",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=15840672"
+    "u": "https://live.staticflickr.com/127/408909324_c7f79db048_b.jpg",
+    "s": "https://api.openverse.org/v1/images/75da0d30-04e2-4d57-8635-4665dcc1a094/thumb/?format=json",
+    "by": "firemedic58",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/50841708@N00/408909324"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLKhqL953J8Ix-64-byZsuMhNJarag7-3hZqFr8-zyUFSOw6G7L3mk79O36Mo"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScfkXo_nhc14XjHhd7ZddeG2u6Mw7ITguu9LjRtw3hF5jKwj4dZG7Ubot5aOE"
   },
   "에스컬레이터": {
    "why": "에스컬레이터에서 넘어지는 어르신을 받아내고 시민을 구한 지하철 의인 15명으로 선정되었대요.",
@@ -20452,105 +20615,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=9608835"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWmLOKmLYXMjzdAKlx14kEMHyNgOKeqVN7I2Cyh1EEr2A4_pKIfJgdQmxEyqQ"
-  },
-  "구리": {
-   "why": "트럼프 관세 여파로 미국 구리선물이 한때 18% 급등했대요.",
-   "topic": "미국 구리선물 급등",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "copper metal wire"
-   },
-   "img": "https://scs-phinf.pstatic.net/MjAyNzAxMDFfMTY1/MDAxNzk4NzgyMzUyOTcx.JcECrkJqm-TcMb0WWau0R_954Fpf96tA1PuVEdmwQFcg.bTeWpYQO28lSIfn2HQKjYtulgdI8qGXntXAvvr8wscUg.JPEG/c0101_1400_card_1.jpg?type=w800",
-   "imgs": "네이버 프리미엄콘텐츠",
-   "imgu": "https://contents.premium.naver.com/moneyflow3/moneyflow3333/contents/270101145502889rm",
-   "story": "트럼프 관세 여파로 미국 구리선물이 한때 18% 급등했대요. 미국이 수입 정제 구리에 15%의 관세를 부과하기로 결정했기 때문이에요. 앞으로 구리 가격과 관련 시장의 변화를 지켜봐야 해요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7175/6588336327_0600cbdaeb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6f5507ea-ff97-4c84-8ff6-e19dc6322be8/thumb/?format=json",
-    "by": "kevin dooley",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/12836528@N00/6588336327"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9hJ2V3ASGfc0qgZ2kXjArtUs730hrFRlQz17xNl1FvZA9j2S3VkHi4dwhYYQ"
-  },
-  "유시은": {
-   "why": "솔로지옥 출신 이관희와 유시은이 올해 결혼한다고 발표했대요.",
-   "topic": "이관희 유시은 올해 결혼",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "wedding ring couple"
-   },
-   "img": "https://cdn.jemin.com/news/thumbnail/202701/856752_444971_4543_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=856752",
-   "story": "솔로지옥 출신 이관희와 유시은이 올해 결혼한다고 발표했어요. 넷플릭스 연애 리얼리티 솔로지옥 전 시즌을 통틀어 출연자끼리 결혼하는 첫 부부가 탄생하는 거래요. 새해 첫날 유튜브를 통해 직접 결혼 소식을 전하며 화제를 모으고 있어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/127/408909324_c7f79db048_b.jpg",
-    "s": "https://api.openverse.org/v1/images/75da0d30-04e2-4d57-8635-4665dcc1a094/thumb/?format=json",
-    "by": "firemedic58",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/50841708@N00/408909324"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScfkXo_nhc14XjHhd7ZddeG2u6Mw7ITguu9LjRtw3hF5jKwj4dZG7Ubot5aOE"
-  },
-  "김연경": {
-   "why": "김연경이 여성 운동선수 최초로 2026 MBC 연예대상 대상을 받았대요.",
-   "topic": "김연경 MBC 연예대상 대상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김연경"
-   },
-   "img": "https://img.etoday.co.kr/pto_db/2026/12/20261231004929_2441443_1176_664.jpg",
-   "imgs": "이투데이",
-   "imgu": "https://www.etoday.co.kr/news/view/2667142",
-   "story": "김연경이 2026 MBC 연예대상에서 대상을 받았대요. 여성 운동선수 최초로 대상 트로피를 차지한 거래요. 신인상을 받은 지 1년 만에 이룬 성과예요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "s": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kim_Yeon-koung_in_December_2025.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "by": "TV10",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/wiki/File:Kim_Yeon-koung_in_December_2025.png"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8sOzcNmgoKaVzWW_Hb1ox3-BilEedUdB4C4dYJnMn26w6OyYO24XtxJXvMvM"
-  },
-  "울산 현대모비스 대 서울 sk": {
-   "why": "",
-   "tag": "",
-   "by": "기사",
-   "topic": "",
-   "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://biz.chosun.com/resizer/v2/GM2DMZJSGQYWCOBVG4YTMYJYMI.jpg?auth=f2d092a7e272ec08c38d846c3079aec3c581a8a8eeef967add3c254488ade5df&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/sports/sports_photo/2027/01/01/MEZTOODBGZSTCMBWGY4TEMRRHE/"
   }
  },
  "recent": [
@@ -22870,13 +22934,13 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdn9ya-K-riOKNUzZxnE066WtQ6uzNjYLwLm2iccsYrLzuVs5l8ZQdiwhv23A"
     },
     {
-     "t": "새해 첫날 영동고속도로서 다중 추돌사고 잇따라…11명 경상",
-     "u": "https://www.ajunews.com/view/20270101164318267",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIvErPLw2_UmYsLgOVhGWwctJnqM9e07lGXcOsmTzEZp_Wu0mtbRfeT74AQDw"
+     "t": "'5중 추돌에 버스·SUV 사고도'…평창 영동고속도로서 6명 부상",
+     "u": "https://www.news1.kr/local/kangwon/6405377",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fBAr6ONRh-fTvTs5Lrvu0j-Hwas_MVokiMKXzpGRSDbZbAghDzv5PMRqRmY"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "사회",
    "sec2": []
   },
@@ -24018,7 +24082,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrmR8S_H0wM--Ela7_woIEmFgQSLbEndi0QT-p8R74KUBTqsWv3gC11ZBjR9w"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "스포츠",
    "sec2": [
     "생활"
@@ -27500,7 +27564,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTR4J9-LH4Gn5MImT6SYHb3TSyXrBhXZ-_A67xWlPpoRGYPkwbsegcQ-9kpXAo"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -31600,7 +31664,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRF-SmVF06EVDEpzXIFLz99aHSXVl4YquuEnPSQr-ZM02Cu4mgUL6HS-xjiWsM"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -31628,7 +31692,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ8aZ4y11fQi4po9PxWm92x7IEsq5Z41kz_6bzy5cEzzO1PrEFswimdUEahRw"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "연예",
    "sec2": []
   },
@@ -31680,7 +31744,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX2LZDvkJfCXf14nf0WAF8egFKJBYJhDMQjdChYgzsxNT1D3qRkRTiJjrfwfQ"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31734,20 +31798,136 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsIWaR_-4TvPNqBMbZW4iEVi5gUX8njx-6i_U2b7AToiDXxHAijUcNxqgnk7s"
     }
    ],
-   "at": "2027-01-01 17:16",
+   "at": "2027-01-01 17:31",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "김밥",
+   "news": [
+    {
+     "t": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+     "u": "https://www.yna.co.kr/view/AKR20261230022800030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz6xXWRaJFZwTXkNi0saT8nwnUwEWH2j1q_dbf7bEdu_oOR67gd7mHN6fEac8"
+    },
+    {
+     "t": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
+     "u": "https://www.khan.co.kr/article/202701010724001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7MmfeT-zsGgr5VMqnZrBJ3mdTu-hfssNF5Nh_rObXYanLQw-aR2XIhL_mBZw"
+    },
+    {
+     "t": "서울선 1만원으로 칼국수도 못 먹는다… 김밥 가격 전년比 5.4%↑",
+     "u": "https://biz.chosun.com/topics/topics_social/2027/01/01/MXYAVDI3BRBBBNF4XIETZJK6G4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8y5c0ZWjDA4CFZBj3C_wPsU4kv-WwIO1YhWNcuf0gsdjyqR07YDwO34Y4vng"
+    }
+   ],
+   "at": "2027-01-01 17:31",
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "대동모빌리티",
+   "news": [
+    {
+     "t": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+     "u": "https://stock.mk.co.kr/news/view/1226272",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQGTs4tbgLSK7NmNCu2CsZLk0QLlb2W1AnHzE8-5sHz0_4Ai-lLirlypa9aic"
+    },
+    {
+     "t": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjlz47bd6E7zpX4KZYbS7cejBFM2W6Rr7xuc0lmaOpFQD3akpu-eKKN8YWr-Q"
+    },
+    {
+     "t": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+     "u": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+     "s": "영남일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrH6DM2A410nc5sKO8LZ7VeTpf9Hh0sBPlrhfOJADwgzC7zZabebr508RjGc8"
+    }
+   ],
+   "at": "2027-01-01 17:31",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {
   "doomsday": "어벤져 스 둠스 데이"
  },
- "updated": "2027-01-01 17:16",
+ "updated": "2027-01-01 17:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "김밥",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥 5.4% 올라 '최고'",
+     "u": "https://www.yna.co.kr/view/AKR20261230022800030",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz6xXWRaJFZwTXkNi0saT8nwnUwEWH2j1q_dbf7bEdu_oOR67gd7mHN6fEac8"
+    },
+    {
+     "t": "더 단출해진 ‘만원의 행복’···서울선 김밥·짜장면·김치찌개백반밖에 못 먹는다",
+     "u": "https://www.khan.co.kr/article/202701010724001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7MmfeT-zsGgr5VMqnZrBJ3mdTu-hfssNF5Nh_rObXYanLQw-aR2XIhL_mBZw"
+    },
+    {
+     "t": "서울선 1만원으로 칼국수도 못 먹는다… 김밥 가격 전년比 5.4%↑",
+     "u": "https://biz.chosun.com/topics/topics_social/2027/01/01/MXYAVDI3BRBBBNF4XIETZJK6G4/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8y5c0ZWjDA4CFZBj3C_wPsU4kv-WwIO1YhWNcuf0gsdjyqR07YDwO34Y4vng"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "대동모빌리티",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+     "u": "https://stock.mk.co.kr/news/view/1226272",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQGTs4tbgLSK7NmNCu2CsZLk0QLlb2W1AnHzE8-5sHz0_4Ai-lLirlypa9aic"
+    },
+    {
+     "t": "대동 협력업체 '휘청'…대구시 500억 특별 보증",
+     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918102",
+     "s": "SBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTjlz47bd6E7zpX4KZYbS7cejBFM2W6Rr7xuc0lmaOpFQD3akpu-eKKN8YWr-Q"
+    },
+    {
+     "t": "대동, 외국계 매각되나…지역 경제계 “기술 유출·사모펀드 표적 우려”",
+     "u": "https://www.yeongnam.com/web/view.php?key=20261229020079710",
+     "s": "영남일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrH6DM2A410nc5sKO8LZ7VeTpf9Hh0sBPlrhfOJADwgzC7zZabebr508RjGc8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "엘니뇨",
    "traffic": "1000+",
@@ -31772,7 +31952,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "생활",
    "sec2": [
     "사회"
@@ -31795,14 +31975,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdn9ya-K-riOKNUzZxnE066WtQ6uzNjYLwLm2iccsYrLzuVs5l8ZQdiwhv23A"
     },
     {
-     "t": "새해 첫날 영동고속도로서 다중 추돌사고 잇따라…11명 경상",
-     "u": "https://www.ajunews.com/view/20270101164318267",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIvErPLw2_UmYsLgOVhGWwctJnqM9e07lGXcOsmTzEZp_Wu0mtbRfeT74AQDw"
+     "t": "'5중 추돌에 버스·SUV 사고도'…평창 영동고속도로서 6명 부상",
+     "u": "https://www.news1.kr/local/kangwon/6405377",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fBAr6ONRh-fTvTs5Lrvu0j-Hwas_MVokiMKXzpGRSDbZbAghDzv5PMRqRmY"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "사회",
    "sec2": []
   },
@@ -31830,7 +32010,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "스포츠",
    "sec2": [
     "생활"
@@ -31860,7 +32040,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -31890,7 +32070,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "연예",
    "sec2": []
   },
@@ -31918,43 +32098,15 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "생활"
    ]
   },
   {
-   "kw": "구리",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "환율 1,330원·DDR5 -9.8%…수출 103% 뒤 가격표가 꺾였습니다",
-     "u": "https://contents.premium.naver.com/moneyflow3/moneyflow3333/contents/270101145502889rm",
-     "s": "네이버 프리미엄콘텐츠",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9hJ2V3ASGfc0qgZ2kXjArtUs730hrFRlQz17xNl1FvZA9j2S3VkHi4dwhYYQ"
-    },
-    {
-     "t": "트럼프 관세에 美 구리선물, 한때 18% 급등…방심하다 '허 찔려'",
-     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452160",
-     "s": "연합인포맥스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXko3Ion2Fn2iLB0q5hvKVPpfr_phY7TETguQGSsJ4OwTj0J-8GPJYuMDnKcI"
-    },
-    {
-     "t": "프리포트맥모란, 앤스로픽, 카니발",
-     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01489126648593456",
-     "s": "마켓인",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "김연경",
-   "traffic": "10000+",
+   "traffic": "",
    "news": [
     {
      "t": "\"이러면 누가 하겠나\"...여자배구 규정 변화에 '파장' [자막뉴스]",
@@ -31976,64 +32128,36 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
   {
-   "kw": "옌스 카스트로프",
+   "kw": "구리",
    "traffic": "",
    "news": [
     {
-     "t": "카스트로프, 시속 104㎞ 중거리포로 구단 '올해의 골' 수상",
-     "u": "https://www.yna.co.kr/view/AKR20270101041700007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ4dOFgADmFZCH4EHrzt5S1tiUHckwfZeXuwE7hMwmcuvT77rKQnLpYTtjYhLY"
+     "t": "환율 1,330원·DDR5 -9.8%…수출 103% 뒤 가격표가 꺾였습니다",
+     "u": "https://contents.premium.naver.com/moneyflow3/moneyflow3333/contents/270101145502889rm",
+     "s": "네이버 프리미엄콘텐츠",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9hJ2V3ASGfc0qgZ2kXjArtUs730hrFRlQz17xNl1FvZA9j2S3VkHi4dwhYYQ"
     },
     {
-     "t": "'월드컵 대표' 옌스, 시속 104㎞ 중거리포로 묀헨글라트바흐 '올해의 골' 수상",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919558",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRlfjo6ayzH5hH203rQBo5P9wBO2x9jHVijzh1jY02rLOIwy43wmtf59w1ci1k"
+     "t": "트럼프 관세에 美 구리선물, 한때 18% 급등…방심하다 '허 찔려'",
+     "u": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452160",
+     "s": "연합인포맥스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXko3Ion2Fn2iLB0q5hvKVPpfr_phY7TETguQGSsJ4OwTj0J-8GPJYuMDnKcI"
     },
     {
-     "t": "'2.62%' 한국 축구에 이런 선수 있었나 '오피셜' 공식발표…옌스 카스트로프 '시속 104km 미사일', 구단 올해의 골 새해부터 경사",
-     "u": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028129",
-     "s": "SPOTV NEWS",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSc5h1u7N1MsrnY_SolXzvoqTy6a2cvh2SzU5_PSLcTkHtg3T2nMKyLqEnIpI"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "김중연",
-   "traffic": "",
-   "news": [
-    {
-     "t": "“죄송합니다”...‘미스터트롯4′ 강재수, 박지현·김용빈 눈물 응원에 고개 숙여",
-     "u": "https://www.chosun.com/culture-life/culture_general/2027/01/01/WGPTI2ZKTRAV5JTQHCZG6FSX2E/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyI3bkTQOgff_kUAZVO1zooiom2wQO4Y0MIWpZ_iGH976LQ5pfUm8Pp-5wmcI"
-    },
-    {
-     "t": "'미스터트롯4' 권태하 비현역 첫 예심 진…삼인전 '곽태공' 승, 임찬 선·신우혁 미",
-     "u": "http://www.jemin.com/news/articleView.html?idxno=856662",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRH-0KUM70F3vBfN1nTn-Lx7TVD2wkF1bTLIdWdcU3p_YY0qNIYIgoUwWkp-xU"
-    },
-    {
-     "t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
-     "u": "https://www.mk.co.kr/news/entertain/12247555",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
+     "t": "프리포트맥모란, 앤스로픽, 카니발",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01489126648593456",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFuAjf_kNSAJxvboxkdDEpcralZ1IL9LWhynGfFR9gv2PP2wKW57-gjqndZ-Q"
     }
    ],
    "mark": "down",
    "d": 0,
-   "sec": "연예"
+   "sec": "경제"
   }
  ]
 }
