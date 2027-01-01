@@ -237,7 +237,7 @@
   {
    "kw": "배준호",
    "first": "01:46",
-   "last": "04:16",
+   "last": "04:30",
    "best": 1,
    "news": [
     {
@@ -265,7 +265,7 @@
   {
    "kw": "엄지성",
    "first": "02:16",
-   "last": "04:16",
+   "last": "04:30",
    "best": 1,
    "news": [
     {
@@ -293,7 +293,7 @@
   {
    "kw": "종합병원",
    "first": "02:16",
-   "last": "04:16",
+   "last": "04:30",
    "best": 2,
    "news": [
     {
@@ -321,7 +321,7 @@
   {
    "kw": "롯데하이마트",
    "first": "02:16",
-   "last": "04:16",
+   "last": "04:30",
    "best": 2,
    "news": [
     {
@@ -349,7 +349,7 @@
   {
    "kw": "알나스르 대 알힐랄",
    "first": "02:16",
-   "last": "04:16",
+   "last": "04:30",
    "best": 4,
    "news": [
     {
@@ -401,38 +401,37 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "박해진",
+   "first": "04:30",
+   "last": "04:30",
+   "best": 6,
+   "news": [
+    {
+     "t": "굿파트너2 13회 다시보기 : 믿음의 대가",
+     "u": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870",
+     "s": "programs.sbs.co.kr",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbMaqZgA3t7EG2SfrypKA8DphcDyO4FjS-QRTIpStaGVb8OIGbwlQfBl0Rzb0"
+    },
+    {
+     "t": "완전한 가정보다 행복한 가정을 [콘텐츠의 순간들]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59070",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDMq80jyimNrk1HBGBjuG48WUTUBPi_5SQ5_Gv1fEMux-uD8ZTVN4qAlPbmc4"
+    },
+    {
+     "t": "새해 계획 세운다고요? '굿파트너' 대본 쓴 이혼전문 변호사가 알려주는 11가지 팁",
+     "u": "https://www.hankookilbo.com/news/article/A2027010112180002123",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpNNgJYLCIHaVc5Bi4nFYIXM6eNJHuMXIHzVo0iR1RpnJfvXryxyqbQvLNuY8"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "관광객": {
-   "why": "2027년 새해 연휴 기간 동안 많은 관광객들이 몰려들고 있대요.",
-   "topic": "새해 연휴 관광객 몰려",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "crowded tourist beach"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/26/1798241981064_936355245_1646216050883620_7425607763077894832_n_20261225154038_20261225194922.jpeg",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/du-lich-hut-khach-dip-tet-duong-lich-2027",
-   "story": "LF 헤지스 명동 매장의 올해 외국인 매출이 80% 증가했대요. K패션의 인기에 힘입어 패션업계가 외국인 관광객을 대상으로 마케팅을 강화하고 있어요. 앞으로도 외국인 관광객을 장기적인 고객으로 확보하기 위한 전략이 이어질 것으로 보여요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4071/4315265333_8568b3116b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bc35a80b-be6d-4f67-b4bb-39b5f13844d2/thumb/?format=json",
-    "by": "VinothChandar",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44345361@N06/4315265333"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOanzaBbJ8Spsv-rpsjbGLZKYBx675hm5T5GPBzWhWgYInSvM7jnwWI3eEuq8"
-  },
   "구제역": {
    "why": "농장 5곳에서 구제역이 추가로 발생해 가축 151마리를 처분했대요.",
    "topic": "청주 충주 농장 구제역",
@@ -17810,35 +17809,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaNPToOvFjAfwAMu5UuhD8-P7Ab8hzMDq5IfknEB3QFsTHRMpkLZGNREOea-0"
   },
-  "롯데하이마트": {
-   "why": "온라인쇼핑몰 납품업체의 거래 관행 개선 체감도가 후퇴했다고 밝혔대요.",
-   "topic": "롯데하이마트 납품업체 체감 관행",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "shopping mall interior"
-   },
-   "img": "https://img1.yna.co.kr/photo/cms/2019/12/05/98/PCM20191205000198990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231033300002",
-   "story": "롯데하이마트가 새해를 맞아 가전 할인 행사를 진행한다고 밝혔어요. 삼성전자 폴더블폰인 갤럭시Z폴드8을 할인된 가격에 선보인대요. 다이슨과 밥솥 등 다양한 제품의 구독 서비스도 함께 진행돼요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Mines_Shopping_Mall_interior_%28230403%29_02.jpg",
-    "s": "https://api.openverse.org/v1/images/1b8172a4-c740-4c0d-804a-3287292dce47/thumb/?format=json",
-    "by": "*angys*",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
-  },
   "챔피언십": {
    "why": "2027년 AFC U17 챔피언십 추첨일이 확정되었대요.",
    "topic": "U17 챔피언십 추첨일 확정",
@@ -17926,34 +17896,49 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLh5bK8u8X965DbgyXAx5MbiYNeFwl6rZfoV02UGw4QPAXRAvA5LA_gTKo8fA"
   },
-  "엄지성": {
-   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
-   "topic": "엄지성 시즌 5호 도움",
+  "롯데하이마트": {
+   "why": "온라인쇼핑몰 납품업체의 거래 관행 개선 체감도가 후퇴했다고 밝혔대요.",
+   "topic": "롯데하이마트 납품업체 체감 관행",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "스포츠",
+   "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "association football player"
+    "q": "shopping mall interior"
    },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
-   "story": "스완지시티의 엄지성 선수가 올해 마지막 경기에서 1골 1도움을 기록하며 맹활약했어요. 환상적인 감아차기로 리그 8호골을 터뜨리며 팀의 승리를 이끌었어요. 스완지 감독은 엄지성을 월드클래스처럼 뛰고 있다고 극찬하며 팀을 떠나지 않을 것이라고 강조했어요.",
+   "img": "https://img1.yna.co.kr/photo/cms/2019/12/05/98/PCM20191205000198990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231033300002",
+   "story": "롯데하이마트가 새해를 맞아 가전 할인 행사를 진행한다고 밝혔어요. 삼성전자 폴더블폰인 갤럭시Z폴드8을 할인된 가격에 선보인대요. 다이슨과 밥솥 등 다양한 제품의 구독 서비스도 함께 진행돼요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Mines_Shopping_Mall_interior_%28230403%29_02.jpg",
+    "s": "https://api.openverse.org/v1/images/1b8172a4-c740-4c0d-804a-3287292dce47/thumb/?format=json",
+    "by": "*angys*",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
+  },
+  "박해진": {
+   "why": "전국환에게 박해진 이용하려는 은밀한 속내 공개↘",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://img2.sbs.co.kr/img/sbs_cms/WE/2026/12/31/ohk1798682467598-640-360.jpg",
+   "imgs": "programs.sbs.co.kr",
+   "imgu": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870"
   },
   "종합병원": {
    "why": "새해부터 제주 첫 상급종합병원 이용이 어떻게 달라지는지 관심이 쏠렸대요.",
@@ -17983,6 +17968,35 @@
     "src": "https://www.flickr.com/photos/45972156@N04/5936305758"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4iIfQJj3LMg4XTb_ZOj5kgCXGu__OLRzRFb1Z3pNSjDK55XOaWLW52WB6P4"
+  },
+  "엄지성": {
+   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
+   "topic": "엄지성 시즌 5호 도움",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "association football player"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
+   "story": "스완지시티의 엄지성 선수가 올해 마지막 경기에서 1골 1도움을 기록하며 맹활약했어요. 환상적인 감아차기로 리그 8호골을 터뜨리며 팀의 승리를 이끌었어요. 스완지 감독은 엄지성을 월드클래스처럼 뛰고 있다고 극찬하며 팀을 떠나지 않을 것이라고 강조했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
   }
  },
  "recent": [
@@ -18705,32 +18719,6 @@
    ]
   },
   {
-   "kw": "저축은행",
-   "news": [
-    {
-     "t": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
-     "u": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0xyk8YHTZ6tgVBfUJp7AwHUxjwi1v6FUdKadQjJ53EhcTraHLlF-UjGjxplI"
-    },
-    {
-     "t": "KOVO·OK저축은행의 감정싸움…리그 흥행은 어디로[IN & OUT]",
-     "u": "https://www.donga.com/news/Sports/article/all/20261229/135283873/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSE7JYXJUdY_5AsvMfkDgyuQRbKwJOQM35Fb-CGh6LBZGwsrAw-42oLjomFxKA"
-    },
-    {
-     "t": "\"총재 부적절 언행 사과 요구, 공문 공식 회신\"...OK배구단 정면 반박, \"'구단 해체' 발언 왜곡과 회원사 길들이기 즉각 중단하라\" [공식발표]",
-     "u": "https://www.chosun.com/sports/volleyball/2026/12/29/MIYTSN3FMIZDKNJYG42DSYRRMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7v4Yf228vBf_T-hsjy2goBUkRkajtdBe9QbBVuBBMDNgBvk2Dy2oTVY_NsSo"
-    }
-   ],
-   "at": "2026-12-30 04:16",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "피싱",
    "news": [
     {
@@ -19366,7 +19354,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSx1wvPSO8R6T2K1oogEtWh1FbnGIo-IQM3rS5WHuvd4_tDGDm5uKVOTC8Lp2M"
     }
    ],
-   "at": "2027-01-02 04:16",
+   "at": "2027-01-02 04:30",
    "sec": "스포츠",
    "sec2": []
   },
@@ -19736,7 +19724,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwonlr7LF1MBImuVwyicT2wFQXOzIo4BEborwG-UhhaIWlPFousKRz6j8Ov8g"
     }
    ],
-   "at": "2027-01-02 04:16",
+   "at": "2027-01-02 04:30",
    "sec": "스포츠",
    "sec2": []
   },
@@ -23858,7 +23846,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx0YboJvl2ZOG9BS1dCWt9kuzOusnQ_vRMERKlLUlkIaxuG_QSD5tJQOa7J1s"
     }
    ],
-   "at": "2027-01-02 04:16",
+   "at": "2027-01-02 04:30",
    "sec": "경제",
    "sec2": []
   },
@@ -28707,7 +28695,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtftuoSTrAE913PD1asSvgtxknIgJeJCoWuwtZTGf3DlwOuNMYBc2unj6XK-4"
     }
    ],
-   "at": "2027-01-02 04:16",
+   "at": "2027-01-02 04:30",
    "sec": "사회",
    "sec2": []
   },
@@ -28733,7 +28721,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT32nHpQAiM1bWTagBcIehVAqgUx_c-LQayoT-LH8yqDLLSbRH29uQXLqioxqQ"
     }
    ],
-   "at": "2027-01-02 04:16",
+   "at": "2027-01-02 04:30",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28762,10 +28750,36 @@
    "at": "2027-01-02 04:16",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "박해진",
+   "news": [
+    {
+     "t": "굿파트너2 13회 다시보기 : 믿음의 대가",
+     "u": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870",
+     "s": "programs.sbs.co.kr",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbMaqZgA3t7EG2SfrypKA8DphcDyO4FjS-QRTIpStaGVb8OIGbwlQfBl0Rzb0"
+    },
+    {
+     "t": "완전한 가정보다 행복한 가정을 [콘텐츠의 순간들]",
+     "u": "https://www.sisain.co.kr/news/articleView.html?idxno=59070",
+     "s": "시사IN",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDMq80jyimNrk1HBGBjuG48WUTUBPi_5SQ5_Gv1fEMux-uD8ZTVN4qAlPbmc4"
+    },
+    {
+     "t": "새해 계획 세운다고요? '굿파트너' 대본 쓴 이혼전문 변호사가 알려주는 11가지 팁",
+     "u": "https://www.hankookilbo.com/news/article/A2027010112180002123",
+     "s": "한국일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpNNgJYLCIHaVc5Bi4nFYIXM6eNJHuMXIHzVo0iR1RpnJfvXryxyqbQvLNuY8"
+    }
+   ],
+   "at": "2027-01-02 04:30",
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-02 04:16",
+ "updated": "2027-01-02 04:30",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28773,7 +28787,7 @@
  "items": [
   {
    "kw": "엄지성",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
@@ -28913,7 +28927,7 @@
   },
   {
    "kw": "챔피언십",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "2027년 AFC U17 챔피언십 추첨일이 확정되었습니다.",
@@ -28934,8 +28948,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28962,8 +28976,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8_IBalMMUemR1YD3wNQt73NT5auuYbtMnCvOU9ACCXGWxRgSPFyGmh_eCpFY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -28990,8 +29004,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제",
@@ -29021,8 +29035,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "생활",
    "sec2": []
   },
@@ -29049,12 +29063,9 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKasP9OySZHgKqf-axm5k7gbgyRM7fCroUbwEN6w0Nsrx6T7OA6hjp11G9fY8"
     }
    ],
-   "mark": "same",
+   "mark": "down",
    "d": 0,
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ]
+   "sec": "IT"
   }
  ]
 }
