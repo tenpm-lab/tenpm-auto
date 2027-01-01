@@ -489,7 +489,7 @@
   {
    "kw": "중앙일보",
    "first": "06:31",
-   "last": "07:46",
+   "last": "08:02",
    "best": 1,
    "news": [
     {
@@ -519,7 +519,7 @@
   {
    "kw": "버닝썬",
    "first": "06:46",
-   "last": "07:46",
+   "last": "08:02",
    "best": 1,
    "news": [
     {
@@ -547,7 +547,7 @@
   {
    "kw": "사관학교",
    "first": "07:28",
-   "last": "07:46",
+   "last": "08:02",
    "best": 1,
    "news": [
     {
@@ -577,14 +577,14 @@
   {
    "kw": "중국",
    "first": "07:28",
-   "last": "07:46",
+   "last": "08:02",
    "best": 2,
    "news": [
     {
-     "t": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
-     "u": "https://www.yna.co.kr/view/AKR20270102009700071",
+     "t": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20270101043951083",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQPpa2_aCxqGLabIXa0nzaksK_VFQye2QXQp54pQklSO6fi3DYaGfCOsi6F2A"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtd5T6ZYXKxhmRTo0J4O6FZVGCdA62xLzpmlv8eOD4D-pWdgLbliMaB3B-7Q"
     },
     {
      "t": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
@@ -635,7 +635,7 @@
   {
    "kw": "환율",
    "first": "07:46",
-   "last": "07:46",
+   "last": "08:02",
    "best": 1,
    "news": [
     {
@@ -663,7 +663,7 @@
   {
    "kw": "박용진",
    "first": "07:46",
-   "last": "07:46",
+   "last": "08:02",
    "best": 2,
    "news": [
     {
@@ -693,7 +693,7 @@
   {
    "kw": "김도영",
    "first": "07:46",
-   "last": "07:46",
+   "last": "08:02",
    "best": 7,
    "news": [
     {
@@ -717,100 +717,39 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "보증금",
+   "first": "08:02",
+   "last": "08:02",
+   "best": 1,
+   "news": [
+    {
+     "t": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
+     "u": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkFpqkHy2ttrt8ZbglLZm9DUMRdzC8RDBPDPVkw9dxZPaFFdgM_4F7J2qFvk"
+    },
+    {
+     "t": "전셋값 멈췄지만 주거비 부담 여전하다",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166648593784",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdj3bIcmZXuF0lD0R9sBTgIhrVvijnnV_QPy86-DATkToEj7V1eOr0zT66Iw4"
+    },
+    {
+     "t": "[데스크칼럼] 전월세 대란, 대통령은 진실을 외면하고 싶은가",
+     "u": "https://m.ekn.kr/view.php?key=20270101023178873",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLYXs91wZ9lheLCXUGX3UzlEOdQmnaQKt_-C_DwUJcvhYT98yhDQYaUnYb4fM"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
-  "축구": {
-   "why": "포포비치 호주 축구대표팀 감독이 사임하고 클럽팀 사령탑 복귀에 도전한대요.",
-   "topic": "호주 축구대표팀 감독 사임",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "soccer coach"
-   },
-   "img": "https://img5.yna.co.kr/photo/ap/2026/12/28/PAP20261228132501009_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228054300007",
-   "story": "토니 포포비치 감독이 호주 축구대표팀 지휘봉을 내려놓고 사임했어요. 클럽팀 사령탑 복귀에 도전하며 차기 행선지로 K리그가 유력하다는 보도가 나왔어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/2191/2501047526_4677b0f28c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/33c0557d-7895-468e-aa5c-d3904f510344/thumb/?format=json",
-    "by": "skpy",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/42774892@N00/2501047526"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp7uoVYajT4NS9wCfxLHBMpBtQc1G4xNYQ0htq75CNUNrjefPIdfohPFs5DtQ"
-  },
-  "연말정산": {
-   "why": "대통령이 AI 자립의 중요성을 강조하며 관련 발언을 이어갔대요.",
-   "topic": "대통령 연일 AI 자립 강조",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "artificial intelligence chip"
-   },
-   "img": "https://image.zdnet.co.kr/2026/12/27/40e70f9d07204154f9045f00e2c1444a.jpg",
-   "imgs": "지디넷코리아",
-   "imgu": "https://zdnet.co.kr/view/?no=20261227070602",
-   "story": "더존비즈온이 전국 16개 지역에서 연말정산 교육을 진행해요. 연말정산 마감을 앞두고 의료비 공제와 실손보험금 차감 등에 관심이 쏠리고 있어요. 고향사랑기부제와 연금저축 세액공제 정보도 함께 주목받고 있어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT39f5B-mGJBo5ZIIn5rt8eBFRi0XhsrxMtieREWXKJOr1JODPRemmtvO4dseU",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4004/4171280876_800e32bf4a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/9efdf64f-6d10-46d9-b82f-88e57f823e76/thumb/?format=json",
-    "by": "jurvetson",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/44124348109@N01/4171280876"
-   }
-  },
-  "이효리": {
-   "why": "이상순이 미주신경 기능 저하 후유증을 겪어 안타까운 근황을 전했대요.",
-   "topic": "이효리 남편 이상순 투병 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "hospital medical chart"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273350.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
-   "story": "이상순이 미주신경 기능 저하 후유증을 고백했어요. 건강 이상으로 아무것도 못 하고 누워 지낸다고 해요. 이효리는 남편에게 2층 작업실을 내주고 신경을 많이 쓰고 있대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSPWBxCBkcIy0XUgYnimIR7nBYbYKBmMKxUwnG6J4WFXRIDfnxbxy1nZq22Y2U",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4118/4802108283_b1eb554244_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c1c50e56-206a-4175-99df-170a62418265/thumb/?format=json",
-    "by": "Joelk75",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/75001512@N00/4802108283"
-   }
-  },
   "정치": {
    "why": "김민석이 이언주와 곽상언의 조희대 탄핵소추 취소 주장에 징계 가능성을 언급했대요.",
    "topic": "김민석 조희대 탄핵소추 취소 징계",
@@ -18110,6 +18049,171 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
   },
+  "리즈 유나이티드 대 에버턴": {
+   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
+   "topic": "리즈 에버턴 경기 예측",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league match"
+   },
+   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
+   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
+    "by": "wonker",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
+   }
+  },
+  "서울역": {
+   "why": "서울역으로 진입하던 KTX가 선로 무단진입자와 접촉해 정차했대요.",
+   "topic": "서울역 KTX 무단진입자 충돌",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "railway station platform"
+   },
+   "img": "https://img.khan.co.kr/news/2027/01/01/news-p.v1.20260927.d69814b323b4478bb143cfb6f86c6cc7_P1.jpeg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202701012316001",
+   "story": "새해 첫날 서울역으로 진입하던 KTX가 선로에 무단으로 들어온 20대 남성과 충돌해 정차했어요. 이 사고로 20대 남성이 다쳐 병원으로 이송됐고 승객 800명이 열차 안에서 대기했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_station_platforms_-_Rahim_Yar_Khan_railway_station.jpg",
+    "s": "https://api.openverse.org/v1/images/7dcca69a-5640-4323-909b-4c46f7bb7f72/thumb/?format=json",
+    "by": "Safeer Ahmad",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=43854865"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
+  },
+  "김장훈": {
+   "why": "가수 김장훈이 기름이 덮친 제주로 가서 함께 기름을 닦자고 호소했대요.",
+   "topic": "김장훈 제주 기름 방제 동참",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "oil spill cleanup beach"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101053300056_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101053300056",
+   "story": "가수 김장훈이 기름이 덮친 제주 해안으로 가서 방제 작업에 동참했대요. 직접 기름을 닦으러 오라고 독려하며 점심 200인분을 쏘겠다고 밝혔어요. 앞으로 추가적인 자원봉사와 방제 작업이 이어질 예정이에요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/4025/4648385536_c419dee19f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b44425c0-3258-4b38-afe0-dbf49f0d0c17/thumb/?format=json",
+    "by": "Deepwater Horizon Response",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/49889869@N07/4648385536"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRf61qRBTreU7aLK9ZsX0y4Dc5C04cuqh4wDKYI56EM17I_BHSlveTnjzDfc"
+  },
+  "박용진": {
+   "why": "안전성 전제로 테슬라 FSD 국내 도입을 허용해야 한다고 밝혔대요.",
+   "topic": "박용진 테슬라 FSD 도입 주장",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "박용진"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.8148641da03c44129b97313bfe959272_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12246763",
+   "story": "박용진 대통령 직속 규제합리화위원회 부위원장이 대학가 학생총회를 두고 우리보다 낫다고 평가했어요. 학생총회를 통해 보여준 성숙한 민주주의의 한 단면이라고 강조했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
+  },
+  "중국": {
+   "why": "폭격된 쿠바의 드론 시설이 처음 공개되었으며 중국에 의존해 드론을 개발해왔대요.",
+   "topic": "쿠바 중국 의존 드론 개발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military drone facility"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2027/01/02/9f5e63df-8f43-45fb-9324-78fd66235b31.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20270101044455702",
+   "story": "미국 정보당국에 따르면 쿠바가 중국에 의존해 드론을 개발해왔으며 폭격된 드론 시설이 처음 공개되었대요. 중국은 미국 자동차 금지법 등에 대해 보복을 예고했어요. 앞으로 구체적인 조치와 시점이 어떻게 나올지 주목돼요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8775/29263703851_788a5dc205_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1a2a21de-1d02-4993-8aae-978ec6599934/thumb/?format=json",
+    "by": "Senator McCaskill",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/43242819@N05/29263703851"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsl4be2PBuX5n0irFHPBuyLSV2UKq99pJbH7dbQ1htXsrgh6QYm2KZSeAFhU"
+  },
+  "보증금": {
+   "why": "나인원한남이 4000만원에 계약됐대요.",
+   "topic": "서울 아파트 월세 최고가",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "luxury apartment building seoul"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135302657.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
+   "story": "지난해 서울에서 월세가 가장 비싼 아파트는 용산구 한남동 나인원한남으로 월세 4000만 원에 계약됐어요. 월세 1000만 원 이상 계약도 전년보다 27% 가량 늘었대요. 서울 아파트 평균 월세가 모두 100만 원을 넘어서는 등 주거비 부담이 이어지고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkFpqkHy2ttrt8ZbglLZm9DUMRdzC8RDBPDPVkw9dxZPaFFdgM_4F7J2qFvk"
+  },
   "버닝썬": {
    "why": "아내가 만삭인데도 매주 유흥업소를 다녔다는 추가 폭로가 나왔대요.",
    "topic": "승리 유흥업소 출입 추가 폭로",
@@ -18138,6 +18242,35 @@
     "src": "https://www.flickr.com/photos/7678586@N06/5594387099"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
+  },
+  "환율": {
+   "why": "금리가 1∼2차례 더 오를듯하다며 환율 전망이 엇갈렸대요.",
+   "topic": "원달러 환율 전망 엇갈림",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "currency exchange rate"
+   },
+   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003290001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231142000002",
+   "story": "금리가 1∼2차례 더 오를 것이라는 전망과 함께 올해 환율을 둘러싼 시장 예측이 엇갈리고 있어요. 전문가와 기관들은 원-달러 환율 1,200원대에서 1,500원대까지 다양한 전망을 내놓았어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e8/DSC_9559_A_busy_street_vendor_with_bags_of_fresh_produce_strapped_to_a_motorbike_chats_with_a_customer_in_a_yellow_dress_outside_a_small_shop_displaying_currency_exchange_rates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/f73681a1-939d-469c-9f37-d5070d3b6739/thumb/?format=json",
+    "by": "PattayaPatrol",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=200006728"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
   },
   "사관학교": {
    "why": "서울 중장년취업사관학교에 3만3000여 명이 참여해 6300여 명에게 일자리를 찾았대요.",
@@ -18170,168 +18303,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfRH2_08iBR0Rcymz7DUo78g9yF9gjw3dcYjUaIfsYuTYt48y0ZpxW1IqmyE"
   },
-  "리즈 유나이티드 대 에버턴": {
-   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
-   "topic": "리즈 에버턴 경기 예측",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english premier league match"
-   },
-   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
-   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
-    "by": "wonker",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
-   }
-  },
-  "중국": {
-   "why": "폭격된 쿠바의 드론 시설이 처음 공개되었으며 중국에 의존해 드론을 개발해왔대요.",
-   "topic": "쿠바 중국 의존 드론 개발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military drone facility"
-   },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2027/01/02/9f5e63df-8f43-45fb-9324-78fd66235b31.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20270101044455702",
-   "story": "미국 정보당국에 따르면 쿠바가 중국에 의존해 드론을 개발해왔으며 폭격된 드론 시설이 처음 공개되었대요. 중국은 미국 자동차 금지법 등에 대해 보복을 예고했어요. 앞으로 구체적인 조치와 시점이 어떻게 나올지 주목돼요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8775/29263703851_788a5dc205_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1a2a21de-1d02-4993-8aae-978ec6599934/thumb/?format=json",
-    "by": "Senator McCaskill",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/43242819@N05/29263703851"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsl4be2PBuX5n0irFHPBuyLSV2UKq99pJbH7dbQ1htXsrgh6QYm2KZSeAFhU"
-  },
-  "환율": {
-   "why": "금리가 1∼2차례 더 오를듯하다며 환율 전망이 엇갈렸대요.",
-   "topic": "원달러 환율 전망 엇갈림",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "currency exchange rate"
-   },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003290001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231142000002",
-   "story": "금리가 1∼2차례 더 오를 것이라는 전망과 함께 올해 환율을 둘러싼 시장 예측이 엇갈리고 있어요. 전문가와 기관들은 원-달러 환율 1,200원대에서 1,500원대까지 다양한 전망을 내놓았어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e8/DSC_9559_A_busy_street_vendor_with_bags_of_fresh_produce_strapped_to_a_motorbike_chats_with_a_customer_in_a_yellow_dress_outside_a_small_shop_displaying_currency_exchange_rates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/f73681a1-939d-469c-9f37-d5070d3b6739/thumb/?format=json",
-    "by": "PattayaPatrol",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=200006728"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
-  },
-  "박용진": {
-   "why": "안전성 전제로 테슬라 FSD 국내 도입을 허용해야 한다고 밝혔대요.",
-   "topic": "박용진 테슬라 FSD 도입 주장",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "박용진"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.8148641da03c44129b97313bfe959272_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12246763",
-   "story": "박용진 대통령 직속 규제합리화위원회 부위원장이 대학가 학생총회를 두고 우리보다 낫다고 평가했어요. 학생총회를 통해 보여준 성숙한 민주주의의 한 단면이라고 강조했어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
-  },
-  "서울역": {
-   "why": "서울역으로 진입하던 KTX가 선로 무단진입자와 접촉해 정차했대요.",
-   "topic": "서울역 KTX 무단진입자 충돌",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "railway station platform"
-   },
-   "img": "https://img.khan.co.kr/news/2027/01/01/news-p.v1.20260927.d69814b323b4478bb143cfb6f86c6cc7_P1.jpeg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202701012316001",
-   "story": "새해 첫날 서울역으로 진입하던 KTX가 선로에 무단으로 들어온 20대 남성과 충돌해 정차했어요. 이 사고로 20대 남성이 다쳐 병원으로 이송됐고 승객 800명이 열차 안에서 대기했어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_station_platforms_-_Rahim_Yar_Khan_railway_station.jpg",
-    "s": "https://api.openverse.org/v1/images/7dcca69a-5640-4323-909b-4c46f7bb7f72/thumb/?format=json",
-    "by": "Safeer Ahmad",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=43854865"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
-  },
-  "김도영": {
-   "why": "유격수로 새 시즌 출격 대기하며 타격왕까지 노린대요.",
-   "topic": "김도영 유격수 변신 도전",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "김도영"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135304315.3.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Sports/article/all/20270102/135304316/2",
-   "story": "KIA 타이거즈 김도영 선수가 유격수 전향을 발표했어요. 기존 3루수에서 유격수로 이동하며 타격왕 도전에 나선대요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_lGqoBs8Bzz9X9d_I8Jl7jGOtuUo9BeYE0Y2pFNFPxVBeGEWt5bLYj5GlEh8"
-  },
   "중앙일보": {
    "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
    "topic": "중앙일보 혁신도시 산학연 보도",
@@ -18363,36 +18334,27 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
   },
-  "김장훈": {
-   "why": "가수 김장훈이 기름이 덮친 제주로 가서 함께 기름을 닦자고 호소했대요.",
-   "topic": "김장훈 제주 기름 방제 동참",
-   "tag": "",
+  "김도영": {
+   "why": "유격수로 새 시즌 출격 대기하며 타격왕까지 노린대요.",
+   "topic": "김도영 유격수 변신 도전",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
+   "sec": "스포츠",
+   "sec2": [],
    "iqt": 1,
    "iq": {
-    "t": "thing",
-    "q": "oil spill cleanup beach"
+    "t": "person",
+    "q": "김도영"
    },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101053300056_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101053300056",
-   "story": "가수 김장훈이 기름이 덮친 제주 해안으로 가서 방제 작업에 동참했대요. 직접 기름을 닦으러 오라고 독려하며 점심 200인분을 쏘겠다고 밝혔어요. 앞으로 추가적인 자원봉사와 방제 작업이 이어질 예정이에요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135304315.3.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Sports/article/all/20270102/135304316/2",
+   "story": "KIA 타이거즈 김도영 선수가 유격수 전향을 발표했어요. 기존 3루수에서 유격수로 이동하며 타격왕 도전에 나선대요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4025/4648385536_c419dee19f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b44425c0-3258-4b38-afe0-dbf49f0d0c17/thumb/?format=json",
-    "by": "Deepwater Horizon Response",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/49889869@N07/4648385536"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRf61qRBTreU7aLK9ZsX0y4Dc5C04cuqh4wDKYI56EM17I_BHSlveTnjzDfc"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_lGqoBs8Bzz9X9d_I8Jl7jGOtuUo9BeYE0Y2pFNFPxVBeGEWt5bLYj5GlEh8"
   }
  },
  "recent": [
@@ -24556,7 +24518,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsyao_QCGBBxoDsntmsx1vbH6PpRMC7sVI6o8-bY0kXM-NxN-lNMoSFRl8ks0"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28767,7 +28729,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28795,7 +28757,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "연예",
    "sec2": []
   },
@@ -28821,7 +28783,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsRNJHv3g1Z2oFg1tMUX8e2A-uyHsEB4ZEQoy3D3Wd1VgJAZGJEQv0q_g8VFA"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28831,10 +28793,10 @@
    "kw": "중국",
    "news": [
     {
-     "t": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
-     "u": "https://www.yna.co.kr/view/AKR20270102009700071",
+     "t": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20270101043951083",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQPpa2_aCxqGLabIXa0nzaksK_VFQye2QXQp54pQklSO6fi3DYaGfCOsi6F2A"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtd5T6ZYXKxhmRTo0J4O6FZVGCdA62xLzpmlv8eOD4D-pWdgLbliMaB3B-7Q"
     },
     {
      "t": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
@@ -28849,7 +28811,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqSXPUVJG-x2zlPUl9QCy-vX0-jbTgzzSOvmAdc6sx-JmVJQi5Sf3cV4OuVQM"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "사회",
    "sec2": []
   },
@@ -28903,7 +28865,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr6hs0rPVB6XqmB9FFVIT4xJuPLVTbxh5eWqscENLDK5XScs-nsybpQPeaj-Q"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "경제",
    "sec2": []
   },
@@ -28929,21 +28891,79 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-CJbg3s-8gbm72tNyM2pQcAxyHuMyq5yVPuF2zq1R9vRpkLnM5qJHlqg9Uvk"
     }
    ],
-   "at": "2027-01-02 07:46",
+   "at": "2027-01-02 08:02",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "보증금",
+   "news": [
+    {
+     "t": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
+     "u": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkFpqkHy2ttrt8ZbglLZm9DUMRdzC8RDBPDPVkw9dxZPaFFdgM_4F7J2qFvk"
+    },
+    {
+     "t": "전셋값 멈췄지만 주거비 부담 여전하다",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166648593784",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdj3bIcmZXuF0lD0R9sBTgIhrVvijnnV_QPy86-DATkToEj7V1eOr0zT66Iw4"
+    },
+    {
+     "t": "[데스크칼럼] 전월세 대란, 대통령은 진실을 외면하고 싶은가",
+     "u": "https://m.ekn.kr/view.php?key=20270101023178873",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLYXs91wZ9lheLCXUGX3UzlEOdQmnaQKt_-C_DwUJcvhYT98yhDQYaUnYb4fM"
+    }
+   ],
+   "at": "2027-01-02 08:02",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2027-01-02 07:46",
+ "updated": "2027-01-02 08:02",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "보증금",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
+     "u": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkFpqkHy2ttrt8ZbglLZm9DUMRdzC8RDBPDPVkw9dxZPaFFdgM_4F7J2qFvk"
+    },
+    {
+     "t": "전셋값 멈췄지만 주거비 부담 여전하다",
+     "u": "https://marketin.edaily.co.kr/News/ReadE?newsId=01138166648593784",
+     "s": "마켓인",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdj3bIcmZXuF0lD0R9sBTgIhrVvijnnV_QPy86-DATkToEj7V1eOr0zT66Iw4"
+    },
+    {
+     "t": "[데스크칼럼] 전월세 대란, 대통령은 진실을 외면하고 싶은가",
+     "u": "https://m.ekn.kr/view.php?key=20270101023178873",
+     "s": "에너지경제신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLYXs91wZ9lheLCXUGX3UzlEOdQmnaQKt_-C_DwUJcvhYT98yhDQYaUnYb4fM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
    "kw": "환율",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "[5대 금융회장 전망] ② \"금리 1∼2차례 더 오를듯…환율 1,300원대\"",
@@ -28964,8 +28984,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr6hs0rPVB6XqmB9FFVIT4xJuPLVTbxh5eWqscENLDK5XScs-nsybpQPeaj-Q"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -28992,8 +29012,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsyao_QCGBBxoDsntmsx1vbH6PpRMC7sVI6o8-bY0kXM-NxN-lNMoSFRl8ks0"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -29023,7 +29043,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29034,10 +29054,10 @@
    "traffic": "200+",
    "news": [
     {
-     "t": "칩 통제·중국차 美판매 금지 시행…연초부터 미중관계 먹구름",
-     "u": "https://www.yna.co.kr/view/AKR20270102009700071",
+     "t": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20270101043951083",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQPpa2_aCxqGLabIXa0nzaksK_VFQye2QXQp54pQklSO6fi3DYaGfCOsi6F2A"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtd5T6ZYXKxhmRTo0J4O6FZVGCdA62xLzpmlv8eOD4D-pWdgLbliMaB3B-7Q"
     },
     {
      "t": "中 \"美 커넥티드 차량 안보법에 단호히 대응할 것\"",
@@ -29053,7 +29073,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -29081,7 +29101,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -29109,7 +29129,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29138,14 +29158,42 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-CJbg3s-8gbm72tNyM2pQcAxyHuMyq5yVPuF2zq1R9vRpkLnM5qJHlqg9Uvk"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
   {
+   "kw": "서울역",
+   "traffic": "",
+   "news": [
+    {
+     "t": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
+     "u": "https://www.khan.co.kr/article/202701012316001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
+    },
+    {
+     "t": "서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
+     "u": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6w0g14dx8fHyLNBjTqPBFo77-s7SRXmaO4SEnOiVZ8ANlPLIAT26h0Akn46Q"
+    },
+    {
+     "t": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
+     "u": "https://www.yna.co.kr/view/AKR20270101070100004",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
+    }
+   ],
+   "mark": "same",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
    "kw": "리즈 유나이티드 대 에버턴",
-   "traffic": "2000+",
+   "traffic": "",
    "news": [
     {
      "t": "[pl.review] 2027년 PL 첫 경기, 새해에는 ‘리즈 시절’ 부활 기대해! 리즈, 시종일관 에버턴 압도하며 3-1 승리→4위 도약",
@@ -29167,67 +29215,9 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "서울역",
-   "traffic": "10000+",
-   "news": [
-    {
-     "t": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
-     "u": "https://www.khan.co.kr/article/202701012316001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
-    },
-    {
-     "t": "서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
-     "u": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6w0g14dx8fHyLNBjTqPBFo77-s7SRXmaO4SEnOiVZ8ANlPLIAT26h0Akn46Q"
-    },
-    {
-     "t": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
-     "u": "https://www.yna.co.kr/view/AKR20270101070100004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "김장훈",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "가수 김장훈, 기름 덮친 제주로…\"함께 기름 닦으러 오세요\"",
-     "u": "https://www.yna.co.kr/view/AKR20270101053300056",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRf61qRBTreU7aLK9ZsX0y4Dc5C04cuqh4wDKYI56EM17I_BHSlveTnjzDfc"
-    },
-    {
-     "t": "진도 충돌 선박의 국적을 언론이 숨기고 있다?…SNS에 퍼진 음모론",
-     "u": "https://weekly.khan.co.kr/article/202701011537001",
-     "s": "주간경향",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMEib3Mp1ilrWG9YYGG6ed8g7VTXUpcEJLXdLnEuvb0TGl3VkyHjnzoePEQA8"
-    },
-    {
-     "t": "치워도 치워도 밀려든다‥강풍에 방제 '난항'",
-     "u": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004556_37004.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iiE-V2eFs-2n6HUM3cRIwaNUlRKSscRMKaoKu2eMHkV-1Rw7ozwb-jUuCw4"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ]
   }
  ]
 }
