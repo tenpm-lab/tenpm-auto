@@ -982,7 +982,7 @@
 "kw": "에스컬레이터",
 "best": 1,
 "first": "16:16",
-"last": "17:31",
+"last": "17:46",
 "sec": "사회",
 "why": "에스컬레이터에서 넘어지는 어르신을 받아내고 시민을 구한 지하철 의인 15명으로 선정되었대요.",
 "ev": "",
@@ -1001,7 +1001,7 @@
 "kw": "유시은",
 "best": 1,
 "first": "16:31",
-"last": "17:31",
+"last": "17:46",
 "sec": "연예",
 "why": "솔로지옥 출신 이관희와 유시은이 올해 결혼한다고 발표했대요.",
 "ev": "발표",
@@ -1009,10 +1009,10 @@
 "story": "솔로지옥 출신 이관희와 유시은이 올해 결혼한다고 발표했어요. 넷플릭스 연애 리얼리티 솔로지옥 전 시즌을 통틀어 출연자끼리 결혼하는 첫 부부가 탄생하는 거래요. 새해 첫날 유튜브를 통해 직접 결혼 소식을 전하며 화제를 모으고 있어요.",
 "news": [
 {
-"t": "‘민폐 하객’ 논란 뒤 진짜 부부 된다…이관희♥유시은 올해 결혼, 솔로지옥 1호 부부 탄생",
-"u": "https://www.jemin.com/news/articleView.html?idxno=856752",
-"s": "제민일보",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScfkXo_nhc14XjHhd7ZddeG2u6Mw7ITguu9LjRtw3hF5jKwj4dZG7Ubot5aOE"
+"t": "‘솔로지옥’ 첫 부부 탄생…이관희·유시은, 올해 결혼",
+"u": "https://www.mk.co.kr/news/hot-issues/12247727",
+"s": "매일경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ8aZ4y11fQi4po9PxWm92x7IEsq5Z41kz_6bzy5cEzzO1PrEFswimdUEahRw"
 },
 {
 "t": "이관희♥유시은, 부부된다..결혼식 예행→'3천만원' 커플템 끼더니 \"올해 결혼\"[핫피플]",
@@ -1021,10 +1021,10 @@
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTwsOgCGxzRXbxsyY9XLA9IENrOOld45RP4X2niISJxQBaPAUkAAs0BvtK_ocw"
 },
 {
-"t": "‘솔로지옥’ 첫 부부 탄생…이관희·유시은, 올해 결혼",
-"u": "https://www.mk.co.kr/news/hot-issues/12247727",
-"s": "매일경제",
-"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ8aZ4y11fQi4po9PxWm92x7IEsq5Z41kz_6bzy5cEzzO1PrEFswimdUEahRw"
+"t": "‘민폐 하객’ 논란 뒤 진짜 부부 된다…이관희♥유시은 올해 결혼, 솔로지옥 1호 부부 탄생",
+"u": "https://www.jemin.com/news/articleView.html?idxno=856752",
+"s": "제민일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScfkXo_nhc14XjHhd7ZddeG2u6Mw7ITguu9LjRtw3hF5jKwj4dZG7Ubot5aOE"
 }
 ]
 },
@@ -1032,13 +1032,19 @@
 "kw": "사고",
 "best": 1,
 "first": "16:46",
-"last": "17:31",
+"last": "17:46",
 "sec": "사회",
 "why": "진도 해상에서 화물선끼리 충돌해 벙커C유가 유출되고 선장 등이 입건됐대요.",
 "ev": "",
 "topic": "진도 해상 화물선 충돌 사고",
 "story": "그룹 있지 멤버 류진이 새해 첫날 차량 접촉사고를 당해 영화 무대인사 일정에 불참했어요. 소속사 JYP엔터테인먼트는 이동 중이던 차량에 접촉사고가 있었으며 류진과 동승한 직원 모두 크게 다치지 않았다고 밝혔어요.",
 "news": [
+{
+"t": "새해 첫날 강원 곳곳서 차량 사고 잇따라…16명 경상(종합)",
+"u": "https://www.yna.co.kr/view/AKR20270101054051062",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyf_Z7woh0y0Se-f0sYXZndq9No-EkpKDm5RLyu0umulOu1X7VBV2_z3d_zwk"
+},
 {
 "t": "새해 첫날 영동고속도로서 차량사고 잇따라…9명 경상",
 "u": "https://www.yna.co.kr/view/AKR20270101054000062",
@@ -1050,12 +1056,6 @@
 "u": "https://www.newsis.com/view/NISX20270101_0003932371",
 "s": "뉴시스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdn9ya-K-riOKNUzZxnE066WtQ6uzNjYLwLm2iccsYrLzuVs5l8ZQdiwhv23A"
-},
-{
-"t": "'5중 추돌에 버스·SUV 사고도'…평창 영동고속도로서 6명 부상",
-"u": "https://www.news1.kr/local/kangwon/6405377",
-"s": "뉴스1",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fBAr6ONRh-fTvTs5Lrvu0j-Hwas_MVokiMKXzpGRSDbZbAghDzv5PMRqRmY"
 }
 ]
 },
@@ -1063,7 +1063,7 @@
 "kw": "엘니뇨",
 "best": 1,
 "first": "17:01",
-"last": "17:31",
+"last": "17:46",
 "sec": "생활",
 "why": "슈퍼 엘니뇨가 떠나고 라니냐가 오면서 올해 날씨도 심상찮대요.",
 "ev": "",
@@ -1082,7 +1082,7 @@
 "kw": "김밥",
 "best": 1,
 "first": "17:31",
-"last": "17:31",
+"last": "17:46",
 "sec": "생활",
 "why": "서울에서 1만원으로 먹을 수 있는 외식 메뉴 중 김밥 가격이 5.4% 올랐대요.",
 "ev": "",
@@ -1106,6 +1106,31 @@
 "u": "https://biz.chosun.com/topics/topics_social/2027/01/01/MXYAVDI3BRBBBNF4XIETZJK6G4/",
 "s": "Chosunbiz",
 "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8y5c0ZWjDA4CFZBj3C_wPsU4kv-WwIO1YhWNcuf0gsdjyqR07YDwO34Y4vng"
+}
+]
+},
+{
+"kw": "장동혁",
+"best": 1,
+"first": "17:46",
+"last": "17:46",
+"sec": "정치",
+"why": "원로들의 대통합 촉구가 장동혁의 싸움 동력을 떨어뜨린대요.",
+"ev": "",
+"topic": "장동혁 리더십 비판",
+"story": "국민의힘 장동혁 대표가 새해 첫날 8월까지 임기를 채우겠다고 밝혔어요. 한동훈 의원이 징계 효력정지 가처분 신청에서 이기더라도 재징계하겠다는 뜻을 보였어요. 당내 비대위 전환 요구와 사퇴론은 일축했어요.",
+"news": [
+{
+"t": "장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"",
+"u": "https://imnews.imbc.com/news/2027/politics/article/10004644_36911.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBUhlNYe4YlZrJR3jvGu6VVMFJ8OgPuMj85ZPZFgG4-BT7epmgPe92t9My8Hg"
+},
+{
+"t": "장동혁, 새해 첫날 “임기 반드시 채우겠다”…비대위론 일축",
+"u": "https://www.khan.co.kr/article/202701011531001",
+"s": "경향신문",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIo6GVse-tD3szfelqsBYayqO70u47ymWQ2zhOyJmkf2cdiy-2X_iLv_d7Aqc"
 }
 ]
 },
@@ -1588,7 +1613,7 @@
 "kw": "이승엽",
 "best": 2,
 "first": "16:46",
-"last": "17:31",
+"last": "17:46",
 "sec": "스포츠",
 "why": "입대한 아들 생각에 식당에서 군인 3명의 밥값을 몰래 계산한 일이 화제가 되었대요.",
 "ev": "",
@@ -1602,16 +1627,16 @@
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSupNddSsR2kOwIPiQm11BE-0Dkx-OKdQ5vWrUan0POnSKQryHKQM_Vd6Coib0"
 },
 {
-"t": "이승엽 韓 사령탑으로 현장 컴백? 프리미어12→LA올림픽까지 책임질까→국민타자가 韓야구 자존심 회복 이끄나",
-"u": "https://m.news.nate.com/view/20270101n01521",
-"s": "네이트",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTML0tehQLrdAtixSy9jhrLPwoY5EsWPMkrEJ4KKr0WdODh4sg-zvSVqYD-EkE"
+"t": "[문화연예 플러스] \"남의 아들 같지 않아\"‥밥값 몰래 낸 '국민타자' 이승엽",
+"u": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004375_37012.html",
+"s": "MBC 뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH8nMUk8XaM5dRajyAfr0Y76v5HgtdvrGINV7ztKYaByQEHN72CVtQ6Egwsfo"
 },
 {
-"t": "코치로 보낸 2026년 의미 부여한 '국민타자' 이승엽...\"더 노력하겠습니다\"",
-"u": "https://isplus.com/article/view/isp202701010032",
-"s": "일간스포츠",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrmR8S_H0wM--Ela7_woIEmFgQSLbEndi0QT-p8R74KUBTqsWv3gC11ZBjR9w"
+"t": "[영상] 군인 밥값 몰래 결제한 이승엽 \"냉면만 먹는 게 안쓰러워서\"",
+"u": "https://www.yna.co.kr/view/MYH20261230016300797",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSED54ya-8kswBrwJX0IlsbYPH526J9D6yfmPxQAYxuMznKmb5vkRZjM-9xHbw"
 }
 ]
 },
@@ -1619,7 +1644,7 @@
 "kw": "대동모빌리티",
 "best": 2,
 "first": "17:31",
-"last": "17:31",
+"last": "17:46",
 "sec": "경제",
 "why": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했대요.",
 "ev": "",
@@ -2028,7 +2053,7 @@
 "kw": "청년문화패스",
 "best": 3,
 "first": "16:46",
-"last": "17:31",
+"last": "17:46",
 "sec": "생활",
 "why": "새해부터 19~34세 청년에게 최대 15만원의 문화 관람료를 지원한대요.",
 "ev": "",
