@@ -1792,7 +1792,7 @@
   {
    "kw": "김상환",
    "first": "11:46",
-   "last": "12:46",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -1822,7 +1822,7 @@
   {
    "kw": "발전",
    "first": "12:31",
-   "last": "12:46",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -1850,7 +1850,7 @@
   {
    "kw": "해양 오염",
    "first": "12:31",
-   "last": "12:46",
+   "last": "13:01",
    "best": 2,
    "news": [
     {
@@ -1908,7 +1908,7 @@
   {
    "kw": "배현진",
    "first": "12:46",
-   "last": "12:46",
+   "last": "13:01",
    "best": 1,
    "news": [
     {
@@ -1936,7 +1936,7 @@
   {
    "kw": "조세",
    "first": "12:46",
-   "last": "12:46",
+   "last": "13:01",
    "best": 4,
    "news": [
     {
@@ -1960,38 +1960,39 @@
    ],
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "폭설",
+   "first": "13:01",
+   "last": "13:01",
+   "best": 2,
+   "news": [
+    {
+     "t": "[2026 EDITION – MOVIES] 11월 , 12월",
+     "u": "https://cine21.com/news/view/?mag_id=111575",
+     "s": "씨네21",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRan6uBHnK07fan5tegCSkXyEGAeetdpDzRWI8DhyYIbGWFtnFxGjUpHmWBlSU"
+    },
+    {
+     "t": "2027년 1월 1일 뭐 볼까...김윤석·구교환 '폭설'부터 픽사 '소울'까지",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3797902",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2JpIx2HLS2Nx4mmIDrgqAnRlD7GsoXcMFytHtwwPcmIyMd3WdGachYfgevkk"
+    },
+    {
+     "t": "새해 첫날 쿠팡플레이서 ‘폭설’…와우회원 3일 한정 이벤트",
+     "u": "https://www.jejutwn.com/news/article.html?no=466286",
+     "s": "제주교통복지신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo8Sa6fhixF0mGZUGLspfp4hf0-GmfOPivGepQFOzLcg4YOjzj5VDDdm3vV0I"
+    }
+   ],
+   "sec": "연예",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "why": {
-  "서영교": {
-   "why": "김영진 의원의 조희대 탄핵심판 대리 기피를 비판했대요.",
-   "topic": "서영교 조희대 탄핵 비판",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly hall"
-   },
-   "img": "https://photo.jtbc.co.kr/news/jam_photo/202612/22/d93e0c7a-4a7e-4fc5-88b9-bec05f101b37.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12334289",
-   "story": "서영교 의원이 조희대 대법원장의 탄핵심판 변론기일 첫날 직접 출석을 촉구했어요. 대법관 격려금 12억9천만원 지급 의혹을 제기하며 헌재에 자료 제출명령도 신청했어요. 앞으로 탄핵심판 절차가 어떻게 진행될지 주목돼요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/98/National_Assembly_Hall%2C_Nanjing_%282018%29.jpg",
-    "s": "https://api.openverse.org/v1/images/618c8409-3357-4d2a-91f6-3db5248e1552/thumb/?format=json",
-    "by": "ScareCriterion12",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=65454323"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfW4NUU1WYIKOKjLYqoopfrEBjoJfzQ-BwFk4FVtkukjAuUVjiDaungciHRB4"
-  },
   "보안": {
    "why": "외부 보안업체 해킹 여파로 토스 계열사 임직원 등의 개인정보가 유출되었대요.",
    "topic": "토스 보안업체 해킹 개인정보 유출",
@@ -19379,6 +19380,90 @@
    "ft": 1,
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEzN6U1C0nmU5fWzhREK57Mn-T-XdW0Sd0M6CKjzsxS7IjvjHP_gEONJHElI4"
   },
+  "여자 월드컵": {
+   "why": "2027년도 여자 월드컵에 나간대요.",
+   "topic": "한국 여자 월드컵 출전",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "womens soccer match"
+   },
+   "img": "https://www.chosun.com/resizer/v2/EKGAUBDWTFE77IXDBVD5LW6J5Q.png?auth=08e3ec19f425ecb07f4b077f5afa2c2a103ae997da9c8bc2639af99fca8f9365&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
+   "story": "2027년도 여자 월드컵 출전을 목표로 한국 여자 축구 대표팀이 도전을 준비하고 있어요. U-20 월드컵 8강 주역인 조혜영, 한민서, 남승은 등이 유럽 무대 진출과 함께 성인 대표팀 도약을 다지고 있어요. 앞으로 2027년 브라질 월드컵 무대에서 어떤 활약을 펼칠지 기대돼요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CNU_captains_v_kean_cougars_women_soccer_match.jpg",
+    "s": "https://api.openverse.org/v1/images/78019da8-ba82-49a5-8945-27b2531a1393/thumb/?format=json",
+    "by": "c w",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=125134787"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa7JIFNcCyHXfJRWUm1hTIK9hKbaKU86dz4CUhCTBFIqOemh5pQd8C1Z7XcZ8"
+  },
+  "폭설": {
+   "why": "쿠팡플레이에서 새해 첫날 영화 폭설을 공개한대요.",
+   "topic": "영화 폭설 쿠팡플레이 공개",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "snow covered movie poster"
+   },
+   "img": "https://image.cine21.com/resize/cine21/article/2026/1229/111575_6b3377137c02a[S1000,1000].jpg",
+   "imgs": "씨네21",
+   "imgu": "https://cine21.com/news/view/?mag_id=111575",
+   "story": "쿠팡플레이에서 김윤석과 구교환이 주연을 맡은 영화 '폭설'을 공개해요. 2027년 1월 1일부터 3일까지 와우회원 대상 3일 한정 특별 이벤트로 제공된대요. 영화는 폭설로 고립된 기차역에서 의문의 시신이 나타나며 벌어지는 미스터리예요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRan6uBHnK07fan5tegCSkXyEGAeetdpDzRWI8DhyYIbGWFtnFxGjUpHmWBlSU"
+  },
+  "김상환": {
+   "why": "헌법재판의 독립성과 공정성을 지키겠다고 밝혔대요.",
+   "topic": "김상환 헌재소장 취임",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "constitutional court building"
+   },
+   "img": "https://img.khan.co.kr/news/2026/12/31/news-p.v1.20261231.d6d32eccb65d47f6b2daeedb4ac0cf48_P1.jpeg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202612311200111",
+   "story": "김상환 헌법재판소장이 신년사를 통해 헌법재판의 독립성과 공정성을 확고히 지키겠다고 밝혔어요. 조희대 대법원장 탄핵심판이 진행되는 가운데 나온 입장이에요. 김 소장은 첨예하게 대립하는 사건일수록 깊이 숙고하겠다고 전했어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
+    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
+    "by": "Bobbyshabangu",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+  },
   "배현진": {
    "why": "국민의힘이 배현진 의원의 당원권 정지 무효 1심 판결에 항소했대요.",
    "topic": "배현진 징계 무효 항소",
@@ -19439,36 +19524,34 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSqHpROknaFJ_bleVIkWoL5ze4ENWpGEOeZUdoxrKbw823AgJ6SRGUUpBc3uM"
   },
-  "김상환": {
-   "why": "헌법재판의 독립성과 공정성을 지키겠다고 밝혔대요.",
-   "topic": "김상환 헌재소장 취임",
+  "발전": {
+   "why": "남부발전이 대형 가스복합 2기의 연료공급을 전환했대요.",
+   "topic": "남부발전 LNG 연료 전환",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ],
+   "sec": "경제",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "constitutional court building"
+    "q": "natural gas power plant"
    },
-   "img": "https://img.khan.co.kr/news/2026/12/31/news-p.v1.20261231.d6d32eccb65d47f6b2daeedb4ac0cf48_P1.jpeg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612311200111",
-   "story": "김상환 헌법재판소장이 신년사를 통해 헌법재판의 독립성과 공정성을 확고히 지키겠다고 밝혔어요. 조희대 대법원장 탄핵심판이 진행되는 가운데 나온 입장이에요. 김 소장은 첨예하게 대립하는 사건일수록 깊이 숙고하겠다고 전했어요.",
+   "img": "https://cdn.electimes.com/news/thumbnail/202701/376894_591301_1826_v150.jpg",
+   "imgs": "전기신문",
+   "imgu": "https://www.electimes.com/news/articleView.html?idxno=376894",
+   "story": "한국남부발전이 부산복합과 신인천복합의 액화천연가스 조달 방식을 바꾼대요. 2027년부터 각각 직도입과 개별요금제로 전환해 연료비 경쟁력을 높인대요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/Constitutional_Court_building.jpg",
-    "s": "https://api.openverse.org/v1/images/8aaf1044-236a-470f-ba85-3cf07f9a9935/thumb/?format=json",
-    "by": "Bobbyshabangu",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=112092249"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Natural_gas_power_plants_in_the_United_States.png",
+    "s": "https://api.openverse.org/v1/images/60791472-758f-4db8-9e94-fc03152b1bc1/thumb/?format=json",
+    "by": "Wikideas1",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=169297449"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhcvLPc_Y0PsROt364y9VBHS7DEL0JoSwlz15AlaGrARJAb1CLOF7oSJ2AxA"
   },
   "조세": {
    "why": "10년 거주 1주택 양도 기본공제와 다주택 중과 한시 완화 내용이 보도됐대요.",
@@ -19498,64 +19581,6 @@
     "lic": "CC BY-SA 3.0",
     "src": "https://commons.wikimedia.org/w/index.php?curid=7195779"
    }
-  },
-  "여자 월드컵": {
-   "why": "2027년도 여자 월드컵에 나간대요.",
-   "topic": "한국 여자 월드컵 출전",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "womens soccer match"
-   },
-   "img": "https://www.chosun.com/resizer/v2/EKGAUBDWTFE77IXDBVD5LW6J5Q.png?auth=08e3ec19f425ecb07f4b077f5afa2c2a103ae997da9c8bc2639af99fca8f9365&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
-   "story": "2027년도 여자 월드컵 출전을 목표로 한국 여자 축구 대표팀이 도전을 준비하고 있어요. U-20 월드컵 8강 주역인 조혜영, 한민서, 남승은 등이 유럽 무대 진출과 함께 성인 대표팀 도약을 다지고 있어요. 앞으로 2027년 브라질 월드컵 무대에서 어떤 활약을 펼칠지 기대돼요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/CNU_captains_v_kean_cougars_women_soccer_match.jpg",
-    "s": "https://api.openverse.org/v1/images/78019da8-ba82-49a5-8945-27b2531a1393/thumb/?format=json",
-    "by": "c w",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=125134787"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa7JIFNcCyHXfJRWUm1hTIK9hKbaKU86dz4CUhCTBFIqOemh5pQd8C1Z7XcZ8"
-  },
-  "발전": {
-   "why": "남부발전이 대형 가스복합 2기의 연료공급을 전환했대요.",
-   "topic": "남부발전 LNG 연료 전환",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "natural gas power plant"
-   },
-   "img": "https://cdn.electimes.com/news/thumbnail/202701/376894_591301_1826_v150.jpg",
-   "imgs": "전기신문",
-   "imgu": "https://www.electimes.com/news/articleView.html?idxno=376894",
-   "story": "한국남부발전이 부산복합과 신인천복합의 액화천연가스 조달 방식을 바꾼대요. 2027년부터 각각 직도입과 개별요금제로 전환해 연료비 경쟁력을 높인대요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Natural_gas_power_plants_in_the_United_States.png",
-    "s": "https://api.openverse.org/v1/images/60791472-758f-4db8-9e94-fc03152b1bc1/thumb/?format=json",
-    "by": "Wikideas1",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=169297449"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhcvLPc_Y0PsROt364y9VBHS7DEL0JoSwlz15AlaGrARJAb1CLOF7oSJ2AxA"
   }
  },
  "recent": [
@@ -19954,86 +19979,6 @@
    "at": "2026-12-30 10:02",
    "sec": "스포츠",
    "sec2": []
-  },
-  {
-   "kw": "서울시교육청",
-   "news": [
-    {
-     "t": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
-     "u": "https://www.yna.co.kr/view/AKR20261228145000530",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSRaFwlznVTgw_RmfQf6shhzuk8kE6vD8OmyksOpV3VHAJBBUQLGia50qaBR-w"
-    },
-    {
-     "t": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
-     "u": "https://www.newspim.com/news/view/20261228001095",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvjiIaism3J0xzzvssNSEoR_OmNq1YN4y41dApubuAVOKbTavFqJor8wkGqvM"
-    },
-    {
-     "t": "서울시교육청, 교육 자원 3,747곳 한 지도에…「서울 교육 자원 지도」 공개",
-     "u": "https://www.seoultopnews.kr/news/articleView.html?idxno=101106",
-     "s": "톱뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmfIIKEXq5qYL8KI8Gyrz19l0--6PKnv0C3sfD5bQM2G-oQTPoKzcUTvSGF0g"
-    }
-   ],
-   "at": "2026-12-29 12:46",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "투자 전략",
-   "news": [
-    {
-     "t": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\"",
-     "u": "https://www.yna.co.kr/view/AKR20261228023800008",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzYu4X0U1U1976r1qorVaZOMjP9L3zRq6DUwVhzhgdpN8yCDoROv6Lj3gifTE"
-    },
-    {
-     "t": "[마켓뷰] '배당·대주주 지정 회피' 수급 혼재…코스피 향방은",
-     "u": "https://stock.mk.co.kr/news/view/1223987",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUI1xZNB4-DLYYT2OlflinsNJdswkIfIwgBKLzvCqNdN9f6jcrXhWbb248ETI"
-    },
-    {
-     "t": "오늘은 배당락일…\"진짜 배당주 쇼핑 기회 온다\"",
-     "u": "https://www.hankyung.com/article/202612286066i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwap2otSLOWA-rbrX25ME35nXPCV5EV4r9O0ozPmM23Z6VzPyRU9YCXChQvyg"
-    }
-   ],
-   "at": "2026-12-29 12:46",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "팔당대교",
-   "news": [
-    {
-     "t": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
-     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKwF2FAuxTS_PbF98MUiAkTUz6PxdOvjMcbtNIfH_rU_URDR-QRkfbEVqTMZM"
-    },
-    {
-     "t": "'팔당창우대교' 개통…팔당대교~와부 5.1㎞ 만성 정체 해소 기대",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=855964",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNHYU4APrYYgosas6rI9neeL1mLEGWutKH4Ry7SWAApNWq4iW9DZCgBprabh0"
-    },
-    {
-     "t": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
-     "u": "https://www.yna.co.kr/view/AKR20261228135900062",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKQ7_pQC40Z6PaDyhudKhYRWMOq1_E2F-ed2jLEkY8A4XEfenFJr_yzNdLzu0"
-    }
-   ],
-   "at": "2026-12-29 12:46",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ]
   },
   {
    "kw": "추미애",
@@ -30681,7 +30626,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSlVfe05DV-dMJkkdmJ358MSzdLSVDLVVbigF_fuOiv1jZcpbsdSLesvz6b9jg"
     }
    ],
-   "at": "2027-01-01 12:46",
+   "at": "2027-01-01 13:01",
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30709,7 +30654,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQp5rg0dzgZ_V7DX2wZAYtMTdJxdSHaka_PUkQZiGd7nUv9NJGNkeLDcPrfuVk"
     }
    ],
-   "at": "2027-01-01 12:46",
+   "at": "2027-01-01 13:01",
    "sec": "경제",
    "sec2": []
   },
@@ -30735,7 +30680,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iiE-V2eFs-2n6HUM3cRIwaNUlRKSscRMKaoKu2eMHkV-1Rw7ozwb-jUuCw4"
     }
    ],
-   "at": "2027-01-01 12:46",
+   "at": "2027-01-01 13:01",
    "sec": "사회",
    "sec2": [
     "생활"
@@ -30789,7 +30734,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmI5Xuh2V6fUfTfDdiO5q_nim42IuOKZoGv1BQkIpqweiIBWKjaUyIXIF7YQ8"
     }
    ],
-   "at": "2027-01-01 12:46",
+   "at": "2027-01-01 13:01",
    "sec": "정치",
    "sec2": []
   },
@@ -30815,15 +30760,43 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQyshOtRp7lzG_0fSw5HapDctbrRrrrmA6XLBuvy6tu7QL2bDCspL6HLlOuB4"
     }
    ],
-   "at": "2027-01-01 12:46",
+   "at": "2027-01-01 13:01",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "폭설",
+   "news": [
+    {
+     "t": "[2026 EDITION – MOVIES] 11월 , 12월",
+     "u": "https://cine21.com/news/view/?mag_id=111575",
+     "s": "씨네21",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRan6uBHnK07fan5tegCSkXyEGAeetdpDzRWI8DhyYIbGWFtnFxGjUpHmWBlSU"
+    },
+    {
+     "t": "2027년 1월 1일 뭐 볼까...김윤석·구교환 '폭설'부터 픽사 '소울'까지",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3797902",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2JpIx2HLS2Nx4mmIDrgqAnRlD7GsoXcMFytHtwwPcmIyMd3WdGachYfgevkk"
+    },
+    {
+     "t": "새해 첫날 쿠팡플레이서 ‘폭설’…와우회원 3일 한정 이벤트",
+     "u": "https://www.jejutwn.com/news/article.html?no=466286",
+     "s": "제주교통복지신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo8Sa6fhixF0mGZUGLspfp4hf0-GmfOPivGepQFOzLcg4YOjzj5VDDdm3vV0I"
+    }
+   ],
+   "at": "2027-01-01 13:01",
+   "sec": "연예",
+   "sec2": [
+    "IT"
+   ]
   }
  ],
  "hits": {
   "doomsday": "어벤져 스 둠스 데이"
  },
- "updated": "2027-01-01 12:46",
+ "updated": "2027-01-01 13:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30852,10 +30825,40 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmI5Xuh2V6fUfTfDdiO5q_nim42IuOKZoGv1BQkIpqweiIBWKjaUyIXIF7YQ8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "정치",
    "sec2": []
+  },
+  {
+   "kw": "폭설",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[2026 EDITION – MOVIES] 11월 , 12월",
+     "u": "https://cine21.com/news/view/?mag_id=111575",
+     "s": "씨네21",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRan6uBHnK07fan5tegCSkXyEGAeetdpDzRWI8DhyYIbGWFtnFxGjUpHmWBlSU"
+    },
+    {
+     "t": "2027년 1월 1일 뭐 볼까...김윤석·구교환 '폭설'부터 픽사 '소울'까지",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3797902",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2JpIx2HLS2Nx4mmIDrgqAnRlD7GsoXcMFytHtwwPcmIyMd3WdGachYfgevkk"
+    },
+    {
+     "t": "새해 첫날 쿠팡플레이서 ‘폭설’…와우회원 3일 한정 이벤트",
+     "u": "https://www.jejutwn.com/news/article.html?no=466286",
+     "s": "제주교통복지신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo8Sa6fhixF0mGZUGLspfp4hf0-GmfOPivGepQFOzLcg4YOjzj5VDDdm3vV0I"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": [
+    "IT"
+   ]
   },
   {
    "kw": "발전",
@@ -30938,8 +30941,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQyshOtRp7lzG_0fSw5HapDctbrRrrrmA6XLBuvy6tu7QL2bDCspL6HLlOuB4"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -30967,7 +30970,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "정치",
    "sec2": [
     "사회"
@@ -30975,7 +30978,7 @@
   },
   {
    "kw": "여자 월드컵",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
@@ -30997,7 +31000,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31052,7 +31055,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -31080,36 +31083,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -1,
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "어벤져 스 둠스 데이",
-   "traffic": "",
-   "news": [
-    {
-     "t": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-     "u": "https://www.yna.co.kr/view/AKR20270101026000005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6N-lPLL2DBdAnWRy097UAeKiD-Gb9sgsDtYlUqYYYPr1Tj8L6MWNqOx3-Gpo"
-    },
-    {
-     "t": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
-     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753860",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvkxgA2sAdyAOQ1iDzoN8i8i0gS64MPmvQR3wAaU2NskuMZEWNSNK9qE39fGk"
-    },
-    {
-     "t": "500만 문턱서 힘 빠진 ‘어벤져스’… ‘듄3’ 뒷심 무섭다",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02141846645684096&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8sk_yujr5GNe6VNxzfcugLBiJxzm14KCzYTq6LWFNpX7ye2a4h1xLGWXTCc"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "연예",
    "sec2": []
   }
  ]
