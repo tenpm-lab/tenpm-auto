@@ -547,7 +547,7 @@
   {
    "kw": "사관학교",
    "first": "07:28",
-   "last": "08:16",
+   "last": "08:31",
    "best": 1,
    "news": [
     {
@@ -577,7 +577,7 @@
   {
    "kw": "중국",
    "first": "07:28",
-   "last": "08:16",
+   "last": "08:31",
    "best": 2,
    "news": [
     {
@@ -635,7 +635,7 @@
   {
    "kw": "환율",
    "first": "07:46",
-   "last": "08:16",
+   "last": "08:31",
    "best": 1,
    "news": [
     {
@@ -663,7 +663,7 @@
   {
    "kw": "박용진",
    "first": "07:46",
-   "last": "08:16",
+   "last": "08:31",
    "best": 2,
    "news": [
     {
@@ -721,7 +721,7 @@
   {
    "kw": "보증금",
    "first": "08:02",
-   "last": "08:16",
+   "last": "08:31",
    "best": 1,
    "news": [
     {
@@ -751,7 +751,7 @@
   {
    "kw": "치어리더",
    "first": "08:16",
-   "last": "08:16",
+   "last": "08:31",
    "best": 1,
    "news": [
     {
@@ -777,38 +777,67 @@
    "sec2": [
     "연예"
    ]
+  },
+  {
+   "kw": "해병대",
+   "first": "08:31",
+   "last": "08:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "해병 작전은 해병에게…‘준4군’ 본격화",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753703",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmcHjkimx3BNTVQyDK13yBl8FgEFKT_d7lDtcuswuZLjXdxzIbTPZIg7-d7yQ"
+    },
+    {
+     "t": "해병1사단 작전통제권, 육군서 해병대로 전환…'준4군체제' 일환",
+     "u": "https://www.yna.co.kr/view/AKR20261231044100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZAnjTXbI2JZc3wX21H1Vj4eeBzISqU54lwCp8r_-ZF3k-YtFaBRvu3JuYNbo"
+    },
+    {
+     "t": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
+     "u": "https://www.kbmaeil.com/article/20261231500138",
+     "s": "경북매일",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyMS-sJ3LwxcjvsbsCo_LpcVStmYf0BhUqrZjupivmJXingffOg7d1L7fBJxg"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
+  {
+   "kw": "김세진",
+   "first": "08:31",
+   "last": "08:31",
+   "best": 2,
+   "news": [
+    {
+     "t": "V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승",
+     "u": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqkjgJ4BV47F9Op9d-NxFvbvfYLasn__cWKOWJjv_r9kO_3r0D5P8Cu-JXoCg"
+    },
+    {
+     "t": "오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승",
+     "u": "https://www.donga.com/news/Sports/article/all/20270102/135304310/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc4R0_2GOMH9IYv_zoW3yXkDB2KqC3OG4e_ujAdFD2Kf1oSZXlTx818tJT9gw"
+    },
+    {
+     "t": "기뻐하는 최가은",
+     "u": "https://www.newsis.com/view/NISI20270101_0021583190",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqdhDiRuUlrH8oLcVDSHwfCkNtAuSAd76CpkamqpNE8vLTaO2lypAaT2J_7jw"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "why": {
-  "극우": {
-   "why": "김민웅이 재계 총수를 겨냥해 조국 탄핵반대 배후설을 주장했대요.",
-   "topic": "김민웅 조국 탄핵반대 배후설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "national assembly building"
-   },
-   "img": "https://www.chosun.com/resizer/v2/V25FIFBKB5EOFD4L3P3YWDHKRQ.jpg?auth=21f22d6882e42e564e97448474de52dce17dff21800795048e502a0791f62d51&width=713&height=374&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/28/MDYERZSTBZANJO6S5X4ETBT3AM/",
-   "story": "김민웅 촛불행동 상임대표가 조희대 대법원장 탄핵 반대 배후설을 주장했어요. 신세계 측은 사실이 아니라고 반박했어요. 박원석 전 의원은 김어준 씨의 배후세력설 주장을 비판했어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4FvCuscYLmNHAMzn6Hx9pgtxN-6X-TghS4QnbZUr6qSAhInTKq8DsXbh7FQY",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Nigeria%27s_National_Assembly_Building_with_the_Mace.jpg",
-    "s": "https://api.openverse.org/v1/images/c65a0d12-1c7a-4ba7-b1a2-08841bcc94fa/thumb/?format=json",
-    "by": "Kabusa16",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=69226729"
-   }
-  },
   "카를로스 발레바": {
    "why": "맨체스터 유나이티드 미드필더 카를로스 발레바가 개인 잔디 훈련에 복귀했대요.",
    "topic": "카를로스 발레바 잔디 훈련 복귀",
@@ -12069,37 +12098,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReKxTbAr6rVi6I-6PTaG5mWYjhT3rY_7LE9OCo0o5lYFsL0_2Jp-Niv7Mejxw"
   },
-  "해병대": {
-   "why": "김규하 합참의장이 취임 후 처음으로 해병대 2사단 군사대비태세 현장을 점검했대요.",
-   "topic": "합참의장 해병대 2사단 점검",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military inspection base"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122414920001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/PYH20261224149200013",
-   "story": "해병대가 53년 만에 육군으로부터 해병대 1사단에 대한 작전통제권을 돌려받았어요. 이번 조치로 해병대 준 4군 체제 전환에 속도가 붙고 있어요. 포항과 경주 해안경계를 직접 지휘하게 돼요.",
-   "sd": "2026-12-31",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7360/16209170178_243c5812f2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b0b7168b-4344-42b7-8301-fff7f8f5a618/thumb/?format=json",
-    "by": "Defence Images",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/48399297@N04/16209170178"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLfoGb6ITbtWRYhnzCR1CVLeAnewp4ypI0EOg7xcvY8KUpg3mH-z0aNmR21A"
-  },
   "국방부": {
    "why": "미 국방부가 중국이 서해 일대에 핵잠수함 기지 구축을 추진하고 있다고 밝혔대요.",
    "topic": "미 국방부 중국 서해 핵잠 기지",
@@ -18190,37 +18188,6 @@
    "ft": 1,
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_lGqoBs8Bzz9X9d_I8Jl7jGOtuUo9BeYE0Y2pFNFPxVBeGEWt5bLYj5GlEh8"
   },
-  "사관학교": {
-   "why": "서울 중장년취업사관학교에 3만3000여 명이 참여해 6300여 명에게 일자리를 찾았대요.",
-   "topic": "서울 중장년취업사관학교 성과",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "job training classroom"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2027/01/01/news-p.v1.20270101.6301cd9d5b9c48348e194af0c6a4e558_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11642713",
-   "story": "서울 중장년취업사관학교에 3만3000여 명이 참여해 6300여 명에게 일자리를 찾았대요. 육군3사관학교는 모집 홍보로 지원율이 지난해의 2배 이상으로 뛰며 7년 만에 반등했어요. 앞으로 다양한 교육과 일자리 연계가 계속될 예정이에요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3439/3814395028_c5898b4f0b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bf1040d1-5581-41ed-a404-96dd76c9b9b5/thumb/?format=json",
-    "by": "US Army Africa",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/36281822@N08/3814395028"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfRH2_08iBR0Rcymz7DUo78g9yF9gjw3dcYjUaIfsYuTYt48y0ZpxW1IqmyE"
-  },
   "중앙일보": {
    "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
    "topic": "중앙일보 혁신도시 산학연 보도",
@@ -18251,61 +18218,6 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
-  },
-  "치어리더": {
-   "why": "치어리더들이 다양한 매력을 뽐내는 사진들이 공개됐대요.",
-   "topic": "치어리더들의 상큼한 근황",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "cheerleader pom poms"
-   },
-   "img": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/my/2027/01/01/2026123010201731158_l.jpg",
-   "imgs": "네이트",
-   "imgu": "https://sports.news.nate.com/view/20270101n03736",
-   "story": "프로배구와 농구 등 여러 경기장에서 활약하는 치어리더들의 다양한 사진과 응원 모습이 공개됐어요. 양효주 LG 트윈스 치어리더는 2026 팔색미인 치어리더 스타 대상 첫 주인공으로 탄생했어요. 대만에서 활동 중인 한국 치어리더는 동료 개인정보 유출에 대해 장문으로 호소하며 침묵을 깼어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/53969507902_5b83fab833_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fc752218-7bd0-4b1e-b924-188afd59f164/thumb/?format=json",
-    "by": "DCHNwam",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/57179180@N07/53969507902"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnEH-4TCKm2is2sJDEtqm3cL7Q-jZCi4x0E9RDwCGWJeiBy4lp2ncemd4xY-w"
-  },
-  "박용진": {
-   "why": "안전성 전제로 테슬라 FSD 국내 도입을 허용해야 한다고 밝혔대요.",
-   "topic": "박용진 테슬라 FSD 도입 주장",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "박용진"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.8148641da03c44129b97313bfe959272_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12246763",
-   "story": "박용진 대통령 직속 규제합리화위원회 부위원장이 대학가 학생총회를 두고 우리보다 낫다고 평가했어요. 학생총회를 통해 보여준 성숙한 민주주의의 한 단면이라고 강조했어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
   },
   "보증금": {
    "why": "나인원한남이 4000만원에 계약됐대요.",
@@ -18338,34 +18250,36 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=55371216"
    }
   },
-  "환율": {
-   "why": "금리가 1∼2차례 더 오를듯하다며 환율 전망이 엇갈렸대요.",
-   "topic": "원달러 환율 전망 엇갈림",
+  "해병대": {
+   "why": "김규하 합참의장이 취임 후 처음으로 해병대 2사단 군사대비태세 현장을 점검했대요.",
+   "topic": "합참의장 해병대 2사단 점검",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [],
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "currency exchange rate"
+    "q": "military inspection base"
    },
-   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003290001300_P4.jpg",
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122414920001300_P4.jpg",
    "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231142000002",
-   "story": "금리가 1∼2차례 더 오를 것이라는 전망과 함께 올해 환율을 둘러싼 시장 예측이 엇갈리고 있어요. 전문가와 기관들은 원-달러 환율 1,200원대에서 1,500원대까지 다양한 전망을 내놓았어요.",
+   "imgu": "https://www.yna.co.kr/view/PYH20261224149200013",
+   "story": "해병대 1사단 작전통제권이 육군에서 해병대로 전환되고 준4군 체제 추진이 본격화되었어요. 박성순 해병대사령관은 새해 첫날 최전방 2사단을 찾아 현장 지도를 실시했어요. 한편 해병대에서 복무 중인 정동원은 새해 인사를 전하며 전역을 앞둔 근황을 알렸어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e8/DSC_9559_A_busy_street_vendor_with_bags_of_fresh_produce_strapped_to_a_motorbike_chats_with_a_customer_in_a_yellow_dress_outside_a_small_shop_displaying_currency_exchange_rates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/f73681a1-939d-469c-9f37-d5070d3b6739/thumb/?format=json",
-    "by": "PattayaPatrol",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=200006728"
+    "u": "https://live.staticflickr.com/7360/16209170178_243c5812f2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b0b7168b-4344-42b7-8301-fff7f8f5a618/thumb/?format=json",
+    "by": "Defence Images",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/48399297@N04/16209170178"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLfoGb6ITbtWRYhnzCR1CVLeAnewp4ypI0EOg7xcvY8KUpg3mH-z0aNmR21A"
   },
   "중국": {
    "why": "폭격된 쿠바의 드론 시설이 처음 공개되었으며 중국에 의존해 드론을 개발해왔대요.",
@@ -18395,6 +18309,136 @@
     "src": "https://www.flickr.com/photos/43242819@N05/29263703851"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsl4be2PBuX5n0irFHPBuyLSV2UKq99pJbH7dbQ1htXsrgh6QYm2KZSeAFhU"
+  },
+  "사관학교": {
+   "why": "서울 중장년취업사관학교에 3만3000여 명이 참여해 6300여 명에게 일자리를 찾았대요.",
+   "topic": "서울 중장년취업사관학교 성과",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "job training classroom"
+   },
+   "img": "https://wimg.munhwa.com/news/cms/2027/01/01/news-p.v1.20270101.6301cd9d5b9c48348e194af0c6a4e558_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11642713",
+   "story": "서울 중장년취업사관학교에 3만3000여 명이 참여해 6300여 명에게 일자리를 찾았대요. 육군3사관학교는 모집 홍보로 지원율이 지난해의 2배 이상으로 뛰며 7년 만에 반등했어요. 앞으로 다양한 교육과 일자리 연계가 계속될 예정이에요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3439/3814395028_c5898b4f0b_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bf1040d1-5581-41ed-a404-96dd76c9b9b5/thumb/?format=json",
+    "by": "US Army Africa",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/36281822@N08/3814395028"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfRH2_08iBR0Rcymz7DUo78g9yF9gjw3dcYjUaIfsYuTYt48y0ZpxW1IqmyE"
+  },
+  "치어리더": {
+   "why": "치어리더들이 다양한 매력을 뽐내는 사진들이 공개됐대요.",
+   "topic": "치어리더들의 상큼한 근황",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "cheerleader pom poms"
+   },
+   "img": "https://thumbnews.nateimg.co.kr/view610///news.nateimg.co.kr/orgImg/my/2027/01/01/2026123010201731158_l.jpg",
+   "imgs": "네이트",
+   "imgu": "https://sports.news.nate.com/view/20270101n03736",
+   "story": "프로배구와 농구 등 여러 경기장에서 활약하는 치어리더들의 다양한 사진과 응원 모습이 공개됐어요. 양효주 LG 트윈스 치어리더는 2026 팔색미인 치어리더 스타 대상 첫 주인공으로 탄생했어요. 대만에서 활동 중인 한국 치어리더는 동료 개인정보 유출에 대해 장문으로 호소하며 침묵을 깼어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/53969507902_5b83fab833_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fc752218-7bd0-4b1e-b924-188afd59f164/thumb/?format=json",
+    "by": "DCHNwam",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/57179180@N07/53969507902"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnEH-4TCKm2is2sJDEtqm3cL7Q-jZCi4x0E9RDwCGWJeiBy4lp2ncemd4xY-w"
+  },
+  "김세진": {
+   "why": "공격 성공률 28%로 창단 첫 2연승! 김세진 감독 비결 대체 뭐길래",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://www.chosun.com/resizer/v2/GI4WCZRZGA2DCYJXMUYWINZRHA.jpg?auth=ba7b4883bc200be14a3f7dfbeb0fa1a21b7c379fffc46366833a2e7fe4ac7565&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/"
+  },
+  "박용진": {
+   "why": "안전성 전제로 테슬라 FSD 국내 도입을 허용해야 한다고 밝혔대요.",
+   "topic": "박용진 테슬라 FSD 도입 주장",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "박용진"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.8148641da03c44129b97313bfe959272_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12246763",
+   "story": "박용진 대통령 직속 규제합리화위원회 부위원장이 대학가 학생총회를 두고 우리보다 낫다고 평가했어요. 학생총회를 통해 보여준 성숙한 민주주의의 한 단면이라고 강조했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
+  },
+  "환율": {
+   "why": "금리가 1∼2차례 더 오를듯하다며 환율 전망이 엇갈렸대요.",
+   "topic": "원달러 환율 전망 엇갈림",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "currency exchange rate"
+   },
+   "img": "https://img5.yna.co.kr/photo/yna/YH/2026/12/30/PYH2026123003290001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231142000002",
+   "story": "금리가 1∼2차례 더 오를 것이라는 전망과 함께 올해 환율을 둘러싼 시장 예측이 엇갈리고 있어요. 전문가와 기관들은 원-달러 환율 1,200원대에서 1,500원대까지 다양한 전망을 내놓았어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e8/DSC_9559_A_busy_street_vendor_with_bags_of_fresh_produce_strapped_to_a_motorbike_chats_with_a_customer_in_a_yellow_dress_outside_a_small_shop_displaying_currency_exchange_rates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/f73681a1-939d-469c-9f37-d5070d3b6739/thumb/?format=json",
+    "by": "PattayaPatrol",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=200006728"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
   }
  },
  "recent": [
@@ -19246,32 +19290,6 @@
    ],
    "at": "2026-12-30 08:31",
    "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "엘링 홀란",
-   "news": [
-    {
-     "t": "'와 미쳤다!' 음바페+홀란 조합 가능하다고?' 레알 마드리드, '인종차별 논란' 비니시우스 대체선수로 홀란 영입 검토",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/27/HBSGGMRWMM4TSNJRMYYWMMDCMQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdfpEv2fYaC6_vQUq_ssBIqrRaCvBoxvTi3gjC2cqUgmg2a1DIhrXKu--O54g"
-    },
-    {
-     "t": "\"레알이 홀란 바르셀로나로 등 떠밀어\" 축구계 지각변동…음바페와 '역대급 엘클라시코' 탄생하나",
-     "u": "https://www.sportschosun.com/football/2026-12-28/202612280100162350012173",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrtp-CJppyr2GBmFrSBXII93KQ5qNyiPs5dOMKve7GU4PQy0sYkQkwObpX4YY"
-    },
-    {
-     "t": "맨시티는 최악의 경우 홀란드의 이적을 막지 않을 것입니다",
-     "u": "https://ko.laodong.vn/bong-da-quoc-te/man-city-se-khong-ngan-can-haaland-roi-di-trong-truong-hop-xau-nhat-1824709.ldo",
-     "s": "Laodong.vn",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiiaQQ8dn3NGxf5AvZ6ePUrGW6Q77rdidd5tx33qLeNZj62oVUJphsR3UPM7E"
-    }
-   ],
-   "at": "2026-12-30 08:17",
-   "sec": "스포츠",
    "sec2": []
   },
   {
@@ -20343,25 +20361,25 @@
    "kw": "해병대",
    "news": [
     {
-     "t": "53년 만에 육군서 작전통제권 되찾은 해병대…‘준4군 체제’ 성큼",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02040166645684096&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEhqT9QH3rdV0siCXUUOJnC27C0vBniQqU7yXjV-6EwJPYZE80BE49UehBlks"
+     "t": "해병 작전은 해병에게…‘준4군’ 본격화",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753703",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmcHjkimx3BNTVQyDK13yBl8FgEFKT_d7lDtcuswuZLjXdxzIbTPZIg7-d7yQ"
     },
     {
-     "t": "해병1사단 작전통제, 53년만에 육군서 해병대로…'준4군' 탄력(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261231044151504",
+     "t": "해병1사단 작전통제권, 육군서 해병대로 전환…'준4군체제' 일환",
+     "u": "https://www.yna.co.kr/view/AKR20261231044100504",
      "s": "연합뉴스",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZAnjTXbI2JZc3wX21H1Vj4eeBzISqU54lwCp8r_-ZF3k-YtFaBRvu3JuYNbo"
     },
     {
-     "t": "해병대 1사단 작전통제권 53년 만에 환원…‘준4군 체제’ 속도",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8752809",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPo0CCnwacWSEJsizVPF9vkgw5WCGTHFpRi9-uHBQPMT9A4Ha7BUzhWdZBHFI"
+     "t": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
+     "u": "https://www.kbmaeil.com/article/20261231500138",
+     "s": "경북매일",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyMS-sJ3LwxcjvsbsCo_LpcVStmYf0BhUqrZjupivmJXingffOg7d1L7fBJxg"
     }
    ],
-   "at": "2026-12-31 13:31",
+   "at": "2027-01-02 08:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -24398,7 +24416,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPPcaQJdort77OqP-tyGqrj0dZ6S51i6xQlQKr6S4SH1FUzb5ipj6wfao1K8g"
     }
    ],
-   "at": "2027-01-02 08:16",
+   "at": "2027-01-02 08:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28663,7 +28681,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_zwvOTsv0SsuQ3BGFgi0Rksq-ZQMzCqAmi3LaObjsvECKBIApS93wCdj6Gvw"
     }
    ],
-   "at": "2027-01-02 08:16",
+   "at": "2027-01-02 08:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28691,7 +28709,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqSXPUVJG-x2zlPUl9QCy-vX0-jbTgzzSOvmAdc6sx-JmVJQi5Sf3cV4OuVQM"
     }
    ],
-   "at": "2027-01-02 08:16",
+   "at": "2027-01-02 08:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28745,7 +28763,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
     }
    ],
-   "at": "2027-01-02 08:16",
+   "at": "2027-01-02 08:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28797,7 +28815,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLYXs91wZ9lheLCXUGX3UzlEOdQmnaQKt_-C_DwUJcvhYT98yhDQYaUnYb4fM"
     }
    ],
-   "at": "2027-01-02 08:16",
+   "at": "2027-01-02 08:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28825,20 +28843,76 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9gI2QGZbyH5J3-EoW_zUAEa-oBbGAP7RjQ13HbgpolXXtAgsMOT313KYIBtA"
     }
    ],
-   "at": "2027-01-02 08:16",
+   "at": "2027-01-02 08:31",
    "sec": "스포츠",
    "sec2": [
     "연예"
    ]
+  },
+  {
+   "kw": "김세진",
+   "news": [
+    {
+     "t": "V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승",
+     "u": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqkjgJ4BV47F9Op9d-NxFvbvfYLasn__cWKOWJjv_r9kO_3r0D5P8Cu-JXoCg"
+    },
+    {
+     "t": "오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승",
+     "u": "https://www.donga.com/news/Sports/article/all/20270102/135304310/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc4R0_2GOMH9IYv_zoW3yXkDB2KqC3OG4e_ujAdFD2Kf1oSZXlTx818tJT9gw"
+    },
+    {
+     "t": "기뻐하는 최가은",
+     "u": "https://www.newsis.com/view/NISI20270101_0021583190",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqdhDiRuUlrH8oLcVDSHwfCkNtAuSAd76CpkamqpNE8vLTaO2lypAaT2J_7jw"
+    }
+   ],
+   "at": "2027-01-02 08:31",
+   "sec": "스포츠",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-02 08:16",
+ "updated": "2027-01-02 08:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "해병대",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "해병 작전은 해병에게…‘준4군’ 본격화",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753703",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmcHjkimx3BNTVQyDK13yBl8FgEFKT_d7lDtcuswuZLjXdxzIbTPZIg7-d7yQ"
+    },
+    {
+     "t": "해병1사단 작전통제권, 육군서 해병대로 전환…'준4군체제' 일환",
+     "u": "https://www.yna.co.kr/view/AKR20261231044100504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSZAnjTXbI2JZc3wX21H1Vj4eeBzISqU54lwCp8r_-ZF3k-YtFaBRvu3JuYNbo"
+    },
+    {
+     "t": "해병대 장성 인사…신병들과 함께 비 맞은 김수용 장군, 포항 해병대 1사단장에",
+     "u": "https://www.kbmaeil.com/article/20261231500138",
+     "s": "경북매일",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyMS-sJ3LwxcjvsbsCo_LpcVStmYf0BhUqrZjupivmJXingffOg7d1L7fBJxg"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "치어리더",
    "traffic": "1000+",
@@ -28862,8 +28936,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9gI2QGZbyH5J3-EoW_zUAEa-oBbGAP7RjQ13HbgpolXXtAgsMOT313KYIBtA"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -28893,7 +28967,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28923,13 +28997,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "박용진",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "현대차 위해 테슬라 FSD 막자? 한미 술렁케 한 박용진 발언",
@@ -28951,7 +29025,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -28981,7 +29055,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29011,13 +29085,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "중앙일보",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
@@ -29038,8 +29112,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -29047,7 +29121,7 @@
   },
   {
    "kw": "김도영",
-   "traffic": "100+",
+   "traffic": "",
    "news": [
     {
      "t": "‘유격수 김도영’ 새 시즌 출격 대기… “올해 타격왕까지 노려요”",
@@ -29068,8 +29142,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-CJbg3s-8gbm72tNyM2pQcAxyHuMyq5yVPuF2zq1R9vRpkLnM5qJHlqg9Uvk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29097,37 +29171,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "서울역",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
-     "u": "https://www.khan.co.kr/article/202701012316001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
-    },
-    {
-     "t": "서울역으로 들어오던 KTX, 선로 무단 진입자와 충돌 사고",
-     "u": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6w0g14dx8fHyLNBjTqPBFo77-s7SRXmaO4SEnOiVZ8ANlPLIAT26h0Akn46Q"
-    },
-    {
-     "t": "서울역 진입하던 KTX, 선로 진입자와 충돌…1명 병원 이송",
-     "u": "https://www.yna.co.kr/view/AKR20270101070100004",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "사회",
-   "sec2": []
+   "d": 0,
+   "sec": "연예"
   }
  ]
 }
