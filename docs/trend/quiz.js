@@ -38,7 +38,13 @@ const QBANK={"low":[{"c":"문해력","q":"'사흘'은 며칠일까요?","o":["3�
 {"c":"상식","q":"무지개의 맨 바깥쪽 색은?","o":["빨강","보라","노랑","파랑"],"w":"보통 보는 무지개는 바깥이 빨강, 안쪽이 보라예요."},
 {"c":"상식","q":"세계에서 가장 넓은 바다는?","o":["태평양","대서양","인도양","북극해"],"w":"태평양이 가장 커요."},
 {"c":"상식","q":"훈민정음을 만든 왕은?","o":["세종","태조","영조","정조"],"w":"조선 4대 왕 세종이에요."},
-{"c":"상식","q":"우리나라에서 119에 전화하는 때는?","o":["불이 나거나 다쳤을 때","도둑을 신고할 때","날씨를 알고 싶을 때","전화번호를 찾을 때"],"w":"범죄 신고는 112예요."}],"mid":[{"c":"문해력","q":"\"금주 내 회신 바랍니다\"의 '금주'는?","o":["이번 주","술을 끊음","금요일","다음 주"],"w":"여기서는 금주(今週), 이번 주예요."},
+{"c":"상식","q":"우리나라에서 119에 전화하는 때는?","o":["불이 나거나 다쳤을 때","도둑을 신고할 때","날씨를 알고 싶을 때","전화번호를 찾을 때"],"w":"범죄 신고는 112예요."},
+{"c":"상식","q":"지구는 태양 주위를 돈다.","a":"O","w":"1년에 한 바퀴 돌아요."},
+{"c":"상식","q":"펭귄은 새다.","a":"O","w":"날지 못해도 알을 낳는 새예요."},
+{"c":"상식","q":"다음 중 포유류는?","o":["박쥐","참새","개구리","상어"],"w":"박쥐는 새끼를 낳아 젖을 먹여요."},
+{"c":"상식","q":"신호등에서 길을 건너도 되는 색은?","o":["초록","빨강","노랑","파랑불 없음"],"w":"보통 '파란불'이라고도 불러요."},
+{"c":"맞춤법","q":"'안녕히 계세요'는 맞는 표기다.","a":"O","w":"'계시다'라서 '계세요'예요."},
+{"c":"문해력","q":"'정오'는 낮 12시다.","a":"O","w":"밤 12시는 '자정'이에요."}],"mid":[{"c":"문해력","q":"\"금주 내 회신 바랍니다\"의 '금주'는?","o":["이번 주","술을 끊음","금요일","다음 주"],"w":"여기서는 금주(今週), 이번 주예요."},
 {"c":"문해력","q":"'명일'은 언제일까요?","o":["내일","오늘","명절","어제"],"w":"명일(明日)은 내일이에요."},
 {"c":"문해력","q":"'모집 인원 00명'에서 '00명'은 보통?","o":["한 자릿수 안팎의 몇 명","한 명도 안 뽑음","백 명","무제한"],"w":"공고에서 '0명'은 숫자를 밝히지 않은 몇 명이에요."},
 {"c":"문해력","q":"'결재'와 '결제' 중 상사에게 서류 승인을 받는 것은?","o":["결재","결제","둘 다","둘 다 아님"],"w":"결재는 승인, 결제는 돈 치르기예요."},
@@ -75,7 +81,16 @@ const QBANK={"low":[{"c":"문해력","q":"'사흘'은 며칠일까요?","o":["3�
 {"c":"상식","q":"'피라미드'로 가장 유명한 나라는?","o":["이집트","그리스","인도","이라크"],"w":"기자의 대피라미드가 이집트에 있어요."},
 {"c":"상식","q":"혈액형 ABO식에서 나올 수 있는 형이 아닌 것은?","o":["C형","A형","AB형","O형"],"w":"A·B·AB·O 네 가지예요."},
 {"c":"상식","q":"'인플레이션'은?","o":["물가가 전반적으로 계속 오름","물가가 계속 내림","환율이 고정됨","금리가 0이 됨"],"w":"돈의 가치가 떨어지는 셈이에요."},
-{"c":"상식","q":"세계에서 면적이 가장 넓은 나라는?","o":["러시아","캐나다","중국","미국"],"w":"러시아가 압도적으로 넓어요."}],"high":[{"c":"문해력","q":"'사료(思料)됩니다'의 뜻은?","o":["생각됩니다","먹이가 됩니다","역사 자료입니다","거절합니다"],"w":"공문에서 '생각한다'는 뜻으로 써요."},
+{"c":"상식","q":"세계에서 면적이 가장 넓은 나라는?","o":["러시아","캐나다","중국","미국"],"w":"러시아가 압도적으로 넓어요."},
+{"c":"상식","q":"남극에는 북극곰이 산다.","a":"X","w":"북극곰은 북극에, 남극에는 펭귄이 살아요."},
+{"c":"상식","q":"달은 스스로 빛을 낸다.","a":"X","w":"태양 빛을 반사하는 거예요."},
+{"c":"상식","q":"사람 몸에서 피를 온몸으로 보내는 기관은?","o":["심장","폐","간","콩팥"],"w":"심장이 펌프 역할을 해요."},
+{"c":"상식","q":"우리나라의 제헌절은?","o":["7월 17일","8월 15일","4월 19일","5월 18일"],"w":"1948년 헌법을 공포한 날이에요."},
+{"c":"상식","q":"'보이스피싱'은?","o":["전화로 속여 돈을 빼 가는 사기","낚시 예약 서비스","음성 메모 기능","전화 요금제"],"w":"목소리(voice)와 개인정보 낚기(phishing)예요."},
+{"c":"상식","q":"환율이 1달러 1,000원에서 1,500원이 되면?","o":["원화 가치가 떨어짐","원화 가치가 오름","변화 없음","달러 가치가 떨어짐"],"w":"1달러를 사는 데 원이 더 필요해요."},
+{"c":"맞춤법","q":"'설레임'이 맞는 표기다.","a":"X","w":"'설렘'이 맞아요. 기본형이 '설레다'."},
+{"c":"맞춤법","q":"'며칠'과 '몇 일'은 둘 다 맞다.","a":"X","w":"'며칠'만 맞아요."},
+{"c":"맞춤법","q":"\"약속을 ___ 잊었어.\" (완전히)","o":["깜빡","깜박이","깜빢","깜뻑"],"w":"'깜빡'이나 '깜박'으로 써요."}],"high":[{"c":"문해력","q":"'사료(思料)됩니다'의 뜻은?","o":["생각됩니다","먹이가 됩니다","역사 자료입니다","거절합니다"],"w":"공문에서 '생각한다'는 뜻으로 써요."},
 {"c":"문해력","q":"'지양하다'의 뜻은?","o":["하지 않으려 하다","지향하다와 같은 뜻","땅을 높이다","널리 알리다"],"w":"'지향'은 향해 가는 것, '지양'은 피하는 것."},
 {"c":"문해력","q":"'방증'의 뜻은?","o":["간접적으로 증명하는 증거","반대되는 증거","방에서 나온 증거","거짓 증거"],"w":"'반증(反證)'은 반대 증거예요."},
 {"c":"문해력","q":"'개전의 정'이란?","o":["잘못을 뉘우치는 마음","전쟁을 시작하는 마음","문을 여는 마음","마음을 바꾸지 않음"],"w":"개전(改悛)은 뉘우쳐 고침이에요."},
@@ -111,46 +126,83 @@ const QBANK={"low":[{"c":"문해력","q":"'사흘'은 며칠일까요?","o":["3�
 {"c":"상식","q":"금성은 태양계에서 태양에 가장 가까운 행성이다.","a":"X","w":"가장 가까운 건 수성이에요."},
 {"c":"상식","q":"'삼권분립'의 삼권이 아닌 것은?","o":["언론","입법","행정","사법"],"w":"입법·행정·사법이에요."},
 {"c":"상식","q":"소리가 전달되지 않는 곳은?","o":["진공","물속","쇠막대","공기 중"],"w":"소리는 전해 줄 물질이 필요해요."},
-{"c":"상식","q":"'레드 오션'은 어떤 시장일까요?","o":["경쟁이 치열한 시장","경쟁이 없는 새 시장","수산물 시장","적자만 나는 국가 시장"],"w":"새 시장은 '블루 오션'이에요."}]};
+{"c":"상식","q":"'레드 오션'은 어떤 시장일까요?","o":["경쟁이 치열한 시장","경쟁이 없는 새 시장","수산물 시장","적자만 나는 국가 시장"],"w":"새 시장은 '블루 오션'이에요."},
+{"c":"상식","q":"물은 얼면 부피가 늘어난다.","a":"O","w":"그래서 한겨울에 수도관이 터져요."},
+{"c":"상식","q":"대한민국 대통령의 임기는 5년이며 중임할 수 없다.","a":"O","w":"헌법에 5년 단임으로 정해져 있어요."},
+{"c":"상식","q":"'복리'란?","o":["이자에도 이자가 붙음","원금에만 이자가 붙음","이자를 미리 뗌","복지 제도의 준말"],"w":"단리는 원금에만 붙어요."},
+{"c":"상식","q":"세계에서 가장 긴 강으로 흔히 꼽는 것은?","o":["나일강","한강","미시시피강","라인강"],"w":"아마존강이 더 길다는 연구도 있어요."},
+{"c":"상식","q":"'님비(NIMBY)'의 뜻은?","o":["싫은 시설이 우리 동네에 오는 걸 반대함","좋은 시설을 끌어오려 함","동네를 떠나 이사함","이웃을 돕는 활동"],"w":"'내 뒷마당엔 안 돼'의 줄임말이에요."},
+{"c":"상식","q":"'유네스코'가 주로 다루는 분야는?","o":["교육·과학·문화","국제 무역","국제 통화","세계 보건"],"w":"보건은 WHO, 통화는 IMF예요."},
+{"c":"맞춤법","q":"'어쨌든'이 맞는 표기다.","a":"O","w":"'어찌하였든'이 줄어든 말이에요."},
+{"c":"맞춤법","q":"'내로라하는'이 맞는 표기다.","a":"O","w":"'내노라하는'은 틀려요."},
+{"c":"맞춤법","q":"'굳이'는 '구지'라고 적어도 된다.","a":"X","w":"소리는 [구지]지만 적을 때는 '굳이'."}]};
 (function(){
 const LV={low:{n:"하",d:"몸풀기"},mid:{n:"중",d:"헷갈리는 것"},high:{n:"상",d:"어른도 틀림"}};
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const key=x=>x.q+(x.o?x.o[0]:x.a);
-let L="low",Q=[],R=[],i=0;
+let L="low",C="전체",Q=[],R=[],i=0,T0=0,TT=0;
+const CATS=["전체","문해력","맞춤법","상식"];
 const box=document.getElementById("qzbox");
 function draw(){const best=lsGet("ddeum_qz",{});
   box.innerHTML=`<h2 class="qzh">상식·문해력 퀴즈</h2><p class="qzs">O·X와 4지선다 10문제. 난이도를 골라요.</p>
   ${Object.entries(LV).map(([k,v])=>`<button type="button" class="qzlv" data-l="${k}"><b>난이도 ${v.n}</b><span>${v.d}</span><em>${best[k]!=null?"최고 "+best[k]+"/10":"도전"}</em></button>`).join("")}
+  <button type="button" class="qzlv" id="qzrank"><b>🏆 퀴즈 랭킹</b><span>난이도별 순위</span><em>보기</em></button>
   <h2 class="qzh">요즘 말 퀴즈</h2><button type="button" class="qzlv" id="qznew"><b>요즘력 테스트</b><span>요즘 말 10문제</span><em>시작</em></button>`;
-  box.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>start(b.dataset.l));
+  box.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>pick(b.dataset.l));
+  document.getElementById("qzrank").onclick=()=>rank("low");
   document.getElementById("qznew").onclick=()=>quiz();}
-function start(l){L=l;i=0;R=[];
-  const seen=new Set(lsGet("ddeum_qzseen",[])),all=shuf(QBANK[l]);
+function pick(l){openS(`${X}<div class="meta">난이도 ${LV[l].n}</div><h3>어떤 걸 풀까요?</h3>
+  ${CATS.map(c=>`<button class="opt" data-c="${c}">${c==="전체"?"전체 섞어서":c}</button>`).join("")}`);
+  document.getElementById("sheet").querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>start(l,b.dataset.c))}
+function start(l,c){L=l;C=c;i=0;R=[];TT=0;
+  const seen=new Set(lsGet("ddeum_qzseen",[])),all=shuf(QBANK[l].filter(x=>c==="전체"||x.c===c));
   Q=all.filter(x=>!seen.has(key(x))).concat(all.filter(x=>seen.has(key(x)))).slice(0,10);Q=shuf(Q);
-  cnt("quiz-lit/"+l,"문해력 퀴즈 시작");ask()}
+  cnt("quiz-lit/"+l+"/"+c,"문해력 퀴즈 시작");ask()}
 const X='<button class="x" onclick="closeS()" aria-label="닫기">×</button>';
 function ask(){const q=Q[i],opts=q.o?shuf(q.o):["O","X"],ans=q.o?q.o[0]:q.a;
-  openS(`${X}<div class="meta">난이도 ${LV[L].n} · ${i+1} / ${Q.length}</div><div class="qgrid">${R.map(x=>x?"🟩":"🟥").join("")}${"⬜".repeat(Q.length-i)}</div>
+  openS(`${X}<div class="meta">난이도 ${LV[L].n} · ${C} · ${i+1} / ${Q.length}</div><div class="qgrid">${R.map(x=>x?"🟩":"🟥").join("")}${"⬜".repeat(Q.length-i)}</div>
   <span class="qk">[${q.c}]</span><h3 class="qq">${esc(q.q)}</h3><div class="${q.o?"":"qzox"}">${opts.map(o=>`<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join("")}</div><div id="qwhy"></div>`);
-  const sh=document.getElementById("sheet");
-  sh.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.v===ans;R.push(ok?1:0);
+  T0=Date.now();const sh=document.getElementById("sheet");
+  sh.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{const ok=b.dataset.v===ans;R.push(ok?1:0);TT+=Math.min(60,(Date.now()-T0)/1000);
     sh.querySelectorAll(".opt").forEach(x=>{x.disabled=true;if(x.dataset.v===ans)x.classList.add("ok")});if(!ok)b.classList.add("no");
     document.getElementById("qwhy").innerHTML=`<div class="why2"><b>${ok?"정답!":"아쉬워요. 정답은 '"+esc(ans)+"'"}</b><span class="org">${esc(q.w)}</span></div><div class="acts"><button class="b1" id="qnext">${i+1>=Q.length?"결과 보기":"다음 문제"}</button></div>`;
     const n=document.getElementById("qnext");n.onclick=()=>{i++;i<Q.length?ask():end()};n.scrollIntoView({block:"nearest"})});}
 function end(){const sc=R.filter(x=>x).length,grid=R.map(x=>x?"🟩":"🟥").join("");
   const best=lsGet("ddeum_qz",{});if(best[L]==null||sc>best[L]){best[L]=sc;lsSet("ddeum_qz",best)}
-  lsSet("ddeum_qzseen",[...new Set(lsGet("ddeum_qzseen",[]).concat(Q.map(key)))].slice(-90));
+  lsSet("ddeum_qzseen",[...new Set(lsGet("ddeum_qzseen",[]).concat(Q.map(key)))].slice(-110));
   const msg=sc===10?"다 맞혔어요. 단톡방 국어 선생님":sc>=8?"탄탄해요. 헷갈린 것만 보면 끝":sc>=5?"절반은 넘었어요. 아래만 다시 봐요":"괜찮아요. 지금 알면 돼요";
   const nx=L==="low"?"mid":L==="mid"?"high":null,miss=Q.filter((q,k)=>!R[k]);
-  openS(`${X}<div class="res"><div class="meta">상식·문해력 퀴즈 · 난이도 ${LV[L].n}</div><div class="score">${sc}/${Q.length}</div><div class="qgrid big">${grid}</div><p class="txt">${msg}</p>
+  openS(`${X}<div class="res"><div class="meta">상식·문해력 퀴즈 · 난이도 ${LV[L].n} · ${C}</div><div class="score">${sc}/${Q.length}</div><div class="qgrid big">${grid}</div><p class="txt">${msg}</p>
+  <div id="qup" hidden><input id="nick" maxlength="10" placeholder="닉네임 (랭킹에 표시)"><button class="b1" id="up">랭킹에 올리기</button><p class="meta" id="nerr"></p></div>
   <div class="dw">${miss.map(q=>`<div class="dwr"><b>${esc(q.q)} → ${esc(q.o?q.o[0]:q.a)}</b><span>${esc(q.w)}</span></div>`).join("")}</div>
   <div class="acts" style="justify-content:center"><button class="b1 kk" id="qsh">친구한테 도전장</button><button class="b2" id="qag">${nx?"난이도 "+LV[nx].n+" 도전":"한 번 더"}</button></div></div>`);
   draw();
-  document.getElementById("qag").onclick=()=>start(nx||L);
+  document.getElementById("qag").onclick=()=>start(nx||L,C);
   document.getElementById("qsh").onclick=async()=>{cnt("share/quiz-lit","문해력 퀴즈 공유");const u=location.origin+location.pathname.replace(/index\.html$/,"")+"#t=quiz";
-    const t=`뚜둥 상식·문해력 퀴즈 난이도 ${LV[L].n} ${sc}/10\n${grid}\n너는 몇 개 맞혀?\n\n${u}`;
+    const t=`뚜둥 상식·문해력 퀴즈 난이도 ${LV[L].n}(${C}) ${sc}/10\n${grid}\n너는 몇 개 맞혀?\n\n${u}`;
     if(window.kko&&kko(t,u,true))return;
     if(navigator.share&&/iPhone|iPad|Android/.test(navigator.userAgent)){try{await navigator.share({text:t});return}catch(e){if(e.name==="AbortError")return}}
-    if(await copy(t))toast("결과를 복사했어요. 단톡방에 붙여넣기!")};}
+    if(await copy(t))toast("결과를 복사했어요. 단톡방에 붙여넣기!")};
+  const lv=L,cat=C,avg=Math.max(.5,Math.round(TT/Q.length*10)/10),up=document.getElementById("up");
+  load(lv).then(d=>{if(d&&d.quiz&&document.getElementById("up")===up){document.getElementById("qup").hidden=false;document.getElementById("nick").value=localStorage.getItem("nick")||""}});
+  up.onclick=async()=>{const nm=document.getElementById("nick").value.trim(),err=document.getElementById("nerr");
+    if(!nm){err.textContent="닉네임을 적어 주세요";return}up.disabled=true;up.textContent="올리는 중…";
+    const fail=m=>{err.textContent=m;up.disabled=false;up.textContent="랭킹에 올리기"};
+    try{const r=await api({kind:"quiz",name:nm,lv,cat,score:sc,avg});if(!r.ok)return fail(r.m||"올리지 못했어요");
+      try{localStorage.setItem("nick",nm)}catch(e){}rank(lv,`<p class="lede">${esc(nm)}님은 ${r.total}번 중 <b style="color:var(--ddeum)">${r.rank}등</b>이에요.</p>`)}
+    catch(e){fail("연결이 안 돼요. 잠시 뒤 다시 눌러 주세요")}};}
+async function load(lv){try{return await fetch(API+"?a=quiz&lv="+lv).then(r=>r.json())}catch(e){return null}}
+async function rank(lv,mine){let per="today",D2=null;
+  openS(`${X}<div class="meta">상식·문해력 퀴즈</div><h3>퀴즈 랭킹</h3>${mine||""}
+  <div class="sort rk qlv" role="group" aria-label="난이도">${Object.entries(LV).map(([k,v])=>`<button data-l="${k}" aria-pressed="${k===lv}">난이도 ${v.n}</button>`).join("")}</div>
+  <div class="sort rk qper" role="group" aria-label="기간"><button data-k="today" aria-pressed="true">오늘</button><button data-k="week" aria-pressed="false">이번 주</button><button data-k="all" aria-pressed="false">전체</button></div>
+  <ol class="rank" id="rk"><li class="empty">불러오는 중…</li></ol>`);
+  const sh=document.getElementById("sheet"),ol=document.getElementById("rk");
+  const show=()=>{if(!D2||!D2.quiz){ol.innerHTML=`<li class="empty">${D2?"랭킹은 준비 중이에요":"랭킹을 불러오지 못했어요"}</li>`;return}const A=D2[per]||[];
+    ol.innerHTML=A.length?A.map((r,k)=>`<li><span class="rn">${k+1}</span><b>${esc(r.n)}</b><small>${esc(r.y)}</small><em>${r.s}/10 · ${r.a}초</em></li>`).join(""):`<li class="empty">아직 아무도 없어요. 1등 자리 비어 있어요!</li>`};
+  const press=(sel,b)=>sh.querySelectorAll(sel+" button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  sh.querySelectorAll(".qper button").forEach(b=>b.onclick=()=>{press(".qper",b);per=b.dataset.k;show()});
+  sh.querySelectorAll(".qlv button").forEach(b=>b.onclick=async()=>{press(".qlv",b);lv=b.dataset.l;ol.innerHTML='<li class="empty">불러오는 중…</li>';const want=lv,d=await load(want);if(want===lv){D2=d;show()}});
+  D2=await load(lv);show()}
 draw();
 })();

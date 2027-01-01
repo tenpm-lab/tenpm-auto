@@ -2,6 +2,8 @@
  * 트렌드 사이트 랭킹·제보 저장소 (구글 시트 + Apps Script 웹 앱)
  * 시트 탭: '점수'(시각·닉네임·점수·유형·평균초), '제보'(시각·단어·설명·링크·상태)
  * GET  ?a=top        → 오늘·이번 주·전체 상위 10, 전체 참여 수
+ * GET  ?a=quiz&lv=low|mid|high → 상식·문해력 퀴즈 난이도별 오늘·이번 주·전체 상위 10 (1/1, '퀴즈점수' 탭)
+ * POST {kind:'quiz', name, lv, cat, score(0~10), avg}  → 그 난이도 내 순위
  * GET  ?a=tips       → 최근 제보 50개(닉네임 없이)
  * POST {kind:'score', name, score, type, avg}  → 내 순위·상위 몇 %
  * GET  ?a=ideas      → '하는 중'·'반영함' 의견 30개 (연락처 없이) — 사이트 '반영된 의견' 목록
@@ -25,6 +27,12 @@ function sheet_(name, head) {
   return s;
 }
 const scores_ = () => sheet_('점수', ['시각', '닉네임', '점수', '유형', '평균초']);
+const quiz_ = () => sheet_('퀴즈점수', ['시각', '닉네임', '난이도', '분야', '점수', '평균초']);
+const QLV = ['low', 'mid', 'high'], QCAT = ['전체', '문해력', '맞춤법', '상식'];
+function quizRows_(lv) {
+  return quiz_().getDataRange().getValues().slice(1).filter(r => r[2] === lv)
+    .map(r => ({ t: new Date(r[0]).getTime(), n: r[1], y: r[3], s: Number(r[4]), a: Number(r[5]) }));
+}
 const tips_ = () => sheet_('제보', ['시각', '단어', '설명', '링크', '상태']);
 const ideas_ = () => sheet_('의견', ['시각', '종류', '내용', '연락처', '상태', '답변', '기기']);
 const reacts_ = () => sheet_('반응', ['날짜', '검색어', '놀람', '웃김', '화남', '글쎄']);
@@ -85,6 +93,12 @@ function top_(list) {
 
 function doGet(e) {
   const a = (e && e.parameter && e.parameter.a) || 'top';
+  if (a === 'quiz') {
+    const lv = QLV.indexOf(e.parameter.lv) >= 0 ? e.parameter.lv : 'low';
+    const q = quizRows_(lv), t = Date.now(), k = new Date(t + 9 * 3600e3);
+    const day = Date.UTC(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate()) - 9 * 3600e3;
+    return out_({ ok: true, quiz: true, total: q.length, today: top_(q.filter(r => r.t >= day)), week: top_(q.filter(r => r.t >= t - 7 * 864e5)), all: top_(q) });
+  }
   if (a === 'ideas') {
     const v = ideas_().getDataRange().getValues().slice(1).filter(r => r[1] !== '제휴' && (r[4] === '하는 중' || r[4] === '반영함'));
     return out_({ ok: true, ideas: v.slice(-30).reverse().map(r => ({
@@ -143,6 +157,18 @@ function doPost(e) {
       const better = all.filter(r => r.s > score || (r.s === score && r.a < avg)).length;
       return out_({ ok: true, rank: better + 1, total: all.length, pct: Math.max(1, Math.round((better + 1) / all.length * 100)) });
     }
+    if (b.kind === 'quiz') {
+      const name = clean_(b.name, 10), score = Number(b.score), avg = Math.round(Number(b.avg) * 10) / 10;
+      const lv = b.lv, cat = QCAT.indexOf(b.cat) >= 0 ? b.cat : '전체';
+      if (!name || BAD.test(name)) return out_({ ok: false, m: '닉네임을 바꿔 주세요' });
+      if (QLV.indexOf(lv) < 0 || !(score >= 0 && score <= 10 && score === Math.floor(score)) || !(avg >= 0.5 && avg <= 60)) return out_({ ok: false, m: '점수를 확인할 수 없어요' });
+      const cache = CacheService.getScriptCache(), k = 'q_' + name;
+      if (cache.get(k)) return out_({ ok: false, m: '잠시 뒤에 다시 올려 주세요' });
+      cache.put(k, '1', 30);
+      quiz_().appendRow([new Date(), name, lv, cat, score, avg]);
+      const all = quizRows_(lv);
+      return out_({ ok: true, rank: all.filter(r => r.s > score || (r.s === score && r.a < avg)).length + 1, total: all.length });
+    }
     if (b.kind === 'tip') {
       const w = clean_(b.word, 30), d = clean_(b.desc, 300), l = clean_(b.link, 300);
       if (!w || BAD.test(w + d)) return out_({ ok: false, m: '내용을 확인해 주세요' });
@@ -191,7 +217,7 @@ function doPost(e) {
 }
 
 /** 처음 한 번 실행해서 탭을 만들고 권한을 허락받는 용도 */
-function setup() { scores_(); tips_(); ideas_(); reacts_(); knows_(); }
+function setup() { scores_(); tips_(); ideas_(); reacts_(); knows_(); quiz_(); }
 
 /** 디스코드 알림 시험 — 웹후크 넣은 뒤 한 번 실행 (외부 연결 권한도 이때 허락) */
 function testNotify() { notify_('✅ 뚜둥 알림 연결됐어요. 앞으로 의견·제보가 오면 여기로 와요.'); }
