@@ -1517,7 +1517,7 @@
   {
    "kw": "용암",
    "first": "09:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1575,7 +1575,7 @@
   {
    "kw": "lg ai 연구원",
    "first": "10:02",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1605,7 +1605,7 @@
   {
    "kw": "인천국제공항",
    "first": "10:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1633,7 +1633,7 @@
   {
    "kw": "어벤져 스 둠스 데이",
    "first": "10:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 1,
    "news": [
     {
@@ -1661,7 +1661,7 @@
   {
    "kw": "김준수",
    "first": "10:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 3,
    "news": [
     {
@@ -1689,7 +1689,7 @@
   {
    "kw": "올림픽선수기자촌아파트",
    "first": "10:46",
-   "last": "11:01",
+   "last": "11:16",
    "best": 4,
    "news": [
     {
@@ -1715,96 +1715,36 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "신춘문예",
+   "first": "11:16",
+   "last": "11:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
+    },
+    {
+     "t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
+     "u": "https://www.khan.co.kr/article/202701010600065",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
+    },
+    {
+     "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
+     "u": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/",
+     "s": "조선일보"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "why": {
-  "숲": {
-   "why": "에이아이가 스트리머 방송을 분석하고 기획하는 플랫폼으로 개편했대요.",
-   "topic": "SOOP AI 방송 분석",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "IT",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "artificial intelligence data analysis"
-   },
-   "img": "https://img4.yna.co.kr/etc/inner/KR/2026/12/26/AKR20261226048600017_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261226048600017",
-   "story": "인터넷 방송 플랫폼 SOOP이 인공지능을 활용해 스트리머의 방송 분석과 콘텐츠 기획을 지원하는 플랫폼으로 개편했어요. 최영우 SOOP 대표는 내년 스트리머 콘텐츠 지원금을 50억원으로 늘린다고 밝혔어요. 이용자들은 AI를 통해 다시보기 영상에서 원하는 장면을 찾을 수 있게 돼요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5631/21277740410_5769a1bd83_b.jpg",
-    "s": "https://api.openverse.org/v1/images/49b123bc-3e59-4d6f-be33-d37cf4d092a7/thumb/?format=json",
-    "by": "itsc2015",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/136150275@N07/21277740410"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR021znTq1QQzgu6KfXZQT45igL-ewXElamnzsEAO0Ma3Z-aSj2FY_wZvZsLYY"
-  },
-  "달력": {
-   "why": "2021년 달력이 2027년 달력과 날짜와 요일이 완전히 똑같아서 다시 쓸 수 있대요.",
-   "topic": "2021년 달력 재사용",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "desk calendar"
-   },
-   "img": "https://img.khan.co.kr/news/2026/12/26/news-p.v1.20261224.52d0788ea1ab44d29c2a73640bccea3c_P1.jpg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202612261200001",
-   "story": "2027년 달력의 날짜와 요일 배열이 6년 전인 2021년과 완전히 일치한다는 사실이 알려졌대요. 1월 1일이 금요일로 시작하는 평년 조건이 맞물리면서 기존 달력이나 다이어리를 재사용하겠다는 목소리가 나오고 있어요. 2038년에도 날짜와 요일이 다시 일치할 예정이래요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8199/29145449691_c02ffc0d03_b.jpg",
-    "s": "https://api.openverse.org/v1/images/0c3bb232-abdf-4662-8efd-fb700c1155b1/thumb/?format=json",
-    "by": "bochalla",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/98627683@N00/29145449691"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSLOZbvChfQs39kyPRgK4GmTTN1eGTvEjo5FimHwiG02dybQYEaf7bf7hrs0_U"
-  },
-  "허찬미": {
-   "why": "허찬미가 송가인표 진도 대파김치를 팬 5명에게 쏜다고 밝혔대요.",
-   "topic": "허찬미 대파김치 선물",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "green onion kimchi"
-   },
-   "img": "https://cdn.jnilbo.com/news/photo/202612/90000098625_640142_5924.png",
-   "imgs": "전남일보|진일보",
-   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000098625",
-   "story": "트로트 가수 허찬미가 연말을 맞아 팬 5명에게 송가인표 진도 대파김치와 염색약을 선물한다고 밝혔대요. 이는 동료 가수 송가인과 손잡은 지역상생 프로젝트 제품을 직접 소개하며 마련한 이벤트예요. 최근 방송된 예능에서는 춤을 추며 안정적인 라이브를 선보여 김용빈과의 재대결에서 승리했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5222/5644543616_d48f3b2176_b.jpg",
-    "s": "https://api.openverse.org/v1/images/547ccf68-3260-42fd-b628-ff0ebc715a3f/thumb/?format=json",
-    "by": "Roshan Vyas",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/77108445@N00/5644543616"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmYAQErz45T0w9gHU11sSkBdIpjejKHSiCICZcgJ2IEd6OWJqjsLSuhAAMOKo"
-  },
   "아프리카": {
    "why": "바이에른 뮌헨이 친선경기를 강행하면서 김민재가 아프리카로 떠나게 됐대요.",
    "topic": "김민재 뮌헨 아프리카행",
@@ -19140,35 +19080,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH08G4Ir2eSvMr-hPHZQyy3Gdsal26SY_n8n9-IS4XlAsm4vPo9mYihz1rMh0"
   },
-  "인천국제공항": {
-   "why": "터미널에서 전자담배를 피우는 목격담이 잇따르고 있대요.",
-   "topic": "인천공항 터미널 흡연",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "Incheon International Airport terminal"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.30a98563a2fe4f378f179df2af0cb408_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/society/12247481",
-   "story": "금연 구역인 인천국제공항 터미널 내부에서 전자담배를 피우는 목격담이 잇따르고 있대요. 여행용 가방에 앉아 흡연하는 여성의 영상이 사회관계망서비스에 올라와 논란이 됐어요. 공항 당국은 순찰을 강화하며 대응책을 고심하고 있대요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Incheon_International_Airport_Terminal_1_Arrival.jpg",
-    "s": "https://api.openverse.org/v1/images/f2adbc4d-6854-4df1-b516-3ee7237528e8/thumb/?format=json",
-    "by": "Arne Müseler",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=89013111"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgl7k0O0X9un7Hwm2ZBOcsdjN46DkhWg2yN1WDigof3gsW_FQHcJ_DpjMrQ-w"
-  },
   "철도": {
    "why": "경원선 연천~백마고지 전철화가 국가철도망에 확정 고시되었대요.",
    "topic": "경원선 전철화 국가철도망 확정",
@@ -19198,66 +19109,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa-Vn-pkBBYusBvHF96EpsLlK0GH6suRv8mu7w5SI_GK02nU7DSR061LLW-HY"
   },
-  "올림픽선수기자촌아파트": {
-   "why": "상가를 제외하고 단독으로 재건축하는 길이 열렸대요.",
-   "topic": "올림픽선수촌아파트 단독 재건축",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment complex Seoul"
-   },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.23ed2ed0bbda47ccaf85d1974dc74af5_R.png",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/realestate/12246908",
-   "story": "서울 송파구 올림픽선수기자촌아파트가 상가를 제외하고 단독으로 재건축을 추진할 수 있게 되었대요. 국토교통부가 아파트와 상가를 별개의 주택단지로 볼 수 있다는 유권해석을 내놓았기 때문이에요. 이로 인해 그동안 갈등을 빚었던 재건축 사업에 속도가 붙을 전망이래요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg",
-    "s": "https://api.openverse.org/v1/images/bae51891-2d8c-4986-b0a2-d1e1f0ef23c4/thumb/?format=json",
-    "by": "Ox1997cow",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=121586717"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCi5t0sWLvLw-2QEzeyWpzPBPMuxyl4evVc0K0U0VPa-710y_3B0vzp2Jjfxs"
-  },
-  "용암": {
-   "why": "하와이 킬라우에아 화산이 분화하며 관측 기록을 경신했대요.",
-   "topic": "하와이 킬라우에아 화산 분화",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "volcano eruption lava"
-   },
-   "img": "https://image.ichannela.com/images/channela/2026/12/30/000003216742/00000321674220261230195303128.webp",
-   "imgs": "채널A",
-   "imgu": "https://ichannela.com/news/detail/000000566849.do",
-   "story": "하와이 킬라우에아 화산이 분화하며 관측 기록을 경신했대요. 미국 지질조사국에 따르면 할레마우마우 분화구에서 역대 최단 분화 시간과 최고 용암 분출 속도 기록이 나왔어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/08/2012-03-04_-_After_the_Volcano_Eruption_-_Lava_Flows_-_panoramio.jpg",
-    "s": "https://api.openverse.org/v1/images/e8dbe668-da52-4a9d-b739-827df5d38ff6/thumb/?format=json",
-    "by": "Edgar El",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=54500561"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEag06nj8rw144B21kVPMpaYWc87kxEFx9JlZJ-i6iiO2rHyRrnn6IuscXf4s"
-  },
   "한화 이글스": {
    "why": "한화 이글스를 떠난 오웬 화이트가 대만 푸방으로 갈 가능성이 제기됐대요.",
    "topic": "한화 출신 오웬 화이트 대만행",
@@ -19286,6 +19137,37 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=147149088"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3HplWSkwdLSsUxxoF6YkXWEQ5rfinLR0bjhxiuD-ZCAw2n2sb9XTDGbRzukM"
+  },
+  "휴머노이드": {
+   "why": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요.",
+   "topic": "휴머노이드 로봇 안전가이드",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "humanoid robot factory"
+   },
+   "img": "https://wimg.mk.co.kr/news/cms/202612/29/news-p.v1.20260922.15869971d58d420eabe995d0bde2bbb3_P1.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1225048",
+   "story": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요. 다만 법적 구속력은 없다는 한계가 있어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk8Y3zpszRbJAc2MBC30bAtO4PSGCt1xV3ZqinheY68EJPlXlD36GmfuKP3iY",
+   "ft": 1,
+   "fi": {
+    "u": "https://media.sketchfab.com/models/6ce7dc3b520043fba45a0cb20fa89b65/thumbnails/e5519af379024f2d9d6b951d404a4c70/e5e72ed07cf142a6bc93d9664338387c.jpeg",
+    "s": "https://api.openverse.org/v1/images/c12b5bee-05f1-4b02-950d-7aaecbe3ccd2/thumb/?format=json",
+    "by": "K3NMA",
+    "lic": "CC BY 4.0",
+    "src": "https://sketchfab.com/3d-models/6ce7dc3b520043fba45a0cb20fa89b65"
+   }
   },
   "lg ai 연구원": {
    "why": "LG CNS 해킹 피해로 임직원 정보가 유출되었대요.",
@@ -19318,6 +19200,66 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7Uj8oEdyctZpbs--hyRTJLcU_LpVcr7y961toCvCztRMRv4QEfKCVNlSVuxo"
   },
+  "올림픽선수기자촌아파트": {
+   "why": "상가를 제외하고 단독으로 재건축하는 길이 열렸대요.",
+   "topic": "올림픽선수촌아파트 단독 재건축",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "apartment complex Seoul"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.23ed2ed0bbda47ccaf85d1974dc74af5_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/realestate/12246908",
+   "story": "서울 송파구 올림픽선수기자촌아파트가 상가를 제외하고 단독으로 재건축을 추진할 수 있게 되었대요. 국토교통부가 아파트와 상가를 별개의 주택단지로 볼 수 있다는 유권해석을 내놓았기 때문이에요. 이로 인해 그동안 갈등을 빚었던 재건축 사업에 속도가 붙을 전망이래요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Wide_view_of_Nowon-gu_Apartment_buildings.jpg",
+    "s": "https://api.openverse.org/v1/images/bae51891-2d8c-4986-b0a2-d1e1f0ef23c4/thumb/?format=json",
+    "by": "Ox1997cow",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=121586717"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCi5t0sWLvLw-2QEzeyWpzPBPMuxyl4evVc0K0U0VPa-710y_3B0vzp2Jjfxs"
+  },
+  "인천국제공항": {
+   "why": "터미널에서 전자담배를 피우는 목격담이 잇따르고 있대요.",
+   "topic": "인천공항 터미널 흡연",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "Incheon International Airport terminal"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.30a98563a2fe4f378f179df2af0cb408_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/society/12247481",
+   "story": "금연 구역인 인천국제공항 터미널 내부에서 전자담배를 피우는 목격담이 잇따르고 있대요. 여행용 가방에 앉아 흡연하는 여성의 영상이 사회관계망서비스에 올라와 논란이 됐어요. 공항 당국은 순찰을 강화하며 대응책을 고심하고 있대요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/70/Incheon_International_Airport_Terminal_1_Arrival.jpg",
+    "s": "https://api.openverse.org/v1/images/f2adbc4d-6854-4df1-b516-3ee7237528e8/thumb/?format=json",
+    "by": "Arne Müseler",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=89013111"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgl7k0O0X9un7Hwm2ZBOcsdjN46DkhWg2yN1WDigof3gsW_FQHcJ_DpjMrQ-w"
+  },
   "어벤져 스 둠스 데이": {
    "why": "관객 500만 명을 돌파하며 흥행을 이어가고 있대요.",
    "topic": "어벤져스 둠스데이 500만 돌파",
@@ -19346,6 +19288,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=57080807"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6N-lPLL2DBdAnWRy097UAeKiD-Gb9sgsDtYlUqYYYPr1Tj8L6MWNqOx3-Gpo"
+  },
+  "신춘문예": {
+   "why": "응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요.",
+   "topic": "신춘문예 소설 부문 심사평",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "writing desk books"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301135.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+   "story": "2027년 신춘문예 당선자 8명이 선정됐어요. 응모작마다 개성이 있어 오랜 숙의 끝에 청년 세대를 다룬 작품을 응원했대요. 소설 부문 심사에서는 진정성이 느껴지는 문장과 특유의 매력으로 과반의 지지를 받았어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3540/3288235207_959eebbf7d_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a9210dd6-2b83-4d28-ad01-74fe0903f77d/thumb/?format=json",
+    "by": "David Davies",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/44124390461@N01/3288235207"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
   },
   "김준수": {
    "why": "16년 만에 KBS 연기대상에서 축하무대를 선보였대요.",
@@ -19376,36 +19347,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr40emQIL8-sM9VHSOzGks4Gyhs5zSqik4L4eWSpng1WGzSkrsIL5Vy0enbKQ"
   },
-  "휴머노이드": {
-   "why": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요.",
-   "topic": "휴머노이드 로봇 안전가이드",
+  "용암": {
+   "why": "하와이 킬라우에아 화산이 분화하며 관측 기록을 경신했대요.",
+   "topic": "하와이 킬라우에아 화산 분화",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "IT",
-   "sec2": [
-    "생활"
-   ],
+   "sec": "사회",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "humanoid robot factory"
+    "q": "volcano eruption lava"
    },
-   "img": "https://wimg.mk.co.kr/news/cms/202612/29/news-p.v1.20260922.15869971d58d420eabe995d0bde2bbb3_P1.jpg",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1225048",
-   "story": "정부가 울타리 없이 사람과 함께 일할 수 있는 휴머노이드 로봇 안전가이드를 마련했대요. 다만 법적 구속력은 없다는 한계가 있어요.",
+   "img": "https://image.ichannela.com/images/channela/2026/12/30/000003216742/00000321674220261230195303128.webp",
+   "imgs": "채널A",
+   "imgu": "https://ichannela.com/news/detail/000000566849.do",
+   "story": "하와이 킬라우에아 화산이 분화하며 관측 기록을 경신했대요. 미국 지질조사국에 따르면 할레마우마우 분화구에서 역대 최단 분화 시간과 최고 용암 분출 속도 기록이 나왔어요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk8Y3zpszRbJAc2MBC30bAtO4PSGCt1xV3ZqinheY68EJPlXlD36GmfuKP3iY",
    "ft": 1,
    "fi": {
-    "u": "https://media.sketchfab.com/models/6ce7dc3b520043fba45a0cb20fa89b65/thumbnails/e5519af379024f2d9d6b951d404a4c70/e5e72ed07cf142a6bc93d9664338387c.jpeg",
-    "s": "https://api.openverse.org/v1/images/c12b5bee-05f1-4b02-950d-7aaecbe3ccd2/thumb/?format=json",
-    "by": "K3NMA",
-    "lic": "CC BY 4.0",
-    "src": "https://sketchfab.com/3d-models/6ce7dc3b520043fba45a0cb20fa89b65"
-   }
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/08/2012-03-04_-_After_the_Volcano_Eruption_-_Lava_Flows_-_panoramio.jpg",
+    "s": "https://api.openverse.org/v1/images/e8dbe668-da52-4a9d-b739-827df5d38ff6/thumb/?format=json",
+    "by": "Edgar El",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=54500561"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTEag06nj8rw144B21kVPMpaYWc87kxEFx9JlZJ-i6iiO2rHyRrnn6IuscXf4s"
   }
  },
  "recent": [
@@ -30494,7 +30463,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAJcVp199pbQbaf0ptH6MfqAoiV3oH2Y2UoC3RGaeH_LYkVfBP2j_4NH23zBU"
     }
    ],
-   "at": "2027-01-01 11:01",
+   "at": "2027-01-01 11:16",
    "sec": "사회",
    "sec2": []
   },
@@ -30520,7 +30489,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPiY8XyBJz223f4c0WridGclvRBHXSJah6NWt7dnXk3TOAmev8JdrAQ3AxCqE"
     }
    ],
-   "at": "2027-01-01 11:01",
+   "at": "2027-01-01 11:16",
    "sec": "IT",
    "sec2": [
     "사회"
@@ -30548,7 +30517,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJU7a-bSkj913fTwRC9pI78OGd4K64STBO_IokRnS5D3uTlepGruFwAxZKfj4"
     }
    ],
-   "at": "2027-01-01 11:01",
+   "at": "2027-01-01 11:16",
    "sec": "사회",
    "sec2": []
   },
@@ -30574,7 +30543,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8sk_yujr5GNe6VNxzfcugLBiJxzm14KCzYTq6LWFNpX7ye2a4h1xLGWXTCc"
     }
    ],
-   "at": "2027-01-01 11:01",
+   "at": "2027-01-01 11:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30600,7 +30569,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVf7x2o2h1M81WtMlsYJbYwdblSKrLJVNowmd9KbiTDf8k4RdUMVzuOTOFiNo"
     }
    ],
-   "at": "2027-01-01 11:01",
+   "at": "2027-01-01 11:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30626,22 +30595,74 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOUVhfNQvEB_5jmsFjSCSE6D8lOXXo3e2i9y9m454c_oxZAlsP34Tmtq-jico"
     }
    ],
-   "at": "2027-01-01 11:01",
+   "at": "2027-01-01 11:16",
    "sec": "경제",
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "신춘문예",
+   "news": [
+    {
+     "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
+    },
+    {
+     "t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
+     "u": "https://www.khan.co.kr/article/202701010600065",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
+    },
+    {
+     "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
+     "u": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/",
+     "s": "조선일보"
+    }
+   ],
+   "at": "2027-01-01 11:16",
+   "sec": "생활",
+   "sec2": []
   }
  ],
  "hits": {
   "doomsday": "어벤져 스 둠스 데이"
  },
- "updated": "2027-01-01 11:01",
+ "updated": "2027-01-01 11:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "신춘문예",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+     "u": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrkuOHR0a50luZjTTnO9SbVajN5vOAAfiMo85Besjv_AuO1s1ioV8g2L2m-qo"
+    },
+    {
+     "t": "[2027 경향 신춘문예]소설 부문 심사평 “응모작마다 개성 있어 오랜 숙의…청년 세대 다룬 작품에 응원”",
+     "u": "https://www.khan.co.kr/article/202701010600065",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUEz5MP_kyV2vnXBj0UwJM-aYT54JWzKc0D0LRnYpUXamTsVcEoV-qXfSDM"
+    },
+    {
+     "t": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
+     "u": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/",
+     "s": "조선일보"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
   {
    "kw": "어벤져 스 둠스 데이",
    "traffic": "100+",
@@ -30665,8 +30686,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQl8sk_yujr5GNe6VNxzfcugLBiJxzm14KCzYTq6LWFNpX7ye2a4h1xLGWXTCc"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30700,7 +30721,7 @@
   },
   {
    "kw": "김준수",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "XIA(김준수) 축하무대 | KBS 261231 방송",
@@ -30721,8 +30742,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVf7x2o2h1M81WtMlsYJbYwdblSKrLJVNowmd9KbiTDf8k4RdUMVzuOTOFiNo"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "연예",
    "sec2": []
   },
@@ -30749,8 +30770,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTOUVhfNQvEB_5jmsFjSCSE6D8lOXXo3e2i9y9m454c_oxZAlsP34Tmtq-jico"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30758,7 +30779,7 @@
   },
   {
    "kw": "lg ai 연구원",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "[단독]LG 4개 계열사, 입사지원자 개인정보 유출 가능성",
@@ -30779,8 +30800,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPiY8XyBJz223f4c0WridGclvRBHXSJah6NWt7dnXk3TOAmev8JdrAQ3AxCqE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "IT",
    "sec2": [
     "사회"
@@ -30809,72 +30830,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAJcVp199pbQbaf0ptH6MfqAoiV3oH2Y2UoC3RGaeH_LYkVfBP2j_4NH23zBU"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "휴머노이드",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
-     "u": "https://www.aitimes.com/news/articleView.html?idxno=219017",
-     "s": "AI타임스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYxOxnq1qNCks4Gg7twVtJaP080KjzTuKNa46d8qrMgErnFt9SYGJ49gttu8s"
-    },
-    {
-     "t": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
-     "u": "https://www.sedaily.com/article/20132528",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi64GFNDyh0uJTwGhUp--6HbI79-EB_NTLsWoCBGPUPHh6bRKu6VKv311sUQ"
-    },
-    {
-     "t": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
-     "u": "https://view.asiae.co.kr/article/2026123013182044152",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCWvszybTFL1cO1eNnrcU70ij6vb5AAe_ZGIM7UAB2rZgEsQyY2cM7kNWHLs"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
-   "sec": "IT",
-   "sec2": [
-    "생활"
-   ]
-  },
-  {
-   "kw": "철도",
-   "traffic": "2000+",
-   "news": [
-    {
-     "t": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa-Vn-pkBBYusBvHF96EpsLlK0GH6suRv8mu7w5SI_GK02nU7DSR061LLW-HY"
-    },
-    {
-     "t": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
-     "u": "https://www.yna.co.kr/view/AKR20261231057700060",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFjlcp-GY3YcXn6UNqCSr-w2wur4gdAz2fj9deRonHl4yDXjRgX1UCQ4qc6xU"
-    },
-    {
-     "t": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
-     "u": "https://www.etnews.com/20261231000136",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7CR5UwEbIvu-KxgqZsJ7oLqFsxoFOmHSjenmTzclNceug2bqPPHEbHwfPA7M"
-    }
-   ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "한화 이글스",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능성 제기",
@@ -30895,38 +30858,68 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTU-TSTPLXyC0UO9-xjlPPPvTDRw-B5Zk1B-_HdZ43Pk2rBcntdxPMA561xQGE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "up",
+   "d": 1,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "전북 현대 모터스 fc",
+   "kw": "철도",
    "traffic": "",
    "news": [
     {
-     "t": "해외 진출 고민한 김진규, 전북에 남는다…재계약 합의",
-     "u": "https://www.yna.co.kr/view/AKR20261231166900007",
+     "t": "추미애 지사 “도민의 소망 이루는 것이 가장 값진 성과”",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340610",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa-Vn-pkBBYusBvHF96EpsLlK0GH6suRv8mu7w5SI_GK02nU7DSR061LLW-HY"
+    },
+    {
+     "t": "경원선 연천∼백마고지 전철화 국가철도망 확정·고시",
+     "u": "https://www.yna.co.kr/view/AKR20261231057700060",
      "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQH08G4Ir2eSvMr-hPHZQyy3Gdsal26SY_n8n9-IS4XlAsm4vPo9mYihz1rMh0"
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFjlcp-GY3YcXn6UNqCSr-w2wur4gdAz2fj9deRonHl4yDXjRgX1UCQ4qc6xU"
     },
     {
-     "t": "[공식발표] 벤투 감독과 다시 뭉친다! 김진규, 해외 진출 대신 전북과 재계약...\"구단 진심과 팬들 마음 외면할 수 없었다\"",
-     "u": "https://www.koreadaily.com/article/20261231010016329",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSidSLrE4iKUVpf51CEq2yaRyIkr8VQ_dA5oU9dzI1qpdTLcgrl8v4FuYpqw68"
-    },
-    {
-     "t": "[프로축구] '국대 미드필더' 김진규, 해외진출 대신 '벤투호' 전북과 재계약",
-     "u": "https://www.newspim.com/news/view/20261231000870",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOtSf1P83fGiCxRwgI2uJkTKlYMsxwEUt26B6vURLBNh_p6gH4cNZ3Yjn23ZQ"
+     "t": "성남시 철도망에 켜진 '청신호'…경기남부광역철도 등 4개 사업 반영",
+     "u": "https://www.etnews.com/20261231000136",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7CR5UwEbIvu-KxgqZsJ7oLqFsxoFOmHSjenmTzclNceug2bqPPHEbHwfPA7M"
     }
    ],
-   "mark": "same",
-   "d": 0,
-   "sec": "스포츠",
+   "mark": "down",
+   "d": -1,
+   "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "휴머노이드",
+   "traffic": "",
+   "news": [
+    {
+     "t": "애지봇, 사람 닮은 '로봇 아이돌' 공개...춤 30종에 피아노까지",
+     "u": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+     "s": "AI타임스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQYxOxnq1qNCks4Gg7twVtJaP080KjzTuKNa46d8qrMgErnFt9SYGJ49gttu8s"
+    },
+    {
+     "t": "아이엘로보틱스, 애지봇 ‘노라’ 공개에 로봇 엔터 사업 확대 기대감 [로보 인사이트]",
+     "u": "https://www.sedaily.com/article/20132528",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTi64GFNDyh0uJTwGhUp--6HbI79-EB_NTLsWoCBGPUPHh6bRKu6VKv311sUQ"
+    },
+    {
+     "t": "\"TV에서 본 것 같은데\"…낯 익은 얼굴, 알고 봤더니",
+     "u": "https://view.asiae.co.kr/article/2026123013182044152",
+     "s": "아시아경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZCWvszybTFL1cO1eNnrcU70ij6vb5AAe_ZGIM7UAB2rZgEsQyY2cM7kNWHLs"
+    }
+   ],
+   "mark": "down",
+   "d": -3,
+   "sec": "IT",
+   "sec2": [
+    "생활"
+   ]
   }
  ]
 }
