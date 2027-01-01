@@ -1,7 +1,7 @@
-# 뚜둥 방문자 (01/01 20:01 기준)
+# 뚜둥 방문자 (01/01 21:01 기준)
 
-- 오늘 7명 · 어제 14명
-- 최근 7일 121명 (그 전 7일 94명)
+- 오늘 9명 · 어제 14명
+- 최근 7일 123명 (그 전 7일 94명)
 
 ## 날짜별
 
@@ -18,7 +18,7 @@
 - 2026-12-29 11
 - 2026-12-30 29
 - 2026-12-31 14
-- 2027-01-01 7
+- 2027-01-01 9
 
 ## 많이 본 페이지 (7일)
 
@@ -32,11 +32,11 @@
 - 2 · share/link 공유 누름
 - 2 · app-install/top 앱 설치 누름
 - 2 · rank-cat/rank/유행어·밈 순위 쇼츠 분류
+- 1 · /w/dujjonku.html 두쫀쿠 뜻 — 두바이 쫀득 쿠키. 품절 대란을 부른 2026년 첫 디저트 열풍 | 뚜둥
+- 1 · /w/alphasheep.html 알파쉽(트렌드 코리아 2027) 뜻 — 2027년 소비 트렌드 10개를 묶은 말. 무리를 이끄는 '첫 번째 양' | 뚜둥
 - 1 · quiz-lit/high 문해력 퀴즈 시작
 - 1 · shorts-35 쇼츠 35장
 - 1 · shorts-30 쇼츠 30장
-- 1 · shorts-25 쇼츠 25장
-- 1 · /w/ready-consumer.html 레디컨슈머 뜻 — 취업 준비 중에도 지금의 경험과 소비에 투자하는 20대 | 뚜둥
 
 ## 뚜둥에 없어서 못 찾은 검색어 (7일, 2번 이상)
 
@@ -51,3 +51,5 @@
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/jecheolcore.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/text-hip.html
 - 1 · tenpm-lab.github.io/tenpm-auto/trend/w/ready-consumer.html
+- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/alphasheep.html
+- 1 · tenpm-lab.github.io/tenpm-auto/trend/w/dujjonku.html
