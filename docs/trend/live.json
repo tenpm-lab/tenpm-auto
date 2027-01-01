@@ -2881,7 +2881,7 @@
   {
    "kw": "울산 현대모비스 대 서울 sk",
    "first": "17:16",
-   "last": "18:46",
+   "last": "19:29",
    "best": 1,
    "news": [
     {
@@ -2909,7 +2909,7 @@
   {
    "kw": "김밥",
    "first": "17:31",
-   "last": "19:01",
+   "last": "19:29",
    "best": 1,
    "news": [
     {
@@ -2939,7 +2939,7 @@
   {
    "kw": "대동모빌리티",
    "first": "17:31",
-   "last": "19:01",
+   "last": "19:29",
    "best": 2,
    "news": [
     {
@@ -2997,7 +2997,7 @@
   {
    "kw": "광주광역시",
    "first": "18:17",
-   "last": "19:01",
+   "last": "19:29",
    "best": 1,
    "news": [
     {
@@ -3025,7 +3025,7 @@
   {
    "kw": "레알 마드리드 cf",
    "first": "18:17",
-   "last": "19:01",
+   "last": "19:29",
    "best": 2,
    "news": [
     {
@@ -3053,7 +3053,7 @@
   {
    "kw": "최주환",
    "first": "18:46",
-   "last": "19:01",
+   "last": "19:29",
    "best": 1,
    "news": [
     {
@@ -3081,7 +3081,7 @@
   {
    "kw": "음악회",
    "first": "19:01",
-   "last": "19:01",
+   "last": "19:29",
    "best": 1,
    "news": [
     {
@@ -3109,7 +3109,7 @@
   {
    "kw": "아버지",
    "first": "19:01",
-   "last": "19:01",
+   "last": "19:29",
    "best": 5,
    "news": [
     {
@@ -20472,35 +20472,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWmLOKmLYXMjzdAKlx14kEMHyNgOKeqVN7I2Cyh1EEr2A4_pKIfJgdQmxEyqQ"
   },
-  "울산 현대모비스 대 서울 sk": {
-   "why": "현대모비스가 서울 SK를 상대로 98대 73으로 이겼대요.",
-   "topic": "현대모비스 SK 상대로 승리",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game match"
-   },
-   "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101060700007",
-   "story": "현대모비스가 서울 SK를 상대로 98대 73으로 이겼대요. 1일 전적으로 공개된 경기 결과예요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
-    "by": "Marianne O'Leary",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
-   }
-  },
   "엘니뇨": {
    "why": "슈퍼 엘니뇨가 떠나고 라니냐가 오면서 올해 날씨도 심상찮대요.",
    "topic": "슈퍼 엘니뇨와 라니냐",
@@ -20532,26 +20503,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLKhqL953J8Ix-64-byZsuMhNJarag7-3hZqFr8-zyUFSOw6G7L3mk79O36Mo"
   },
-  "음악회": {
-   "why": "대전시립교향악단이 희망과 설렘의 새해 첫 무대인 신년음악회를 7일에 개최한대요.",
-   "topic": "대전시향 신년음악회 개최",
+  "장동혁": {
+   "why": "원로들의 대통합 촉구가 장동혁의 싸움 동력을 떨어뜨린대요.",
+   "topic": "장동혁 리더십 비판",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "생활",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "classical concert hall"
+    "q": "political press conference"
    },
-   "img": "https://cdn.kihoilbo.co.kr/news/photo/202612/3045672_590657_711.jpg",
-   "imgs": "기호일보",
-   "imgu": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
-   "story": "대전시립교향악단이 7일 대전예술의전당 아트홀에서 신년음악회를 열어요. 여자경 지휘와 조진주 협연으로 브람스 교향곡 제2번 등을 선보인대요. 새해를 맞아 전국의 여러 공연장에서 다채로운 신년음악회가 열리고 있어요.",
+   "img": "https://www.chosun.com/resizer/v2/CHS54ULBP5D3LFMFONIHKNGSNA.jpg?auth=33a913beee09280e7d3f43cbe0fe2434a81cf03def988cf0fb956bf731b4a55f&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/",
+   "story": "국민의힘 장동혁 대표가 새해 첫날 8월까지 임기를 채우겠다고 밝혔어요. 한동훈 의원이 징계 효력정지 가처분 신청에서 이기더라도 재징계하겠다는 뜻을 보였어요. 당내 비대위 전환 요구와 사퇴론은 일축했어요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIyzpEhcxVZKAGZbJQroMwOjIrRCdVqkKTNcLy_R4ff6dNY3yW4Wt8Yd3SVzI"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdW7Pl7Bl88hM0zshv9P4QT_S86_tfPQgZ7-z5iLd9nVmWDn_YxzecCppzFxg"
   },
   "아버지": {
    "why": "아버지처럼 되긴 싫고 좋은 아빠가 되려다가 6600만 원의 빚더미에 앉게 되었대요.",
@@ -20572,7 +20551,104 @@
    "story": "좋은 아빠가 되려다가 6600만 원의 빚더미에 앉게 된 사연이 전해졌어요. 어린 시절 환경을 자녀에게 물려주기 싫어 과도한 지출을 한 거래요. 돈으로 좋은 아빠 역할을 증명하려다 빚을 지게 되었대요.",
    "sd": "2027-01-01",
    "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM5Ot8sspv3fd-eumedJPVzgWWmdSaVZTckkrA-tarL3MoxHS9KLHux1JYhw4"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSM5Ot8sspv3fd-eumedJPVzgWWmdSaVZTckkrA-tarL3MoxHS9KLHux1JYhw4",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8209/8266507462_e84491cbc0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/61a038ca-7c27-4607-ab43-d88a28e0e3b6/thumb/?format=json",
+    "by": "ccPixs.com",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/86530412@N02/8266507462"
+   }
+  },
+  "대동모빌리티": {
+   "why": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했대요.",
+   "topic": "대동 협력사 도산 위기",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "industrial machinery factory"
+   },
+   "img": "https://wimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.79809f14e9894bbc9ab0c825d2f6ed13_P1.png",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1226272",
+   "story": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했어요. 대구시는 대동 협력업체들을 위해 500억 특별 보증 등 유동성 지원에 나섰어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/11/Industrial_machinery%2C_factory%2C_flywheels_-_50014872236.jpg",
+    "s": "https://api.openverse.org/v1/images/e91b2a7f-30e2-4099-82f1-656e817b5d02/thumb/?format=json",
+    "by": "Queensland State Archives",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=107587686"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQGTs4tbgLSK7NmNCu2CsZLk0QLlb2W1AnHzE8-5sHz0_4Ai-lLirlypa9aic"
+  },
+  "최주환": {
+   "why": "타팀 이적 의사가 있던 것은 사실이라며 재계약에 집중할 거래요.",
+   "topic": "야구선수 최주환 이적 의사",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball player signing contract"
+   },
+   "img": "https://img.newspim.com/news/2026/06/09/2606092245176030_807_tc.jpg",
+   "imgs": "뉴스핌",
+   "imgu": "https://www.newspim.com/news/view/20270101000191",
+   "story": "키움 히어로즈의 내야수 최주환이 구단에 자진 방출을 요청했어요. 새로운 환경에서 뛰고 싶어 한 뜻이 사실로 전해졌어요. 구단은 이별 대신 잔류를 목표로 협상을 이어갈 거래요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/2904/14514530421_7abde37150_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2d0f0970-413c-4f17-be83-5e29bab3ed03/thumb/?format=json",
+    "by": "Ken Lund",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/75683070@N00/14514530421"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnbPUKU3eKKwD5n90XazkNjFm-XN3tmwYPgnkKormmw358e7DJpBJqZMf6KEs"
+  },
+  "음악회": {
+   "why": "대전시립교향악단이 희망과 설렘의 새해 첫 무대인 신년음악회를 7일에 개최한대요.",
+   "topic": "대전시향 신년음악회 개최",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "classical concert hall"
+   },
+   "img": "https://cdn.kihoilbo.co.kr/news/photo/202612/3045672_590657_711.jpg",
+   "imgs": "기호일보",
+   "imgu": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
+   "story": "대전시립교향악단이 7일 대전예술의전당 아트홀에서 신년음악회를 열어요. 여자경 지휘와 조진주 협연으로 브람스 교향곡 제2번 등을 선보인대요. 새해를 맞아 전국의 여러 공연장에서 다채로운 신년음악회가 열리고 있어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRIyzpEhcxVZKAGZbJQroMwOjIrRCdVqkKTNcLy_R4ff6dNY3yW4Wt8Yd3SVzI",
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcHg2MzA3MzEtaW1hZ2Uta3d2eG1xd20uanBn.jpg",
+    "s": "https://api.openverse.org/v1/images/fd6d9f1c-780b-4b77-881c-30ada36cca80/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/5922290/photo-image-public-domain-free-music"
+   }
   },
   "광주광역시": {
    "why": "울산시가 고유가 피해지원금 집행 우수기관에 선정됐대요.",
@@ -20634,63 +20710,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQz6xXWRaJFZwTXkNi0saT8nwnUwEWH2j1q_dbf7bEdu_oOR67gd7mHN6fEac8"
   },
-  "장동혁": {
-   "why": "원로들의 대통합 촉구가 장동혁의 싸움 동력을 떨어뜨린대요.",
-   "topic": "장동혁 리더십 비판",
+  "울산 현대모비스 대 서울 sk": {
+   "why": "현대모비스가 서울 SK를 상대로 98대 73으로 이겼대요.",
+   "topic": "현대모비스 SK 상대로 승리",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "political press conference"
-   },
-   "img": "https://www.chosun.com/resizer/v2/CHS54ULBP5D3LFMFONIHKNGSNA.jpg?auth=33a913beee09280e7d3f43cbe0fe2434a81cf03def988cf0fb956bf731b4a55f&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/politics/assembly/2026/12/22/G2RII4NOQFEENCUXRFLPKPFKL4/",
-   "story": "국민의힘 장동혁 대표가 새해 첫날 8월까지 임기를 채우겠다고 밝혔어요. 한동훈 의원이 징계 효력정지 가처분 신청에서 이기더라도 재징계하겠다는 뜻을 보였어요. 당내 비대위 전환 요구와 사퇴론은 일축했어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
-    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
-    "by": "Phil Roeder",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdW7Pl7Bl88hM0zshv9P4QT_S86_tfPQgZ7-z5iLd9nVmWDn_YxzecCppzFxg"
-  },
-  "최주환": {
-   "why": "타팀 이적 의사가 있던 것은 사실이라며 재계약에 집중할 거래요.",
-   "topic": "야구선수 최주환 이적 의사",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "이적",
    "sec": "스포츠",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "baseball player signing contract"
+    "q": "basketball game match"
    },
-   "img": "https://img.newspim.com/news/2026/06/09/2606092245176030_807_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20270101000191",
-   "story": "키움 히어로즈의 내야수 최주환이 구단에 자진 방출을 요청했어요. 새로운 환경에서 뛰고 싶어 한 뜻이 사실로 전해졌어요. 구단은 이별 대신 잔류를 목표로 협상을 이어갈 거래요.",
+   "img": "https://r.yna.co.kr/global/home/v01/img/yonhapnews_logo_1200x800_kr01.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101060700007",
+   "story": "현대모비스가 서울 SK를 상대로 98대 73으로 이겼대요. 1일 전적으로 공개된 경기 결과예요.",
    "sd": "2027-01-01",
    "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/2904/14514530421_7abde37150_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2d0f0970-413c-4f17-be83-5e29bab3ed03/thumb/?format=json",
-    "by": "Ken Lund",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/75683070@N00/14514530421"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnbPUKU3eKKwD5n90XazkNjFm-XN3tmwYPgnkKormmw358e7DJpBJqZMf6KEs"
+    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
+    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
+    "by": "Marianne O'Leary",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
+   }
   },
   "레알 마드리드 cf": {
    "why": "레알 마드리드가 맨유에서 16세 유망주 JJ 가브리엘을 영입했대요.",
@@ -20720,37 +20767,6 @@
     "lic": "CC BY 2.0",
     "src": "https://www.flickr.com/photos/29073441@N06/41912400615"
    }
-  },
-  "대동모빌리티": {
-   "why": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했대요.",
-   "topic": "대동 협력사 도산 위기",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "industrial machinery factory"
-   },
-   "img": "https://wimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.79809f14e9894bbc9ab0c825d2f6ed13_P1.png",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1226272",
-   "story": "회생절차에 들어간 대동의 협력사들이 연쇄 도산 위기에 처했어요. 대구시는 대동 협력업체들을 위해 500억 특별 보증 등 유동성 지원에 나섰어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/11/Industrial_machinery%2C_factory%2C_flywheels_-_50014872236.jpg",
-    "s": "https://api.openverse.org/v1/images/e91b2a7f-30e2-4099-82f1-656e817b5d02/thumb/?format=json",
-    "by": "Queensland State Archives",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=107587686"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQGTs4tbgLSK7NmNCu2CsZLk0QLlb2W1AnHzE8-5sHz0_4Ai-lLirlypa9aic"
   }
  },
  "recent": [
@@ -21309,34 +21325,6 @@
    ]
   },
   {
-   "kw": "오상욱",
-   "news": [
-    {
-     "t": "'오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GQ2DKYLEMY3DEYLBMEYDKYJWMY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJ9Qp0V5aElfnItw0pyRWc2lhSuXru8D511HkTRxqn62fHR-ljFZ7e58GDmlw"
-    },
-    {
-     "t": "하루카, 패딩 입은 남성 품에 안긴 영상 공개 … N번째 '♥ 오상욱 열애설'",
-     "u": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950180.html",
-     "s": "뉴데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvmJ4I9jnAvDkWc6R40JvG3PaQAPrtZ01z26mGNYcTW88fnxI8jT5215LG3Q8"
-    },
-    {
-     "t": "'오상욱 열애설' 하루카, 키 큰 남성 품에 안겼다",
-     "u": "https://www.newsis.com/view/NISX20261229_0003927312",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQvh-1Dlbj6DXUeXnthu5DJcQIl0FpySw5JbA19xEVlNwmZdzDMCcrFgTol10"
-    }
-   ],
-   "at": "2026-12-29 19:01",
-   "sec": "연예",
-   "sec2": [
-    "스포츠"
-   ]
-  },
-  {
    "kw": "국민건강보험공단",
    "news": [
     {
@@ -21362,34 +21350,6 @@
    "sec": "사회",
    "sec2": [
     "경제"
-   ]
-  },
-  {
-   "kw": "김민",
-   "news": [
-    {
-     "t": "‘동두천 자연인’ 배우 김민, 방송 출연료 1000만 원 전액 기부",
-     "u": "https://www.chosun.com/culture-life/culture_general/2026/12/29/EGZ4EWCGHRCFBDOPP6HYBJDSX4/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuvzd2fQb-EtihkbUiLm7nGIDckzvZiCBRt2dH-IwZfdwGt8w-PMV7wq4Ugow"
-    },
-    {
-     "t": "산불 끄더니 기부까지…배우 김민의 ’선행 릴레이’",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261229170413Bf8",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0lrk0UMONu-EtPDMTxZHMIM0m1LPetSMPRxSRvmpDtFx4BS3Cpb9YBlziqpQ"
-    },
-    {
-     "t": "배우 김민, 사랑의열매에 1천만원 기부",
-     "u": "https://www.yna.co.kr/view/AKR20261229143200005",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSRJZqLx7ckthpVXtmcjd977KQRBVfe35VWLqKhHK4j7NcALIb0lNYF2Hmdmhk"
-    }
-   ],
-   "at": "2026-12-29 19:01",
-   "sec": "연예",
-   "sec2": [
-    "생활"
    ]
   },
   {
@@ -27246,7 +27206,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs_cGCc4wNOLar9fJJdRP8anXsaPYZkcaA5XlwDScjos_le3TtZ7blXyFlbV0"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "사회",
    "sec2": []
   },
@@ -31718,7 +31678,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf_ffK1lfQOY280DnkU5F_fsxQIvsNsUdSZiVLc0RmVGf_AQMKPEwN63TCT5w"
     }
    ],
-   "at": "2027-01-01 18:46",
+   "at": "2027-01-01 19:29",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31744,7 +31704,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt0Qz1JadifwUrkCAooA-ZlQiYjwH0K-QUBTHi2BO-0kV2agH__M7illkGO5k"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "생활",
    "sec2": [
     "경제"
@@ -31772,7 +31732,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrH6DM2A410nc5sKO8LZ7VeTpf9Hh0sBPlrhfOJADwgzC7zZabebr508RjGc8"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -31826,7 +31786,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVzB6NbntSnqVHRjknPFIuGbULHhXSOvZd2KW62ucMqrlP0c5S6uPE9KJENjk"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31852,7 +31812,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRNTNqlbH7LpWkHchQ2uVe0UmxEKXZ1YazBn-ECpfzMS0D-ZePSBQ6kyjZCWc"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "스포츠",
    "sec2": []
   },
@@ -31878,7 +31838,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDYHVtaLua-f2ZzvFYQ0MnhaTjxXo7jQSbf1maDv6iNse1_9BU6lScvEehOk0"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "생활",
    "sec2": []
   },
@@ -31904,7 +31864,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_lFw0bQE4i-IrbM_XC3rDAurCZANBVcw0N9SZaH9i9zwnsZfD_XG37GgqaBI"
     }
    ],
-   "at": "2027-01-01 19:01",
+   "at": "2027-01-01 19:29",
    "sec": "경제",
    "sec2": []
   }
@@ -31912,7 +31872,7 @@
  "hits": {
   "doomsday": "어벤져 스 둠스 데이"
  },
- "updated": "2027-01-01 19:01",
+ "updated": "2027-01-01 19:29",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -31920,7 +31880,7 @@
  "items": [
   {
    "kw": "음악회",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "정미년, 1월 인천 문화나들이",
@@ -31941,7 +31901,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDYHVtaLua-f2ZzvFYQ0MnhaTjxXo7jQSbf1maDv6iNse1_9BU6lScvEehOk0"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "생활",
    "sec2": []
@@ -31969,8 +31929,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRNTNqlbH7LpWkHchQ2uVe0UmxEKXZ1YazBn-ECpfzMS0D-ZePSBQ6kyjZCWc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -31997,14 +31957,14 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQs_cGCc4wNOLar9fJJdRP8anXsaPYZkcaA5XlwDScjos_le3TtZ7blXyFlbV0"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "레알 마드리드 cf",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
@@ -32025,14 +31985,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVzB6NbntSnqVHRjknPFIuGbULHhXSOvZd2KW62ucMqrlP0c5S6uPE9KJENjk"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
   {
    "kw": "아버지",
-   "traffic": "500+",
+   "traffic": "1000+",
    "news": [
     {
      "t": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
@@ -32053,37 +32013,9 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_lFw0bQE4i-IrbM_XC3rDAurCZANBVcw0N9SZaH9i9zwnsZfD_XG37GgqaBI"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "장동혁",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"",
-     "u": "https://imnews.imbc.com/news/2027/politics/article/10004644_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBUhlNYe4YlZrJR3jvGu6VVMFJ8OgPuMj85ZPZFgG4-BT7epmgPe92t9My8Hg"
-    },
-    {
-     "t": "원희룡 \"대통령 둘 탄핵한 국힘, 이젠 당대표도 탄핵하려해\"",
-     "u": "https://www.imaeil.com/page/view/2027010117254901384",
-     "s": "매일신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRctfcLGy4tlu73-lTpM5AaUuNBBgaqw0kCpcMhiXqQGa-s-zqBPWGvgG4b10"
-    },
-    {
-     "t": "장동혁, 새해 첫날 “임기 반드시 채우겠다”…비대위론 일축",
-     "u": "https://www.khan.co.kr/article/202701011531001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIo6GVse-tD3szfelqsBYayqO70u47ymWQ2zhOyJmkf2cdiy-2X_iLv_d7Aqc"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -32109,8 +32041,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQt0Qz1JadifwUrkCAooA-ZlQiYjwH0K-QUBTHi2BO-0kV2agH__M7illkGO5k"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "up",
+   "d": 1,
    "sec": "생활",
    "sec2": [
     "경제"
@@ -32139,12 +32071,68 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRrH6DM2A410nc5sKO8LZ7VeTpf9Hh0sBPlrhfOJADwgzC7zZabebr508RjGc8"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "up",
+   "d": 1,
    "sec": "경제",
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "울산 현대모비스 대 서울 sk",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "[프로농구 울산전적] 현대모비스 98-73 SK",
+     "u": "https://www.yna.co.kr/view/AKR20270101060700007",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
+    },
+    {
+     "t": "'정교유착' 한학자·특검, 2심 징역 2년4개월 쌍방 상고…대법 간다(종합)",
+     "u": "https://www.newsis.com/view/NISX20261231_0003931747",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJdT9YZiTig6IjU6Gf-cZnqpjMjCjVqdhioWq4RJP7CjKEoGwN05NY7pJvsww"
+    },
+    {
+     "t": "통일교 한학자 '정교유착' 사건 대법으로…특검, 항소심 법리 오해 주장",
+     "u": "https://www.news1.kr/society/court-prosecution/6404310",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf_ffK1lfQOY280DnkU5F_fsxQIvsNsUdSZiVLc0RmVGf_AQMKPEwN63TCT5w"
+    }
+   ],
+   "mark": "up",
+   "d": 2,
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "장동혁",
+   "traffic": "",
+   "news": [
+    {
+     "t": "장동혁 \"한동훈 반드시 재징계‥오세훈, 뭘 통합하자는 거냐\"",
+     "u": "https://imnews.imbc.com/news/2027/politics/article/10004644_36911.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBUhlNYe4YlZrJR3jvGu6VVMFJ8OgPuMj85ZPZFgG4-BT7epmgPe92t9My8Hg"
+    },
+    {
+     "t": "원희룡 \"대통령 둘 탄핵한 국힘, 이젠 당대표도 탄핵하려해\"",
+     "u": "https://www.imaeil.com/page/view/2027010117254901384",
+     "s": "매일신문",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRctfcLGy4tlu73-lTpM5AaUuNBBgaqw0kCpcMhiXqQGa-s-zqBPWGvgG4b10"
+    },
+    {
+     "t": "장동혁, 새해 첫날 “임기 반드시 채우겠다”…비대위론 일축",
+     "u": "https://www.khan.co.kr/article/202701011531001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIo6GVse-tD3szfelqsBYayqO70u47ymWQ2zhOyJmkf2cdiy-2X_iLv_d7Aqc"
+    }
+   ],
+   "mark": "down",
+   "d": -3,
+   "sec": "정치",
+   "sec2": []
   },
   {
    "kw": "엘니뇨",
@@ -32175,34 +32163,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "울산 현대모비스 대 서울 sk",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[프로농구 울산전적] 현대모비스 98-73 SK",
-     "u": "https://www.yna.co.kr/view/AKR20270101060700007",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPMu1dwobQnXbqADe01tG3o44tuj6H5nvpjgnsleMQ93mt-I5-_BSoClKGX3g"
-    },
-    {
-     "t": "'정교유착' 한학자·특검, 2심 징역 2년4개월 쌍방 상고…대법 간다(종합)",
-     "u": "https://www.newsis.com/view/NISX20261231_0003931747",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJdT9YZiTig6IjU6Gf-cZnqpjMjCjVqdhioWq4RJP7CjKEoGwN05NY7pJvsww"
-    },
-    {
-     "t": "통일교 한학자 '정교유착' 사건 대법으로…특검, 항소심 법리 오해 주장",
-     "u": "https://www.news1.kr/society/court-prosecution/6404310",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf_ffK1lfQOY280DnkU5F_fsxQIvsNsUdSZiVLc0RmVGf_AQMKPEwN63TCT5w"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "스포츠",
-   "sec2": []
   }
  ]
 }
