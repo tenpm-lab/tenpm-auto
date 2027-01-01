@@ -237,7 +237,7 @@
   {
    "kw": "배준호",
    "first": "01:46",
-   "last": "06:31",
+   "last": "06:46",
    "best": 1,
    "news": [
     {
@@ -265,7 +265,7 @@
   {
    "kw": "엄지성",
    "first": "02:16",
-   "last": "06:31",
+   "last": "06:46",
    "best": 1,
    "news": [
     {
@@ -293,7 +293,7 @@
   {
    "kw": "종합병원",
    "first": "02:16",
-   "last": "06:31",
+   "last": "06:46",
    "best": 2,
    "news": [
     {
@@ -321,7 +321,7 @@
   {
    "kw": "롯데하이마트",
    "first": "02:16",
-   "last": "06:31",
+   "last": "06:46",
    "best": 2,
    "news": [
     {
@@ -349,7 +349,7 @@
   {
    "kw": "알나스르 대 알힐랄",
    "first": "02:16",
-   "last": "06:31",
+   "last": "06:46",
    "best": 4,
    "news": [
     {
@@ -433,7 +433,7 @@
   {
    "kw": "서울역",
    "first": "04:46",
-   "last": "06:31",
+   "last": "06:46",
    "best": 1,
    "news": [
     {
@@ -461,7 +461,7 @@
   {
    "kw": "리즈 유나이티드 대 에버턴",
    "first": "05:31",
-   "last": "06:31",
+   "last": "06:46",
    "best": 1,
    "news": [
     {
@@ -489,7 +489,7 @@
   {
    "kw": "중앙일보",
    "first": "06:31",
-   "last": "06:31",
+   "last": "06:46",
    "best": 1,
    "news": [
     {
@@ -515,6 +515,34 @@
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "버닝썬",
+   "first": "06:46",
+   "last": "06:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
+    },
+    {
+     "t": "한서희 \"필로폰 투약 가장 후회…엄마는 알고 있었다더라\" 울컥",
+     "u": "https://www.news1.kr/society/general-society/6403359",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR-lH1as0ClXpnOCx_Q-SCh0_7NhgObP53QXBATJv57AtO8FgmHsL1ofXO2Wc"
+    },
+    {
+     "t": "마약이 이미 일상?…'하이 코리아' 특별 상영회",
+     "u": "https://www.etnews.com/20261231000013",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
@@ -17908,37 +17936,6 @@
    "imgs": "programs.sbs.co.kr",
    "imgu": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870"
   },
-  "중앙일보": {
-   "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
-   "topic": "중앙일보 혁신도시 산학연 보도",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "newspaper office building"
-   },
-   "img": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
-   "story": "중앙일보에서 혁신도시 산학연 협력이 8년간 연구용역 82억뿐이라며 헛바퀴 돌고 있다고 보도했어요. 강원혁신도시 입주기업 10곳 중 9곳은 5인 미만 영세기업인 것으로 나타났대요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
-    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
-    "by": "born1945",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
-  },
   "엄지성": {
    "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
    "topic": "엄지성 시즌 5호 도움",
@@ -17997,63 +17994,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4iIfQJj3LMg4XTb_ZOj5kgCXGu__OLRzRFb1Z3pNSjDK55XOaWLW52WB6P4"
   },
-  "서울역": {
-   "why": "서울역으로 진입하던 KTX가 선로 무단진입자와 접촉해 정차했대요.",
-   "topic": "서울역 KTX 무단진입자 충돌",
+  "버닝썬": {
+   "why": "아내가 만삭인데도 매주 유흥업소를 다녔다는 추가 폭로가 나왔대요.",
+   "topic": "승리 유흥업소 출입 추가 폭로",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "railway station platform"
+    "q": "nightclub party crowd"
    },
-   "img": "https://img.khan.co.kr/news/2027/01/01/news-p.v1.20260927.d69814b323b4478bb143cfb6f86c6cc7_P1.jpeg",
-   "imgs": "경향신문",
-   "imgu": "https://www.khan.co.kr/article/202701012316001",
-   "story": "새해 첫날 서울역으로 진입하던 KTX가 선로에 무단으로 들어온 20대 남성과 충돌해 정차했어요. 이 사고로 20대 남성이 다쳐 병원으로 이송됐고 승객 800명이 열차 안에서 대기했어요.",
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123110593753150_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+   "story": "넷플릭스 다큐멘터리 '하이 코리아'가 공개되면서 버닝썬 게이트와 마약 문제가 다시 조명되었어요. 승리가 아내의 출산을 앞두고 주 3회 유흥업소를 다녔다는 추가 폭로가 나왔대요. 과거 6억 원 규모의 팔라완 파티와 함께 승리의 행적이 다시 화제가 되고 있어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_station_platforms_-_Rahim_Yar_Khan_railway_station.jpg",
-    "s": "https://api.openverse.org/v1/images/7dcca69a-5640-4323-909b-4c46f7bb7f72/thumb/?format=json",
-    "by": "Safeer Ahmad",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=43854865"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
-  },
-  "리즈 유나이티드 대 에버턴": {
-   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
-   "topic": "리즈 에버턴 경기 예측",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english premier league match"
-   },
-   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
-   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
-    "by": "wonker",
+    "u": "https://live.staticflickr.com/5190/5594387099_634db38a36_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cb95e042-6c22-4fdc-b8b3-8a6798b5fb75/thumb/?format=json",
+    "by": "abulhussain",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
-   }
+    "src": "https://www.flickr.com/photos/7678586@N06/5594387099"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
   },
   "알나스르 대 알힐랄": {
    "why": "사우디 프로 리그 알나스르와 알힐랄의 축구 경기 예측이 나왔대요.",
@@ -18083,6 +18051,66 @@
     "src": "https://www.flickr.com/photos/11704829@N00/7794221892"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT65iu5CsU2nk4YTNOZ1dv86WrCuVpZ_JxLcX4KHkvWwVh84Jk4lLSDpWBOW2o"
+  },
+  "중앙일보": {
+   "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
+   "topic": "중앙일보 혁신도시 산학연 보도",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "newspaper office building"
+   },
+   "img": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+   "story": "중앙일보에서 혁신도시 산학연 협력이 8년간 연구용역 82억뿐이라며 헛바퀴 돌고 있다고 보도했어요. 강원혁신도시 입주기업 10곳 중 9곳은 5인 미만 영세기업인 것으로 나타났대요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
+    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
+    "by": "born1945",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+  },
+  "서울역": {
+   "why": "서울역으로 진입하던 KTX가 선로 무단진입자와 접촉해 정차했대요.",
+   "topic": "서울역 KTX 무단진입자 충돌",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "railway station platform"
+   },
+   "img": "https://img.khan.co.kr/news/2027/01/01/news-p.v1.20260927.d69814b323b4478bb143cfb6f86c6cc7_P1.jpeg",
+   "imgs": "경향신문",
+   "imgu": "https://www.khan.co.kr/article/202701012316001",
+   "story": "새해 첫날 서울역으로 진입하던 KTX가 선로에 무단으로 들어온 20대 남성과 충돌해 정차했어요. 이 사고로 20대 남성이 다쳐 병원으로 이송됐고 승객 800명이 열차 안에서 대기했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/80/Railway_station_platforms_-_Rahim_Yar_Khan_railway_station.jpg",
+    "s": "https://api.openverse.org/v1/images/7dcca69a-5640-4323-909b-4c46f7bb7f72/thumb/?format=json",
+    "by": "Safeer Ahmad",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=43854865"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
   },
   "배준호": {
    "why": "성탄절 연휴 축구 파티에서 배준호, 백승호, 엄지성이 영국 박싱데이에 출격한대요.",
@@ -18141,6 +18169,35 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
+  },
+  "리즈 유나이티드 대 에버턴": {
+   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
+   "topic": "리즈 에버턴 경기 예측",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league match"
+   },
+   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
+   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
+    "by": "wonker",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
+   }
   }
  },
  "recent": [
@@ -18835,58 +18892,6 @@
    ]
   },
   {
-   "kw": "토트넘 대 브라이턴",
-   "news": [
-    {
-     "t": "\"더 뛰고 더 슈팅하고 더 드리블하라!\" '1022억 토트넘 공격수' 명단 제외→데제르비의 공개 질책 \"진실은 누가 봐도 충분치않다는 것\"",
-     "u": "https://www.chosun.com/sports/world-football/2026/12/29/G5RWKNJWMI4DENBRGRTDKYZZHA/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi8eRPIxY22H-6PKbyW_68UgycHSh89H_tf3QV5Znj3gsYmIZsE1jnlGXBLSw"
-    },
-    {
-     "t": "\"충격\" 토트넘 파격 결단, '8000만 파운드' 리버풀 핵심 코디 각포 영입 정조준…\"미래지켜봐야 한다\"",
-     "u": "https://www.sportschosun.com/football/2026-12-28/202612280100163740012267",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfq-c5Q9j6ETtfzMuu6oK2ueeRLPO5moK3l17HumwqJm19xdidTR_jp5Vxktc"
-    },
-    {
-     "t": "무려 1020억 쏟아부었는데 고작 '1골'…마르무시 공개적으로 비판한 데 제르비 \"지금 모습으로는 충분치 않다\"",
-     "u": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%86%E1%85%AE%E1%84%85%E1%85%A7-1020%E1%84%8B%E1%85%A5%E1%86%A8-%E1%84%8A%E1%85%A9%E1%86%AE%E1%84%8B%E1%85%A1%E1%84%87%E1%85%AE%E1%84%8B%E1%85%A5%E1%86%BB%E1%84%82%E1%85%B3%E1%86%AB%E1%84%83%E1%85%A6-%E1%84%80%E1%85%A9%E1%84%8C%E1%85%A1%E1%86%A8-1%E1%84%80%E1%85%A9%E1%86%AF--%E1%84%86%E1%85%A1%E1%84%85%E1%85%B3%E1%84%86%E1%85%AE%E1%84%89%E1%85%B5-%E1%84%80%E1%85%A9%E1%86%BC%E1%84%80%E1%85%A2%E1%84%8C%E1%85%A5%E1%86%A8%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9-%E1%84%87%E1%85%B5%E1%84%91%E1%85%A1%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%A6-%E1%84%8C%E1%85%A6%E1%84%85%E1%85%B3%E1%84%87%E1%85%B5-%E1%84%8C%E1%85%B5%E1%84%80%E1%85%B3%E1%86%B7-%E1%84%86%E1%85%A9%E1%84%89%E1%85%B3%E1%86%B8%E1%84%8B%E1%85%B3%E1%84%85%E1%85%A9%E1%84%82%E1%85%B3%E1%86%AB-%E1%84%8E%E1%85%AE%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%8E%E1%85%B5-%E1%84%8B%E1%85%A1%E1%86%AD%E1%84%83%E1%85%A1/blt3535a79992528d21",
-     "s": "Goal.com",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpxWx3XTUzYunt2ymoUKOgGUsi1UX-wMAsNO1ZzQIQZs3a-EHdjvPxLbFfdVY"
-    }
-   ],
-   "at": "2026-12-30 06:31",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "임현주",
-   "news": [
-    {
-     "t": "'얌체 퇴사 논란' 임현주, MBC 결별 후 첫 '방송' 복귀…손내민 모교",
-     "u": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GVQWINBWGI3WGYZVMFSWEZBWMI/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqe9O0kB0zFDELE6Um22SYtz-LFfQ1WlavG4QQHbYqMUehE4ZpNOkzfYYnHPE"
-    },
-    {
-     "t": "MBC 떠난 임현주 아나운서, 퇴사 한 달 만에 모교 서울대서 ‘첫 고정’ 꿰찼다",
-     "u": "https://www.sportsseoul.com/news/read/1659214",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7J08glT0RKNfrs8-YCmbRX4jNlz_h1w2uXFVBs5evPHefQSHPeDjNHnAk-TE"
-    },
-    {
-     "t": "창업 선언하더니? 임현주, 첫 '고정 MC' 로 복귀..'축하' 봇물 [핫피플]",
-     "u": "https://www.osen.co.kr/article/G1112929188",
-     "s": "OSEN",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDCviRzmIsaLudOGRZ1wefHnLwFN0PR3LE-NrV-U6iuJsGx5v_6W61jSdHa3I"
-    }
-   ],
-   "at": "2026-12-30 06:31",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "mbc 방송연예대상",
    "news": [
     {
@@ -19228,7 +19233,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -19598,7 +19603,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwonlr7LF1MBImuVwyicT2wFQXOzIo4BEborwG-UhhaIWlPFousKRz6j8Ov8g"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -23720,7 +23725,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx0YboJvl2ZOG9BS1dCWt9kuzOusnQ_vRMERKlLUlkIaxuG_QSD5tJQOa7J1s"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28569,7 +28574,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtftuoSTrAE913PD1asSvgtxknIgJeJCoWuwtZTGf3DlwOuNMYBc2unj6XK-4"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28595,7 +28600,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKnZxTeYhs6P7_SY9WHhDtwoxaKeorcsIxyjMxsnWpt-AFSAuBbpSocj9Hi9Y"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28673,7 +28678,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "사회",
    "sec2": []
   },
@@ -28699,7 +28704,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeVLicHAglaokZKsRNq3hFrsOC8uNX_Gjg0SUmx4oOcTAJ8OFUvfqcod_eJsA"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28725,23 +28730,77 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
     }
    ],
-   "at": "2027-01-02 06:31",
+   "at": "2027-01-02 06:46",
    "sec": "경제",
    "sec2": [
     "사회"
    ]
+  },
+  {
+   "kw": "버닝썬",
+   "news": [
+    {
+     "t": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
+    },
+    {
+     "t": "한서희 \"필로폰 투약 가장 후회…엄마는 알고 있었다더라\" 울컥",
+     "u": "https://www.news1.kr/society/general-society/6403359",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR-lH1as0ClXpnOCx_Q-SCh0_7NhgObP53QXBATJv57AtO8FgmHsL1ofXO2Wc"
+    },
+    {
+     "t": "마약이 이미 일상?…'하이 코리아' 특별 상영회",
+     "u": "https://www.etnews.com/20261231000013",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
+    }
+   ],
+   "at": "2027-01-02 06:46",
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-02 06:31",
+ "updated": "2027-01-02 06:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "버닝썬",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
+     "u": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
+    },
+    {
+     "t": "한서희 \"필로폰 투약 가장 후회…엄마는 알고 있었다더라\" 울컥",
+     "u": "https://www.news1.kr/society/general-society/6403359",
+     "s": "뉴스1",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR-lH1as0ClXpnOCx_Q-SCh0_7NhgObP53QXBATJv57AtO8FgmHsL1ofXO2Wc"
+    },
+    {
+     "t": "마약이 이미 일상?…'하이 코리아' 특별 상영회",
+     "u": "https://www.etnews.com/20261231000013",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
    "kw": "중앙일보",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
@@ -28762,8 +28821,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28771,7 +28830,7 @@
   },
   {
    "kw": "리즈 유나이티드 대 에버턴",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "프리미어리그: 크리스 서튼, 데이비드 모예스 지지하지만 리즈 유나이티드 1-0 에버튼 예상",
@@ -28939,7 +28998,7 @@
   },
   {
    "kw": "배준호",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "초대박! 韓 축구 이끌 '미래' 배준호, 스토크 떠나 마침내 유럽 빅 클럽 입성하나…\"리옹이 영입 경쟁 선두\"",
@@ -28989,36 +29048,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "임세령",
-   "traffic": "",
-   "news": [
-    {
-     "t": "이정재·임세령, 공개 열애 12주년…지인들과 새해 맞이",
-     "u": "https://www.donga.com/news/Culture/article/all/20270101/135303848/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKP5fjp23OHOqhzeW_uBg5UjllbWLn45qwPvvCpt7eC0M69kTAGdOPu0t1F3s"
-    },
-    {
-     "t": "공개 열애 12주년…이정재·임세령, 장동건·고소영 부부와 '포착'",
-     "u": "https://www.hankyung.com/article/2027010154277",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREh-gxyAC-MqYXSbwTg29nrruECSpAIRoXlhqTz_0RTQj9zdhi9Q1fDZcoCg4"
-    },
-    {
-     "t": "고소영♥장동건→GD·대성→이정재♥임세령 '황금 인맥' 또 뭉쳤다!",
-     "u": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MRSWMZTEMVTDKYZTGY4DOZJWMU/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8_IBalMMUemR1YD3wNQt73NT5auuYbtMnCvOU9ACCXGWxRgSPFyGmh_eCpFY"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "연예"
+   "sec": "스포츠"
   }
  ]
 }
