@@ -237,7 +237,7 @@
   {
    "kw": "배준호",
    "first": "01:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -265,7 +265,7 @@
   {
    "kw": "엄지성",
    "first": "02:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -293,7 +293,7 @@
   {
    "kw": "종합병원",
    "first": "02:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 2,
    "news": [
     {
@@ -321,7 +321,7 @@
   {
    "kw": "롯데하이마트",
    "first": "02:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 2,
    "news": [
     {
@@ -349,7 +349,7 @@
   {
    "kw": "알나스르 대 알힐랄",
    "first": "02:16",
-   "last": "06:16",
+   "last": "06:31",
    "best": 4,
    "news": [
     {
@@ -365,10 +365,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyW3BDTqDllvE5fnqHuz74yJZE1iDvkYfZu_7ygA4QyiMwszp0BD0gZxqBXBk"
     },
     {
-     "t": "알 나스르, 리야드 더비 지각 도착…징계 위기와 부상 악재",
-     "u": "https://dosyahaber.com/post/ko-d59ccec5-17537384635114",
-     "s": "Dosya Haber",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl4Mc-sbWHGKaNawX1r5BxZTQiO7HOFjiG6v-UjFk845NuSU7wU_OxQfhKuRs"
+     "t": "알 나스르 vs 알 힐랄 사우디 FC 경기 예측: 선두 자리를 향한 경쟁이 더욱 치열해집니다.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-al-nassr-vs-al-hilal-saudi-fc-cuoc-dua-ngoi-dau-nong-len",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKnZxTeYhs6P7_SY9WHhDtwoxaKeorcsIxyjMxsnWpt-AFSAuBbpSocj9Hi9Y"
     }
    ],
    "sec": "스포츠",
@@ -433,7 +433,7 @@
   {
    "kw": "서울역",
    "first": "04:46",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -461,7 +461,7 @@
   {
    "kw": "리즈 유나이티드 대 에버턴",
    "first": "05:31",
-   "last": "06:16",
+   "last": "06:31",
    "best": 1,
    "news": [
     {
@@ -485,6 +485,36 @@
    ],
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "중앙일보",
+   "first": "06:31",
+   "last": "06:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "[단독] 연구용역 8년간 82억뿐…혁신도시 산학연 협력 ‘헛바퀴’",
+     "u": "https://www.koreadaily.com/article/20261230120128983",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUA3V6qaWJuFrtW_hG3MDqh_g1dNx7WGlhFjfpVNo1Aa_rx5QEs5k9SGpi204"
+    },
+    {
+     "t": "덩치만 커진 강원혁신도시, 입주기업 10곳 중 9곳 ‘5인 미만 영세기업’⋯이제는 ‘파이’ 키워야",
+     "u": "https://www.kwnews.co.kr/article/20261228500604",
+     "s": "강원일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "why": {
@@ -17878,6 +17908,66 @@
    "imgs": "programs.sbs.co.kr",
    "imgu": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870"
   },
+  "중앙일보": {
+   "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
+   "topic": "중앙일보 혁신도시 산학연 보도",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "newspaper office building"
+   },
+   "img": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+   "story": "중앙일보에서 혁신도시 산학연 협력이 8년간 연구용역 82억뿐이라며 헛바퀴 돌고 있다고 보도했어요. 강원혁신도시 입주기업 10곳 중 9곳은 5인 미만 영세기업인 것으로 나타났대요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
+    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
+    "by": "born1945",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+  },
+  "엄지성": {
+   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
+   "topic": "엄지성 시즌 5호 도움",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "association football player"
+   },
+   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
+   "story": "스완지시티의 엄지성 선수가 올해 마지막 경기에서 1골 1도움을 기록하며 맹활약했어요. 환상적인 감아차기로 리그 8호골을 터뜨리며 팀의 승리를 이끌었어요. 스완지 감독은 엄지성을 월드클래스처럼 뛰고 있다고 극찬하며 팀을 떠나지 않을 것이라고 강조했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
+  },
   "종합병원": {
    "why": "새해부터 제주 첫 상급종합병원 이용이 어떻게 달라지는지 관심이 쏠렸대요.",
    "topic": "제주 첫 상급종합병원 지정",
@@ -17906,93 +17996,6 @@
     "src": "https://www.flickr.com/photos/45972156@N04/5936305758"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4iIfQJj3LMg4XTb_ZOj5kgCXGu__OLRzRFb1Z3pNSjDK55XOaWLW52WB6P4"
-  },
-  "롯데하이마트": {
-   "why": "온라인쇼핑몰 납품업체의 거래 관행 개선 체감도가 후퇴했다고 밝혔대요.",
-   "topic": "롯데하이마트 납품업체 체감 관행",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "shopping mall interior"
-   },
-   "img": "https://img1.yna.co.kr/photo/cms/2019/12/05/98/PCM20191205000198990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231033300002",
-   "story": "롯데하이마트가 새해를 맞아 가전 할인 행사를 진행한다고 밝혔어요. 삼성전자 폴더블폰인 갤럭시Z폴드8을 할인된 가격에 선보인대요. 다이슨과 밥솥 등 다양한 제품의 구독 서비스도 함께 진행돼요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Mines_Shopping_Mall_interior_%28230403%29_02.jpg",
-    "s": "https://api.openverse.org/v1/images/1b8172a4-c740-4c0d-804a-3287292dce47/thumb/?format=json",
-    "by": "*angys*",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
-  },
-  "리즈 유나이티드 대 에버턴": {
-   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
-   "topic": "리즈 에버턴 경기 예측",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english premier league match"
-   },
-   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
-   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
-    "by": "wonker",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
-   }
-  },
-  "배준호": {
-   "why": "성탄절 연휴 축구 파티에서 배준호, 백승호, 엄지성이 영국 박싱데이에 출격한대요.",
-   "topic": "배준호 영국 박싱데이 출격",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english football match"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266934.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
-   "story": "프랑스 명문 올랭피크 리옹이 스토크 시티의 배준호 영입을 재추진해요. 배준호는 시즌 첫 골을 터뜨리며 활약 중이며, 계약 만료를 앞두고 겨울 이적시장에서 이적할 가능성이 높아지고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8089/8431412909_4b33f643aa_b.jpg",
-    "s": "https://api.openverse.org/v1/images/397a08ca-f997-48d5-b267-1146b3a65e60/thumb/?format=json",
-    "by": "wonker",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94056408@N00/8431412909"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLh5bK8u8X965DbgyXAx5MbiYNeFwl6rZfoV02UGw4QPAXRAvA5LA_gTKo8fA"
   },
   "서울역": {
    "why": "서울역으로 진입하던 KTX가 선로 무단진입자와 접촉해 정차했대요.",
@@ -18023,6 +18026,35 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
   },
+  "리즈 유나이티드 대 에버턴": {
+   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
+   "topic": "리즈 에버턴 경기 예측",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league match"
+   },
+   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
+   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
+    "by": "wonker",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
+   }
+  },
   "알나스르 대 알힐랄": {
    "why": "사우디 프로 리그 알나스르와 알힐랄의 축구 경기 예측이 나왔대요.",
    "topic": "알나스르 대 알힐랄 더비",
@@ -18052,9 +18084,9 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT65iu5CsU2nk4YTNOZ1dv86WrCuVpZ_JxLcX4KHkvWwVh84Jk4lLSDpWBOW2o"
   },
-  "엄지성": {
-   "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
-   "topic": "엄지성 시즌 5호 도움",
+  "배준호": {
+   "why": "성탄절 연휴 축구 파티에서 배준호, 백승호, 엄지성이 영국 박싱데이에 출격한대요.",
+   "topic": "배준호 영국 박싱데이 출격",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18063,23 +18095,52 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "association football player"
+    "q": "english football match"
    },
-   "img": "https://cdn.jemin.com/news/thumbnail/202612/855368_443332_243_v150.jpg",
-   "imgs": "제민일보",
-   "imgu": "https://www.jemin.com/news/articleView.html?idxno=855368",
-   "story": "스완지시티의 엄지성 선수가 올해 마지막 경기에서 1골 1도움을 기록하며 맹활약했어요. 환상적인 감아차기로 리그 8호골을 터뜨리며 팀의 승리를 이끌었어요. 스완지 감독은 엄지성을 월드클래스처럼 뛰고 있다고 극찬하며 팀을 떠나지 않을 것이라고 강조했어요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266934.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1",
+   "story": "프랑스 명문 올랭피크 리옹이 스토크 시티의 배준호 영입을 재추진해요. 배준호는 시즌 첫 골을 터뜨리며 활약 중이며, 계약 만료를 앞두고 겨울 이적시장에서 이적할 가능성이 높아지고 있어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/6018/6206026676_2a12c44c92_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2d3f45c3-887e-4d4e-8b06-d7dbb769ef1d/thumb/?format=json",
-    "by": "USAG-Humphreys",
+    "u": "https://live.staticflickr.com/8089/8431412909_4b33f643aa_b.jpg",
+    "s": "https://api.openverse.org/v1/images/397a08ca-f997-48d5-b267-1146b3a65e60/thumb/?format=json",
+    "by": "wonker",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
+    "src": "https://www.flickr.com/photos/94056408@N00/8431412909"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLh5bK8u8X965DbgyXAx5MbiYNeFwl6rZfoV02UGw4QPAXRAvA5LA_gTKo8fA"
+  },
+  "롯데하이마트": {
+   "why": "온라인쇼핑몰 납품업체의 거래 관행 개선 체감도가 후퇴했다고 밝혔대요.",
+   "topic": "롯데하이마트 납품업체 체감 관행",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "shopping mall interior"
+   },
+   "img": "https://img1.yna.co.kr/photo/cms/2019/12/05/98/PCM20191205000198990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231033300002",
+   "story": "롯데하이마트가 새해를 맞아 가전 할인 행사를 진행한다고 밝혔어요. 삼성전자 폴더블폰인 갤럭시Z폴드8을 할인된 가격에 선보인대요. 다이슨과 밥솥 등 다양한 제품의 구독 서비스도 함께 진행돼요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Mines_Shopping_Mall_interior_%28230403%29_02.jpg",
+    "s": "https://api.openverse.org/v1/images/1b8172a4-c740-4c0d-804a-3287292dce47/thumb/?format=json",
+    "by": "*angys*",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
   }
  },
  "recent": [
@@ -18774,60 +18835,6 @@
    ]
   },
   {
-   "kw": "종합 부동산 세",
-   "news": [
-    {
-     "t": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
-     "u": "https://www.hankyung.com/article/202612086790i",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLFKeHt7yt-xEdTeUsoovn9U_bYp8kPA_f8xnHDQwrcgUG_oG0p_WA7iD1ifw"
-    },
-    {
-     "t": "[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340423",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2M_89HPCriUo6N4E8PgG5q0bo0629ndWgK_SreOgjLLymWL-5CCkjfb167lQ"
-    },
-    {
-     "t": "“집값만 쳐다보다 또 1년 지났는데”…새해엔 내 집 마련 기회 올까",
-     "u": "https://www.mk.co.kr/news/realestate/12245167",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKEEBaToN504UDU0CR5ZYDX2zEbxQT8uRmvQiWUfDf1lEvZ7lHtYLTrXSRnHg"
-    }
-   ],
-   "at": "2026-12-30 06:16",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "설현",
-   "news": [
-    {
-     "t": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5Ykbwkf_VIfmjwiPiDIOuccNGp7Np4b1jrkfSRBR7sq6aIzU9YJtSp3OO_Qc"
-    },
-    {
-     "t": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
-     "u": "https://www.jemin.com/news/articleView.html?idxno=856149",
-     "s": "제민일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRP0wwlk_I-GJYC6Cixr2yz8Cb23uafstpOUyqxGawiPNiPc8nGkx4pnYpMcA"
-    },
-    {
-     "t": "'AOA 출신' 설현, '천천히 강렬하게' 가수로도 다시 터졌다…이름 바꾸고 음원 차트 42계단 급등 [핫피플]",
-     "u": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HBSDKMBWGMZGCNDCMZSWGZDGMM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQALXMJ1n9eQ-xmeYTJ8ssXWFNHVo3109DfM8iMqAlnUcpkbN_AKnTU1g2GYGo"
-    }
-   ],
-   "at": "2026-12-30 06:16",
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "토트넘 대 브라이턴",
    "news": [
     {
@@ -19221,7 +19228,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -19591,7 +19598,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwonlr7LF1MBImuVwyicT2wFQXOzIo4BEborwG-UhhaIWlPFousKRz6j8Ov8g"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -23713,7 +23720,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx0YboJvl2ZOG9BS1dCWt9kuzOusnQ_vRMERKlLUlkIaxuG_QSD5tJQOa7J1s"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28562,7 +28569,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtftuoSTrAE913PD1asSvgtxknIgJeJCoWuwtZTGf3DlwOuNMYBc2unj6XK-4"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28582,13 +28589,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyW3BDTqDllvE5fnqHuz74yJZE1iDvkYfZu_7ygA4QyiMwszp0BD0gZxqBXBk"
     },
     {
-     "t": "알 나스르, 리야드 더비 지각 도착…징계 위기와 부상 악재",
-     "u": "https://dosyahaber.com/post/ko-d59ccec5-17537384635114",
-     "s": "Dosya Haber",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl4Mc-sbWHGKaNawX1r5BxZTQiO7HOFjiG6v-UjFk845NuSU7wU_OxQfhKuRs"
+     "t": "알 나스르 vs 알 힐랄 사우디 FC 경기 예측: 선두 자리를 향한 경쟁이 더욱 치열해집니다.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-al-nassr-vs-al-hilal-saudi-fc-cuoc-dua-ngoi-dau-nong-len",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKnZxTeYhs6P7_SY9WHhDtwoxaKeorcsIxyjMxsnWpt-AFSAuBbpSocj9Hi9Y"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28666,7 +28673,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28692,18 +28699,76 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeVLicHAglaokZKsRNq3hFrsOC8uNX_Gjg0SUmx4oOcTAJ8OFUvfqcod_eJsA"
     }
    ],
-   "at": "2027-01-02 06:16",
+   "at": "2027-01-02 06:31",
    "sec": "스포츠",
    "sec2": []
+  },
+  {
+   "kw": "중앙일보",
+   "news": [
+    {
+     "t": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "[단독] 연구용역 8년간 82억뿐…혁신도시 산학연 협력 ‘헛바퀴’",
+     "u": "https://www.koreadaily.com/article/20261230120128983",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUA3V6qaWJuFrtW_hG3MDqh_g1dNx7WGlhFjfpVNo1Aa_rx5QEs5k9SGpi204"
+    },
+    {
+     "t": "덩치만 커진 강원혁신도시, 입주기업 10곳 중 9곳 ‘5인 미만 영세기업’⋯이제는 ‘파이’ 키워야",
+     "u": "https://www.kwnews.co.kr/article/20261228500604",
+     "s": "강원일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
+    }
+   ],
+   "at": "2027-01-02 06:31",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
   }
  ],
  "hits": {},
- "updated": "2027-01-02 06:16",
+ "updated": "2027-01-02 06:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "중앙일보",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
+     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+    },
+    {
+     "t": "[단독] 연구용역 8년간 82억뿐…혁신도시 산학연 협력 ‘헛바퀴’",
+     "u": "https://www.koreadaily.com/article/20261230120128983",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUA3V6qaWJuFrtW_hG3MDqh_g1dNx7WGlhFjfpVNo1Aa_rx5QEs5k9SGpi204"
+    },
+    {
+     "t": "덩치만 커진 강원혁신도시, 입주기업 10곳 중 9곳 ‘5인 미만 영세기업’⋯이제는 ‘파이’ 키워야",
+     "u": "https://www.kwnews.co.kr/article/20261228500604",
+     "s": "강원일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "리즈 유나이티드 대 에버턴",
    "traffic": "1000+",
@@ -28727,8 +28792,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeVLicHAglaokZKsRNq3hFrsOC8uNX_Gjg0SUmx4oOcTAJ8OFUvfqcod_eJsA"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28755,8 +28820,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28783,8 +28848,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28811,8 +28876,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtftuoSTrAE913PD1asSvgtxknIgJeJCoWuwtZTGf3DlwOuNMYBc2unj6XK-4"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -28839,8 +28904,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx0YboJvl2ZOG9BS1dCWt9kuzOusnQ_vRMERKlLUlkIaxuG_QSD5tJQOa7J1s"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
@@ -28861,14 +28926,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyW3BDTqDllvE5fnqHuz74yJZE1iDvkYfZu_7ygA4QyiMwszp0BD0gZxqBXBk"
     },
     {
-     "t": "알 나스르, 리야드 더비 지각 도착…징계 위기와 부상 악재",
-     "u": "https://dosyahaber.com/post/ko-d59ccec5-17537384635114",
-     "s": "Dosya Haber",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTl4Mc-sbWHGKaNawX1r5BxZTQiO7HOFjiG6v-UjFk845NuSU7wU_OxQfhKuRs"
+     "t": "알 나스르 vs 알 힐랄 사우디 FC 경기 예측: 선두 자리를 향한 경쟁이 더욱 치열해집니다.",
+     "u": "https://www.vietnam.vn/ko/nhan-dinh-al-nassr-vs-al-hilal-saudi-fc-cuoc-dua-ngoi-dau-nong-len",
+     "s": "Vietnam.vn",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKnZxTeYhs6P7_SY9WHhDtwoxaKeorcsIxyjMxsnWpt-AFSAuBbpSocj9Hi9Y"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28895,8 +28960,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwonlr7LF1MBImuVwyicT2wFQXOzIo4BEborwG-UhhaIWlPFousKRz6j8Ov8g"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28924,7 +28989,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -28952,36 +29017,8 @@
     }
    ],
    "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "현금",
-   "traffic": "",
-   "news": [
-    {
-     "t": "현금 없으면 기름도 못 넣는다…은행도 관공서도 '올스톱'",
-     "u": "https://www.hankyung.com/article/2027010152371",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8qbbNOjMqaJRKe9jPq7E2XAZiEYtP8p3e4Jr8ytnYA_cwnthO0M9QltB3erQ"
-    },
-    {
-     "t": "여권 신청도, 계좌 개설도 막혔다… AI 해킹에 유럽 일상 마비",
-     "u": "https://www.chosun.com/international/international_general/2027/01/01/M5EHHCDPA5HSXAHIJIUP2PJZVY/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRt6A2p47ltCF2EqxfCwbsFzAWh9hyac2B2ve0XwkCsupL2rw-yR2F197ZgrRM"
-    },
-    {
-     "t": "유럽 덮친 사이버 공격…이탈리아선 피해 10배 이상 급증",
-     "u": "https://www.yna.co.kr/view/AKR20261231151200109",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "사회"
+   "sec": "연예"
   }
  ]
 }
