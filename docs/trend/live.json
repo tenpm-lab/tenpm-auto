@@ -1151,7 +1151,7 @@
   {
    "kw": "유현조",
    "first": "08:46",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -1161,16 +1161,16 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
     },
     {
-     "t": "[A-포커스] 그린 적중률 1위와 최저타수 1위, 왜 달랐을까",
-     "u": "https://www.asportstv.kr/news/articleView.html?idxno=2545",
-     "s": "https://www.asportstv.kr/",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdPAlrJ_MVFnod0dZaLQk-ch9ozRvdVt6F_4GWVIXdew3JBHdX62sNg9x_vpY"
-    },
-    {
      "t": "[오늘의 운세/1월 1일]",
      "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
     }
    ],
    "sec": "스포츠",
@@ -1207,7 +1207,7 @@
   {
    "kw": "공연",
    "first": "09:01",
-   "last": "09:01",
+   "last": "09:16",
    "best": 1,
    "news": [
     {
@@ -1231,145 +1231,179 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "딘딘",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 1,
+   "news": [
+    {
+     "t": "딘딘, 누나 한마디에…위기가정 위해 3000만원 기부",
+     "u": "https://www.mk.co.kr/news/hot-issues/12247002",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVAse3LfEupB3eqVM79YQfEK3ZzP-NJRZg8r3ghGpq6eRnytb1gRnFwMFQlVw"
+    },
+    {
+     "t": "딘딘, 예능 최우수상 이어 3000만 원 기부…선행으로 새해맞이",
+     "u": "https://sports.donga.com/ent/article/all/20270101/135301247/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGa2QRrvuf4XRNK5GdZZmGPS8ssNUjH91UAZnWbWqKJnz5mOydJ_yFmDBytK8"
+    },
+    {
+     "t": "최우수상 받은 딘딘, 연말에 3000만원 썼다···쓴 곳 위기가정",
+     "u": "https://sports.khan.co.kr/article/202701010809003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdE53e_iQTPp9SHv37SV7oD6ggzyhRqMrdM-sUSVjEa-F_mcVRy4MpABqum38"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "화재",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 2,
+   "news": [
+    {
+     "t": "세밑 홍성 냉동창고 화재…4억원대 재산피해",
+     "u": "https://www.yna.co.kr/view/AKR20270101014100063",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5qQ5itvZPlCTprDxtoxOYZmZsXB6kYxJgg72fqhjICDgoY0GMK1m7Ytj33Ug"
+    },
+    {
+     "t": "충남 홍성 냉동창고서 불…3시간 만에 꺼져",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753046",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsaIKqjVim8iwX8tG-YcKtLncT18lMleZ2iyEEHJJ57ZCmq_du5ZU5mr4AV-A"
+    },
+    {
+     "t": "[속보] 충남 홍성 갈산면 냉동창고 화재 발생",
+     "u": "https://www.etoday.co.kr/news/view/2667410",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "장나라",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 3,
+   "news": [
+    {
+     "t": "‘굿파트너2’ 장나라, 최우수상…“희생 감수한 지승현에 감사” [2026 SBS 연기대상]",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12247551",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR09KQRhpJ-cBcSlbpZwmEAfpJUxYm0vB31OjdXL24gGGIMIlVAij9XTYfMU3Q"
+    },
+    {
+     "t": "‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상!",
+     "u": "https://programs.sbs.co.kr/drama/2026drama/clip/91200/OC485467017",
+     "s": "programs.sbs.co.kr",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRutTgpMrzMS0pLonQp7w4KLm4LTJrKj1CLWb2nqA1CKyVB5BUx-niIG7VLDpw"
+    },
+    {
+     "t": "[ET포토] 장승조, '캐릭터에 몰입 시키는 연기'",
+     "u": "https://www.etnews.com/20261231000221",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmcrXljN7AQt9t8For10TMaRYJUG8HPQ65pXwn0KvDTtYtg2YtD7HNYSUooNQ"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "강성형",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 4,
+   "news": [
+    {
+     "t": "‘서브 1위·통산 5868득점’ 황연주 은퇴식…도로공사, 현대건설 꺾고 5연승",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=856601",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7aKLAvWmHJUy1_3Wx5avgPC6Hku3MYtqduyYwuGuvUTL7E0nd_Nwe9Cm1rFY"
+    },
+    {
+     "t": "[사진]문정원, '승리가 보인다'",
+     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/31/GVSDEMJYMU4GIOBQHA3TMZTDHE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK3coPEhiFseNr7ISza9xdTRr_o85BaCZ5g705znIBVkuAtmbbuzwQcZSMtuw"
+    },
+    {
+     "t": "'2027년을 향해'",
+     "u": "https://nwww.newsis.com/view/NISI20261231_0002339038",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwc6tVmx7Oe03W_AjwoWEmSDWDW3Us-ilypZiIYudhQPSegiLlSWm5zWf9LU8"
+    }
+   ],
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "새해 첫날 인사",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 5,
+   "news": [
+    {
+     "t": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
+     "u": "https://www.yna.co.kr/view/MYH20270101003900038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc"
+    },
+    {
+     "t": "2027년 희망찬 새출발...스타들의 신년인사",
+     "u": "https://www.ytn.co.kr/_cs/_ln_0106_202701010715481270_005.html",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDc-xeM9lvl---AYAOaNh2blBF7SML0BppT_w-9DzHSB_qRjn-cTGSCFv9SxY"
+    },
+    {
+     "t": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3798034",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ZPf4ery66BbenUd0EKXz1RHExrDKNHZcg5u0J3HiLdgA6HJT9qc2vnCy_U8"
+    }
+   ],
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "오산시",
+   "first": "09:16",
+   "last": "09:16",
+   "best": 7,
+   "news": [
+    {
+     "t": "오산시, 세외수입 담당자 27명 실무교육…부과·징수 역량 강화",
+     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=727368",
+     "s": "뉴스타운",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM"
+    },
+    {
+     "t": "삼척시 민원처리 우수부서·공무원 포상",
+     "u": "https://www.kado.net/news/articleView.html?idxno=2093944",
+     "s": "강원도민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8V_4qoboyBo3Q0GlFWM0JH35ClfcGUps2kkLPjJ9rzqigNj44a2Y6xukd6M"
+    },
+    {
+     "t": "오산시, 세외수입 업무 담당자 27명 실무교육…부과·징수 오류 줄인다",
+     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436219",
+     "s": "웹이코노미",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDlVKuMRZoiC5hAEmy4I-HdRIoKOGNTNPxxbTXFni_imdz_bhernCh7maW1s"
+    }
+   ],
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "why": {
-  "일기예보": {
-   "why": "기온이 3도 아래로 떨어지는 지역이 있고 베트남 북부는 추울 거래요.",
-   "topic": "12월 27일 날씨 예보",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "weather forecast symbol"
-   },
-   "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798324048800_du-bao-thoi-tiet-khong-khi-lanh-7-17981889439031927710201-0-0-628-1200-crop-17981890578911106657902.png",
-   "imgs": "Vietnam.vn",
-   "imgu": "https://www.vietnam.vn/ko/du-bao-thoi-tiet-ngay-27-12-noi-nao-ret-duoi-3-do-c",
-   "story": "12월 27일 날씨 예보에 따르면 기온이 3도 아래로 떨어지는 지역이 있대요. 베트남 북부 등지에서는 맑지만 매우 추운 날씨와 서리가 예상된대요. 서울은 영하 12도까지 떨어지고 오후부터 눈이 내릴 거래요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShbMPVOwM0_XGjSVVuYe3-TX_AzKbWabYlek2Nm5_SumRwWOnbWFbRXxcgFow",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/4388/36424209332_aaaa2c7689_b.jpg",
-    "s": "https://api.openverse.org/v1/images/baa142d3-c5a0-4243-8faf-7f05e040b957/thumb/?format=json",
-    "by": "little-pete",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/24072886@N03/36424209332"
-   }
-  },
-  "서울 날씨": {
-   "why": "인천과 경기 등 수도권에 대설주의보가 내려지고 눈이 내렸대요.",
-   "topic": "수도권 대설주의보 출근길",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "img": "https://www.chosun.com/resizer/v2/V5RRNG46WREH3MWA33OSMCKFAM.jpg?auth=fe56fe55c1275620ed21e38f004b1575571c573c641aa773838df9663c9c6296&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/national/transport-environment/2026/12/27/OFOUONSJUBE65NEKYPUOXOLGAE/",
-   "imgt": 1,
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "snowy city street"
-   }
-  },
-  "엠마왓슨": {
-   "why": "옥스퍼드 대학교에서 석사 학위를 취득했대요.",
-   "topic": "엠마 왓슨 석사 취득",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "oxford university graduation"
-   },
-   "img": "https://www.sportschosun.com/article/html/2026/12/27/2026122701001542500116101_w.jpg",
-   "imgs": "스포츠조선",
-   "imgu": "https://www.sportschosun.com/entertainment/2026-12-27/202612270100154250011610",
-   "story": "배우 엠마 왓슨이 영국 옥스퍼드대학교에서 석사 학위를 취득했어요. 창작 글쓰기 석사 과정을 마쳤으며 일정보다 한 학기 일찍 졸업했다고 해요. 석사 취득 후 공공 스토리텔링 교육기관 설립을 추진하고 있어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7196/14057138916_178d47422b_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1e3c71c7-820b-4fea-9dce-1bb73fa5638b/thumb/?format=json",
-    "by": "Orchids love rainwater",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/37072378@N08/14057138916"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiDhSiNIwkz23KOVldxBBcyDC7pCiB9tV-JrwXfnWBrc2DCjp-0qZYzyd59rQ"
-  },
-  "창원 lg 대 고양 소노": {
-   "why": "부상 이탈 마레이 공백을 메우고 외인 교체로 반등을 노린대요.",
-   "topic": "창원 LG 소노전",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "basketball game match"
-   },
-   "img": "https://img.newspim.com/news/2026/12/26/2612261545121640_923_tc.jpg",
-   "imgs": "뉴스핌",
-   "imgu": "https://www.newspim.com/news/view/20261226000085",
-   "story": "창원 LG가 27일 KBL 경기에서 소노와 맞붙었어요. 부상으로 빠진 마레이의 공백을 메우고 외국인 선수 교체로 반등을 노린대요. 새로 합류한 올루조비는 첫 경기에서 인상적인 활약을 펼쳤어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgy5QV5_P2bpvNF3gPSRUCAcIN-F6Rhc7EnQ1unoY3GUeS6bLCHozYa7o45ik",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7158/6528843365_9c8e151cfe_b.jpg",
-    "s": "https://api.openverse.org/v1/images/c01270e3-d463-45b0-a73b-461ccb67de0e/thumb/?format=json",
-    "by": "Marianne O'Leary",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/27298961@N00/6528843365"
-   }
-  },
-  "완주군": {
-   "why": "완주군이 내년 1월부터 파크골프장 9곳을 직접 운영한대요.",
-   "topic": "완주군 파크골프장 직영",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "golf course green"
-   },
-   "img": "https://cdn.jjan.kr/data2/content/image/2026/12/24/.cache/512/20261224500051.jpg",
-   "imgs": "전북일보 인터넷신문",
-   "imgu": "https://www.jjan.kr/article/20261224500034",
-   "story": "완주군이 내년 1월부터 관내 파크골프장 9곳을 직접 운영한대요. 파크골프 인구가 급증하면서 시설 이용의 형평성과 공공성을 강화하기 위해서예요. 통합 관리 시스템을 도입해 예약과 회원 관리를 맡는대요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Dearborn_Hills_Golf_Course_greens_Michigan.JPG",
-    "s": "https://api.openverse.org/v1/images/9e727e7b-3652-40bf-b5de-1e2bae0748ca/thumb/?format=json",
-    "by": "Dwight Burdette",
-    "lic": "CC BY 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=15176420"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Aj973pE6EU3-x28gyBqFoZrNROnClqBNfOYA_yY0wyqnL8aqQqaQVgLuN8Q"
-  },
   "노무라 증권": {
    "why": "새해 반도체 랠리가 어려울 것이라고 분석했대요.",
    "topic": "노무라증권 반도체 랠리 전망",
@@ -1765,35 +1799,6 @@
     "src": "https://commons.wikimedia.org/wiki/File:20230829_Kim_Jae-joong_(%EA%B9%80%EC%9E%AC%EC%A4%91).jpg"
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeEoS3tffiKIR50mYJVBvhDhbzmGFvo4LELIYipGc70MO6wWFE-yySsum8uMk"
-  },
-  "딘딘": {
-   "why": "KBS 연예대상에서 심형탁이 아내의 쌍둥이 임신 소식과 태명을 밝혔대요.",
-   "topic": "심형탁 쌍둥이 임신",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "pregnant couple ultrasound baby"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GA4TMN3BGBRTOZBRGVRWMMLCHE.jpg?auth=8b8c445c9a3a37c6dbf67948fce114f809564bd85f78a814d1e9819249e2c7da&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/GRSGEYJUHA3DINDCGU4TSMBRGI/",
-   "story": "KBS 연예대상에서 딘딘 등이 최우수상을 수상했어요. 딘딘은 최우수상 수상에 대상 못 받을 것 같아 부정적으로 촬영해 깜짝 발언을 하며 너무 죄송하다고 전했어요.",
-   "sd": "2026-12-27",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://cdn.stocksnap.io/img-thumbs/960w/MU4EHC71DU.jpg",
-    "s": "https://api.openverse.org/v1/images/967fef0f-50f9-4409-8373-f8a0b8849027/thumb/?format=json",
-    "by": "Candace McDaniel",
-    "lic": "CC0 1.0",
-    "src": "https://stocksnap.io/photo/couple-expecting-MU4EHC71DU"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxURJIsSvZfeOfQnvHJU1j4JlecwIiE8dMn9RH1VhATNaACjEBENua3sDoXNs"
   },
   "소방관": {
    "why": "혈관육종 공상을 인정받은 김영국 소방관이 8년 투병 끝에 별세했대요.",
@@ -10446,35 +10451,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoFDO5QCGvDPxU-YdU1aSB4tmBUCuN7-HJ43Mlsvt6tj_-ysbgId019OFB96g"
   },
-  "화재": {
-   "why": "성탄절 화재로 삼남매를 잃은 부모를 위해 장흥군이 생계와 주거 지원에 나섰대요.",
-   "topic": "성탄절 삼남매 화재 합동감식",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "forensic investigation fire site"
-   },
-   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2026/12/26/20261226193436733001.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12334940",
-   "story": "밤사이 서울 중랑구와 용산구에서 잇따라 불이 났어요. 이 화재로 60대 남성 2명이 숨졌고 소방관 1명이 부상을 입었어요. 정확한 화재 원인은 조사 중이에요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/65535/49095619837_9f1f7cd139_b.jpg",
-    "s": "https://api.openverse.org/v1/images/071974f9-6da7-48c2-baa3-3752faf2e2f2/thumb/?format=json",
-    "by": "Arlington National Cemetery",
-    "lic": "PD 1.0",
-    "src": "https://www.flickr.com/photos/60564189@N06/49095619837"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_NmPfct51zGXrqTfQROPzNtwsbtyO3mjxnwBWgYmBRrAtaZBiZmvbD98YEX8"
-  },
   "앤서니 데이비스": {
    "why": "워싱턴과의 트레이드를 통해 골든스테이트로 이적했대요.",
    "topic": "앤서니 데이비스 골든스테이트행",
@@ -18707,27 +18683,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgcLQ76fPGK-0eOkqJV57VOmmgquvsfZFq9-KaTgxWMio9Lpv1V-ONUSG9oMw"
   },
-  "공연": {
-   "why": "화사가 대만 기업 송년회에서 30분 공연하고 4억 원을 받았다는 설이 불거졌대요.",
-   "topic": "화사 대만 송년회 출연료설",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "화사 (가수)"
-   },
-   "img": "https://www.chosun.com/resizer/v2/G4ZWMM3CGNTDENRRME3WKMBYHE.jpg?auth=d7fe992763473611ae389a1c7f8f576b1096f5c611a659d5e1bf3d3918ca6bf7&width=600&height=315&focal=280,144",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
-   "st": 1,
-   "sd": "2027-01-01",
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk",
-   "ft": 1
-  },
   "노현정": {
    "why": "현대가 며느리 노현정이 20년 만에 유튜버로 복귀한다고 해요.",
    "topic": "노현정 유튜버 복귀",
@@ -18844,28 +18799,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
   },
-  "유현조": {
-   "why": "닥공여왕 유현조 선수가 LPGA 출사표를 던졌대요.",
-   "topic": "유현조 LPGA 출사표",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "person",
-    "q": "유현조"
-   },
-   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2027/01/PS27010101000016100000121.jpg",
-   "imgs": "이데일리",
-   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257",
-   "story": "유현조 선수가 미국여자프로골프 투어 도전에 나섰어요. 후회하는 것보다 일단 가서 부딪혀보는 게 낫다고 밝혔어요. 내년 활약을 기대하게 만들어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
-  },
   "추경호": {
    "why": "이재명 대표가 공유한 글에 추경호 의원 관련 거짓 내용이 확산돼 깊은 유감을 표했대요.",
    "topic": "추경호 거짓 내용 유감",
@@ -18894,6 +18827,211 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=29184636"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkoaqXBY3PWFkFve0Ns0ZOpbHFPsjkHn9kCvv1gweamoAHBFrU7GnoWuv03Go"
+  },
+  "강성형": {
+   "why": "오늘 1위 사냥 한번 해보자! 강성형 감독",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 1,
+   "iqt": 1,
+   "ai": 1,
+   "imgt": 1,
+   "img": "https://cdn.jemin.com/news/thumbnail/202701/856601_444785_055_v150.jpg",
+   "imgs": "제민일보",
+   "imgu": "https://www.jemin.com/news/articleView.html?idxno=856601"
+  },
+  "오산시": {
+   "why": "세외수입 업무 담당자 27명을 대상으로 부과 및 징수 역량 강화 교육을 실시했대요.",
+   "topic": "오산시 세외수입 실무교육",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://cdn.kado.net/news/photo/202612/2093944_906624_1138.jpg",
+   "imgs": "강원도민일보",
+   "imgu": "https://www.kado.net/news/articleView.html?idxno=2093944",
+   "story": "오산시가 세외수입 업무 담당자 27명을 대상으로 실무교육을 실시했어요. 세외수입정보시스템 활용법과 과태료 부과 및 징수 과정을 다뤘대요. 담당자들의 업무 전문성을 높여 행정 오류를 줄이기 위해서예요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM"
+  },
+  "유현조": {
+   "why": "닥공여왕 유현조 선수가 LPGA 출사표를 던졌대요.",
+   "topic": "유현조 LPGA 출사표",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "유현조"
+   },
+   "img": "https://image.edaily.co.kr/images/Photo/files/NP/S/2027/01/PS27010101000016100000121.jpg",
+   "imgs": "이데일리",
+   "imgu": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257",
+   "story": "유현조 선수가 미국여자프로골프 투어 도전에 나섰어요. 후회하는 것보다 일단 가서 부딪혀보는 게 낫다고 밝혔어요. 내년 활약을 기대하게 만들어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
+  },
+  "공연": {
+   "why": "화사가 대만 기업 송년회에서 30분 공연하고 4억 원을 받았다는 설이 불거졌대요.",
+   "topic": "화사 대만 송년회 출연료설",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "화사 (가수)"
+   },
+   "img": "https://www.chosun.com/resizer/v2/G4ZWMM3CGNTDENRRME3WKMBYHE.jpg?auth=d7fe992763473611ae389a1c7f8f576b1096f5c611a659d5e1bf3d3918ca6bf7&width=600&height=315&focal=280,144",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+   "st": 2,
+   "sd": "2027-01-01",
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9dnkKSqpcNjqzXi2P3cGNyHGPLC8DwXN2vXOL2p6fdPWg_mdWPxOhykDpUUk",
+   "ft": 1
+  },
+  "장나라": {
+   "why": "굿파트너2로 미니시리즈 휴먼 판타지 여자부문 최우수연기상을 받았대요.",
+   "topic": "장나라 최우수연기상 수상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "장나라"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202701/01/news-p.v1.20270101.91ced4899ffe42b0993b010ecda62605_R.png",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/broadcasting-service/12247551",
+   "story": "배우 장나라가 2026 SBS 연기대상에서 미니시리즈 휴먼 판타지 여자부문 최우수연기상을 받았어요. 굿파트너2로 상을 받은 장나라는 희생을 감수한 지승현에게 감사를 전했대요. 앞으로도 부끄럽지 않은 연기자가 되겠다는 소감을 밝혔어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/34/%EC%9E%A5%EB%82%98%EB%9D%BC_%28Jang_Na-ra%29_%EB%8C%80%EB%B0%95%EB%B6%80%EB%8F%99%EC%82%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "s": "https://upload.wikimedia.org/wikipedia/commons/3/34/%EC%9E%A5%EB%82%98%EB%9D%BC_%28Jang_Na-ra%29_%EB%8C%80%EB%B0%95%EB%B6%80%EB%8F%99%EC%82%B0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "by": "Dramax iHQ",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/wiki/File:%EC%9E%A5%EB%82%98%EB%9D%BC_(Jang_Na-ra)_%EB%8C%80%EB%B0%95%EB%B6%80%EB%8F%99%EC%82%B0.jpg"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR09KQRhpJ-cBcSlbpZwmEAfpJUxYm0vB31OjdXL24gGGIMIlVAij9XTYfMU3Q"
+  },
+  "화재": {
+   "why": "성탄절 화재로 삼남매를 잃은 부모를 위해 장흥군이 생계와 주거 지원에 나섰대요.",
+   "topic": "성탄절 삼남매 화재 합동감식",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "forensic investigation fire site"
+   },
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2026/12/26/20261226193436733001.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12334940",
+   "story": "충남 홍성군의 한 냉동창고에서 불이 나서 3시간 만에 꺼졌어요. 이 화재로 수억 원대의 재산 피해가 발생했다고 소방당국이 추산했대요. 정확한 화재 원인과 피해 규모는 계속 조사 중이래요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/49095619837_9f1f7cd139_b.jpg",
+    "s": "https://api.openverse.org/v1/images/071974f9-6da7-48c2-baa3-3752faf2e2f2/thumb/?format=json",
+    "by": "Arlington National Cemetery",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/60564189@N06/49095619837"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_NmPfct51zGXrqTfQROPzNtwsbtyO3mjxnwBWgYmBRrAtaZBiZmvbD98YEX8"
+  },
+  "딘딘": {
+   "why": "KBS 연예대상에서 심형탁이 아내의 쌍둥이 임신 소식과 태명을 밝혔대요.",
+   "topic": "심형탁 쌍둥이 임신",
+   "tag": "연예",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "pregnant couple ultrasound baby"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/GA4TMN3BGBRTOZBRGVRWMMLCHE.jpg?auth=8b8c445c9a3a37c6dbf67948fce114f809564bd85f78a814d1e9819249e2c7da&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/GRSGEYJUHA3DINDCGU4TSMBRGI/",
+   "story": "가수 딘딘이 큰누나의 조언을 듣고 대한적십자사에 위기가정 지원금 3,000만 원을 기부했어요. 이번 기부로 딘딘의 누적 기부액은 9,000만 원을 넘었대요. 새해부터 따뜻한 선행을 이어간 딘딘의 앞으로의 활동이 기대돼요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://cdn.stocksnap.io/img-thumbs/960w/MU4EHC71DU.jpg",
+    "s": "https://api.openverse.org/v1/images/967fef0f-50f9-4409-8373-f8a0b8849027/thumb/?format=json",
+    "by": "Candace McDaniel",
+    "lic": "CC0 1.0",
+    "src": "https://stocksnap.io/photo/couple-expecting-MU4EHC71DU"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxURJIsSvZfeOfQnvHJU1j4JlecwIiE8dMn9RH1VhATNaACjEBENua3sDoXNs"
+  },
+  "새해 첫날 인사": {
+   "why": "정미년 새해가 밝아오면서 스타들과 대상별 인사말이 소개되었대요.",
+   "topic": "정미년 새해 인사",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "new year greeting card"
+   },
+   "img": "https://img0.yna.co.kr/mpic/YH/2027/01/01/MYH20270101003900038_P1.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/MYH20270101003900038",
+   "story": "2027년 정미년 새해가 밝으면서 메신저로 보낼 새해 인사말을 찾는 이들이 늘어났어요. 부모님부터 직장 상사, 친구 등 대상에 맞는 적절한 표현과 격식을 갖춘 문구가 소개되었대요. 부담 없이 마음을 전할 수 있는 다양한 인사말이 주목받고 있어요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7545/15323883403_d046604e7a_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3ba23d8e-a164-42f9-9012-bdcf3a62085a/thumb/?format=json",
+    "by": "vecree.com",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/128367679@N05/15323883403"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc"
   }
  },
  "recent": [
@@ -19031,25 +19169,25 @@
    "kw": "화재",
    "news": [
     {
-     "t": "[단독]현대차·기아, 美 엔진 결함 분쟁 1064억 원에 합의",
-     "u": "https://kpinews.kr/newsView/1065556175607578",
-     "s": "KPI뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSppUpuLupn8iia_srslsGePsGsZtaBnIpVPP_XIg0JD-FWHYoV5VG5f817Io4"
+     "t": "세밑 홍성 냉동창고 화재…4억원대 재산피해",
+     "u": "https://www.yna.co.kr/view/AKR20270101014100063",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5qQ5itvZPlCTprDxtoxOYZmZsXB6kYxJgg72fqhjICDgoY0GMK1m7Ytj33Ug"
     },
     {
-     "t": "현대차·기아, 美 50개 주와 엔진 화재 분쟁 8000만달러 합의",
-     "u": "https://www.etnews.com/20261230000054",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT98RQdUbQs52Jeq7zJdctMohVq_VsExOnngXY02j21znG9-bA2DlzLfihm9Sc"
+     "t": "충남 홍성 냉동창고서 불…3시간 만에 꺼져",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753046",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsaIKqjVim8iwX8tG-YcKtLncT18lMleZ2iyEEHJJ57ZCmq_du5ZU5mr4AV-A"
     },
     {
-     "t": "현대차·기아, 미 50개주·워싱턴DC와 '엔진결함' 1천억원 합의",
-     "u": "https://stock.mk.co.kr/news/view/1225352",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT1UYeasVJHYB0GjwTpSiz7JzBeXBFmbbUYaBm0OSitosqZ5nb8PG_oIU1nvXY"
+     "t": "[속보] 충남 홍성 갈산면 냉동창고 화재 발생",
+     "u": "https://www.etoday.co.kr/news/view/2667410",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
     }
    ],
-   "at": "2026-12-30 09:47",
+   "at": "2027-01-01 09:16",
    "sec": "사회",
    "sec2": []
   },
@@ -19318,58 +19456,6 @@
    "sec2": [
     "경제"
    ]
-  },
-  {
-   "kw": "광주경찰청",
-   "news": [
-    {
-     "t": "양영우 광주경찰청장 \"합격 비율 70％ 여경들, 치안 역량 충분\"",
-     "u": "https://www.yna.co.kr/view/AKR20261228083600054",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRr6W8GvPk4hPGD4cx26l4b2oxyk4dBfG4NQwGG_Jm2IP0OnqsW4kOmw7H3FI0"
-    },
-    {
-     "t": "순경 합격자 70%가 여성… 광주경찰청장 “치안 업무 담당할 역량 충분”",
-     "u": "https://biz.chosun.com/topics/topics_social/2026/12/28/GOC5POPBIVC2TO4QNKWJ54BWHQ/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9bKvFcvhi34WGmmQTR-IUsEkcAJUogSvR0k52o63W9cHDy4HGGh1PktUF4Xg"
-    },
-    {
-     "t": "`이럴 줄 알았다`…지난해 경찰이 일축한 `여경 70%설`, 광주서 현실로",
-     "u": "https://www.imaeil.com/page/view/2026122907225880072",
-     "s": "매일신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ32OBklnm9gLTfaAEjIyaj3I_YDS8AHGUd0IqhsDEyL2QsYcSwJzD4X1OuPmw"
-    }
-   ],
-   "at": "2026-12-29 09:01",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "연차",
-   "news": [
-    {
-     "t": "국민 10명 중 7명 문화예술행사 관람‥소득별 격차는 더 커져",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10003540_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeaBx3slUTYnwSU2sUngzZJApXrC93c8eTAGDk4BFf_pJaguInjd1N25pJ8G0"
-    },
-    {
-     "t": "올해 문화예술 관람률은? 영화·공연↑ 미술·클래식↓",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8749354",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqmFMlj9ffw2JtSwmSsRGRM3qBaGx76HyCD5HdTEA-8uiyHeDYpRRblz9ileg"
-    },
-    {
-     "t": "국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대",
-     "u": "https://go.seoul.co.kr/news/prnewsView.php?id=464248",
-     "s": "서울Pn",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTfr9kiT0WrIe6iG_gVfMiki5W5t8jHAg0NWQyE7R38twdcSVHy3ScL4PstbWA"
-    }
-   ],
-   "at": "2026-12-29 09:01",
-   "sec": "생활",
-   "sec2": []
   },
   {
    "kw": "스크린골프",
@@ -20536,7 +20622,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRagIh9BeOmGFsUDLMvQWYdjztNgXY9l7IEGeJ8VWFdLPF0Ei0m816_g_OiqNI"
     }
    ],
-   "at": "2027-01-01 09:01",
+   "at": "2027-01-01 09:16",
    "sec": "연예",
    "sec2": []
   },
@@ -30052,19 +30138,19 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
     },
     {
-     "t": "[A-포커스] 그린 적중률 1위와 최저타수 1위, 왜 달랐을까",
-     "u": "https://www.asportstv.kr/news/articleView.html?idxno=2545",
-     "s": "https://www.asportstv.kr/",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdPAlrJ_MVFnod0dZaLQk-ch9ozRvdVt6F_4GWVIXdew3JBHdX62sNg9x_vpY"
-    },
-    {
      "t": "[오늘의 운세/1월 1일]",
      "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
     }
    ],
-   "at": "2027-01-01 09:01",
+   "at": "2027-01-01 09:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30093,18 +30179,262 @@
    "at": "2027-01-01 09:01",
    "sec": "경제",
    "sec2": []
+  },
+  {
+   "kw": "딘딘",
+   "news": [
+    {
+     "t": "딘딘, 누나 한마디에…위기가정 위해 3000만원 기부",
+     "u": "https://www.mk.co.kr/news/hot-issues/12247002",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVAse3LfEupB3eqVM79YQfEK3ZzP-NJRZg8r3ghGpq6eRnytb1gRnFwMFQlVw"
+    },
+    {
+     "t": "딘딘, 예능 최우수상 이어 3000만 원 기부…선행으로 새해맞이",
+     "u": "https://sports.donga.com/ent/article/all/20270101/135301247/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGa2QRrvuf4XRNK5GdZZmGPS8ssNUjH91UAZnWbWqKJnz5mOydJ_yFmDBytK8"
+    },
+    {
+     "t": "최우수상 받은 딘딘, 연말에 3000만원 썼다···쓴 곳 위기가정",
+     "u": "https://sports.khan.co.kr/article/202701010809003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdE53e_iQTPp9SHv37SV7oD6ggzyhRqMrdM-sUSVjEa-F_mcVRy4MpABqum38"
+    }
+   ],
+   "at": "2027-01-01 09:16",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "장나라",
+   "news": [
+    {
+     "t": "‘굿파트너2’ 장나라, 최우수상…“희생 감수한 지승현에 감사” [2026 SBS 연기대상]",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12247551",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR09KQRhpJ-cBcSlbpZwmEAfpJUxYm0vB31OjdXL24gGGIMIlVAij9XTYfMU3Q"
+    },
+    {
+     "t": "‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상!",
+     "u": "https://programs.sbs.co.kr/drama/2026drama/clip/91200/OC485467017",
+     "s": "programs.sbs.co.kr",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRutTgpMrzMS0pLonQp7w4KLm4LTJrKj1CLWb2nqA1CKyVB5BUx-niIG7VLDpw"
+    },
+    {
+     "t": "[ET포토] 장승조, '캐릭터에 몰입 시키는 연기'",
+     "u": "https://www.etnews.com/20261231000221",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmcrXljN7AQt9t8For10TMaRYJUG8HPQ65pXwn0KvDTtYtg2YtD7HNYSUooNQ"
+    }
+   ],
+   "at": "2027-01-01 09:16",
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "강성형",
+   "news": [
+    {
+     "t": "‘서브 1위·통산 5868득점’ 황연주 은퇴식…도로공사, 현대건설 꺾고 5연승",
+     "u": "https://www.jemin.com/news/articleView.html?idxno=856601",
+     "s": "제민일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7aKLAvWmHJUy1_3Wx5avgPC6Hku3MYtqduyYwuGuvUTL7E0nd_Nwe9Cm1rFY"
+    },
+    {
+     "t": "[사진]문정원, '승리가 보인다'",
+     "u": "https://biz.chosun.com/sports/sports_photo/2026/12/31/GVSDEMJYMU4GIOBQHA3TMZTDHE/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQK3coPEhiFseNr7ISza9xdTRr_o85BaCZ5g705znIBVkuAtmbbuzwQcZSMtuw"
+    },
+    {
+     "t": "'2027년을 향해'",
+     "u": "https://nwww.newsis.com/view/NISI20261231_0002339038",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwc6tVmx7Oe03W_AjwoWEmSDWDW3Us-ilypZiIYudhQPSegiLlSWm5zWf9LU8"
+    }
+   ],
+   "at": "2027-01-01 09:16",
+   "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "새해 첫날 인사",
+   "news": [
+    {
+     "t": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
+     "u": "https://www.yna.co.kr/view/MYH20270101003900038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc"
+    },
+    {
+     "t": "2027년 희망찬 새출발...스타들의 신년인사",
+     "u": "https://www.ytn.co.kr/_cs/_ln_0106_202701010715481270_005.html",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDc-xeM9lvl---AYAOaNh2blBF7SML0BppT_w-9DzHSB_qRjn-cTGSCFv9SxY"
+    },
+    {
+     "t": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3798034",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ZPf4ery66BbenUd0EKXz1RHExrDKNHZcg5u0J3HiLdgA6HJT9qc2vnCy_U8"
+    }
+   ],
+   "at": "2027-01-01 09:16",
+   "sec": "생활",
+   "sec2": []
+  },
+  {
+   "kw": "오산시",
+   "news": [
+    {
+     "t": "오산시, 세외수입 담당자 27명 실무교육…부과·징수 역량 강화",
+     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=727368",
+     "s": "뉴스타운",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM"
+    },
+    {
+     "t": "삼척시 민원처리 우수부서·공무원 포상",
+     "u": "https://www.kado.net/news/articleView.html?idxno=2093944",
+     "s": "강원도민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8V_4qoboyBo3Q0GlFWM0JH35ClfcGUps2kkLPjJ9rzqigNj44a2Y6xukd6M"
+    },
+    {
+     "t": "오산시, 세외수입 업무 담당자 27명 실무교육…부과·징수 오류 줄인다",
+     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436219",
+     "s": "웹이코노미",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDlVKuMRZoiC5hAEmy4I-HdRIoKOGNTNPxxbTXFni_imdz_bhernCh7maW1s"
+    }
+   ],
+   "at": "2027-01-01 09:16",
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   }
  ],
  "hits": {},
- "updated": "2027-01-01 09:01",
+ "updated": "2027-01-01 09:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "딘딘",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "딘딘, 누나 한마디에…위기가정 위해 3000만원 기부",
+     "u": "https://www.mk.co.kr/news/hot-issues/12247002",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVAse3LfEupB3eqVM79YQfEK3ZzP-NJRZg8r3ghGpq6eRnytb1gRnFwMFQlVw"
+    },
+    {
+     "t": "딘딘, 예능 최우수상 이어 3000만 원 기부…선행으로 새해맞이",
+     "u": "https://sports.donga.com/ent/article/all/20270101/135301247/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGa2QRrvuf4XRNK5GdZZmGPS8ssNUjH91UAZnWbWqKJnz5mOydJ_yFmDBytK8"
+    },
+    {
+     "t": "최우수상 받은 딘딘, 연말에 3000만원 썼다···쓴 곳 위기가정",
+     "u": "https://sports.khan.co.kr/article/202701010809003",
+     "s": "스포츠경향",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdE53e_iQTPp9SHv37SV7oD6ggzyhRqMrdM-sUSVjEa-F_mcVRy4MpABqum38"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "화재",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "세밑 홍성 냉동창고 화재…4억원대 재산피해",
+     "u": "https://www.yna.co.kr/view/AKR20270101014100063",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5qQ5itvZPlCTprDxtoxOYZmZsXB6kYxJgg72fqhjICDgoY0GMK1m7Ytj33Ug"
+    },
+    {
+     "t": "충남 홍성 냉동창고서 불…3시간 만에 꺼져",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753046",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRsaIKqjVim8iwX8tG-YcKtLncT18lMleZ2iyEEHJJ57ZCmq_du5ZU5mr4AV-A"
+    },
+    {
+     "t": "[속보] 충남 홍성 갈산면 냉동창고 화재 발생",
+     "u": "https://www.etoday.co.kr/news/view/2667410",
+     "s": "이투데이",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR4IolJxWcNBOVdcYya1aLdHU8rXwRgGPBimrzU5faWRwR5zyK4BMTwo8hWVQQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "장나라",
+   "traffic": "2000+",
+   "news": [
+    {
+     "t": "‘굿파트너2’ 장나라, 최우수상…“희생 감수한 지승현에 감사” [2026 SBS 연기대상]",
+     "u": "https://www.mk.co.kr/news/broadcasting-service/12247551",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR09KQRhpJ-cBcSlbpZwmEAfpJUxYm0vB31OjdXL24gGGIMIlVAij9XTYfMU3Q"
+    },
+    {
+     "t": "‘굿파트너2’ 장나라, 미니시리즈 휴먼/판타지 여자부문 최우수연기상 수상!",
+     "u": "https://programs.sbs.co.kr/drama/2026drama/clip/91200/OC485467017",
+     "s": "programs.sbs.co.kr",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRutTgpMrzMS0pLonQp7w4KLm4LTJrKj1CLWb2nqA1CKyVB5BUx-niIG7VLDpw"
+    },
+    {
+     "t": "[ET포토] 장승조, '캐릭터에 몰입 시키는 연기'",
+     "u": "https://www.etnews.com/20261231000221",
+     "s": "전자신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmcrXljN7AQt9t8For10TMaRYJUG8HPQ65pXwn0KvDTtYtg2YtD7HNYSUooNQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "새해 첫날 인사",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "[영상구성] 정미년 새해가 밝았습니다…새해 인사",
+     "u": "https://www.yna.co.kr/view/MYH20270101003900038",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrmEXHUPtWAS_8k81eUoULeCK19RbndtBptb9rC8KmfMjRPhoT_QrhcJHLaLc"
+    },
+    {
+     "t": "2027년 희망찬 새출발...스타들의 신년인사",
+     "u": "https://www.ytn.co.kr/_cs/_ln_0106_202701010715481270_005.html",
+     "s": "YTN",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDc-xeM9lvl---AYAOaNh2blBF7SML0BppT_w-9DzHSB_qRjn-cTGSCFv9SxY"
+    },
+    {
+     "t": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
+     "u": "https://www.gukjenews.com/news/articleView.html?idxno=3798034",
+     "s": "국제뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9ZPf4ery66BbenUd0EKXz1RHExrDKNHZcg5u0J3HiLdgA6HJT9qc2vnCy_U8"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": []
+  },
+  {
    "kw": "공연",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "“비 미얀마 공연 취소하라”…논란 속 새해맞이 공연 진행",
@@ -30125,10 +30455,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRagIh9BeOmGFsUDLMvQWYdjztNgXY9l7IEGeJ8VWFdLPF0Ei0m816_g_OiqNI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -5,
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "오산시",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "오산시, 세외수입 담당자 27명 실무교육…부과·징수 역량 강화",
+     "u": "https://www.newstown.co.kr/news/articleView.html?idxno=727368",
+     "s": "뉴스타운",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPWqnnEPcN8FsYuClJMCHnoop0YUK0vooNCbbCoWclB6Q_BqlvA3qwQ_JcjjM"
+    },
+    {
+     "t": "삼척시 민원처리 우수부서·공무원 포상",
+     "u": "https://www.kado.net/news/articleView.html?idxno=2093944",
+     "s": "강원도민일보",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF8V_4qoboyBo3Q0GlFWM0JH35ClfcGUps2kkLPjJ9rzqigNj44a2Y6xukd6M"
+    },
+    {
+     "t": "오산시, 세외수입 업무 담당자 27명 실무교육…부과·징수 오류 줄인다",
+     "u": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2436219",
+     "s": "웹이코노미",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKDlVKuMRZoiC5hAEmy4I-HdRIoKOGNTNPxxbTXFni_imdz_bhernCh7maW1s"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": [
+    "경제"
+   ]
   },
   {
    "kw": "유현조",
@@ -30141,110 +30501,26 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSfJ30x0KMSk21SEDCJ3iICQ_bB0-yBEAP8stgBN0MnGOz3GBG2hBFKM9zL_zY"
     },
     {
-     "t": "[A-포커스] 그린 적중률 1위와 최저타수 1위, 왜 달랐을까",
-     "u": "https://www.asportstv.kr/news/articleView.html?idxno=2545",
-     "s": "https://www.asportstv.kr/",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdPAlrJ_MVFnod0dZaLQk-ch9ozRvdVt6F_4GWVIXdew3JBHdX62sNg9x_vpY"
-    },
-    {
      "t": "[오늘의 운세/1월 1일]",
      "u": "https://www.donga.com/news/Culture/article/all/20270101/135300662/2",
      "s": "동아일보",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQlQyDA-mIiUXY7xBprED0l0dJ_fE9tfm4TmQaRXjxXDIlbVuiciAibge2Gyz0"
+    },
+    {
+     "t": "[오늘의 운세] 2027년 1월 1일 띠별 운세",
+     "u": "https://www.edaily.co.kr/News/Read?newsId=01538326648593456&mediaCodeNo=257",
+     "s": "이데일리",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -6,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "나스닥 100",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "\"타임폴리오 美지수 액티브 ETF, 4년 연속 비교지수 수익률 상회\"",
-     "u": "https://www.yna.co.kr/view/AKR20261231075000008",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6W-gWcyqsJoPi5RE0xPbiNWvIqlre-LJ0YPjZheD0Xqjm07yST3oKHjMRLw4"
-    },
-    {
-     "t": "환율에 갇힌 美 증시 수익률…타임폴리오, 종목 교체로 '돌파'",
-     "u": "https://www.fnnews.com/news/202612311505335799",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfPgc3TINXrhZ0zgEgq7kKNpM-hseZSeGsBWsvokRKsgnqqTQO3rJQ4yzAfNk"
-    },
-    {
-     "t": "타임폴리오 'TIME 미국나스닥100·S&P500액티브 ETF', 4년 연속 비교지수 상회",
-     "u": "https://core.asiae.co.kr/article/2026123110562260684",
-     "s": "아시아경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBYORRf72aTC1K7Py4ONRd4ENzqeLME6rqZ5nV5vyhp4gYx7t_xJocdmmqKvo"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "노현정",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "‘현대家 며느리’ 노현정, 은퇴 20년 만에 전격 복귀… 유튜버 된다",
-     "u": "https://www.chosun.com/entertainments/celebrity/2026/12/29/MQ2DINZTGE2WKN3FMEYDOYRZGQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGbaaHyzSpsGQP_JeZz-YN3aP9O-dqILGvxURSiaax95pgl9VYaoEP-vNZ03U"
-    },
-    {
-     "t": "[티조챗] '재벌 며느리' 왜 유튜버 됐나…집에 회사까지 넘어간 '현대 노현정' 행보 '화제'",
-     "u": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190119.html",
-     "s": "TV조선뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwTkqUDANcdfe3SVH-iVCJd8LcFmrfRc1-qOuJs-pYu3psGhJGpJZdI0D8Z3Y"
-    },
-    {
-     "t": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
-     "u": "https://www.hankyung.com/article/202612298893H",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT73s78XVfEEtLjPG-0mMRTUHi-YW_D7xVRJZSwNfgeugu0iMJZIYXvGLhZsiQ"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
-   "kw": "이경실",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "이경실, '코 성형' 전 사진 보니..확 달라진 분위기 \"콧방울 달라\"",
-     "u": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100180600013664",
-     "s": "스포츠조선",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4kH-xPgYY6swtMh_plzX8kKdDGN5JpYV3U-RY7tEd5Q3B-_zs9CxRxdSz07M"
-    },
-    {
-     "t": "이경실, 22세 코 성형 전 사진 공개… 이번엔 “광대를 좀 깎을까요?” 폭탄 발언",
-     "u": "https://www.bntnews.co.kr/article/view/bnt202612310229",
-     "s": "bnt뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQEgujMy6Q4ZyBQc4S0TFhCYIDHN1Dfn1WwxPeZhLJ-6bKEh6zJLUtwBeyJMk"
-    },
-    {
-     "t": "이경실, 코 성형했다…수술 전 20대 사진 쿨하게 공개 \"콧방울 달라\" (마이스킨)",
-     "u": "https://www.xportsnews.com/article/2234245",
-     "s": "엑스포츠뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg-iOWmgzzumOPZMZtCAaLYmnFwSra0XexZhYWRUQdVdCnfvJYA789lAd72x0"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "연예",
-   "sec2": []
-  },
-  {
    "kw": "골프",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "'양처럼 세계 초원을 누빈다'…'양띠 골프스타'",
@@ -30266,123 +30542,64 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -3,
    "sec": "스포츠",
    "sec2": []
   },
   {
-   "kw": "한강 벨트",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "서울 아파트 전셋값, 98주만에 상승 멈춰… 매매가는 5주째 하락",
-     "u": "https://www.donga.com/news/Economy/article/all/20261231/135299793/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTesqcUmafy2ipUzF9uk6KPfwzojPHHtaZii76ggvpLEq7lJ9vVYQqPI4tsZ4c"
-    },
-    {
-     "t": "드디어 숨 고르는 서울 전셋값, 이제 하락장 오나…내년 초 시장 가를 '3가지 변수'",
-     "u": "https://www.fnnews.com/news/202701010808230639",
-     "s": "파이낸셜뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkpCoMo1goQo2igYqTVqoew88aELUsbtfV2oAgjOdsIRqpg1LB9AyT-v_51lM"
-    },
-    {
-     "t": "8% 넘게 뛰고 하락세로 마감…올해 서울 집값 흐름 보니",
-     "u": "https://www.etoday.co.kr/news/view/2667424",
-     "s": "이투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4drR_uXAjyy4-96P4yFYzwdZXimPW__UsYjrKR0d-u6XpwFXvEcykM3_-oMY"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "사직야구장",
-   "traffic": "1000+",
-   "news": [
-    {
-     "t": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
-     "u": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
-     "s": "국제신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgcLQ76fPGK-0eOkqJV57VOmmgquvsfZFq9-KaTgxWMio9Lpv1V-ONUSG9oMw"
-    },
-    {
-     "t": "국내 최대 '4만 석' 돔구장, '부산 북항' 최종 확정",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918986",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTX0JQHVcyHfmxW0TcNcEvxETHVb_vPMpi8seVy2LiBZD2gOEkNCkjePt-r7N8"
-    },
-    {
-     "t": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
-     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148979126&pWise=main&pWiseMain=A5",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVtALVF76HApIxuowiwNZNmDdVTcPUwPMxoljrD8-YPvQkmEbW2_2O5Unod_o"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "추경호",
-   "traffic": "200+",
-   "news": [
-    {
-     "t": "李 \"기본소득 대상 영남이 적은 건 신청을 안 해서\"",
-     "u": "https://imnews.imbc.com/news/2026/politics/article/10004458_36911.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkoaqXBY3PWFkFve0Ns0ZOpbHFPsjkHn9kCvv1gweamoAHBFrU7GnoWuv03Go"
-    },
-    {
-     "t": "李가 공유한 글 ‘팩트 착오’…추경호 “거짓 내용 확산 깊은 유감”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261231/135297670/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTP6pUV_LMYx2bIf1L1vpfWCYcl8nxTKk-qpkbevQ83usYCMMQCfIX7keTGKOE"
-    },
-    {
-     "t": "대구시, 정부 공모 탈락에... \"자체 돔구장 건립하겠다\"",
-     "u": "https://www.chosun.com/national/national_general/2026/12/31/LKQ6PLV3HVANRNEJ2FUYVZ5Z7M/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCEanangoGG39ygymJWoH4wNX9WTeAUFt5L3OXLDJFrTffLs25CnlGqfzmuRw"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "정치",
-   "sec2": []
-  },
-  {
-   "kw": "원자력 잠수함",
+   "kw": "이경실",
    "traffic": "",
    "news": [
     {
-     "t": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
-     "u": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
-     "s": "나우뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZvD8EdGVG0JG_mBqeZrjxe_rR91xQ274riHvh0ODUh4hOr6CK42O9OyQKGVA"
+     "t": "이경실, '코 성형' 전 사진 보니..확 달라진 분위기 \"콧방울 달라\"",
+     "u": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100180600013664",
+     "s": "스포츠조선",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4kH-xPgYY6swtMh_plzX8kKdDGN5JpYV3U-RY7tEd5Q3B-_zs9CxRxdSz07M"
     },
     {
-     "t": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
-     "u": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSBi91CByFuAscvW3ag46ZYYW6ymEDHUVIbRBuvWe-Bbe9m6cPW9KGWOgEQuxU"
+     "t": "이경실, 22세 코 성형 전 사진 공개… 이번엔 “광대를 좀 깎을까요?” 폭탄 발언",
+     "u": "https://www.bntnews.co.kr/article/view/bnt202612310229",
+     "s": "bnt뉴스",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQEgujMy6Q4ZyBQc4S0TFhCYIDHN1Dfn1WwxPeZhLJ-6bKEh6zJLUtwBeyJMk"
     },
     {
-     "t": "한 번도 안 만들어본 핵잠수함…정부, 내년 상세설계·건조 직행",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=04201686645683440&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNfghIe1Nm5Siq14lpHyUJQE_neTFl5SPN9YJsWXCp6UlsoZSdXm9jCW6Rjxg"
+     "t": "이경실, 코 성형했다…수술 전 20대 사진 쿨하게 공개 \"콧방울 달라\" (마이스킨)",
+     "u": "https://www.xportsnews.com/article/2234245",
+     "s": "엑스포츠뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRg-iOWmgzzumOPZMZtCAaLYmnFwSra0XexZhYWRUQdVdCnfvJYA789lAd72x0"
     }
    ],
    "mark": "down",
-   "d": -1,
-   "sec": "정치",
-   "sec2": [
-    "사회"
-   ]
+   "d": -5,
+   "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "노현정",
+   "traffic": "",
+   "news": [
+    {
+     "t": "‘현대家 며느리’ 노현정, 은퇴 20년 만에 전격 복귀… 유튜버 된다",
+     "u": "https://www.chosun.com/entertainments/celebrity/2026/12/29/MQ2DINZTGE2WKN3FMEYDOYRZGQ/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRGbaaHyzSpsGQP_JeZz-YN3aP9O-dqILGvxURSiaax95pgl9VYaoEP-vNZ03U"
+    },
+    {
+     "t": "[티조챗] '재벌 며느리' 왜 유튜버 됐나…집에 회사까지 넘어간 '현대 노현정' 행보 '화제'",
+     "u": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190119.html",
+     "s": "TV조선뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwTkqUDANcdfe3SVH-iVCJd8LcFmrfRc1-qOuJs-pYu3psGhJGpJZdI0D8Z3Y"
+    },
+    {
+     "t": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
+     "u": "https://www.hankyung.com/article/202612298893H",
+     "s": "한국경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT73s78XVfEEtLjPG-0mMRTUHi-YW_D7xVRJZSwNfgeugu0iMJZIYXvGLhZsiQ"
+    }
+   ],
+   "mark": "down",
+   "d": 0,
+   "sec": "연예"
   }
  ]
 }
