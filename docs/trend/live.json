@@ -635,7 +635,7 @@
   {
    "kw": "환율",
    "first": "07:46",
-   "last": "08:31",
+   "last": "08:46",
    "best": 1,
    "news": [
     {
@@ -721,7 +721,7 @@
   {
    "kw": "보증금",
    "first": "08:02",
-   "last": "08:31",
+   "last": "08:46",
    "best": 1,
    "news": [
     {
@@ -751,7 +751,7 @@
   {
    "kw": "치어리더",
    "first": "08:16",
-   "last": "08:31",
+   "last": "08:46",
    "best": 1,
    "news": [
     {
@@ -781,7 +781,7 @@
   {
    "kw": "해병대",
    "first": "08:31",
-   "last": "08:31",
+   "last": "08:46",
    "best": 1,
    "news": [
     {
@@ -811,7 +811,7 @@
   {
    "kw": "김세진",
    "first": "08:31",
-   "last": "08:31",
+   "last": "08:46",
    "best": 2,
    "news": [
     {
@@ -835,100 +835,127 @@
    ],
    "sec": "스포츠",
    "sec2": []
-  }
- ],
- "why": {
-  "카를로스 발레바": {
-   "why": "맨체스터 유나이티드 미드필더 카를로스 발레바가 개인 잔디 훈련에 복귀했대요.",
-   "topic": "카를로스 발레바 잔디 훈련 복귀",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "football training ground"
-   },
-   "img": "https://cdn.interfootball.co.kr/news/thumbnail/202612/701574_838499_3451_v150.jpg",
-   "imgs": "인터풋볼",
-   "imgu": "https://www.interfootball.co.kr/news/articleView.html?idxno=701574",
-   "story": "맨체스터 유나이티드 미드필더 카를로스 발레바가 햄스트링 부상에서 회복 중 개인 잔디 훈련을 재개했대요. 11월 초부터 경기에 나서지 못했던 발레바는 그동안 재활을 이어왔어요. 정확한 복귀 시점은 아직 정해지지 않았대요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8049/8393531229_72586669eb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6b1f6592-118d-49a8-ac27-f35b52cae3e4/thumb/?format=json",
-    "by": "AMISOM Public Information",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/61765479@N08/8393531229"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOuCZlfxIkZf5aspUORJKtTmDw6RhGNSH68uKFgrDGHLqgiWIrrmn9ir_M2bM"
   },
-  "kf-21 보라매": {
-   "why": "미국산 심장 문제와 트럼프의 수출 반대 가능성으로 발목이 잡힐 수 있대요.",
-   "topic": "KF-21 전투기 수출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
+  {
+   "kw": "sk하이닉스",
+   "first": "08:46",
+   "last": "08:46",
+   "best": 1,
+   "news": [
+    {
+     "t": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+     "u": "https://stock.mk.co.kr/news/view/1226647",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdEu1gO4fnrg8pU9Z8Rmb1yLRCSEUHQiIvgWNWNLMC90vZ1IldYMs6wv-TczE"
+    },
+    {
+     "t": "SK하이닉스, 2028년 SK서린빌딩 입주…강남 신사옥도 추진",
+     "u": "https://www.newspim.com/news/view/20261231000207",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgxgecGLvWaxxYkc3eMQ2eeuuqHGAPq98GrqOZug8h49PmIfX-tce3c6cA044"
+    },
+    {
+     "t": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
+     "u": "https://www.ajunews.com/view/20261231101805219",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjvJ1f0inXvNiAM56egENwxG3-K2nTBrosqbbQ3MtiVfyyK0rxD_cnk0p6aNk"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "kf-21 보라매",
+   "first": "08:46",
+   "last": "08:46",
+   "best": 2,
+   "news": [
+    {
+     "t": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+     "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+    },
+    {
+     "t": "姜국방, KF-21 타고 새해 첫날 지휘비행",
+     "u": "https://www.donga.com/news/People/article/all/20270101/135304287/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIw2rorWcEuUz3uwoSmtIZUqk-g4WkWDKUHoGaUSnX7DPBzP01ygH5fh8CH98"
+    },
+    {
+     "t": "강신철, 국방장관 최초로 전투기 지휘비행…새해 대비태세 점검(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20270101038751504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkcGj23PX-1dXSyvBQC13ZIp3EKWemkKG1UNWk25Th9tC7ZMLkhteJXqD72SQ"
+    }
+   ],
    "sec": "IT",
    "sec2": [
     "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "fighter jet flight"
-   },
-   "img": "https://imgnn.seoul.co.kr/img/upload/2026/12/23/SSC_20261223165857.jpg.webp",
-   "imgs": "나우뉴스",
-   "imgu": "https://nownews.seoul.co.kr/news/newsView.php?id=20261223601020",
-   "story": "필리핀이 한국형 초음속 전투기 KF-21 보라매를 도입할지 관심이 쏠려요. 한국 방산업계에서는 이르면 내년 1분기 안에 도입 여부가 결정될 수 있다는 관측이 나와요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8122/8635406996_44a5f75d40_b.jpg",
-    "s": "https://api.openverse.org/v1/images/fe96153a-606f-49a5-bf4c-37d451933179/thumb/?format=json",
-    "by": "NASA Goddard Photo and Video",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/24662369@N07/8635406996"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs5t3SkKwNGwxqr9IYCy1vo-AxY4p6JIIqoef9jVBJw5MWJ86l6iBa-nHt170"
+   ]
   },
-  "고덕역": {
-   "why": "강동구에서 고덕역 일대 개발 규제를 10여 년 만에 완화했대요.",
-   "topic": "고덕역 일대 개발규제 완화",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
+  {
+   "kw": "광장시장",
+   "first": "08:46",
+   "last": "08:46",
+   "best": 3,
+   "news": [
+    {
+     "t": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
+     "u": "https://www.fnnews.com/news/202701011023591460",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSintfQXuTb7yEyW56DVDaTQmHxzi-7IoQF0ZVWwA2LTg-p-qR2Q-AH-E4LmHk"
+    },
+    {
+     "t": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
+     "u": "https://www.mk.co.kr/news/society/12247649",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmopJJIUA3qh6-jc_rrlNyQRHIPxzWminV0vhVqMF8L5LpEuivgp7FkfsoulY"
+    },
+    {
+     "t": "화장실 앞 바닥에 식재료 발로 '꾹꾹'…광장시장 또 논란",
+     "u": "https://www.mt.co.kr/society/2027/01/01/2026123123084383770",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkGPLML5qzDV5iCup1t4YygYjlk-mcOTRa6ofx6AwMHJZYRQsPMWLYvgSiJhM"
+    }
+   ],
+   "sec": "생활",
    "sec2": [
     "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "urban development construction site"
-   },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2026/12/28/AKR20261228037400004_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228037400004",
-   "story": "서울 강동구가 고덕역 일대 상업용지의 개발 규제를 10여 년 만에 완화했대요. 지하철 9호선 연장과 인근 공동주택 재건축 등 변화된 도시 환경을 반영했어요. 이번 조치로 대규모 복합개발이 유도될 예정이래요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/159/348699072_1393b5c587_b.jpg",
-    "s": "https://api.openverse.org/v1/images/506b2d71-03e4-41d8-9804-e73bce0dda9c/thumb/?format=json",
-    "by": "Nik Cubrilovic",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/78294777@N00/348699072"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnfGY8aFE8iH-qgGyUFB5Q5SgQ4m7x4jnBRHOXDSoVY8UTvW4JvYNV4hP5Guw"
+   ]
   },
+  {
+   "kw": "일산화탄소 중독",
+   "first": "08:46",
+   "last": "08:46",
+   "best": 6,
+   "news": [
+    {
+     "t": "강원 삼척서 일가족 3명 일산화탄소 중독 추정…병원 이송",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753712",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_TzQ06_7AKmvogj7Cb9z-3-4xJJy3ttkEMiuN-1NkjZ8USuddKBBcf0wOamM"
+    },
+    {
+     "t": "새해 첫날 춘천 아파트 화재‥한밤중 29명 대피·4명 부상",
+     "u": "https://imnews.imbc.com/news/2027/society/article/10004606_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9IHwoOrCVCz6HMVqJaOtd5LEOHGF2DRSVgfdcndx-lMyyhpGLm4nOJdhN2k"
+    },
+    {
+     "t": "삼척 일가족 3명, 숯불 고기 구워 먹고 잠들었다 일산화탄소 중독 의심",
+     "u": "https://www.chosun.com/national/regional/2027/01/01/TSYJFKP3SNBN3I3UVMWJ4DYJD4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT80NYv5Xh7TD3TaLhWSceLi6XCMTnN1-3_gvr-oFx6dAvcoMSzkx4YbDcOWqs"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  }
+ ],
+ "why": {
   "음주 운전": {
    "why": "성탄절 전날 강원 원주에서 음주운전 사고로 1명이 사망하고 2명이 부상당했대요.",
    "topic": "원주 음주운전 사고",
@@ -18219,68 +18246,6 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
   },
-  "보증금": {
-   "why": "나인원한남이 4000만원에 계약됐대요.",
-   "topic": "서울 아파트 월세 최고가",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury apartment building seoul"
-   },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135302657.1.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
-   "story": "지난해 서울에서 월세가 가장 비싼 아파트는 용산구 한남동 나인원한남으로 월세 4000만 원에 계약됐어요. 월세 1000만 원 이상 계약도 전년보다 27% 가량 늘었대요. 서울 아파트 평균 월세가 모두 100만 원을 넘어서는 등 주거비 부담이 이어지고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkFpqkHy2ttrt8ZbglLZm9DUMRdzC8RDBPDPVkw9dxZPaFFdgM_4F7J2qFvk",
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/06/East_View_from_N-Seoul_Tower.jpg",
-    "s": "https://api.openverse.org/v1/images/e5c14980-09d8-405f-8451-39d2418469af/thumb/?format=json",
-    "by": "InSapphoWeTrust from Los Angeles, Califo",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=55371216"
-   }
-  },
-  "해병대": {
-   "why": "김규하 합참의장이 취임 후 처음으로 해병대 2사단 군사대비태세 현장을 점검했대요.",
-   "topic": "합참의장 해병대 2사단 점검",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military inspection base"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122414920001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/PYH20261224149200013",
-   "story": "해병대 1사단 작전통제권이 육군에서 해병대로 전환되고 준4군 체제 추진이 본격화되었어요. 박성순 해병대사령관은 새해 첫날 최전방 2사단을 찾아 현장 지도를 실시했어요. 한편 해병대에서 복무 중인 정동원은 새해 인사를 전하며 전역을 앞둔 근황을 알렸어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7360/16209170178_243c5812f2_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b0b7168b-4344-42b7-8301-fff7f8f5a618/thumb/?format=json",
-    "by": "Defence Images",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/48399297@N04/16209170178"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLfoGb6ITbtWRYhnzCR1CVLeAnewp4ypI0EOg7xcvY8KUpg3mH-z0aNmR21A"
-  },
   "중국": {
    "why": "폭격된 쿠바의 드론 시설이 처음 공개되었으며 중국에 의존해 드론을 개발해왔대요.",
    "topic": "쿠바 중국 의존 드론 개발",
@@ -18341,6 +18306,30 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfRH2_08iBR0Rcymz7DUo78g9yF9gjw3dcYjUaIfsYuTYt48y0ZpxW1IqmyE"
   },
+  "박용진": {
+   "why": "안전성 전제로 테슬라 FSD 국내 도입을 허용해야 한다고 밝혔대요.",
+   "topic": "박용진 테슬라 FSD 도입 주장",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "person",
+    "q": "박용진"
+   },
+   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.8148641da03c44129b97313bfe959272_R.jpg",
+   "imgs": "매일경제",
+   "imgu": "https://www.mk.co.kr/news/business/12246763",
+   "story": "박용진 대통령 직속 규제합리화위원회 부위원장이 대학가 학생총회를 두고 우리보다 낫다고 평가했어요. 학생총회를 통해 보여준 성숙한 민주주의의 한 단면이라고 강조했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
+  },
   "치어리더": {
    "why": "치어리더들이 다양한 매력을 뽐내는 사진들이 공개됐대요.",
    "topic": "치어리더들의 상큼한 근황",
@@ -18372,24 +18361,69 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnEH-4TCKm2is2sJDEtqm3cL7Q-jZCi4x0E9RDwCGWJeiBy4lp2ncemd4xY-w"
   },
-  "김세진": {
-   "why": "공격 성공률 28%로 창단 첫 2연승! 김세진 감독 비결 대체 뭐길래",
+  "kf-21 보라매": {
+   "why": "미국산 심장 문제와 트럼프의 수출 반대 가능성으로 발목이 잡힐 수 있대요.",
+   "topic": "KF-21 전투기 수출",
    "tag": "",
-   "by": "기사",
-   "g": 1,
+   "by": "AI",
    "ev": "",
-   "topic": "",
-   "n": 1,
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
    "iqt": 1,
-   "ai": 1,
-   "imgt": 1,
-   "img": "https://www.chosun.com/resizer/v2/GI4WCZRZGA2DCYJXMUYWINZRHA.jpg?auth=ba7b4883bc200be14a3f7dfbeb0fa1a21b7c379fffc46366833a2e7fe4ac7565&width=1200&height=630&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/"
+   "iq": {
+    "t": "thing",
+    "q": "fighter jet flight"
+   },
+   "img": "https://imgnn.seoul.co.kr/img/upload/2026/12/23/SSC_20261223165857.jpg.webp",
+   "imgs": "나우뉴스",
+   "imgu": "https://nownews.seoul.co.kr/news/newsView.php?id=20261223601020",
+   "story": "강신철 국방부 장관이 새해 첫날 한국형 전투기 KF-21에 탑승해 지휘비행을 했어요. 군사대비태세를 점검한 것으로 현직 국방수장의 공군 전투기 탑승은 처음이에요. KAI는 KF-21 양산 8호기를 공군에 인도했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8122/8635406996_44a5f75d40_b.jpg",
+    "s": "https://api.openverse.org/v1/images/fe96153a-606f-49a5-bf4c-37d451933179/thumb/?format=json",
+    "by": "NASA Goddard Photo and Video",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/24662369@N07/8635406996"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQs5t3SkKwNGwxqr9IYCy1vo-AxY4p6JIIqoef9jVBJw5MWJ86l6iBa-nHt170"
   },
-  "박용진": {
-   "why": "안전성 전제로 테슬라 FSD 국내 도입을 허용해야 한다고 밝혔대요.",
-   "topic": "박용진 테슬라 FSD 도입 주장",
+  "일산화탄소 중독": {
+   "why": "강원 삼척서 일가족 3명이 숯불 고기를 구워 먹고 잠들었다가 일산화탄소 중독으로 병원 이송됐대요.",
+   "topic": "삼척 일가족 일산화탄소 중독",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "ambulance hospital emergency"
+   },
+   "img": "https://image.imnews.imbc.com/news/2027/society/article/__icsFiles/afieldfile/2027/01/01/muyeon5556_20270101_065149_8f7e658d.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2027/society/article/10004606_36918.html",
+   "story": "강원 삼척의 한 주택에서 일가족 3명이 거실에서 숯불로 고기를 구워 먹은 뒤 잠들었다가 병원으로 이송됐어요. 이들은 일산화탄소 중독 의심 증세를 보였어요. 경찰은 밀폐된 실내에서 숯불을 사용한 것으로 보고 정확한 사고 원인을 조사하고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5031/5893752031_c0c8133972_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bddaedd6-410a-4cd0-8176-c7f875298a9f/thumb/?format=json",
+    "by": "lydia_shiningbrightly",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31917220@N07/5893752031"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_TzQ06_7AKmvogj7Cb9z-3-4xJJy3ttkEMiuN-1NkjZ8USuddKBBcf0wOamM"
+  },
+  "sk하이닉스": {
+   "why": "SK하이닉스가 그룹 본사에 전략과 영업을 모으고 2028년 서린빌딩에 입주한대요.",
+   "topic": "SK하이닉스 본사 이전 추진",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -18399,17 +18433,55 @@
    ],
    "iqt": 1,
    "iq": {
-    "t": "person",
-    "q": "박용진"
+    "t": "thing",
+    "q": "corporate headquarters building"
    },
-   "img": "https://pimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.8148641da03c44129b97313bfe959272_R.jpg",
-   "imgs": "매일경제",
-   "imgu": "https://www.mk.co.kr/news/business/12246763",
-   "story": "박용진 대통령 직속 규제합리화위원회 부위원장이 대학가 학생총회를 두고 우리보다 낫다고 평가했어요. 학생총회를 통해 보여준 성숙한 민주주의의 한 단면이라고 강조했어요.",
+   "img": "https://stock.mk.co.kr/photos/20270102/PYH2025101613630001300_P4.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1226647",
+   "story": "SK하이닉스가 전략과 영업 등 핵심 조직을 서울 종로구 SK서린빌딩으로 이전해요. 강남 신사옥 건립도 함께 추진하고 있어요. 경기 이천과 성남 등지에 흩어져 있던 조직들이 그룹 컨트롤타워로 모이는 거래요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/1/19/Stardock_Corporation_Headquarters_building_Plymouth_Michigan.JPG",
+    "s": "https://api.openverse.org/v1/images/f69b8c86-6390-41e3-ae59-b91a18c3191f/thumb/?format=json",
+    "by": "Dwight Burdette",
+    "lic": "CC BY 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=15510457"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdEu1gO4fnrg8pU9Z8Rmb1yLRCSEUHQiIvgWNWNLMC90vZ1IldYMs6wv-TczE"
+  },
+  "해병대": {
+   "why": "김규하 합참의장이 취임 후 처음으로 해병대 2사단 군사대비태세 현장을 점검했대요.",
+   "topic": "합참의장 해병대 2사단 점검",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military inspection base"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2026/12/24/PYH2026122414920001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/PYH20261224149200013",
+   "story": "해병대 1사단 작전통제권이 육군에서 해병대로 전환되고 준4군 체제 추진이 본격화되었어요. 박성순 해병대사령관은 새해 첫날 최전방 2사단을 찾아 현장 지도를 실시했어요. 한편 해병대에서 복무 중인 정동원은 새해 인사를 전하며 전역을 앞둔 근황을 알렸어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7360/16209170178_243c5812f2_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b0b7168b-4344-42b7-8301-fff7f8f5a618/thumb/?format=json",
+    "by": "Defence Images",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/48399297@N04/16209170178"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmLfoGb6ITbtWRYhnzCR1CVLeAnewp4ypI0EOg7xcvY8KUpg3mH-z0aNmR21A"
   },
   "환율": {
    "why": "금리가 1∼2차례 더 오를듯하다며 환율 전망이 엇갈렸대요.",
@@ -18439,6 +18511,83 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=200006728"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
+  },
+  "보증금": {
+   "why": "나인원한남이 4000만원에 계약됐대요.",
+   "topic": "서울 아파트 월세 최고가",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "luxury apartment building seoul"
+   },
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135302657.1.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Economy/article/all/20270101/135302608/1",
+   "story": "지난해 서울에서 월세가 가장 비싼 아파트는 용산구 한남동 나인원한남으로 월세 4000만 원에 계약됐어요. 월세 1000만 원 이상 계약도 전년보다 27% 가량 늘었대요. 서울 아파트 평균 월세가 모두 100만 원을 넘어서는 등 주거비 부담이 이어지고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBkFpqkHy2ttrt8ZbglLZm9DUMRdzC8RDBPDPVkw9dxZPaFFdgM_4F7J2qFvk",
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/06/East_View_from_N-Seoul_Tower.jpg",
+    "s": "https://api.openverse.org/v1/images/e5c14980-09d8-405f-8451-39d2418469af/thumb/?format=json",
+    "by": "InSapphoWeTrust from Los Angeles, Califo",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=55371216"
+   }
+  },
+  "김세진": {
+   "why": "공격 성공률 28%로 창단 첫 2연승! 김세진 감독 비결 대체 뭐길래",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "",
+   "n": 2,
+   "ai": 2,
+   "iqt": 1,
+   "imgt": 1,
+   "img": "https://www.chosun.com/resizer/v2/GI4WCZRZGA2DCYJXMUYWINZRHA.jpg?auth=ba7b4883bc200be14a3f7dfbeb0fa1a21b7c379fffc46366833a2e7fe4ac7565&width=1200&height=630&smart=true",
+   "imgs": "조선일보",
+   "imgu": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/"
+  },
+  "광장시장": {
+   "why": "화장실 앞 배수구에 식재료를 놓고 발로 꾹꾹 누르는 모습이 포착돼 또 논란이래요.",
+   "topic": "광장시장 위생 논란 재발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "traditional food market"
+   },
+   "img": "https://image.fnnews.com/resource/media/image/2027/01/01/202701011025482753_e.jpg",
+   "imgs": "파이낸셜뉴스",
+   "imgu": "https://www.fnnews.com/news/202701011023591460",
+   "story": "서울 광장시장에서 한 상인이 화장실 앞 배수구에 식재료 자루를 놓고 발로 밟아 씻는 모습이 포착됐어요. JTBC 사건반장을 통해 제보 영상이 공개되면서 위생 논란이 일고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Traditional_Food_Markets_%287%29.jpg",
+    "s": "https://api.openverse.org/v1/images/fabfe364-3525-46a2-b52a-c4c35d25374a/thumb/?format=json",
+    "by": "Myousry6666",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=164280866"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSintfQXuTb7yEyW56DVDaTQmHxzi-7IoQF0ZVWwA2LTg-p-qR2Q-AH-E4LmHk"
   }
  },
  "recent": [
@@ -19187,112 +19336,6 @@
    "sec2": []
   },
   {
-   "kw": "농협",
-   "news": [
-    {
-     "t": "NH농협캐피탈, 양재영 신임 대표 선임… 실적 회복 과제",
-     "u": "https://it.chosun.com/news/articleView.html?idxno=3000000004404",
-     "s": "IT조선",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMMEt6pTcJ6KAZhI6vOyo6eBf6tPxwD2Yr5ZoOg5FBgfdfhg4G0A_N7RabVFk"
-    },
-    {
-     "t": "NH농협캐피탈 대표에 양재영 선임, 전 NH농협금융지주 리스크관리 부사장",
-     "u": "https://www.businesspost.co.kr/BP?command=article_view&num=455558",
-     "s": "비즈니스포스트",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJHQxRqu_yP50xCBrAzRQyU95tqhN4AN_f3_N966TIVz0u4mYFj_YXTEeIltg"
-    },
-    {
-     "t": "양재영 농협캐피탈 대표 취임…\"자산건전성 높이겠다\"",
-     "u": "https://www.newsworks.co.kr/news/articleView.html?idxno=908499",
-     "s": "뉴스웍스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSVYgHaPa5l6g0DAK8Mx7FTWFrlqwkAVEIOdNswuhJXbK72o8K8vmDy_mB3mCA"
-    }
-   ],
-   "at": "2026-12-30 08:31",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "두산에너빌리티",
-   "news": [
-    {
-     "t": "두산에너빌리티, 中 초합금·터빈 부품 기업 '웨지 에비에이션'과 기술·공급망 협력 모색",
-     "u": "https://www.theguru.co.kr/news/article.html?no=111596",
-     "s": "더구루",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrJIFinf6aoIkg6TD7F_8SSC14lZwScePRiguPEMOhufwks0KCJfs6xMmW2NY"
-    },
-    {
-     "t": "[단독] HD현대 변압기·두산 터빈…텍사스서 일감 챙긴다",
-     "u": "https://www.mk.co.kr/news/business/12243736",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCYMMOZpehLr_SznwxzudH7ymKyYoHDG3ZkzsZp7xALkNrjOiVLQrySjv_TNU"
-    },
-    {
-     "t": "고점서 60% '뚝'…증권가가 '최선호주' 고집하는 이 회사 [종목e슈]",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01318566645682456&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA-BRIGr4HGKzcwPoGYHDzE3qxMJoVX4kUoqHAJPvKuS2F0vzgmElQygruLOQ"
-    }
-   ],
-   "at": "2026-12-30 08:31",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
-   "kw": "보안뉴스",
-   "news": [
-    {
-     "t": "카카오클라우드도 뚫렸다‥개인·접속인증 정보 유출",
-     "u": "https://imnews.imbc.com/news/2026/econo/article/10003892_36932.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7j3XlGYtA53-vvUAtCI-2hr4JVvVkrGNmyc1WRwrhAfYY2lJKQTXdL7LyRBQ"
-    },
-    {
-     "t": "정부, 잇단 해킹에 클라우드 업계 긴급소집…\"보안 점검 강화\"(종합)",
-     "u": "https://www.yna.co.kr/view/AKR20261229073351017",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMle3XFeR2MbfjJM0cxNh49RkA65vJhO3P5rKlDA0ulufmHcXEBahQuR_kTww"
-    },
-    {
-     "t": "카카오클라우드도 뚫렸다…한 달 새 국내 클라우드 3사 줄줄이 해킹",
-     "u": "https://www.khan.co.kr/article/202612291508001",
-     "s": "경향신문",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS477O6E4gOMVNnaKAQAWa1Vy5hzkhRzbT2FAtEhIbEvPE2vqSC_qKrQTPmD2o"
-    }
-   ],
-   "at": "2026-12-30 08:31",
-   "sec": "IT",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "운세",
-   "news": [
-    {
-     "t": "[오늘의 운세] 12월 30일 수요일 (음력 11월 22일) 띠별 운세",
-     "u": "https://www.kyeonggi.com/article/20261211580472",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHQdGStCVUwxykrEPBMT9Y0Dff4XSTojP13coeRXTTNZwxwTb2gwiPEI29w08"
-    },
-    {
-     "t": "[오늘의 운세] 2026년 12월 30일 띠별 운세",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01912246645683768&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTns2e79QjsqBYiTpB3z1ZVocfLFUdz3PuDTedEkL_wz4xvMIZJL3-zpIJoi4A"
-    },
-    {
-     "t": "[오늘의 운세/12월 30일]",
-     "u": "https://www.donga.com/news/Culture/article/all/20261230/135287643/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR06jYs5MkUFRbyOfyDuH-mBvo17uXhewwrsE_M3SSDGX0SGsl6Dquc2W_8nPA"
-    }
-   ],
-   "at": "2026-12-30 08:31",
-   "sec": "생활",
-   "sec2": []
-  },
-  {
    "kw": "출연료",
    "news": [
     {
@@ -19319,32 +19362,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "필라델피아 반도체 지수",
-   "news": [
-    {
-     "t": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwladK-kox4SHnTzP0JK_aBByIoKr7HnvVetSH65xd17BHadzkTbPN1Y3_k2g"
-    },
-    {
-     "t": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리",
-     "u": "https://www.yna.co.kr/view/AKR20261230014000009",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTN_zPpINOb6ALrWEpmI-Imf2ODTieEY1a4Bit18qovtvux-chJRhWqOUBdwW0"
-    },
-    {
-     "t": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓",
-     "u": "https://stock.mk.co.kr/news/view/1225308",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUX3VCvUGK_AgtCaZMBCgZ23TD076qynSHmMKuEAIU7J-i_I_MgZM2nC08EBU"
-    }
-   ],
-   "at": "2026-12-30 08:31",
-   "sec": "경제",
-   "sec2": []
   },
   {
    "kw": "이민정",
@@ -20379,7 +20396,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyMS-sJ3LwxcjvsbsCo_LpcVStmYf0BhUqrZjupivmJXingffOg7d1L7fBJxg"
     }
    ],
-   "at": "2027-01-02 08:31",
+   "at": "2027-01-02 08:46",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -28763,7 +28780,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNZBXXytdxkLsHm1N3rp-TzroaJaW_bMECwZU5f7BATjGnjfppGlURj3wrm0"
     }
    ],
-   "at": "2027-01-02 08:31",
+   "at": "2027-01-02 08:46",
    "sec": "경제",
    "sec2": []
   },
@@ -28815,7 +28832,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLYXs91wZ9lheLCXUGX3UzlEOdQmnaQKt_-C_DwUJcvhYT98yhDQYaUnYb4fM"
     }
    ],
-   "at": "2027-01-02 08:31",
+   "at": "2027-01-02 08:46",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28843,7 +28860,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9gI2QGZbyH5J3-EoW_zUAEa-oBbGAP7RjQ13HbgpolXXtAgsMOT313KYIBtA"
     }
    ],
-   "at": "2027-01-02 08:31",
+   "at": "2027-01-02 08:46",
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -28871,18 +28888,218 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqdhDiRuUlrH8oLcVDSHwfCkNtAuSAd76CpkamqpNE8vLTaO2lypAaT2J_7jw"
     }
    ],
-   "at": "2027-01-02 08:31",
+   "at": "2027-01-02 08:46",
    "sec": "스포츠",
+   "sec2": []
+  },
+  {
+   "kw": "sk하이닉스",
+   "news": [
+    {
+     "t": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+     "u": "https://stock.mk.co.kr/news/view/1226647",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdEu1gO4fnrg8pU9Z8Rmb1yLRCSEUHQiIvgWNWNLMC90vZ1IldYMs6wv-TczE"
+    },
+    {
+     "t": "SK하이닉스, 2028년 SK서린빌딩 입주…강남 신사옥도 추진",
+     "u": "https://www.newspim.com/news/view/20261231000207",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgxgecGLvWaxxYkc3eMQ2eeuuqHGAPq98GrqOZug8h49PmIfX-tce3c6cA044"
+    },
+    {
+     "t": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
+     "u": "https://www.ajunews.com/view/20261231101805219",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjvJ1f0inXvNiAM56egENwxG3-K2nTBrosqbbQ3MtiVfyyK0rxD_cnk0p6aNk"
+    }
+   ],
+   "at": "2027-01-02 08:46",
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "kf-21 보라매",
+   "news": [
+    {
+     "t": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+     "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+    },
+    {
+     "t": "姜국방, KF-21 타고 새해 첫날 지휘비행",
+     "u": "https://www.donga.com/news/People/article/all/20270101/135304287/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIw2rorWcEuUz3uwoSmtIZUqk-g4WkWDKUHoGaUSnX7DPBzP01ygH5fh8CH98"
+    },
+    {
+     "t": "강신철, 국방장관 최초로 전투기 지휘비행…새해 대비태세 점검(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20270101038751504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkcGj23PX-1dXSyvBQC13ZIp3EKWemkKG1UNWk25Th9tC7ZMLkhteJXqD72SQ"
+    }
+   ],
+   "at": "2027-01-02 08:46",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "광장시장",
+   "news": [
+    {
+     "t": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
+     "u": "https://www.fnnews.com/news/202701011023591460",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSintfQXuTb7yEyW56DVDaTQmHxzi-7IoQF0ZVWwA2LTg-p-qR2Q-AH-E4LmHk"
+    },
+    {
+     "t": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
+     "u": "https://www.mk.co.kr/news/society/12247649",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmopJJIUA3qh6-jc_rrlNyQRHIPxzWminV0vhVqMF8L5LpEuivgp7FkfsoulY"
+    },
+    {
+     "t": "화장실 앞 바닥에 식재료 발로 '꾹꾹'…광장시장 또 논란",
+     "u": "https://www.mt.co.kr/society/2027/01/01/2026123123084383770",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkGPLML5qzDV5iCup1t4YygYjlk-mcOTRa6ofx6AwMHJZYRQsPMWLYvgSiJhM"
+    }
+   ],
+   "at": "2027-01-02 08:46",
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ]
+  },
+  {
+   "kw": "일산화탄소 중독",
+   "news": [
+    {
+     "t": "강원 삼척서 일가족 3명 일산화탄소 중독 추정…병원 이송",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753712",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_TzQ06_7AKmvogj7Cb9z-3-4xJJy3ttkEMiuN-1NkjZ8USuddKBBcf0wOamM"
+    },
+    {
+     "t": "새해 첫날 춘천 아파트 화재‥한밤중 29명 대피·4명 부상",
+     "u": "https://imnews.imbc.com/news/2027/society/article/10004606_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9IHwoOrCVCz6HMVqJaOtd5LEOHGF2DRSVgfdcndx-lMyyhpGLm4nOJdhN2k"
+    },
+    {
+     "t": "삼척 일가족 3명, 숯불 고기 구워 먹고 잠들었다 일산화탄소 중독 의심",
+     "u": "https://www.chosun.com/national/regional/2027/01/01/TSYJFKP3SNBN3I3UVMWJ4DYJD4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT80NYv5Xh7TD3TaLhWSceLi6XCMTnN1-3_gvr-oFx6dAvcoMSzkx4YbDcOWqs"
+    }
+   ],
+   "at": "2027-01-02 08:46",
+   "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-02 08:31",
+ "updated": "2027-01-02 08:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "sk하이닉스",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "SK하이닉스, 그룹 본사에 전략·영업 모은다…강남엔 신사옥",
+     "u": "https://stock.mk.co.kr/news/view/1226647",
+     "s": "매일경제 마켓",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdEu1gO4fnrg8pU9Z8Rmb1yLRCSEUHQiIvgWNWNLMC90vZ1IldYMs6wv-TczE"
+    },
+    {
+     "t": "SK하이닉스, 2028년 SK서린빌딩 입주…강남 신사옥도 추진",
+     "u": "https://www.newspim.com/news/view/20261231000207",
+     "s": "뉴스핌",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgxgecGLvWaxxYkc3eMQ2eeuuqHGAPq98GrqOZug8h49PmIfX-tce3c6cA044"
+    },
+    {
+     "t": "SK하이닉스, 2028년 서린빌딩 입주…반도체 중심축 부각",
+     "u": "https://www.ajunews.com/view/20261231101805219",
+     "s": "아주경제",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjvJ1f0inXvNiAM56egENwxG3-K2nTBrosqbbQ3MtiVfyyK0rxD_cnk0p6aNk"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "IT"
+   ]
+  },
+  {
+   "kw": "kf-21 보라매",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+     "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+    },
+    {
+     "t": "姜국방, KF-21 타고 새해 첫날 지휘비행",
+     "u": "https://www.donga.com/news/People/article/all/20270101/135304287/2",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIw2rorWcEuUz3uwoSmtIZUqk-g4WkWDKUHoGaUSnX7DPBzP01ygH5fh8CH98"
+    },
+    {
+     "t": "강신철, 국방장관 최초로 전투기 지휘비행…새해 대비태세 점검(종합)",
+     "u": "https://www.yna.co.kr/view/AKR20270101038751504",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTkcGj23PX-1dXSyvBQC13ZIp3EKWemkKG1UNWk25Th9tC7ZMLkhteJXqD72SQ"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ]
+  },
+  {
+   "kw": "광장시장",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "하수구 앞에서 마늘 자루 발로 꾹꾹?...광장시장, 위생 논란 또",
+     "u": "https://www.fnnews.com/news/202701011023591460",
+     "s": "파이낸셜뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSintfQXuTb7yEyW56DVDaTQmHxzi-7IoQF0ZVWwA2LTg-p-qR2Q-AH-E4LmHk"
+    },
+    {
+     "t": "“또 광장시장이야?”…화장실 앞 배수구에 식재료 놓고 발로 ‘꾹꾹’",
+     "u": "https://www.mk.co.kr/news/society/12247649",
+     "s": "매일경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmopJJIUA3qh6-jc_rrlNyQRHIPxzWminV0vhVqMF8L5LpEuivgp7FkfsoulY"
+    },
+    {
+     "t": "화장실 앞 바닥에 식재료 발로 '꾹꾹'…광장시장 또 논란",
+     "u": "https://www.mt.co.kr/society/2027/01/01/2026123123084383770",
+     "s": "머니투데이",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkGPLML5qzDV5iCup1t4YygYjlk-mcOTRa6ofx6AwMHJZYRQsPMWLYvgSiJhM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "생활",
+   "sec2": [
+    "사회"
+   ]
+  },
   {
    "kw": "해병대",
    "traffic": "1000+",
@@ -28906,12 +29123,40 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyMS-sJ3LwxcjvsbsCo_LpcVStmYf0BhUqrZjupivmJXingffOg7d1L7fBJxg"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -3,
    "sec": "사회",
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "일산화탄소 중독",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "강원 삼척서 일가족 3명 일산화탄소 중독 추정…병원 이송",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753712",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_TzQ06_7AKmvogj7Cb9z-3-4xJJy3ttkEMiuN-1NkjZ8USuddKBBcf0wOamM"
+    },
+    {
+     "t": "새해 첫날 춘천 아파트 화재‥한밤중 29명 대피·4명 부상",
+     "u": "https://imnews.imbc.com/news/2027/society/article/10004606_36918.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQj9IHwoOrCVCz6HMVqJaOtd5LEOHGF2DRSVgfdcndx-lMyyhpGLm4nOJdhN2k"
+    },
+    {
+     "t": "삼척 일가족 3명, 숯불 고기 구워 먹고 잠들었다 일산화탄소 중독 의심",
+     "u": "https://www.chosun.com/national/regional/2027/01/01/TSYJFKP3SNBN3I3UVMWJ4DYJD4/",
+     "s": "조선일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT80NYv5Xh7TD3TaLhWSceLi6XCMTnN1-3_gvr-oFx6dAvcoMSzkx4YbDcOWqs"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
   },
   {
    "kw": "치어리더",
@@ -28937,7 +29182,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "스포츠",
    "sec2": [
     "연예"
@@ -28945,7 +29190,7 @@
   },
   {
    "kw": "보증금",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "월세 최고가 서울 아파트는 ‘나인원한남’…4000만원 계약",
@@ -28967,7 +29212,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28997,43 +29242,13 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -5,
    "sec": "경제",
    "sec2": []
   },
   {
-   "kw": "박용진",
-   "traffic": "500+",
-   "news": [
-    {
-     "t": "현대차 위해 테슬라 FSD 막자? 한미 술렁케 한 박용진 발언",
-     "u": "https://www.joongang.co.kr/article/25492286",
-     "s": "중앙일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzCxHPglyJ7Y5s92WDRSTrjtPq24tJQVgINm1qCnbHeycIfrjuR9VH2_H7IcI"
-    },
-    {
-     "t": "[전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국내 도입 허용해야 내년 자율주행 특구 속도 낼 것” 미국도 중국도 자율주행 중 우리나라는 언제?",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753026",
-     "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXOtVAwZSTTchsFrPAk1jlM175TI0eZV5SgkCeZsnIIuACYGU8xy435BeXA5k"
-    },
-    {
-     "t": "[NNA] 대만, 테슬라 'TAD' 일반 도로 시험 승인…2027년 판매 기대",
-     "u": "https://www.ajunews.com/view/20261230135607097",
-     "s": "아주경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPPcaQJdort77OqP-tyGqrj0dZ6S51i6xQlQKr6S4SH1FUzb5ipj6wfao1K8g"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
-   "sec2": [
-    "IT"
-   ]
-  },
-  {
    "kw": "사관학교",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "육군3사관학교 모집홍보로 지난해 지원율 2배 증가…정시 지원자 수 7년 만에 증가세로",
@@ -29055,7 +29270,7 @@
     }
    ],
    "mark": "down",
-   "d": -2,
+   "d": -4,
    "sec": "사회",
    "sec2": [
     "경제"
@@ -29063,7 +29278,7 @@
   },
   {
    "kw": "중국",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "中, 중국차 美판매 금지법에 보복 예고…\"적시에 조치 발표\"(종합)",
@@ -29085,94 +29300,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "중앙일보",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[보도설명자료][12.31.목 중앙일보] '대통령지시' 건보특사경, 의정 충돌 핵으로 떴다 관련",
-     "u": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
-     "s": "대한민국 정책브리핑",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
-    },
-    {
-     "t": "[단독] 연구용역 8년간 82억뿐…혁신도시 산학연 협력 ‘헛바퀴’",
-     "u": "https://www.koreadaily.com/article/20261230120128983",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUA3V6qaWJuFrtW_hG3MDqh_g1dNx7WGlhFjfpVNo1Aa_rx5QEs5k9SGpi204"
-    },
-    {
-     "t": "덩치만 커진 강원혁신도시, 입주기업 10곳 중 9곳 ‘5인 미만 영세기업’⋯이제는 ‘파이’ 키워야",
-     "u": "https://www.kwnews.co.kr/article/20261228500604",
-     "s": "강원일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "김도영",
-   "traffic": "",
-   "news": [
-    {
-     "t": "‘유격수 김도영’ 새 시즌 출격 대기… “올해 타격왕까지 노려요”",
-     "u": "https://www.donga.com/news/Sports/article/all/20270102/135304316/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_lGqoBs8Bzz9X9d_I8Jl7jGOtuUo9BeYE0Y2pFNFPxVBeGEWt5bLYj5GlEh8"
-    },
-    {
-     "t": "유격수 홈런왕에 타격왕까지...언제나 상상 그대로, 새로운 도전 나서는 슈퍼스타 또 어떤 이정표를 세울까",
-     "u": "https://www.chosun.com/sports/baseball/2027/01/01/GAYTON3GMY4GIODDGNTDQZBSMQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR_9YL7O00D2ZH46Ymm0z3tMSuWhSEpLPRs8Q4r-beBHpTcYZqSAONMaF-YIzk"
-    },
-    {
-     "t": "[신년기획] '308억 대박' 구자욱-'MLB 도전' 곽빈, KBO리그 주목할 한국인 선수 공동 1위!…'유격수 변신' 김도영도 핫 이슈→안우진·구창모도 표 얻었다",
-     "u": "https://www.xportsnews.com/article/2234080",
-     "s": "엑스포츠뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-CJbg3s-8gbm72tNyM2pQcAxyHuMyq5yVPuF2zq1R9vRpkLnM5qJHlqg9Uvk"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "버닝썬",
-   "traffic": "",
-   "news": [
-    {
-     "t": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
-     "u": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
-     "s": "머니투데이",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
-    },
-    {
-     "t": "한서희 \"필로폰 투약 가장 후회…엄마는 알고 있었다더라\" 울컥",
-     "u": "https://www.news1.kr/society/general-society/6403359",
-     "s": "뉴스1",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR-lH1as0ClXpnOCx_Q-SCh0_7NhgObP53QXBATJv57AtO8FgmHsL1ofXO2Wc"
-    },
-    {
-     "t": "마약이 이미 일상?…'하이 코리아' 특별 상영회",
-     "u": "https://www.etnews.com/20261231000013",
-     "s": "전자신문",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "연예"
+   "sec": "사회"
   }
  ]
 }
