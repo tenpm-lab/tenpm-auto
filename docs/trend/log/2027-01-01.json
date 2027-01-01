@@ -826,7 +826,7 @@
 "kw": "김영훈",
 "best": 1,
 "first": "14:16",
-"last": "15:47",
+"last": "16:01",
 "sec": "사회",
 "why": "김영훈 장관이 정년 연장을 미룰 수 없으며 상생 고용방안을 마련하겠다고 밝혔대요.",
 "ev": "",
@@ -845,7 +845,7 @@
 "kw": "만성",
 "best": 1,
 "first": "14:31",
-"last": "15:47",
+"last": "16:01",
 "sec": "생활",
 "why": "고혈압과 통풍 등의 비대면 진료 이용이 50대 이상에서 81%나 늘었대요.",
 "ev": "",
@@ -876,7 +876,7 @@
 "kw": "총학생회",
 "best": 1,
 "first": "14:46",
-"last": "15:47",
+"last": "16:01",
 "sec": "사회",
 "why": "연단에 과잠을 걸고 연설한 부산대 총학생회장이 온라인에서 화제가 되었대요.",
 "ev": "",
@@ -907,7 +907,7 @@
 "kw": "군인",
 "best": 1,
 "first": "15:01",
-"last": "15:47",
+"last": "16:01",
 "sec": "연예",
 "why": "생일을 맞아 2억원을 기부해 군인과 환자를 보듬었대요.",
 "ev": "큰돈",
@@ -926,7 +926,7 @@
 "kw": "옌스 카스트로프",
 "best": 1,
 "first": "15:16",
-"last": "15:47",
+"last": "16:01",
 "sec": "스포츠",
 "why": "시속 104㎞ 중거리포로 구단 올해의 골을 수상했대요.",
 "ev": "",
@@ -957,7 +957,7 @@
 "kw": "김연경",
 "best": 1,
 "first": "15:31",
-"last": "15:47",
+"last": "16:01",
 "sec": "연예",
 "why": "김연경이 여성 운동선수 최초로 2026 MBC 연예대상 대상을 받았대요.",
 "ev": "",
@@ -1429,6 +1429,37 @@
 ]
 },
 {
+"kw": "김중연",
+"best": 2,
+"first": "15:16",
+"last": "16:01",
+"sec": "연예",
+"why": "미스터트롯4 예심에서 권태하가 진을 차지했대요.",
+"ev": "",
+"topic": "미스터트롯4 예심 결산",
+"story": "미스터트롯4 예심에서 현역 판도가 뒤집히는 이변이 일어났대요. 트로트 경력 0년의 비현역 참가자 권태하가 예심 진을 차지했어요. 4수생 임찬이 선, 용접공 신우혁이 미를 각각 차지했어요.",
+"news": [
+{
+"t": "“죄송합니다”...‘미스터트롯4′ 강재수, 박지현·김용빈 눈물 응원에 고개 숙여",
+"u": "https://www.chosun.com/culture-life/culture_general/2027/01/01/WGPTI2ZKTRAV5JTQHCZG6FSX2E/",
+"s": "조선일보",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyI3bkTQOgff_kUAZVO1zooiom2wQO4Y0MIWpZ_iGH976LQ5pfUm8Pp-5wmcI"
+},
+{
+"t": "'미스터트롯4' 권태하 비현역 첫 예심 진…삼인전 '곽태공' 승, 임찬 선·신우혁 미",
+"u": "http://www.jemin.com/news/articleView.html?idxno=856662",
+"s": "제민일보",
+"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRH-0KUM70F3vBfN1nTn-Lx7TVD2wkF1bTLIdWdcU3p_YY0qNIYIgoUwWkp-xU"
+},
+{
+"t": "[트롯돋보기] ‘국악 트롯’ 권태하 眞·‘4수생’ 임찬 善·‘용접공’ 신우혁 美…현역 판도 뒤집은 ‘미스터트롯4’ 예심 결산",
+"u": "https://www.mk.co.kr/news/entertain/12247555",
+"s": "매일경제",
+"p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRge9IdIfP1k9tPxSo2pqnXnGUi2oi1FzWyqra1copmrdtgJsUUjnmzOnHCTA4"
+}
+]
+},
+{
 "kw": "청년문화예술패스",
 "best": 3,
 "first": "00:01",
@@ -1772,6 +1803,37 @@
 "u": "https://news.kbs.co.kr/news/view.do?ncd=8753633",
 "s": "KBS 뉴스",
 "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7TPSs2k0jkZYoXH0PQEeHPP_vr-yPBi1lDM1qhSrGWAfSMZt8GMYpHkmSetE"
+}
+]
+},
+{
+"kw": "리영직",
+"best": 3,
+"first": "15:47",
+"last": "16:01",
+"sec": "스포츠",
+"why": "시민구단인 광주FC가 어쩌다 존폐 기로에 놓였대요.",
+"ev": "",
+"topic": "광주FC 존폐 기로",
+"story": "시민구단인 광주FC가 창단 16년 만에 존폐 기로에 놓였대요. 민형배 전남광주통합특별시장이 감독 경질 항의 팬들에게 역따봉 제스처를 한 영상이 유포되어 논란이 일었어요. 이에 전남광주시는 왜곡 편집된 영상이라고 반박했어요.",
+"news": [
+{
+"t": "시민구단 성공 신화 광주FC. 어쩌다 '존폐 기로'에",
+"u": "https://www.yna.co.kr/view/AKR20261231062000054",
+"s": "연합뉴스",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfz3ipeQAvyRJmcJIz0r7o5O1-KhvcQqRyWFb_Y1hYWvm1M0ErBn7yQ_1C09E"
+},
+{
+"t": "[시사플랫폼] “광주FC 해체보다는 고강도 경영 혁신을 통한 정상화가 현실적 방안”",
+"u": "https://news.kbs.co.kr/news/view.do?ncd=8753180",
+"s": "KBS 뉴스",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQV6ETG9rDidzZL_fOguYqyRFnsgM8EiJrqXDE16ul0nZpN-_Zp7JwDr-gZmJY"
+},
+{
+"t": "민형배 시장 ’역따봉’ 논란에 전남광주시 “왜곡된 주장“",
+"u": "https://www.yonhapnewstv.co.kr/news/AKR20261231165441uoF",
+"s": "연합뉴스TV",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIR--fdT3XW8rZMSHW_tYgP7Z-P2xKu1bhkcuQLRAyVAEEFiJ872gtAQ9T0W4"
 }
 ]
 },
@@ -2427,7 +2489,7 @@
 "kw": "백진희",
 "best": 8,
 "first": "15:47",
-"last": "15:47",
+"last": "16:01",
 "sec": "연예",
 "why": "결혼을 앞둔 백진희가 겹경사를 맞이했대요.",
 "ev": "",
@@ -2441,10 +2503,10 @@
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYS4lZni2Y_fHdKK_KnrCE3Euj2PXoyQFlmz0Rj3deSPoQwGTTDucU981TEqg"
 },
 {
-"t": "백진희, 결혼 한 달 앞두고 ♥예랑 헨리에 불만 “스윗하게 해줘”",
-"u": "http://www.atstar1.com/news/articleView.html?idxno=6042385",
-"s": "앳스타일",
-"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5VtrsOmLQOUwl_TC4cXA8qDzOae2X3M0VJYDW4vOQTHafIFkAgp2BZO8eXWM"
+"t": "'MBC 연기대상' 백진희, 내년 1월 앞두고 조연상 겹경사… 예비 남편 언급은 無",
+"u": "https://www.hankookilbo.com/news/article/A2026123020550000833",
+"s": "한국일보",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQ87dlXGEwt_PZkzzVBYIY4QCz03NHkVHE63pE46eCny4fTGojzhiEbQxO8g"
 }
 ]
 }
