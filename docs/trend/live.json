@@ -4,7 +4,7 @@
   {
    "kw": "임세령",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:31",
    "best": 1,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "현금",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:31",
    "best": 2,
    "news": [
     {
@@ -91,7 +91,7 @@
   {
    "kw": "김신영",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:31",
    "best": 3,
    "news": [
     {
@@ -107,10 +107,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hqlpqwOuh_956sYsTQxgHK1BSntg2-ZI08jNFD3NSHeMlmbzyrsIInzWIH0"
     },
     {
-     "t": "아이들 소연, 당당해서 더 매력적… 익스와 특별했던 연말 무대",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02069686648593456&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ43OLgEo4XRnc6kWe6WOo4MHi2GmuRPmir0lgv7nD5ozlo-b49f8dBPDSTgWM"
+     "t": "악플러 정면돌파..전소연, '표절의혹' 익스 이상미와 '합동' 듀엣 [2026 MBC 가요대제전]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GE3WMNDGGI2GMMRUMQ2GGOLFMI/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
    "sec": "생활",
@@ -119,7 +119,7 @@
   {
    "kw": "ai 데이터 센터",
    "first": "00:01",
-   "last": "01:16",
+   "last": "01:31",
    "best": 4,
    "news": [
     {
@@ -17637,36 +17637,34 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP7CJSJohBILenO4Eth_0ShkQzbsz38pS_Fm9SIJ7Sj0c0g-q8qpBdYMNR4RM"
   },
-  "ai 데이터 센터": {
-   "why": "강원도가 AI 데이터센터 착공 등 올해 성과를 발표했대요.",
-   "topic": "강원 AI 데이터센터 착공",
-   "tag": "",
+  "김신영": {
+   "why": "나혼산에서 김신영표 양념으로 만든 봄동비빔국수를 소개했대요.",
+   "topic": "김신영표 비빔국수 양념",
+   "tag": "연예",
    "by": "AI",
-   "ev": "발표",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "data center server"
+    "q": "spicy noodles bibim guksu"
    },
-   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229150700062_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229150700062",
-   "story": "인공지능 데이터센터 투자가 확대되면서 전력 확보가 사업 추진의 핵심 변수로 떠올랐대요. 정부는 인허가 절차 간소화와 전력계통영향평가 특례를 추진하고 있어요.",
+   "img": "https://biz.chosun.com/resizer/v2/GAZDQOBRGVSWEMDCMQ4WIMTCGI.png?auth=1febbf6c30b42181e3bb021d5b43c045d096a2c794ef1168d85e83978764cc17&width=650&height=341&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
+   "story": "방송인 김신영이 그룹 (여자)아이들의 멤버 소연을 향해 보여준 세심한 매너가 화제가 되었대요. 짧은 치마를 입은 소연을 배려한 김신영의 행동에 누리꾼들의 반응이 폭발했어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/3738/11387253605_0bedea27d0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/50858868-f482-4539-b8e5-12b2eccad724/thumb/?format=json",
-    "by": "Cory M. Grenier",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/26087974@N05/11387253605"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bibim-guksu.jpg",
+    "s": "https://api.openverse.org/v1/images/7af24b49-68f1-461c-9f87-e4f08f055a1c/thumb/?format=json",
+    "by": "JeongHO Suh (daecheonnet)",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=56633721"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VHp3Yup8GXyHjsGADjNrH3qqJeLKG2fea01-bFx_BzL9YZg8fecg-czy7rI"
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
   },
   "현금": {
    "why": "AI 해킹으로 유럽에서 현금 결제와 일상이 마비되었대요.",
@@ -17700,35 +17698,6 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmPdJemfgXLRHb4wiTMI64TzKXNnAzBPfGragBUs7-u4CZ7f7x5QZ-_FxMVRM"
   },
-  "김신영": {
-   "why": "나혼산에서 김신영표 양념으로 만든 봄동비빔국수를 소개했대요.",
-   "topic": "김신영표 비빔국수 양념",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "spicy noodles bibim guksu"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/GAZDQOBRGVSWEMDCMQ4WIMTCGI.png?auth=1febbf6c30b42181e3bb021d5b43c045d096a2c794ef1168d85e83978764cc17&width=650&height=341&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/",
-   "story": "방송인 김신영이 그룹 (여자)아이들의 멤버 소연을 향해 보여준 세심한 매너가 화제가 되었대요. 짧은 치마를 입은 소연을 배려한 김신영의 행동에 누리꾼들의 반응이 폭발했어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bibim-guksu.jpg",
-    "s": "https://api.openverse.org/v1/images/7af24b49-68f1-461c-9f87-e4f08f055a1c/thumb/?format=json",
-    "by": "JeongHO Suh (daecheonnet)",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=56633721"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
-  },
   "임세령": {
    "why": "지인들과 함께 새해를 맞이하며 공개 열애 12주년을 보냈대요.",
    "topic": "임세령 이정재 공개 열애",
@@ -17757,6 +17726,37 @@
     "src": "https://www.flickr.com/photos/56619626@N05/5528662814"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaNPToOvFjAfwAMu5UuhD8-P7Ab8hzMDq5IfknEB3QFsTHRMpkLZGNREOea-0"
+  },
+  "ai 데이터 센터": {
+   "why": "강원도가 AI 데이터센터 착공 등 올해 성과를 발표했대요.",
+   "topic": "강원 AI 데이터센터 착공",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data center server"
+   },
+   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229150700062_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229150700062",
+   "story": "인공지능 데이터센터 투자가 확대되면서 전력 확보가 사업 추진의 핵심 변수로 떠올랐대요. 정부는 인허가 절차 간소화와 전력계통영향평가 특례를 추진하고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3738/11387253605_0bedea27d0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/50858868-f482-4539-b8e5-12b2eccad724/thumb/?format=json",
+    "by": "Cory M. Grenier",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/26087974@N05/11387253605"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VHp3Yup8GXyHjsGADjNrH3qqJeLKG2fea01-bFx_BzL9YZg8fecg-czy7rI"
   }
  },
  "recent": [
@@ -18416,7 +18416,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKasP9OySZHgKqf-axm5k7gbgyRM7fCroUbwEN6w0Nsrx6T7OA6hjp11G9fY8"
     }
    ],
-   "at": "2027-01-02 01:16",
+   "at": "2027-01-02 01:31",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -21934,13 +21934,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hqlpqwOuh_956sYsTQxgHK1BSntg2-ZI08jNFD3NSHeMlmbzyrsIInzWIH0"
     },
     {
-     "t": "아이들 소연, 당당해서 더 매력적… 익스와 특별했던 연말 무대",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02069686648593456&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ43OLgEo4XRnc6kWe6WOo4MHi2GmuRPmir0lgv7nD5ozlo-b49f8dBPDSTgWM"
+     "t": "악플러 정면돌파..전소연, '표절의혹' 익스 이상미와 '합동' 듀엣 [2026 MBC 가요대제전]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GE3WMNDGGI2GMMRUMQ2GGOLFMI/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "at": "2027-01-02 01:16",
+   "at": "2027-01-02 01:31",
    "sec": "생활",
    "sec2": []
   },
@@ -28426,7 +28426,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
     }
    ],
-   "at": "2027-01-02 01:16",
+   "at": "2027-01-02 01:31",
    "sec": "사회",
    "sec2": [
     "경제",
@@ -28455,7 +28455,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8_IBalMMUemR1YD3wNQt73NT5auuYbtMnCvOU9ACCXGWxRgSPFyGmh_eCpFY"
     }
    ],
-   "at": "2027-01-02 01:16",
+   "at": "2027-01-02 01:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28487,7 +28487,7 @@
   }
  ],
  "hits": {},
- "updated": "2027-01-02 01:16",
+ "updated": "2027-01-02 01:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28544,8 +28544,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": [
     "경제",
@@ -28569,14 +28569,14 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3hqlpqwOuh_956sYsTQxgHK1BSntg2-ZI08jNFD3NSHeMlmbzyrsIInzWIH0"
     },
     {
-     "t": "아이들 소연, 당당해서 더 매력적… 익스와 특별했던 연말 무대",
-     "u": "https://www.edaily.co.kr/News/Read?newsId=02069686648593456&mediaCodeNo=257",
-     "s": "이데일리",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ43OLgEo4XRnc6kWe6WOo4MHi2GmuRPmir0lgv7nD5ozlo-b49f8dBPDSTgWM"
+     "t": "악플러 정면돌파..전소연, '표절의혹' 익스 이상미와 '합동' 듀엣 [2026 MBC 가요대제전]",
+     "u": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GE3WMNDGGI2GMMRUMQ2GGOLFMI/",
+     "s": "Chosunbiz",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -28603,8 +28603,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKasP9OySZHgKqf-axm5k7gbgyRM7fCroUbwEN6w0Nsrx6T7OA6hjp11G9fY8"
     }
    ],
-   "mark": "up",
-   "d": 1,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -28633,8 +28633,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpNNgJYLCIHaVc5Bi4nFYIXM6eNJHuMXIHzVo0iR1RpnJfvXryxyqbQvLNuY8"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
