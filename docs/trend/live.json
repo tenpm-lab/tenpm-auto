@@ -4,7 +4,7 @@
   {
    "kw": "임세령",
    "first": "00:01",
-   "last": "00:32",
+   "last": "00:46",
    "best": 1,
    "news": [
     {
@@ -32,7 +32,7 @@
   {
    "kw": "굿파트너2",
    "first": "00:01",
-   "last": "00:32",
+   "last": "00:46",
    "best": 2,
    "news": [
     {
@@ -60,7 +60,7 @@
   {
    "kw": "현금",
    "first": "00:01",
-   "last": "00:32",
+   "last": "00:46",
    "best": 3,
    "news": [
     {
@@ -91,7 +91,7 @@
   {
    "kw": "김신영",
    "first": "00:01",
-   "last": "00:32",
+   "last": "00:46",
    "best": 4,
    "news": [
     {
@@ -119,7 +119,7 @@
   {
    "kw": "ai 데이터 센터",
    "first": "00:01",
-   "last": "00:32",
+   "last": "00:46",
    "best": 5,
    "news": [
     {
@@ -236,37 +236,6 @@
   }
  ],
  "why": {
-  "갑질": {
-   "why": "노조가 이해욱 회장의 갑질과 관련해 경찰에 고소할 예정이래요.",
-   "topic": "DL이앤씨 이해욱 회장 갑질",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "corporate office building"
-   },
-   "img": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4451338_365938_14_v150.jpg",
-   "imgs": "연합인포맥스",
-   "imgu": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
-   "story": "이해욱 DL그룹 회장이 직원 심야 소집 등으로 논란이 된 갑질 사건에 대해 이사회에 참석해 사과했어요. 하지만 노조는 이해욱 회장을 경찰에 고소할 예정이래요. 향후 경찰 수사 결과에 관심이 쏠리고 있어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/37/An_Eaton_Corporation_office_building_in_Brossard%2C_Quebec%2C_Canada.jpg",
-    "s": "https://api.openverse.org/v1/images/2b91131c-3e23-4d80-86d9-8069841bbba0/thumb/?format=json",
-    "by": "Harrison Keely",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=149444066"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5im3k1qN5FPE1gPhWEurTNjOuICMHt3F9HP5BieuBoMGm59WEewaIPe6EEC0"
-  },
   "투자": {
    "why": "작년 벤처기업 매출이 251조원을 기록해 4대 그룹을 웃돌았대요.",
    "topic": "벤처기업 고용 4대 그룹 추월",
@@ -17637,6 +17606,97 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4aP9Z6ajw9EcpCmYYXm6rB8-1DMkQznVbbTr3BulVknV_8mahcqd80U3Och0"
   },
+  "르노 그랑 콜레오스": {
+   "why": "새해를 맞아 구매 혜택이 강화된 1.99% 특별할부를 진행한대요.",
+   "topic": "르노 그랑콜레오스 특별할부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern car showroom"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101035600003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101035600003",
+   "story": "르노코리아가 새해를 맞아 그랑 콜레오스와 필랑트 구매 고객을 위한 특별 혜택을 진행한대요. 1월 한 달간 그랑 콜레오스 300대 한정으로 연 1.99% 특별할부가 제공돼요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/92/Modern_Car_Showroom_-_geograph.org.uk_-_4848788.jpg",
+    "s": "https://api.openverse.org/v1/images/f5665edf-30a7-4c99-8147-dafe79d4aedd/thumb/?format=json",
+    "by": "Peter Kazmierczak",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=132456590"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtq47gKiWO0bfXYhBx0j_Fye7vt-nLxVZ7Gw9gOLuCJZ3NMLX7ewx20TZdDg"
+  },
+  "ai 데이터 센터": {
+   "why": "강원도가 AI 데이터센터 착공 등 올해 성과를 발표했대요.",
+   "topic": "강원 AI 데이터센터 착공",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data center server"
+   },
+   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229150700062_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229150700062",
+   "story": "인공지능 데이터센터 투자가 확대되면서 전력 확보가 사업 추진의 핵심 변수로 떠올랐대요. 정부는 인허가 절차 간소화와 전력계통영향평가 특례를 추진하고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3738/11387253605_0bedea27d0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/50858868-f482-4539-b8e5-12b2eccad724/thumb/?format=json",
+    "by": "Cory M. Grenier",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/26087974@N05/11387253605"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VHp3Yup8GXyHjsGADjNrH3qqJeLKG2fea01-bFx_BzL9YZg8fecg-czy7rI"
+  },
+  "굿파트너2": {
+   "why": "권해효 대표 취임식에 맞춰 제우스를 겨눈 리봄의 반격이 시작됐대요.",
+   "topic": "굿파트너2 리봄 반격 개시",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "tv drama script"
+   },
+   "img": "https://img2.sbs.co.kr/ops_clip_img/2027/01/01/ab4626d8-15fb-4804-be06-1b2957aadfa1634w640.jpg",
+   "imgs": "programs.sbs.co.kr",
+   "imgu": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485474475",
+   "story": "권해효 대표 취임식에 맞춰 제우스를 겨눈 리봄의 반격이 시작되었대요. 박해진은 장나라에게 권해효 재판 청탁 관련 결정적 증거를 건네며 지원 사격에 나섰어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
+    "by": "RedCarpetReport",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP7CJSJohBILenO4Eth_0ShkQzbsz38pS_Fm9SIJ7Sj0c0g-q8qpBdYMNR4RM"
+  },
   "김신영": {
    "why": "나혼산에서 김신영표 양념으로 만든 봄동비빔국수를 소개했대요.",
    "topic": "김신영표 비빔국수 양념",
@@ -17726,97 +17786,6 @@
     "src": "https://www.flickr.com/photos/132889348@N07/21382575392"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmPdJemfgXLRHb4wiTMI64TzKXNnAzBPfGragBUs7-u4CZ7f7x5QZ-_FxMVRM"
-  },
-  "굿파트너2": {
-   "why": "권해효 대표 취임식에 맞춰 제우스를 겨눈 리봄의 반격이 시작됐대요.",
-   "topic": "굿파트너2 리봄 반격 개시",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "tv drama script"
-   },
-   "img": "https://img2.sbs.co.kr/ops_clip_img/2027/01/01/ab4626d8-15fb-4804-be06-1b2957aadfa1634w640.jpg",
-   "imgs": "programs.sbs.co.kr",
-   "imgu": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485474475",
-   "story": "권해효 대표 취임식에 맞춰 제우스를 겨눈 리봄의 반격이 시작되었대요. 박해진은 장나라에게 권해효 재판 청탁 관련 결정적 증거를 건네며 지원 사격에 나섰어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5581/14624542025_ff4fd4037c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a3b34cde-3e0f-4010-baec-ca3ccf370f8b/thumb/?format=json",
-    "by": "RedCarpetReport",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/47170787@N05/14624542025"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP7CJSJohBILenO4Eth_0ShkQzbsz38pS_Fm9SIJ7Sj0c0g-q8qpBdYMNR4RM"
-  },
-  "ai 데이터 센터": {
-   "why": "강원도가 AI 데이터센터 착공 등 올해 성과를 발표했대요.",
-   "topic": "강원 AI 데이터센터 착공",
-   "tag": "",
-   "by": "AI",
-   "ev": "발표",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "data center server"
-   },
-   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229150700062_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229150700062",
-   "story": "인공지능 데이터센터 투자가 확대되면서 전력 확보가 사업 추진의 핵심 변수로 떠올랐대요. 정부는 인허가 절차 간소화와 전력계통영향평가 특례를 추진하고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3738/11387253605_0bedea27d0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/50858868-f482-4539-b8e5-12b2eccad724/thumb/?format=json",
-    "by": "Cory M. Grenier",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/26087974@N05/11387253605"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VHp3Yup8GXyHjsGADjNrH3qqJeLKG2fea01-bFx_BzL9YZg8fecg-czy7rI"
-  },
-  "르노 그랑 콜레오스": {
-   "why": "새해를 맞아 구매 혜택이 강화된 1.99% 특별할부를 진행한대요.",
-   "topic": "르노 그랑콜레오스 특별할부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "생활"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern car showroom"
-   },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101035600003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101035600003",
-   "story": "르노코리아가 새해를 맞아 그랑 콜레오스와 필랑트 구매 고객을 위한 특별 혜택을 진행한대요. 1월 한 달간 그랑 콜레오스 300대 한정으로 연 1.99% 특별할부가 제공돼요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/92/Modern_Car_Showroom_-_geograph.org.uk_-_4848788.jpg",
-    "s": "https://api.openverse.org/v1/images/f5665edf-30a7-4c99-8147-dafe79d4aedd/thumb/?format=json",
-    "by": "Peter Kazmierczak",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=132456590"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtq47gKiWO0bfXYhBx0j_Fye7vt-nLxVZ7Gw9gOLuCJZ3NMLX7ewx20TZdDg"
   }
  },
  "recent": [
@@ -18502,7 +18471,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKasP9OySZHgKqf-axm5k7gbgyRM7fCroUbwEN6w0Nsrx6T7OA6hjp11G9fY8"
     }
    ],
-   "at": "2027-01-02 00:32",
+   "at": "2027-01-02 00:46",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -22083,7 +22052,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "at": "2027-01-02 00:32",
+   "at": "2027-01-02 00:46",
    "sec": "생활",
    "sec2": []
   },
@@ -28569,7 +28538,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
     }
    ],
-   "at": "2027-01-02 00:32",
+   "at": "2027-01-02 00:46",
    "sec": "사회",
    "sec2": [
     "경제",
@@ -28598,7 +28567,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8_IBalMMUemR1YD3wNQt73NT5auuYbtMnCvOU9ACCXGWxRgSPFyGmh_eCpFY"
     }
    ],
-   "at": "2027-01-02 00:32",
+   "at": "2027-01-02 00:46",
    "sec": "연예",
    "sec2": []
   },
@@ -28624,13 +28593,13 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpNNgJYLCIHaVc5Bi4nFYIXM6eNJHuMXIHzVo0iR1RpnJfvXryxyqbQvLNuY8"
     }
    ],
-   "at": "2027-01-02 00:32",
+   "at": "2027-01-02 00:46",
    "sec": "연예",
    "sec2": []
   }
  ],
  "hits": {},
- "updated": "2027-01-02 00:32",
+ "updated": "2027-01-02 00:46",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28783,7 +28752,7 @@
   },
   {
    "kw": "르노 그랑 콜레오스",
-   "traffic": "500+",
+   "traffic": "",
    "news": [
     {
      "t": "르노코리아, 새해 그랑 콜레오스·필랑트 특별할부",
