@@ -265,7 +265,7 @@
   {
    "kw": "엄지성",
    "first": "02:16",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -293,7 +293,7 @@
   {
    "kw": "종합병원",
    "first": "02:16",
-   "last": "07:28",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -321,7 +321,7 @@
   {
    "kw": "롯데하이마트",
    "first": "02:16",
-   "last": "07:28",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -433,7 +433,7 @@
   {
    "kw": "서울역",
    "first": "04:46",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -461,7 +461,7 @@
   {
    "kw": "리즈 유나이티드 대 에버턴",
    "first": "05:31",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -489,7 +489,7 @@
   {
    "kw": "중앙일보",
    "first": "06:31",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -519,7 +519,7 @@
   {
    "kw": "버닝썬",
    "first": "06:46",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -547,7 +547,7 @@
   {
    "kw": "사관학교",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 1,
    "news": [
     {
@@ -577,7 +577,7 @@
   {
    "kw": "중국",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 2,
    "news": [
     {
@@ -605,7 +605,7 @@
   {
    "kw": "김장훈",
    "first": "07:28",
-   "last": "07:28",
+   "last": "07:31",
    "best": 7,
    "news": [
     {
@@ -18022,35 +18022,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLh5bK8u8X965DbgyXAx5MbiYNeFwl6rZfoV02UGw4QPAXRAvA5LA_gTKo8fA"
   },
-  "리즈 유나이티드 대 에버턴": {
-   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
-   "topic": "리즈 에버턴 경기 예측",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "english premier league match"
-   },
-   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
-   "imgs": "懂球帝",
-   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
-   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
-    "by": "wonker",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
-   }
-  },
   "사관학교": {
    "why": "서울 중장년취업사관학교에 3만3000여 명이 참여해 6300여 명에게 일자리를 찾았대요.",
    "topic": "서울 중장년취업사관학교 성과",
@@ -18081,6 +18052,37 @@
     "src": "https://www.flickr.com/photos/36281822@N08/3814395028"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGfRH2_08iBR0Rcymz7DUo78g9yF9gjw3dcYjUaIfsYuTYt48y0ZpxW1IqmyE"
+  },
+  "중앙일보": {
+   "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
+   "topic": "중앙일보 혁신도시 산학연 보도",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "newspaper office building"
+   },
+   "img": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
+   "story": "중앙일보에서 혁신도시 산학연 협력이 8년간 연구용역 82억뿐이라며 헛바퀴 돌고 있다고 보도했어요. 강원혁신도시 입주기업 10곳 중 9곳은 5인 미만 영세기업인 것으로 나타났대요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
+    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
+    "by": "born1945",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
   },
   "김장훈": {
    "why": "가수 김장훈이 기름이 덮친 제주로 가서 함께 기름을 닦자고 호소했대요.",
@@ -18113,93 +18115,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsRf61qRBTreU7aLK9ZsX0y4Dc5C04cuqh4wDKYI56EM17I_BHSlveTnjzDfc"
   },
-  "종합병원": {
-   "why": "새해부터 제주 첫 상급종합병원 이용이 어떻게 달라지는지 관심이 쏠렸대요.",
-   "topic": "제주 첫 상급종합병원 지정",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "modern hospital building"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2020/12/21/PYH2020122102650005600_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261230142200056",
-   "story": "새해부터 제주대학교병원이 제주 최초의 상급종합병원으로 운영되기 시작했어요. 환자들의 진료 절차와 의료비 부담에 어떤 변화가 생길지 관심이 쏠리고 있어요. 강원 지역에서는 강릉아산병원이 상급종합병원 지정에서 탈락해 반발이 이어지고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6134/5936305758_74814ffa25_b.jpg",
-    "s": "https://api.openverse.org/v1/images/bf2979e3-2dbd-4606-bdf9-d4bc238307ce/thumb/?format=json",
-    "by": "DoNotLick",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/45972156@N04/5936305758"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4iIfQJj3LMg4XTb_ZOj5kgCXGu__OLRzRFb1Z3pNSjDK55XOaWLW52WB6P4"
-  },
-  "롯데하이마트": {
-   "why": "온라인쇼핑몰 납품업체의 거래 관행 개선 체감도가 후퇴했다고 밝혔대요.",
-   "topic": "롯데하이마트 납품업체 체감 관행",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "shopping mall interior"
-   },
-   "img": "https://img1.yna.co.kr/photo/cms/2019/12/05/98/PCM20191205000198990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231033300002",
-   "story": "롯데하이마트가 새해를 맞아 가전 할인 행사를 진행한다고 밝혔어요. 삼성전자 폴더블폰인 갤럭시Z폴드8을 할인된 가격에 선보인대요. 다이슨과 밥솥 등 다양한 제품의 구독 서비스도 함께 진행돼요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Mines_Shopping_Mall_interior_%28230403%29_02.jpg",
-    "s": "https://api.openverse.org/v1/images/1b8172a4-c740-4c0d-804a-3287292dce47/thumb/?format=json",
-    "by": "*angys*",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
-  },
-  "중국": {
-   "why": "폭격된 쿠바의 드론 시설이 처음 공개되었으며 중국에 의존해 드론을 개발해왔대요.",
-   "topic": "쿠바 중국 의존 드론 개발",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "military drone facility"
-   },
-   "img": "https://www.koreadaily.com/data/photo/thumbnail/2027/01/02/9f5e63df-8f43-45fb-9324-78fd66235b31.jpg",
-   "imgs": "미주중앙일보",
-   "imgu": "https://www.koreadaily.com/article/20270101044455702",
-   "story": "미국 정보당국에 따르면 쿠바가 중국에 의존해 드론을 개발해왔으며 폭격된 드론 시설이 처음 공개되었대요. 중국은 미국 자동차 금지법 등에 대해 보복을 예고했어요. 앞으로 구체적인 조치와 시점이 어떻게 나올지 주목돼요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8775/29263703851_788a5dc205_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1a2a21de-1d02-4993-8aae-978ec6599934/thumb/?format=json",
-    "by": "Senator McCaskill",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/43242819@N05/29263703851"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsl4be2PBuX5n0irFHPBuyLSV2UKq99pJbH7dbQ1htXsrgh6QYm2KZSeAFhU"
-  },
   "엄지성": {
    "why": "엄지성이 시즌 5호 도움을 기록해 무승부를 거뒀대요.",
    "topic": "엄지성 시즌 5호 도움",
@@ -18228,35 +18143,6 @@
     "src": "https://www.flickr.com/photos/31687107@N07/6206026676"
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnLkHi97dZsvNeAMdrva0m_WANkCGr8KuIrRwyvj5BtgRIIFO068rvN3g5wVc"
-  },
-  "버닝썬": {
-   "why": "아내가 만삭인데도 매주 유흥업소를 다녔다는 추가 폭로가 나왔대요.",
-   "topic": "승리 유흥업소 출입 추가 폭로",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "nightclub party crowd"
-   },
-   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123110593753150_1.jpg",
-   "imgs": "머니투데이",
-   "imgu": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
-   "story": "넷플릭스 다큐멘터리 '하이 코리아'가 공개되면서 버닝썬 게이트와 마약 문제가 다시 조명되었어요. 승리가 아내의 출산을 앞두고 주 3회 유흥업소를 다녔다는 추가 폭로가 나왔대요. 과거 6억 원 규모의 팔라완 파티와 함께 승리의 행적이 다시 화제가 되고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5190/5594387099_634db38a36_b.jpg",
-    "s": "https://api.openverse.org/v1/images/cb95e042-6c22-4fdc-b8b3-8a6798b5fb75/thumb/?format=json",
-    "by": "abulhussain",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/7678586@N06/5594387099"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
   },
   "서울역": {
    "why": "서울역으로 진입하던 KTX가 선로 무단진입자와 접촉해 정차했대요.",
@@ -18287,36 +18173,150 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpBwv3xi74FTyD7g62cbv1C5mMdRhw1-rQ2p28vD0GguDj0HKSwuk3hLhws7Y"
   },
-  "중앙일보": {
-   "why": "연구용역 8년간 82억뿐이라며 혁신도시 산학연 협력이 헛바퀴 돌고 있다고 보도했대요.",
-   "topic": "중앙일보 혁신도시 산학연 보도",
+  "종합병원": {
+   "why": "새해부터 제주 첫 상급종합병원 이용이 어떻게 달라지는지 관심이 쏠렸대요.",
+   "topic": "제주 첫 상급종합병원 지정",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
-   "sec2": [
-    "사회"
-   ],
+   "sec": "사회",
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "newspaper office building"
+    "q": "modern hospital building"
    },
-   "img": "https://www.korea.kr/images/event/korea_logo_actually_2024.jpg",
-   "imgs": "대한민국 정책브리핑",
-   "imgu": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979127&pWise=main&pWiseMain=B2",
-   "story": "중앙일보에서 혁신도시 산학연 협력이 8년간 연구용역 82억뿐이라며 헛바퀴 돌고 있다고 보도했어요. 강원혁신도시 입주기업 10곳 중 9곳은 5인 미만 영세기업인 것으로 나타났대요.",
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2020/12/21/PYH2020122102650005600_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261230142200056",
+   "story": "새해부터 제주대학교병원이 제주 최초의 상급종합병원으로 운영되기 시작했어요. 환자들의 진료 절차와 의료비 부담에 어떤 변화가 생길지 관심이 쏠리고 있어요. 강원 지역에서는 강릉아산병원이 상급종합병원 지정에서 탈락해 반발이 이어지고 있어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/4/40/Republic_Newspaper_Office_Building%2C_Columbus%2C_Indiana.jpg",
-    "s": "https://api.openverse.org/v1/images/fef8cc18-4718-4e72-8970-d580bbeb5865/thumb/?format=json",
-    "by": "born1945",
+    "u": "https://live.staticflickr.com/6134/5936305758_74814ffa25_b.jpg",
+    "s": "https://api.openverse.org/v1/images/bf2979e3-2dbd-4606-bdf9-d4bc238307ce/thumb/?format=json",
+    "by": "DoNotLick",
     "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=115302178"
+    "src": "https://www.flickr.com/photos/45972156@N04/5936305758"
    },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkA5JUP9tUujDkzWyqlEBKttLcqA1YD5HusvjFpDouRrnekT58CvCU1sGcbHI"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo4iIfQJj3LMg4XTb_ZOj5kgCXGu__OLRzRFb1Z3pNSjDK55XOaWLW52WB6P4"
+  },
+  "리즈 유나이티드 대 에버턴": {
+   "why": "크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했대요.",
+   "topic": "리즈 에버턴 경기 예측",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "english premier league match"
+   },
+   "img": "https://img1.qunliao.info/fastdfs7/M00/F6/2B/1200x-/-/-/rBUC6Gs3qdCANTiFAAKDp6olRQs431.jpg",
+   "imgs": "懂球帝",
+   "imgu": "https://m.dongqiudi.com/ko/article/100114482",
+   "story": "BBC 스포츠 칼럼니스트 크리스 서튼이 리즈 유나이티드와 에버턴의 프리미어리그 경기를 1-0으로 예상했어요. 그는 데이비드 모예스 감독을 옹호하면서도 리즈의 승리를 점쳤어요. 리즈는 승점 30점으로 5위에 올랐고 에버턴은 승점 19점으로 14위에 있어요. 두 팀의 경기는 2027년 1월 2일 새벽 3시 엘런드 로드에서 열려요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvc7lFYEAyI0w8VAFx8ol4YMOLu_qLHjnLJr0B1dqmBmllFLrXAi16ehI3oIo",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/110/269596016_1762439083_b.jpg",
+    "s": "https://api.openverse.org/v1/images/a5ada9df-906b-4ae5-b133-c689ad9e4c5c/thumb/?format=json",
+    "by": "wonker",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/94056408@N00/269596016"
+   }
+  },
+  "중국": {
+   "why": "폭격된 쿠바의 드론 시설이 처음 공개되었으며 중국에 의존해 드론을 개발해왔대요.",
+   "topic": "쿠바 중국 의존 드론 개발",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "military drone facility"
+   },
+   "img": "https://www.koreadaily.com/data/photo/thumbnail/2027/01/02/9f5e63df-8f43-45fb-9324-78fd66235b31.jpg",
+   "imgs": "미주중앙일보",
+   "imgu": "https://www.koreadaily.com/article/20270101044455702",
+   "story": "미국 정보당국에 따르면 쿠바가 중국에 의존해 드론을 개발해왔으며 폭격된 드론 시설이 처음 공개되었대요. 중국은 미국 자동차 금지법 등에 대해 보복을 예고했어요. 앞으로 구체적인 조치와 시점이 어떻게 나올지 주목돼요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8775/29263703851_788a5dc205_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1a2a21de-1d02-4993-8aae-978ec6599934/thumb/?format=json",
+    "by": "Senator McCaskill",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/43242819@N05/29263703851"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMsl4be2PBuX5n0irFHPBuyLSV2UKq99pJbH7dbQ1htXsrgh6QYm2KZSeAFhU"
+  },
+  "롯데하이마트": {
+   "why": "온라인쇼핑몰 납품업체의 거래 관행 개선 체감도가 후퇴했다고 밝혔대요.",
+   "topic": "롯데하이마트 납품업체 체감 관행",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "shopping mall interior"
+   },
+   "img": "https://img1.yna.co.kr/photo/cms/2019/12/05/98/PCM20191205000198990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231033300002",
+   "story": "롯데하이마트가 새해를 맞아 가전 할인 행사를 진행한다고 밝혔어요. 삼성전자 폴더블폰인 갤럭시Z폴드8을 할인된 가격에 선보인대요. 다이슨과 밥솥 등 다양한 제품의 구독 서비스도 함께 진행돼요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Mines_Shopping_Mall_interior_%28230403%29_02.jpg",
+    "s": "https://api.openverse.org/v1/images/1b8172a4-c740-4c0d-804a-3287292dce47/thumb/?format=json",
+    "by": "*angys*",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=131149230"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJiF0wgRCtm6zxV5r2jx1O-FNu0WvHS4Ma7fkHNY9RiGiPN829Nq5Zd-qzEhY"
+  },
+  "버닝썬": {
+   "why": "아내가 만삭인데도 매주 유흥업소를 다녔다는 추가 폭로가 나왔대요.",
+   "topic": "승리 유흥업소 출입 추가 폭로",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "nightclub party crowd"
+   },
+   "img": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026123110593753150_1.jpg",
+   "imgs": "머니투데이",
+   "imgu": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150",
+   "story": "넷플릭스 다큐멘터리 '하이 코리아'가 공개되면서 버닝썬 게이트와 마약 문제가 다시 조명되었어요. 승리가 아내의 출산을 앞두고 주 3회 유흥업소를 다녔다는 추가 폭로가 나왔대요. 과거 6억 원 규모의 팔라완 파티와 함께 승리의 행적이 다시 화제가 되고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5190/5594387099_634db38a36_b.jpg",
+    "s": "https://api.openverse.org/v1/images/cb95e042-6c22-4fdc-b8b3-8a6798b5fb75/thumb/?format=json",
+    "by": "abulhussain",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/7678586@N06/5594387099"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTGpoB5k5Ss2s1odVPQsT4tyV30aP3pPUW0mPw0OCMpPsVV_lyybsUfVz6EXAA"
   }
  },
  "recent": [
@@ -19220,7 +19220,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -23712,7 +23712,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx0YboJvl2ZOG9BS1dCWt9kuzOusnQ_vRMERKlLUlkIaxuG_QSD5tJQOa7J1s"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "경제",
    "sec2": []
   },
@@ -28561,7 +28561,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtftuoSTrAE913PD1asSvgtxknIgJeJCoWuwtZTGf3DlwOuNMYBc2unj6XK-4"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28665,7 +28665,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28691,7 +28691,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGl7YizFBNKCokPbzDk2lel8we0Ep3URQGp6uu1GivToQV9p4LKBG43nybjmM"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -28717,7 +28717,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28745,7 +28745,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "연예",
    "sec2": []
   },
@@ -28771,7 +28771,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7-u0LKnmnLel5tEmVM8s5icHnLMis9l13PY-aSrILHU0WH_c8NwUSrwQNUAU"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "사회",
    "sec2": [
     "경제"
@@ -28799,7 +28799,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjEcDrFej2QytISZStx9zIAc-2g_5oeb8j126dGwzAo3ik1xsd1TGVJelSaTY"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "사회",
    "sec2": []
   },
@@ -28825,7 +28825,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iiE-V2eFs-2n6HUM3cRIwaNUlRKSscRMKaoKu2eMHkV-1Rw7ozwb-jUuCw4"
     }
    ],
-   "at": "2027-01-02 07:28",
+   "at": "2027-01-02 07:31",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -28833,7 +28833,7 @@
   }
  ],
  "hits": {},
- "updated": "2027-01-02 07:28",
+ "updated": "2027-01-02 07:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -28862,7 +28862,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR7-u0LKnmnLel5tEmVM8s5icHnLMis9l13PY-aSrILHU0WH_c8NwUSrwQNUAU"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -28892,7 +28892,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjEcDrFej2QytISZStx9zIAc-2g_5oeb8j126dGwzAo3ik1xsd1TGVJelSaTY"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": []
@@ -28920,8 +28920,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGtbCUgZApbU-XF80qXHqa-a3YoPO8t16AZFh6MYWPxOrPHmSIpiU4mhSuZas"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": []
   },
@@ -28948,8 +28948,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTG_jhAQYxAljk9D_ldMTTx0s1yvRTKNUlE9m8hMzZ9RyAsh3xbFF6k-4rt7kY"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -28978,8 +28978,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGl7YizFBNKCokPbzDk2lel8we0Ep3URQGp6uu1GivToQV9p4LKBG43nybjmM"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29006,8 +29006,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQelJ9Yf84Rn3FcPfGWRumZ6na8KvTwSL_hkgC4iYl8iqZZ-6HpsHM3OkUl9wg"
     }
    ],
-   "mark": "down",
-   "d": -2,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29034,7 +29034,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR_iiE-V2eFs-2n6HUM3cRIwaNUlRKSscRMKaoKu2eMHkV-1Rw7ozwb-jUuCw4"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -29064,8 +29064,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRn082Q8MoZyU-kDGKAXniY7zVd_gr_ZlcN46xZM7vVmWkOXX-TNP-PPqjzRU"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -29092,8 +29092,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQtftuoSTrAE913PD1asSvgtxknIgJeJCoWuwtZTGf3DlwOuNMYBc2unj6XK-4"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -29120,8 +29120,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx0YboJvl2ZOG9BS1dCWt9kuzOusnQ_vRMERKlLUlkIaxuG_QSD5tJQOa7J1s"
     }
    ],
-   "mark": "down",
-   "d": -3,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   }
