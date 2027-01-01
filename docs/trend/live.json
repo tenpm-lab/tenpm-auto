@@ -3250,7 +3250,7 @@
   {
    "kw": "폐수",
    "first": "21:16",
-   "last": "23:01",
+   "last": "23:16",
    "best": 1,
    "news": [
     {
@@ -3281,7 +3281,7 @@
   {
    "kw": "김인석",
    "first": "21:31",
-   "last": "23:01",
+   "last": "23:16",
    "best": 1,
    "news": [
     {
@@ -3311,7 +3311,7 @@
   {
    "kw": "르노 그랑 콜레오스",
    "first": "22:16",
-   "last": "23:01",
+   "last": "23:16",
    "best": 1,
    "news": [
     {
@@ -3341,7 +3341,7 @@
   {
    "kw": "김신영",
    "first": "22:46",
-   "last": "23:01",
+   "last": "23:16",
    "best": 1,
    "news": [
     {
@@ -3369,7 +3369,7 @@
   {
    "kw": "제천 약사 신상",
    "first": "22:46",
-   "last": "23:01",
+   "last": "23:16",
    "best": 2,
    "news": [
     {
@@ -3397,7 +3397,7 @@
   {
    "kw": "ai 데이터 센터",
    "first": "22:46",
-   "last": "23:01",
+   "last": "23:16",
    "best": 3,
    "news": [
     {
@@ -3427,7 +3427,7 @@
   {
    "kw": "김효주",
    "first": "22:46",
-   "last": "23:01",
+   "last": "23:16",
    "best": 5,
    "news": [
     {
@@ -3455,7 +3455,7 @@
   {
    "kw": "현금",
    "first": "23:01",
-   "last": "23:01",
+   "last": "23:16",
    "best": 1,
    "news": [
     {
@@ -3485,35 +3485,6 @@
   }
  ],
  "why": {
-  "주민등록증": {
-   "why": "정부가 실물 주민등록증에 유효기간을 도입하는 방안을 검토 중이래요.",
-   "topic": "실물 주민등록증 유효기간 검토",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "identity card verification"
-   },
-   "img": "https://image.fnnews.com/resource/media/image/2026/08/19/202608191034177053_e.jpg",
-   "imgs": "파이낸셜뉴스",
-   "imgu": "https://www.fnnews.com/news/202612270200071488",
-   "story": "정부가 별도의 유효기간이 없는 실물 주민등록증에 유효기간을 도입하는 방안을 검토 중이래요. 운전면허증과 달리 도용에 취약하다는 지적이 제기되어 왔어요. 행정안전부는 관련 정책연구용역을 추진하고 있어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/1/15/Specimen_of_an_Aadhaar_Card_2024.png",
-    "s": "https://api.openverse.org/v1/images/a947aa21-7f35-4472-9f95-1e5a1c556ceb/thumb/?format=json",
-    "by": "SayantanDhara",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=154069552"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFo3bsmOhrWsTeUfbdfCW9S7_ZEnENdfNCjf_5aWb-loPjzf9HPyhm_Xr7rVg"
-  },
   "뉴데일리": {
    "why": "미국과 중국을 달군 현실판 K드라마 탄핵 규탄 학생총회가 열렸대요.",
    "topic": "대학생 탄핵 규탄 학생총회",
@@ -20883,125 +20854,66 @@
    },
    "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR78E7OUB2bKsn1QyFt6Q8_xzGjSEyvKJt05GGz_YOMch7tzK7J26L65jrpYBk"
   },
-  "ai 데이터 센터": {
-   "why": "강원도가 AI 데이터센터 착공 등 올해 성과를 발표했대요.",
-   "topic": "강원 AI 데이터센터 착공",
+  "김정은": {
+   "why": "트럼프에게 여전히 좋은 감정이 있다고 밝혔대요.",
+   "topic": "김정은 트럼프 언급",
    "tag": "",
    "by": "AI",
-   "ev": "발표",
-   "sec": "IT",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "data center server"
-   },
-   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229150700062_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229150700062",
-   "story": "국가인권위원회가 데이터센터의 환경영향평가 대상을 확대하고 주민 의견수렴을 의무화하라고 권고했어요. 전력 확보와 인허가에 어려움을 겪는 AI 데이터센터 사업에 부담이 더해질 수 있어요. 소관 부처가 인권위의 권고를 수용할지가 주목돼요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3738/11387253605_0bedea27d0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/50858868-f482-4539-b8e5-12b2eccad724/thumb/?format=json",
-    "by": "Cory M. Grenier",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/26087974@N05/11387253605"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VHp3Yup8GXyHjsGADjNrH3qqJeLKG2fea01-bFx_BzL9YZg8fecg-czy7rI"
-  },
-  "김효주": {
-   "why": "골프선수 김효주가 새 모자를 쓰는 서교림, 이동은 선수 등과 함께 재계약을 맺었대요.",
-   "topic": "김효주 롯데 재계약",
-   "tag": "",
-   "by": "AI",
-   "ev": "이적",
-   "sec": "스포츠",
+   "ev": "",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "golf tournament player"
+    "q": "north korea leader speech"
    },
-   "img": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.227dbe8f80524b36ba1c451d9db3ee0d_P1.jpg",
-   "imgs": "서울경제",
-   "imgu": "https://www.sedaily.com/article/20132999",
-   "story": "한국여자프로골프 투어 스토브리그에서 선수들의 계약 소식이 전해졌어요. 골프선수 김효주가 롯데와 재계약을 맺고 2027시즌에도 동행하기로 했대요. 새 시즌을 앞두고 선수들의 후원사 계약 변화에 관심이 쏠려요.",
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/30/sieun_20261230_072155_f0d3a079.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
+   "story": "북한 김정은 국무위원장이 새해 첫날 탄도미사일 요격 시험에 성공했다고 주장했어요. 지난달 30일 지대공 미사일 생산공장을 시찰하며 요격 성공 사실을 공개했대요. 올해 신년 경축 공연에는 주애와 함께 관람석 가운데에 참석했어요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7d/GCC_Golf_Tournament_Player_tees_off_%287947551174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/40490651-352b-4b90-a573-7a68361f367d/thumb/?format=json",
-    "by": "Germanna CC",
+    "u": "https://live.staticflickr.com/6129/5983965191_9441ee2f26_b.jpg",
+    "s": "https://api.openverse.org/v1/images/ff7084e6-b113-40aa-93a8-e3e01ff00839/thumb/?format=json",
+    "by": "UNC - CFC - USFK",
     "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68192056"
+    "src": "https://www.flickr.com/photos/35352823@N06/5983965191"
    },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4aP9Z6ajw9EcpCmYYXm6rB8-1DMkQznVbbTr3BulVknV_8mahcqd80U3Och0"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSREwSvkdXEXTr0LJen5ihWY7g1ZRWoWxvRxc-xSjxplS6hy3PPqvTmvdLjuI"
   },
-  "제천 약사 신상": {
-   "why": "약혼남을 살해한 30대 약사의 얼굴과 이름 공개 결정에 이의를 제기했대요.",
-   "topic": "제천 약사 신상 공개",
+  "현금": {
+   "why": "AI 해킹으로 유럽에서 현금 결제와 일상이 마비되었대요.",
+   "topic": "유럽 사이버 공격 마비",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom trial"
-   },
-   "img": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/31/20261231190455511001.png",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12335704",
-   "story": "결혼을 약속한 남자친구를 흉기로 살해한 혐의를 받는 30대 약사가 재판에 넘겨졌어요. 약혼남을 살해한 30대 약사의 얼굴과 이름 공개 결정에 이의를 제기했대요. 향후 신상 공개 결정과 관련된 법적 절차가 어떻게 진행될지 관심이 모여요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
-    "by": "lightest light",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz_Osb-5f4eJZXiB38qH4yLTkJA1LHkprFsrNRDcptQXFRALjU3TV1eia10VM"
-  },
-  "르노 그랑 콜레오스": {
-   "why": "새해를 맞아 구매 혜택이 강화된 1.99% 특별할부를 진행한대요.",
-   "topic": "르노 그랑콜레오스 특별할부",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
    "sec2": [
-    "생활"
+    "경제",
+    "IT"
    ],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "modern car showroom"
+    "q": "cyber attack hacking"
    },
-   "img": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101035600003_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101035600003",
-   "story": "르노코리아가 새해를 맞아 그랑 콜레오스와 필랑트 구매 혜택을 강화했어요. 1월 한 달간 총 450대를 대상으로 연 1.99%의 특별 할부를 제공한대요. 구매 고객에게는 최대 330만 원의 혜택과 유류비 지원 등이 제공된다고 해요.",
+   "img": "https://img.hankyung.com/photo/202701/ZA.46898551.1.jpg",
+   "imgs": "한국경제",
+   "imgu": "https://www.hankyung.com/article/2027010152371",
+   "story": "유럽에서 AI를 악용한 사이버 공격으로 은행과 관공서 업무가 마비되었어요. 현금이 없으면 기름을 넣지 못하거나 약국과 편의점을 이용하기 어려운 상황이에요. EU와 각국 정부는 보안 대응 체계를 강화하고 피해 복구에 집중하고 있어요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/92/Modern_Car_Showroom_-_geograph.org.uk_-_4848788.jpg",
-    "s": "https://api.openverse.org/v1/images/f5665edf-30a7-4c99-8147-dafe79d4aedd/thumb/?format=json",
-    "by": "Peter Kazmierczak",
+    "u": "https://live.staticflickr.com/772/21382575392_223304551e_b.jpg",
+    "s": "https://api.openverse.org/v1/images/86dfa249-5d9a-4362-be8f-a4ef7b258568/thumb/?format=json",
+    "by": "Christiaan Colen",
     "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=132456590"
+    "src": "https://www.flickr.com/photos/132889348@N07/21382575392"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtq47gKiWO0bfXYhBx0j_Fye7vt-nLxVZ7Gw9gOLuCJZ3NMLX7ewx20TZdDg"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmPdJemfgXLRHb4wiTMI64TzKXNnAzBPfGragBUs7-u4CZ7f7x5QZ-_FxMVRM"
   },
   "김인석": {
    "why": "개그맨 김인석이 29세에 갑상선암 진단을 받고 투병했던 사실을 털어놓았대요.",
@@ -21066,35 +20978,6 @@
     "src": "https://www.flickr.com/photos/50693818@N08/11718811186"
    }
   },
-  "김정은": {
-   "why": "트럼프에게 여전히 좋은 감정이 있다고 밝혔대요.",
-   "topic": "김정은 트럼프 언급",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "north korea leader speech"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/30/sieun_20261230_072155_f0d3a079.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html",
-   "story": "북한 김정은 국무위원장이 새해 첫날 탄도미사일 요격 시험에 성공했다고 주장했어요. 지난달 30일 지대공 미사일 생산공장을 시찰하며 요격 성공 사실을 공개했대요. 올해 신년 경축 공연에는 주애와 함께 관람석 가운데에 참석했어요.",
-   "sd": "2027-01-01",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6129/5983965191_9441ee2f26_b.jpg",
-    "s": "https://api.openverse.org/v1/images/ff7084e6-b113-40aa-93a8-e3e01ff00839/thumb/?format=json",
-    "by": "UNC - CFC - USFK",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35352823@N06/5983965191"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSREwSvkdXEXTr0LJen5ihWY7g1ZRWoWxvRxc-xSjxplS6hy3PPqvTmvdLjuI"
-  },
   "김신영": {
    "why": "나혼산에서 김신영표 양념으로 만든 봄동비빔국수를 소개했대요.",
    "topic": "김신영표 비빔국수 양념",
@@ -21124,37 +21007,125 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRV4iPMRvcBhtMkTxr_KvuNUCJ0N9S_gziR7Rb9fHnNH8B3-m1Y7Q5PB41yiZE"
   },
-  "현금": {
-   "why": "AI 해킹으로 유럽에서 현금 결제와 일상이 마비되었대요.",
-   "topic": "유럽 사이버 공격 마비",
+  "제천 약사 신상": {
+   "why": "약혼남을 살해한 30대 약사의 얼굴과 이름 공개 결정에 이의를 제기했대요.",
+   "topic": "제천 약사 신상 공개",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
-   "sec2": [
-    "경제",
-    "IT"
-   ],
+   "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "cyber attack hacking"
+    "q": "courtroom trial"
    },
-   "img": "https://img.hankyung.com/photo/202701/ZA.46898551.1.jpg",
-   "imgs": "한국경제",
-   "imgu": "https://www.hankyung.com/article/2027010152371",
-   "story": "유럽에서 AI를 악용한 사이버 공격으로 은행과 관공서 업무가 마비되었어요. 현금이 없으면 기름을 넣지 못하거나 약국과 편의점을 이용하기 어려운 상황이에요. EU와 각국 정부는 보안 대응 체계를 강화하고 피해 복구에 집중하고 있어요.",
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/etc/2026/12/31/20261231190455511001.png",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335704",
+   "story": "결혼을 약속한 남자친구를 흉기로 살해한 혐의를 받는 30대 약사가 재판에 넘겨졌어요. 약혼남을 살해한 30대 약사의 얼굴과 이름 공개 결정에 이의를 제기했대요. 향후 신상 공개 결정과 관련된 법적 절차가 어떻게 진행될지 관심이 모여요.",
    "sd": "2027-01-01",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/772/21382575392_223304551e_b.jpg",
-    "s": "https://api.openverse.org/v1/images/86dfa249-5d9a-4362-be8f-a4ef7b258568/thumb/?format=json",
-    "by": "Christiaan Colen",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://www.flickr.com/photos/132889348@N07/21382575392"
+    "u": "https://live.staticflickr.com/7123/6848777248_18b20993e8_b.jpg",
+    "s": "https://api.openverse.org/v1/images/beab6e16-a897-4d80-9e65-d3a498bf1554/thumb/?format=json",
+    "by": "lightest light",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28339260@N08/6848777248"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmPdJemfgXLRHb4wiTMI64TzKXNnAzBPfGragBUs7-u4CZ7f7x5QZ-_FxMVRM"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTz_Osb-5f4eJZXiB38qH4yLTkJA1LHkprFsrNRDcptQXFRALjU3TV1eia10VM"
+  },
+  "김효주": {
+   "why": "골프선수 김효주가 새 모자를 쓰는 서교림, 이동은 선수 등과 함께 재계약을 맺었대요.",
+   "topic": "김효주 롯데 재계약",
+   "tag": "",
+   "by": "AI",
+   "ev": "이적",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "golf tournament player"
+   },
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/31/news-p.v1.20261231.227dbe8f80524b36ba1c451d9db3ee0d_P1.jpg",
+   "imgs": "서울경제",
+   "imgu": "https://www.sedaily.com/article/20132999",
+   "story": "한국여자프로골프 투어 스토브리그에서 선수들의 계약 소식이 전해졌어요. 골프선수 김효주가 롯데와 재계약을 맺고 2027시즌에도 동행하기로 했대요. 새 시즌을 앞두고 선수들의 후원사 계약 변화에 관심이 쏠려요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/7/7d/GCC_Golf_Tournament_Player_tees_off_%287947551174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/40490651-352b-4b90-a573-7a68361f367d/thumb/?format=json",
+    "by": "Germanna CC",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68192056"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4aP9Z6ajw9EcpCmYYXm6rB8-1DMkQznVbbTr3BulVknV_8mahcqd80U3Och0"
+  },
+  "르노 그랑 콜레오스": {
+   "why": "새해를 맞아 구매 혜택이 강화된 1.99% 특별할부를 진행한대요.",
+   "topic": "르노 그랑콜레오스 특별할부",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "modern car showroom"
+   },
+   "img": "https://img3.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101035600003_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101035600003",
+   "story": "르노코리아가 새해를 맞아 그랑 콜레오스와 필랑트 구매 혜택을 강화했어요. 1월 한 달간 총 450대를 대상으로 연 1.99%의 특별 할부를 제공한대요. 구매 고객에게는 최대 330만 원의 혜택과 유류비 지원 등이 제공된다고 해요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/92/Modern_Car_Showroom_-_geograph.org.uk_-_4848788.jpg",
+    "s": "https://api.openverse.org/v1/images/f5665edf-30a7-4c99-8147-dafe79d4aedd/thumb/?format=json",
+    "by": "Peter Kazmierczak",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=132456590"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNtq47gKiWO0bfXYhBx0j_Fye7vt-nLxVZ7Gw9gOLuCJZ3NMLX7ewx20TZdDg"
+  },
+  "ai 데이터 센터": {
+   "why": "강원도가 AI 데이터센터 착공 등 올해 성과를 발표했대요.",
+   "topic": "강원 AI 데이터센터 착공",
+   "tag": "",
+   "by": "AI",
+   "ev": "발표",
+   "sec": "IT",
+   "sec2": [
+    "경제"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "data center server"
+   },
+   "img": "https://img5.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229150700062_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229150700062",
+   "story": "국가인권위원회가 데이터센터의 환경영향평가 대상을 확대하고 주민 의견수렴을 의무화하라고 권고했어요. 전력 확보와 인허가에 어려움을 겪는 AI 데이터센터 사업에 부담이 더해질 수 있어요. 소관 부처가 인권위의 권고를 수용할지가 주목돼요.",
+   "sd": "2027-01-01",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3738/11387253605_0bedea27d0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/50858868-f482-4539-b8e5-12b2eccad724/thumb/?format=json",
+    "by": "Cory M. Grenier",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://www.flickr.com/photos/26087974@N05/11387253605"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8VHp3Yup8GXyHjsGADjNrH3qqJeLKG2fea01-bFx_BzL9YZg8fecg-czy7rI"
   }
  },
  "recent": [
@@ -21819,32 +21790,6 @@
    "sec2": []
   },
   {
-   "kw": "최재훈",
-   "news": [
-    {
-     "t": "'108억 큰손 어디갔나' 사인&트레이드 겨우 했다, 1년만에 왜 차가워졌을까",
-     "u": "https://www.chosun.com/sports/baseball/2026/12/29/GM2DENZUGZSDIMBRGZSGKNRZG4/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdjZL3dUiiaOkmNg5gXUzWPm0eYbEmmRCR-Eoe7gIid6xfmpGwkdj-1oyefdc"
-    },
-    {
-     "t": "이러다 해 넘긴다! kt 내부 FA 협상, 지지부진한 이유는?",
-     "u": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011259",
-     "s": "아시아투데이",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS98uKqk-iZBKlq3wls5nPB7QNxH_Us62lz66Zvhydoq7-AinzwE6pWRTgXzEM"
-    },
-    {
-     "t": "프로야구 FA 1000억 시대를 바라보며 [동십자각]",
-     "u": "https://www.sedaily.com/article/20131367",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZisj_Z-JV5Dqz8msz9LOoONuXW1S7qe54suJYzHZQg05KO8IomPVVq4yFY2w"
-    }
-   ],
-   "at": "2026-12-29 23:02",
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
    "kw": "압수수색",
    "news": [
     {
@@ -21920,7 +21865,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG2zk62FENOyJSvDFZoeUtz3dLlMdj1beUMA-YcA59kLOyBU8Bq6zJg-wYdBc"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "IT",
    "sec2": [
     "경제"
@@ -25553,7 +25498,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "생활",
    "sec2": []
   },
@@ -31902,7 +31847,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2hk2Eq0ALz2tf1plTNomKRy58ItpwTFWJYptdPnPcqJF8maiFSb8WRMnK92A"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "경제",
    "sec2": [
     "사회",
@@ -31931,7 +31876,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREFY84iAgBPBTrBKG048rvB2o48VOgZFye1f90Y_t77FzvZzDVZkmfMtlN61g"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "연예",
    "sec2": [
     "생활"
@@ -31959,7 +31904,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtLtXy9edkI3-ybpuIsbqjkiBPchWAaV1QkaKWzeOzLb0H-6EqSdnnQH4sdPM"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "경제",
    "sec2": [
     "생활"
@@ -31987,7 +31932,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX8yltvr2TKOKw_k0uaiuzivMMg4VdicsM_To_9RM0djPU7rSoNk4CZNc3uVo"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "사회",
    "sec2": []
   },
@@ -32013,7 +31958,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsUqCJfS_d4r4F127eb3lMiRQv3p4XzwAY27vMm469_R0XqtvLs8rXqTtDNFs"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "스포츠",
    "sec2": []
   },
@@ -32039,7 +31984,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
     }
    ],
-   "at": "2027-01-01 23:01",
+   "at": "2027-01-01 23:16",
    "sec": "사회",
    "sec2": [
     "경제",
@@ -32050,7 +31995,7 @@
  "hits": {
   "doomsday": "어벤져 스 둠스 데이"
  },
- "updated": "2027-01-01 23:01",
+ "updated": "2027-01-01 23:16",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -32079,7 +32024,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2MdGR-KPK2sQNBjHHS-LW60-rY1xvqM6Pw8vnquYobFlXoyyNvsesMEB2fb8"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "사회",
    "sec2": [
@@ -32110,8 +32055,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuGQwiG_wl_Z401wcwishhSipcVGKxqx4GnY1lxNRlbcvx9OwaJ_pTzoryV9U"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "생활",
    "sec2": []
   },
@@ -32138,8 +32083,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX8yltvr2TKOKw_k0uaiuzivMMg4VdicsM_To_9RM0djPU7rSoNk4CZNc3uVo"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -32166,8 +32111,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG2zk62FENOyJSvDFZoeUtz3dLlMdj1beUMA-YcA59kLOyBU8Bq6zJg-wYdBc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "IT",
    "sec2": [
     "경제"
@@ -32196,8 +32141,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtLtXy9edkI3-ybpuIsbqjkiBPchWAaV1QkaKWzeOzLb0H-6EqSdnnQH4sdPM"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "생활"
@@ -32226,8 +32171,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsUqCJfS_d4r4F127eb3lMiRQv3p4XzwAY27vMm469_R0XqtvLs8rXqTtDNFs"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "스포츠",
    "sec2": []
   },
@@ -32254,8 +32199,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREFY84iAgBPBTrBKG048rvB2o48VOgZFye1f90Y_t77FzvZzDVZkmfMtlN61g"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "연예",
    "sec2": [
     "생활"
@@ -32284,8 +32229,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2hk2Eq0ALz2tf1plTNomKRy58ItpwTFWJYptdPnPcqJF8maiFSb8WRMnK92A"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": [
     "사회",
@@ -32294,7 +32239,7 @@
   },
   {
    "kw": "김정은",
-   "traffic": "1000+",
+   "traffic": "",
    "news": [
     {
      "t": "北, 지대공미사일 공장 공개…김정은 \"탄도미사일 요격 성공\"(종합)",
@@ -32315,8 +32260,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2SXPQAjUA-yDfoSYv5uMa6PGOlXdhugMkFj9AW4qYlNUjwSnfCTTS5L6ruK4"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "정치",
    "sec2": []
   },
@@ -32343,8 +32288,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSILASQ4gr8WDYWTwhrjxUJ7gYLcqg17lNpMy5AbbAQ9gkp23NeZFmC8obJBEc"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
    "sec": "경제",
    "sec2": []
   }
