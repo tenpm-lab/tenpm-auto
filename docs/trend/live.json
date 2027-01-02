@@ -1871,7 +1871,7 @@
   {
    "kw": "자산",
    "first": "12:16",
-   "last": "13:46",
+   "last": "14:01",
    "best": 1,
    "news": [
     {
@@ -1899,7 +1899,7 @@
   {
    "kw": "이수정",
    "first": "12:16",
-   "last": "13:46",
+   "last": "14:01",
    "best": 2,
    "news": [
     {
@@ -2013,7 +2013,7 @@
   {
    "kw": "불",
    "first": "12:31",
-   "last": "13:46",
+   "last": "14:01",
    "best": 1,
    "news": [
     {
@@ -2041,7 +2041,7 @@
   {
    "kw": "강성연",
    "first": "12:31",
-   "last": "13:46",
+   "last": "14:01",
    "best": 4,
    "news": [
     {
@@ -2099,7 +2099,7 @@
   {
    "kw": "국채",
    "first": "12:46",
-   "last": "13:46",
+   "last": "14:01",
    "best": 2,
    "news": [
     {
@@ -2115,10 +2115,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFtfLWzVfU5cI5B-3KTQWfnSgZ_JNrpbr6JIHHbdl2C0AAxbtoLytw9HX2WPQ"
     },
     {
-     "t": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-     "u": "https://www.hankyung.com/article/2027010152391",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGSVNlWp9pxY_Oj3XDBXdjKEvbYXze1V0hGuXIYVL-RWr7yz0V1FmQiznIVl4"
+     "t": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+     "u": "https://www.sedaily.com/article/20133451",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCtykEYcU0LYcJZ26Y_tAcVn-eD0iz4dnh6X48J3m_-oY_bhorL8bdMTJEHAU"
     }
    ],
    "sec": "경제",
@@ -2127,7 +2127,7 @@
   {
    "kw": "최정훈",
    "first": "13:02",
-   "last": "13:46",
+   "last": "14:01",
    "best": 1,
    "news": [
     {
@@ -2155,20 +2155,20 @@
   {
    "kw": "정전",
    "first": "13:02",
-   "last": "13:46",
+   "last": "14:01",
    "best": 2,
    "news": [
     {
      "t": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8754447",
      "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiBarbzwZKilSQNuS_93Hk-d4XpCPPBVvgR7UQ_pi1R2YB4IRoWn2zaVMIMeE"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW_Hi8Xrj2oZTDRD0m5lhq4iijMoxLNiTaqRumJDhNQu69NtHx2aO2oYL9HMU"
     },
     {
-     "t": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPyDkwLzlDNGrHV9r_nLCcFb7qbslst6tpPWPBVOxiYxpAAj2DWyMN478_rTE"
+     "t": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
+     "u": "https://www.kyeonggi.com/article/20270102580064",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7SSPI61IaUVrVUNEOQz5-zF444YcncN1c3fL0mizK9d-eZ3EXDw6UAIcOH6Q"
     },
     {
      "t": "인천 논현동 일대 정전…5천여세대 한때 불편",
@@ -2183,7 +2183,7 @@
   {
    "kw": "청년",
    "first": "13:16",
-   "last": "13:46",
+   "last": "14:01",
    "best": 1,
    "news": [
     {
@@ -19574,27 +19574,150 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=152029600"
    }
   },
-  "강성연": {
-   "why": "지독한 염증 수치와 싸워 수척해진 얼굴로 근황을 전했대요.",
-   "topic": "강성연 건강이상 근황",
-   "tag": "스포츠",
+  "정전": {
+   "why": "새해 첫날 대구와 경북 칠곡군 등에서 정전이 발생해 주민들이 큰 불편을 겪었대요.",
+   "topic": "대구 경북 새해 정전",
+   "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "연예",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "medical thermometer inflammation"
+    "q": "power outage blackout"
    },
-   "img": "https://img1.newsis.com/2026/12/30/NISI20261230_0002336859_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261230_0003929429",
-   "story": "배우 강성연이 가족과 함께한 연말 근황을 전했어요. 지독한 염증 수치와 싸워 수척해진 얼굴을 공개하기도 했어요. 남편과 두 아들과 함께 밝은 미소를 지은 모습도 담겼어요.",
+   "img": "https://img8.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101044800053_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101044800053",
+   "story": "새해 첫날 대구와 경북 칠곡군 등에서 정전이 잇따라 발생했어요. 강추위 속에서 전기가 끊기며 1900여 가구가 큰 불편을 겪었대요. 밤사이 모두 복구 작업이 진행되었어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR24fKu7d7G7_K9mwlXOojZC0HICyJUb7CU_9FGVbIXXqkjKfp4W9EY5AKf7Ns",
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/6054/6312741999_db20ccbd1f_b.jpg",
+    "s": "https://api.openverse.org/v1/images/1c0a34d2-100f-4f7a-a234-7751f4d1f97d/thumb/?format=json",
+    "by": "bunnygoth",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/93858545@N00/6312741999"
+   }
+  },
+  "불": {
+   "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
+   "topic": "군산 아파트 화재 부상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "apartment building fire"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222001100055_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222001100055",
+   "story": "경기 평택시의 한 상가 주택에서 불이 났어요. 이 불로 1명이 추락해 중상을 입고 4명이 연기를 마셨어요. 소방당국은 정확한 화재 원인을 조사 중이에요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnGLBZiCkHiYDYLzB_BQ9LK4CxDjo0hA_xwa5e5rLzIDOb2PEy4b_zI4kgaTE"
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA3NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3dqcTV0YS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/93bd9dee-7cd2-40f6-b113-4150de256496/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/3290189/free-photo-image-poland-castle-ruin-graffiti"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyryPo7KDmQkKcgEdU7l8kVjyqPbywdS5DCj3mwTHJd7h23fnPVhN2U6GHWU8"
+  },
+  "국채": {
+   "why": "이란 공격설과 관세 영향으로 미국 국채금리가 급등했대요.",
+   "topic": "미국 국채금리 급등",
+   "tag": "",
+   "by": "AI",
+   "ev": "큰돈",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "us treasury bonds"
+   },
+   "img": "https://image.imnews.imbc.com/news/2027/world/article/__icsFiles/afieldfile/2027/01/01/sieun_20270101_062301_dd69de9b.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html",
+   "story": "이란 공격설과 관세 영향으로 미국 국채금리가 급등했어요. 10년물 금리가 한때 5.2% 부근까지 치솟으며 27년 만에 연말 최고치 기록을 전망했어요. 세계 금융시장의 안전자산인 미국 장기국채는 6년 연속 가격 하락을 기록 중이래요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/99/Yield_Spread_1-30_1994.png",
+    "s": "https://api.openverse.org/v1/images/02895c3d-85a8-48a4-a3db-6b65ca2e89ff/thumb/?format=json",
+    "by": "Jvalle58",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=112443517"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvFvB3cA_8YjkTqpkbrZmmjeMeX65ymXBjSq3Z1DnEnkDb9KE9vQAadDr-Ef4"
+  },
+  "청년": {
+   "why": "김윤철 합천군수가 민선 9기 약속을 실천하고 변화와 성과로 보답하겠다고 밝혔대요.",
+   "topic": "합천군수 민선 9기 약속",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "city hall building"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229149000052_01_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261229149000052",
+   "story": "최근 3년 새 청년 정규직이 38만 명 줄고 청년 비정규직 비중은 46%를 기록했어요. 고령화와 청년 정규직 감소로 비정규직 비중이 늘어났기 때문이래요. 정부는 청년 취득세 감면을 확대하고 지원금 자동신청 제도를 도입하기로 했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
+    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
+    "by": "TheCatalyst31",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKNn_MiP2t7kMB8CD6fHDSWHNpveSZDcPswxbuEYZfGdq24XkGmydiHjfTEEA"
+  },
+  "자산": {
+   "why": "신학기 수협은행장이 비은행 사업을 확대하고 종합금융그룹 기틀을 마련했대요.",
+   "topic": "수협은행장 비은행 사업 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank building exterior"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/31/news-p.v1.20261231.653a6eab4a2d4608ad564b23aefc764d_P2.jpg",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261231000154",
+   "story": "신학기 Sh수협은행장이 비은행 사업 포트폴리오를 확대해 종합금융그룹으로 도약하겠다는 의지를 밝혔어요. 새해 경영방침으로 내실·가치·미래·차별·신뢰경영의 5대 방향을 제시했어요. AI 적용 확대와 자산 불평등, 가상자산 과세 유예 등 다양한 금융 이슈도 함께 주목받고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj4NCXnr4sZkhLBNTqW3pF4Dc0yYO4c4A6FAcQaIcZqGUfXDdjInRHlcFa7tU"
   },
   "최정훈": {
    "why": "한지민이 최정훈과의 결혼식 장면에 로맨틱하다고 감탄했대요.",
@@ -19656,150 +19779,27 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-4F8F-_LKyAl9ateJKP0T3l486BFGlRu_9b2i6VJFs3zNameCmg87PkEn1U"
   },
-  "국채": {
-   "why": "이란 공격설과 관세 영향으로 미국 국채금리가 급등했대요.",
-   "topic": "미국 국채금리 급등",
-   "tag": "",
-   "by": "AI",
-   "ev": "큰돈",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "us treasury bonds"
-   },
-   "img": "https://image.imnews.imbc.com/news/2027/world/article/__icsFiles/afieldfile/2027/01/01/sieun_20270101_062301_dd69de9b.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2027/world/article/10004588_36925.html",
-   "story": "이란 공격설과 관세 영향으로 미국 국채금리가 급등했어요. 10년물 금리가 한때 5.2% 부근까지 치솟으며 27년 만에 연말 최고치 기록을 전망했어요. 세계 금융시장의 안전자산인 미국 장기국채는 6년 연속 가격 하락을 기록 중이래요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/99/Yield_Spread_1-30_1994.png",
-    "s": "https://api.openverse.org/v1/images/02895c3d-85a8-48a4-a3db-6b65ca2e89ff/thumb/?format=json",
-    "by": "Jvalle58",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=112443517"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvFvB3cA_8YjkTqpkbrZmmjeMeX65ymXBjSq3Z1DnEnkDb9KE9vQAadDr-Ef4"
-  },
-  "정전": {
-   "why": "새해 첫날 대구와 경북 칠곡군 등에서 정전이 발생해 주민들이 큰 불편을 겪었대요.",
-   "topic": "대구 경북 새해 정전",
-   "tag": "",
+  "강성연": {
+   "why": "지독한 염증 수치와 싸워 수척해진 얼굴로 근황을 전했대요.",
+   "topic": "강성연 건강이상 근황",
+   "tag": "스포츠",
    "by": "AI",
    "ev": "",
-   "sec": "사회",
+   "sec": "연예",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "power outage blackout"
+    "q": "medical thermometer inflammation"
    },
-   "img": "https://img8.yna.co.kr/etc/inner/KR/2027/01/01/AKR20270101044800053_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101044800053",
-   "story": "새해 첫날 대구와 경북 칠곡군 등에서 정전이 잇따라 발생했어요. 강추위 속에서 전기가 끊기며 1900여 가구가 큰 불편을 겪었대요. 밤사이 모두 복구 작업이 진행되었어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR24fKu7d7G7_K9mwlXOojZC0HICyJUb7CU_9FGVbIXXqkjKfp4W9EY5AKf7Ns",
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/6054/6312741999_db20ccbd1f_b.jpg",
-    "s": "https://api.openverse.org/v1/images/1c0a34d2-100f-4f7a-a234-7751f4d1f97d/thumb/?format=json",
-    "by": "bunnygoth",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/93858545@N00/6312741999"
-   }
-  },
-  "자산": {
-   "why": "신학기 수협은행장이 비은행 사업을 확대하고 종합금융그룹 기틀을 마련했대요.",
-   "topic": "수협은행장 비은행 사업 확대",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank building exterior"
-   },
-   "img": "https://img.etnews.com/news/article/2026/12/31/news-p.v1.20261231.653a6eab4a2d4608ad564b23aefc764d_P2.jpg",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261231000154",
-   "story": "신학기 Sh수협은행장이 비은행 사업 포트폴리오를 확대해 종합금융그룹으로 도약하겠다는 의지를 밝혔어요. 새해 경영방침으로 내실·가치·미래·차별·신뢰경영의 5대 방향을 제시했어요. AI 적용 확대와 자산 불평등, 가상자산 과세 유예 등 다양한 금융 이슈도 함께 주목받고 있어요.",
+   "img": "https://img1.newsis.com/2026/12/30/NISI20261230_0002336859_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261230_0003929429",
+   "story": "배우 강성연이 가족과 함께한 연말 근황을 전했어요. 지독한 염증 수치와 싸워 수척해진 얼굴을 공개하기도 했어요. 남편과 두 아들과 함께 밝은 미소를 지은 모습도 담겼어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
-    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
-    "by": "dbking",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj4NCXnr4sZkhLBNTqW3pF4Dc0yYO4c4A6FAcQaIcZqGUfXDdjInRHlcFa7tU"
-  },
-  "청년": {
-   "why": "김윤철 합천군수가 민선 9기 약속을 실천하고 변화와 성과로 보답하겠다고 밝혔대요.",
-   "topic": "합천군수 민선 9기 약속",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "city hall building"
-   },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/29/AKR20261229149000052_01_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261229149000052",
-   "story": "최근 3년 새 청년 정규직이 38만 명 줄고 청년 비정규직 비중은 46%를 기록했어요. 고령화와 청년 정규직 감소로 비정규직 비중이 늘어났기 때문이래요. 정부는 청년 취득세 감면을 확대하고 지원금 자동신청 제도를 도입하기로 했어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/0/02/1914_City_Hall_building%2C_Buffalo_City%2C_WI.jpg",
-    "s": "https://api.openverse.org/v1/images/4ab89bbe-96e3-4ceb-8898-a8267e2ca8b3/thumb/?format=json",
-    "by": "TheCatalyst31",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=79586430"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKNn_MiP2t7kMB8CD6fHDSWHNpveSZDcPswxbuEYZfGdq24XkGmydiHjfTEEA"
-  },
-  "불": {
-   "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
-   "topic": "군산 아파트 화재 부상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment building fire"
-   },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222001100055_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222001100055",
-   "story": "경기 평택시의 한 상가 주택에서 불이 났어요. 이 불로 1명이 추락해 중상을 입고 4명이 연기를 마셨어요. 소방당국은 정확한 화재 원인을 조사 중이에요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA3NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3dqcTV0YS5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/93bd9dee-7cd2-40f6-b113-4150de256496/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/3290189/free-photo-image-poland-castle-ruin-graffiti"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyryPo7KDmQkKcgEdU7l8kVjyqPbywdS5DCj3mwTHJd7h23fnPVhN2U6GHWU8"
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnGLBZiCkHiYDYLzB_BQ9LK4CxDjo0hA_xwa5e5rLzIDOb2PEy4b_zI4kgaTE"
   }
  },
  "recent": [
@@ -20658,31 +20658,6 @@
    ]
   },
   {
-   "kw": "장인화",
-   "news": [
-    {
-     "t": "포스코 차기 회장 인선 본격화…장인화 회장 연임에 쏠리는 시선",
-     "u": "https://mbnmoney.mbn.co.kr/news/view?news_no=MM1005993464",
-     "s": "매일경제TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSH2MANkEjbk2rfd7X98E3oFqVoJYpFzEuqvfGw4z1Nhjcp-LAQRxywFKZgPRY"
-    },
-    {
-     "t": "[디깅노트] 포스코 회추위, 노조에 흔들려선 안 된다",
-     "u": "https://www.bloter.net/news/articleView.html?idxno=682350",
-     "s": "블로터"
-    },
-    {
-     "t": "포스코그룹 차기 회장 지원서 이번 주 마감…다음 주 초 1차 후보군 윤곽",
-     "u": "https://www.thebigdata.co.kr/view.php?ud=202612281220569160570d99e4c8_23",
-     "s": "빅데이터뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8WXUy2q0nRfIPY6RE1OtevivPX-2Ly6MKJ3iKboJ826BxieaFPfa_Qc0PPSs"
-    }
-   ],
-   "at": "2026-12-30 13:47",
-   "sec": "경제",
-   "sec2": []
-  },
-  {
    "kw": "인천발 ktx",
    "news": [
     {
@@ -20838,7 +20813,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3HG8YICXLbATMgt7Xyb0JBHp6tKlSQR8DZdedVYHBZl6jRYVOfpnaN74ZbEo"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -22017,7 +21992,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPTBW9Do10_Ch1eaaJAZcNgEzL_X3H2pXX6kbNDaxa7fzBUGLsOSP7rC_xSyE"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30098,7 +30073,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKFalVjd2tKO35xONzudxTo4HqgBSZBSc7WSqTL1Ijdv-DHHAHwd5A4_Ab8C0"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "경제",
    "sec2": []
   },
@@ -30176,7 +30151,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8cNGrxv8hb-8ZJDwg3c5nYbj-nIsEIRImqQZOUic6WzIPeKdM8BYx9B8WqAo"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "연예",
    "sec2": []
   },
@@ -30224,13 +30199,13 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFtfLWzVfU5cI5B-3KTQWfnSgZ_JNrpbr6JIHHbdl2C0AAxbtoLytw9HX2WPQ"
     },
     {
-     "t": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-     "u": "https://www.hankyung.com/article/2027010152391",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGSVNlWp9pxY_Oj3XDBXdjKEvbYXze1V0hGuXIYVL-RWr7yz0V1FmQiznIVl4"
+     "t": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+     "u": "https://www.sedaily.com/article/20133451",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCtykEYcU0LYcJZ26Y_tAcVn-eD0iz4dnh6X48J3m_-oY_bhorL8bdMTJEHAU"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "경제",
    "sec2": []
   },
@@ -30256,7 +30231,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLjMSiw1xHWtqmsIcEdzq2AZONBB_joQCdP8sJBivO33rt7L63ekcDQrYpIf0"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "연예",
    "sec2": []
   },
@@ -30267,13 +30242,13 @@
      "t": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8754447",
      "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiBarbzwZKilSQNuS_93Hk-d4XpCPPBVvgR7UQ_pi1R2YB4IRoWn2zaVMIMeE"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW_Hi8Xrj2oZTDRD0m5lhq4iijMoxLNiTaqRumJDhNQu69NtHx2aO2oYL9HMU"
     },
     {
-     "t": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPyDkwLzlDNGrHV9r_nLCcFb7qbslst6tpPWPBVOxiYxpAAj2DWyMN478_rTE"
+     "t": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
+     "u": "https://www.kyeonggi.com/article/20270102580064",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7SSPI61IaUVrVUNEOQz5-zF444YcncN1c3fL0mizK9d-eZ3EXDw6UAIcOH6Q"
     },
     {
      "t": "인천 논현동 일대 정전…5천여세대 한때 불편",
@@ -30282,7 +30257,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX4LHv-u6MeylTZSL-xe8iaDFAF3eGvPTiQS8xq8zgH0gD-Hlpvwz7RR9Woqg"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30308,7 +30283,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXMpgdRLdrQXsdq3g_NCL7VGMxSHADco7dZ3CSFJkXTKGxh0wMPmmMOYs2odk"
     }
    ],
-   "at": "2027-01-02 13:46",
+   "at": "2027-01-02 14:01",
    "sec": "정치",
    "sec2": []
   }
@@ -30316,7 +30291,7 @@
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2027-01-02 13:46",
+ "updated": "2027-01-02 14:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30386,13 +30361,13 @@
      "t": "​인천 남동구 일대 정전…아파트 등 490호 전기 끊겨",
      "u": "https://news.kbs.co.kr/news/view.do?ncd=8754447",
      "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiBarbzwZKilSQNuS_93Hk-d4XpCPPBVvgR7UQ_pi1R2YB4IRoWn2zaVMIMeE"
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW_Hi8Xrj2oZTDRD0m5lhq4iijMoxLNiTaqRumJDhNQu69NtHx2aO2oYL9HMU"
     },
     {
-     "t": "인천 남동구 논현동 일대 정전… 엘리베이터 갇힘 신고 잇따라",
-     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340626",
-     "s": "인천일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPyDkwLzlDNGrHV9r_nLCcFb7qbslst6tpPWPBVOxiYxpAAj2DWyMN478_rTE"
+     "t": "인천 남동구 논현동 일대 정전…약 5천세대 불편·승강기 갇힘 구조",
+     "u": "https://www.kyeonggi.com/article/20270102580064",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7SSPI61IaUVrVUNEOQz5-zF444YcncN1c3fL0mizK9d-eZ3EXDw6UAIcOH6Q"
     },
     {
      "t": "인천 논현동 일대 정전…5천여세대 한때 불편",
@@ -30423,10 +30398,10 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFtfLWzVfU5cI5B-3KTQWfnSgZ_JNrpbr6JIHHbdl2C0AAxbtoLytw9HX2WPQ"
     },
     {
-     "t": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
-     "u": "https://www.hankyung.com/article/2027010152391",
-     "s": "한국경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGSVNlWp9pxY_Oj3XDBXdjKEvbYXze1V0hGuXIYVL-RWr7yz0V1FmQiznIVl4"
+     "t": "중동 전운에 유가·금리 동반 급등…美 10년물 금리 27년 만에 최고",
+     "u": "https://www.sedaily.com/article/20133451",
+     "s": "서울경제",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCtykEYcU0LYcJZ26Y_tAcVn-eD0iz4dnh6X48J3m_-oY_bhorL8bdMTJEHAU"
     }
    ],
    "mark": "same",
