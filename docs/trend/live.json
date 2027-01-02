@@ -2355,7 +2355,7 @@
   {
    "kw": "천마산",
    "first": "15:46",
-   "last": "18:46",
+   "last": "19:01",
    "best": 2,
    "news": [
     {
@@ -2383,7 +2383,7 @@
   {
    "kw": "포항시",
    "first": "16:16",
-   "last": "18:46",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2467,7 +2467,7 @@
   {
    "kw": "구미경찰서",
    "first": "17:01",
-   "last": "18:46",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2495,7 +2495,7 @@
   {
    "kw": "주식",
    "first": "17:09",
-   "last": "18:46",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2525,7 +2525,7 @@
   {
    "kw": "10월 1일",
    "first": "17:31",
-   "last": "18:46",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2547,7 +2547,7 @@
   {
    "kw": "영종도",
    "first": "18:46",
-   "last": "18:46",
+   "last": "19:01",
    "best": 1,
    "news": [
     {
@@ -2571,38 +2571,37 @@
    ],
    "sec": "사회",
    "sec2": []
+  },
+  {
+   "kw": "무역수지",
+   "first": "19:01",
+   "last": "19:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "한국, 일본·영국 다 제쳤다…역대급 성적표 뒤 ‘경고등’",
+     "u": "https://news.jtbc.co.kr/article/NB12335882",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
+    },
+    {
+     "t": "수출 1조 달러 시대‥사상 첫 세계 4위 전망",
+     "u": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-TN6Rzl_Lf8htnt5YKEfd5TkLdb0dyq3t5lm_eEnC-iZIBe3VaP-Mk_T8MJ8"
+    },
+    {
+     "t": "새해 첫날도 이곳은 ‘풀가동’…“반도체가 수출 버팀목”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754123",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkrcCwLlNPZaPbtjWS7HkTUtUmGnE1iUx1ZrUVq_zkowu3PablMbEgGcEuljU"
+    }
+   ],
+   "sec": "경제",
+   "sec2": []
   }
  ],
  "why": {
-  "31기 옥순": {
-   "why": "31기 옥순이 영호의 새 열애 소식에 거짓 결별 등을 폭로하며 직격했대요.",
-   "topic": "31기 옥순 영호 저격",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "smartphone text message warning"
-   },
-   "img": "https://img1.newsis.com/2026/06/04/NISI20260604_0002152236_web.jpg",
-   "imgs": "뉴시스",
-   "imgu": "https://www.newsis.com/view/NISX20261228_0003926109",
-   "story": "나는 솔로 31기 옥순이 전 연인 영호의 새 열애 소식에 작심 폭로를 쏟아냈어요. 종영 라이브 방송에서의 결별 고백이 거짓이었으며 데이트 비용과 아파트 요구 등의 일이 있었다고 주장했어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5088/5341982768_113cf521b8_b.jpg",
-    "s": "https://api.openverse.org/v1/images/225259ca-72fe-446d-bc82-116524b7c483/thumb/?format=json",
-    "by": "WarmSleepy",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/33498942@N04/5341982768"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnS6Va6ymziObzQlMG0nAWIIgofD2ek30SswVkqyYqMCHsBmKDjV5b9XACe8"
-  },
   "트럼프 쿠바": {
    "why": "미군이 오전 2시에 공습을 시작해 창고 4동을 타격하고 F-35를 투입했대요.",
    "topic": "트럼프 쿠바 공습 성공",
@@ -19940,49 +19939,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRqonqAiOclpTSH-_i6gnv2VwoRjzpzLVpHSD0K3pZxxeo-8BtsZ7-OEk5ZTeo"
   },
-  "구미경찰서": {
-   "why": "구미경찰서, 출근길 경찰관 숙취운전 불시 점검, 적발 0명",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "구미경찰서 경찰관",
-   "n": 9,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440294_1617322_156_v150.jpg",
-   "imgs": "데일리한국",
-   "imgu": "https://daily.hankooki.com/news/articleView.html?idxno=1440294"
-  },
-  "10월 1일": {
-   "why": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요.",
-   "topic": "2027년 국군의 날 임시공휴일",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korea military parade"
-   },
-   "img": "https://www.jejutwn.com/data/photos/20270153/art_17988599779934.jpg",
-   "imgs": "제주교통복지신문",
-   "imgu": "https://www.jejutwn.com/news/article.html?no=466379",
-   "story": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요. 우주항공청이 발표한 2027년 월력요항에도 공휴일로 표시되지 않았어요. 정부의 추가 지정 여부는 확정되지 않았다고 해요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8343/8163345120_1c9ce39e87_b.jpg",
-    "s": "https://api.openverse.org/v1/images/354ff260-66dd-4501-897f-303c41ec21da/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/8163345120"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJbDNHoa36xDA76pWkSFMTwxJswSGkZ-EFoNHfuRkMUxRbxFsK_T6QataTw7w"
-  },
   "입양": {
    "why": "장윤정 도경완 부부가 입양한 새가족의 생후 6개월 근황을 공개했대요.",
    "topic": "장윤정 도경완 입양 새가족",
@@ -20012,63 +19968,19 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6XIbWC8ocsskFWpLVrniQq-PU0pCz9p97m0w19f5sBwAJ8aFPlcPbcmS7pKA"
   },
-  "영종도": {
-   "why": "한밤중에 영종도 복합리조트 전시시설에서 불이 났대요.",
-   "topic": "영종도 복합리조트 화재",
+  "구미경찰서": {
+   "why": "구미경찰서, 출근길 경찰관 숙취운전 불시 점검, 적발 0명",
    "tag": "",
-   "by": "AI",
+   "by": "기사",
+   "g": 1,
    "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "building fire damage"
-   },
-   "img": "https://img3.yna.co.kr/photo/cms/2021/10/28/33/PCM20211028000133990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270102011800065",
-   "story": "2일 오전 1시 58분께 인천시 영종구 운서동의 한 복합리조트 전시문화시설 1층에서 불이 났대요. 이 불로 다친 사람은 없었지만 건물 외벽 약 30㎡가 그을리고 분전함 등이 탔어요. 소방당국은 조명 설비의 전기적 요인으로 불이 난 것으로 보고 정확한 원인을 조사하고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tower_Building_fire_damage_-_geograph.org.uk_-_5839892.jpg",
-    "s": "https://api.openverse.org/v1/images/878a139d-f3ca-4867-8a71-09da986aef10/thumb/?format=json",
-    "by": "John Stephen",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=141579000"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEmsc-dAnGNAfFM63oPWB416XmVjraEyRb-pw7uXMH77MF4hXSSg_oPyrank"
-  },
-  "포항시": {
-   "why": "2027년 첫 일출을 보기 위해 포항 호미곶에 인파가 모였대요.",
-   "topic": "호미곶 새해 첫 해돋이",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sunrise ocean view"
-   },
-   "img": "https://img1.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106960005600_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270101038451056",
-   "story": "포항시가 강풍과 한파 속에서도 호미곶 해맞이객 1만8,000여 명의 안전을 관리했어요. 해맞이축전은 취소되었으나 현장 안전관리에 총력을 기울였대요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5550/12446697885_c7a7e94e0c_b.jpg",
-    "s": "https://api.openverse.org/v1/images/7e5c21fe-b4b6-4b3a-b887-14a182b9f350/thumb/?format=json",
-    "by": "Zach Dischner",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/35557234@N07/12446697885"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZP978mIwHjlMRCZARme9p03pC6pC7_GGqIoABYpGL8l0wZWsaTUulcFZ6nI"
+   "topic": "구미경찰서 경찰관",
+   "n": 10,
+   "ai": 3,
+   "imgt": 1,
+   "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440294_1617322_156_v150.jpg",
+   "imgs": "데일리한국",
+   "imgu": "https://daily.hankooki.com/news/articleView.html?idxno=1440294"
   },
   "천마산": {
    "why": "친구들과 새해 일출을 보러 갔다가 하산하던 중 50m 아래로 추락해 숨졌대요.",
@@ -20098,6 +20010,35 @@
     "src": "https://www.flickr.com/photos/137294100@N08/51978809406"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTuB1dyOmCCqtxR6kPwZd9Tk1-POl5RFgCcyyP4I-b4KOYlgfTUgan2jEIl6k"
+  },
+  "10월 1일": {
+   "why": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요.",
+   "topic": "2027년 국군의 날 임시공휴일",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "south korea military parade"
+   },
+   "img": "https://www.jejutwn.com/data/photos/20270153/art_17988599779934.jpg",
+   "imgs": "제주교통복지신문",
+   "imgu": "https://www.jejutwn.com/news/article.html?no=466379",
+   "story": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요. 우주항공청이 발표한 2027년 월력요항에도 공휴일로 표시되지 않았어요. 정부의 추가 지정 여부는 확정되지 않았다고 해요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8343/8163345120_1c9ce39e87_b.jpg",
+    "s": "https://api.openverse.org/v1/images/354ff260-66dd-4501-897f-303c41ec21da/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/8163345120"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJbDNHoa36xDA76pWkSFMTwxJswSGkZ-EFoNHfuRkMUxRbxFsK_T6QataTw7w"
   },
   "주식": {
    "why": "AI가 바꾼 증시에서 반도체 대신 7배 뛴 주식이 나왔대요.",
@@ -20129,6 +20070,93 @@
     "src": "https://commons.wikimedia.org/w/index.php?curid=162739807"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvbPPK6p-dIAmWVueGLG5upHRGB1JnXwavSQojWQyCUu_504qwdrm3HCRvPo"
+  },
+  "영종도": {
+   "why": "한밤중에 영종도 복합리조트 전시시설에서 불이 났대요.",
+   "topic": "영종도 복합리조트 화재",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "building fire damage"
+   },
+   "img": "https://img3.yna.co.kr/photo/cms/2021/10/28/33/PCM20211028000133990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270102011800065",
+   "story": "2일 오전 1시 58분께 인천시 영종구 운서동의 한 복합리조트 전시문화시설 1층에서 불이 났대요. 이 불로 다친 사람은 없었지만 건물 외벽 약 30㎡가 그을리고 분전함 등이 탔어요. 소방당국은 조명 설비의 전기적 요인으로 불이 난 것으로 보고 정확한 원인을 조사하고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tower_Building_fire_damage_-_geograph.org.uk_-_5839892.jpg",
+    "s": "https://api.openverse.org/v1/images/878a139d-f3ca-4867-8a71-09da986aef10/thumb/?format=json",
+    "by": "John Stephen",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=141579000"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEmsc-dAnGNAfFM63oPWB416XmVjraEyRb-pw7uXMH77MF4hXSSg_oPyrank"
+  },
+  "무역수지": {
+   "why": "수출 1조 달러를 기록하며 사상 첫 세계 4위가 전망됐대요.",
+   "topic": "역대급 수출 성적표와 경고등",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "export shipping container port"
+   },
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2027/01/01/20270101191838024001.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335882",
+   "story": "지난해 우리나라 수출액이 1조 달러를 넘어서며 사상 처음으로 세계 4위에 오를 전망이에요. 반도체 수출 호황에 힘입어 대중국 무역수지도 4년 만에 흑자로 전환됐대요. 역대 최대 실적을 기록한 가운데 앞으로의 경제 흐름에 관심이 쏠려요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/6240347805_871f0a8af0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6f830bbe-9b85-433f-8621-c761cbf76a56/thumb/?format=json",
+    "by": "Wolfgang.W. ",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/36288065@N04/6240347805"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
+  },
+  "포항시": {
+   "why": "2027년 첫 일출을 보기 위해 포항 호미곶에 인파가 모였대요.",
+   "topic": "호미곶 새해 첫 해돋이",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sunrise ocean view"
+   },
+   "img": "https://img1.yna.co.kr/photo/yna/YH/2027/01/01/PYH2027010106960005600_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270101038451056",
+   "story": "포항시가 강풍과 한파 속에서도 호미곶 해맞이객 1만8,000여 명의 안전을 관리했어요. 해맞이축전은 취소되었으나 현장 안전관리에 총력을 기울였대요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/5550/12446697885_c7a7e94e0c_b.jpg",
+    "s": "https://api.openverse.org/v1/images/7e5c21fe-b4b6-4b3a-b887-14a182b9f350/thumb/?format=json",
+    "by": "Zach Dischner",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/35557234@N07/12446697885"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZP978mIwHjlMRCZARme9p03pC6pC7_GGqIoABYpGL8l0wZWsaTUulcFZ6nI"
   }
  },
  "recent": [
@@ -20935,32 +20963,6 @@
    "sec2": [
     "정치"
    ]
-  },
-  {
-   "kw": "배우",
-   "news": [
-    {
-     "t": "[사진]김혜윤, '빛나는 미소로'",
-     "u": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/30/HAZGCOJQMQ4DCZTCGZRWCYZSME/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToWWn9Jqfij27crOTAERyp6IfM26pzjvX7RPjnfqZbcK00uKtMTpOPhfz0g98"
-    },
-    {
-     "t": "[포토] 김혜윤, 새해 흥행은 ‘고딩형사’가 체포하겠어",
-     "u": "https://www.mk.co.kr/news/photos/12246148",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVieVKvwGJLXFtpvXCn2NR7aV1iwI2Srz-IZJ6Ve-r9S9GJFZ_sZGA5nu2LQw"
-    },
-    {
-     "t": "46세에 교복 입은 윤경호 \"중2 때 이미 지금 외모\"",
-     "u": "https://www.newsis.com/view/NISX20261230_0003930128",
-     "s": "뉴시스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8OuNzzeUWNS2WXmiPfmIKAZkBAuRZ4cL6XxNDRoJdpKGH8YTHgQ26czO0EBY"
-    }
-   ],
-   "at": "2026-12-30 18:47",
-   "sec": "연예",
-   "sec2": []
   },
   {
    "kw": "김의겸",
@@ -30100,7 +30102,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSghqVxxQ4CQHzCklGC4nrXWE6xDEwm-rhYPMktCkvki71Ro35kkw3j8O9G5gk"
     }
    ],
-   "at": "2027-01-02 18:46",
+   "at": "2027-01-02 19:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30126,7 +30128,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZP978mIwHjlMRCZARme9p03pC6pC7_GGqIoABYpGL8l0wZWsaTUulcFZ6nI"
     }
    ],
-   "at": "2027-01-02 18:46",
+   "at": "2027-01-02 19:01",
    "sec": "생활",
    "sec2": []
   },
@@ -30204,7 +30206,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtYu-M-lwdUKn-sKhcndI8lrZD5Hbx3v9mcToSH1XPu1tb3m8D02MeUcTjGbg"
     }
    ],
-   "at": "2027-01-02 18:46",
+   "at": "2027-01-02 19:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30230,7 +30232,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvbPPK6p-dIAmWVueGLG5upHRGB1JnXwavSQojWQyCUu_504qwdrm3HCRvPo"
     }
    ],
-   "at": "2027-01-02 18:46",
+   "at": "2027-01-02 19:01",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30252,7 +30254,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRYF1ONLUTXy6p74oFINii5HiAvWfWFdQvZtdd-WLRe8PtaBjjpS_mKvLA3SE"
     }
    ],
-   "at": "2027-01-02 18:46",
+   "at": "2027-01-02 19:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30278,23 +30280,77 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkYWk-wyds-H_6CFwivMfLp5Svb5ZoXX3xB61xC9awpzIcEpdKziFZaO-Bn94"
     }
    ],
-   "at": "2027-01-02 18:46",
+   "at": "2027-01-02 19:01",
    "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "무역수지",
+   "news": [
+    {
+     "t": "한국, 일본·영국 다 제쳤다…역대급 성적표 뒤 ‘경고등’",
+     "u": "https://news.jtbc.co.kr/article/NB12335882",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
+    },
+    {
+     "t": "수출 1조 달러 시대‥사상 첫 세계 4위 전망",
+     "u": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-TN6Rzl_Lf8htnt5YKEfd5TkLdb0dyq3t5lm_eEnC-iZIBe3VaP-Mk_T8MJ8"
+    },
+    {
+     "t": "새해 첫날도 이곳은 ‘풀가동’…“반도체가 수출 버팀목”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754123",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkrcCwLlNPZaPbtjWS7HkTUtUmGnE1iUx1ZrUVq_zkowu3PablMbEgGcEuljU"
+    }
+   ],
+   "at": "2027-01-02 19:01",
+   "sec": "경제",
    "sec2": []
   }
  ],
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2027-01-02 18:46",
+ "updated": "2027-01-02 19:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
   {
+   "kw": "무역수지",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "한국, 일본·영국 다 제쳤다…역대급 성적표 뒤 ‘경고등’",
+     "u": "https://news.jtbc.co.kr/article/NB12335882",
+     "s": "JTBC",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
+    },
+    {
+     "t": "수출 1조 달러 시대‥사상 첫 세계 4위 전망",
+     "u": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004775_37012.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-TN6Rzl_Lf8htnt5YKEfd5TkLdb0dyq3t5lm_eEnC-iZIBe3VaP-Mk_T8MJ8"
+    },
+    {
+     "t": "새해 첫날도 이곳은 ‘풀가동’…“반도체가 수출 버팀목”",
+     "u": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754123",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkrcCwLlNPZaPbtjWS7HkTUtUmGnE1iUx1ZrUVq_zkowu3PablMbEgGcEuljU"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": []
+  },
+  {
    "kw": "영종도",
-   "traffic": "200+",
+   "traffic": "500+",
    "news": [
     {
      "t": "한밤 영종도 복합리조트서 화재…\"전기적 요인 추정\"",
@@ -30315,8 +30371,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkYWk-wyds-H_6CFwivMfLp5Svb5ZoXX3xB61xC9awpzIcEpdKziFZaO-Bn94"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30424,13 +30480,13 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "입양",
-   "traffic": "200+",
+   "traffic": "",
    "news": [
     {
      "t": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
@@ -30452,7 +30508,7 @@
     }
    ],
    "mark": "down",
-   "d": -1,
+   "d": -2,
    "sec": "연예",
    "sec2": []
   },
@@ -30480,7 +30536,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30533,36 +30589,6 @@
      "u": "https://www.g-enews.com/article/Sports/2027/01/202701011403522226daecd3dad5_1",
      "s": "글로벌이코노믹",
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4IW_PI7TjUUPbvvf_gZop2ZrFtVrJw5b3TktxUNrptWT9NwxpzNJomyF6afY"
-    }
-   ],
-   "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
-   ]
-  },
-  {
-   "kw": "고양 소노 대 부산 kcc",
-   "traffic": "",
-   "news": [
-    {
-     "t": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
-     "u": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396",
-     "s": "바스켓코리아",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiaoAja81KbDs1lGY1asFJrmM6visIEmiUmQwJB4S8zWphraF95DkE750d1H0"
-    },
-    {
-     "t": "’브룩스 더블더블’ 소노, KCC 95-75 대파…’이주영 결승득점’ 가스공사 4연승",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20270102162942WBp",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3aPphfbFhJ3SeucEkiAfaP5UubF_dq31Ve6FiXnjP7dBwlO541Bw3JTI2eUw"
-    },
-    {
-     "t": "[AI상보] 소노, 만원 관중 앞에서 KCC 20점 차 완파…공동 4위 도약",
-     "u": "https://www.newspim.com/news/view/20270102000123",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3-a8_YYvVOWGD0QwUHy5UENq2XghGBvoAOdYE4WSwebFZoNOigl0ET4KmeW0"
     }
    ],
    "mark": "down",
