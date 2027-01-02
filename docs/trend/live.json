@@ -1645,7 +1645,7 @@
   {
    "kw": "추경호",
    "first": "11:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1673,7 +1673,7 @@
   {
    "kw": "송미령",
    "first": "11:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -1729,7 +1729,7 @@
   {
    "kw": "강원도민일보",
    "first": "11:46",
-   "last": "12:16",
+   "last": "12:31",
    "best": 4,
    "news": [
     {
@@ -1813,7 +1813,7 @@
   {
    "kw": "부사관",
    "first": "12:01",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1824,7 +1824,7 @@
     },
     {
      "t": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
-     "u": "https://mobile.kbs.co.kr/news/view.do?ncd=8753591",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753591",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSniPIT24fcEYNqfH8wLlNh0yT7fVsby08VjLazK4thHuebyCnBgz4UJYbanvQ"
     },
@@ -1871,7 +1871,7 @@
   {
    "kw": "자산",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 1,
    "news": [
     {
@@ -1899,7 +1899,7 @@
   {
    "kw": "이수정",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 2,
    "news": [
     {
@@ -1929,7 +1929,7 @@
   {
    "kw": "광명시",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 3,
    "news": [
     {
@@ -1957,7 +1957,7 @@
   {
    "kw": "신지애",
    "first": "12:16",
-   "last": "12:16",
+   "last": "12:31",
    "best": 4,
    "news": [
     {
@@ -2009,38 +2009,65 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "불",
+   "first": "12:31",
+   "last": "12:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "한밤중 평택 3층짜리 상가주택서 불…1명 부상·6명 대피",
+     "u": "https://www.yna.co.kr/view/AKR20270102027100061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTjUaPW-kjLhe4fhV7yslUtrVX5dB7yuESlHxZcsMvRGFax2WXcFherW9yPpE"
+    },
+    {
+     "t": "평택 노래방서 불…5명 다쳐",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340621",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPTBW9Do10_Ch1eaaJAZcNgEzL_X3H2pXX6kbNDaxa7fzBUGLsOSP7rC_xSyE"
+    },
+    {
+     "t": "경기 평택시 노래방서 불…대피 중 1명 추락",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8754425",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiXkKZVwGaVwaJy1ppgJJDG5KGyzJkomTxcKAejgwPJtI-EMHsiCnFi_iADOM"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "강성연",
+   "first": "12:31",
+   "last": "12:31",
+   "best": 4,
+   "news": [
+    {
+     "t": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+     "u": "https://www.newsis.com/view/NISX20261230_0003929429",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnGLBZiCkHiYDYLzB_BQ9LK4CxDjo0hA_xwa5e5rLzIDOb2PEy4b_zI4kgaTE"
+    },
+    {
+     "t": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
+     "u": "https://sports.donga.com/ent/article/all/20261230/135288655/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiLEBfPSAB7WwUYY7j3Pektsfb8AJWfpAsGPvTn6fvVShP1I7roKA8IYPv6ls"
+    },
+    {
+     "t": "'의사♥' 강성연, 건강이상 근황..\"지독한 염증수치와 싸워\" 수척해진 얼굴",
+     "u": "https://www.koreadaily.com/article/20261224153146001",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8cNGrxv8hb-8ZJDwg3c5nYbj-nIsEIRImqQZOUic6WzIPeKdM8BYx9B8WqAo"
+    }
+   ],
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "why": {
-  "김소영": {
-   "why": "회식비만 1000만원이 넘고 직원들에게 샤넬과 아이폰 등을 선물했대요.",
-   "topic": "김소영 통 큰 회식비 선물",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "luxury gift box and shopping bags"
-   },
-   "img": "https://www.chosun.com/resizer/v2/KNWVKOEXARCP5DZDBJTXCJRSE4.jpg?auth=4a19b43437d5ee3b7b38dcac520e8c66d9f4f60772f9eb0c19027ca3bcf20616&width=530&height=278&focal=253,8",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/28/GVQTCOLGME2DCOBTG5STQNLGGA/",
-   "story": "방송인 출신 사업가 김소영이 회사의 연말 회식비로만 1000만 원 이상을 지출했어요. 1년에 한 번 진행되는 회식에서 직원들에게 샤넬 지갑과 아이폰 등 고가 경품을 선물했대요. 김소영이 운영하는 회사는 최근 70억 원의 투자금을 유치하며 성과를 거두고 있어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/3620/3370171435_bf3288643a_b.jpg",
-    "s": "https://api.openverse.org/v1/images/79e32168-9ce7-4486-b6a6-8d953fe24a62/thumb/?format=json",
-    "by": "Denna Jones",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/95267793@N00/3370171435"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQFSeP8NkcUxrMbrysuJBqCXWkOUPSH2S2dIKgKZBtYCulpUUDQyjq-55uk6co"
-  },
   "골든스테이트 워리어스 대 미네소타 팀버울브스": {
    "why": "골든스테이트가 렌더보그와 커리의 활약으로 미네소타에 1점 차 역전승을 거뒀대요.",
    "topic": "골든스테이트 미네소타전 역전승",
@@ -9911,35 +9938,6 @@
     "src": "https://www.flickr.com/photos/46151146@N04/8014301850"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiLm6wuUuHDzc3mtU8_p-gRUKhIuCK-2PcQ09NMHi_60z1ObW0rrKsM4dsR9o"
-  },
-  "불": {
-   "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
-   "topic": "군산 아파트 화재 부상",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "apartment building fire"
-   },
-   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222001100055_02_i_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261222001100055",
-   "story": "대전 서구의 한 초등학교 급식실에서 불이 났어요. 이 화재로 조리사 1명이 화상을 입고 260여 명이 대피했어요. 대전시교육청은 긴급 대책 회의를 열고 현장을 점검했어요.",
-   "sd": "2026-12-30",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA3NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3dqcTV0YS5qcGc.jpg",
-    "s": "https://api.openverse.org/v1/images/93bd9dee-7cd2-40f6-b113-4150de256496/thumb/?format=json",
-    "by": "",
-    "lic": "CC0 1.0",
-    "src": "https://www.rawpixel.com/image/3290189/free-photo-image-poland-castle-ruin-graffiti"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyryPo7KDmQkKcgEdU7l8kVjyqPbywdS5DCj3mwTHJd7h23fnPVhN2U6GHWU8"
   },
   "내일 날씨": {
    "why": "새해 첫날 매서운 한파가 밀려오며 체감온도가 영하 20도까지 떨어진대요.",
@@ -19360,64 +19358,6 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRRY3YWRldg0QqLLV5Rb7c7VnBRYmU_dARXMtwGNxSPRuCrJKw7zd1AoomnlM8"
   },
-  "송미령": {
-   "why": "송미령 장관이 농정 대전환 성과를 체감하는 한 해로 만들겠다고 밝혔대요.",
-   "topic": "송미령 농식품부 장관 농정 성과",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korea government building"
-   },
-   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/09/10/PYH2026091017580001300_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261231082300030",
-   "story": "송미령 농림축산식품부 장관이 2027년 신년사를 통해 농정 대전환의 성과를 구체화하겠다고 밝혔대요. 조선후기 다산의 철학을 인용해 농업인과 국민의 삶이 중심인 농정을 펼치겠다고 전했어요. 농지 조사 후속 조치와 K-푸드 수출 확대 등을 추진할 예정이래요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8035/7935634092_6cffc79243_b.jpg",
-    "s": "https://api.openverse.org/v1/images/b9068e46-ce35-4a40-9a1e-a8cf66a5c7f0/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/7935634092"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXZUH5KtiuBcUfT0TZqmdnRXzWCObxzY3EPWjZh0MuvyJcKSlfGgNAC7qX-_0"
-  },
-  "강원도민일보": {
-   "why": "영하 14도의 강추위 속에서도 36만 명이 몰려 새해 첫날 일출을 봤대요.",
-   "topic": "영하 14도 새해 첫 일출",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "sunrise winter landscape"
-   },
-   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2027/01/01/20270101184902862001.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12335886",
-   "story": "영하 14도의 강추위 속에서도 강원도 해맞이 명소에 36만 명이 몰려 새해 첫날 일출을 봤대요. 춘천 신숭겸 장군 묘역 등에서 2027년 정미년 첫 해돋이를 보며 건강과 안녕을 기원했대요. 전국 각지의 해맞이 명소마다 설렘을 안고 첫 태양을 맞이했어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7061/6859904625_d3d8a40662_b.jpg",
-    "s": "https://api.openverse.org/v1/images/5d0905e3-fec6-4f24-8338-b6aeb1456f35/thumb/?format=json",
-    "by": "romainguy",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/24046097@N00/6859904625"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkJVxVtYHra_MNBooOqqdb078iD_SqMuyyLnApW4nYaW7ZPH1WxlaVckRhugw"
-  },
   "익산시": {
    "why": "익산에서 불법체류자가 휘둔 둔기에 맞아 여성 2명이 사상당했다고 해요.",
    "topic": "익산 여성 둔기 피습 사상",
@@ -19446,35 +19386,6 @@
     "src": "https://www.flickr.com/photos/144110575@N07/27144250843"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQWfith1nSnL5a8LPVrNU6QB-aozv5EuTtilzvlH8QgzspDz23V4jpqeLsmQ"
-  },
-  "광명시": {
-   "why": "수원과 함께 광명시의 돔구장 유치 운명이 31일에 판가름 난대요.",
-   "topic": "광명 돔구장 유치 운명",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "baseball dome stadium"
-   },
-   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/30/.cache/512/20261230580282.jpg",
-   "imgs": "경기일보",
-   "imgu": "https://www.kyeonggi.com/article/20261230580281",
-   "story": "스포츠와 케이팝 공연을 즐길 수 있는 복합형 돔구장 건립 후보지로 부산 북항과 인천문학경기장이 선정됐어요. 광명시는 5만 석 복합돔구장 유치에 고배를 마셨어요. 광명시는 앞으로도 문화경제도시 조성을 지속하겠다는 입장을 밝혔어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e5/A-bomb_dome_at_night.jpg",
-    "s": "https://api.openverse.org/v1/images/dd0911d7-2d10-45c3-bea8-7b53259d9543/thumb/?format=json",
-    "by": "FrottingPencil",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=4289406"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJJiewCbRIsl4n3g057Q0TIW8U5a6YOnWAdgUSeKf3rNlNzfoYolmEfa9hPdY"
   },
   "박보영": {
    "why": "배우 박보영이 4살 연하 공명과 열애설에 휩싸였대요.",
@@ -19505,94 +19416,34 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYGyhvT2pjiunrG0XxLWe0DSwQJa2oYXVEQHdVJtBRX1R71YoGmeM3wQnkvgM"
   },
-  "자산": {
-   "why": "신학기 수협은행장이 비은행 사업을 확대하고 종합금융그룹 기틀을 마련했대요.",
-   "topic": "수협은행장 비은행 사업 확대",
+  "추경호": {
+   "why": "이재명 대표가 공유한 글에 추경호 의원 관련 거짓 내용이 확산돼 깊은 유감을 표했대요.",
+   "topic": "추경호 거짓 내용 유감",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "bank building exterior"
+    "q": "south korean national assembly"
    },
-   "img": "https://img.etnews.com/news/article/2026/12/31/news-p.v1.20261231.653a6eab4a2d4608ad564b23aefc764d_P2.jpg",
-   "imgs": "전자신문",
-   "imgu": "https://www.etnews.com/20261231000154",
-   "story": "신학기 Sh수협은행장이 비은행 사업 포트폴리오를 확대해 종합금융그룹으로 도약하겠다는 의지를 밝혔어요. 새해 경영방침으로 내실·가치·미래·차별·신뢰경영의 5대 방향을 제시했어요. AI 적용 확대와 자산 불평등, 가상자산 과세 유예 등 다양한 금융 이슈도 함께 주목받고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
-    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
-    "by": "dbking",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj4NCXnr4sZkhLBNTqW3pF4Dc0yYO4c4A6FAcQaIcZqGUfXDdjInRHlcFa7tU"
-  },
-  "이수정": {
-   "why": "이재명 아들 관련 허위 글 게시 혐의로 해임되었대요.",
-   "topic": "이수정 경기대 교수 해임",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "정치"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "university campus building"
-   },
-   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/30/muyeon5556_20261230_105250_884b890b.jpg",
+   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/lyj0411_20261231_140551_01f16341.jpg",
    "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/society/article/10004144_36918.html",
-   "story": "이재명 대통령의 두 아들이 병역을 면제받았다는 허위 글을 소셜미디어에 올린 혐의로 항소심에서 벌금형을 선고받았어요. 이수정 전 경기대 범죄심리학과 교수는 학교 측으로부터 해임 통보를 받았어요. 대법원 판단도 나오기 전에 이뤄진 해임 처분에 반발하며 법적 대응을 예고했어요.",
+   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004458_36911.html",
+   "story": "추경호 대구시장이 2026년 성과를 바탕으로 민생경제 회복과 경제 대개조를 추진하겠다고 밝혔대요. 신년사를 통해 2027년에는 시민이 체감하는 변화를 이끌겠다고 강조했어요. 한편 K-브랜드지수 광역단체장 부문에서 2위를 기록했대요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/8/84/Former_Tennessee_Temple_University_campus_buildings_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
-    "s": "https://api.openverse.org/v1/images/5145d5a2-17e9-41d8-afd9-65fe1f241b3e/thumb/?format=json",
-    "by": "Dclemens1971",
-    "lic": "CC BY 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=186817289"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/9/90/Main_conference_room_of_South_korean_national_assembly_building.JPG",
+    "s": "https://api.openverse.org/v1/images/e52d7e00-1cb0-4ef1-b69f-dfe6f71eb3cf/thumb/?format=json",
+    "by": "Dmthoth",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=29184636"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-4F8F-_LKyAl9ateJKP0T3l486BFGlRu_9b2i6VJFs3zNameCmg87PkEn1U"
-  },
-  "신지애": {
-   "why": "신지애의 대기록에 자극받은 일본 골프 스타가 영구 시드 획득 의지를 밝혔대요.",
-   "topic": "신지애 대기록 자극",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "golf tournament trophy"
-   },
-   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202701/1028109_2060277_4532.jpg",
-   "imgs": "SPOTV NEWS",
-   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028109",
-   "story": "일본 여자프로골프 투어에서 통산 30승을 달성한 신지애의 대기록이 일본 선수들에게 큰 자극이 되고 있어요. 일본 여자골프 대표 선수인 스즈키 아이가 신지애의 뒤를 이어 영구 시드를 획득하겠다는 의지를 드러냈어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/61/Clash_of_the_Titans_Golf_Tournament_trophy_for_old_students.jpg",
-    "s": "https://api.openverse.org/v1/images/1565e63a-67c9-4846-b035-e14e5e0c2fa6/thumb/?format=json",
-    "by": "Samson Ssemakadde",
-    "lic": "CC0 1.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=175843576"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1_1xID1s1_g2SWmpLumpfQS5oLps_9d_uugrXzhwOexNLI-hfPERy4Vx3qws"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkoaqXBY3PWFkFve0Ns0ZOpbHFPsjkHn9kCvv1gweamoAHBFrU7GnoWuv03Go"
   },
   "부사관": {
    "why": "올해 하사 1호봉 월평균 보수가 300만 원을 넘기고 공무원보다 높은 5.9% 오른대요.",
@@ -19625,9 +19476,176 @@
    },
    "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwrGPKlmv70dIOhfrlY0_0KQIrGtgewgfyTTvjlZB6gVVmpF_CrXqUGWKFitM"
   },
-  "추경호": {
-   "why": "이재명 대표가 공유한 글에 추경호 의원 관련 거짓 내용이 확산돼 깊은 유감을 표했대요.",
-   "topic": "추경호 거짓 내용 유감",
+  "광명시": {
+   "why": "수원과 함께 광명시의 돔구장 유치 운명이 31일에 판가름 난대요.",
+   "topic": "광명 돔구장 유치 운명",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "baseball dome stadium"
+   },
+   "img": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/30/.cache/512/20261230580282.jpg",
+   "imgs": "경기일보",
+   "imgu": "https://www.kyeonggi.com/article/20261230580281",
+   "story": "스포츠와 케이팝 공연을 즐길 수 있는 복합형 돔구장 건립 후보지로 부산 북항과 인천문학경기장이 선정됐어요. 광명시는 5만 석 복합돔구장 유치에 고배를 마셨어요. 광명시는 앞으로도 문화경제도시 조성을 지속하겠다는 입장을 밝혔어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/e/e5/A-bomb_dome_at_night.jpg",
+    "s": "https://api.openverse.org/v1/images/dd0911d7-2d10-45c3-bea8-7b53259d9543/thumb/?format=json",
+    "by": "FrottingPencil",
+    "lic": "CC BY-SA 3.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=4289406"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRJJiewCbRIsl4n3g057Q0TIW8U5a6YOnWAdgUSeKf3rNlNzfoYolmEfa9hPdY"
+  },
+  "자산": {
+   "why": "신학기 수협은행장이 비은행 사업을 확대하고 종합금융그룹 기틀을 마련했대요.",
+   "topic": "수협은행장 비은행 사업 확대",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank building exterior"
+   },
+   "img": "https://img.etnews.com/news/article/2026/12/31/news-p.v1.20261231.653a6eab4a2d4608ad564b23aefc764d_P2.jpg",
+   "imgs": "전자신문",
+   "imgu": "https://www.etnews.com/20261231000154",
+   "story": "신학기 Sh수협은행장이 비은행 사업 포트폴리오를 확대해 종합금융그룹으로 도약하겠다는 의지를 밝혔어요. 새해 경영방침으로 내실·가치·미래·차별·신뢰경영의 5대 방향을 제시했어요. AI 적용 확대와 자산 불평등, 가상자산 과세 유예 등 다양한 금융 이슈도 함께 주목받고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/71/215151711_5ba088c5da_b.jpg",
+    "s": "https://api.openverse.org/v1/images/40171379-7c72-4198-958a-e2f5e54b5afd/thumb/?format=json",
+    "by": "dbking",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/65193799@N00/215151711"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj4NCXnr4sZkhLBNTqW3pF4Dc0yYO4c4A6FAcQaIcZqGUfXDdjInRHlcFa7tU"
+  },
+  "신지애": {
+   "why": "신지애의 대기록에 자극받은 일본 골프 스타가 영구 시드 획득 의지를 밝혔대요.",
+   "topic": "신지애 대기록 자극",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "golf tournament trophy"
+   },
+   "img": "https://7lgigmttrjuyfehsudec15072.edge.naverncp.com/news/photo/202701/1028109_2060277_4532.jpg",
+   "imgs": "SPOTV NEWS",
+   "imgu": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028109",
+   "story": "일본 여자프로골프 투어에서 통산 30승을 달성한 신지애의 대기록이 일본 선수들에게 큰 자극이 되고 있어요. 일본 여자골프 대표 선수인 스즈키 아이가 신지애의 뒤를 이어 영구 시드를 획득하겠다는 의지를 드러냈어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/61/Clash_of_the_Titans_Golf_Tournament_trophy_for_old_students.jpg",
+    "s": "https://api.openverse.org/v1/images/1565e63a-67c9-4846-b035-e14e5e0c2fa6/thumb/?format=json",
+    "by": "Samson Ssemakadde",
+    "lic": "CC0 1.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=175843576"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ1_1xID1s1_g2SWmpLumpfQS5oLps_9d_uugrXzhwOexNLI-hfPERy4Vx3qws"
+  },
+  "강원도민일보": {
+   "why": "영하 14도의 강추위 속에서도 36만 명이 몰려 새해 첫날 일출을 봤대요.",
+   "topic": "영하 14도 새해 첫 일출",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "생활",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "sunrise winter landscape"
+   },
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2027/01/01/20270101184902862001.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335886",
+   "story": "영하 14도의 강추위 속에서도 강원도 해맞이 명소에 36만 명이 몰려 새해 첫날 일출을 봤대요. 춘천 신숭겸 장군 묘역 등에서 2027년 정미년 첫 해돋이를 보며 건강과 안녕을 기원했대요. 전국 각지의 해맞이 명소마다 설렘을 안고 첫 태양을 맞이했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7061/6859904625_d3d8a40662_b.jpg",
+    "s": "https://api.openverse.org/v1/images/5d0905e3-fec6-4f24-8338-b6aeb1456f35/thumb/?format=json",
+    "by": "romainguy",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/24046097@N00/6859904625"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkJVxVtYHra_MNBooOqqdb078iD_SqMuyyLnApW4nYaW7ZPH1WxlaVckRhugw"
+  },
+  "불": {
+   "why": "전북 군산의 한 아파트에서 불이 나서 부상자가 발생했대요.",
+   "topic": "군산 아파트 화재 부상",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "apartment building fire"
+   },
+   "img": "https://img1.yna.co.kr/etc/inner/KR/2026/12/22/AKR20261222001100055_02_i_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261222001100055",
+   "story": "경기 평택시의 한 상가 주택에서 불이 났어요. 이 불로 1명이 추락해 중상을 입고 4명이 연기를 마셨어요. 소방당국은 정확한 화재 원인을 조사 중이에요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYxOTA3NzAxLXdpa2ltZWRpYS1pbWFnZS1rb3dqcTV0YS5qcGc.jpg",
+    "s": "https://api.openverse.org/v1/images/93bd9dee-7cd2-40f6-b113-4150de256496/thumb/?format=json",
+    "by": "",
+    "lic": "CC0 1.0",
+    "src": "https://www.rawpixel.com/image/3290189/free-photo-image-poland-castle-ruin-graffiti"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyryPo7KDmQkKcgEdU7l8kVjyqPbywdS5DCj3mwTHJd7h23fnPVhN2U6GHWU8"
+  },
+  "강성연": {
+   "why": "지독한 염증 수치와 싸워 수척해진 얼굴로 근황을 전했대요.",
+   "topic": "강성연 건강이상 근황",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "medical thermometer inflammation"
+   },
+   "img": "https://img1.newsis.com/2026/12/30/NISI20261230_0002336859_web.jpg",
+   "imgs": "뉴시스",
+   "imgu": "https://www.newsis.com/view/NISX20261230_0003929429",
+   "story": "배우 강성연이 가족과 함께한 연말 근황을 전했어요. 지독한 염증 수치와 싸워 수척해진 얼굴을 공개하기도 했어요. 남편과 두 아들과 함께 밝은 미소를 지은 모습도 담겼어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnGLBZiCkHiYDYLzB_BQ9LK4CxDjo0hA_xwa5e5rLzIDOb2PEy4b_zI4kgaTE"
+  },
+  "송미령": {
+   "why": "송미령 장관이 농정 대전환 성과를 체감하는 한 해로 만들겠다고 밝혔대요.",
+   "topic": "송미령 농식품부 장관 농정 성과",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -19636,23 +19654,54 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "south korean national assembly"
+    "q": "south korea government building"
    },
-   "img": "https://image.imnews.imbc.com/news/2026/politics/article/__icsFiles/afieldfile/2026/12/31/lyj0411_20261231_140551_01f16341.jpg",
-   "imgs": "MBC 뉴스",
-   "imgu": "https://imnews.imbc.com/news/2026/politics/article/10004458_36911.html",
-   "story": "추경호 대구시장이 2026년 성과를 바탕으로 민생경제 회복과 경제 대개조를 추진하겠다고 밝혔대요. 신년사를 통해 2027년에는 시민이 체감하는 변화를 이끌겠다고 강조했어요. 한편 K-브랜드지수 광역단체장 부문에서 2위를 기록했대요.",
+   "img": "https://img8.yna.co.kr/photo/yna/YH/2026/09/10/PYH2026091017580001300_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20261231082300030",
+   "story": "송미령 농림축산식품부 장관이 2027년 신년사를 통해 농정 대전환의 성과를 구체화하겠다고 밝혔대요. 조선후기 다산의 철학을 인용해 농업인과 국민의 삶이 중심인 농정을 펼치겠다고 전했어요. 농지 조사 후속 조치와 K-푸드 수출 확대 등을 추진할 예정이래요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/9/90/Main_conference_room_of_South_korean_national_assembly_building.JPG",
-    "s": "https://api.openverse.org/v1/images/e52d7e00-1cb0-4ef1-b69f-dfe6f71eb3cf/thumb/?format=json",
-    "by": "Dmthoth",
-    "lic": "CC BY-SA 3.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=29184636"
+    "u": "https://live.staticflickr.com/8035/7935634092_6cffc79243_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b9068e46-ce35-4a40-9a1e-a8cf66a5c7f0/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/7935634092"
    },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkoaqXBY3PWFkFve0Ns0ZOpbHFPsjkHn9kCvv1gweamoAHBFrU7GnoWuv03Go"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXZUH5KtiuBcUfT0TZqmdnRXzWCObxzY3EPWjZh0MuvyJcKSlfGgNAC7qX-_0"
+  },
+  "이수정": {
+   "why": "이재명 아들 관련 허위 글 게시 혐의로 해임되었대요.",
+   "topic": "이수정 경기대 교수 해임",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "university campus building"
+   },
+   "img": "https://image.imnews.imbc.com/news/2026/society/article/__icsFiles/afieldfile/2026/12/30/muyeon5556_20261230_105250_884b890b.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/news/2026/society/article/10004144_36918.html",
+   "story": "이재명 대통령의 두 아들이 병역을 면제받았다는 허위 글을 소셜미디어에 올린 혐의로 항소심에서 벌금형을 선고받았어요. 이수정 전 경기대 범죄심리학과 교수는 학교 측으로부터 해임 통보를 받았어요. 대법원 판단도 나오기 전에 이뤄진 해임 처분에 반발하며 법적 대응을 예고했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/8/84/Former_Tennessee_Temple_University_campus_buildings_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "s": "https://api.openverse.org/v1/images/5145d5a2-17e9-41d8-afd9-65fe1f241b3e/thumb/?format=json",
+    "by": "Dclemens1971",
+    "lic": "CC BY 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=186817289"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-4F8F-_LKyAl9ateJKP0T3l486BFGlRu_9b2i6VJFs3zNameCmg87PkEn1U"
   }
  },
  "recent": [
@@ -21013,7 +21062,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ58dB-4l_c9KWkPn07Y1etMWyPRn66Pn9uRX1lFapBAPlVFeZqb_fzmEb7eYI"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "사회",
    "sec2": [
     "정치"
@@ -22174,25 +22223,25 @@
    "kw": "불",
    "news": [
     {
-     "t": "대전 중고가전 매장 화재‥요양병원 환자 180명 대피",
-     "u": "https://imnews.imbc.com/replay/2026/nw1200/article/10004177_36967.html",
-     "s": "MBC 뉴스",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6mdL95JOb7E7-So06p3wMxGUsdal_WlLyrGgdbaPmOREXvZTnlR7VxcMWw8c"
+     "t": "한밤중 평택 3층짜리 상가주택서 불…1명 부상·6명 대피",
+     "u": "https://www.yna.co.kr/view/AKR20270102027100061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTjUaPW-kjLhe4fhV7yslUtrVX5dB7yuESlHxZcsMvRGFax2WXcFherW9yPpE"
     },
     {
-     "t": "\"불이야\" 돌연 아수라장…침대 통째 밀며 180명 피했다",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917068",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRS6w0J-tuK92Dr_CvR0wzau2JPfuY8NCQ8mYuHVFhVgPXM8rncaslvYuQ3KiI"
+     "t": "평택 노래방서 불…5명 다쳐",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340621",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPTBW9Do10_Ch1eaaJAZcNgEzL_X3H2pXX6kbNDaxa7fzBUGLsOSP7rC_xSyE"
     },
     {
-     "t": "대전 선화동 건물서 큰불…4시간여 만에 꺼져",
-     "u": "https://news.kbs.co.kr/news/view.do?ncd=8751761",
+     "t": "경기 평택시 노래방서 불…대피 중 1명 추락",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8754425",
      "s": "KBS 뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkd_1CjvXbPjV6F3IjqTZLBHH1D2wtipCe03OwMYzYBrHgscI3xoUsA6FAkYY"
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiXkKZVwGaVwaJy1ppgJJDG5KGyzJkomTxcKAejgwPJtI-EMHsiCnFi_iADOM"
     }
    ],
-   "at": "2026-12-30 23:01",
+   "at": "2027-01-02 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -23776,7 +23825,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA_YL_0iNeQClEFhdFHoA33i_3REuB6IIjFcuct-u30UzITmvIKBioszKnnKg"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "사회",
    "sec2": []
   },
@@ -27174,7 +27223,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTj4r9tEt9OHfJbDy_T6pyxSeQiDUQv1A5pI7OSJVZAgEK1F_NE6mzmPa2Nswo"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30089,7 +30138,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtL-WDMlb5eVqpFynF4PLBjS5MmGB4dloENPj9LR3ervTogOgkTR5x9fON4Oc"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "정치",
    "sec2": []
   },
@@ -30141,7 +30190,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxL2ozaWKbDNjA59lYOKniizE_XluHioaTzcyueFc5rlOcoRLKq_uQaohF8RU"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "생활",
    "sec2": []
   },
@@ -30208,7 +30257,7 @@
     },
     {
      "t": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
-     "u": "https://mobile.kbs.co.kr/news/view.do?ncd=8753591",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753591",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSniPIT24fcEYNqfH8wLlNh0yT7fVsby08VjLazK4thHuebyCnBgz4UJYbanvQ"
     },
@@ -30219,7 +30268,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOeZ_eng_oyDJctp3KlreJz6j2mhP8r3wd8PwGV2l7y6wG3IjjvA_PnH_co5E"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30273,7 +30322,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnZCQcZQ3rpTGqKz7iK-WLlCQc7i3E_7k0HTSGRXpt8qouXezHYQZZB7fRjeg"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30299,7 +30348,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqLjuvhS-Ni8Msp_PsiCJEmxU-73eikQe7rX78fQ-SzA3AssjsqTeuTcb55GY"
     }
    ],
-   "at": "2027-01-02 12:16",
+   "at": "2027-01-02 12:31",
    "sec": "스포츠",
    "sec2": []
   },
@@ -30328,17 +30377,71 @@
    "at": "2027-01-02 12:16",
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "강성연",
+   "news": [
+    {
+     "t": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+     "u": "https://www.newsis.com/view/NISX20261230_0003929429",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnGLBZiCkHiYDYLzB_BQ9LK4CxDjo0hA_xwa5e5rLzIDOb2PEy4b_zI4kgaTE"
+    },
+    {
+     "t": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
+     "u": "https://sports.donga.com/ent/article/all/20261230/135288655/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiLEBfPSAB7WwUYY7j3Pektsfb8AJWfpAsGPvTn6fvVShP1I7roKA8IYPv6ls"
+    },
+    {
+     "t": "'의사♥' 강성연, 건강이상 근황..\"지독한 염증수치와 싸워\" 수척해진 얼굴",
+     "u": "https://www.koreadaily.com/article/20261224153146001",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8cNGrxv8hb-8ZJDwg3c5nYbj-nIsEIRImqQZOUic6WzIPeKdM8BYx9B8WqAo"
+    }
+   ],
+   "at": "2027-01-02 12:31",
+   "sec": "연예",
+   "sec2": []
   }
  ],
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2027-01-02 12:16",
+ "updated": "2027-01-02 12:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "불",
+   "traffic": "200+",
+   "news": [
+    {
+     "t": "한밤중 평택 3층짜리 상가주택서 불…1명 부상·6명 대피",
+     "u": "https://www.yna.co.kr/view/AKR20270102027100061",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTTjUaPW-kjLhe4fhV7yslUtrVX5dB7yuESlHxZcsMvRGFax2WXcFherW9yPpE"
+    },
+    {
+     "t": "평택 노래방서 불…5명 다쳐",
+     "u": "https://www.incheonilbo.com/news/articleView.html?idxno=1340621",
+     "s": "인천일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPTBW9Do10_Ch1eaaJAZcNgEzL_X3H2pXX6kbNDaxa7fzBUGLsOSP7rC_xSyE"
+    },
+    {
+     "t": "경기 평택시 노래방서 불…대피 중 1명 추락",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8754425",
+     "s": "KBS 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQiXkKZVwGaVwaJy1ppgJJDG5KGyzJkomTxcKAejgwPJtI-EMHsiCnFi_iADOM"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
   {
    "kw": "자산",
    "traffic": "2000+",
@@ -30362,14 +30465,14 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnZCQcZQ3rpTGqKz7iK-WLlCQc7i3E_7k0HTSGRXpt8qouXezHYQZZB7fRjeg"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": []
   },
   {
    "kw": "이수정",
-   "traffic": "100+",
+   "traffic": "200+",
    "news": [
     {
      "t": "'이재명 아들 군면제' 허위글 올린 이수정 경기대 교수 해임",
@@ -30390,12 +30493,40 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ58dB-4l_c9KWkPn07Y1etMWyPRn66Pn9uRX1lFapBAPlVFeZqb_fzmEb7eYI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": [
     "정치"
    ]
+  },
+  {
+   "kw": "강성연",
+   "traffic": "100+",
+   "news": [
+    {
+     "t": "'재혼' 강성연, 훌쩍 큰 두 아들 사이에서 밝은 미소",
+     "u": "https://www.newsis.com/view/NISX20261230_0003929429",
+     "s": "뉴시스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQnGLBZiCkHiYDYLzB_BQ9LK4CxDjo0hA_xwa5e5rLzIDOb2PEy4b_zI4kgaTE"
+    },
+    {
+     "t": "“결국 지나가는 거였다” 강성연, ♥의사 남편에 기댄 채 환한 미소",
+     "u": "https://sports.donga.com/ent/article/all/20261230/135288655/1",
+     "s": "스포츠동아",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTiLEBfPSAB7WwUYY7j3Pektsfb8AJWfpAsGPvTn6fvVShP1I7roKA8IYPv6ls"
+    },
+    {
+     "t": "'의사♥' 강성연, 건강이상 근황..\"지독한 염증수치와 싸워\" 수척해진 얼굴",
+     "u": "https://www.koreadaily.com/article/20261224153146001",
+     "s": "미주중앙일보",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8cNGrxv8hb-8ZJDwg3c5nYbj-nIsEIRImqQZOUic6WzIPeKdM8BYx9B8WqAo"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "연예",
+   "sec2": []
   },
   {
    "kw": "광명시",
@@ -30420,8 +30551,8 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQA_YL_0iNeQClEFhdFHoA33i_3REuB6IIjFcuct-u30UzITmvIKBioszKnnKg"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "사회",
    "sec2": []
   },
@@ -30448,8 +30579,8 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRqLjuvhS-Ni8Msp_PsiCJEmxU-73eikQe7rX78fQ-SzA3AssjsqTeuTcb55GY"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -2,
    "sec": "스포츠",
    "sec2": []
   },
@@ -30465,7 +30596,7 @@
     },
     {
      "t": "2박 3일 동원훈련 참가비 약 13만 원…올해부터 바뀌는 병역 제도",
-     "u": "https://mobile.kbs.co.kr/news/view.do?ncd=8753591",
+     "u": "https://news.kbs.co.kr/news/view.do?ncd=8753591",
      "s": "KBS 뉴스",
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSniPIT24fcEYNqfH8wLlNh0yT7fVsby08VjLazK4thHuebyCnBgz4UJYbanvQ"
     },
@@ -30477,7 +30608,7 @@
     }
    ],
    "mark": "down",
-   "d": -4,
+   "d": -2,
    "sec": "경제",
    "sec2": [
     "사회"
@@ -30507,7 +30638,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "정치",
    "sec2": []
   },
@@ -30535,7 +30666,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "정치",
    "sec2": []
   },
@@ -30563,64 +30694,8 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -2,
    "sec": "생활",
-   "sec2": []
-  },
-  {
-   "kw": "익산시",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "익산서 둔기에 맞은 여성 2명 사상…유력 용의자 사망",
-     "u": "https://www.yna.co.kr/view/AKR20270101008900055",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFQWfith1nSnL5a8LPVrNU6QB-aozv5EuTtilzvlH8QgzspDz23V4jpqeLsmQ"
-    },
-    {
-     "t": "새해 앞두고 외국인 여성 2명 피습…유력 용의자, 숨진 채 발견",
-     "u": "https://www.kyeonggi.com/article/20270101580003",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRG4YgfA-hRNrxsHVM6PWGoOLFIF2QXfKxsFn0EGItD3a4y3SxMkppxyFLKQfs"
-    },
-    {
-     "t": "전북 익산서 불법체류자가 둔기 휘둘러…여성 2명 사상",
-     "u": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919083",
-     "s": "SBS 뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCjA1kmYvW5SCuu3kZMRNS1Cs-XZkbQRh4XtZXpxPQNS4i6L7Cu2-WMcwnI8A"
-    }
-   ],
-   "mark": "down",
-   "d": -3,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "박보영",
-   "traffic": "10000+",
-   "news": [
-    {
-     "t": "박보영♥공명 열애설..2027년 첫 커플 \"크리스마스 이브도 함께\"",
-     "u": "https://www.chosun.com/entertainments/broadcast/2027/01/02/MVSGGOLCGEYGCOJVMIZTEZLFGM/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYGyhvT2pjiunrG0XxLWe0DSwQJa2oYXVEQHdVJtBRX1R71YoGmeM3wQnkvgM"
-    },
-    {
-     "t": "배우 박보영, 4살 연하 공명과 열애설…새해 첫 커플 탄생 ’주목’",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20270102114235sHV",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKPjErlqq9S8ENRiqi7CKGaoEjC3sEw7FCDwydhVKbLOMtRRmNTfE9DFf8IK4"
-    },
-    {
-     "t": "[단독] \"진짜, 멍뭉커플이 탄생했다\"…박보영♥공명, 연상연하 데이트",
-     "u": "https://www.dispatch.co.kr/2352929",
-     "s": "디스패치",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-AEhdXRwbEkYYSeXZYS4BKlu5AstKOe1ShLcMI2OJF6URUp0_A9g6S9nY6nc"
-    }
-   ],
-   "mark": "new",
-   "d": 0,
-   "sec": "연예",
    "sec2": []
   }
  ]
