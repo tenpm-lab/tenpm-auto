@@ -2495,7 +2495,7 @@
   {
    "kw": "주식",
    "first": "17:09",
-   "last": "19:16",
+   "last": "19:31",
    "best": 1,
    "news": [
     {
@@ -2525,7 +2525,7 @@
   {
    "kw": "10월 1일",
    "first": "17:31",
-   "last": "19:16",
+   "last": "19:31",
    "best": 1,
    "news": [
     {
@@ -2547,7 +2547,7 @@
   {
    "kw": "영종도",
    "first": "18:46",
-   "last": "19:16",
+   "last": "19:31",
    "best": 1,
    "news": [
     {
@@ -2575,7 +2575,7 @@
   {
    "kw": "무역수지",
    "first": "19:01",
-   "last": "19:16",
+   "last": "19:31",
    "best": 1,
    "news": [
     {
@@ -2603,7 +2603,7 @@
   {
    "kw": "정동원",
    "first": "19:16",
-   "last": "19:16",
+   "last": "19:31",
    "best": 2,
    "news": [
     {
@@ -2627,40 +2627,37 @@
    ],
    "sec": "연예",
    "sec2": []
+  },
+  {
+   "kw": "폭탄",
+   "first": "19:31",
+   "last": "19:31",
+   "best": 4,
+   "news": [
+    {
+     "t": "[美 이란공격 재개] 이란, 영국군 주둔 키프로스에 미사일 발사",
+     "u": "https://www.yna.co.kr/view/AKR20270102063500082",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLUGdB0MSwV6J5C4xlTj-rC-5wXTUfpRnh7m6beWhZ7KWZH9N6Yf7w_JuTjDA"
+    },
+    {
+     "t": "“이란 탄저균 공격 시 2만3000명 사망 추정”…백악관, 기밀 문건 공개",
+     "u": "https://www.donga.com/news/Inter/article/all/20270102/135305453/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfvzvFWzhn68tLrWvw5cdBjrpw_z4sG7Nedd4NsZeTMdOi0adbE9iTevbHFXo"
+    },
+    {
+     "t": "정부 \"국제유가 급등 시 휘발유 최고가격제 재도입\"",
+     "u": "https://imnews.imbc.com/news/2027/econo/article/10004830_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvDUKNSTHdbTRF7yuDh-5GqFUZttBBqor0D-ocgAlUPOHKQFLr5zHufjlK1HA"
+    }
+   ],
+   "sec": "사회",
+   "sec2": []
   }
  ],
  "why": {
-  "유재환": {
-   "why": "사기 및 강제추행 벌금을 받은 유재환이 또다시 작곡비 0원을 내걸고 의뢰인을 모집한대요.",
-   "topic": "유재환 작곡비 의뢰인 모집",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "music composition studio"
-   },
-   "img": "https://www.chosun.com/resizer/v2/MY4DANBRMRSDENZZMY4GMNBUMI.jpg?auth=2c9acd0770f20051bb5e94aeb25f3b2cda3ca7d4a2707125a490cb39dc041f35&width=530&height=278&smart=true",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MRTGGMJQHE3GKNJTGQZGENTEGE/",
-   "story": "작곡비 사기와 강제추행 혐의로 논란을 빚었던 유재환이 다시 작곡비 0원을 내걸고 의뢰인을 모집한대요. 유명인의 이름을 내세워 홍보하면서 믹싱 비용을 요구하고 있다고 해요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7012/6830255839_19e7972ddb_b.jpg",
-    "s": "https://api.openverse.org/v1/images/42d7dff3-e16c-4d0d-ab4e-3d7cbfc01ef0/thumb/?format=json",
-    "by": "seier+seier",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/94852245@N00/6830255839"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoxUZ_Fs_4UYaqyZzM87TCHZJumVMJDflCh7Y09cO9MH7kTe-0e-9KRK_ENXI"
-  },
   "미국 쿠바": {
    "why": "트럼프 미군이 쿠바를 정밀 타격해 완전히 성공적이라고 밝혔대요.",
    "topic": "미군의 쿠바 정밀 타격",
@@ -19994,9 +19991,23 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHZP978mIwHjlMRCZARme9p03pC6pC7_GGqIoABYpGL8l0wZWsaTUulcFZ6nI"
   },
-  "영종도": {
-   "why": "한밤중에 영종도 복합리조트 전시시설에서 불이 났대요.",
-   "topic": "영종도 복합리조트 화재",
+  "구미경찰서": {
+   "why": "구미경찰서, 출근길 경찰관 숙취운전 불시 점검, 적발 0명",
+   "tag": "",
+   "by": "기사",
+   "g": 1,
+   "ev": "",
+   "topic": "구미경찰서 경찰관",
+   "n": 11,
+   "ai": 3,
+   "imgt": 1,
+   "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440294_1617322_156_v150.jpg",
+   "imgs": "데일리한국",
+   "imgu": "https://daily.hankooki.com/news/articleView.html?idxno=1440294"
+  },
+  "10월 1일": {
+   "why": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요.",
+   "topic": "2027년 국군의 날 임시공휴일",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -20005,52 +20016,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "building fire damage"
+    "q": "south korea military parade"
    },
-   "img": "https://img3.yna.co.kr/photo/cms/2021/10/28/33/PCM20211028000133990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20270102011800065",
-   "story": "2일 오전 1시 58분께 인천시 영종구 운서동의 한 복합리조트 전시문화시설 1층에서 불이 났대요. 이 불로 다친 사람은 없었지만 건물 외벽 약 30㎡가 그을리고 분전함 등이 탔어요. 소방당국은 조명 설비의 전기적 요인으로 불이 난 것으로 보고 정확한 원인을 조사하고 있어요.",
+   "img": "https://www.jejutwn.com/data/photos/20270153/art_17988599779934.jpg",
+   "imgs": "제주교통복지신문",
+   "imgu": "https://www.jejutwn.com/news/article.html?no=466379",
+   "story": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요. 우주항공청이 발표한 2027년 월력요항에도 공휴일로 표시되지 않았어요. 정부의 추가 지정 여부는 확정되지 않았다고 해요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tower_Building_fire_damage_-_geograph.org.uk_-_5839892.jpg",
-    "s": "https://api.openverse.org/v1/images/878a139d-f3ca-4867-8a71-09da986aef10/thumb/?format=json",
-    "by": "John Stephen",
-    "lic": "CC BY-SA 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=141579000"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEmsc-dAnGNAfFM63oPWB416XmVjraEyRb-pw7uXMH77MF4hXSSg_oPyrank"
-  },
-  "정동원": {
-   "why": "해병대 상병으로 복무 중인 근황과 셀카를 공개했대요.",
-   "topic": "정동원 해병대 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "marine corps uniform"
-   },
-   "img": "https://cdn.jnilbo.com/news/photo/202701/90000102597_644672_473.jpg",
-   "imgs": "전남일보|진일보",
-   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
-   "story": "가수 정동원이 해병대 상병으로 복무 중인 근황과 군복 셀카를 공개했어요. SNS를 통해 팬들에게 새해 인사를 전하며 건강하게 잘 지내고 있다고 밝혔어요. 전역까지는 단 7개월이 남았어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/66/Marine_Corps_Uniforms%2C_1912_%287156011611%29.jpg",
-    "s": "https://api.openverse.org/v1/images/1dd50f6d-e9a3-4896-9f70-67c7194c7718/thumb/?format=json",
-    "by": "USMC Archives from Quantico, USA",
+    "u": "https://live.staticflickr.com/8343/8163345120_1c9ce39e87_b.jpg",
+    "s": "https://api.openverse.org/v1/images/354ff260-66dd-4501-897f-303c41ec21da/thumb/?format=json",
+    "by": "USAG-Humphreys",
     "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=42679962"
+    "src": "https://www.flickr.com/photos/31687107@N07/8163345120"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHWrBtv-YeK0wIRT0ASBc-cwuF0pc3oF3luRJQrzW1j4r_GxD7PSwGqRGG_c"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJbDNHoa36xDA76pWkSFMTwxJswSGkZ-EFoNHfuRkMUxRbxFsK_T6QataTw7w"
   },
   "무역수지": {
    "why": "수출 1조 달러를 기록하며 사상 첫 세계 4위가 전망됐대요.",
@@ -20080,6 +20062,27 @@
     "src": "https://www.flickr.com/photos/36288065@N04/6240347805"
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
+  },
+  "폭탄": {
+   "why": "이란이 탄저균 공격 시 2만3000명이 사망할 것으로 추정되는 백악관 기밀 문건을 공개했대요.",
+   "topic": "이란 탄저균 폭탄 공격 추정",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "white house press briefing"
+   },
+   "img": "https://img3.yna.co.kr/photo/ap/2026/07/31/PAP20260731186401009_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270102063500082",
+   "story": "미군이 이란 섬에 가장 강력한 재래식 폭탄인 '모든 폭탄의 어머니'를 투하했어요. 미국 중부사령부가 관련 영상을 공개하며 '장대한 분노 작전' 재개를 확인했대요. 이란은 영국군이 주둔한 키프로스에 미사일로 반격에 나섰어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLUGdB0MSwV6J5C4xlTj-rC-5wXTUfpRnh7m6beWhZ7KWZH9N6Yf7w_JuTjDA"
   },
   "주식": {
    "why": "AI가 바꾼 증시에서 반도체 대신 7배 뛴 주식이 나왔대요.",
@@ -20112,9 +20115,38 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvbPPK6p-dIAmWVueGLG5upHRGB1JnXwavSQojWQyCUu_504qwdrm3HCRvPo"
   },
-  "10월 1일": {
-   "why": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요.",
-   "topic": "2027년 국군의 날 임시공휴일",
+  "정동원": {
+   "why": "해병대 상병으로 복무 중인 근황과 셀카를 공개했대요.",
+   "topic": "정동원 해병대 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "marine corps uniform"
+   },
+   "img": "https://cdn.jnilbo.com/news/photo/202701/90000102597_644672_473.jpg",
+   "imgs": "전남일보|진일보",
+   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
+   "story": "가수 정동원이 해병대 상병으로 복무 중인 근황과 군복 셀카를 공개했어요. SNS를 통해 팬들에게 새해 인사를 전하며 건강하게 잘 지내고 있다고 밝혔어요. 전역까지는 단 7개월이 남았어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/66/Marine_Corps_Uniforms%2C_1912_%287156011611%29.jpg",
+    "s": "https://api.openverse.org/v1/images/1dd50f6d-e9a3-4896-9f70-67c7194c7718/thumb/?format=json",
+    "by": "USMC Archives from Quantico, USA",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=42679962"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHWrBtv-YeK0wIRT0ASBc-cwuF0pc3oF3luRJQrzW1j4r_GxD7PSwGqRGG_c"
+  },
+  "영종도": {
+   "why": "한밤중에 영종도 복합리조트 전시시설에서 불이 났대요.",
+   "topic": "영종도 복합리조트 화재",
    "tag": "",
    "by": "AI",
    "ev": "",
@@ -20123,37 +20155,23 @@
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "south korea military parade"
+    "q": "building fire damage"
    },
-   "img": "https://www.jejutwn.com/data/photos/20270153/art_17988599779934.jpg",
-   "imgs": "제주교통복지신문",
-   "imgu": "https://www.jejutwn.com/news/article.html?no=466379",
-   "story": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요. 우주항공청이 발표한 2027년 월력요항에도 공휴일로 표시되지 않았어요. 정부의 추가 지정 여부는 확정되지 않았다고 해요.",
+   "img": "https://img3.yna.co.kr/photo/cms/2021/10/28/33/PCM20211028000133990_P4.jpg",
+   "imgs": "연합뉴스",
+   "imgu": "https://www.yna.co.kr/view/AKR20270102011800065",
+   "story": "2일 오전 1시 58분께 인천시 영종구 운서동의 한 복합리조트 전시문화시설 1층에서 불이 났대요. 이 불로 다친 사람은 없었지만 건물 외벽 약 30㎡가 그을리고 분전함 등이 탔어요. 소방당국은 조명 설비의 전기적 요인으로 불이 난 것으로 보고 정확한 원인을 조사하고 있어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/8343/8163345120_1c9ce39e87_b.jpg",
-    "s": "https://api.openverse.org/v1/images/354ff260-66dd-4501-897f-303c41ec21da/thumb/?format=json",
-    "by": "USAG-Humphreys",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/8163345120"
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/65/Tower_Building_fire_damage_-_geograph.org.uk_-_5839892.jpg",
+    "s": "https://api.openverse.org/v1/images/878a139d-f3ca-4867-8a71-09da986aef10/thumb/?format=json",
+    "by": "John Stephen",
+    "lic": "CC BY-SA 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=141579000"
    },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJbDNHoa36xDA76pWkSFMTwxJswSGkZ-EFoNHfuRkMUxRbxFsK_T6QataTw7w"
-  },
-  "구미경찰서": {
-   "why": "구미경찰서, 출근길 경찰관 숙취운전 불시 점검, 적발 0명",
-   "tag": "",
-   "by": "기사",
-   "g": 1,
-   "ev": "",
-   "topic": "구미경찰서 경찰관",
-   "n": 11,
-   "ai": 3,
-   "imgt": 1,
-   "img": "https://cdn.daily.hankooki.com/news/thumbnail/202612/1440294_1617322_156_v150.jpg",
-   "imgs": "데일리한국",
-   "imgu": "https://daily.hankooki.com/news/articleView.html?idxno=1440294"
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEmsc-dAnGNAfFM63oPWB416XmVjraEyRb-pw7uXMH77MF4hXSSg_oPyrank"
   }
  },
  "recent": [
@@ -30148,7 +30166,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzb_56Hli1bJFklyYVd6Wq5Vq_u39XWeV67mQZ1iWacrNaJppT7zGd4sw3o6o"
     }
    ],
-   "at": "2027-01-02 19:16",
+   "at": "2027-01-02 19:31",
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30170,7 +30188,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRYF1ONLUTXy6p74oFINii5HiAvWfWFdQvZtdd-WLRe8PtaBjjpS_mKvLA3SE"
     }
    ],
-   "at": "2027-01-02 19:16",
+   "at": "2027-01-02 19:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30196,7 +30214,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkYWk-wyds-H_6CFwivMfLp5Svb5ZoXX3xB61xC9awpzIcEpdKziFZaO-Bn94"
     }
    ],
-   "at": "2027-01-02 19:16",
+   "at": "2027-01-02 19:31",
    "sec": "사회",
    "sec2": []
   },
@@ -30222,7 +30240,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkrcCwLlNPZaPbtjWS7HkTUtUmGnE1iUx1ZrUVq_zkowu3PablMbEgGcEuljU"
     }
    ],
-   "at": "2027-01-02 19:16",
+   "at": "2027-01-02 19:31",
    "sec": "경제",
    "sec2": []
   },
@@ -30248,15 +30266,41 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwz78dEPHbXrrsdvRlXnMu3kUGbjjFDJH6XLFdTcF5XrRnFu-Q7E4tykI-WZg"
     }
    ],
-   "at": "2027-01-02 19:16",
+   "at": "2027-01-02 19:31",
    "sec": "연예",
+   "sec2": []
+  },
+  {
+   "kw": "폭탄",
+   "news": [
+    {
+     "t": "[美 이란공격 재개] 이란, 영국군 주둔 키프로스에 미사일 발사",
+     "u": "https://www.yna.co.kr/view/AKR20270102063500082",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLUGdB0MSwV6J5C4xlTj-rC-5wXTUfpRnh7m6beWhZ7KWZH9N6Yf7w_JuTjDA"
+    },
+    {
+     "t": "“이란 탄저균 공격 시 2만3000명 사망 추정”…백악관, 기밀 문건 공개",
+     "u": "https://www.donga.com/news/Inter/article/all/20270102/135305453/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfvzvFWzhn68tLrWvw5cdBjrpw_z4sG7Nedd4NsZeTMdOi0adbE9iTevbHFXo"
+    },
+    {
+     "t": "정부 \"국제유가 급등 시 휘발유 최고가격제 재도입\"",
+     "u": "https://imnews.imbc.com/news/2027/econo/article/10004830_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvDUKNSTHdbTRF7yuDh-5GqFUZttBBqor0D-ocgAlUPOHKQFLr5zHufjlK1HA"
+    }
+   ],
+   "at": "2027-01-02 19:31",
+   "sec": "사회",
    "sec2": []
   }
  ],
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2027-01-02 19:16",
+ "updated": "2027-01-02 19:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
@@ -30313,7 +30357,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwz78dEPHbXrrsdvRlXnMu3kUGbjjFDJH6XLFdTcF5XrRnFu-Q7E4tykI-WZg"
     }
    ],
-   "mark": "new",
+   "mark": "same",
    "d": 0,
    "sec": "연예",
    "sec2": []
@@ -30341,8 +30385,36 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkYWk-wyds-H_6CFwivMfLp5Svb5ZoXX3xB61xC9awpzIcEpdKziFZaO-Bn94"
     }
    ],
-   "mark": "down",
-   "d": -1,
+   "mark": "same",
+   "d": 0,
+   "sec": "사회",
+   "sec2": []
+  },
+  {
+   "kw": "폭탄",
+   "traffic": "5000+",
+   "news": [
+    {
+     "t": "[美 이란공격 재개] 이란, 영국군 주둔 키프로스에 미사일 발사",
+     "u": "https://www.yna.co.kr/view/AKR20270102063500082",
+     "s": "연합뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLUGdB0MSwV6J5C4xlTj-rC-5wXTUfpRnh7m6beWhZ7KWZH9N6Yf7w_JuTjDA"
+    },
+    {
+     "t": "“이란 탄저균 공격 시 2만3000명 사망 추정”…백악관, 기밀 문건 공개",
+     "u": "https://www.donga.com/news/Inter/article/all/20270102/135305453/1",
+     "s": "동아일보",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfvzvFWzhn68tLrWvw5cdBjrpw_z4sG7Nedd4NsZeTMdOi0adbE9iTevbHFXo"
+    },
+    {
+     "t": "정부 \"국제유가 급등 시 휘발유 최고가격제 재도입\"",
+     "u": "https://imnews.imbc.com/news/2027/econo/article/10004830_36932.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvDUKNSTHdbTRF7yuDh-5GqFUZttBBqor0D-ocgAlUPOHKQFLr5zHufjlK1HA"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
    "sec": "사회",
    "sec2": []
   },
@@ -30506,36 +30578,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "스포츠",
-   "sec2": []
-  },
-  {
-   "kw": "나 혼자 산다",
-   "traffic": "",
-   "news": [
-    {
-     "t": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
-     "u": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSehuqunGxUx8bRdTpXE0M90zkcOBIAXnNq_3EqVVVO8rigu0OnrWLh_dp52ac"
-    },
-    {
-     "t": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
-     "u": "https://biz.chosun.com/entertainment/tv/2027/01/02/MY2TIYRTGAYTQNTFMYZGMNDBG4/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPLtLPRRCFPb-bacPJAhSsYyECHxmZCiR9zTphXZmlTJhTNFC4jCXF1HkrTCw"
-    },
-    {
-     "t": "이엘, 박하선 후임 DJ 두 달…사원증에 월급까지 받고 신났다",
-     "u": "https://www.sportsseoul.com/news/read/1660140",
-     "s": "스포츠서울",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8psg2uHmFi_1DKfTTPoUX3jv-cwxz6n_JOkTZuMPO80acB5GCMQHnwj3jFHs"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "연예"
+   "sec": "스포츠"
   }
  ]
 }
