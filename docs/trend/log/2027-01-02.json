@@ -871,7 +871,7 @@
 "kw": "윤이나",
 "best": 1,
 "first": "15:16",
-"last": "16:31",
+"last": "16:46",
 "sec": "스포츠",
 "why": "팬들과 함께 연세의료원 소아청소년 치료비로 누적 기부금 1억 원을 넘겼대요.",
 "ev": "",
@@ -896,7 +896,7 @@
 "kw": "입양",
 "best": 1,
 "first": "15:31",
-"last": "16:31",
+"last": "16:46",
 "sec": "연예",
 "why": "장윤정 도경완 부부가 입양한 새가족의 생후 6개월 근황을 공개했대요.",
 "ev": "",
@@ -921,7 +921,7 @@
 "kw": "포항시",
 "best": 1,
 "first": "16:16",
-"last": "16:31",
+"last": "16:46",
 "sec": "생활",
 "why": "2027년 첫 일출을 보기 위해 포항 호미곶에 인파가 모였대요.",
 "ev": "",
@@ -1415,7 +1415,7 @@
 "kw": "천마산",
 "best": 2,
 "first": "15:46",
-"last": "16:31",
+"last": "16:46",
 "sec": "사회",
 "why": "친구들과 새해 일출을 보러 갔다가 하산하던 중 50m 아래로 추락해 숨졌대요.",
 "ev": "",
@@ -1625,6 +1625,37 @@
 ]
 },
 {
+"kw": "충남 아산 fc",
+"best": 3,
+"first": "16:16",
+"last": "16:46",
+"sec": "스포츠",
+"why": "변성환 감독과 함께할 충남아산의 2027시즌 코칭 및 지원스태프 구성이 완료되었대요.",
+"ev": "",
+"topic": "충남아산 코칭스태프 선임",
+"story": "충남아산프로축구단이 변성환 감독과 함께할 2027시즌 코칭 및 지원스태프 구성을 마쳤어요. 김도용 공격 코치와 이상용 수비 코치 등이 새롭게 이름을 올렸대요.",
+"news": [
+{
+"t": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
+"u": "https://www.sportsworldi.com/newsView/20270101507109",
+"s": "스포츠월드",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg-3YakiKWLDXDrQ6nzWfCh2B_6ypgsuoa05iFV34Nw6S9hIaFMA1QHqExWQ"
+},
+{
+"t": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
+"u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
+"s": "인터풋볼",
+"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsx_4aWlXkCFTIAAaH7TzeJA04HIBWLW1zKGJ9jqgyyYkr48GrSEVSnpCZ0vw"
+},
+{
+"t": "충남아산FC, 변성환호 코칭스태프 구성 완료…김도용·이상용 코치 등 합류",
+"u": "https://m.news.nate.com/view/20270101n11509?mid=s02&list=recent&cpcd=",
+"s": "네이트",
+"p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmHn33MvBfsr1lhBtckUugzGlmM_-_b-mc6Md7ivm3ml6M5MHW51Iw37qeezo"
+}
+]
+},
+{
 "kw": "ai 데이터 센터",
 "best": 4,
 "first": "00:01",
@@ -1759,7 +1790,7 @@
 "kw": "송지호 바다하늘길",
 "best": 4,
 "first": "15:31",
-"last": "16:31",
+"last": "16:46",
 "sec": "생활",
 "why": "강추위 속에서도 새해 일출을 보기 위해 많은 인파가 몰렸대요.",
 "ev": "",
@@ -1783,37 +1814,6 @@
 "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004717_37004.html",
 "s": "MBC 뉴스",
 "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxL2ozaWKbDNjA59lYOKniizE_XluHioaTzcyueFc5rlOcoRLKq_uQaohF8RU"
-}
-]
-},
-{
-"kw": "충남 아산 fc",
-"best": 4,
-"first": "16:16",
-"last": "16:31",
-"sec": "스포츠",
-"why": "변성환 감독과 함께할 충남아산의 2027시즌 코칭 및 지원스태프 구성이 완료되었대요.",
-"ev": "",
-"topic": "충남아산 코칭스태프 선임",
-"story": "충남아산프로축구단이 변성환 감독과 함께할 2027시즌 코칭 및 지원스태프 구성을 마쳤어요. 김도용 공격 코치와 이상용 수비 코치 등이 새롭게 이름을 올렸대요.",
-"news": [
-{
-"t": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
-"u": "https://www.sportsworldi.com/newsView/20270101507109",
-"s": "스포츠월드",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXg-3YakiKWLDXDrQ6nzWfCh2B_6ypgsuoa05iFV34Nw6S9hIaFMA1QHqExWQ"
-},
-{
-"t": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
-"u": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
-"s": "인터풋볼",
-"p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsx_4aWlXkCFTIAAaH7TzeJA04HIBWLW1zKGJ9jqgyyYkr48GrSEVSnpCZ0vw"
-},
-{
-"t": "'확 바뀌었다'…충남아산, 2027시즌 코칭·지원스태프 구성 완료! '변성환호' 본격 출항",
-"u": "https://m.news.nate.com/view/20270101n10236?mid=s02&list=recent&cpcd=",
-"s": "네이트",
-"p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYZWiOH-XKR4z5Ng3OXZiiPb6tK02-Gs4D7uxN5P9Eq1Ap8Dv3YyQnjY4KMQI"
 }
 ]
 },
@@ -1852,7 +1852,7 @@
 "kw": "김해시",
 "best": 5,
 "first": "15:31",
-"last": "16:31",
+"last": "16:46",
 "sec": "사회",
 "why": "김해시가 청소년 버스 반값과 산단 아침밥 지원을 확대한다고 밝혔대요.",
 "ev": "",
@@ -1883,7 +1883,7 @@
 "kw": "나 혼자 산다",
 "best": 5,
 "first": "16:16",
-"last": "16:31",
+"last": "16:46",
 "sec": "연예",
 "why": "배우 이엘이 나 혼자 산다에서 인왕산 3층 하우스를 공개했대요.",
 "ev": "",
