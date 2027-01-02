@@ -47,6 +47,8 @@ CHECK = r'''async () => {
   S.fridge = [];
   if (DISH.some(d => d.rs.some(r => r.ing.some(x => !x.q && r.ing.some(y => y.n === x.n + '팩'))))) add('고친 것이 다시 깨짐', '팩과 낱말이 겹치는 재료');
   if (canon('범일진간장') !== '진간장') add('고친 것이 다시 깨짐', '상표 붙은 간장');
+  if (!found('ㅈㅇ').some(d => [d.name, ...d.kinds].some(n => n.startsWith('제육')))) add('고친 것이 다시 깨짐', '초성 검색 ㅈㅇ');
+  if (top1('ㄱㅊㅉㄱ') !== '김치찌개') add('고친 것이 다시 깨짐', `초성 검색 ㄱㅊㅉㄱ → ${top1('ㄱㅊㅉㄱ')}`);
   if (ingQuery('계란 양파').length !== 2 || ingQuery('두부, 김치').length !== 2) add('고친 것이 다시 깨짐', '재료 여러 개 검색');
   const first = n => { const d = DISH.find(x => x.name === n); return d && [...d.rs].sort((a, b) => !a.steps.length - !b.steps.length || b.on - a.on || b.views - a.views)[0]; };
   for (const [n, bad] of [['짜글이', /술밥/], ['짬뽕', /짬뽕(라면|급)/], ['갈비찜', /등갈비/]]) if (bad.test((first(n)?.title || '').normalize('NFC').replace(/ /g, ''))) add('고친 것이 다시 깨짐', `${n} 1위가 다른 요리`);

@@ -566,15 +566,21 @@ function tryHome() {
 
 // 검색 순서: 이름이 똑같은 것 → 앞이 같은 것 → 들어 있는 것 → 묶인 작은 요리만 맞음(12/29 '닭'을 쳤는데 미역국이 먼저)
 // 검색은 흔한 다른 표기·ㅐ/ㅔ 를 같게 본다('김치 찌게', '떡뽁이', '닭도리탕')
-const nameRank = (d, q) => { const n = sk(d.name), k = sk(q); return n === k ? 0 : n.startsWith(k) ? 1 : n.includes(k) ? 2 : 3; };
+// 초성 검색('ㅈㅇ' → 제육). 자음만 쳤을 때만. 자판이 ㄱㅅ 을 ㄳ 으로 붙이는 것은 풀어서 본다
+const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const JOINED = { 'ㄳ': 'ㄱㅅ', 'ㄵ': 'ㄴㅈ', 'ㄶ': 'ㄴㅎ', 'ㄺ': 'ㄹㄱ', 'ㄻ': 'ㄹㅁ', 'ㄼ': 'ㄹㅂ', 'ㄽ': 'ㄹㅅ', 'ㄾ': 'ㄹㅌ', 'ㄿ': 'ㄹㅍ', 'ㅀ': 'ㄹㅎ', 'ㅄ': 'ㅂㅅ' };
+const choQ = t => { const q = String(t).replace(/\s/g, '').replace(/[ㄳㄵㄶㄺ-ㅀㅄ]/g, c => JOINED[c] || c); return /^[ㄱ-ㅎ]+$/.test(q) ? q : ''; };
+const cho = s => String(s).replace(/\s/g, '').replace(/[가-힣]/g, c => CHO[Math.floor((c.charCodeAt(0) - 0xAC00) / 588)]);
+const nameRank = (d, q) => { const c = choQ(q), n = c ? cho(d.name) : sk(d.name), k = c || sk(q); return n === k ? 0 : n.startsWith(k) ? 1 : n.includes(k) ? 2 : 3; };
 // 이름에 통째로 없으면 띄어 쓴 낱말이 모두 들어간 것('돼지 김치')
-const found = text => { const k = sk(text), w = text.trim().split(/\s+/).map(sk); return DISH.filter(d => [d.name, ...d.kinds].some(n => { const t = sk(n); return t.includes(k) || w.every(x => t.includes(x)); })); };
+const found = text => { const c = choQ(text); if (c) return DISH.filter(d => [d.name, ...d.kinds].some(n => cho(n).includes(c))); const k = sk(text), w = text.trim().split(/\s+/).map(sk); return DISH.filter(d => [d.name, ...d.kinds].some(n => { const t = sk(n); return t.includes(k) || w.every(x => t.includes(x)); })); };
 
 // '김치볶음밥'을 찾으면 볶음밥 128개가 아니라 김치볶음밥이 나오게(12/30). 큰 요리 이름이 맞으면 큰 요리, 아니면 맞는 작은 요리마다 한 줄
 const kindOf = (d, k) => { const rs = d.rs.filter(r => r.dish === k); return rs.length ? { ...fit({ ...d, rs, kinds: [] }), d, k } : null; };
 function searchRows(text) {
   const key = sk(text), w = text.trim().split(/\s+/).map(sk);
-  const hit = n => { const t = sk(n); return t.includes(key) || w.every(x => t.includes(x)); };
+  const c = choQ(text);
+  const hit = n => { if (c) return cho(n).includes(c); const t = sk(n); return t.includes(key) || w.every(x => t.includes(x)); };
   const rows = [];
   for (const d of found(text)) {
     if (hit(d.name)) {
