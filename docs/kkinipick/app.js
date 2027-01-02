@@ -851,7 +851,7 @@ function askNew(names, put) {
 let sp = null;
 let SPUN = [];   // 이번에 들어와서 뽑힌 메뉴들 — 다시 고를 수 있게 (화면을 새로 열면 비움)
 // JUDGE(주먹밥 판사 그림)는 judge.js
-const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><b>오늘 뭐 먹지?</b><span class="ask">못 정하겠으면<br>메뉴 하나를 골라 드려요</span><span class="go">메뉴 골라 줘</span></span>${JUDGE}</button></div>`;
+const spinBanner = () => `<div class="sec"><button class="court" data-spin><span class="grow"><b>오늘 뭐 먹지?</b><span class="sub">못 정하겠으면<br>메뉴 하나를 골라 드려요</span><span class="go">메뉴 골라 줘</span></span>${JUDGE}</button></div>`;
 // 을/를
 const eul = w => { const c = w.charCodeAt(w.length - 1) - 0xAC00; return c >= 0 && c < 11172 && c % 28 ? '을' : '를'; };
 // 시켜먹을 때 후보: 가게에서 흔히 파는 것 (12/29 사장님 "해먹을지 시켜먹을지에 따라 선택지가 달라지는게")
