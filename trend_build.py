@@ -196,6 +196,15 @@ def variants(it):
     return res
 
 
+# 1/2 검색 색인이 621→107 로 줄어듦: 내용이 짧은 페이지는 검색에서 뺌(noindex·sitemap 제외, 페이지는 그대로 열림).
+# 남기는 기준 = '왜 떴냐면' + 유래나 예문 + 본문 80자 이상, 또는 검색에 이미 잡힌 페이지.
+SEARCHED = {"dootalchul", "366strap", "igamdong", "nopnop", "aljal", "urbandict", "chillguy", "ohasa", "muhangame"}
+
+
+def rich(it):
+    return it["id"] in SEARCHED or bool(it.get("why") and (it.get("org") or it.get("example")) and len(it.get("body", "")) >= 80)
+
+
 def page(it, related, has_og):
     k = key(it["name"])
     url = f"{BASE}w/{it['id']}.html"
@@ -228,7 +237,7 @@ def page(it, related, has_og):
 <meta property="og:type" content="article"><meta property="og:url" content="{url}">
 <meta property="og:image" content="{og}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2"><link rel="apple-touch-icon" href="/icon-180.png?v=2"><meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#FF3D6E"><link rel="icon" href="{ICON}" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=2"><link rel="apple-touch-icon" href="/icon-180.png?v=2"><meta name="robots" content="{'max-image-preview:large' if rich(it) else 'noindex,follow'}">
 {HEAD_FONTS}
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style></head><body><div class="wrap">
@@ -334,7 +343,7 @@ def main():
     def img(it):
         return (f"<image:image><image:loc>{BASE}og/{it['id']}.jpg</image:loc></image:image>"
                 if os.path.exists(os.path.join(ROOT, "og", f"{it['id']}.jpg")) else "")
-    urls += [f"<url><loc>{BASE}w/{it['id']}.html</loc><lastmod>{it.get('seen', today)}</lastmod>{img(it)}</url>" for it in items]
+    urls += [f"<url><loc>{BASE}w/{it['id']}.html</loc><lastmod>{it.get('seen', today)}</lastmod>{img(it)}</url>" for it in items if rich(it)]
     from trend_log import log_urls  # 실검 기록장 주소도
     urls += [f"<url><loc>{u}</loc><lastmod>{m}</lastmod></url>" for u, m in log_urls()]
     from trend_year import year_urls  # 올해의 키워드 주소도
