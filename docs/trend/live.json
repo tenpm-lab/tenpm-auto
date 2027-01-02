@@ -2525,7 +2525,7 @@
   {
    "kw": "10월 1일",
    "first": "17:31",
-   "last": "19:46",
+   "last": "20:01",
    "best": 1,
    "news": [
     {
@@ -2547,7 +2547,7 @@
   {
    "kw": "영종도",
    "first": "18:46",
-   "last": "19:46",
+   "last": "20:01",
    "best": 1,
    "news": [
     {
@@ -2575,7 +2575,7 @@
   {
    "kw": "무역수지",
    "first": "19:01",
-   "last": "19:46",
+   "last": "20:01",
    "best": 1,
    "news": [
     {
@@ -2603,7 +2603,7 @@
   {
    "kw": "정동원",
    "first": "19:16",
-   "last": "19:46",
+   "last": "20:01",
    "best": 2,
    "news": [
     {
@@ -2659,7 +2659,7 @@
   {
    "kw": "한동훈",
    "first": "19:46",
-   "last": "19:46",
+   "last": "20:01",
    "best": 1,
    "news": [
     {
@@ -2683,40 +2683,39 @@
    ],
    "sec": "정치",
    "sec2": []
+  },
+  {
+   "kw": "보험",
+   "first": "20:01",
+   "last": "20:01",
+   "best": 1,
+   "news": [
+    {
+     "t": "새해 18세 청년 첫 국민연금 보험료 지원…군 복무기간 가입 인정",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzAmOr6dXdwAqrfZtgBfkIlEDbZYp24G1KJvDjA_NASWPfC1r03e652LJRWE4"
+    },
+    {
+     "t": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+     "u": "https://www.khan.co.kr/article/202701011100001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP6pfpzQAn82l78_Fo1Gt5hsefFRlWqlG0eCoOmiXQT4minfwd-9KO9N3QoOg"
+    },
+    {
+     "t": "[영상] “연차 이틀 쓰고 9일 쉰다”…2027년 직장인이 알아야 할 변화들",
+     "u": "https://www.kyeonggi.com/article/20261231580163",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkf-MUQ82RMR7H6ntxWeNDIoTyjK8a-hplE2VAjFSKAYyMPDpJvygDDemHyqc"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "why": {
-  "사미자": {
-   "why": "86세 사미자가 수입이 없는데도 건보료를 월 120만 원 낸다고 밝혔대요.",
-   "topic": "사미자 건보료 논란",
-   "tag": "연예",
-   "by": "AI",
-   "ev": "",
-   "sec": "생활",
-   "sec2": [
-    "경제"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "health insurance document bill"
-   },
-   "img": "https://www.chosun.com/resizer/v2/A4TUWY5TXZHF7IONFONVMGT5VA.JPG?auth=fcf31afcb7c1e00a8a44dbb1d8b911b4b3e78c0709bc1686415629ff5fd83c35&width=677&height=355&focal=335,167",
-   "imgs": "조선일보",
-   "imgu": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GIZGINTCMVSDCZDDGNSDMYTDGE/",
-   "story": "배우 사미자가 고정 수입이 없음에도 월 120만 원의 건보료를 내고 있다고 밝혔어요. 과거 민간 보험을 해지해 매입한 주택이 보험료 산정에 영향을 미친 것으로 전해졌어요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/5011/5569152470_0ecaaa39c4_b.jpg",
-    "s": "https://api.openverse.org/v1/images/a525ef7d-b8bb-42fc-9a05-c8181de80bd2/thumb/?format=json",
-    "by": "Inha Leex Hale",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/46835425@N00/5569152470"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSskJi13rXTA2dJ4T6NEDF7ZKErHfyYdmPm4kF8Msp3We_cJ_gMgyqO6s5ObhE"
-  },
   "나스닥 선물": {
    "why": "트럼프의 대중 반도체 수출 규제법 수용에 S&P500 선물이 하락했대요.",
    "topic": "나스닥 선물 미국 규제 하락",
@@ -20021,36 +20020,15 @@
    "story": "미군이 이란 섬에 가장 강력한 재래식 폭탄인 '모든 폭탄의 어머니'를 투하했어요. 미국 중부사령부가 관련 영상을 공개하며 '장대한 분노 작전' 재개를 확인했대요. 이란은 영국군이 주둔한 키프로스에 미사일로 반격에 나섰어요.",
    "sd": "2027-01-02",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLUGdB0MSwV6J5C4xlTj-rC-5wXTUfpRnh7m6beWhZ7KWZH9N6Yf7w_JuTjDA"
-  },
-  "정동원": {
-   "why": "해병대 상병으로 복무 중인 근황과 셀카를 공개했대요.",
-   "topic": "정동원 해병대 근황",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "marine corps uniform"
-   },
-   "img": "https://cdn.jnilbo.com/news/photo/202701/90000102597_644672_473.jpg",
-   "imgs": "전남일보|진일보",
-   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
-   "story": "가수 정동원이 해병대 상병으로 복무 중인 근황과 군복 셀카를 공개했어요. SNS를 통해 팬들에게 새해 인사를 전하며 건강하게 잘 지내고 있다고 밝혔어요. 전역까지는 단 7개월이 남았어요.",
-   "sd": "2027-01-02",
-   "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLUGdB0MSwV6J5C4xlTj-rC-5wXTUfpRnh7m6beWhZ7KWZH9N6Yf7w_JuTjDA",
    "ft": 1,
    "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/6/66/Marine_Corps_Uniforms%2C_1912_%287156011611%29.jpg",
-    "s": "https://api.openverse.org/v1/images/1dd50f6d-e9a3-4896-9f70-67c7194c7718/thumb/?format=json",
-    "by": "USMC Archives from Quantico, USA",
-    "lic": "CC BY 2.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=42679962"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHWrBtv-YeK0wIRT0ASBc-cwuF0pc3oF3luRJQrzW1j4r_GxD7PSwGqRGG_c"
+    "u": "https://live.staticflickr.com/65535/50247975401_7b1ab53e12_b.jpg",
+    "s": "https://api.openverse.org/v1/images/56a330ac-6bda-4bde-a31e-80022063aecf/thumb/?format=json",
+    "by": "The White House",
+    "lic": "PD 1.0",
+    "src": "https://www.flickr.com/photos/148748355@N05/50247975401"
+   }
   },
   "주식": {
    "why": "AI가 바꾼 증시에서 반도체 대신 7배 뛴 주식이 나왔대요.",
@@ -20083,63 +20061,34 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjvbPPK6p-dIAmWVueGLG5upHRGB1JnXwavSQojWQyCUu_504qwdrm3HCRvPo"
   },
-  "무역수지": {
-   "why": "수출 1조 달러를 기록하며 사상 첫 세계 4위가 전망됐대요.",
-   "topic": "역대급 수출 성적표와 경고등",
+  "한동훈": {
+   "why": "장동혁이 한동훈이 복당해도 다시 징계하겠다고 했대요.",
+   "topic": "한동훈 복당 재징계 논란",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "경제",
+   "sec": "정치",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "export shipping container port"
+    "q": "political press conference"
    },
-   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2027/01/01/20270101191838024001.jpg",
-   "imgs": "JTBC",
-   "imgu": "https://news.jtbc.co.kr/article/NB12335882",
-   "story": "지난해 우리나라 수출액이 1조 달러를 넘어서며 사상 처음으로 세계 4위에 오를 전망이에요. 반도체 수출 호황에 힘입어 대중국 무역수지도 4년 만에 흑자로 전환됐대요. 역대 최대 실적을 기록한 가운데 앞으로의 경제 흐름에 관심이 쏠려요.",
+   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135303219.6.jpg",
+   "imgs": "동아일보",
+   "imgu": "https://www.donga.com/news/Politics/article/all/20270101/135304503/2",
+   "story": "국민의힘 장동혁 대표가 1일 무소속 한동훈 의원이 징계에 반발해 법적 절차를 밟는 것에 대해 강경 대응을 예고했어요. 장 대표는 한 의원이 복당해도 다시 징계하겠다는 방침을 밝혔어요. 이에 당내에서는 친한계를 중심으로 비판 목소리가 나오는 등 갈등이 심화되고 있어요.",
    "sd": "2027-01-02",
    "st": 0,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOMeRyZcB_l0VoY7U2HqiFbsjYsPNHihbfIpZgOXV3UVkGxNO6qBig_2YfOiY",
    "ft": 1,
    "fi": {
-    "u": "https://live.staticflickr.com/65535/6240347805_871f0a8af0_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6f830bbe-9b85-433f-8621-c761cbf76a56/thumb/?format=json",
-    "by": "Wolfgang.W. ",
-    "lic": "CC BY-ND 2.0",
-    "src": "https://www.flickr.com/photos/36288065@N04/6240347805"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
-  },
-  "10월 1일": {
-   "why": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요.",
-   "topic": "2027년 국군의 날 임시공휴일",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "south korea military parade"
-   },
-   "img": "https://www.jejutwn.com/data/photos/20270153/art_17988599779934.jpg",
-   "imgs": "제주교통복지신문",
-   "imgu": "https://www.jejutwn.com/news/article.html?no=466379",
-   "story": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요. 우주항공청이 발표한 2027년 월력요항에도 공휴일로 표시되지 않았어요. 정부의 추가 지정 여부는 확정되지 않았다고 해요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/8343/8163345120_1c9ce39e87_b.jpg",
-    "s": "https://api.openverse.org/v1/images/354ff260-66dd-4501-897f-303c41ec21da/thumb/?format=json",
-    "by": "USAG-Humphreys",
+    "u": "https://live.staticflickr.com/712/21581179719_571bb5a7ab_b.jpg",
+    "s": "https://api.openverse.org/v1/images/82267877-9ce1-4a11-bf8d-3cc5a93fa01c/thumb/?format=json",
+    "by": "Phil Roeder",
     "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/31687107@N07/8163345120"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJbDNHoa36xDA76pWkSFMTwxJswSGkZ-EFoNHfuRkMUxRbxFsK_T6QataTw7w"
+    "src": "https://www.flickr.com/photos/88876166@N00/21581179719"
+   }
   },
   "영종도": {
    "why": "한밤중에 영종도 복합리조트 전시시설에서 불이 났대요.",
@@ -20170,26 +20119,116 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdEmsc-dAnGNAfFM63oPWB416XmVjraEyRb-pw7uXMH77MF4hXSSg_oPyrank"
   },
-  "한동훈": {
-   "why": "장동혁이 한동훈이 복당해도 다시 징계하겠다고 했대요.",
-   "topic": "한동훈 복당 재징계 논란",
+  "10월 1일": {
+   "why": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요.",
+   "topic": "2027년 국군의 날 임시공휴일",
    "tag": "",
    "by": "AI",
    "ev": "",
-   "sec": "정치",
+   "sec": "사회",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "political press conference"
+    "q": "south korea military parade"
    },
-   "img": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135303219.6.jpg",
-   "imgs": "동아일보",
-   "imgu": "https://www.donga.com/news/Politics/article/all/20270101/135304503/2",
-   "story": "국민의힘 장동혁 대표가 1일 무소속 한동훈 의원이 징계에 반발해 법적 절차를 밟는 것에 대해 강경 대응을 예고했어요. 장 대표는 한 의원이 복당해도 다시 징계하겠다는 방침을 밝혔어요. 이에 당내에서는 친한계를 중심으로 비판 목소리가 나오는 등 갈등이 심화되고 있어요.",
+   "img": "https://www.jejutwn.com/data/photos/20270153/art_17988599779934.jpg",
+   "imgs": "제주교통복지신문",
+   "imgu": "https://www.jejutwn.com/news/article.html?no=466379",
+   "story": "2027년 10월 1일 국군의 날이 임시공휴일로 지정될지 아직 미정이래요. 우주항공청이 발표한 2027년 월력요항에도 공휴일로 표시되지 않았어요. 정부의 추가 지정 여부는 확정되지 않았다고 해요.",
    "sd": "2027-01-02",
    "st": 0,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQOMeRyZcB_l0VoY7U2HqiFbsjYsPNHihbfIpZgOXV3UVkGxNO6qBig_2YfOiY"
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/8343/8163345120_1c9ce39e87_b.jpg",
+    "s": "https://api.openverse.org/v1/images/354ff260-66dd-4501-897f-303c41ec21da/thumb/?format=json",
+    "by": "USAG-Humphreys",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/31687107@N07/8163345120"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJbDNHoa36xDA76pWkSFMTwxJswSGkZ-EFoNHfuRkMUxRbxFsK_T6QataTw7w"
+  },
+  "정동원": {
+   "why": "해병대 상병으로 복무 중인 근황과 셀카를 공개했대요.",
+   "topic": "정동원 해병대 근황",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "marine corps uniform"
+   },
+   "img": "https://cdn.jnilbo.com/news/photo/202701/90000102597_644672_473.jpg",
+   "imgs": "전남일보|진일보",
+   "imgu": "https://www.jnilbo.com/news/articleView.html?idxno=90000102597",
+   "story": "가수 정동원이 해병대 상병으로 복무 중인 근황과 군복 셀카를 공개했어요. SNS를 통해 팬들에게 새해 인사를 전하며 건강하게 잘 지내고 있다고 밝혔어요. 전역까지는 단 7개월이 남았어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/6/66/Marine_Corps_Uniforms%2C_1912_%287156011611%29.jpg",
+    "s": "https://api.openverse.org/v1/images/1dd50f6d-e9a3-4896-9f70-67c7194c7718/thumb/?format=json",
+    "by": "USMC Archives from Quantico, USA",
+    "lic": "CC BY 2.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=42679962"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzHWrBtv-YeK0wIRT0ASBc-cwuF0pc3oF3luRJQrzW1j4r_GxD7PSwGqRGG_c"
+  },
+  "무역수지": {
+   "why": "수출 1조 달러를 기록하며 사상 첫 세계 4위가 전망됐대요.",
+   "topic": "역대급 수출 성적표와 경고등",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "export shipping container port"
+   },
+   "img": "https://thumb.jtbc.co.kr/photo/r600x0/news/cms/etc/2027/01/01/20270101191838024001.jpg",
+   "imgs": "JTBC",
+   "imgu": "https://news.jtbc.co.kr/article/NB12335882",
+   "story": "지난해 우리나라 수출액이 1조 달러를 넘어서며 사상 처음으로 세계 4위에 오를 전망이에요. 반도체 수출 호황에 힘입어 대중국 무역수지도 4년 만에 흑자로 전환됐대요. 역대 최대 실적을 기록한 가운데 앞으로의 경제 흐름에 관심이 쏠려요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/65535/6240347805_871f0a8af0_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6f830bbe-9b85-433f-8621-c761cbf76a56/thumb/?format=json",
+    "by": "Wolfgang.W. ",
+    "lic": "CC BY-ND 2.0",
+    "src": "https://www.flickr.com/photos/36288065@N04/6240347805"
+   },
+   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuwWhheP4tuwiVt3MQ2US_xfmPpcb80DEI0aOy112qej_HDyDRDoORniQiT5w"
+  },
+  "보험": {
+   "why": "새해부터 18세 청년의 첫 국민연금 보험료를 지원한대요.",
+   "topic": "청년 국민연금 보험료 지원",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "national pension insurance document"
+   },
+   "img": "https://www.korea.kr/newsWeb/resources/attaches/2026.12/31/b83860e5242f099c5a5045a4b28860f6.jpg",
+   "imgs": "대한민국 정책브리핑",
+   "imgu": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+   "story": "새해부터 18세 청년에게 생애 첫 국민연금 보험료 1개월분을 지원해요. 군 복무기간 전체도 국민연금 가입기간으로 추가 인정하기로 했어요. 최저임금과 국민연금 보험료율도 함께 인상돼요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzAmOr6dXdwAqrfZtgBfkIlEDbZYp24G1KJvDjA_NASWPfC1r03e652LJRWE4"
   }
  },
  "recent": [
@@ -20998,32 +21037,6 @@
    ]
   },
   {
-   "kw": "후보",
-   "news": [
-    {
-     "t": "’선거날 투표 취소’...전남광주체육회장 후보 3명 전원 등록무효",
-     "u": "https://www.yonhapnewstv.co.kr/news/AKR20261230153515ton",
-     "s": "연합뉴스TV",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzZ2OixzbIlzbUfLDuHAUfWPkTCYAjDrJvHrl1wSqh7BbS4-zFlA9WWjZGEfw"
-    },
-    {
-     "t": "전남광주통합체육회장 선거 2파전 재편…송진호 '등록무효'",
-     "u": "https://www.yna.co.kr/view/AKR20261229039600054",
-     "s": "연합뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTaHwmO-cB2R8IX98nCKCtAlkCeJtaDfCtLlTiSZeLuHw4RiqvPS-QvhdK8xVs"
-    },
-    {
-     "t": "전남광주체육회장 후보자 3명 전원 등록 무효…재선거 실시",
-     "u": "https://www.newspim.com/news/view/20261230000851",
-     "s": "뉴스핌",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQiCU2zYWFTbzVIeVLnnlySMbc5DLah-T_LIekky9e0RqOxucveni9JA1mTIg"
-    }
-   ],
-   "at": "2026-12-30 19:46",
-   "sec": "사회",
-   "sec2": []
-  },
-  {
    "kw": "정은경",
    "news": [
     {
@@ -21047,32 +21060,6 @@
    ],
    "at": "2026-12-30 20:01",
    "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "이정현 검사",
-   "news": [
-    {
-     "t": "이정현, 李공소취소에 “법-원칙 따라 국민 눈높이 맞게 판단”",
-     "u": "https://www.donga.com/news/Politics/article/all/20261230/135293868/2",
-     "s": "동아일보",
-     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLOrm00rKvxCGZ94UIF1q3SZxIXsiKlilSRd0nqeYhPFXZi22802m8-l9LAoY"
-    },
-    {
-     "t": "이정현 검찰총장 후보 “대통령 공소취소, 법과 원칙 따라 판단”",
-     "u": "https://www.kyeonggi.com/article/20261230580525",
-     "s": "경기일보",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRq4ohVqj9YtXOxib_c4lB04Hx4ka9tsNlsuxW_AOv61wZqgIyGCKkViYvAJIs"
-    },
-    {
-     "t": "[연합뉴스 이 시각 헤드라인] - 18:00",
-     "u": "https://stock.mk.co.kr/news/view/1225907",
-     "s": "매일경제 마켓",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBxL1ixUD7DnHCKVMF3IWEYJppNmlLS-A643omq_rQsAL41HYBp5MdwYIAN70"
-    }
-   ],
-   "at": "2026-12-30 19:46",
-   "sec": "정치",
    "sec2": []
   },
   {
@@ -21212,32 +21199,6 @@
    "sec2": [
     "사회"
    ]
-  },
-  {
-   "kw": "아이유",
-   "news": [
-    {
-     "t": "아이유, 컴백 전 ‘날벼락’... 타이틀곡 “욕설·저속한 표현” 방송 심의 ‘부적격’",
-     "u": "https://www.chosun.com/entertainments/music/2026/12/30/GUZWKNTCMNRWGOJTMYYDOZLDGQ/",
-     "s": "조선일보",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQL3ra9jkslj-oNQcLlKx5MpuK1MulsBFTwiG44pbdYG4EAgngPiBnhJTTCOgc"
-    },
-    {
-     "t": "아이유 신곡 ‘굿 걸 레시피’, KBS 방송 부적격 판정…“욕설·비속어 가사 포함”",
-     "u": "https://www.sedaily.com/article/20132589",
-     "s": "서울경제",
-     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWaGKaaymrd4eHBZEZ2ZmGOc_f4QUhPuWrM2n8AIOy-s9i4GbZjvUKq3QcBbk"
-    },
-    {
-     "t": "12곡 중 단 1곡이 걸렸다…아이유 신곡, KBS 방송 부적격 판정",
-     "u": "https://www.mk.co.kr/news/entertain/12246363",
-     "s": "매일경제",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlMnHOkg23kHFD7YZcd5A-W_j0uxo56K3Aiocw1IhelvW7M1vn4d03hXIk9OQ"
-    }
-   ],
-   "at": "2026-12-30 19:46",
-   "sec": "연예",
-   "sec2": []
   },
   {
    "kw": "이태석",
@@ -30206,7 +30167,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRYF1ONLUTXy6p74oFINii5HiAvWfWFdQvZtdd-WLRe8PtaBjjpS_mKvLA3SE"
     }
    ],
-   "at": "2027-01-02 19:46",
+   "at": "2027-01-02 20:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30232,7 +30193,7 @@
      "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkYWk-wyds-H_6CFwivMfLp5Svb5ZoXX3xB61xC9awpzIcEpdKziFZaO-Bn94"
     }
    ],
-   "at": "2027-01-02 19:46",
+   "at": "2027-01-02 20:01",
    "sec": "사회",
    "sec2": []
   },
@@ -30258,7 +30219,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQkrcCwLlNPZaPbtjWS7HkTUtUmGnE1iUx1ZrUVq_zkowu3PablMbEgGcEuljU"
     }
    ],
-   "at": "2027-01-02 19:46",
+   "at": "2027-01-02 20:01",
    "sec": "경제",
    "sec2": []
   },
@@ -30284,7 +30245,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRwz78dEPHbXrrsdvRlXnMu3kUGbjjFDJH6XLFdTcF5XrRnFu-Q7E4tykI-WZg"
     }
    ],
-   "at": "2027-01-02 19:46",
+   "at": "2027-01-02 20:01",
    "sec": "연예",
    "sec2": []
   },
@@ -30336,20 +30297,78 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqhGXHrihiCxAf7diBNOKeQdmn9Z2HaZS4Mfx7pS-btgHJX7AC6wq_7YjkImI"
     }
    ],
-   "at": "2027-01-02 19:46",
+   "at": "2027-01-02 20:01",
    "sec": "정치",
    "sec2": []
+  },
+  {
+   "kw": "보험",
+   "news": [
+    {
+     "t": "새해 18세 청년 첫 국민연금 보험료 지원…군 복무기간 가입 인정",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzAmOr6dXdwAqrfZtgBfkIlEDbZYp24G1KJvDjA_NASWPfC1r03e652LJRWE4"
+    },
+    {
+     "t": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+     "u": "https://www.khan.co.kr/article/202701011100001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP6pfpzQAn82l78_Fo1Gt5hsefFRlWqlG0eCoOmiXQT4minfwd-9KO9N3QoOg"
+    },
+    {
+     "t": "[영상] “연차 이틀 쓰고 9일 쉰다”…2027년 직장인이 알아야 할 변화들",
+     "u": "https://www.kyeonggi.com/article/20261231580163",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkf-MUQ82RMR7H6ntxWeNDIoTyjK8a-hplE2VAjFSKAYyMPDpJvygDDemHyqc"
+    }
+   ],
+   "at": "2027-01-02 20:01",
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
   }
  ],
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2027-01-02 19:46",
+ "updated": "2027-01-02 20:01",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "보험",
+   "traffic": "500+",
+   "news": [
+    {
+     "t": "새해 18세 청년 첫 국민연금 보험료 지원…군 복무기간 가입 인정",
+     "u": "https://www.korea.kr/news/policyNewsView.do?newsId=148979113",
+     "s": "대한민국 정책브리핑",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzAmOr6dXdwAqrfZtgBfkIlEDbZYp24G1KJvDjA_NASWPfC1r03e652LJRWE4"
+    },
+    {
+     "t": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+     "u": "https://www.khan.co.kr/article/202701011100001",
+     "s": "경향신문",
+     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP6pfpzQAn82l78_Fo1Gt5hsefFRlWqlG0eCoOmiXQT4minfwd-9KO9N3QoOg"
+    },
+    {
+     "t": "[영상] “연차 이틀 쓰고 9일 쉰다”…2027년 직장인이 알아야 할 변화들",
+     "u": "https://www.kyeonggi.com/article/20261231580163",
+     "s": "경기일보",
+     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkf-MUQ82RMR7H6ntxWeNDIoTyjK8a-hplE2VAjFSKAYyMPDpJvygDDemHyqc"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "생활"
+   ]
+  },
   {
    "kw": "한동훈",
    "traffic": "500+",
@@ -30373,8 +30392,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQqhGXHrihiCxAf7diBNOKeQdmn9Z2HaZS4Mfx7pS-btgHJX7AC6wq_7YjkImI"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -30479,14 +30498,14 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRYF1ONLUTXy6p74oFINii5HiAvWfWFdQvZtdd-WLRe8PtaBjjpS_mKvLA3SE"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
   {
    "kw": "주식",
-   "traffic": "10000+",
+   "traffic": "",
    "news": [
     {
      "t": "“버핏이 살아있다면, 지금 AI 주식에 ‘신중하라’ 했을 것”",
@@ -30507,8 +30526,8 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqZcVYg5Tgjf6KZIIGqiKEyV2-4-ZwWKC_vAaExi-ZG8EsNlFxlIXz1PrZSUk"
     }
    ],
-   "mark": "same",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "경제",
    "sec2": [
     "IT"
@@ -30538,7 +30557,7 @@
     }
    ],
    "mark": "down",
-   "d": -3,
+   "d": -1,
    "sec": "사회",
    "sec2": []
   },
@@ -30594,36 +30613,8 @@
     }
    ],
    "mark": "down",
-   "d": -2,
-   "sec": "사회",
-   "sec2": []
-  },
-  {
-   "kw": "입양",
-   "traffic": "",
-   "news": [
-    {
-     "t": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
-     "u": "https://www.vegannews.co.kr/news/article.html?no=435728",
-     "s": "비건뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYlqS8pBbjFiwuqi4MClF8yEM31Q8m_ZB0VQ_OK9MsEu5tvf6VyZWIlVxYNZQ"
-    },
-    {
-     "t": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
-     "u": "https://www.vegannews.co.kr/news/article.html?no=432335",
-     "s": "비건뉴스",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC6AZofnI0F7Y2MiSlGvr5F7AyZIGD9FAS58SpO5AwJ9LKPljdD9ZGNty-2M4"
-    },
-    {
-     "t": "“누구와 자주 비빌까?” 다묘 가정 고양이 관계 기록법",
-     "u": "https://www.vegannews.co.kr/news/article.html?no=432438",
-     "s": "비건뉴스",
-     "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtpoOvcnv2eTqoqq-aLdoMoauslbz1XcxxeR5gq1_DGgw4F98gzXDJsoYuecQ"
-    }
-   ],
-   "mark": "down",
    "d": 0,
-   "sec": "연예"
+   "sec": "사회"
   }
  ]
 }
