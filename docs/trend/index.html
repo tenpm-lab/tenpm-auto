@@ -512,6 +512,7 @@ body.sf .pane[data-p=sf][hidden]{display:none}
 .sv .hd .r1 .pill{margin:0;flex:none;font-size:11.5px;padding:2px 9px}
 .sv .hd .r1 .bait{margin:0;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 .sv .nsub{margin:2px 0 0!important;font-size:13px!important;line-height:1.3}
+.sv .hd .one1{margin:5px 0 0;font-size:14px;font-weight:600;line-height:1.4;color:#E4E3EE;word-break:keep-all;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .sv .tap{background:linear-gradient(180deg,transparent 0,transparent 55%,rgba(0,0,0,.88) 100%)}
 .sv .vt{font-size:13.5px;font-weight:700;opacity:1;text-shadow:0 1px 4px rgba(0,0,0,.9)}
 .sv .rb button{font-size:12.5px}.sv .rb button span{background:rgba(12,11,22,.62)}
@@ -559,7 +560,7 @@ img.logo,body.sf img.logo{background:none;border-radius:0;object-fit:contain;wid
 
   <label class="search">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1B1A33" stroke-width="2.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="모르는 말 쳐보세요. 밤티, 두쫀쿠, 모깅…" autocomplete="off" aria-label="트렌드 검색">
+    <input id="q" type="search" placeholder="모르는 말·실검 검색. 밤티, 두쫀쿠…" autocomplete="off" aria-label="트렌드 검색">
   </label>
 
   <i id="mtop" aria-hidden="true"></i><nav class="mtab" id="mtab" role="tablist" aria-label="메뉴"><button role="tab" data-t="sf" aria-selected="true"><span class="tl">최신</span></button><button role="tab" data-t="live" aria-selected="false"><span class="tl">실검</span></button><button role="tab" data-t="rank" aria-selected="false"><span class="tl">랭킹</span></button><button role="tab" data-t="quiz" aria-selected="false"><span class="tl">퀴즈</span></button><button role="tab" data-t="year" aria-selected="false"><span class="tl">결산</span></button></nav>
@@ -617,12 +618,12 @@ img.logo,body.sf img.logo{background:none;border-radius:0;object-fit:contain;wid
       <a href="#t=live" onclick="goTab('live');scrollTo(0,0);return false">지금 실검</a>
       <a href="log/">실검 기록장</a>
       <a href="year/">올해의 키워드</a>
-      <a href="#t=rank" onclick="goTab('rank');scrollTo(0,0);return false">랭킹</a>
+      <a href="#t=rank" onclick="LISTV=true;goTab('rank');scrollTo(0,0);return false">랭킹</a>
       <a href="#" onclick="document.getElementById('fab').click();return false">제보·의견</a>
       <a href="#" onclick="ideaForm('제휴');return false">광고·제휴 문의</a>
       <a href="privacy/">개인정보 처리방침</a>
     </nav>
-    <p class="ft-sm">© 2026 뚜둥 · 만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></p>
+    <p class="ft-sm">© 뚜둥 · 만든 사람 <a href="https://www.threads.com/@tenpm.lab" target="_blank" rel="noopener">@tenpm.lab</a></p>
   </footer>
 </div>
 
@@ -776,15 +777,27 @@ function hit(it){
 }
 function rowHTML(it,rk){return `<li class="${esc(eff(it))}${rk?" rk":""}" tabindex="0" data-id="${esc(it.id)}">${rk?`<span class="rkn${rk<=3?" t":""}">${rk}</span>`:`<span class="dot ${esc(eff(it))}" title="${ST[eff(it)]}"></span>`}<span class="nm"><span>${esc(it.name)}</span>${it.live?(it.back?'<i class="nw lvt">다시 뜸</i>':'<i class="nw lvt">실검 등장</i>'):(it.fresh&&(it.first||it.added||"")>=MONTH?'<i class="nw fr">막 뜬 말</i>':((it.seen||"")>=WEEK?'<i class="nw">NEW</i>':""))}</span><span class="ct">${esc(LBL(it))}</span><span class="one">${esc(it.one)}</span></li>`}
 const MORE={};let MISST=0;
+/* 1/2 검색창이 실검 검색어를 못 찾던 것('호미곶' → "아직 없어요") → 지금 순위·오늘·최근 실검도 같이 찾음 */
+function liveHits(){if(!kw||!LIVE||!LIVE.items)return [];const nz=s=>(s||"").toLowerCase().replace(/\s+/g,"");
+  const T=kw.toLowerCase().split(/\s+/).filter(Boolean),seen=new Set(),out=[];
+  const add=(d,i)=>{const w=W(d.kw),k=nz(d.kw),t=nz(w.topic);if(seen.has(k)||(t&&seen.has("t:"+t)))return;if(w.by!=="AI"&&(w.ai||0)>=1)return;
+    const hay=nz([d.kw,w.topic,w.why].join(" "));if(!T.every(x=>hay.includes(x)))return;seen.add(k);if(t)seen.add("t:"+t);out.push({d,i,w})};
+  LIVE.items.forEach((x,i)=>add(x,i));((LIVE.date===TODAY&&LIVE.day)||[]).concat(LIVE.recent||[]).forEach(d=>add(d,-1));
+  return out.slice(0,8)}
+function liveOpen(h){const d=h.d;if(h.i>=0)openLive(h.i);else openLive(-1,{kw:d.kw,news:d.news||[],traffic:"",best:d.best||"-",first:d.first||(d.at||"").slice(11),sec:d.sec})}
 function rows(){
   const L=D.filter(hit).sort((a,b)=>ORD[eff(a)]-ORD[eff(b)]);
   
+  const LH=liveHits();
+  const lh=LH.length?`<li class="grp"><b>실검에서</b><small>${LH.length}</small><em>누르면 왜 떴는지 보여요</em></li>`+LH.map((h,n)=>`<li tabindex="0" data-lv="${n}"><span class="dot hot"></span><span class="nm"><span>${esc(h.w.topic||h.d.kw)}</span></span><span class="ct">실검</span><span class="one">${esc(h.w.why||"")}</span></li>`).join(""):"";
+  const bindLH=()=>$("#rows").querySelectorAll("li[data-lv]").forEach(li=>{const go=()=>liveOpen(LH[+li.dataset.lv]);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
+  if(!L.length&&LH.length){$("#rows").innerHTML=lh;if($("#dvid"))$("#dvid").hidden=true;clearTimeout(MISST);bindLH();return}
   if(!L.length){$("#rows").innerHTML=`<li class="miss"><span class="mi" aria-hidden="true">🔎</span><b>'${esc(kw)}'은 아직 없어요</b><p>알려주시면 출처 찾아서 정리해 둘게요.<br>보통 다음 날 밤에 올라가요.</p><button id="missTip">📮 '${esc(kw)}' 제보하기</button></li>`;
     if($("#dvid"))$("#dvid").hidden=true;$("#missTip").onclick=()=>{const q=kw;tipForm();setTimeout(()=>{const t=$("#tw");if(t)t.value=q},0)};
     /* 12/12 사장님 "잠봉뵈르 토스트 이런건 검색이 안되네" → 못 찾은 검색어를 GoatCounter 이벤트로 세서 다음 업데이트 때 채움 */
     clearTimeout(MISST);const q=kw;MISST=setTimeout(()=>{try{if(q===kw&&q.length>=2&&q.length<=20&&window.goatcounter&&goatcounter.count)goatcounter.count({path:"search-miss/"+q,title:q,event:true})}catch(e){}},2500);return}
   let h="";
-  if(kw){h=L.map(it=>rowHTML(it)).join("")}
+  if(kw){h=lh+(lh?`<li class="grp"><b>요즘 말</b><small>${L.length}</small></li>`:"")+L.map(it=>rowHTML(it)).join("")}
   else if(MODE==="new"){
     // 12/10 사장님 "TOP 10 아래에서 더보기로 10개씩" — 대세 순서 그대로 쭉, 지난 유행은 맨 뒤로
     const sc=i=>(i.live&&!i.back?1000:0)+({hot:300,rising:100,steady:50,fading:-1000}[eff(i)]||0)+Math.min((i.src||[]).length,3)*40+((i.seen||"")>=WEEK?60:0);
@@ -816,7 +829,7 @@ function rows(){
       if(G.length>lim)h+=`<li style="display:block;border:0;padding:0;cursor:default"><button class="more" data-st="${st}">${ST[st]} ${G.length-lim}개 더 보기</button></li>`;
     }
   }
-  $("#rows").innerHTML=h;drawDVid();
+  $("#rows").innerHTML=h;drawDVid();bindLH();
   $("#rows").querySelectorAll("li[data-id]").forEach(li=>{const go=()=>openItem(li.dataset.id);li.onclick=go;li.onkeydown=e=>{if(e.key==="Enter")go()}});
   $("#rows").querySelectorAll(".more").forEach(b=>b.onclick=()=>{if(b.dataset.mk){MORE[b.dataset.mk]=(MORE[b.dataset.mk]||10)+10}else OPEN[b.dataset.st]=1;rows()});
   $("#rows").querySelectorAll(".fh").forEach(b=>b.onclick=()=>{OPEN[b.dataset.k]=!OPEN[b.dataset.k];rows()});
@@ -1419,7 +1432,7 @@ function sfCard(x,i){const it=x.it,v=x.v[0];if(!v)return sfCardTx(x,i);const tal
   return `<section class="sc" data-i="${i}"><div class="sv${tall?" tall":""}" id="sv${i}">
   <img class="po" src="${YIMG(v.v)}" alt="" loading="lazy"><img class="pv" src="${YIMG(v.v)}" alt="" loading="lazy">
   <div class="tap" onclick="sfTap(${i})"></div><div class="mu${SND?" off":""}" id="mu${i}">🔇 한 번 누르면 소리 나요</div>
-  <div class="hd"><div class="r1">${pill}<p class="bait">${esc(bait(it))}</p></div>${sfTitle(it.name)}</div>
+  <div class="hd"><div class="r1">${pill}<p class="bait">${esc(bait(it))}</p></div>${sfTitle(it.name)}<p class="one1">${esc(it.one)}</p></div>
   <div class="rb"><button class="fd" onclick="goFind()" aria-label="모르는 말 검색"><span>${IC.find}</span>검색</button><button onclick="sfSound();SNDOFF=!SND" aria-label="소리"><span class="snd">${SND?IC.on:IC.off}</span>소리</button><button class="kk kkr" onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button><button onclick="sfReport(${i})" aria-label="영상이 안 맞아요"><span>${IC.no}</span>안 맞음</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button><p class="vt" id="vt${i}">▶ <a href="https://www.youtube.com/watch?v=${encodeURIComponent(v.v)}" target="_blank" rel="noopener">${esc(v.ch)}</a> · ${esc(v.t)}</p></div>
   ${sfPanel(it,i)}
@@ -1431,7 +1444,7 @@ function sfPanel(it,i){return `<div class="pn"><button class="cls" onclick="sfMe
 function sfCardTx(x,i){const it=x.it;
   return `<section class="sc" data-i="${i}"><div class="sv tx" id="sv${i}"><div class="txb">${x.rk?"#"+x.rk:"?"}</div>
   <div class="tap" onclick="sfMean(${i},1)"></div>
-  <div class="hd">${x.rk?`<span class="pill">🏆 ${x.rk}위</span>`:""}${sfTitle(it.name)}<p class="bait">${esc(bait(it))}</p></div>
+  <div class="hd">${x.rk?`<span class="pill">🏆 ${x.rk}위</span>`:""}${sfTitle(it.name)}<p class="one1">${esc(it.one)}</p><p class="bait">${esc(bait(it))}</p></div>
   <p class="txn">🎬 영상은 곧 붙어요 · 뜻부터 볼래요?</p>
   <div class="rb"><button class="kk kkr" onclick="shareItem('${esc(it.id)}')" aria-label="공유"><span>${IC.share}</span>공유</button></div>
   <div class="bt"><button class="mean" onclick="sfMean(${i},1)">이게 뭔 뜻? ▼</button></div>
@@ -1568,7 +1581,8 @@ function goTab(t,keep){document.querySelectorAll("#mtab button").forEach(b=>b.se
   if(!keep)history.replaceState(null,"",t==="sf"?location.pathname+location.search:"#t="+t);
   /* 12/10 사장님 "신조어 맨위가 열리는게 아니라 스크롤 내린부분부터 보이넹" → 탭(위에 붙는 막대)은 offsetTop 이 같이 움직여서, 막대 바로 위 표시로 계산 */
   if(!keep){const y=$("#mtop").getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo({top:y,behavior:"instant"})}}
-document.querySelectorAll("#mtab button").forEach(b=>b.onclick=()=>goTab(b.dataset.t));
+/* 1/2 랭킹 탭은 1~10위가 한눈에 보이는 목록부터(영상은 '쇼츠로 보기'), 다른 탭으로 가면 검색어 지움 */
+document.querySelectorAll("#mtab button").forEach(b=>b.onclick=()=>{const q=$("#q");if(q&&q.value){q.value="";kw="";rows()}LISTV=b.dataset.t==="rank";goTab(b.dataset.t)});
 $("#q").addEventListener("input",e=>{kw=e.target.value.trim();if(kw){LISTV=true;goTab(SET,1)}rows()});
 $("#toSf").onclick=()=>{LISTV=false;const q=$("#q");if(q&&q.value){q.value="";kw="";rows()}goTab(SET)};
 
@@ -1595,7 +1609,7 @@ Promise.all([
     <div class="acts" style="justify-content:center"><button class="b1" id="go">도전하기</button><button class="b2" onclick="closeS()">구경만 할게요</button></div></div>`);
     $("#go").onclick=()=>quiz(cm[1],ch)},300);
   else if(sp.has("d"))setTimeout(dailyQuiz,300);else if(sp.has("q"))setTimeout(quiz,300);
-  const h=decodeURIComponent(LOADHASH.slice(1));if(h.startsWith("t="))goTab(h.slice(2),1);else if(h)openItem(h);
+  const h=decodeURIComponent(LOADHASH.slice(1));if(h.startsWith("t=")){if(h.slice(2)==="rank")LISTV=true;goTab(h.slice(2),1)}else if(h)openItem(h);
 }).catch(()=>{$("#rows").innerHTML='<li class="empty" style="display:block">불러오지 못했어요. 새로고침해 주세요.</li>'});
 </script>
 <script>/* 문장마다 줄바꿈 (12/10 사장님 "문장별로 끊어져 보이면") */(function(){var S="p,.txt,.one,.o,small,dd,.why",R=/(?<=[가-힣A-Za-z0-9)\]'"’”][.?!])\s+(?=\S)/;function f(r){if(!r||r.nodeType!==1)return;var L=[].slice.call(r.querySelectorAll(S));if(r.matches(S))L.unshift(r);L.forEach(function(el){if(el.closest("button,label,h1,h2,h3,.nobr"))return;[].slice.call(el.childNodes).forEach(function(n){if(n.nodeType!==3||!R.test(n.data))return;var fr=document.createDocumentFragment();n.data.split(R).forEach(function(t,i){if(i)fr.appendChild(document.createElement("br"));fr.appendChild(document.createTextNode(t))});n.replaceWith(fr)})})}function go(){f(document.body);new MutationObserver(function(m){var ae=document.activeElement;if(ae&&/^(INPUT|TEXTAREA)$/.test(ae.tagName))return;m.forEach(function(x){x.addedNodes.forEach(f)})}).observe(document.body,{childList:true,subtree:true})}document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()})();</script>

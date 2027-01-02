@@ -111,7 +111,7 @@ def lines(t):
     import re as _re
     return "".join(f"<p>{e(x)}</p>" for x in _re.split(r"(?<=[.!?])\s+", t or "") if x.strip())
 
-CSS = """figure.card{margin:18px 0 6px}figure.card img{width:100%;height:auto;border-radius:14px;display:block;border:1px solid #E4E2EE}figure.card figcaption{font-size:12px;color:#8A8AA3;margin-top:6px;text-align:center}
+CSS = """figure.card{margin:18px 0 6px}figure.card img{width:100%;max-width:300px;margin:0 auto;height:auto;border-radius:14px;display:block;border:1px solid #E4E2EE}figure.card figcaption{font-size:12px;color:#8A8AA3;margin-top:6px;text-align:center}
 :root{--ink:#1B1A33;--paper:#F5F4FA;--ddeum:#FF3D6E;--hl:#FFE45C;--mute:#8A8AA3;--line:#E4E2EE;--display:"Black Han Sans","SUIT",sans-serif;--body:"SUIT",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 *{box-sizing:border-box}html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}:focus-visible{outline:3px solid var(--ddeum);outline-offset:2px;border-radius:6px}
@@ -177,6 +177,17 @@ ICON = "/favicon.ico?v=2"   # 12/13 data: 아이콘은 구글 검색 결과에 �
 
 
 UNIT = re.compile(r"(\d+)\s*(일|개|번|명|살|년|월|시간|분|초|가지|위|등|호|차|대|권|장|층|평|원|만원)(?=\s|$)")
+
+
+def others(name, alt):
+    """화면에 보일 다른 이름: 이름에 이미 들어 있거나 띄어쓰기·가운뎃점만 다른 것은 뺌(같은 말이 반복돼 보임)"""
+    norm = lambda s: re.sub(r"[\s·]", "", s)
+    out, seen = [], {norm(name)}
+    for a in alt:
+        if norm(a) not in seen and norm(a) not in norm(name):
+            seen.add(norm(a))
+            out.append(a)
+    return out
 
 
 def variants(it):
@@ -246,7 +257,7 @@ def page(it, related, has_og):
 <div class="meta">{e(lbl(it))} · {ST.get(eff(it), '')} · {e(it.get('since'))}</div>{'<p style="margin:6px 0 0;font-size:13px;color:#2F7A55">🌱 막 뜬 말이에요. 아직 소개한 곳이 많지 않아요.</p>' if it.get('fresh') and (it.get('first') or it.get('added') or '') >= (datetime.now() - timedelta(days=30)).strftime('%Y-%m-%d') else ''}
 <h1><span>{e(it['name'])}</span></h1>
 {ety}<p class="lede">{e(it['one'])}</p>
-{('<p class="aka">이렇게도 불러요 · ' + ' · '.join(e(a) for a in alt) + '</p>') if alt else ''}
+{('<p class="aka">이렇게도 불러요 · ' + e(', '.join(others(k, alt))) + '</p>') if others(k, alt) else ''}
 {ex}
 <div class="why3"><b>왜 떴냐면</b>{('<p>' + e(it['why']) + '</p>') if it.get('why') else lines(it['body'])}</div>
 {('<details class="wmore" open><summary>좀 더 자세히</summary><div class="mb">' + lines(it['body']) + '</div></details>') if it.get('why') else ''}
