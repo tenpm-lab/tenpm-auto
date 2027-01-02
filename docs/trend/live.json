@@ -1131,7 +1131,7 @@
   {
    "kw": "전기 자동차",
    "first": "09:31",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1159,7 +1159,7 @@
   {
    "kw": "사기",
    "first": "09:31",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
@@ -1187,7 +1187,7 @@
   {
    "kw": "광주시",
    "first": "09:31",
-   "last": "10:16",
+   "last": "10:31",
    "best": 3,
    "news": [
     {
@@ -1215,7 +1215,7 @@
   {
    "kw": "비발디 파크",
    "first": "09:46",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1245,7 +1245,7 @@
   {
    "kw": "우주소녀",
    "first": "09:46",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
@@ -1273,7 +1273,7 @@
   {
    "kw": "드레스",
    "first": "09:46",
-   "last": "10:16",
+   "last": "10:31",
    "best": 3,
    "news": [
     {
@@ -1331,7 +1331,7 @@
   {
    "kw": "구해줘! 홈즈",
    "first": "10:06",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1361,13 +1361,13 @@
   {
    "kw": "농협은행",
    "first": "10:06",
-   "last": "10:16",
+   "last": "10:31",
    "best": 2,
    "news": [
     {
      "t": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
-     "u": "https://stock.mk.co.kr/news/view/1226311",
-     "s": "매일경제 마켓",
+     "u": "https://www.mk.co.kr/news/society/12246939",
+     "s": "매일경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRandRgynzZ3Oo7Zh3AfgfOnfJwp99t6pBgGofsDMDgOppQWe5GQkiqtbfNW3g"
     },
     {
@@ -1389,7 +1389,7 @@
   {
    "kw": "동아일보",
    "first": "10:16",
-   "last": "10:16",
+   "last": "10:31",
    "best": 1,
    "news": [
     {
@@ -1413,38 +1413,39 @@
    ],
    "sec": "정치",
    "sec2": []
+  },
+  {
+   "kw": "한국항공우주산업",
+   "first": "10:31",
+   "last": "10:31",
+   "best": 1,
+   "news": [
+    {
+     "t": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+     "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+    },
+    {
+     "t": "국방장관, KF-21 타고 새해 대비태세 점검…\"도발 단호히 응징\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20270102093744Hch",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8kdMcBNwfw909HPDdGzioS6deAIV4f2JNIDunverJOlbfppsbp5RiJYJNEYg"
+    },
+    {
+     "t": "KAI, KF-21 8대 인도 약속 지켰다…개발비도 1.2조 절감",
+     "u": "https://zdnet.co.kr/view/?no=20270101130548",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9AeSXpmlebQIEh5d06Hhy1gQmwse4ACsBFfETRuWKPxib9pjDlBJMPX0a4Ro"
+    }
+   ],
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "why": {
-  "서민금융진흥원": {
-   "why": "서민금융진흥원이 사회공헌과 금융권 지원사업을 한눈에 볼 수 있는 통합 안내 서비스를 개시했대요.",
-   "topic": "서민금융진흥원 통합 서비스 개시",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bank service counter"
-   },
-   "img": "https://img0.yna.co.kr/photo/cms/2022/10/06/52/PCM20221006000052990_P4.jpg",
-   "imgs": "연합뉴스",
-   "imgu": "https://www.yna.co.kr/view/AKR20261228050800002",
-   "story": "서민금융진흥원이 금융권 사회공헌사업 정보를 한눈에 볼 수 있는 통합 안내 서비스를 개시했대요. 생계부터 창업까지 135개의 지원사업을 쉽게 확인할 수 있어요. 경제적 어려움을 겪는 국민의 접근성이 높아질 것으로 보여요.",
-   "sd": "2026-12-28",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/5/5c/HK_WTSD_Wong_Tai_Sin_District_%E7%89%9B%E6%B1%A0%E7%81%A3_Ngau_Chi_Wan_%E5%BD%A9%E8%99%B9%E7%AB%99_MTR_Choi_Hung_Station_concourse_shop_Hang_Seng_Bank_service_counters_August_2022_Px3.jpg",
-    "s": "https://api.openverse.org/v1/images/99633a71-4774-42cb-9b32-2f730e92e8da/thumb/?format=json",
-    "by": "TMMSUMERA LVINGO",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=121684074"
-   },
-   "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5UUv5mwZHJXCdBWg0e9q0UqepSBwstfpRrmiLfr4TmKAh3PQPQLN3UC7GK24"
-  },
   "조진웅": {
    "why": "소년범 논란이 불거진 배우 조진웅이 오늘 연예계에서 진짜 은퇴를 한대요.",
    "topic": "조진웅 연예계 은퇴",
@@ -18780,6 +18781,95 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5W6xgB-ww4K6BA2o4WJUQPp-EVTrmJS1xF_Gso-B35lZSIFxt88pWTgXRpGY"
   },
+  "야구선수": {
+   "why": "도미니카공화국과 베네수엘라에서 야구 선수들이 교통사고로 사망했대요.",
+   "topic": "야구선수 잇따른 사망",
+   "tag": "스포츠",
+   "by": "AI",
+   "ev": "",
+   "sec": "스포츠",
+   "sec2": [
+    "사회"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "traffic accident street"
+   },
+   "img": "https://biz.chosun.com/resizer/v2/HAZWGZBZG4ZDOYRYHAYTIMDGGM.jpg?auth=0f35281f1ccbfe79781cdb580e95dd9001635dd2b0cf4039dffb70320ef3ee6f&width=572&height=300&smart=true",
+   "imgs": "Chosunbiz",
+   "imgu": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/",
+   "story": "도미니카공화국과 베네수엘라에서 야구 선수들이 교통사고로 사망했어요. 마이애미 유망주 투수 페드로 몬테로는 오토바이 사고로 향년 19세에 세상을 떠났고, 같은 날 베네수엘라 출신 전 유망주 투수도 교통사고로 사망했어요. 하루 동안 야구계에 비보가 2건이나 전해져 충격을 주고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/53/144775508_1d6523cd96_b.jpg",
+    "s": "https://api.openverse.org/v1/images/3ae2f7a8-e7c7-41f6-8bbd-58d201d205fb/thumb/?format=json",
+    "by": "ojbyrne",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/96083563@N00/144775508"
+   },
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo6Ey1iXo9XjwPymC_yZiKFdOTyIcsLHn_BVndJOP7rswQgWSpgBMLELs2nks"
+  },
+  "동아일보": {
+   "why": "동아일보 기사에서 이재명 대통령의 11년 전 돌멩이 글을 조명했대요.",
+   "topic": "이재명 11년 전 돌멩이 글",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "정치",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "newspaper editorial office"
+   },
+   "img": "https://img.khan.co.kr/weekly/2027/01/01/news-p.v1.20261231.b5054c09c8274f4b921c28cdeceae1a1_P1.jpeg",
+   "imgs": "주간경향",
+   "imgu": "https://weekly.khan.co.kr/article/202701011351001",
+   "story": "동아일보 기사에서 이재명 대통령이 11년 전에 쓴 '돌멩이' 글을 조명했어요. 정치적 위기 돌파를 위해 지지층의 행동을 촉구한 내용이에요. 과거와 달리 강력한 집단 행동이 나타나지 않아 전략적 실패 가능성이 제기되고 있어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/7926/46473317242_60f423f5b6_b.jpg",
+    "s": "https://api.openverse.org/v1/images/6e107320-28c9-4bfc-98ba-f2d4233ea349/thumb/?format=json",
+    "by": "WrS.tm.pl",
+    "lic": "CC0 1.0",
+    "src": "https://www.flickr.com/photos/161233402@N07/46473317242"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKdqdxsWstEpZEdcP4iRrRSoLCZkv_Gi8fx8VoMS6f0r3sILgmJyxYPepvBtw"
+  },
+  "농협은행": {
+   "why": "동료 599명이 한날한시 짐을 싸며 희망퇴직이 35% 늘었대요.",
+   "topic": "NH농협은행 희망퇴직 급증",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "bank office building"
+   },
+   "img": "https://wimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.11f896a260eb447a97a1094c842543c9_P1.jpg",
+   "imgs": "매일경제 마켓",
+   "imgu": "https://stock.mk.co.kr/news/view/1226311",
+   "story": "NH농협은행에서 599명이 명예퇴직으로 한날한시 짐을 쌌어요. 명예퇴직 조건이 확대되면서 전년 대비 희망퇴직이 35% 늘어났어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/BHF_Bank_office_building_Georgstrasse_Hannover_Germany.jpg",
+    "s": "https://api.openverse.org/v1/images/d8bfb677-a420-4707-a845-9139eb35daa4/thumb/?format=json",
+    "by": "Christian A. Schröder (ChristianSchd)",
+    "lic": "CC BY-SA 4.0",
+    "src": "https://commons.wikimedia.org/w/index.php?curid=37027871"
+   },
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRandRgynzZ3Oo7Zh3AfgfOnfJwp99t6pBgGofsDMDgOppQWe5GQkiqtbfNW3g"
+  },
   "비발디 파크": {
    "why": "소노인터내셔널에서 개그맨 이수지가 동장군으로 출연한 비발디파크 겨울 브랜드 영상을 공개했대요.",
    "topic": "비발디파크 이수지 영상",
@@ -18811,116 +18901,27 @@
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_6fvlJNagCHacjPehrIEp_bsRDM7mrZPj_mshnW7VBoEUbotjkqAZyIJu6TM"
   },
-  "드레스": {
-   "why": "연말 시상식에서 입은 드레스를 두고 누리꾼들의 호불호가 갈렸대요.",
-   "topic": "서현진 시상식 드레스 호불호",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "연예",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "award ceremony dress"
-   },
-   "img": "https://cdn.newsbuzz.co.kr/news/thumbnail/202612/28400_31890_598_v150.jpg",
-   "imgs": "뉴스버즈",
-   "imgu": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=28400",
-   "story": "배우 서현진이 연말 시상식에서 선택한 스타일링이 온라인에서 엇갈린 반응을 낳고 있어요. 플로럴 자수가 들어간 화이트 레이스 롱 드레스를 두고 호불호가 갈렸대요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/83/210278173_a360955ff3_b.jpg",
-    "s": "https://api.openverse.org/v1/images/2ea8c7bd-ef55-4f6f-b18d-e9586321961c/thumb/?format=json",
-    "by": "Alan Light",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/42274165@N00/210278173"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQle5ulL6bzUGGxBLrRnDXoVqvClFLNgXWIZIDISah1PpO0fQ6yl65amKafpXw"
-  },
-  "동아일보": {
-   "why": "동아일보 기사에서 이재명 대통령의 11년 전 돌멩이 글을 조명했대요.",
-   "topic": "이재명 11년 전 돌멩이 글",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "정치",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "newspaper editorial office"
-   },
-   "img": "https://img.khan.co.kr/weekly/2027/01/01/news-p.v1.20261231.b5054c09c8274f4b921c28cdeceae1a1_P1.jpeg",
-   "imgs": "주간경향",
-   "imgu": "https://weekly.khan.co.kr/article/202701011351001",
-   "story": "동아일보 기사에서 이재명 대통령이 11년 전에 쓴 '돌멩이' 글을 조명했어요. 정치적 위기 돌파를 위해 지지층의 행동을 촉구한 내용이에요. 과거와 달리 강력한 집단 행동이 나타나지 않아 전략적 실패 가능성이 제기되고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/7926/46473317242_60f423f5b6_b.jpg",
-    "s": "https://api.openverse.org/v1/images/6e107320-28c9-4bfc-98ba-f2d4233ea349/thumb/?format=json",
-    "by": "WrS.tm.pl",
-    "lic": "CC0 1.0",
-    "src": "https://www.flickr.com/photos/161233402@N07/46473317242"
-   },
-   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSKdqdxsWstEpZEdcP4iRrRSoLCZkv_Gi8fx8VoMS6f0r3sILgmJyxYPepvBtw"
-  },
-  "구해줘! 홈즈": {
-   "why": "예능에 나왔던 집주인이 52억대 전세사기로 고소당했대요.",
-   "topic": "홈즈 출연 임대인 전세사기 의혹",
+  "사기": {
+   "why": "온라인 사기 혐의를 받는 북한 국적 20대 남성이 캄보디아에서 구속됐대요.",
+   "topic": "북한 남성 1조원대 세탁",
    "tag": "",
    "by": "AI",
    "ev": "",
    "sec": "사회",
-   "sec2": [
-    "연예"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "courtroom trial fraud"
-   },
-   "img": "https://cdn.weekly.chosun.com/news/photo/202612/61234_91405_543.png",
-   "imgs": "주간조선",
-   "imgu": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
-   "story": "예능 프로그램 '구해줘! 홈즈'에 나왔던 공인중개사이자 임대인이 52억 원대 전세사기 의혹으로 집단 고소를 당했어요. 피해자의 90%는 사회초년생과 청년층인 것으로 알려졌어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNZZWaEeeiiT9kAF0J62Iuc-ZO9cH1pgrD9eMRDncc-j9Z-Oai6QwAwZPw9x0"
-  },
-  "농협은행": {
-   "why": "동료 599명이 한날한시 짐을 싸며 희망퇴직이 35% 늘었대요.",
-   "topic": "NH농협은행 희망퇴직 급증",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "경제",
    "sec2": [],
    "iqt": 1,
    "iq": {
     "t": "thing",
-    "q": "bank office building"
+    "q": "bitcoin cryptocurrency arrest"
    },
-   "img": "https://wimg.mk.co.kr/news/cms/202612/31/news-p.v1.20261231.11f896a260eb447a97a1094c842543c9_P1.jpg",
-   "imgs": "매일경제 마켓",
-   "imgu": "https://stock.mk.co.kr/news/view/1226311",
-   "story": "NH농협은행에서 599명이 명예퇴직으로 한날한시 짐을 쌌어요. 명예퇴직 조건이 확대되면서 전년 대비 희망퇴직이 35% 늘어났어요.",
+   "img": "https://wimg.munhwa.com/news/cms/2027/01/02/news-p.v1.20270102.1cc407d283044b79b0a3cadae3ce2051_R.jpg",
+   "imgs": "문화일보",
+   "imgu": "https://www.munhwa.com/article/11642743",
+   "story": "온라인 사기 혐의를 받는 북한 국적 25세 남성 동강력이 캄보디아에서 구속됐대요. 피의자는 미국과 캐나다 국민을 대상으로 사기를 벌인 혐의를 받고 있어요. 1조 6천억 원 자금세탁 혐의도 함께 받고 있어요.",
    "sd": "2027-01-02",
    "st": 0,
    "ft": 1,
-   "fi": {
-    "u": "https://upload.wikimedia.org/wikipedia/commons/3/30/BHF_Bank_office_building_Georgstrasse_Hannover_Germany.jpg",
-    "s": "https://api.openverse.org/v1/images/d8bfb677-a420-4707-a845-9139eb35daa4/thumb/?format=json",
-    "by": "Christian A. Schröder (ChristianSchd)",
-    "lic": "CC BY-SA 4.0",
-    "src": "https://commons.wikimedia.org/w/index.php?curid=37027871"
-   },
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRandRgynzZ3Oo7Zh3AfgfOnfJwp99t6pBgGofsDMDgOppQWe5GQkiqtbfNW3g"
+   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJHwsBmBiEX9H_A7Qj6DjDSPfDBwOYsdXt63pDctRAhhvNnXDlnMaA76f_XYo"
   },
   "우주소녀": {
    "why": "발매 후 7년이 지났음에도 새해 첫날 차트 1위를 기록했대요.",
@@ -18980,59 +18981,6 @@
    },
    "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MAQY6Tyj9WchVS3AyGLXNus0FwDOi3V3qd_yq707uVNMWI8BbPqCtNIWQw4"
   },
-  "사기": {
-   "why": "온라인 사기 혐의를 받는 북한 국적 20대 남성이 캄보디아에서 구속됐대요.",
-   "topic": "북한 남성 1조원대 세탁",
-   "tag": "",
-   "by": "AI",
-   "ev": "",
-   "sec": "사회",
-   "sec2": [],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "bitcoin cryptocurrency arrest"
-   },
-   "img": "https://wimg.munhwa.com/news/cms/2027/01/02/news-p.v1.20270102.1cc407d283044b79b0a3cadae3ce2051_R.jpg",
-   "imgs": "문화일보",
-   "imgu": "https://www.munhwa.com/article/11642743",
-   "story": "온라인 사기 혐의를 받는 북한 국적 25세 남성 동강력이 캄보디아에서 구속됐대요. 피의자는 미국과 캐나다 국민을 대상으로 사기를 벌인 혐의를 받고 있어요. 1조 6천억 원 자금세탁 혐의도 함께 받고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJHwsBmBiEX9H_A7Qj6DjDSPfDBwOYsdXt63pDctRAhhvNnXDlnMaA76f_XYo"
-  },
-  "야구선수": {
-   "why": "도미니카공화국과 베네수엘라에서 야구 선수들이 교통사고로 사망했대요.",
-   "topic": "야구선수 잇따른 사망",
-   "tag": "스포츠",
-   "by": "AI",
-   "ev": "",
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
-   ],
-   "iqt": 1,
-   "iq": {
-    "t": "thing",
-    "q": "traffic accident street"
-   },
-   "img": "https://biz.chosun.com/resizer/v2/HAZWGZBZG4ZDOYRYHAYTIMDGGM.jpg?auth=0f35281f1ccbfe79781cdb580e95dd9001635dd2b0cf4039dffb70320ef3ee6f&width=572&height=300&smart=true",
-   "imgs": "Chosunbiz",
-   "imgu": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/",
-   "story": "도미니카공화국과 베네수엘라에서 야구 선수들이 교통사고로 사망했어요. 마이애미 유망주 투수 페드로 몬테로는 오토바이 사고로 향년 19세에 세상을 떠났고, 같은 날 베네수엘라 출신 전 유망주 투수도 교통사고로 사망했어요. 하루 동안 야구계에 비보가 2건이나 전해져 충격을 주고 있어요.",
-   "sd": "2027-01-02",
-   "st": 0,
-   "ft": 1,
-   "fi": {
-    "u": "https://live.staticflickr.com/53/144775508_1d6523cd96_b.jpg",
-    "s": "https://api.openverse.org/v1/images/3ae2f7a8-e7c7-41f6-8bbd-58d201d205fb/thumb/?format=json",
-    "by": "ojbyrne",
-    "lic": "CC BY 2.0",
-    "src": "https://www.flickr.com/photos/96083563@N00/144775508"
-   },
-   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo6Ey1iXo9XjwPymC_yZiKFdOTyIcsLHn_BVndJOP7rswQgWSpgBMLELs2nks"
-  },
   "광주시": {
    "why": "경기 광주시가 경기도 특별조정교부금 152억원을 확보했대요.",
    "topic": "경기 광주시 특조금 확보",
@@ -19061,6 +19009,90 @@
     "src": "https://www.flickr.com/photos/56619626@N05/5464351080"
    },
    "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHUbeCemjSjIXRL3l1v2taHQnrMGvvwmO4QcvyMXZu7wqjbR_3DWAU4v87hAw"
+  },
+  "한국항공우주산업": {
+   "why": "KF-21 8대 인도 약속을 지키고 개발비도 1.2조 절감했대요.",
+   "topic": "한국항공우주산업 KF-21 인도",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "fighter jet in flight"
+   },
+   "img": "https://image.imnews.imbc.com/replay/2027/nwdesk/article/__icsFiles/afieldfile/2027/01/01/desk_20270101_194151_1_3_Large.jpg",
+   "imgs": "MBC 뉴스",
+   "imgu": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+   "story": "한국항공우주산업이 KF-21 양산 8호기를 공군에 인도하며 올해 목표를 달성했어요. 개발비도 1조 2천억 원을 절감해 주목을 받았어요. 국방부 장관도 KF-21에 탑승해 새해 대비태세를 점검했어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/3414/3566415089_03b744f220_b.jpg",
+    "s": "https://api.openverse.org/v1/images/b45ba692-e8c7-41e4-9a6f-6042b0f473de/thumb/?format=json",
+    "by": "DVIDSHUB",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/28650594@N03/3566415089"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+  },
+  "구해줘! 홈즈": {
+   "why": "예능에 나왔던 집주인이 52억대 전세사기로 고소당했대요.",
+   "topic": "홈즈 출연 임대인 전세사기 의혹",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "사회",
+   "sec2": [
+    "연예"
+   ],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "courtroom trial fraud"
+   },
+   "img": "https://cdn.weekly.chosun.com/news/photo/202612/61234_91405_543.png",
+   "imgs": "주간조선",
+   "imgu": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
+   "story": "예능 프로그램 '구해줘! 홈즈'에 나왔던 공인중개사이자 임대인이 52억 원대 전세사기 의혹으로 집단 고소를 당했어요. 피해자의 90%는 사회초년생과 청년층인 것으로 알려졌어요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNZZWaEeeiiT9kAF0J62Iuc-ZO9cH1pgrD9eMRDncc-j9Z-Oai6QwAwZPw9x0"
+  },
+  "드레스": {
+   "why": "연말 시상식에서 입은 드레스를 두고 누리꾼들의 호불호가 갈렸대요.",
+   "topic": "서현진 시상식 드레스 호불호",
+   "tag": "",
+   "by": "AI",
+   "ev": "",
+   "sec": "연예",
+   "sec2": [],
+   "iqt": 1,
+   "iq": {
+    "t": "thing",
+    "q": "award ceremony dress"
+   },
+   "img": "https://cdn.newsbuzz.co.kr/news/thumbnail/202612/28400_31890_598_v150.jpg",
+   "imgs": "뉴스버즈",
+   "imgu": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=28400",
+   "story": "배우 서현진이 연말 시상식에서 선택한 스타일링이 온라인에서 엇갈린 반응을 낳고 있어요. 플로럴 자수가 들어간 화이트 레이스 롱 드레스를 두고 호불호가 갈렸대요.",
+   "sd": "2027-01-02",
+   "st": 0,
+   "ft": 1,
+   "fi": {
+    "u": "https://live.staticflickr.com/83/210278173_a360955ff3_b.jpg",
+    "s": "https://api.openverse.org/v1/images/2ea8c7bd-ef55-4f6f-b18d-e9586321961c/thumb/?format=json",
+    "by": "Alan Light",
+    "lic": "CC BY 2.0",
+    "src": "https://www.flickr.com/photos/42274165@N00/210278173"
+   },
+   "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQle5ulL6bzUGGxBLrRnDXoVqvClFLNgXWIZIDISah1PpO0fQ6yl65amKafpXw"
   }
  },
  "recent": [
@@ -24270,7 +24302,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRndq5BWCncFotizUzVp00S4279aVPezpcpfVVQgAQfGAYtupdGjJaBpRcA6WU"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "생활",
    "sec2": [
     "연예"
@@ -29311,7 +29343,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS2p94_caRD_NxjTmXoYnZv4itOCkkJfodrai1yZZuqPxIDKuYaq6m0jKgTG58"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "경제",
    "sec2": []
   },
@@ -29337,7 +29369,7 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROI6bhh2rIQEARByzz7mMPFwL2uNIx_xwx7GA21bxtMZqxcnxd1kbT9iHXRaA"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29363,7 +29395,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5WORcbywc9rLFYzsStVJBAxdDSNo09zpsFarrVX164lO5zERdUZU6rktivoc"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "사회",
    "sec2": []
   },
@@ -29389,7 +29421,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ5ufyHrqoMOAL24t9TLWwvMqhQYQagPQm6LqqDcELYY2JPk7geE5q39rc-wA"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29415,7 +29447,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbXJDsoHtjflMFCUTe7xTm6EWKLnIYnWr8UeHgfv6yeVDjc_GsCh9Jp_sfd6o"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "연예",
    "sec2": []
   },
@@ -29469,7 +29501,7 @@
      "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2KDQDN9fD1LWyvNP1dTiNVAtidR4OMiP6vWMLPRlw7LKZYZ8h994esWZHVkA"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "사회",
    "sec2": [
     "연예"
@@ -29480,8 +29512,8 @@
    "news": [
     {
      "t": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
-     "u": "https://stock.mk.co.kr/news/view/1226311",
-     "s": "매일경제 마켓",
+     "u": "https://www.mk.co.kr/news/society/12246939",
+     "s": "매일경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRandRgynzZ3Oo7Zh3AfgfOnfJwp99t6pBgGofsDMDgOppQWe5GQkiqtbfNW3g"
     },
     {
@@ -29497,7 +29529,7 @@
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTg44lnE5u_V6IwaW9ZYeeMNrqPN9mPLr-KmljUJBcCoS6HoJumfQB_Crr98_c"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "경제",
    "sec2": []
   },
@@ -29523,20 +29555,78 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsCWxwR2UL6ZTyNKB1o57TgLyP9foFQjQOvxgJNbvVeZk_fnxImQ-_KPdtOD0"
     }
    ],
-   "at": "2027-01-02 10:16",
+   "at": "2027-01-02 10:31",
    "sec": "정치",
    "sec2": []
+  },
+  {
+   "kw": "한국항공우주산업",
+   "news": [
+    {
+     "t": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+     "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+    },
+    {
+     "t": "국방장관, KF-21 타고 새해 대비태세 점검…\"도발 단호히 응징\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20270102093744Hch",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8kdMcBNwfw909HPDdGzioS6deAIV4f2JNIDunverJOlbfppsbp5RiJYJNEYg"
+    },
+    {
+     "t": "KAI, KF-21 8대 인도 약속 지켰다…개발비도 1.2조 절감",
+     "u": "https://zdnet.co.kr/view/?no=20270101130548",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9AeSXpmlebQIEh5d06Hhy1gQmwse4ACsBFfETRuWKPxib9pjDlBJMPX0a4Ro"
+    }
+   ],
+   "at": "2027-01-02 10:31",
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ]
   }
  ],
  "hits": {
   "a7417b2eb": "농협은행"
  },
- "updated": "2027-01-02 10:16",
+ "updated": "2027-01-02 10:31",
  "source": {
   "t": "구글 트렌드 한국 급상승 검색어",
   "u": "https://trends.google.co.kr/trending?geo=KR"
  },
  "items": [
+  {
+   "kw": "한국항공우주산업",
+   "traffic": "1000+",
+   "news": [
+    {
+     "t": "KF-21에서 바라본 새해 첫 해‥'영하 20도' 속 첫 훈련도",
+     "u": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004718_37004.html",
+     "s": "MBC 뉴스",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT7crpgCfuqk5kFLbHYKmZz9RkOS2FZU3DYmEPQpH59d_4OA9S26At_r1VmQCc"
+    },
+    {
+     "t": "국방장관, KF-21 타고 새해 대비태세 점검…\"도발 단호히 응징\"",
+     "u": "https://www.yonhapnewstv.co.kr/news/MYH20270102093744Hch",
+     "s": "연합뉴스TV",
+     "p": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8kdMcBNwfw909HPDdGzioS6deAIV4f2JNIDunverJOlbfppsbp5RiJYJNEYg"
+    },
+    {
+     "t": "KAI, KF-21 8대 인도 약속 지켰다…개발비도 1.2조 절감",
+     "u": "https://zdnet.co.kr/view/?no=20270101130548",
+     "s": "지디넷코리아",
+     "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9AeSXpmlebQIEh5d06Hhy1gQmwse4ACsBFfETRuWKPxib9pjDlBJMPX0a4Ro"
+    }
+   ],
+   "mark": "new",
+   "d": 0,
+   "sec": "경제",
+   "sec2": [
+    "정치"
+   ]
+  },
   {
    "kw": "동아일보",
    "traffic": "2000+",
@@ -29560,8 +29650,8 @@
      "p": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsCWxwR2UL6ZTyNKB1o57TgLyP9foFQjQOvxgJNbvVeZk_fnxImQ-_KPdtOD0"
     }
    ],
-   "mark": "new",
-   "d": 0,
+   "mark": "down",
+   "d": -1,
    "sec": "정치",
    "sec2": []
   },
@@ -29601,8 +29691,8 @@
    "news": [
     {
      "t": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
-     "u": "https://stock.mk.co.kr/news/view/1226311",
-     "s": "매일경제 마켓",
+     "u": "https://www.mk.co.kr/news/society/12246939",
+     "s": "매일경제",
      "p": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRandRgynzZ3Oo7Zh3AfgfOnfJwp99t6pBgGofsDMDgOppQWe5GQkiqtbfNW3g"
     },
     {
@@ -29711,7 +29801,7 @@
   },
   {
    "kw": "전기 자동차",
-   "traffic": "1000+",
+   "traffic": "2000+",
    "news": [
     {
      "t": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
@@ -29792,36 +29882,6 @@
    "d": -1,
    "sec": "사회",
    "sec2": []
-  },
-  {
-   "kw": "야구선수",
-   "traffic": "100+",
-   "news": [
-    {
-     "t": "\"야구 선수들의 무덤\" KBO 출신도 비극…대체 몇 명의 목숨 앗아갔나, 도미니카共 '죽음의 도로'",
-     "u": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/",
-     "s": "Chosunbiz",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo6Ey1iXo9XjwPymC_yZiKFdOTyIcsLHn_BVndJOP7rswQgWSpgBMLELs2nks"
-    },
-    {
-     "t": "‘156㎞ 유망주’ 마이애미 페드로 몬테로, 오토바이 사고로 사망…향년 19세",
-     "u": "https://sports.donga.com/sports/article/all/20261228/135274876/1",
-     "s": "스포츠동아",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcOcCK_M5r3ri6ZjNHWbEHUvHEF3oIaA-xtS81pkweoLCRiwAz1sDMBWLSfDs"
-    },
-    {
-     "t": "156㎞ 던지던 MLB 유망주 19세 몬테로, 오토바이 사고로 사망",
-     "u": "https://www.koreadaily.com/article/20261227163157945",
-     "s": "미주중앙일보",
-     "p": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNNLiME8qJY_8RM_KnytigXGvylS9OQQswZL6hCu2MjEZc5sNXoCf9MrsFZwI"
-    }
-   ],
-   "mark": "down",
-   "d": -1,
-   "sec": "스포츠",
-   "sec2": [
-    "사회"
-   ]
   }
  ]
 }
