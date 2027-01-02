@@ -14,6 +14,12 @@ ING.update({"돼지고기": r"(돼지고기|삼겹살|대패삼겹살?|목살|�
             "닭고기": r"닭|닭고기|닭다리살?|닭가슴살|닭안심|닭봉|닭날개"})
 ING_MIN = 4  # 요리가 4개 이상인 재료만
 
+FEAST_ON, FEAST_FILE = True, "설날-음식-장보기"
+FEAST = ["떡국", "만둣국", "갈비찜", "잡채", "동그랑땡", "동태전", "산적", "꼬치전", "육전", "배추전", "호박전", "시금치나물", "고사리나물", "도라지무침", "식혜"]
+# 영상마다 이름이 갈려 6할을 못 넘는 주재료는 직접 적음
+FEAST_ADD = {"갈비찜": "갈비", "잡채": "당면"}
+BASIC = {"물", "소금", "설탕", "후추", "식용유", "깨", "통깨"}
+
 def ro(w): # 두부로 / 계란으로 / 쌀로
     j = (ord(w[-1]) - 0xAC00) % 28
     return "로" if j in (0, 8) else "으로"
@@ -156,6 +162,26 @@ def build():
             h.append(f'<a class="v" href="/r/{quote(slug(m))}.html"><img src="https://i.ytimg.com/vi/{quote(best["id"])}/mqdefault.jpg" alt="" loading="lazy"><span><b>{e(m)}</b><small>레시피 {n}개{" · 같이 넣는 것: " + e(", ".join(with_)) if with_ else ""}</small></span></a>')
         h.append("<h2>다른 재료</h2>" + ing_links([x for x in by_ing if x != a]) + FOOT)
         (out / f"{a}-요리.html").write_text("".join(h), encoding="utf-8")
+    # 명절 장보기 쪽(1/2): 요리마다 대부분(6할 이상) 넣는 재료 + 모아 놓은 장보기 목록. 설이 지나면 FEAST_ON = False
+    feast = [d for n in FEAST for d in dishes if d["m"] == n]
+    if FEAST_ON and len(feast) >= 5:
+        cp, have_, boxes, buy = load("coupang.json", {}), {d["m"] for d in feast}, [], collections.Counter()
+        for d in feast:
+            m, n = d["m"], len(d["r"])
+            base = [a for a, c in mains[m] if c / n >= .6][:10]
+            if m in FEAST_ADD and not any(FEAST_ADD[m] in a for a in base): base.insert(0, FEAST_ADD[m])
+            buy.update(a for a in base if a not in BASIC)
+            boxes.append(f'<h2>{e(m)}</h2><p>{e(", ".join(base))}</p><p><a href="/r/{quote(slug(m))}.html">{e(m)} 레시피 {n}개 비교하기</a></p>')
+        row = lambda a: f'<div class="row"><span>{e(a)}</span><span>' + (f'<a href="{e(cp[a])}" target="_blank" rel="noopener sponsored nofollow">쿠팡에서 찾기</a>' if a in cp else "") + "</span></div>"
+        url = f"{SITE}/r/{quote(FEAST_FILE)}.html"
+        top = max(feast[0]["r"], key=lambda r: r["v"])
+        h = [HEAD.format(title="설날 음식 장보기 목록 - 떡국·전·갈비찜·잡채 재료 | 밥판사",
+                         desc=e(f"설날 음식 {len(feast)}가지({', '.join(d['m'] for d in feast[:5])})에 들어가는 재료를 한 번에 정리했어요."), url=url, img=f"https://i.ytimg.com/vi/{top['id']}/hqdefault.jpg"),
+             f'<h1>설날 음식 장보기,<br>한 번에 정리했어요</h1><p class="sub">유튜브 레시피에서 10개 중 6개 이상이 넣는 재료예요. 집에 있는 건 빼고 사세요.</p>',
+             '<p class="sub">이 페이지의 쿠팡 링크는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>',
+             f'<h2>장보기 목록</h2><div class="box">{"".join(row(a) for a, _ in buy.most_common())}</div>',
+             "<h2>음식별 재료</h2>", "".join(boxes), '<a class="go" href="/">냉장고에 있는 재료로 골라 보기</a>', FOOT]
+        (out / f"{FEAST_FILE}.html").write_text("".join(h), encoding="utf-8")
     # 묶이거나 얇아져 없어진 옛 주소는 묶음 쪽으로 넘김(검색에 이미 올라간 주소가 '없는 페이지'가 되지 않게)
     have, groups = set(names), grouped(rows)
     for d in rows:
@@ -165,10 +191,11 @@ def build():
         to = f"/r/{quote(slug(best))}.html" if best in have else "/r/"
         (out / f"{slug(d['m'])}.html").write_text(f'<!doctype html><html lang="ko"><meta charset="utf-8"><title>{e(d["m"])} | 밥판사</title><link rel="canonical" href="{SITE}{to}"><meta http-equiv="refresh" content="0; url={to}"><a href="{to}">{e(best)} 레시피 보기</a>', encoding="utf-8")
     h = [HEAD.format(title=f"요리 {len(names)}개 레시피 비교 | 밥판사", desc="요리별 유튜브 레시피의 재료를 비교해 보세요.", url=SITE + "/r/", img=SITE + "/og.jpg"),
-         f'<h1>요리 {len(names)}개</h1><h2>재료로 찾기</h2>{ing_links(by_ing)}<h2>전체 요리</h2><p class="sub">이름을 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p><div class="all">',
+         f'<h1>요리 {len(names)}개</h1>' + (f'<a class="go" href="/r/{quote(FEAST_FILE)}.html">설날 음식 장보기 목록</a>' if (out / f"{FEAST_FILE}.html").exists() else '') + f'<h2>재료로 찾기</h2>{ing_links(by_ing)}<h2>전체 요리</h2><p class="sub">이름을 누르면 레시피들의 재료를 비교해 볼 수 있어요.</p><div class="all">',
          "".join(f'<a href="/r/{quote(slug(x))}.html">{e(x)}</a>' for x in names), "</div>", FOOT]
     (out / "index.html").write_text("".join(h), encoding="utf-8")
     locs = [SITE + "/", SITE + "/privacy/", SITE + "/r/"] + [f"{SITE}/r/{quote(slug(x))}.html" for x in names] + [f"{SITE}/r/{quote(a)}-{quote('요리')}.html" for a in by_ing]
+    if (out / f"{FEAST_FILE}.html").exists(): locs.append(f"{SITE}/r/{quote(FEAST_FILE)}.html")
     (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{u}</loc></url>\n" for u in locs) + "</urlset>\n", encoding="utf-8")
     print("요리별 페이지", len(names), "· 재료 페이지", len(by_ing), {a: len(v) for a, v in by_ing.items()})
 
